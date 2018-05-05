@@ -1,0 +1,73 @@
+title:Your Wiki
+[[table style="width: 100%;"]]
+[[row]]
+[!-- INTRODUCTION CELL --]
+[[cell style="width: 100%; font-size: 110%; border:1px solid #CEDFF2; background-color: #F5FAFF; padding: 10px;"]]
+
+[[include :irongiant:clone]]
+
+**Welcome to your Wiki, hosted by [*http://www.wikidot.com Wikidot.com].** This is a template that will help you to get started with your community project, helping you to collaboratively work on and document your project with the help of other users. It uses [*http://www.wikidot.com/user:info/wstone wstone]'s [*http://themes.wikidot.com/monodot Monodot theme].
+
+Things you may want to do now:
+* [[[wiki:install-template | Install this template on your wiki]]]
+* [[[wiki:add-your-own-logo | Add your own logo]]]
+* [[[admin:themes |Customise the theme]]]
+* [[[wiki:linkout | Add the Wikimedia-style "Linkout"]]]: [[image http://themes.wdfiles.com/local--files/monodot/external-link-icon.png]]
+
+Other similar templates:
+* [*http://monobook-template.wikidot.com Alternative template - monobook]
+* [*http://crm-template.wikidot.com Customer Relations Management]
+* [*http://opensource-template.wikidot.com Open Source projects]
+
+Goals of the wiki template:
+* Create a wiki template that is closely inspired by [*http://meta.wikimedia.org/wiki/Main_Page Wikimedia]
+* But much cooler, of course ;-)
+
+See [*http://blog.wikidot.com/blog:next-up-wikis the blog post] to read more.
+
+[[/cell]]
+[[/row]]
+[[/table]]
+
+[[table style="width: 100%"]]
+[[row]]
+[[cell style="width: 100%; border: 1px solid #CEF2E0; background-color: #F5FFFA; padding: 10px; text-align: center;"]]
+
+[[module ListPages category="wiki" separate="false" limit="0" order="dateEditedDesc" prependLine="These are the wiki articles: \"]]
+• %%linked_title%% \
+[[/module]]
+
+[[/cell]]
+[[/row]]
+[[/table]]
+
+[[table style="width: 100%;"]]
+[[row]]
+[!-- FIRST LEFT CELL --]
+[[cell style="width: 50%; border: 1px solid #CEDFF2; background-color: #F5FAFF; padding: 10px; vertical-align: top;"]]
+
+++* Join this wiki!
+
+This wiki is being developed so that it can be used as a template for Wikidot members that want to create a wiki of their own.
+
+If you have any ideas to share and want to help make this template better, you can join the site and start contributing straight away!
+
+If you're not a member yet and want to join,
+the password is '**password**':
+[[div class="member"]]
+[[module MembershipByPassword]]
+[[/div]]
+
+[[/cell]]
+[!-- FIRST RIGHT CELL --]
+[[cell style="width: 50%; border: 1px solid #CEDFF2; background-color: #F5FAFF; padding: 10px; vertical-align: top;"]]
+++* New forum threads:
+[[module FrontForum category="91315"]]
+**%%linked_title%%**
+%%description%%
+%%date|%H:%M, %e %b %Y (%O ago)%% By %%author%%
+[[/module]]
+
+[[/cell]]
+[[/row]]
+[[/table]]
