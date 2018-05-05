@@ -6,25 +6,6 @@ title:Your Wiki
 
 [[include :irongiant:clone]]
 
-**Welcome to your Wiki, hosted by [*http://www.wikidot.com Wikidot.com].** This is a template that will help you to get started with your community project, helping you to collaboratively work on and document your project with the help of other users. It uses [*http://www.wikidot.com/user:info/wstone wstone]'s [*http://themes.wikidot.com/monodot Monodot theme].
-
-Things you may want to do now:
-* [[[wiki:install-template | Install this template on your wiki]]]
-* [[[wiki:add-your-own-logo | Add your own logo]]]
-* [[[admin:themes |Customise the theme]]]
-* [[[wiki:linkout | Add the Wikimedia-style "Linkout"]]]: [[image http://themes.wdfiles.com/local--files/monodot/external-link-icon.png]]
-
-Other similar templates:
-* [*http://monobook-template.wikidot.com Alternative template - monobook]
-* [*http://crm-template.wikidot.com Customer Relations Management]
-* [*http://opensource-template.wikidot.com Open Source projects]
-
-Goals of the wiki template:
-* Create a wiki template that is closely inspired by [*http://meta.wikimedia.org/wiki/Main_Page Wikimedia]
-* But much cooler, of course ;-)
-
-See [*http://blog.wikidot.com/blog:next-up-wikis the blog post] to read more.
-
 [[/cell]]
 [[/row]]
 [[/table]]
