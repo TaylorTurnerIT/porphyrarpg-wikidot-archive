@@ -1,7 +1,7 @@
 title:2nd Level Spells
 [[tabview]]
 [[tab simple]]
-[[module ListPages category="*" order="title" perPage="250" +tag="level2" +tag="simple" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" +tag="level2" else "simple" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
