@@ -16,7 +16,7 @@ title:6th Level Spells
 [[/module]]
 [[/tab]]
 [[tab acid]]
-[[module ListPages category="*" order="title" perPage="250" tag=="level6" +tag=="acid" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" +tag=="level6" +tag=="acid" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
