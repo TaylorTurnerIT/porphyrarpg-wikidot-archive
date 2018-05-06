@@ -9,7 +9,7 @@ An Athletics check that fails by 4 or less means that you make no progress, and 
 
 The DC of the check depends on the conditions of the climb. Compare the task with those on the following table to determine an appropriate DC.
 
-||~ Example Surface or Activity||Athletics DC||
+||~ Example Surface or Activity||~ Athletics DC||
 ||A slope too steep to walk up, or a knotted rope with a wall to brace against.||0||
 ||A rope with a wall to brace against, or a knotted rope, or a rope affected by the rope trick spell.||5||
 ||A surface with ledges to hold on to and stand on, such as a very rough wall or a ship’s rigging.||10||
