@@ -11,7 +11,7 @@ title:2nd Level Spells
 [[/module]]
 [[/tab]]
 [[tab exotic]]
-[[module ListPages category="*" order="title" perPage="250" +tag="level2" +tag="exotic" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" +tag="level2" else "exotic" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
