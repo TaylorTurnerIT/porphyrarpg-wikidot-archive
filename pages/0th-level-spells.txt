@@ -26,7 +26,7 @@ title:0th Level Spells
 [[/module]]
 [[/tab]]
 [[tab animal]]
-[[module ListPages category="*" order="title" perPage="250" +tag="level0" else "animal" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" +tags="level0" "animal" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
