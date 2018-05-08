@@ -21,7 +21,7 @@ title:0th Level Spells
 [[/module]]
 [[/tab]]
 [[tab air]]
-[[module ListPages category="*" order="title" perPage="250" +tag="level0" else "air" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" +tags="level0" "air" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
