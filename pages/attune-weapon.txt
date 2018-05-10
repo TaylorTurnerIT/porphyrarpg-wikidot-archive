@@ -1,0 +1,14 @@
+title:Attune Weapon
+Transmutation
+Level 2 (exotic)
+Casting Time 1 standard action
+Components V, S, DF
+Range touch
+Target weapon touched or 50 projectiles (all of which must be together at the time of casting)
+Duration 1 min./level
+Saving Throw Will negates (harmless, object)
+Spell Resistance yes (harmless, object)
+
+Upon casting attune weapon, you select one outsider subtype other than elemental. A weapon that is attuned can bypass the damage reduction of that subtype. 
+
+   You can’t cast this spell on a natural weapon, such as an unarmed strike.
