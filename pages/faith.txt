@@ -7,16 +7,15 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||~ Name	||~ Worshippers||~ 	Domains||~ 	Weapon||~ 	Energy||
 ||Duchess Hadriel||Unmarried female aristocrats, social climbers, bureaucrats||	Charm, (3 missing)||	Sickle||	Negative||
 ||Duke Ibolis||	Hermits, misanthropes, schizophrenics	||Darkness, (3 missing)||	any (selected at 1st level)	||Negative||
-Duke Mastema	Gladiators, mercenaries, privateers	Destruction, (3 missing)	Trident and net	Negative
-Duke Melektus	Architects, doctors, courtiers and sadists, necromancers	Healing, (3 missing)	Lance	Either
-Lord Sathax	All devil-worshippers, lawful evil rulers and aristocrats	Knowledge, Nobility (2 missing)	Heavy flail	Negative
-Prince Kram-Hotep	Bankers, builders, slavers	Artifice, Cold, (2 missing)	Whip	Negative
-The Chained Queen	Police, jailers, bounty hunters	Community, (3 missing)	Garrote	Negative
+||Duke Mastema||	Gladiators, mercenaries, privateers||	Destruction, (3 missing)||	Trident and net||	Negative||
+||Duke Melektus	||Architects, doctors, courtiers and sadists, necromancers||	Healing, (3 missing)	||Lance	||Either||
+||Lord Sathax	||All devil-worshippers, lawful evil rulers and aristocrats||Knowledge, Nobility (2 missing)||	Heavy flail	||Negative||
+||Prince Kram-Hotep||	Bankers, builders, slavers	||Artifice, Cold, (2 missing)||	Whip	||Negative||
+||The Chained Queen||	Police, jailers, bounty hunters||	Community, (3 missing)	||Garrote||	Negative||
 
-
-Demon Lords
-Name	Worshippers	Domains	Weapon	Energy
-Ayporos	Addicts, administrators, embezzlers, smugglers	Knowledge, Repose (2 missing)	Spear	Negative
+**Demon Lords**
+||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
+||Ayporos	Addicts, administrators, embezzlers, smugglers	Knowledge, Repose (2 missing)	Spear	Negative
 Balakor	Living ghouls, necromancers, refugees of Bhaal-aak	Darkness, Death, Ruins (1 missing)	Light hammer	Negative
 Buer	The dying, the maimed, poachers	Animal, Healing (2 missing)	Starknife	Negative
 The Dark Mistress	Evening Shade assassins, fetchlings, skulks, residents of Shadowlight	Charm, Earth, (2 missing)	Any light slashing weapon	Negative
@@ -33,8 +32,8 @@ Yog Muan 	Anti-theists, murderers, species supremacists	Death (3 missing)	Any	Ne
 Zaqqit	Antipaladins, fallen nobility, forlarren, giants, turncoats	(3 missing) Nobility	Greatsword	Negative
 
 
-Dragon Thanes
-Name	Worshippers	Domains	Weapon	Energy
+**Dragon Thanes**
+||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 Dervayî	Alien races, femanx	Darkness, Knowledge, Scalykind, Void	Rapier	Either
 Douhaja Zmieja	Merfolk, skum, undines	Destruction, Scalykind, Strength, Water	Harpoon	Negative
 Id Shidiin	City dwellers	Artifice, Luck, Madness, Scalykind	Dagger	Either
@@ -44,8 +43,8 @@ Olha Pasom	Elves and half-elves	(2 missing), Scalykind, War	Elven Curveblade	Pos
 The Porphyrite Wyrm*	Magi dragons, spellcasters	Magic, Porphyrite, Scalykind, Trickery	Spear	Negative
 Umhlab	Barbarian tribes	Destruction, Scalykind, Strength (1 missing)	Greatclub	Either
 
-Protean Lords of Porphyra
-Name	Worshippers	Domain	Weapon	Energy
+**Protean Lords of Porphyra**
+||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 Amaelianesses	Farmers, healers, artisans	Healing, Protection, Sun (1 missing)	Longspear	Positive
 A’sevelix	Dragons, executioners, iconoclasts	(1 missing) Death, Destruction, Scalykind	Scythe	Negative
 Jassisifrax	Writers, missionaries, orators	Charm, (1 missing)  Knowledge, Sun	Bladed scarf	Either
@@ -59,9 +58,8 @@ Y’Tinasni	Artists, astrologers, madmen	(1 missing)  Madness, Water, Void	Mor
 Zaelendris	Ghosts, undertakers, necromancers	(1 missing)  Death, Magic, Repose	Light pick	Either
 Zelasindrillis	Bards, flyers, illuminati, wanderers	Air, (1 missing)  Magic, Travel	Composite longbow	Either
 
-
-Psychopomp Ushers
-Name	Worshippers	Domain	Weapon	Energy
+**Psychopomp Ushers**
+||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 Anguta	Ith’n ya’roo, coastal barbarians, Sikoyans	Animal, Death, Strength, Water	Hooked axe	Either
 Anubis	Anpur, gnolls, zendiqi	Death, Protection, Repose, War	Flail	Either
 Black Crow	Disaffected youth, oracles, victims of crime, tengu	Art, Darkness, Death, Madness	Shortbow	Either
