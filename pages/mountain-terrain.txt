@@ -4,7 +4,7 @@ The three mountain terrain categories are alpine meadows, rugged mountains, and 
 
 Mountains have an important terrain element, the rock wall, that is marked on the border between squares rather than taking up squares itself.
 
-||~ Mountain||||~ 	Category||
+||~ Mountain||||||~ 	Category||
 ||~ 	||~ Alpine Meadow||~ 	Rugged||~ 	Forbidding||
 ||Gradual slope||	50%||	25%||	15%||
 ||Steep slope	||40%	||55%||	55%||
