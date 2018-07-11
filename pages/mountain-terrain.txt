@@ -20,7 +20,7 @@ Mountains have an important terrain element, the rock wall, that is marked on th
 
 **Chasm:** Usually formed by natural geological processes, chasms function like pits in a dungeon setting. Chasms aren’t hidden, so characters won’t fall into them by accident (although bull rushes are another story). A typical chasm is 2d4 × 10 feet deep, at least 20 feet long, and anywhere from 5 feet to 20 feet wide. It takes a DC 15 [[[Athletics]]] check to climb out of a chasm. In forbidding mountain terrain, chasms are typically 2d8 × 10 feet deep.
 
-**Light Undergrowth:** This functions as described in Forest Terrain.
+**Light Undergrowth:** This functions as described in [[[Forest Terrain]]].
 
 **Scree:** A field of shifting gravel, scree doesn’t affect speed, but it can be treacherous on a slope. The DC of [[[Acrobatics]]] checks increases by 2 if there’s scree on a gradual slope and by 5 if there’s scree on a steep slope. The DC of [[[Stealth]]] checks increases by 2 if the scree is on a slope of any kind.
 
