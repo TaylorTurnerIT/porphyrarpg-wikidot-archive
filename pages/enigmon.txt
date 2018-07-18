@@ -51,7 +51,7 @@ The following racial characteristics may be selected instead of existing enigmon
 * **Burly:** Some enigmons are big and burly. They gain +2 Str and -2 Dex instead of +2 Dex, -2 Con.
 * **Camouflage:** Enigmons with this trait gain a +4 racial bonus on Stealth checks while within deserts. This replaces weapon familiarity.
 * **Flight:** Enigmons with this trait have a fly speed of 30 feet. This replaces defensive training, desert stride, magical linguist.
-* **Integrated:** Some enigmons are well adapted to city life. Those enigmons gain a +1 bonus on [[[Deception]]], [[[Disguise]]], and [[[Knowledge]]] (local) checks. This replaces desert stride.
+* **Integrated:** Some enigmons are well adapted to city life. Those enigmons gain a +1 bonus on [[[Deception]]], [[[Diplomacy]]], and [[[Knowledge]]] (local) checks. This replaces desert stride.
 * **Urbanite:** Enigmons with this trait gain a +2 racial bonus on [[[Diplomacy]]] checks made to gather information and Sense Motive checks made to get a hunch about a social situation. This replaces weapon familiarity.
 -----
 **Racial Subtypes**
