@@ -1,0 +1,13 @@
+title:Weapon Focus
+**Weapon Focus (Combat)**
+//Choose one type of weapon or unarmed strike as your weapon for the purposes of this feat.//
+**Prerequisites:** Proficiency with selected weapon, base attack bonus +1.
+**Benefit:** You gain a +1 bonus on all attack rolls you make using the selected weapon.
+-----
+**(Weapon training 2):** The bonus from this feat increases to +2. 
+-----
+**(Weapon training 3):** Your attacks with weapons selected with Weapon Focus ignore up to 5 points of damage reduction. This feat does not apply to damage reduction without a type (such as DR 10/—).
+-----
+**(Weapon training 4):** Your attacks with weapons selected weapon groups ignore up to 10 points of damage reduction. This amount is reduced to 5 points for damage reduction without a type (such as DR 10/—).
+-----
+**Special:** You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.
