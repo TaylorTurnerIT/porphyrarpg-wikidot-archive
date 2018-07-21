@@ -1,0 +1,12 @@
+title:Magic Weapon
+Transmutation [metal]
+**Level** 1 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, F (a platinum nail)
+**Range** touch
+**Target** weapon touched
+**Duration** 1 min./level
+**Saving Throw** Will negates (harmless, object)
+**Spell Resistance** yes (harmless, object)
+
+Magic weapon gives a weapon a +1 enhancement bonus on attack and damage rolls. An enhancement bonus does not stack with a masterwork weapon’s +1 bonus on attack rolls.
