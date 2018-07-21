@@ -1,0 +1,6 @@
+title:Ragar's Clenched Fist
+Evocation [force]
+Level 8 (exotic)
+Components V, S, F/DF (a leather glove)
+
+This spell functions like [[[Ragar's interposing hand]]], except that the hand can also push or strike one opponent that you select. The floating hand can move as far as 60 feet and can attack in the same round. Since this hand is directed by you, its ability to notice or attack invisible or concealed creatures is no better than yours. The hand attacks once per round, and its attack bonus equals your caster check + 10. The hand deals 1d8+11 points of damage on each attack, and any creature struck must make a Fortitude save (against this spell’s save DC) or be stunned for 1 round. Directing the spell to a new target is a move action. The clenched fist can also interpose itself as interposing hand does, or it can bull rush an opponent as forceful hand does. Its CMB for bull rush checks uses your caster check +12 due to its size and Strength.
