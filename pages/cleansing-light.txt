@@ -1,0 +1,18 @@
+title:Cleansing Light
+Evocation [light]
+**Level** 9 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, F (angel’s teardrop)
+**Range** (50 ft./level)
+**Area** all creatures within a 30-ft.- radius burst
+**Duration** instantaneous 
+**Saving Throw** Will partial (see text)
+**Spell Resistance** Yes 
+
+Perhaps no light shines with more goodness or is more beautiful than the light of the celestial planes itself. With this spell, the caster summons a portion of this heavenly light to weaken and inflict damage upon undead and powerful outsiders like devils and demons. All undead creatures two additional subtypes of outsiders suffer 1d6 points of holy damage per caster level (maximum 25d6). Those creatures that have a particular vulnerability to sunlight takes half again as much (+50%) damage, based on the type of creature you’re affecting. The spell also inflicts a secondary effect based on the type of creature affected: 
+ 
+* **One Subtype:** Inflicts the blindness condition 
+* **Second Subtype:** Inflicts the exhausted condition 
+* **Undead:** Turned (as if by a successful use of turn undead) 
+ 
+A successful Reflex save results in half damage and negates the secondary effect.
