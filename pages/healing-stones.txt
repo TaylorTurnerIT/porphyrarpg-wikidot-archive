@@ -1,0 +1,12 @@
+title:Healing Stones
+Transmutation [earth, healing]
+**Level** 1 (complex)
+**Casting Time** 1 standard action 
+**Components** V, S, F (3 river stones)
+**Range** touch 
+**Effect** three stones touched 
+**Duration** 10 minutes 
+**Saving Throw** none
+**Spell Resistance** no
+
+Casting healing stones on a trio of small stones imbues them each with restorative healing energy. Each stone removes one point of ability damage when placed against a creature’s skin. Only one stone can be used per creature. If the stones are not placed within 10 minutes of casting, the magical effects are lost.
