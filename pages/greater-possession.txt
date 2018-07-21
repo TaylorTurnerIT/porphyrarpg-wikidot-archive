@@ -1,0 +1,12 @@
+title:Greater Possession
+Necromancy 
+**Level** 8 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Target** one creature
+**Duration** 1 hour/level (D)
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+This spell functions as [[[possession]]], but when you possess a host, you enter the host’s body and your physical body vanishes. You are ejected to the closest empty square upon expiration of the spell or upon the host’s death.
