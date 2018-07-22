@@ -41,6 +41,6 @@ Healthy—Latent/Carrier—Weakened—Impaired—Befuddled—Deranged—Comatose
 **Sample Diseases**
 Examples of diseases that use the various tracks are given below. If a disease does not specify an effect, it imposes only the effects for the victim's state on the pertinent track.
 
-[[module ListPages category="*" order="title" perPage="150" +tag="yolana" -tag="necromancy" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" +tag="yolana" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
