@@ -1,0 +1,30 @@
+title:Aurochs
+**Herd Animal, Aurochs**[[footnote]] any basic cattle [[/footnote]]
+//This large, horned bull has a dirty black hide and an aggressive temper. Its horns are wide and sharp.//
+
+**Aurochs (CR 2)**
+Large [[[animal]]]
+**Init** +0; **Senses** [[[low-light vision]]], [[[scent]]]; Notice 19
+__Defense__
+**AC** 13, flat-footed 13 
+(+4 natural, –1 size)
+**HP** 22 (3d8+9)
+**Fort** +6, **Ref** +3, **Will** +1
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +7 (1d8+9)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[stampede]]], [[[trample]]] (2d6+9, DC 17)
+__Statistics__
+**Str** 23, **Dex** 10, **Con** 17, **Int** 2, **Wis** 11, **Cha** 4
+**Base Atk** +2; **CMB** +9; **CMD** 19 (23 vs. trip)
+**Feats** [[[Endurance]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +12, [[[Perception]]] +9
+__Ecology__
+**Environment** plains
+**Organization** solitary, pair, or herd (3–30)
+**Treasure** none
+__Special Abilities__
+**Stampede (Ex)** A stampede occurs if three or more creatures with stampede make a trample attack while remaining adjacent to each other. While stampeding, the creatures can trample foes of their size or smaller, and the trample's save DC increases by +2.
+
+Aurochs (both singular and plural) are large herd animals similar to domesticated cattle.
