@@ -1,14 +1,18 @@
 title:Alter Winds
-Transmutation [polymorph]
-**Level** 2 (complex)
-**Casting Time** 1 standard action
-**Components** V, S, M (a piece of the creature whose form you plan to assume)
-**Range** personal
-**Target** you
-**Duration** 1 min./level (D)
+Transmutation [air, weather, wood]
+**Level** 1 (complex)
+**Casting Time** 1 minute
+**Components** V, S
+**Range** touch
+**Area** immobile 10-ft.-radius emanation
+**Duration** 1 hour/level
+**Saving Throw** Will negates
+**Spell Resistance** yes
 
-When you cast this spell, you can assume the form of any Small or Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: [[[darkvision]]] 60 feet, [[[low-light vision]]], [[[scent]]], and [[[swim]]] 30 feet.
+You subtly enhance or diminish the effects of natural winds within the spell’s area, which is an immobile emanation around a point touched by you as the spell is cast. Within the area, natural (but not magical) wind effects are either increased or decreased by one step in intensity. The maximum wind force you can affect with this spell is based on your caster level, as shown on the table below. Alter winds has no effect on magical wind effects.
 
-* **Small creature:** If the form you take is that of a Small humanoid, you gain a +2 size bonus to your Dexterity.
-
-* **Medium creature:** If the form you take is that of a Medium humanoid, you gain a +2 size bonus to your Strength.
+||~ Caster Level||~ 	Wind Force||
+||1st–3rd||	Light||
+||4th–9th	||Moderate||
+||10th–15th||	Strong||
+||16th or higher||	Severe||
