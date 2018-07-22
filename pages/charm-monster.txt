@@ -1,0 +1,7 @@
+title:Charm Monster
+Enchantment [mind, wood]
+**Level** 4 (complex)
+**Target** one living creature
+**Duration** 1 day/level
+
+This spell functions like [[[charm person]]], except that the effect is not restricted by creature type or size.
