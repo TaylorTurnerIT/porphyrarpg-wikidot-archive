@@ -8,7 +8,7 @@ Small animal
 __Defense__
 **AC** 15, flat-footed 13 
 (+2 Dex, +2 natural, +1 size)
-**hp** 5 (1d8+1)
+**HP** 5 (1d8+1)
 **Fort** +3, **Ref** +4, **Will** +2
 __Offense__
 **Speed** 10 ft., fly 60 ft.
