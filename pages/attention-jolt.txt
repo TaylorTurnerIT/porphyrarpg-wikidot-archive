@@ -1,0 +1,12 @@
+title:Attention Jolt
+Enchantment [mind]
+**Level** 1 (simple) 
+**Casting Time** 1 immediate action 
+**Components** V, S, F (strand of ally’s hair) 
+**Range** close (10 ft./level) 
+**Targets** all willing allies, no two of which can be no more than 30 ft. apart 
+**Duration** instantaneous 
+**Saving Throw** none
+**Spell Resistance** no
+
+You send a fast mental signal to your allies that sharpens their reaction time. This spell can only be cast before initiative is rolled during a surprise round. All targets of the spell are allowed to act in the surprise round even if they wouldn´t normally be able to do so. Attention jolt can only be used when the caster is aware of the circumstance that triggered the surprise round.
