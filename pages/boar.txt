@@ -16,7 +16,7 @@ __Offense__
 **Melee** gore +4 (1d8+4)
 __Statistics__
 **Str** 17, **Dex** 10, **Con** 17, **Int** 2, **Wis** 13, **Cha** 4
-**Base Atk** +1; [[[CMB]]] +4; [[[CMD]]] 14
+**Base Atk** +1; **CMB** +4; **CMD** 14
 **Feats** [[[Toughness]]]
 **Skills** [[[Athletics]]] +8, [[[Perception]]] +6
 __Ecology__
