@@ -1,0 +1,24 @@
+title:Raven (Crow)
+**Raven (CR 1/6)**
+Tiny animal
+**Init** +2; **Senses** [[[low-light vision]]]; Notice 16
+__Defense__
+**AC** 14, flat-footed 12 
+(+2 Dex, +2 size)
+**hp** 3 (1d8–1)
+**Fort** +1, **Ref** +4, **Will** +2
+__Offense__
+**Speed** 10 ft., fly 40 ft.
+**Melee** bite +4 (1d3–4)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 2, **Dex** 15, **Con** 8, **Int** 2, **Wis** 15, **Cha** 7
+**Base Atk** +0; **CMB** +0; **CMD** 6
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Perception]]] +6, [[Stealth]]] +14
+__Ecology__
+**Environment** forest, hills, marsh, plains, urban
+**Organization** solitary, pair, flock (3–12), or unkindness (13–100)
+**Treasure** none
+
+The raven is an omnivorous scavenger that eats carrion, insects, food waste, berries, and even small animals.
