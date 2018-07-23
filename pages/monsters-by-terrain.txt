@@ -1,0 +1,13 @@
+title:Monsters By Terrain
+[[tabview]]
+[[tab Forest]]
+[[module ListPages category="*" order="title" perPage="250" tags="forest" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Plains]]
+[[module ListPages category="*" order="title" perPage="250" tags="plains" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[//tabview]]
