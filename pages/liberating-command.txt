@@ -1,0 +1,12 @@
+title:Liberating Command
+Transmutation [dragon]
+**Level** 1 (simple)
+**Casting Time** 1 immediate action
+**Components** V
+**Range** close (10 ft./level)
+**Target** one creature
+**Duration** instantaneous
+**Saving Throw** Will negates (harmless)
+**Spell Resistance** yes (harmless)
+
+If the target is bound, grappled, or otherwise restrained, he may make an [[[Escape Artist]]] or [[[Sap]]] check to escape as an immediate action. He gains a competence bonus on this check equal to twice your caster level (maximum +20). This spell has no effect if the target could not get free by using the [[[Escape Artist]]] or [[[Sap]]] skill (for example, if he were under the effects of a hold person spell or paralyzed by Strength damage).
