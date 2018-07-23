@@ -1,0 +1,13 @@
+title:Monsters By Type
+[[tabview]]
+[[tab Animal]]
+[[module ListPages category="*" order="title" perPage="250" tags="monster +animal" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Undead]]
+[[module ListPages category="*" order="title" perPage="250" tags="undead" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[/tabview]]
