@@ -14,7 +14,7 @@ __Defense__
 __Offense__
 **Speed** 30 ft.
 **Melee** 2 slams +15 (2d8+5 plus [[[grab]]]), tongue +10 ([[[paralysis]]])
-**Special Attacks** [[[create spawn]]], [[[paralysis]]] (1d4 minutes, F-DC 21)
+**Special Attacks** create spawn, [[[paralysis]]] (1d4 minutes, F-DC 21)
 __Statistics__
 **Str** 21, **Dex** 19, **Con** —, **Int** 11, **Wis** 10, **Cha** 14
 **Base Atk** +10; **CMB** +15 (+19 grapple); **CMD** 30
