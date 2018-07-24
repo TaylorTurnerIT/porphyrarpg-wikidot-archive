@@ -14,7 +14,7 @@ __Offense__
 **Speed** 40 ft.
 **Melee** gore +7 (1d8+9)
 **Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** [[[stampede]]], [[[trample]]] (2d6+9, DC 17)
+**Special Attacks** stampede, [[[trample]]] (2d6+9, DC 17)
 __Statistics__
 **Str** 23, **Dex** 10, **Con** 17, **Int** 2, **Wis** 11, **Cha** 4
 **Base Atk** +2; **CMB** +9; **CMD** 19 (23 vs. trip)
