@@ -1,0 +1,33 @@
+title:Ghoul
+**Ghoul**
+//This humanoid creature has long, sharp teeth, and its pallid flesh is stretched tightly over its starved frame.//
+
+**Ghoul (CR 1)**
+Medium [[[undead]]]
+**Init** +2; **Senses** [[[darkvision]]] 60 ft.; Notice 17
+__Defense__
+**AC** 14, flat-footed 12 
+(+2 Dex, +2 natural)
+**HP** 13 (2d8+4)
+**Fort** +2, **Ref** +2, **Will** +5
+**Defensive Abilities** [[[channel resistance]]] +2
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +3 (1d6+1 plus [[[disease]]] and [[[paralysis]]]) and 2 claws +3 (1d6+1 plus [[[paralysis]]])
+**Special Attacks** [[[paralysis]]] (1d4+1 rounds, F-DC 13)
+__Statistics__
+**Str** 13, **Dex** 15, **Con** —, **Int** 13, Wis 14, Cha 14
+**Base Atk** +1; **CMB** +2; **CMD** 14
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +4, [[[Athletics]]] +6, [[[Deception]]] +7, [[[Perception]]] +7, [[[Stealth]]] +7
+**Languages** Common, Necril
+__Ecology__
+**Environment** ruins, urban
+**Organization** solitary, gang (2–4), or pack (7–12)
+**Treasure** standard
+__Special Abilities__
+**Disease (Su)** Ghoul Fever: Bite—injury; //save// Fort DC 13; //track// physical; //onset// 1 day; //frequency// 1/day; //effect// A humanoid who dies of ghoul fever rises as a ghoul at the next midnight. A humanoid who becomes a ghoul in this way retains none of the abilities it possessed in life. It is not under the control of any other ghouls, but it hungers for the flesh of the living and behaves like a normal ghoul in all respects. A humanoid of 4 Hit Dice or more rises as a [[[ghast]]].
+
+Ghouls are undead that haunt graveyards and eat corpses. Legends hold that the first ghouls were either cannibalistic humans whose unnatural hunger dragged them back from death or humans who in life fed on the rotting remains of their kin and died (and were reborn) from the foul disease—the true source of these undead scavengers is unclear.
+
+Ghouls lurk on the edges of civilization (in or near cemeteries or in city sewers) where they can find ample supplies of their favorite food. Though they prefer rotting bodies and often bury their victims for a while to improve their taste, they eat fresh kills if they are hungry enough. Though most surface ghouls live primitively, rumors speak of ghoul cities deep underground led by priests who worship ancient cruel gods or strange demon lords of hunger. These "civilized" ghouls are no less horrific in their eating habits, and in fact the concept of a well-laid ghoul banquet table is perhaps even more horrifying than the concept of taking a meal fresh from the coffin.
