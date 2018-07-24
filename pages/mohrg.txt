@@ -1,35 +1,21 @@
 title:Mohrg
-Mohrg
-A thick tangle of discolored entrails clings to this lurching skeleton's torso and winds upward to loll from its jaw like a clawed tongue.
+**Mohrg**
+//A thick tangle of discolored entrails clings to this lurching skeleton's torso and winds upward to loll from its jaw like a clawed tongue.//
 
-MOHRG CR 8
-
-XP 4,800
-
-CE Medium undead
-
-Init +8; Senses darkvision 60 ft.; Perception +23
-
-DEFENSE
-
-AC 23, touch 15, flat-footed 18 (+4 Dex, +1 dodge, +8 natural)
-
-hp 91 (14d8+28)
-
-Fort +6, Ref +10, Will +9
-
-Immune undead traits
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee 2 slams +15 (2d8+5 plus grab), tongue +10 melee touch (paralysis)
-
-Special Attacks create spawn, paralysis (1d4 minutes, DC 21)
-
-STATISTICS
-
+**Mohrg (CR 8)**
+Medium [[[undead]]]
+**Init** +8; **Senses** [[[lifesense]]] 60 ft.; Notice 33
+__Defense__
+**AC** 23, flat-footed 18 
+(+4 Dex, +1 dodge, +8 natural)
+**HP** 91 (14d8+28)
+**Fort** +6, **Ref** +10, **Will** +9
+**Immune** [[[undead|undead traits]]]
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +15 (2d8+5 plus [[[grab]]]), tongue +10 ([[[paralysis]]])
+**Special Attacks** [[[create spawn]]], [[[paralysis]]] (1d4 minutes, F-DC 21)
+__Statistics__
 Str 21, Dex 19, Con —, Int 11, Wis 10, Cha 14
 
 Base Atk +10; CMB +15 (+19 grapple); CMD 30
