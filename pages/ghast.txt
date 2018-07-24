@@ -4,11 +4,11 @@ title:Ghast
 
 **Ghoul (CR 2)**
 Medium [[[undead]]]
-**Init** +2; **Senses** [[[darkvision]]] 60 ft.; Notice 21
+**Init** +4; **Senses** [[[darkvision]]] 60 ft.; Notice 21
 **Aura** stench (10 ft., F-DC 16; sickened 1d6+4 minutes)
 __Defense__
-**AC** 16, flat-footed 12 
-(+2 Dex, +4 natural)
+**AC** 18, flat-footed 14 
+(+4 Dex, +4 natural)
 **HP** 34 (4d8+16)
 **Fort** +5, **Ref** +5, **Will** +8
 **Defensive Abilities** [[[channel resistance]]] +2
