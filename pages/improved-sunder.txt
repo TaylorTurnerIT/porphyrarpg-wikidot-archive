@@ -1,0 +1,7 @@
+title:Improved Sunder
+**Improved Sunder (Combat)**
+//You are skilled at damaging your foes’ weapons and armor.//
+**Prerequisite:** [[[Power Attack]]]
+**Benefit:** You do not provoke an attack of opportunity when performing a sunder combat maneuver. In addition, you receive a +2 bonus on checks made to sunder an item. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to sunder your gear.
+-----
+**(BAB +6):** You receive an additional +2 bonus on checks made to sunder an item. Whenever you sunder to destroy a weapon, shield, or suit of armor, any excess damage is applied to the item’s wielder. No damage is transferred if you decide to leave the item with 1 hit point.
