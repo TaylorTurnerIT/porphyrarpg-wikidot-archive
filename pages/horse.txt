@@ -14,33 +14,19 @@ __Offense__
 **Speed** 50 ft.
 **Melee** 2 hooves –2 (1d4+1)
 **Space** 10 ft.; **Reach** 5 ft.
-
-STATISTICS
-
-Str 16, Dex 14, Con 17, Int 2, Wis 13, Cha 7
-
-Base Atk +1; CMB +5; CMD 17 (21 vs. trip)
-
-Feats Endurance, RunB
-
-Skills Perception +6
-
-SQ docile
-
-ECOLOGY
-
-Environment temperate plains
-
-Organization solitary, pair, or herd (3–30)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Docile (Ex) Unless specifically trained for combat (see the Handle Animal skill, a horse's hooves are treated as secondary attacks.
+__Statistics__
+**Str** 16, **Dex** 14, **Con** 17, **Int** 2, **Wis** 13, **Cha** 7
+**Base Atk** +1; **CMB** +5; **CMD** 17 (21 vs. trip)
+**Feats** [[[Endurance]]], [[[Run]]]^^B^^
+**Skills** [[[Perception]]] +6, [[[Survival]]] +6
+**SQ** docile
+__Ecology__
+**Environment** plains
+**Organization** solitary, pair, or herd (3–30)
+**Treasure** none
+__Special Abilities__
+**Docile (Ex)** Unless specifically combat-trained, a horse's hooves are treated as secondary attacks.
 
 Horses stand 5 to 6 feet tall at the shoulder and weigh between 1,000 and 1,500 pounds.
 
-The statistics above are for a typical riding horse, called by some a "light horse." Some horses are larger and heartier, bred for labor such as pulling plows or carriages. These horses are called "heavy horses" and gain the following adjustments to the base statistics detailed above.
-
-Heavy Horse: A heavy horse gains the advanced simple template. In addition, it also gains a bite attack that inflicts 1d4 damage, and its hoof damage increases to 1d6. As with a light horse, a heavy horse can be specifically trained for combat with the Handle Animal skill.
+The statistics above are for a typical riding horse, called by some a "light horse."
