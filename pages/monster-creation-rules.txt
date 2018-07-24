@@ -1,0 +1,7 @@
+title:Monster Creation Rules
+The monster creation rules will be updated when the main rulebook is finished.
+
+In the meantime here are some monster types:
+[[module ListPages category="*" order="title" perPage="250" tag="type" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
