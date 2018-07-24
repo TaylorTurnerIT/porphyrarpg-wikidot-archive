@@ -8,7 +8,7 @@ Medium [[[undead]]]
 __Defense__
 **AC** 23, flat-footed 18 
 (+4 Dex, +1 dodge, +8 natural)
-**HP** 91 (14d8+28)
+**HP** 119 (14d8+56)
 **Fort** +6, **Ref** +10, **Will** +9
 **Immune** [[[undead|undead traits]]]
 __Offense__
@@ -16,25 +16,16 @@ __Offense__
 **Melee** 2 slams +15 (2d8+5 plus [[[grab]]]), tongue +10 ([[[paralysis]]])
 **Special Attacks** [[[create spawn]]], [[[paralysis]]] (1d4 minutes, F-DC 21)
 __Statistics__
-Str 21, Dex 19, Con —, Int 11, Wis 10, Cha 14
-
-Base Atk +10; CMB +15 (+19 grapple); CMD 30
-
-Feats Ability Focus (paralysis), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Skill Focus (Perception), Spring Attack
-
-Skills Climb +22, Perception +23, Stealth +21, Swim +19
-
-ECOLOGY
-
-Environment any
-
-Organization solitary, gang (2–4), or mob (2–4 plus 4–12 zombies)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Create Spawn (Su) Humanoid creatures killed by a mohrg rise immediately as fast zombies under the mohrg's control. The sudden bloom of unlife when a mohrg's victim dies and becomes a zombie causes a surge of negative energy to flow through the mohrg. Whenever a mohrg creates a zombie in this manner, it is healed 1d6 hit points per HD possessed by the slain creature and acts as if hasted for the round immediately following the spawn's creation.
+**Str** 21, **Dex** 19, **Con** —, **Int** 11, **Wis** 10, **Cha** 14
+**Base Atk** +10; **CMB** +15 (+19 grapple); **CMD** 30
+**Feats** [[[Ability Focus]]] ([[[paralysis]]]), [[[Dodge]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Spring Attack]]], [[[Toughness]]]
+**Skills** [[[Athletics]]] +22, [[[Intimidate]]] +19, [[[Perception]]] +23, [[[Stealth]]] +21
+__Ecology__
+**Environment** ruins, urban
+**Organization** solitary, gang (2–4), or mob (2–4 plus 4–12 zombies)
+**Treasure** standard
+__Special Abilities__
+**Create Spawn (Su)** Humanoid creatures killed by a mohrg rise immediately as fast zombies under the mohrg's control. The sudden bloom of unlife when a mohrg's victim dies and becomes a zombie causes a surge of negative energy to flow through the mohrg. Whenever a mohrg creates a zombie in this manner, it is healed 1d6 hit points per HD possessed by the slain creature and acts as if hasted for the round immediately following the spawn's creation.
 
 Those who slay many over the course of their lifetimes, be they serial killers, mass-murderers, warmongering soldiers, or battle-driven berserkers, become marked and tainted by the sheer weight of their murderous deeds. When such killers are brought to justice and publicly executed for their heinous crimes before they have a chance to atone, the remains sometimes return to unlife to continue their dark work as a mohrg.
 
