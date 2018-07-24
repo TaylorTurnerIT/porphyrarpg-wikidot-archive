@@ -1,0 +1,28 @@
+title:Heavy Warhorse
+**Heavy Horse**
+//This proud horse thunders across the grassy plain with fluid grace, wind tugging at its loose-fitting barding.//
+
+**Heavy Horse (CR 2)**
+Large [[[animal]]]
+**Init** +4; **Senses** [[[low-light vision]]], [[[scent]]]; Notice 20
+__Defense__
+**AC** 15, flat-footed 11 
+(+4 Dex, +2 natural, –1 size)
+**HP** 38 (4d8+20)
+**Fort** +9, **Ref** +8, **Will** +5
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +7 (1d4+5), 2 hooves +7 (1d6+5)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 20, **Dex** 18, **Con** 21, **Int** 2, **Wis** 17, **Cha** 11
+**Base Atk** +3; **CMB** +9; **CMD** 23 (27 vs. trip)
+**Feats** [[[Endurance]]], [[[Run]]]^^B^^
+**Skills** [[[Perception]]] +10, [[[Survival]]] +10
+**SQ** combat trained
+__Ecology__
+**Environment** plains
+**Organization** solitary, pair, or herd (3–30)
+**Treasure** none
+
+Horses stand 5 to 6 feet tall at the shoulder and weigh between 1,000 and 1,500 pounds.These horses are larger and heartier, bred for labor such as pulling plows or carriages. These horses are called heavy horses.
