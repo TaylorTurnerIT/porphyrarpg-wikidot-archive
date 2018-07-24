@@ -1,0 +1,9 @@
+title:Spring Attack
+**Spring Attack (Combat)**
+//You can deftly move up to a foe, strike, and withdraw before he can react.//
+**Prerequisites:** Dex 13, [[[Dodge]]], base attack bonus +4.
+**Benefit:** As a full-round action, you can move up to your speed and make a single melee attack without provoking any attacks of opportunity from the target of your attack. You can move both before and after the attack, but you must move at least 10 feet before the attack and the total distance that you move cannot be greater than your speed. You cannot use this ability to attack a foe that is adjacent to you at the start of your turn.
+-----
+**(HD 9):** When you use the full-attack action, you can give up your regular attacks and instead make one melee attack at your highest base attack bonus against each opponent within reach. You must make a separate attack roll against each opponent.
+
+   When you use this benefit, you also forfeit any bonus or extra attacks granted by other feats, spells, or abilities.
