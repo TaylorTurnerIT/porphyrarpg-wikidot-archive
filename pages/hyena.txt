@@ -16,7 +16,7 @@ __Offense__
 __Statistics__
 **Str** 14, **Dex** 15, **Con** 15, **Int** 2, **Wis** 13, **Cha** 6
 **Base Atk** +1; **CMB** +3; **CMD** 15 (19 vs. trip)
-**Feats** [[[Skilled]]] ([[[Perception, Stealth]]])
+**Feats** [[[Skilled]]] ([[[Perception]]], [[[Stealth]]])
 **Skills** [[[Perception]]] +8, [[[Stealth]]] +9
 __Ecology__
 **Environment** plains
