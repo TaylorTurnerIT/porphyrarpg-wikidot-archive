@@ -17,13 +17,10 @@ __Offense__
 **Space** 2-1/2 ft.; **Reach** 0 ft.
 **Special Attacks** poison
 __Statistics__
-**Str** 3, **Dex** 16, Con 10, Int —, Wis 10, Cha 2
-
-Base Atk +0; CMB +1; CMD 7 (19 vs. trip)
-
-Feats Weapon FinesseB
-
-Skills Climb +7, Perception +4, Stealth +15; Racial Modifiers +4 Climb, +4 Perception, +4 Stealth
+**Str** 3, **Dex** 16, **Con** 10, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +0; **CMB** +1; **CMD** 7 (19 vs. trip)
+**Feats** [[[Weapon Finesse]]]^^B^^
+**Skills** [[[Athletics]]] +7, [[[Perception]]] +4, [[[Stealth]]] +15; **Racial Modifiers** +4 [[[Athletics]]], +4 [[[Perception]]], +4 [[[Stealth]]]
 
 ECOLOGY
 
