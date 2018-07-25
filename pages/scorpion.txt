@@ -21,17 +21,11 @@ __Statistics__
 **Base Atk** +0; **CMB** +1; **CMD** 7 (19 vs. trip)
 **Feats** [[[Weapon Finesse]]]^^B^^
 **Skills** [[[Athletics]]] +7, [[[Perception]]] +4, [[[Stealth]]] +15; **Racial Modifiers** +4 [[[Athletics]]], +4 [[[Perception]]], +4 [[[Stealth]]]
-
-ECOLOGY
-
-Environment warm or temperate forests
-
-Organization solitary, pair, or colony (3–6)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Poison (Ex) Sting—injury; save Fort DC 10; frequency 1/round for 6 rounds; effect sickened for 1 round; cure 1 save. The save DC is Constitution-based.
+__Ecology__
+**Environment** forest
+**Organization** solitary, pair, or colony (3–6)
+**Treasure** none
+__Special Abilities__
+**Poison (Ex)** Sting—//injury///; //save// Fort DC 10; //track// Strength; //frequency// 1/round for 6 rounds; effect Healthy-Weakened; cure 1 save. The save DC is Constitution-based.
 
 Deadly greensting scorpions normally live in forests, though they can survive nearly anywhere.
