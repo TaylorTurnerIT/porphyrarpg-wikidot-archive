@@ -20,7 +20,7 @@ __Statistics__
 **Str** 3, **Dex** 21, **Con** 10, **Int** —, **Wis** 10, **Cha** 2
 **Base Atk** +0; **CMB** +3; **CMD** 9 (21 vs. trip)
 **Feats** [[[Weapon Finesse]]]^^B^^
-**Skills** [[[Acrobatics]]] +13, [[[Climb]]] +21, [[[Perception]]] +4, [[[Stealth]]] +17; **Racial Modifiers** +8 [[[Acrobatics]]], +8 [[[Climb]]], +4 [[[Perception]]], +4 [[[Stealth]]]
+**Skills** [[[Acrobatics]]] +13, Athletics +13 (+21 climb), [[[Perception]]] +4, [[[Stealth]]] +17; **Racial Modifiers** +8 [[[Acrobatics]]], +8 [[[Athletics]]], +4 [[[Perception]]], +4 [[[Stealth]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or colony (3–8)
