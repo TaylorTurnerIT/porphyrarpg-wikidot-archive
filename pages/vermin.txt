@@ -9,7 +9,7 @@ This type includes insects, arachnids, other arthropods, worms, and similar inve
 
 **Traits:** Vermin possess the following traits (unless otherwise noted in a creature’s entry).
 
-* **Mindless:** No Intelligence score, and immunity to all mind-affecting effects. A vermin-like creature with an Intelligence score is usually either an animal or a magical beast, depending on its other abilities.
+* **Mindless:** No Intelligence score, and immunity to all mind effects.
 * **Senses:** darkvision 60 ft. 
 * **Proficiencies:** natural weapons.
 * **Metabolism:** breathe, eat, sleep
