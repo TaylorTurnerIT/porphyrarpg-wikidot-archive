@@ -35,3 +35,6 @@ These additional attacks may only be made when the character make a full attack 
 **Starting Equipment**
 Buying equipment can help you personalize your character, but it also can be a time consuming process. To make things easier for those that want to get into the action quicker, at the end of each class there are a couple of starter kits of adventuring gear that can be taken for quick play. Instead of using your starting gold just copy down the items in the starting equipment packs and head off for your adventure.
 -----
+[[module ListPages category="*" order="title" perPage="250" tag="class" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
