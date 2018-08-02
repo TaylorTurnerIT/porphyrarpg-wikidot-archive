@@ -61,3 +61,13 @@ The ability that governs bonus spells depends on spellcasting character class yo
 ||26–27 ||	+8 ||	2 ||	2|| 	2 ||	2|| 	1|| 	1 ||	1 ||	1 ||	—||
 ||28–29 	||+9|| 	3 ||	2|| 	2|| 	2|| 	2|| 	1 ||	1 ||	1 ||	1||
 ||30–31|||||||||||||||||||| 	The pattern continues...||
+-----
+**The Abilities**
+Each ability partially describes your character and affects some of his actions.
+
+* [[[Strength]]]
+* [[[Dexterity]]]
+* [[[Constitution]]]
+* [[[Intelligence]]]
+* [[[Wisdom]]]
+* [[[Charisma]]]
