@@ -1,0 +1,8 @@
+title:Wisdom
+**Wisdom (Wis)**
+Wisdom describes a character’s willpower, common sense, awareness, and intuition. If you want your character to have acute senses, put a high score in Wisdom. Every creature has a Wisdom score. A character with a Wisdom score of 0 is incapable of rational thought and is unconscious.
+
+You apply your character’s Wisdom modifier to:
+
+* Will saving throws (for negating the effects of charm person and other spells).
+* [[[Autohypnosis]]], [[[Handle Animal]]], [[[Heal]]], [[[Perception]]], [[[Profession]]], [[[Scrutiny]]], [[[Sense Motive]]], and [[[Survival checks]]].
