@@ -21,19 +21,19 @@ The arcane archer’s class skills (and the key ability for each skill) are [[[A
 ||5th||+3 ||	+4|| 	+4|| 	+1 ||	Archery pool (weapon properties) ||	4 	||4|| 	2 ||	— ||	— ||	— ||	— ||
 ||6th ||	+4 ||	+5|| 	+5 ||	+2|| 	Archery style feat|| 	5|| 	4|| 	3 ||	— ||	—|| 	— ||	— ||
 ||7th ||	+5 ||	+5|| 	+5|| 	+2 ||	Arcane access||	5|| 	4|| 	3|| 	1|| 	—|| 	—|| 	— ||
-||8th 	+6	+6 	+6 	+2 	Imbue arrow 	5 	4 	4 	2 	— 	— 	— ||
-||9th 	+6	+6 	+6 	+3 	Archer’s luck (1/day)	5 	5 	4 	3 	— 	— 	— ||
-||10th 	+7	+7 	+7 	+3 	Archery style feat	5 	5 	4 	3 	1 	— 	||— 
-||11th 	+8	+7 	+7 	+3 	Seeker arrow 	5 	5 	4 	4 	2 	— 	— ||
-||12th 	+9	+8 	+8 	+4 	Improved spell recall 	5 	5 	5 	4 	3 	— 	||— 
-||13th 	+9	+8 	+8 	+4 	Phase arrow 	5 	5 	5 	4 	3 	1 	— ||
-||14th 	+10	+9 	+9 	+4 	Archer’s luck (2/day), archery style feat 	5 	5 	5 	4 	4 	2 	— ||
-||15th 	+11	+9 	+9 	+5 	Hail of arrows 	5 	5 	5 	5 	4 	3 	— ||
-||16th 	+12	+10 	+10 	+5 	Countershot	5 	5 	5 	5 	4 	3 	1 ||
-||17th 	+12	+10 	+10 	+5 	Arrow of death	5 	5 	5 	5 	4 	4 	2 ||
-||18th 	+13	+11 	+11 	+6 	Archery style feat 	5 	5 	5 	5 	5 	4 	3 ||
-||19th 	+14	+11 	+11 	+6 	Archer’s luck (3/day)	5 	5 	5 	5 	5 	5 	4 ||
-||20th 	+15 	+12 	+12 	+6 	True arcane archer	5 	5 	5 	5 	5 	5 	5||
+||8th||+6	||+6 ||	+6 ||	+2 ||	Imbue arrow ||	5 ||	4|| 	4 ||	2|| 	— ||	— ||	— ||
+||9th|| 	+6||	+6|| 	+6 ||	+3 ||	Archer’s luck (1/day)	||5 ||	5 ||	4|| 	3 ||	—|| 	— ||	— ||
+||10th ||	+7	||+7 ||+7 ||	+3|| 	Archery style feat	||5 ||	5|| 	4|| 	3|| 	1|| 	— 	||— ||
+||11th ||	+8	+7 	+7 	+3 	Seeker arrow 	5 	5 	4 	4 	2 	— 	— ||
+||12th ||	+9	+8 	+8 	+4 	Improved spell recall 	5 	5 	5 	4 	3 	— 	||— 
+||13th ||	+9	+8 	+8 	+4 	Phase arrow 	5 	5 	5 	4 	3 	1 	— ||
+||14th ||	+10	+9 	+9 	+4 	Archer’s luck (2/day), archery style feat 	5 	5 	5 	4 	4 ||	2 	— ||
+||15th 	||+11	+9 	+9 	+5 	Hail of arrows 	5 	5 	5 	5 	4 	3 	— ||
+||16th|| 	+12	+10 	+10 	+5 	Countershot	5 	5 	5 	5 	4 	3 	1 ||
+||17th ||	+12	+10 	+10 	+5 	Arrow of death	5 	5 	5 	5 	4 	4 	2 ||
+||18th ||	+13	+11 	+11 	+6 	Archery style feat 	5 	5 	5 	5 	5 	4 	3 ||
+||19th ||	+14	+11 	+11 	+6 	Archer’s luck (3/day)	5 	5 	5 	5 	5 	5 	4 ||
+||20th ||	+15 	+12 	+12 	+6 	True arcane archer	5 	5 	5 	5 	5 	5 	5||
 
 -----
 **Class Features**
