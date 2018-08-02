@@ -21,15 +21,15 @@ This is not to say that there are not evil and savage members of the orcish race
 **Orc Racial Characteristics**
 Orcs are defined by their class levels—they do not possess racial Hit Dice. All orcs have the following racial characteristics.
 
-(1 RP) +4 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma: Orcs are brutal and savage.
-(1 RP) Orc Blood: Orcs are humanoids with the orc subtype.
-(0 RP) Medium: Orcs are Medium creatures and have no bonuses or penalties due to their size.
-(0 RP) Normal Speed: Orcs have a base speed of 30 feet.
-(— RP) Darkvision: Orcs can see in the dark up to 60 feet.
-(— RP) Light Sensitivity: Orcs are dazzled in as long as they remain in areas of bright light.
-(2 RP) Born to the Land: Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (cold, desert, forest, hills, jungle, marsh, mountainsm, planes, underground, urban). Once selected this cannot be changed.
-(1 RP) Fearless: Orcs gain a +2 racial bonus on all saving throws against the fear descriptor.
-(4 RP) Ferocity: Orcs can remain conscious and continue fighting even if their hit point totals fall below 0. Orcs are still staggered at 0 hit points or lower and lose 1 hit point each round as normal.
-(2 RP) Hatred: Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
-(1 RP) Weapon Familiarity: Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
-(0 RP) Standard Languages: Orcs begin play speaking Common and Orcish. Orcs with high Intelligence scores can chose from the following: Elf, Giant, Gnoll, Goblin, Undercommon.
+* **+4 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma:** Orcs are brutal and savage.
+* **Orc Blood:** Orcs are humanoids with the orc subtype.
+* **Medium:** Orcs are Medium creatures and have no bonuses or penalties due to their size.
+* **Normal Speed:** Orcs have a base speed of 30 feet.
+* **Darkvision:** Orcs can see in the dark up to 60 feet.
+* **Light Sensitivity:** Orcs are dazzled in as long as they remain in areas of bright light.
+* **Born to the Land:** Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (cold, desert, forest, hills, jungle, marsh, mountainsm, planes, underground, urban). Once selected this cannot be changed.
+* **Fearless:** Orcs gain a +2 racial bonus on all saving throws against the fear descriptor.
+* **Ferocity:** Orcs can remain conscious and continue fighting even if their hit point totals fall below 0. Orcs are still staggered at 0 hit points or lower and lose 1 hit point each round as normal.
+* **Hatred:** Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
+* **Weapon Familiarity:** Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
+* **Standard Languages:** Orcs begin play speaking Common and Orcish. Orcs with high Intelligence scores can chose from the following: Elf, Giant, Gnoll, Goblin, Undercommon.
