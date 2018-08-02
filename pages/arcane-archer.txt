@@ -24,48 +24,58 @@ The arcane archer’s class skills (and the key ability for each skill) are [[[A
 ||8th||+6	||+6 ||	+6 ||	+2 ||	Imbue arrow ||	5 ||	4|| 	4 ||	2|| 	— ||	— ||	— ||
 ||9th|| 	+6||	+6|| 	+6 ||	+3 ||	Archer’s luck (1/day)	||5 ||	5 ||	4|| 	3 ||	—|| 	— ||	— ||
 ||10th ||	+7	||+7 ||+7 ||	+3|| 	Archery style feat	||5 ||	5|| 	4|| 	3|| 	1|| 	— 	||— ||
-||11th ||	+8	+7 	+7 	+3 	Seeker arrow 	5 	5 	4 	4 	2 	— 	— ||
-||12th ||	+9	+8 	+8 	+4 	Improved spell recall 	5 	5 	5 	4 	3 	— 	||— 
-||13th ||	+9	+8 	+8 	+4 	Phase arrow 	5 	5 	5 	4 	3 	1 	— ||
-||14th ||	+10	+9 	+9 	+4 	Archer’s luck (2/day), archery style feat 	5 	5 	5 	4 	4 ||	2 	— ||
-||15th 	||+11	+9 	+9 	+5 	Hail of arrows 	5 	5 	5 	5 	4 	3 	— ||
-||16th|| 	+12	+10 	+10 	+5 	Countershot	5 	5 	5 	5 	4 	3 	1 ||
-||17th ||	+12	+10 	+10 	+5 	Arrow of death	5 	5 	5 	5 	4 	4 	2 ||
-||18th ||	+13	+11 	+11 	+6 	Archery style feat 	5 	5 	5 	5 	5 	4 	3 ||
-||19th ||	+14	+11 	+11 	+6 	Archer’s luck (3/day)	5 	5 	5 	5 	5 	5 	4 ||
-||20th ||	+15 	+12 	+12 	+6 	True arcane archer	5 	5 	5 	5 	5 	5 	5||
+||11th ||	+8	||+7 ||	+7 ||	+3 ||	Seeker arrow ||	5|| 	5|| 	4|| 	4|| 	2|| 	— ||	— ||
+||12th ||	+9||	+8 	||+8 ||	+4 ||	Improved spell recall|| 	5|| 	5|| 	5|| 	4 ||	3 	||— 	||— ||
+||13th ||	+9||	+8 	||+8 ||	+4 	||Phase arrow 	||5 ||	5|| 	5|| 	4 ||	3|| 	1 ||	— ||
+||14th ||	+10||	+9 ||	+9 	||+4 ||	Archer’s luck (2/day), archery style feat|| 	5 ||	5|| 	5 ||	4|| 	4 ||	2 ||	— ||
+||15th 	||+11	||+9|| 	+9|| 	+5|| 	Hail of arrows ||	5|| 	5 ||	5|| 	5|| 	4 	||3|| 	— ||
+||16th|| 	+12||	+10|| 	+10 	||+5|| 	Countershot||	5|| 	5|| 	5 ||	5 ||	4|| 	3|| 	1 ||
+||17th ||	+12||	+10 ||	+10 ||	+5|| 	Arrow of death||	5|| 	5|| 	5|| 	5 ||	4 ||	4 ||	2 ||
+||18th ||	+13||	+11 ||	+11|| 	+6 ||	Archery style feat|| 	5|| 	5|| 	5|| 	5 ||	5|| 	4|| 	3 ||
+||19th ||	+14||	+11 ||	+11|| 	+6 ||	Archer’s luck (3/day)||	5 ||	5|| 	5|| 	5|| 	5 ||	5 ||	4 ||
+||20th ||	+15|| 	+12 ||	+12|| 	+6 ||	True arcane archer	||5 ||	5|| 	5|| 	5 ||	5|| 	5|| 	5||
 
 -----
 **Class Features**
 The following are class features of the arcane archers.
 
-Weapon and Armor Proficiency: An arcane archer is proficient with weapons (unarmed, simple, martial) and light armor. 
+**Weapon and Armor Proficiency:** An arcane archer is proficient with weapons (unarmed, simple, martial) and light armor. 
 
-Spells: Arcane archers may learn simple spells and any spells with the acid, cold, fire, electricity, or sonic descriptors. They are never able to learn spells with the healing, positive energy, or negative energy descriptors. This selection of possible spells makes up the arcane archer’s spell list. Spells that are higher than 6th level are not considered to be part of the arcane archer’s spell list. An arcane archer must choose and prepare her spells ahead of time. 
-   To learn, prepare, or cast a spell, the arcane archer must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against an arcane archer’s spell is 10 + the spell level + the arcane archer’s Intelligence modifier. 
-   An arcane archer can cast only a certain number of spells of each spell level per day. Her base daily spell allotment is given on Table: Arcane Archer. In addition, she receives bonus spells per day if she has a high Intelligence score (see Table: Ability Modifiers and Bonus Spells). 
-   An arcane archer may know any number of spells. She must choose and prepare her spells ahead of time by getting 8 hours of sleep and spending 1 hour studying her spellbook. While studying, the arcane archer decides which spells to prepare. 
+**Spells:** Arcane archers may learn simple spells and any spells with the acid, cold, fire, electricity, or sonic descriptors. They are never able to learn spells with the healing, positive energy, or negative energy descriptors. This selection of possible spells makes up the arcane archer’s spell list. Spells that are higher than 6th level are not considered to be part of the arcane archer’s spell list. An arcane archer must choose and prepare her spells ahead of time. 
 
-Spellbook: An arcane archer begins play with a spellbook containing any 0th-level spells and three 1st-level spells from her spell list. The arcane archer also selects a number of additional 1st-level spells equal to her Intelligence modifier from her spell list to add to the spellbook. At each new arcane archer level, she gains two new spells of any spell level or levels that she can cast (based on her new arcane archer level) for her spellbook. At any time, an arcane archer can also add spells found in other spellbooks to her own (see Magic, p. MAGIC). An arcane archer can only add a spell to her spellbook if it is on her spell list. 
+To learn, prepare, or cast a spell, the arcane archer must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against an arcane archer’s spell is 10 + the spell level + the arcane archer’s Intelligence modifier. 
 
-Cantrips: Arcane archers can prepare a number of cantrips, or 0th-level spells, each day, as noted on Table: Arcane Archer under “Spells per Day”. These spells are cast like any other spell, but they are not expended when cast and may be used again. 
+An arcane archer can cast only a certain number of spells of each spell level per day. Her base daily spell allotment is given on Table: Arcane Archer. In addition, she receives bonus spells per day if she has a high Intelligence score (see Table: Ability Modifiers and Bonus Spells). 
 
-Archery Pool (Su): At 1st level the arcane archer gains a reservoir of magical energy that she can draw upon to fuel her powers and enhance her bow. This archery pool has a number of points equal to ½ her arcane archer level (minimum 1) + her Intelligence modifier. The pool refreshes once per day when the arcane archer prepares her spells. 
-   At 1st level an arcane archer can expend 1 point from her archery pool as a swift action to grant any bow she is holding a +1 enhancement bonus for 1 minute. For every four levels beyond 1st, the weapon gains another +1 enhancement bonus, to a maximum of +5 at 17th level. These bonuses can be added to the weapon, stacking with existing weapon enhancement to a maximum of +5. Multiple uses of this ability do not stack with themselves. 
-   At 5th level, these bonuses can be used to add any of the weapon properties that can be applied to ranged weapons (see Weapon Special Abilities, p. WSA). Adding these properties consumes an amount of bonus equal to the property’s base price, which is listed in parentheses after each ability above. If the bow is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. These bonuses and properties are decided when the archery pool point is spent and cannot be changed until the next time the arcane archer uses this ability. These bonuses do not function if the bow is wielded by anyone other than the arcane archer. 
-   An arcane archer can only enhance one weapon in this way at one time. If she uses this ability again the first use immediately ends. 
+An arcane archer may know any number of spells. She must choose and prepare her spells ahead of time by getting 8 hours of sleep and spending 1 hour studying her spellbook. While studying, the arcane archer decides which spells to prepare. 
 
-Spell Archery: At 1st level, an arcane archer learns to cast spells and shoot her bow at the same time. This functions much like the Rapid Shot feat, but the extra attack is a spell that is being cast. To use this ability, the arcane archer must be wielding a bow. As a full-round action, she can make all of her attacks with her bow at a –2 penalty and can also cast any spell from the arcane archer spell list with a casting time of 1 standard action (any caster check made as part of this spell also takes this penalty). 
-   An arcane archer can choose to cast the spell first or make weapon attacks first, but if she has more than one attack, she cannot cast the spell between weapon attacks. 
+**Spellbook:** An arcane archer begins play with a spellbook containing any 0th-level spells and three 1st-level spells from her spell list. The arcane archer also selects a number of additional 1st-level spells equal to her Intelligence modifier from her spell list to add to the spellbook. At each new arcane archer level, she gains two new spells of any spell level or levels that she can cast (based on her new arcane archer level) for her spellbook. At any time, an arcane archer can also add spells found in other spellbooks to her own (see Magic, p. MAGIC). An arcane archer can only add a spell to her spellbook if it is on her spell list. 
 
-Split Training: Due to the arcane archer’s split focus they are unable to take either of the Complex Spell or 
-Exotic Spell feats.
+**Cantrips:** Arcane archers can prepare a number of cantrips, or 0th-level spells, each day, as noted on Table: Arcane Archer under “Spells per Day”. These spells are cast like any other spell, but they are not expended when cast and may be used again. 
 
-Archery Style Feats (Ex): At 2nd level, an arcane archer gains expertise in archery. This manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. She can choose feats from her style even if she does not have the normal prerequisites. 
-   The benefits of the arcane archer’s chosen style feats apply only when she wears light or no armor. 
-   An arcane archer can choose from the following list whenever she gains a combat style feat: Deadly Aim, Extra Archery Pool, Far Shot, Focused Shot, Point Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (bows). 
-   At 6th level, she adds Mounted Archery, Trick Shooter, Warning Shot, and Weapon Specialization (bows) to the list. 
-   At 10th level, she adds Clustered Shots and Shot on the Run to the list.
+**Archery Pool (Su):** At 1st level the arcane archer gains a reservoir of magical energy that she can draw upon to fuel her powers and enhance her bow. This archery pool has a number of points equal to ½ her arcane archer level (minimum 1) + her Intelligence modifier. The pool refreshes once per day when the arcane archer prepares her spells. 
+   
+At 1st level an arcane archer can expend 1 point from her archery pool as a swift action to grant any bow she is holding a +1 enhancement bonus for 1 minute. For every four levels beyond 1st, the weapon gains another +1 enhancement bonus, to a maximum of +5 at 17th level. These bonuses can be added to the weapon, stacking with existing weapon enhancement to a maximum of +5. Multiple uses of this ability do not stack with themselves. 
+   
+At 5th level, these bonuses can be used to add any of the weapon properties that can be applied to ranged weapons (see [[[Weapon Special Abilities]]]). Adding these properties consumes an amount of bonus equal to the property’s base price, which is listed in parentheses after each ability above. If the bow is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. These bonuses and properties are decided when the archery pool point is spent and cannot be changed until the next time the arcane archer uses this ability. These bonuses do not function if the bow is wielded by anyone other than the arcane archer. 
+   
+An arcane archer can only enhance one weapon in this way at one time. If she uses this ability again the first use immediately ends. 
+
+**Spell Archery:** At 1st level, an arcane archer learns to cast spells and shoot her bow at the same time. This functions much like the Rapid Shot feat, but the extra attack is a spell that is being cast. To use this ability, the arcane archer must be wielding a bow. As a full-round action, she can make all of her attacks with her bow at a –2 penalty and can also cast any spell from the arcane archer spell list with a casting time of 1 standard action (any caster check made as part of this spell also takes this penalty). 
+
+An arcane archer can choose to cast the spell first or make weapon attacks first, but if she has more than one attack, she cannot cast the spell between weapon attacks. 
+
+**Split Training:** Due to the arcane archer’s split focus they are unable to take either of the [[[Complex Spell]]] or  [[[Exotic Spell]]] feats.
+
+**Archery Style Feats (Ex):** At 2nd level, an arcane archer gains expertise in archery. This manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. She can choose feats from her style even if she does not have the normal prerequisites. 
+
+The benefits of the arcane archer’s chosen style feats apply only when she wears light or no armor. 
+   
+An arcane archer can choose from the following list whenever she gains a combat style feat: [[[Deadly Aim]]], [[[Extra Archery Pool]]], [[[Far Shot]]], [[[Focused Shot]]], [[[Point Blank Shot]]], [[[Precise Shot]]], [[[Rapid Shot]]], [[[Weapon Focus]]] (bows). 
+
+At 6th level, she adds [[[Mounted Archery]]], [[[Trick Shooter]]], [[[Warning Shot]]], and [[[Weapon Specialization]]] (bows) to the list. 
+
+   At 10th level, she adds [[[Clustered Shots]]] and [[[Shot on the Run]]] to the list.
 
 Ranged Spellstrike (Su): At 3rd level, whenever an arcane archer casts a spell that requires a caster check from her class spell list, she can deliver the spell through a bow she is wielding as part of a ranged attack. Instead of the free caster check normally allowed to deliver the spell, an arcane archer can make one free ranged attack with her bow (at her highest base attack bonus) as part of casting this spell. If successful, this ranged attack deals its normal damage as well as the effects of the spell. 
    Only one caster check per round can be used with ranged spellstrike. If the spell normally allows several caster checks, they can be combined into one attack with ranged spellstrike, with the combined damage of all the 
