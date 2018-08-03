@@ -1,0 +1,4 @@
+title:Faiths
+[[module ListPages category="*" order="title" perPage="250" tag="faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
