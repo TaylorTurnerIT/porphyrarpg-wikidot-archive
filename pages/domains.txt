@@ -1,0 +1,4 @@
+title:Domains
+[[module ListPages category="*" order="title" perPage="250" tag="domain" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
