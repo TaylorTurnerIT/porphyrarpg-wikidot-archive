@@ -21,31 +21,33 @@ The assassin’s class skills (and the key ability for each skill) are [[[Acroba
 ||6th|| 	+4 	||+2|| 	+5 	||+2 ||	First secret, poison use +2 ||	4||	1||	—||	—	||—||
 ||7th ||	+5|| 	+2|| 	+5 ||	+2|| 	Sneak attack +4d6|| 	4	||1||	0	||—||	—||
 ||8th|| 	+6|| 	+2|| 	+6|| 	+2 ||	Improved uncanny dodge, lingering death 	||4	||1	||1	||—	||—||
-9th 	+6	+3 	+6 	+3 	Sneak attack +5d6, poison use +3 	4	2	1	—	—
-10th 	+7	+3 	+7 	+3 	Second secret 	4	2	1	0	—
-11th 	+8	+3 	+7 	+3 	Sneak attack +6d6 	4	2	1	1	—
-12th 	+9	+4 	+8 	+4 	Poison use +4, swift death 	4	2	2	1	—
-13th 	+9	+4 	+8 	+4 	Sneak attack +7d6 	4	3	2	1	0
-14th 	+10	+4 	+9 	+4 	Third secret 	4	3	2	1	1
-15th 	+11	+5 	+9 	+5 	Sneak attack +8d6, poison use +5 	4	3	2	2	1
-16th 	+12	+5 	+10 	+5 	Poison mastery 	4	3	3	2	1
-17th 	+12	+5 	+10 	+5 	Sneak attack +9d6 	4	4	3	2	1
-18th 	+13	+6 	+11 	+6 	Fourth secret, poison use +6 	4	4	3	2	2
-19th 	+14	+6 	+11 	+6 	Sneak attack +10d6 	4	4	3	3	2
-20th 	+15	+6 	+12 	+6 	Instant death, ultimate fear 	4	4	4	3	3
-
+||9th|| 	+6	||+3|| 	+6|| 	+3|| 	Sneak attack +5d6, poison use +3|| 	4||	2	||1	||—	||—||
+||10th|| 	+7	||+3 ||	+7|| 	+3|| 	Second secret|| 	4||	2||	1||	0	||—||
+||11th ||	+8	||+3|| 	+7|| 	+3|| 	Sneak attack +6d6 ||	4||	2	||1||	1||	—||
+||12th|| 	+9||	+4 ||	+8|| 	+4 ||	Poison use +4, swift death|| 	4||	2||	2||	1||	—||
+||13th|| 	+9	||+4|| 	+8|| 	+4|| 	Sneak attack +7d6 ||	4||	3||	2	||1	||0||
+||14th|| 	+10||	+4|| 	+9 ||	+4|| 	Third secret 	||4	||3	||2	||1||	1||
+||15th|| 	+11||	+5 ||	+9|| 	+5 ||	Sneak attack +8d6, poison use +5|| 	4||	3	||2	||2	||1||
+||16th ||	+12	||+5|| 	+10|| 	+5|| 	Poison mastery ||	4	||3	||3||	2||	1||
+||17th|| 	+12||	+5|| 	+10|| 	+5|| 	Sneak attack +9d6|| 	4||	4	||3||	2||	1||
+||18th ||	+13||	+6|| 	+11|| 	+6 ||	Fourth secret, poison use +6 ||	4||	4||	3||	2||	2||
+||19th|| 	+14||	+6|| 	+11|| 	+6 ||	Sneak attack +10d6 ||	4||	4||	3||	3	||2||
+||20th|| 	+15	||+6 ||	+12|| 	+6|| 	Instant death, ultimate fear|| 	4	||4	||4	||3||	3||
 -----
-Class Features
+**Class Features**
 These are all the class features of the assassin. 
 
-Weapon and Armor Proficiency: Assassins are proficient with weapons (unarmed, simple, hand crossbow, rapier, sap, shortbows, short sword) and light armor. 
+**Weapon and Armor Proficiency:** Assassins are proficient with weapons (unarmed, simple, hand crossbow, rapier, sap, shortbows, short sword) and light armor. 
 
-Secret Training (Ex): At 1st level, an assassin must select a secret in which he is being trained. Each secret has a number of class skills, a skill bonus, and often adds to the utility of a skill. At higher levels, secrets also confer special class features on their members, (see the assassin’s secrets class feature, p. SECRET). 
+**Secret Training (Ex):** At 1st level, an assassin must select a secret in which he is being trained. Each secret has a number of class skills, a skill bonus, and often adds to the utility of a skill. At higher levels, secrets also confer special class features on their members, (see the [[[assassin-secrets|assassin’s secrets]]] class feature). 
 
-Sneak Attack (Ex): If a assassin can catch an opponent who is unable to defend himself effectively from his attack, he can strike a vital spot for extra damage. 
-   The assassin’s attack deals extra damage anytime his target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the assassin flanks his target. This extra damage is 1d6 at 1st level, and increases by 1d6 every two assassin levels thereafter. Should the assassin score a critical hit with a sneak attack, this extra damage is not multiplied. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
-   With a weapon that deals nonlethal damage (like a sap, whip, or an unarmed strike), an assassin can make a sneak attack that deals nonlethal damage instead of lethal damage. He cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty. 
-   The assassin must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A assassin cannot sneak attack while striking a creature with concealment.
+**Sneak Attack (Ex):** If a assassin can catch an opponent who is unable to defend himself effectively from his attack, he can strike a vital spot for extra damage. 
+
+The assassin’s attack deals extra damage anytime his target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the assassin flanks his target. This extra damage is 1d6 at 1st level, and increases by 1d6 every two assassin levels thereafter. Should the assassin score a critical hit with a sneak attack, this extra damage is not multiplied. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
+   
+With a weapon that deals nonlethal damage (like a sap, whip, or an unarmed strike), an assassin can make a sneak attack that deals nonlethal damage instead of lethal damage. He cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty. 
+   
+The assassin must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A assassin cannot sneak attack while striking a creature with total concealment.
 
 Poison Use (Ex): At 2nd level, assassins are trained in the use of poison and cannot accidentally poison themselves when applying poison to a blade. At 3rd level, the assassin gains a +1 bonus on saving throws against poisons and on Heal checks dealing with poisons. This bonus increases by +1 every three levels. 
 
