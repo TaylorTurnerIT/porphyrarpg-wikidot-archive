@@ -1,0 +1,7 @@
+title:Focused Devotions
+**Focused Devotions**
+Focused devotions are an optional way that champions can refine and strengthen their particular cause. Taking a focused devotion is not mandatory. 
+
+[[module ListPages category="*" order="title" perPage="250" tag="focused-devotion" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
