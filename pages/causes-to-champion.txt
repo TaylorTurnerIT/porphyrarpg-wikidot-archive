@@ -1,0 +1,9 @@
+title:Causes To Champion
+**Causes to Champion**
+Each section below briefly describes a cause and offers suggested champion abilities for each appropriate level.
+
+   For any causes that allow the champion to use spell-like abilities, the champion uses her level as the caster level and her Charisma modifier as her spellcasting modifier, unless noted otherwise in the description.
+
+[[module ListPages category="*" order="title" perPage="250" tag="champion-cause" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
