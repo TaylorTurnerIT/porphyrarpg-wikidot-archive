@@ -96,51 +96,47 @@ An asterisk (*) indicates the total duration cannot exceed 1 round plus 1 round 
 * 15 Ranks: Whenever you cast a spell with the emotion or language-dependent descriptor, you can attempt a DC 30 Perform check to increase your caster level by 1. You must choose whether to use this ability or the ability unlocked at 10 ranks when casting the spell.
 * 20 Ranks: Choose one of the following skills: Deception, Diplomacy, or Intimidate. When you attempt a skill check with that skill, you can also attempt a Perform check and use the better result to determine the success of that skill check.
 -----
-Profession
+**Profession**
 
-5 Ranks: When using Profession checks to earn income, you earn gold pieces equal to the result of your check each week.
-10 Ranks: When attempting Profession checks, you can roll twice and take the better result. When answering questions about your Profession, you can always take 10.
-15 Ranks: You can attempt checks to earn income once per day instead of once per week.
-20 Ranks: When attempting Profession checks, you can choose to roll once instead of twice. If you do and the result of the roll is less than 10, replace it with 10. When answering questions about your Profession, you can always take 20.
+* 5 Ranks: When using Profession checks to earn income, you earn gold pieces equal to the result of your check each week.
+* 10 Ranks: When attempting Profession checks, you can roll twice and take the better result. When answering questions about your Profession, you can always take 10.
+* 15 Ranks: You can attempt checks to earn income once per day instead of once per week.
+* 20 Ranks: When attempting Profession checks, you can choose to roll once instead of twice. If you do and the result of the roll is less than 10, replace it with 10. When answering questions about your Profession, you can always take 20.
+-----
+**Ride**
 
-Ride
+* 5 Ranks: Your mount gains a +2 bonus on Fortitude saves or Constitution checks to avoid becoming fatigued or exhausted. This bonus increases by 1 for every 5 ranks beyond 5 you possess in Ride.
+* 10 Ranks: When you spur your mount, its speed is increased by 20 feet, and it gains a +2 bonus on Reflex saves and a +2 dodge bonus to AC.
+* 15 Ranks: When an opponent targets you or your mount with a bull rush, drag, overrun, reposition, or trip combat maneuver while you are mounted, you can substitute the result of a Ride check in place of your (or your mount’s) CMD.
+* 20 Ranks: When you spur your mount, its speed is increased by 30 feet, and it gains a +4 bonus on Reflex saves and a +4 dodge bonus to AC.
+-----
+**Sap**
 
-5 Ranks: Your mount gains a +2 bonus on Fortitude saves or Constitution checks to avoid becoming fatigued or exhausted. This bonus increases by 1 for every 5 ranks beyond 5 you possess in Ride.
-10 Ranks: When you spur your mount, its speed is increased by 20 feet, and it gains a +2 bonus on Reflex saves and a +2 dodge bonus to AC.
-15 Ranks: When an opponent targets you or your mount with a bull rush, drag, overrun, reposition, or trip combat maneuver while you are mounted, you can substitute the result of a Ride check in place of your (or your mount’s) CMD.
-20 Ranks: When you spur your mount, its speed is increased by 30 feet, and it gains a +4 bonus on Reflex saves and a +4 dodge bonus to AC.
+* 5 ranks: You can ignore a number of Hardness points of an object equal to your Strength modifier.
+* 10 ranks: You gain Improved Sunder as a bonus feat. You double the number of Hardness points you can ignore.
+* 15 ranks: You can make a Knowledge (engineering) or Stealth check with a DC equal to the Sap check to destroy a mechanical trap to do so without making any noticeable noise.
+* 20 ranks: You ignore the Hardness points of any object you strike.
+-----
+**Scrutiny**
 
-Sap
+* 5 ranks: You gain a +1 competence bonus to saving throws against the effects of haunts that require a saving throw, for every 5 ranks of Scrutiny you possess.
+* 10 ranks: Your keenness of mind helps you resist the insanity of the unknown. You can add or subtract your Scrutiny bonus in % points from the confusion table if you are affected by such an effect.
+* 15 ranks: You can use Scrutiny to gain insight into the myriad possibilities of success. This ability is the equivalent of an augury spell with an 85% chance of success; success reduces by 5% per use per day.
+* 20 ranks: You can see through all illusion magic to disguise a person, object or area with 1 minutes’ use of Scrutiny.
+-----
+**Sense Motive**
 
-5 ranks: You can ignore a number of Hardness points of an object equal to your Strength modifier.
-10 ranks: You gain Improved Sunder as a bonus feat. You double the number of Hardness points you can ignore.
-15 ranks: You can make a Knowledge (engineering) or Stealth check with a DC equal to the Sap check to destroy a mechanical trap to do so without making any noticeable noise.
-20 ranks: You ignore the Hardness points of any object you strike.
+* 5 Ranks: If you were aware of an opponent before rolling initiative (such as when you ambush an enemy or negotiations break down into combat, but not when both sides happen upon each other or you are surprised), you can attempt a Sense Motive check as part of your initiative check (DC = 11 + the highest Deception modifier among your opponents or DC 15, whichever is higher). If you succeed, you gain a +1 bonus on the initiative check, plus an additional +1 for every 5 by which you exceeded the DC.
+* 10 Ranks: After 1 minute of conversation, you can read a creature’s surface thoughts (as detect thoughts)by attempting a Sense Motive check at a –20 penalty opposed by the creature’s Deception check.
+* 15 Ranks: You can read surface thoughts as above after 1 round. In addition, when attacked, you can attempt a Sense Motive check as an immediate action opposed by your target’s attack roll. A successful check grants a +2 insight bonus to your AC against attacks from that specific opponent for 1 minute.
+* 20 Ranks: You can read surface thoughts as above as a standard action. A successful check to gain an insight bonus to your AC also negates the attack that triggered it.
+-----
+**Sleight of Hand**
 
-Scrutiny
-
-5 ranks: You gain a +1 competence bonus to saving throws against the effects of haunts that require a saving throw, for every 5 ranks of Scrutiny you possess.
-10 ranks: Your keenness of mind helps you resist the insanity of the unknown. You can add or subtract your Scrutiny bonus in % points from the confusion table if you are affected by such an effect.
-15 ranks: You can use Scrutiny to gain insight into the myriad possibilities of success. This ability is the equivalent of an augury spell with an 85% chance of success; success reduces by 5% per use per day.
-20 ranks: You can see through all illusion magic to disguise a person, object or area with 1 minutes’ use of Scrutiny.
-
-
-
-Sense Motive
-
-5 Ranks: If you were aware of an opponent before rolling initiative (such as when you ambush an enemy or negotiations break down into combat, but not when both sides happen upon each other or you are surprised), you can attempt a Sense Motive check as part of your initiative check (DC = 11 + the highest Deception modifier among your opponents or DC 15, whichever is higher). If you succeed, you gain a +1 bonus on the initiative check, plus an additional +1 for every 5 by which you exceeded the DC.
-10 Ranks: After 1 minute of conversation, you can read a creature’s surface thoughts (as detect thoughts)by attempting a Sense Motive check at a –20 penalty opposed by the creature’s Deception check.
-15 Ranks: You can read surface thoughts as above after 1 round. In addition, when attacked, you can attempt a Sense Motive check as an immediate action opposed by your target’s attack roll. A successful check grants a +2 insight bonus to your AC against attacks from that specific opponent for 1 minute.
-20 Ranks: You can read surface thoughts as above as a standard action. A successful check to gain an insight bonus to your AC also negates the attack that triggered it.
-
-Sleight of Hand
-
-5 Ranks: When attempting a disarm or steal maneuver, a successful Sleight of Hand check against your target’s CMD grants a +2 circumstance bonus on your combat maneuver check.
-10 Ranks: The penalty for attempting a Sleight of Hand check (including drawing a hidden weapon) as a move action is reduced to –10.
-15 Ranks: You can attempt a Sleight of Hand check (including drawing a hidden weapon) as a swift action at a –20 penalty.
-20 Ranks: You take no penalty for using Sleight of Hand as a move action, and take only a –10 penalty when using it as a swift action.
-
-
+* 5 Ranks: When attempting a disarm or steal maneuver, a successful Sleight of Hand check against your target’s CMD grants a +2 circumstance bonus on your combat maneuver check.
+* 10 Ranks: The penalty for attempting a Sleight of Hand check (including drawing a hidden weapon) as a move action is reduced to –10.
+* 15 Ranks: You can attempt a Sleight of Hand check (including drawing a hidden weapon) as a swift action at a –20 penalty.
+* 20 Ranks: You take no penalty for using Sleight of Hand as a move action, and take only a –10 penalty when using it as a swift action.
 
 -----
 **Spellcraft**
