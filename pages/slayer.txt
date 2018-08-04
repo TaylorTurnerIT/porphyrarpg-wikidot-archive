@@ -37,7 +37,7 @@ The slayer’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [
 Class Features
 The following are the class features of the slayer.
 
-**Weapon and Armor Proficiency:** A slayer is proficient with all weapons (simple, martial), armor (light, medium), and shields (except tower shields).
+**Weapon and Armor Proficiency:** A slayer is proficient with all weapons (simple, martial) and armor (light, medium).
 
 **Studied Target (Ex):** A slayer can study an opponent she can see as a move action. The slayer then gains a +1 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and Survival checks attempted against that opponent, and a +1 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of slayer class abilities against that opponent increase by 1. A slayer can maintain these bonuses against only one opponent at a time; these bonuses remain in effect until either the opponent is dead or the slayer studies a new target.
 
