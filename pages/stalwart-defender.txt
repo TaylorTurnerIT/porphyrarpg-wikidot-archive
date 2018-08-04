@@ -1,0 +1,35 @@
+title:Stalwart Defender
+**Stalwart Defender**
+Stalwart defenders are masters of claiming an area and refusing to relinquish it. This behavior is more than a tactical decision for stalwart defenders; it’s an obsessive, stubborn expression of the need to be undefeated. When stalwart defenders set themselves in a defensive stance, they place their whole effort into weathering whatever foe, conflict, or threat comes their way.
+-----
+**Role:** Stalwart defenders are masters of melee combat, striving to prove that the best offense is a good defense. Stalwart defenders are normally found on the front lines of battle, holding a position to cover their allies, leaping into breaches of opposing formations and holding them open for others, and guarding more vulnerable allies by acting as mobile fortifications, stable points in the ever-changing chaos of battle.
+-----
+**Hit Die:** d12.
+**Starting Gold:** 175 gp.
+-----
+**Class Skills**
+The stalwart defender’s class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str),  [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (local) (Int), [[[Perception]]] (Wis), [[[Sap]]] (Str), and [[[Sense Motive]]] (Wis).
+**Skill Ranks Per Level:** 2 + Int modifier.
+-----
+**Table: Stalwart Defender**
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ 	Special||
+||1st	||+1	||+2||	+0	||+2	||Damage reduction 1/—, defensive stance||
+||2nd||+2||+3||+0||	+3||	Defensive power, uncanny dodge||
+||3rd	||+3	||+3||	+1||	+3||	AC bonus +1||
+||4th||	+4||	+4||	+1||	+4	||Damage reduction 2/—, defensive power||
+||5th||	+5||	+4	||+1||	+4||	Improved uncanny dodge||
+||6th||	+6||	+5||	+2||	+5||	AC bonus +2, defensive power||
+||7th||	+7||	+5||	+2||	+5	||Damage reduction 3/—||
+||8th	||+8	||+6||	+2||	+6||	Defensive power, mobile defense||
+||9th||	+9||	+6||	+3||	+6||	AC bonus +3||
+||10th||+10||+7	||+3||	+7||	Damage reduction 4/—, defensive power||
+||11th||+11||+7||	+3||	+7||	Greater defensive stance||
+||12th||	+12||	+8||	+4	||+8||	AC bonus +4, defensive power||
+||13th||+13||	+8||	+4||	+8	Damage reduction 5/—||
+||14th||	+14||	+9||	+4||	+9||	Defensive power, tireless defensive stance||
+||15th||	+15||	+9||	+5||	+9	||AC bonus +5||
+||16th||	+16||	+10||	+5||	+10||	Damage reduction 6/—, defensive power||
+||17th||	+17||	+10||	+5||	+10||	Last word||
+||18th||+18||+11||+6||+11||	AC bonus +6, defensive power||
+||19th||+19	||+11||+6||	+11||	Damage reduction 7/—||
+||20th||+20||+12||+6||+12||	Defensive power, mighty defensive stance||
