@@ -1,0 +1,36 @@
+title:Wizard
+**Wizard**
+Beyond the veil of the mundane hide the secrets of absolute power. The works of beings beyond mortals, the legends of realms where gods and spirits tread, the lore of creations both wondrous and terrible—such mysteries call to those with the ambition and the intellect to rise above the common folk to grasp true might. Such is the path of the wizard. These shrewd magic-users seek, collect, and covet esoteric knowledge, drawing on cultic arts to work wonders beyond the abilities of mere mortals. While some might choose a particular field of magical study and become masters of such powers, others embrace versatility, reveling in the unbounded wonders of all magic. In either case, wizards prove a cunning and potent lot, capable of smiting their foes, empowering their allies, and shaping the world to their every desire.
+-----
+**Role:** Wizards research schools of magic that make them exceptionally skilled within a specific focus. Yet no matter their specialty, all wizards are masters of the impossible and can aid their allies in overcoming any danger.
+-----
+**Hit Die:** d6.
+**Starting Gold:** 70 gp.
+-----
+**Class Skills**
+The wizard’s class skills are [[[Autohypnosis]]] (Wis), [[[Knowledge]]] (all) (Int), [[[Linguistics]]] (Int), [[[Profession]]] (Wis), [[[Scrutiny]]] (Int/Wis), [[[Spellcraft]]] (Int), and [[[Use Magic Device]]] (Cha).
+**Skill Ranks per Level:** 2 + Int modifier.
+-----
+**Table: Wizard**
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||||||||||||||||~ 	Spells per Day||
+||||||||||||~ 	||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||~ 7||~ 8||~ 9||
+||1st||+0	||+0	||+0||	+2||	Cantrips, magic bond, magic school,  [[[Scribe Scroll]]]||3||2||—||—||—||—||—||—||—||	—||
+2nd	+1	+0	+0	+3		4	3	—	—	—	—	—	—	—	—
+3rd	+1	+1	+1	+3	Magic discovery	4	3	2	—	—	—	—	—	—	—
+4th	+2	+1	+1	+4		4	4	3	—	—	—	—	—	—	—
+5th	+2	+1	+1	+4	Bonus feat	4	4	3	2	—	—	—	—	—	—
+6th	+3	+2	+2	+5	Magic discovery	4	4	4	3	—	—	—	—	—	—
+7th	+3	+2	+2	+5		4	5	4	3	2	—	—	—	—	—
+8th	+4	+2	+2	+6		4	5	4	4	3	—	—	—	—	—
+9th	+4	+3	+3	+6	Magic discovery	4	5	5	4	3	2	—	—	—	—
+10th	+5	+3	+3	+7	Bonus feat	4	5	5	4	4	2	—	—	—	—
+11th	+5	+3	+3	+7		4	5	5	5	4	3	2	—	—	—
+12th	+6	+4	+4	+8	Magic discovery	4	5	5	5	4	4	3	—	—	—
+13th	+6	+4	+4	+8		4	5	5	5	5	4	3	2	—	—
+14th	+7	+4	+4	+9		4	5	5	5	5	4	4	3	—	—
+15th	+7	+5	+5	+9	Bonus feat, magic discovery	4	5	5	5	5	5	4	3	2	—
+16th	+8	+5	+5	+10		4	5	5	5	5	5	4	4	3	—
+17th	+8	+5	+5	+10		4	5	5	5	5	5	5	4	3	2
+18th	+9	+6	+6	+11	Magic discovery	4	5	5	5	5	5	5	4	4	3
+19th	+9	+6	+6	+11		4	5	5	5	5	5	5	5	4	3
+20th	+10	+6	+6	+12	Bonus feat	4	5	5	5	5	5	5	5	4	4
