@@ -1,0 +1,36 @@
+title:Slayer
+**Slayer**
+Skilled at tracking down targets, slayers are consummate hunters, living for the chase and the deadly stroke that brings it to a close. Slayers spend most of their time honing their weapon skills, studying the habits and anatomy of foes, and practicing combat maneuvers.
+-----
+**Role:** The slayer is elusive, and adept at finding the opportune time and location to strike. A slayer’s abilities are all about getting into combat, dealing with a target, and getting back out again.
+-----
+**Hit Die:** d10.
+**Starting Gold:** 175 gp.
+-----
+**Class Skills**
+The slayer’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (local) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sap]]] (Str), [[[Sense Motive]]] (Wis), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis).
+**Skill Ranks per Level:** 4 + Int modifier.
+-----
+**Table: Slayer**
+||~ Level||~  BAB||~ Fort||~ Ref||~ Will||~ Special||
+||1st||	+1||	+2	||+2||	+0||	1st studied target, tracker||
+||2nd||+2||+3||+3	||+0	||Slayer talent||
+||3rd	||+3	||+3	||+3||	+1||	Surgical attack +1||
+||4th	||+4	||+4||	+4||	+1||	Slayer talent||
+||5th	||+5	||+4	||+4||	+1||	2nd studied target||
+||6th	||+6	||+5||	+5||	+2||	Slayer talent, surgical attack +2||
+||7th	||+7	||+5	||+5	||+2||	Stalker||
+||8th	||+8	||+6||	+6||	+2||	Slayer talent||
+||9th||	+9	||+6||	+6||	+3||	Surgical attack +3||
+||10th||	+10||	+7||	+7||	+3||	3rd studied target, advanced talents, slayer talent||
+||11th||	+11	||+7	||+7||	+3||	Swift tracker||
+||12th||	+12	||+8||	+8||	+4||	Slayer talent, surgical attack +4||
+||13th||	+13||	+8||	+8||	+4||	Slayer’s advance 1/day||
+||14th||	+14||	+9||	+9||	+4||	Quarry, slayer talent||
+||15th||	+15||	+9||	+9||	+5||	4th studied target, surgical attack +5||
+||16th||	+16||	+10||	+10||	+5||	Slayer talent||
+||17th||	+17||	+10||	+10||	+5||	Slayer’s advance 2/day||
+||18th||	+18||	+11||	+11||	+6||	Slayer talent, surgical attack +6||
+||19th||	+19||	+11||	+11	||+6||	Improved quarry||
+||20th||	+20||	+12||	+12||	+6||	5th studied target, master slayer, slayer talent||
+-----
