@@ -142,31 +142,31 @@ Sleight of Hand
 
 
 
+-----
+**Spellcraft**
 
-Spellcraft
+* 5 Ranks: Identifying magic items takes 1 full round, and the time required to learn a spell from a spellbook is halved.
+* 10 Ranks: You can identify magic items without using detect magic, though the DC is increased by 10.
+* 15 Ranks: Identifying magic items is a standard action, and the time required to learn a new spell from a spellbook is reduced to 1 minute per spell level.
+* 20 Ranks: Whenever you attempt a caster check, attempt a Spellcraft check at a –20 penalty at the same DC. If the spellcraft check succeeds, you gain a +2 circumstance bonus on your caster check.
+-----
+**Stealth**
 
-5 Ranks: Identifying magic items takes 1 full round, and the time required to learn a spell from a spellbook is halved.
-10 Ranks: You can identify magic items without using detect magic, though the DC is increased by 10.
-15 Ranks: Identifying magic items is a standard action, and the time required to learn a new spell from a spellbook is reduced to 1 minute per spell level.
-20 Ranks: Whenever you attempt a caster check, attempt a Spellcraft check at a –20 penalty at the same DC. If the spellcraft check succeeds, you gain a +2 circumstance bonus on your caster check.
+* 5 Ranks: Reduce the Stealth penalty from sniping by 10.
+* 10 Ranks: Stealth check penalties for moving quickly are halved, including the ability unlocked at 5 ranks, moving full speed, and reaching concealment after creating a distraction.
+* 15 Ranks: If you attack after successfully using Stealth, your target is denied its Dexterity bonus against all attacks that you make before the end of your turn.
+* 20 Ranks: If you attack after successfully using Stealth, your target is denied its Dexterity bonus against all attacks that you make before the beginning of your next turn.
+-----
+**Survival**
 
-Stealth
+* 5 Ranks: You reduce all nonlethal damage you take from heat, cold, starvation, or thirst by 1 point for every 5 ranks you possess in Survival.
+* 10 Ranks: You can track creatures that leave no tracks, including flying and swimming creatures and creatures using trackless step or pass without trace, taking a –20 penalty on your Survival check.
+* 15 Ranks: Once per day, you can spend 1 hour and attempt a DC 30 Survival check. Success grants you cold resistance or fire resistance 5 for 24 hours. You can share this with one ally for every 5 by which you exceeded the check.
+* 20 Ranks: You take only a –10 penalty when tracking creatures that leave no tracks.
+-----
+**Use Magic Device**
 
-5 Ranks: Reduce the Stealth penalty from sniping by 10.
-10 Ranks: Stealth check penalties for moving quickly are halved, including the ability unlocked at 5 ranks, moving full speed, and reaching concealment after creating a distraction.
-15 Ranks: If you attack after successfully using Stealth, your target is denied its Dexterity bonus against all attacks that you make before the end of your turn.
-20 Ranks: If you attack after successfully using Stealth, your target is denied its Dexterity bonus against all attacks that you make before the beginning of your next turn.
-
-Survival
-
-5 Ranks: You reduce all nonlethal damage you take from heat, cold, starvation, or thirst by 1 point for every 5 ranks you possess in Survival.
-10 Ranks: You can track creatures that leave no tracks, including flying and swimming creatures and creatures using trackless step or pass without trace, taking a –20 penalty on your Survival check.
-15 Ranks: Once per day, you can spend 1 hour and attempt a DC 30 Survival check. Success grants you cold resistance or fire resistance 5 for 24 hours. You can share this with one ally for every 5 by which you exceeded the check.
-20 Ranks: You take only a –10 penalty when tracking creatures that leave no tracks.
-
-Use Magic Device
-
-5 Ranks: You can use the aid another action to assist another creature’s Use Magic Device check by attempting a check against the item’s Use Magic Device DC.
-10 Ranks: If you roll a natural 1 when activating an item, you take a –10 penalty on Use Magic Device checks with that item for 24 hours instead of being unable to activate it. This penalty stacks with itself.
-15 Ranks: You can use this skill to emulate two races or two alignments simultaneously.
-20 Ranks: If you roll a natural 1 when activating an item, you can reroll the check at a –10 penalty to activate the item. You must take the result of the second check, even if it is worse, and you can’t reroll it again.
+* 5 Ranks: You can use the aid another action to assist another creature’s Use Magic Device check by attempting a check against the item’s Use Magic Device DC.
+* 10 Ranks: If you roll a natural 1 when activating an item, you take a –10 penalty on Use Magic Device checks with that item for 24 hours instead of being unable to activate it. This penalty stacks with itself.
+* 15 Ranks: You can use this skill to emulate two races or two alignments simultaneously.
+* 20 Ranks: If you roll a natural 1 when activating an item, you can reroll the check at a –10 penalty to activate the item. You must take the result of the second check, even if it is worse, and you can’t reroll it again.
