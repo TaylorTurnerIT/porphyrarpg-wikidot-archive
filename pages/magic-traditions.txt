@@ -1,0 +1,18 @@
+title:Magic Traditions
+**Magical Traditions**
+This is the chapter for information on arcane magic (schools), faiths, disapproval and divine magic (domains). They will be moved here from the character class chapter.
+-----
+**Arcane Schools**
+The following descriptions detail each arcane school and its corresponding powers.
+
+[[module ListPages category="*" order="title" perPage="250" tag="arcane-school" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+-----
+**Elemental Schools**
+There are six recognized schools of elemental magic. Elemental magic is most often studied by zendiqi and other non-deists. 
+
+[[module ListPages category="*" order="title" perPage="250" tag="elemental-school" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
