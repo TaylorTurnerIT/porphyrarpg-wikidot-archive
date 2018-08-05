@@ -39,7 +39,7 @@ The following are class features of the cleric.
 
 **Weapon and Armor Proficiency:** Clerics are proficient with simple weapons, armor (light, medium), and shields (except tower shields). Clerics are also proficient with the favored weapon of their deity.
 
-**Channel Energy (Su, Cha):** Any cleric can release a wave of energy by channeling the power of his faith through his holy symbol. This energy can be used to cause or heal damage, depending on the type of energy channeled and the creatures targeted.
+**Channel Energy (Su, Cha):** Any cleric can release a wave of energy by channeling the power of his faith through his holy symbol (or other icon of faith). This energy can be used to cause or heal damage, depending on the type of energy channeled and the creatures targeted.
    
 A cleric’s faith (see below) determines whether they are able to channel positive energy or negative energy. When a cleric channels positive energy can choose to deal damage to undead creatures or to heal living creatures. A cleric that channels negative energy can choose to deal damage to living creatures or to heal undead creatures. 
    
