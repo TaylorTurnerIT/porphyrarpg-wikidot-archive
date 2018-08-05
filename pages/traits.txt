@@ -23,6 +23,7 @@ There are a few rules governing trait selection. To begin with, your GM controls
 -----
 [[tabview]]
 [[tab Combat]]
+These traits are associated with combat, battle, and physical prowess; they give characters minor bonuses in battle and represent conflicts and physical struggles in the character's backstory.
 [[module ListPages category="*" order="title" perPage="150" +tag="combat-trait" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
