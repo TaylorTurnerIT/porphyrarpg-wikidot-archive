@@ -1,0 +1,13 @@
+title:Punish Resistance
+**Punish Resistance**
+Evocation [mythos]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S 
+**Range** medium (50 ft./level)
+**Target** one creature 
+**Duration** instantaneous or concentration
+**Saving Throw** none (Fort, special)
+**Spell Resistance** no
+
+This spell creates a destructive reaction in those beings who have built a resistance to energy damage; this also includes creatures with the elemental subtype who possess untyped damage reduction. Targets with resistance to acid, cold, electricity, fire, light, or sonic will take an amount of damage equal to the lowest resistance they possess immediately without a saving throw. The caster may wish to concentrate longer than a round and inflict further damage if the targets have more than one resistance type, and the targets will take damage equal to the resistance amount, from lowest to highest. Any round of attack past the initial round grants a Fortitude saving throw, and if at any time the saving throw is made, the spell ends.
