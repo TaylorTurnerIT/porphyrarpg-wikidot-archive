@@ -13,7 +13,7 @@ An aberration has a bizarre anatomy, strange abilities, an alien mindset, or any
 **Proficiencies:** armor (any), shields (any), weapons (natural, simple)
 **Metabolism:** breathe, eat, sleep.
 -----
-**Aberration**
+**Aberrations**
 [[module ListPages category="*" order="title" perPage="250" tag="aberration" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
