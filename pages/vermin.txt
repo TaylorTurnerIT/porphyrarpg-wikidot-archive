@@ -10,6 +10,11 @@ This type includes insects, arachnids, other arthropods, worms, and similar inve
 **Traits:** Vermin possess the following traits (unless otherwise noted in a creature’s entry).
 
 * **Mindless:** No Intelligence score, and immunity to all mind effects.
-* **Senses:** darkvision 60 ft. 
+* **Senses:** [[[darkvision]]] 60 ft. 
 * **Proficiencies:** natural weapons.
 * **Metabolism:** breathe, eat, sleep
+-----
+**Vermin**
+[[module ListPages category="*" order="title" perPage="250" tag="vermin +monster" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
