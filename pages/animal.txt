@@ -14,6 +14,6 @@ An animal is a living, nonhuman creature, usually a vertebrate with no magical a
 * **Metabolism:** breathe, eat, sleep
 -----
 **Animals**
-[[module ListPages category="*" order="title" perPage="250" tag="animal" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="animal +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
