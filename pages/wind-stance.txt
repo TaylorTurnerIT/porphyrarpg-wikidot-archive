@@ -1,0 +1,7 @@
+title:Wind Stance
+**Wind Stance (Combat)**
+Your erratic movements make it difficult for enemies to pinpoint your location.
+**Prerequisites:** [[[Dodge]]], base attack bonus +6.
+**Benefit:** If you move more than 5 feet this turn, you gain 20% concealment for 1 round against ranged attacks.
+-----
+**(BAB +11, Dex 15):** If you take two actions to move or a withdraw action in a turn, you gain 50% concealment for 1 round.
