@@ -1,0 +1,7 @@
+title:Staggering Critical
+**Staggering Critical (Critical)**
+Your critical hits cause opponents to slow down.
+**Prerequisites:** BAB +13.
+**Benefit:** Whenever you score a critical hit, your opponent becomes staggered for 1d4+1 rounds. A successful Fortitude save reduces the duration to 1 round. The effects of this feat do not stack. Additional hits instead add to the duration.
+-----
+**(BAB +17):** Whenever you score a critical hit, your opponent becomes stunned for 1d4 rounds. A successful Fortitude save reduces this to staggered for 1d4 rounds. The effects of this feat do not stack. Additional hits instead add to the duration.
