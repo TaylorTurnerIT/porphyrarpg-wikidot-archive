@@ -1,0 +1,7 @@
+title:Spirited Charge
+**Spirited Charge (Combat)**
+Your mounted charge attacks deal a tremendous amount of damage.
+**Prerequisites:** [[[Mounted Combat]]]
+**Benefit:** When mounted and using the charge action, you deal double damage with a melee weapon (or triple damage with a lance).
+-----
+**([[[Improved Bull Rush]]]):** When charging an opponent while mounted and wielding a lance, resolve the attack as normal. If it hits, you may immediately make a free bull rush attempt in addition to the normal damage. If successful, the target is knocked off his horse and lands prone in a space adjacent to his mount that is directly away from you.
