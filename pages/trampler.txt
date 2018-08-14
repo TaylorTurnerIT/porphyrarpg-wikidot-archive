@@ -1,0 +1,7 @@
+title:Trampler
+**Trampler (Combat)**
+While mounted, you can ride down opponents and trample them under your mount.
+**Prerequisites:** [[[Mounted Combat]]].
+**Benefit:** When you attempt to overrun an opponent while mounted, your target may not choose to avoid you. Your mount may make one hoof attack against any target you knock down, gaining the standard +4 bonus on attack rolls against prone targets.
+-----
+**(HD 5):** When you are mounted and use the charge action, you may move and attack as if with a standard charge and then move again (continuing the straight line of the charge). Your total movement for the round can’t exceed double your mounted speed. You and your mount do not provoke an attack of opportunity from the opponent that you attack.
