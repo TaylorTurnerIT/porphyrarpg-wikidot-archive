@@ -1,4 +1,6 @@
 title:Toughness
 **Toughness**
-//You have enhanced physical stamina.//
-**Benefit:** You gain +4 hit points. For every Hit Die you possess beyond 2, you gain an additional +2 hit point. If you have more than 3 Hit Dice, you gain +2 hit points whenever you gain a Hit Die (such as when you gain a level).
+You have enhanced physical stamina.
+**Benefit:** You gain +2 hit points + 2 hit points/HD.
+-----
+**(Additional HD):** At each additional Hit Dice gained you add 2 hit points.
