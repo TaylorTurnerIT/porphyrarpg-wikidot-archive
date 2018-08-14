@@ -1,0 +1,9 @@
+title:Snake Style
+**Snake Style (Style)**
+You watch your foe's every movement and then punch through its defense.
+**Prerequisites:** [[[Acrobatics]]] 1 rank, [[[Sense Motive]]] 3 ranks, proficiency with unarmed strikes.
+**Benefit:** You gain a +2 bonus on Sense Motive checks, and you can deal piercing damage with your unarmed strikes. While using the Snake Style feat, when an opponent targets you with a melee or ranged attack, you can spend an immediate action to make a Sense Motive check. You can use the result as your AC against that attack. You must be aware of the attack and not flat-footed.
+-----
+**(Acrobatics 3 ranks, Sense Motive 6 ranks):** You gain a +4 bonus to CMD against trip combat maneuvers and on Acrobatics checks and saving throws to avoid being knocked prone. Whenever you score a critical threat with your unarmed strike, you can make a Sense Motive check in place of the attack roll to confirm the critical hit. Whenever you score a critical hit with your unarmed strike, you can spend an immediate action to take a 5-foot step even if you have otherwise moved this round.
+-----
+**(Acrobatics 6 ranks, Sense Motive 9 ranks):** When an opponent's attack misses you, you can make an unarmed strike against that opponent as an attack of opportunity. If this attack of opportunity hits, you can spend an immediate action to make another unarmed strike against the same opponent.
