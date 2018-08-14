@@ -1,0 +1,9 @@
+title:Snapping Turtle Style
+**Snapping Turtle Style (Style)**
+Your deft unarmed style allows you to shield your body from harm.
+**Prerequisites:** BAB +1, proficiency with unarmed strikes
+**Benefit:** While using the Snapping Turtle Style feat with at least one hand free, you gain a +1 shield bonus to AC.
+-----
+**([[[Improved Grapple]]], BAB +3):** The shield bonus the style grants to your AC applies to your CMD. Whenever an opponent misses you with a melee attack, you can use an immediate action to attempt a grapple combat maneuver against that opponent, but with a –2 penalty.
+-----
+**(BAB +5):** The shield bonus the style grants to your AC increases to +2, and your enemies take a –4 penalty on critical confirmation rolls against you.
