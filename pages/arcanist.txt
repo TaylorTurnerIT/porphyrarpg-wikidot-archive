@@ -1,0 +1,10 @@
+title:Arcanist
+Some spellcasters seek the secrets of magic, pursuing the power to make the impossible possible. Others are born with magic in their blood, commanding unbelievable forces as effortlessly as they breathe. Yet still others seek to meld the science of arcane scholars with the natural might of innate casters. These arcanists seek to discover the mysterious laws of magic and through will and expertise bend those forces to their whims. Arcanists are the shapers and tinkers of the arcane world, and no magic can resist their control.
+Role: Arcanists are scholars of all things magical. They constantly seek out new forms of magic to discover how they work, and in many cases, to collect the energy of such magic for their own uses. Many arcanists are seen as reckless, more concerned with the potency of magic than the ramifications of unleashing such power.
+**Hit Die:** d6.
+**Starting Wealth:** 70 gp
+
+Table: Arcanist
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||||||||||||||~ 	Spells per Day||
+||||||||||||~ |||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
+||1st||+0||+0||+0||+2||Arcane reservoir, arcanist exploit, cantrips, consume spells||2||—||—||	—||	—	||—	||—	||—||	—||
