@@ -1,10 +1,7 @@
 title:Animal Lord
 **Animal Lord**
-The animal lord is a champion of a family of animals, like canines or fe­lines. As he grows in power, the animal lord assumes more and more of the abilities of his animal family, becoming a shapeshifting master of the wild; all animals and many monsters of his family acknowledge the superiority of an animal lord. 
+The animal lord is a champion of a family of animals, like canines or fe­lines. As he grows in power, the animal lord assumes more and more of the abilities of his animal family, becoming a shapeshifting master of the wild; all animals and many monsters of his family acknowledge the superiority of an animal lord. Animal lords are rare. There is usually only one animal lord of significant level in an area. If two animal lords of similar level meet, they are likely to fight for dominance. 
 
-   Animal lords are rare. There is usually only one animal lord of significant level in an area. If two animal lords of similar level meet, they are likely to fight for dominance. 
-
-   This class practices a martial art known as the Way of the Void, that enables the shapechanger to fight like an animal.
 Animal lords are a kind of lesser god or pow­erful spirit, a totemic incarnation of a family of animals. Animal lords are born, not made, and thus they appear all over the world, linked to whatever wildlife is important in the area. Devout deists might call such a creature an abomination, others might call it a god incarnate our a divine ally—few animal lords are actually devotees gifted with mastery over their god’s totem animal. Fundamental deist and elementalist communities see animal lords as enemies, making them fugitives or forcing them to live in secrecy. Druidic and animist cultures are accepting and understanding, animal lords in such places are seen as champions rather than a menace. But an animal lord is not dependent on folk; they can survive just fine in the wilds and even gather their own army of animals.
 -----
 **Hit Dice:** 1d10
@@ -44,7 +41,7 @@ These are all the class features of the animal lord.
 
 **AC Bonus (Ex):** When unarmored, unencumbered, and not using a shield, you add your Wisdom bonus (if any) to your Armor Class and combat maneuver defense. In addition, you gain a +1 class bonus to AC at 4th level. This bonus increases by every four animal lord levels after level 4 (+2 at 8th, +3 at 12th, and so on). This bonus to AC applies even when you are flat-footed. You lose this bonus when you are immobilized or helpless. 
 
-**Animal Family:** At first level, you must select an animal family. This choice determines which animals are your allies, which forms you can assume, and many other abilities to be gained as you advances in level. You are marked by your animal family, with animal traits becoming more pronounced as you advance, as outlined in the introduction to each animal family. 
+**Animal Family:** At first level, you must select an [[[animal family]]]. This choice determines which animals are your allies, which forms you can assume, and many other abilities to be gained as you advances in level. You are marked by your animal family, with animal traits becoming more pronounced as you advance, as outlined in the introduction to each animal family. 
 
 [[module ListPages category="*" order="title" perPage="250" tag="animal-family" separate="no"]]
 * [[[%%name%%|%%title%%]]]
