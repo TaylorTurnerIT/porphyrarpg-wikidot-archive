@@ -45,13 +45,15 @@ These are all the class features of the animal lord.
 **AC Bonus (Ex):** When unarmored, unencumbered, and not using a shield, you add your Wisdom bonus (if any) to your Armor Class and combat maneuver defense. In addition, you gain a +1 class bonus to AC at 4th level. This bonus increases by every four animal lord levels after level 4 (+2 at 8th, +3 at 12th, and so on). This bonus to AC applies even when you are flat-footed. You lose this bonus when you are immobilized or helpless. 
 
 **Animal Family:** At first level, you must select an animal family. This choice determines which animals are your allies, which forms you can assume, and many other abilities to be gained as you advances in level. You are marked by your animal family, with animal traits becoming more pronounced as you advance, as outlined in the introduction to each animal family. 
-[[module ListPages category="*" order="title" perPage="250" tag="animal family" separate="no"]]
+
+[[module ListPages category="*" order="title" perPage="250" tag="animal-family" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
 **Animal Senses (Ex):** You gain the senses of your animal family in both humanoid and animal form. 
 
 **Combat Style Feat:** You select a combat style from the list below and gain a combat feat from the first feat list of that style. You can choose feats from your selected combat style, even if you do not have the normal prerequisites. The number of feat choices expands at 6th and again at 10th level. Animal lords usually select the natural weapon combat style.
+
 [[module ListPages category="*" order="title" perPage="250" tag="combat-style" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
