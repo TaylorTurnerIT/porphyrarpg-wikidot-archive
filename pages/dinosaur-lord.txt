@@ -1,0 +1,10 @@
+title:Dinosaur Lord
+**Dinosaur Lord**
+A dinosaur lord has sharp teeth and a rumbling voice. 
+**Animal Shapes:** Tiny [[[Compsognathus]]]; Small [[[velociraptor]]]; Medium [[[deinonychus]]]; Large [[[megaraptor]]]; Huge [[[allosaurus]]]. 
+**Senses:** [[[Low-light vision]]], [[[scent]]]. 
+**Natural Attacks:** Tiny bite (1d3); Small bite (1d4); Medium bite (1d6); Large bite (1d8); Huge bite (2d6). 
+**Skill Bonuses:** +4 [[[Acrobatics]]]. 
+**Animal Special Attacks: Pounce** When you make a charge, you can make a full attack. All attacks must be against the same creature. 
+**Animal Movement:** 50 ft. 
+**Animal Special Qualities: Rake (Ex)** You gain two free talon attacks when using pounce. Damage depends on size, Tiny (1d4); Small (1d6), Medium (1d8), Large (2d6), Huge (3d6). Talon attacks do slashing damage.
