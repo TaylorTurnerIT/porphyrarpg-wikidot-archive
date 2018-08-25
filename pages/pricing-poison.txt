@@ -23,6 +23,6 @@ Most poisons in the game were prohibitively expensive. The Porphyra Roleplaying 
 
 **Cure:** The default cure for a poison is 1 save (x1). Increasing the number of saves or making the save consecutive increase this multiplier by one for each increase.
 
-**End State:** The end state for most poisons is death. If the end state is less than death the modifier is (x2)
+**End State:** The end state for most poisons is death. If the end state is less than death or unconscious the modifier is (x1/2)
 
 Then round your poison price to the nearest 10.
