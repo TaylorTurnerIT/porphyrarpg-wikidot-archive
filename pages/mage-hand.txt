@@ -1,0 +1,13 @@
+title:Mage Hand
+**Mage Hand**
+Transmutation 
+**Level** 0th
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** short (10 ft./level)
+**Target** one nonmagical, unattended object weighing up to 5 lbs.
+**Duration** concentration
+**Saving Throw** none
+**Spell Resistance** no
+
+You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell’s range.
