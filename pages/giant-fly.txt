@@ -16,7 +16,7 @@ __Offense__
 __Statistics__
 **Str** 12, **Dex** 17, **Con** 16, **Int** —, **Wis** 7, **Cha** 2
 **Base Atk** +1; **CMB** +2; **CMD** 15 (21 vs. trip)
-**Skills** [[[Climb]]] +9, [[[Perception]]] +2; **Racial Modifiers** +4 [[[Perception]]]
+**Skills** [[[Athletics]]] +1 (+9 climb), [[[Perception]]] +2; **Racial Modifiers** +4 [[[Perception]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or swarm (3–12)
