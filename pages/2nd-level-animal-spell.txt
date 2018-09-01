@@ -1,0 +1,6 @@
+title:2nd Level Animal Spell
+The following are 2nd level spells with the animal descriptor
+
+[[module ListPages category="*" order="title" perPage="250" tags="animal +level2" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
