@@ -12,3 +12,9 @@ An outsider is at least partially composed of the essence (but not necessarily t
 * **Proficiencies:** Any mentioned in their entry.
 * **Metabolism:** breathe.
 * **Mortality:** Only outsiders with the native subtype may be brought back to life.
+-----
+**Sample Outsiders**
+
+[[module ListPages category="*" order="title" perPage="250" tags="outsider" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
