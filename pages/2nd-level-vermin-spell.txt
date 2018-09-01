@@ -1,0 +1,6 @@
+title:2nd Level Vermin Spell
+The following 2nd level spells have the vermin descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="vermin +level2" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
