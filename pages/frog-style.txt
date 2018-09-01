@@ -1,0 +1,9 @@
+title:Frog Style
+**Frog Style (Style)**
+You martial style is filled with acrobatic leaps and throws. 
+**Prerequisites:** [[[Acrobatics]]] 3 ranks, proficiency in unarmed strike.
+**Benefit:** When using this style, you gain a +2 dodge bonus to AC to avoid attacks of opportunity. Whenever you score a critical hit with your unarmed strike, you may either make an immediate Acrobatics check to tumble to a new position or make a bull rush maneuver to push your opponent away from you. Neither of these actions draw attacks of opportunity in response to the critical hit. 
+-----
+**(Acrobatics 6 ranks):** As a full round action that does not provoke attacks of opportunity, you may leap at your opponent and take a full-round action to make a bull rush maneuver against your opponent. If successful, you throw the opponent the distance indicated by the bull rush and your opponent lands prone. As an immediate action, following the throw you may use your opponents momentum to tumble after them at your full movement rate with a successful Acrobatics check. 
+-----
+**(Acrobatics 9 ranks; Dex):** You may now throw opponents as above as a standard action. The thrown opponent suffers twice your unarmed damage and must make a Fortitude save or be stunned for one round.
