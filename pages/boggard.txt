@@ -32,7 +32,7 @@ Boggard player characters are defined by class levels—they do not possess raci
 
 * **+2 Strength, +2 Constitution, -2 Intelligence:** You are strong and hardy, but poorly educated and often considered a bit dense.
 * **Medium:** You are a Medium creature and have no bonuses or penalties due to their size.
-* **Humanoid:** You are humanoid with the boggard subtype.
+* **Humanoid:** You are humanoid with the [[[boggard subtype]]].
 * **Slow Speed:** You have a base land speed of 20 feet., but you possess a swim speed of 30 feet.
 * **Darkvision:** You can see in the dark 60 ft.
 * **Low-Light Vision:** In dim light, you can see twice as far as humans.
