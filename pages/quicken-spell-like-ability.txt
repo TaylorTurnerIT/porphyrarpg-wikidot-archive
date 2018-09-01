@@ -1,0 +1,10 @@
+title:Quicken Spell Like Ability
+**Quicken Spell-Like Ability**
+This creature can use one of its spell-like abilities with next to no effort.
+**Prerequisite:** Spell-like ability at CL 8th or higher.
+**Benefit:** Choose one of your spell-like abilities, subject to the restrictions described in this feat. The creature can use the chosen spell-like ability as a quickened spell-like ability three times per day (or less, if the ability is normally usable only once or twice per day).
+* Using a quickened spell-like ability is a swift action that does not provoke an attack of opportunity. The creature may use only one quickened spell-like ability per round.
+* The creature can only select a spell-like ability duplicating a spell with a level less than or equal to 1/2 its caster level (round down) – 4. 
+* A spell-like ability that duplicates a spell with a casting time greater than 1 full round cannot be quickened.
+-----
+**(CL 16th):** You may quicken a second spell-like ability that you possess using the same rules.
