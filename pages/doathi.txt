@@ -63,8 +63,8 @@ Below is a selection of racial traits that could be selected by doathi character
 **Inheritor of Forbidden Lore (Ex):** Certain doathi have an affinity for items that store magical power, a racial memory from aeons past. You gain [[[Use Magic Device]]] as a class skill and have +5 racial bonus to activate wands and scrolls with that skill- but no other item types.
 > This replaces ogdoad resistances.
 -----
-**Racial Traits**
-The following are race traits of the doathi, a player character may take one racial trait.
+**Race Traits**
+The following are race traits of the doathi; a player character may take one racial trait.
 
 [[module ListPages category="*" order="title" perPage="250" tags="doathi +race-trait" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
