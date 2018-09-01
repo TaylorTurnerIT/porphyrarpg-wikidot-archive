@@ -62,7 +62,7 @@ Permeable Skin (Ex): Some grippli need not even drink water- they can consume li
 
 -----
 **Racial Traits**
-Below is a selection of racial traits that could be selected by grippli characters.
+Below is a selection of racial traits that could be selected by grippli characters; a player character can select one racial trait.
 
 [[module ListPages category="*" order="title" perPage="250" tags="grippli +race-trait" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
