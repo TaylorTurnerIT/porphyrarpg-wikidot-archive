@@ -25,7 +25,7 @@ __Statistics__
 **Str** 20, **Dex** 21, **Con** 25, **Int** 18, **Wis** 18, **Cha** 23
 **Base Atk** +21; **CMB** +27; **CMD** 42
 **Combat Maneuvers** +4 drag
-**Feats** [[[Blinding Critical]]], [[[Cleave]]], [[[Craft Magical Arms and Armor]]], [[[Dodge]]], [[[Improved Drag]]], [[[Improved Critical]]] ([[[greatsword]]]), [[[Improved Initiative]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Vital Strike]]], [[[Weapon Focus]]] ([[[greatsword]]])
+**Feats** [[[Blinding Critical]]], [[[Cleave]]], [[[Craft Magic Arms and Armor]]], [[[Dodge]]], [[[Improved Drag]]], [[[Improved Critical]]] ([[[greatsword]]]), [[[Improved Initiative]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Vital Strike]]], [[[Weapon Focus]]] ([[[greatsword]]])
 **Skills** [[[Athletics]]] +29 (+33 jump), [[[Deception]]] +30, [[[Knowledge]]] (arcana) +28, [[[Knowledge]]] (religion) +28, [[[Knowledge]]] (planes) +28, [[[Perception]]] +28, [[[Sap]]] +29, [[[Sense Motive]]] +28, [[[Spellcraft]]] +28, [[[Stealth]]] +29
 **Languages** Ogdoadt
 __Ecology__
