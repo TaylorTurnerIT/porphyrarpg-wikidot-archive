@@ -1,5 +1,5 @@
 title:Huhhoad
-**Ogdoad, Huhhoad**
+**Ogdoad, Huhhoad** [[f>image redtoad.tif size="medium"]]
 This toad-like humanoid glows a bright red, with darker spots seemingly bubbling along beneath its skin, and its throat occasionally balloons up like a bullfrog’s. The air around the creature is noticeably warmer.
 
 **Huhhoad (CR 12)**
@@ -16,25 +16,25 @@ __Offense__
 **Speed** 40 ft.; swim 40 ft. 
 **Melee** 2 slams +17 (2d6+7 plus 1d8 fire)
 **Space** 10 ft; **Reach** 10 ft.
-Special Attacks attunement, breath weapon (20 ft. cone; 10d10 fire; R-DC 24 half) 
-Spell-Like Abilities (CL 12th; caster check +17)
-   At will—astral projection (self only), (quickened) burning hands (R-DC 16)
-   3/day—scorching ray, shatter (F-DC 17)   
-   1/day—disintegrate, summon (level 5, 2d4 nunnoad or 1 huhhoad, 65%)
+**Special Attacks** attunement, [[[breath weapon]]] (20 ft. cone; 10d10 fire; R-DC 24 half) 
+**Spell-Like Abilities** (CL 12th; caster check +17)
+   At will—[[[astral projection]]] (self only), (quickened) [[[burning hands]]] (R-DC 16)
+   3/day—[[[scorching ray]]], [[[shatter]]] (F-DC 17)   
+   1/day—[[[disintegrate]]], summon (level 5, 2d4 [[[nunnoad]]] or 1 [[[huhhoad]]], 65%)
 __Statistics__
-Str 24, Dex 17, Con 27, Int 16, Wis 18, Cha 21
-Base Atk +12; CMB +20; CMD 33
-Combat Maneuvers +4 drag
-Feats Cleave, Improved Drag, Improved Initiative, Power Attack, Quicken Spell-Like Ability (burning hands), Weapon Focus (slam)
-Skills Athletics +22 (+26 jumping, +30 swim), Deception +20, Diplomacy +20, Knowledge (arcana) +18, Knowledge (planes) +18, Perception +19, Sense Motive +19, Stealth +14, Use Magic Device +20
-Languages Ogdoadt, Ignan
+**Str** 24, **Dex** 17, **Con** 27, **Int** 16, **Wis** 18, **Cha** 21
+**Base Atk** +12; **CMB** +20; **CMD** 33
+**Combat Maneuvers** +4 [[[drag]]]
+**Feats** [[[Cleave]]], [[[Improved Drag]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[burning hands]]]), [[[Weapon Focus]]] (slam)
+**Skills** [[[Athletics]]] +22 (+26 jumping, +30 swim), [[[Deception]]] +20, [[[Diplomacy]]] +20, [[[Knowledge]]] (arcana) +18, [[[Knowledge]]] (planes) +18, [[[Perception]]] +19, [[[Sense Motive]]] +19, [[[Stealth]]] +14, [[[Use Magic Device]]] +20
+**Languages** Ogdoadt, Ignan
 __Ecology__
-Environment planes (Realms Beyond)
-Organization solitary, pair, or raid
-Treasure standard
+**Environment** planes (Realms Beyond)
+**Organization** solitary, pair, or raid
+**Treasure** standard
 __Special Abilities__
-Breath Weapon (Ex) A huhhoad can use its breath weapon as a standard action every 1d4 rounds. 
-Searing Aura (Su) At will, as a free action, a huhhoad can surround itself with an aura of blistering heat in a 10-foot radius. Any creature in the area is affected as if by a heat metal spell, except that the damage applies to all creatures, even those not wearing metal armor. Creatures actually wearing metal armor take double damage.  Once the effect reaches the level of “searing”, it does not lessen until the creature leaves the searing aura, at which time the effect lessens to “hot” and then “warm” over 2 rounds, as the spell.
+**Breath Weapon (Ex)** A huhhoad can use its breath weapon as a standard action every 1d4 rounds. 
+**Searing Aura (Su)** At will, as a free action, a huhhoad can surround itself with an aura of blistering heat in a 10-foot radius. Any creature in the area is affected as if by a heat metal spell, except that the damage applies to all creatures, even those not wearing metal armor. Creatures actually wearing metal armor take double damage.  Once the effect reaches the level of “searing”, it does not lessen until the creature leaves the searing aura, at which time the effect lessens to “hot” and then “warm” over 2 rounds, as the spell.
 
 Huhhoad are the most violent of all ogdoad, reveling indestruction for its own sake. On the Material Plane, they tend to live near underwater volcanoes, sometimes swimming within the very magma. Huhhoad stand around 12 feet tall and weigh approximately 1,250 pounds.
 
