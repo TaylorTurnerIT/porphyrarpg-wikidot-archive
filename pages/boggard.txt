@@ -63,3 +63,17 @@ Below is a selection of racial traits that could be selected by boggard characte
 [[module ListPages category="*" order="title" perPage="250" tags="boggard +race-trait" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
 [[/module]]
+-----
+**Archetypes for Boggards**
+These class archetypes can only be taken by boggards.
+
+[[module ListPages category="*" order="title" perPage="250" tags="boggard +archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**Other Boggard Content**
+Other content specifically related to boggards.
+
+[[module ListPages category="*" order="title" perPage="250" tags="boggard -race-trait -archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
