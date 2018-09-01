@@ -1,0 +1,6 @@
+title:3rd Level Divination
+The following are 3rd level divination spells.
+
+[[module ListPages category="*" order="title" perPage="250" tags="divination +level3" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
