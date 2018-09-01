@@ -1,0 +1,6 @@
+title:6th Level Rune Spell
+The following 6th level spells have the rune descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="rune +level6" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
