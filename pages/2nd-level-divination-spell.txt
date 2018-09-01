@@ -1,0 +1,6 @@
+title:2nd Level Divination Spell
+The following 2nd level spells have the divination descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="divination +level2" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
