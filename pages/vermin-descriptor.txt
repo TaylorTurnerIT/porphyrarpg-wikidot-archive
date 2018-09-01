@@ -1,0 +1,6 @@
+title:Vermin Descriptor
+**Spells with the Vermin Descriptor**
+
+[[module ListPages category="*" order="title" perPage="250" tags="vermin -monster" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
