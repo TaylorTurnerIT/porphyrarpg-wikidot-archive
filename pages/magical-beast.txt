@@ -11,3 +11,9 @@ Magical beasts are similar to animals but can have Intelligence scores higher th
 * **Senses:** [[[darkvision]]] 60 feet, [[[low-light vision]]]
 * **Proficiency:** natural weapons
 * **Metabolism:** breathe, eat, sleep
+-----
+**Sample Magical Beasts**
+
+[[module ListPages category="*" order="title" perPage="250" tags="magical-beast" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
