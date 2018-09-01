@@ -1,17 +1,17 @@
 title:Kukkoad
-**Ogdoad, Kukkoad**
+**Ogdoad, Kukkoad** [[f>image bluetoad.tif size="medium"]]
 This powerful-looking humanoid toad is a bluish color, with a pale belly. It is covered in pale spots that vary in size and tend to appear and disappear as the being moves. A preternatural cold emanates from the creature.
 
 **Kukkoad (CR 8)**
-Large outsider (ogdoad)
-Init +7; Senses darkvision, low-light vision; Notice 25
-Aura numbing (20 ft.; F-DC 21 negates)
+Large [[[outsider]]] ([[[ogdoad]]])
+**Init** +7; **Senses** [[[darkvision]]], [[[low-light vision]]]; Notice 25
+**Aura** numbing (20 ft.; F-DC 21 negates)
 __Defense__
-AC 22, flat-footed 17
+**AC** 22, flat-footed 17; **SR** 19
 (+3 Dex, +8 natural, -1 size)
-HP 100 (8d10+56); fast healing 5 
-Fort +11, Ref +9, Will +10; +4 vs. fear, mind
-DR 5/orichalcum; Defensive Abilities alien mindset (W-DC 18); Immune acid, cold; Resist fire 5, sonic 5; SR 19
+**HP** 100 (8d10+56); **fast healing** 5 
+**Fort** +11, **Ref** +9, **Will** +10; +4 vs. fear, mind
+**DR** 5/[[[orichalcum]]]; **Defensive Abilities** alien mindset (W-DC 18); **Immune** acid, cold; **Resist** fire 5, sonic 5
 __Offense__
 Speed 30 ft., swim 40 ft. 
 Melee 2 slams +13 (1d8+6 plus 1d6 cold)
