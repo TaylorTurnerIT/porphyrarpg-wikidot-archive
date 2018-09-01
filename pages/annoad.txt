@@ -1,41 +1,40 @@
 title:Annoad
-**Ogdoad, Annoad**
+**Ogdoad, Annoad**[[f>image greytoad.png size="small"]]
 Standing as tall as a large human, this gray-skinned, froglike being has yellowish eyes, long limbs, and a lean appearance. It is dressed in ornate leather armor and carries a mighty greatsword in its hand.
 
 **Annoad (CR 16; 76,800)**
 Medium [[[outsider]]] ([[[ogdoad]]])
 **Init** +9; **Senses** [[[darkvision]]] 60 ft., [[[low-light vision]]]; Notice 38
 __Defense__
-AC 32, flat-footed 26 (+4 vs. AoO); SR 27
+**AC** 32, flat-footed 26 (+4 vs. AoO); **SR** 27
 (+5 armor, +12 natural, +5 Dex, +1 dodge; -1 size)
-HP 262 (21d10+147); fast healing 5
-Fort +14, Ref +17, Will +16 ; +4 vs. fear, mind
-DR 10/orichalcum; Defensive Abilities alien mindset (W-DC 26); Immune acid; Resist cold 10, fire 10, sonic 10
-Offense
-Speed 40 ft., swim 40 ft.
-Melee +2 flaming greatsword +28/+23/+18/+13 (3d6+9/16-20 plus 1d6 fire)
-Space 10 ft.; Reach 10 ft.
-Special Attacks attunement
-Spell-Like Abilities (CL 21st; caster check +27)
-   At will—alter self, astral projection (self only), confusion (W-DC 20), curse of the ogdoadt (W-DC 18), detect magic, dispel magic, entropic shield, invisibility, levitate, rage, see invisibile, shatter (F-DC 18)
-   3/day—disintegrate, greater teleport
-   2/day—summon (level 6, 2d6 nunnoad, 1d4+1 kukkoad or1d2 huhhoad, 65%)
-   1/day—finger of death (F-DC 23), harm (W-DC 21), heal
-Statistics 
-Str 20, Dex 21, Con 25, Int 18, Wis 18, Cha 23
-Base Atk +21; CMB +27; CMD 42
-Combat Maneuvers +4 drag
-Feats  Blinding Critical, Cleave, Craft Magical Arms and Armor, Dodge, Improved Drag, Improved Critical (greatsword), Improved Initiative, Power Attack, Pushing Assault, Vital Strike, Weapon Focus (greatsword)
-Skills Athletics +29 (+33 jump), Deception +30, Knowledge (arcana) +28, Knowledge (religion) +28, Knowledge (planes) +28, Perception +28, Sap +29, Sense Motive +28, Spellcraft +28, Stealth +29
-Languages Ogdoadt
-Ecology
-Environment planes (Realms Beyond)
-Organization solitary, pair, or horde (1–2 plus 4–10
-huhhoad, 3–6 kukkoad, and 10–30 nunnoad)
-Treasure NPC gear (+3 leather armor, +2 flaming greatsword, other treasure) 
+**HP** 262 (21d10+147); **fast healing** 5
+**Fort** +14, **Ref** +17, **Will** +16 ; +4 vs. fear, mind
+**DR** 10/[[[orichalcum]]]; **Defensive Abilities** alien mindset (W-DC 26); **Immune** acid; **Resist** cold 10, fire 10, sonic 10
+__Offense__
+**Speed** 40 ft., swim 40 ft.
+**Melee** +2 [[[flaming]]] greatsword +28/+23/+18/+13 (3d6+9/16-20 plus 1d6 fire)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** attunement
+**Spell-Like Abilities** (CL 21st; caster check +27)
+   At will—[[[alter self]]], [[[astral projection]]] (self only), [[[confusion]]] (W-DC 20), [[[curse of the ogdoadt]]] (W-DC 18), [[[detect magic]]], [[[dispel magic]]], [[[entropic shield]]], [[[invisibility]]], [[[levitate]]], [[[rage]]], [[[see invisibile]]], [[[shatter]]] (F-DC 18)
+   3/day—[[[disintegrate]]], [[[greater teleport]]]
+   2/day—summon (level 6, 2d6 [[[nunnoad]]], 1d4+1 [[[kukkoad]]] or 1d2 [[[huhhoad]]], 65%)
+   1/day—[[[finger of death]]] (F-DC 23), [[[harm]]] (W-DC 21), [[[heal]]]
+__Statistics__
+**Str** 20, **Dex** 21, **Con** 25, **Int** 18, **Wis** 18, **Cha** 23
+**Base Atk** +21; **CMB** +27; **CMD** 42
+**Combat Maneuvers** +4 drag
+**Feats** [[[Blinding Critical]]], [[[Cleave]]], [[[Craft Magical Arms and Armor]]], [[[Dodge]]], [[[Improved Drag]]], [[[Improved Critical]]] ([[[greatsword]]]), [[[Improved Initiative]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Vital Strike]]], [[[Weapon Focus]]] ([[[greatsword]]])
+**Skills** [[[Athletics]]] +29 (+33 jump), [[[Deception]]] +30, [[[Knowledge]]] (arcana) +28, [[[Knowledge]]] (religion) +28, [[[Knowledge]]] (planes) +28, [[[Perception]]] +28, [[[Sap]]] +29, [[[Sense Motive]]] +28, [[[Spellcraft]]] +28, [[[Stealth]]] +29
+**Languages** Ogdoadt
+__Ecology__
+**Environment** planes (Realms Beyond)
+**Organization** solitary, pair, or horde (1–2 plus 4–10 [[[huhhoad]]], 3–6 [[[kukkoad]]], and 10–30 [[[nunnoad]]])
+**Treasure** NPC gear (+3 [[[leather armor]]], +2 [[[flaming]]] [[[greatsword]]], other treasure) 
 
-Annoad are the enigmatic, secretive leaders of the ogdoad race. While they hold sway over their subjects’ fates, it is uncertain whether they themselves serve other beings in turn. Their swords hold special significance to them, and stealing such a blade or taking one by force is sure to
-bring the wrath of all ogdoad upon the thief.
+Annoad are the enigmatic, secretive leaders of the ogdoad race. While they hold sway over their subjects’ fates, it is uncertain whether they themselves serve other beings in turn. Their swords hold special significance to them, and stealing such a blade or taking one by force is sure to bring the wrath of all ogdoad upon the thief.
+
    Annoad rely heavily upon their spell-like abilities, although they are fierce warriors as well. They invariably call upon other ogdoad to assist them before engaging dangerous opponents.
 -----
 **Ogdoad Lords**
