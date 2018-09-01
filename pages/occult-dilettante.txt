@@ -1,9 +1,2 @@
 title:Occult Dilettante
-**Occult Dilettante (Doathi):** You are fascinated with the Great Old Ones, but their cults are too gauche for your membership. You add spells with the mythos descriptor to your spell list.
-
------
-**Spells with the Mythos Descriptor**
-
-[[module ListPages category="*" order="title" perPage="250" tags="mythos" separate="no"]]
-* [[[%%name%%|%%title%%]]] 
-[[/module]]
+**Occult Dilettante (Doathi):** You are fascinated with the Great Old Ones, but their cults are too gauche for your membership. You add spells with the [[[mythos descriptor]]] to your spell list.
