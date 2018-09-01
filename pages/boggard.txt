@@ -61,5 +61,5 @@ Below is a selection of racial traits that could be selected by boggard characte
 Below is a selection of racial traits that could be selected by boggard characters in place of the specified racial characteristics listed earlier.
 
 [[module ListPages category="*" order="title" perPage="250" tags="boggard +race-trait" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
+* [[[%%name%%|%%title%%]]] 
 [[/module]]
