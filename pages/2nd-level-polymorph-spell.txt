@@ -1,0 +1,6 @@
+title:2nd Level Polymorph Spell
+The following spells are 2nd level spells with the polymorph descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="polymorph +level2" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
