@@ -1,0 +1,6 @@
+title:3rd Level Mind Spell
+The following are 3rd level spells with the mind descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="mind +level3" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
