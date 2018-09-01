@@ -1,0 +1,6 @@
+title:2nd Level Disease Spell
+The following 2nd level spells have the disease descriptor.
+
+[[module ListPages category="*" order="title" perPage="250" tags="level2 +disease" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
