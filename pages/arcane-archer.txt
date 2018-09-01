@@ -111,3 +111,10 @@ Using this ability costs one point from the archery pool and is a standard actio
 Below is a starting equipment pack for the arcane archer.
 
 A longsword, a longbow with 20 arrows, a flask of acid, a suit of leather armor, explorer's outfit, a backpack, a bedroll, a belt pouch, a flint and steel, a mess kit, an iron pot, 50 feet of hemp rope, a spellbook, five sunrods, seven days of trail rations, and two waterskins. 7gp, 4sp/71½ lbs.
+-----
+**Archetypes**
+The following archetypes are available to arcane archers.
+
+[[module ListPages category="*" order="title" perPage="250" tags="archetype +arcane-archer" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
