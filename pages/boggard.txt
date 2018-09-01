@@ -45,20 +45,21 @@ Boggard player characters are defined by class levels—they do not possess raci
 **Alternative Racial Characteristics**
 Below is a selection of racial traits that could be selected by boggard characters in place of the specified racial characteristics listed earlier.
 
-Alternative Racial Characteristics
-Below is a selection of racial traits that could be selected by boggard characters in place of the specified racial characteristics listed earlier.
+**Bogbiter (Ex):** Some species of boggards have enlarged teeth in their upper jaws, as do lesser species. You gain a bite natural attack that deals 1d4 damage plus your Strength modifier. The bite is a primary attack, or a secondary attack if you are wielding manufactured weapons.
+> This replaces thunderous croak.
 
-Bogbiter (Ex): Some species of boggards have enlarged teeth in their upper jaws, as do lesser species. You gain a bite natural attack that deals 1d4 damage plus your Strength modifier. The bite is a primary attack, or a secondary attack if you are wielding manufactured weapons.
-   This replaces thunderous croak.
+**Paleskin (Sp):** Though boggards naturally lose their dark coloring as they age, and those who survive long enough serve as priest-rulers, some few are born with paler skin, and superstitiously held to be of that caste early on. You can use your Wisdom modifier for your Intelligence-based class skills, and can use the following spell-like abilities once per day: [[[hydraulic push]]], [[[obscuring mist]]], and [[[water walk]]]. 
+> This replaces swamp stride, the racial swim speed, and hold breath. 
 
-Paleskin (Sp): Though boggards naturally lose their dark coloring as they age, and those who survive long enough serve as priest-rulers, some few are born with paler skin, and superstitiously held to be of that caste early on. You can use your Wisdom modifier for your Intelligence-based class skills, and can use the following spell-like abilities once per day: hydraulic push, obscuring mist, and water walk. 
-   This replaces swamp stride, the racial swim speed, and hold breath. 
+**Toadsong (Ex):** Boggards, like grippli, often communicate across the swamps and fens by means of throat vocalisations. A practitioner of toadsong can utter 6 words in Boggard every round that carry across surprising distances; 400 feet indoors, and four times that outdoors. Unless a being actually has Boggard on their list of languages they will not recognize toadsong as sentient communication, and cannot, in any case, locate the source of the sound. You can use toadsong a number of rounds per day equal to your Constitution score.
+> Toadsong replaces hold breath
 
- Toadsong (Ex): Boggards, like grippli, often communicate across the swamps and fens by means of throat vocalisations. A practitioner of toadsong can utter 6 words in Boggard every round that carry across surprising distances; 400 feet indoors, and four times that outdoors. Unless a being actually has Boggard on their list of languages they will not recognize toadsong as sentient communication, and cannot, in any case, locate the source of the sound. You can use toadsong a number of rounds per day equal to your Constitution score.
-   Toadsong replaces hold breath
-
-Warhopper (Ex): When boggards go to war, it is the warhoppers that lead the charge, leaping into battle.  By making an Acrobatics check (DC 15), a warhopper can make a 5-foot step that is actually 10 feet without drawing an attack of opportunity. If the check fails you fall prone.
-   This replaces sticky tongue.
+**Warhopper (Ex):** When boggards go to war, it is the warhoppers that lead the charge, leaping into battle.  By making an [[[Acrobatics]]] check (DC 15), a warhopper can make a 5-foot step that is actually 10 feet without drawing an attack of opportunity. If the check fails you fall prone.
+> This replaces sticky tongue.
 -----
 **Racial Traits**
 Below is a selection of racial traits that could be selected by boggard characters in place of the specified racial characteristics listed earlier.
+
+[[module ListPages category="*" order="title" perPage="250" tags="boggard +race-trait" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
