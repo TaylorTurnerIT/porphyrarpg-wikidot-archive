@@ -1,0 +1,6 @@
+title:1st Level Enchantment
+The following are the 1st level enchantment spells.
+
+[[module ListPages category="*" order="title" perPage="250" tags="enchantment +level1" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
