@@ -32,7 +32,7 @@ Grippli player characters are defined by class levels—they do not possess raci
 
 * **+2 Dexterity, +2 Wisdom, -2 Strength:** You are nimble and alert, but spindly.
 * **Small:** You are a Small creature and gain a +1 size bonus to your AC, a +1 size bonus on attack rolls, a –1 penalty to your CMB and CMD, and a +4 size bonus on [[[Stealth]]] checks.
-* **Grippli:** You are a humanoid with the boggard subtype.
+* **Grippli:** You are a humanoid with the [[[boggard subtype]]].
 * **Normal Speed:** You have a base speed of 30 feet, a swim speed of 30 feet, and a base climb speed of 20 ft.
 * **Darkvision:** You can see in the dark up to 60 feet.
 * **Children of Fen and Forest:** You possess both a natural climb and swim speed, they gain a +8 racial bonus on [[[Athletics]]] checks to climb and swim.
