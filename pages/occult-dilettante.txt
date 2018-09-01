@@ -3,6 +3,7 @@ title:Occult Dilettante
 
 -----
 **Spells with the Mythos Descriptor**
+
 [[module ListPages category="*" order="title" perPage="250" tags="mythos" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
