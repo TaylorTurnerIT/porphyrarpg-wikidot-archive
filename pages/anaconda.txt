@@ -1,0 +1,30 @@
+title:Anaconda
+**Snake, Constrictor**
+This large snake has a thick, muscular body and dull green scales decorated with dirty brown stripes.
+
+**Constrictor Snake (CR 2)**
+Medium [[[animal]]]
+**Init** +3; **Senses** [[[scent]]]; Notice 20
+__Defense__
+**AC** 15, flat-footed 12 
+(+3 Dex, +2 natural)
+**HP** 22 (3d8+9)
+**Fort** +4, **Ref** +6, **Will** +2
+__Offense__
+**Speed** 20 ft., climb 20 ft., swim 20 ft.
+**Melee** bite +5 (1d4+4 plus [[[grab]]])
+**Special Attacks** [[[constrict]]] (1d4+4)
+__Statistics__
+**Str** 17, **Dex** 17, **Con** 12, **Int** 1, **Wis** 12, **Cha** 2
+**Base Atk** +2; **CMB** +5; **CMD** 18 (can't be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +3 (+11 climb, swim), [[[Perception]]] +10, [[[Stealth]]] +9; **Racial Modifiers** +8 Acrobatics
+__Ecology__
+**Environment** jungle, marsh, waterways
+**Organization** solitary or nest (2–6)
+**Treasure** none
+
+Be they jungle-dwelling pythons or swamp-dwelling boas like the anaconda, constrictor snakes are among the most deadly predatory animals of the tropical wilds. Fortunately, these large snakes are relatively passive, save for when they are preparing to shed their skins or are particularly hungry. Nevertheless, the sinuous creatures are held in fear by many societies who often ascribe fiendish qualities to them.
+
+The constrictor snake presented here is a relatively small one. You can create stats for a larger maneater like an anaconda by applying the advanced and giant simple templates, or by advancing the stats above to a 7 HD Large snake (CR 5), or even a 14 HD Huge snake (CR 10).
