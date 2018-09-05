@@ -1,0 +1,6 @@
+title:Armor Special Ability
+Most magic armor and shields only have enhancement bonuses. Such items can also have one or more of the special abilities detailed below. Armor or a shield with a special ability must have at least a +1 enhancement bonus.
+-----
+[[module ListPages category="*" order="title" perPage="250" tag="armor-special-ability" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
