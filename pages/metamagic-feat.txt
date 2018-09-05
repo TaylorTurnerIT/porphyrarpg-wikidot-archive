@@ -1,0 +1,6 @@
+title:Metamagic Feat
+Below are the Metamagic Feats for the Porphyra Roleplaying Game.
+-----
+[[module ListPages category="*" order="title" perPage="50" tag="metamagic" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
