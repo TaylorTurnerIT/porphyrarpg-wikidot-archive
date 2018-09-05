@@ -1,0 +1,6 @@
+title:Item Creation Feat
+Below is the Item Creation Feats of the Porphyra Roleplaying Game.
+-----
+[[module ListPages category="*" order="title" perPage="50" tag="item-creation-feat" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
