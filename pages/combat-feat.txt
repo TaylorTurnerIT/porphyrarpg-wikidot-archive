@@ -1,0 +1,6 @@
+title:Combat Feat
+Below are the Combat feats of the Porphyra Roleplaying Game.
+-----
+[[module ListPages category="*" order="title" perPage="100" tag="combat" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
