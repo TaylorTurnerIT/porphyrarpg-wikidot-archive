@@ -1,0 +1,11 @@
+title:Aqueous Creature (CR +0 or +1)
+**Aqueous Creature (CR +0 or +1)**
+Aqueous creatures are native denizens of the Elemental Plane of Water, and they move with a unique grace
+underwater. An aqueous creature’s CR increases by 1 only if the base creature has 5 or more HD.
+  
+**Rebuild Rules: Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to cold as noted on the table below; **Speed** gains a swim speed equal to its highest speed + 10 ft.; **Attacks** gains bonus cold damage as noted on the table below on attacks with natural weapons and metal weapons.
+
+||~ Hit Dice||~ 	DR||~ Resist Cold	||~ Cold  Damage||
+||1–4||	—||	10||	1||
+||5–10||	3/—||	15||	1d6||
+||11+||	5/—||	20||	2d6||
