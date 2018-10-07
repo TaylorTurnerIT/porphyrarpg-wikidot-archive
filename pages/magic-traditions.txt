@@ -5,7 +5,9 @@ The most common forms of magic involve those traditions that revolve around the 
 **Spellcasting Modifiers**
 Each spellcasting class has a specific ability score that is used to determine the DC of their spells and effect the number of times per day that domain or magic school powers can be used. 
    
-[[[arcane-archer|Arcane archers]]], [[[arcanist|arcanists]]], [[[eldritch-knight|eldritch knights]]], [[[assassin|mythic assassins]]], [[[rogue|rogues]]], and [[[wizard|wizards]]] use Intelligence. [[[Animal-lord|Animal-Lords]]], [[[assassin|Divine assassins]]], [[[cleric|clerics]]] use Wisdom. [[[champion|Champions]]] use Charisma. 
+* [[[arcane-archer|Arcane archers]]], [[[arcanist|arcanists]]], [[[eldritch-knight|eldritch knights]]], [[[assassin|mythic assassins]]], [[[rogue|rogues]]], and [[[wizard|wizards]]] use Intelligence. 
+* [[[Animal-lord|Animal-Lords]]], [[[assassin|Divine assassins]]], [[[cleric|clerics]]] use Wisdom. 
+* [[[champion|Champions]]] use Charisma. 
 -----
 **Arcane Schools**
 The following descriptions detail each arcane school and its corresponding powers.
