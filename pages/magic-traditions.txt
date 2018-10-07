@@ -1,6 +1,11 @@
 title:Magic Traditions
 **Magical Traditions**
-This is the chapter for information on arcane magic (schools), faiths, disapproval and divine magic (domains). They will be moved here from the character class chapter.
+The most common forms of magic involve those traditions that revolve around the teaching of magic in groups of similar spells called magic schools or those that are taught spells with a liturgical focus called domains. Regardless of your particular magical tradition the types of spells that appear on your spell list are detailed in your character class. In this section, you will also find a listing of faiths and the mechanics associated with deific disapproval.
+  
+**Spellcasting Modifiers**
+Each spellcasting class has a specific ability score that is used to determine the DC of their spells and effect the number of times per day that domain or magic school powers can be used. 
+   
+Arcane archers, eldritch knights, mythic assasssins, rogues, and wizards use Intelligence. Divine assassins, clerics use Wisdom. Champions use Charisma. 
 -----
 **Arcane Schools**
 The following descriptions detail each arcane school and its corresponding powers.
