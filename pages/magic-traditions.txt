@@ -5,7 +5,7 @@ The most common forms of magic involve those traditions that revolve around the 
 **Spellcasting Modifiers**
 Each spellcasting class has a specific ability score that is used to determine the DC of their spells and effect the number of times per day that domain or magic school powers can be used. 
    
-Arcane archers, eldritch knights, mythic assasssins, rogues, and wizards use Intelligence. Divine assassins, clerics use Wisdom. Champions use Charisma. 
+[[[arcane-archer|Arcane archers]]], [[[eldritch-knight|eldritch knights]]], [[[assassin|mythic assassins]]], [[[rogue|rogues]]], and [[[wizard|wizards]]] use Intelligence. [[[assassin|Divine assassins]]], [[[cleric|clerics]]] use Wisdom. [[[champion|Champions]]] use Charisma. 
 -----
 **Arcane Schools**
 The following descriptions detail each arcane school and its corresponding powers.
