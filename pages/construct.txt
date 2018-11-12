@@ -16,3 +16,7 @@ A construct is an animated object or artificially created creature. A construct 
 * **Weaknesses:** Cannot heal damage naturally
 * **Proficiencies:** Any weapon, no armor
 * **Metabolism:** Not living (no Constitution score)
+-----
+[[module ListPages category="*" order="title" perPage="250" tag="construct" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
