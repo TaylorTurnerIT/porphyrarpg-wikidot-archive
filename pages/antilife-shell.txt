@@ -1,16 +1,17 @@
 title:Antilife Shell
+**Antilife Shell**
 Abjuration [negative energy]
-Level 6 (complex)
-Components V, S, DF
-Casting Time 1 round
-Range 10 ft.
-Area 10-ft.-radius emanation, centered on you
-Duration 1 min./level (D)
-Saving Throw none
-Spell Resistance yes
+**Level** 6 (complex)
+**Components** V, S, F (a loop of mithral)
+**Casting Time** 1 round
+**Range** 10 ft.
+**Area** 10-ft.-radius emanation, centered on you
+**Duration** 1 min./level (D)
+**Saving Throw** none
+**Spell Resistance** yes
 
 You bring into being a mobile, hemispherical negative energy field that prevents the entrance of most types of living creatures.
 
-The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin, but not constructs, elementals, outsiders, or undead.
+The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin.
 
 This spell may be used only defensively, not aggressively. Forcing an abjuration barrier against creatures that the spell keeps at bay collapses the barrier.
