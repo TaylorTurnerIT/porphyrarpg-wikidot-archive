@@ -1,5 +1,6 @@
 title:Scare
-Necromancy [fear, mind]
+**Scare**
+Necromancy [fear]
 **Level** 2 (complex)
 **Casting Time** 1 standard action
 **Components** V, S, M (a bone from an undead creature)
@@ -9,4 +10,4 @@ Necromancy [fear, mind]
 **Saving Throw** Will partial
 **Spell Resistance** yes
 
-This spell functions like [[[cause fear]]], except that it causes all targeted creatures of less than 6 HD to become frightened.
+This spell functions like [[[cause fear]]], except that it causes all targeted creatures of less than 6 HD to become [[[frightened]]].
