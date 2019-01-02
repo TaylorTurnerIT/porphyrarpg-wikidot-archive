@@ -1,0 +1,13 @@
+title:Spark
+**Spark**
+Evocation [dragon, fire]
+**Level** 0
+**Casting Time** 1 standard action
+**Components** V or S
+**Range** short (10 ft./level)
+**Target** one Fine object
+**Duration** instantaneous
+**Saving Throw** Fortitude negates (object)
+**Spell Resistance** yes (object)
+
+You can make an unattended Fine flammable object catch on fire. This works as if you were using flint and steel except that you can use spark in any sort of weather and it takes much less time to actually ignite an object.
