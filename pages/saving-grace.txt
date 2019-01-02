@@ -1,4 +1,5 @@
 title:Saving Grace
+**Saving Grace**
 Conjuration [healing]
 **Level** 4 (complex)
 **Casting Time** 1 standard action 
@@ -9,4 +10,4 @@ Conjuration [healing]
 **Saving Throw** Will negates (harmless)
 **Spell Resistance** yes (harmless) 
 
-For the duration of the spell, if the target creature falls to 0 hp or below, but does not die immediately, he will gain a number of temporary hp equal to half his normal total. These hp will fade at a rate of 1 hp per round.
+Once while under the effects of this ward, if the target creature falls to 0 hp or below, but does not die immediately, they will gain a number of temporary hp equal to half their normal total. These hp will fade at a rate of 1 hp per round.
