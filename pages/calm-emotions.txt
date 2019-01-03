@@ -1,5 +1,6 @@
 title:Calm Emotions
-Enchantment [mind]
+**Calm Emotions**
+Enchantment [emotion]
 **Level** 2 (simple)
 **Casting Time** 1 standard action
 **Components** V, S, F (a friendship bracelet) 
@@ -10,5 +11,5 @@ Enchantment [mind]
 **Spell Resistance** yes
 
 This spell calms agitated creatures. You have no control over the affected creatures, but calm emotions can stop raging creatures from fighting or joyous ones from reveling. Creatures so affected cannot take violent actions (although they can defend themselves) or do anything destructive. Any aggressive action against or damage dealt to a calmed creature immediately breaks the spell on all calmed creatures.
-    
-This spell automatically suppresses (but does not dispel) any morale bonuses granted by spells such as good hope, rage, and rally. It also suppresses any fear effects and removes the confused condition from all targets. While the spell lasts, a suppressed spell, condition, or effect has no effect. When the calm emotions spell ends, the original spell or effect takes hold of the creature again, provided that its duration has not expired in the meantime.
+
+    This spell automatically suppresses (but does not dispel) any morale bonuses granted by emotion spells. It also suppresses any fear effects and removes the confused condition from all targets.
