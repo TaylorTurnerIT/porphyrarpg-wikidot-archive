@@ -1,4 +1,5 @@
 title:Curse Of The Lightless
+**Curse of the Lightless**
 Necromancy [curse, darkness]
 **Level** 6 (complex)
 **Casting Time** 1 standard action
@@ -9,10 +10,10 @@ Necromancy [curse, darkness]
 **Saving Throw** Will partial
 **Spell Resistance** yes
 
-With a touch you curse your foe to a life of exile and darkness. Upon failing its saving throw, the creature’s shadow immediately and permanently vanishes. Any spells that utilize its shadow, such as shadow courier or shadow wound, are dispelled and cannot be used on the target as long as the curse persists. Creatures with the shadow surge class feature lose any shadow surges they currently have and cannot gain shadow surges as long as they are cursed. Any object or creature hidden in the creature’s shadow, such as from a nightblade’s shadow bond ability, is expelled and appears in an adjacent space to the creature. Exposing the target to bright light staggers it so long as it remains in the light. The creature is also treated as an undead creature for determining the damage of spells that deal additional damage to undead, such as wall of fire or sunburst. This does not grant the creature the ability to be healed by negative energy, nor is it harmed by positive energy (unless it already was beforehand).
+With a touch you curse your foe to a life of exile and darkness. Upon failing its saving throw, the creature’s shadow immediately and permanently vanishes. Any spells that utilize its shadow cannot be used on the target as long as the curse persists. Exposing the target to bright light staggers it so long as it remains in the light. The creature is also treated as an undead creature for determining the damage of spells that deal additional damage to undead, such as wall of fire or sunburst. This does not grant the creature the ability to be healed by negative energy, nor is it harmed by positive energy (unless it already was beforehand).
    
 Twenty-four hours after the curse is bestowed, the creature’s weakness to bright light becomes lethal. From then on, exposing the creature to direct sunlight staggers it on the first round of exposure and destroys it utterly on the second consecutive round of exposure if it does not escape, similar to a vampire. This is in addition to the previously described penalties the curse brings. 
    
-A creature that makes its Will save is staggered for 1 round if it is in bright light, but suffers no further effects. The curse bestowed by this spell cannot be dispelled, but it can be removed with a break enchantment, limited wish, miracle, remove curse, or wish spell.
+A creature that makes its Will save is staggered for 1 round if it is in bright light, but suffers no further effects. 
    
 While a creature can learn to live with the curse, in lands where vampires are a threat or feared, the curse can make the creature the subject of superstition or outright hostility from others.
