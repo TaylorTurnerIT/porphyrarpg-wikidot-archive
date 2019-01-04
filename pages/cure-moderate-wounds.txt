@@ -1,0 +1,6 @@
+title:Cure Moderate Wounds
+**Cure Moderate Wounds**
+Conjuration [healing, positive energy]
+**Level** 2 (simple)
+
+This spell functions like [[[cure light wounds]]], except that it cures 2d8 points of damage + 1 point per caster level (maximum +10).
