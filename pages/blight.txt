@@ -1,0 +1,13 @@
+title:Blight
+**Blight**
+Necromancy [wood]
+**Level** 4 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, F (an alkali flask)
+**Range** touch
+**Target** plant touched
+**Duration** instantaneous
+**Saving Throw** Fortitude half; see text
+**Spell Resistance** yes
+
+This spell withers a single plant of any size. An affected plant creature takes 1d6 points of damage per level (maximum 15d6) and may attempt a Fortitude saving throw for half damage. A plant that isn’t a creature doesn’t receive a save and immediately withers and dies.
