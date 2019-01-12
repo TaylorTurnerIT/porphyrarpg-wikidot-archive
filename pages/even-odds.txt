@@ -1,4 +1,5 @@
 title:Even Odds
+**Even Odds**
 Transmutation
 **Level** 1 (exotic)
 **Casting Time** 1 standard action
@@ -9,4 +10,4 @@ Transmutation
 **Saving Throw** Will negates
 **Spell Resistance** yes
 
-For the spell’s duration, the target creature will use your BAB instead of their own. They still add in their own Strength or Dexterity modifiers, as appropriate, and any other bonuses they receive from feats or magical weapons. This spell can be used to help a weaker ally, or to hurt a stronger enemy.
+For the spell’s duration, the target creature will use your base attack bonus instead of their own. They still add in their own Strength or Dexterity modifiers, as appropriate, and any other bonuses they re-ceive from feats or magical weapons. This spell can be used to help a weaker ally, or to hurt a stronger enemy.
