@@ -1,12 +1,13 @@
 title:Draconic Whip
-Evocation [acid, cold, electricity, fire]
+**Draconic Whip**
+Evocation [acid, cold, electricity, fire, radiant, sonic]
 **Level** 3 (complex)
-**Casting Time** 1 standard action 
-**Components** V, S, F (a dragon scale) 
-**Range** personal 
-**Effect** creates a 15 ft. whip of energy 
-**Duration** 1 round/level 
+**Casting Time** 1 standard action
+**Components** V, S, F (a dragon scale)
+**Range** personal
+**Effect** creates a 15 ft. whip of energy
+**Duration** 1 round/level
 **Saving Throw** Reflex half
-**Spell Resistance** no 
+**Spell Resistance** no
 
-This spell creates a dragon-headed whip composed of the energy type of one of the chromatic dragons (acid, cold, electricity and fire). You are considered proficient with the whip, and it deals 2d4 points of energy damage on a successful hit. Alternatively, you may have the whip breathe a 15 ft. cone of its energy type. Targets within the cone must make a Reflex save for half damage. In all other ways, this functions like an ordinary whip.
+This spell creates a dragon-headed whip composed of the one energy type. You are considered proficient with the whip, and it deals 2d4 points of energy damage (or 1d4 radiant damage) on a successful hit. Alternatively, you may have the whip breathe a 15 ft. cone of its energy type. Targets within the cone must make a Reflex save for half damage. In all other ways, this functions like an ordinary whip.
