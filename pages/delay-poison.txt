@@ -1,0 +1,13 @@
+title:Delay Poison
+**Delay Poison**
+Conjuration [healing]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, F (a clove of garlic)
+**Range** touch
+**Target** creature touched
+**Duration** 1 hour/level
+**Saving Throw** Fortitude negates (harmless)
+**Spell Resistance** yes (harmless)
+
+The subject becomes immune to poison. Any poison in its system or any poison to which it is exposed during the spell’s duration does not affect the subject until the spell’s duration has expired.
