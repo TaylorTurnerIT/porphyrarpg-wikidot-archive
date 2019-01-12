@@ -9,6 +9,9 @@ This spell functions like dispel magic, except that it can end more than one spe
  You choose to use greater dispel magic in one of two ways: a targeted dispel or an area dispel:
 
 //Targeted Dispel:// This functions as a targeted dispel magic, but it can dispel one spell for every four caster levels you possess, starting with the highest level spells and proceeding to lower level spells. Additionally, greater dispel magic has a chance to dispel any curse. The DC of this check is equal to the curse’s DC.
+
 //Area Dispel:// When greater dispel magic is used in this way, the spell affects everything within a 20-foot-radius burst. Roll one caster check and apply that check to each creature in the area, as if targeted by dispel magic. For each object within the area that is the target of one or more spells, apply the caster check as with creatures. Magic items are not affected by an area dispel. For each ongoing area or effect spell whose point of origin is within the area of the greater dispel magic spell, apply the caster check to dispel the spell. For each ongoing spell whose area overlaps that of the greater dispel magic spell, apply the caster check to end the effect, but only within the overlapping area.
+
  If an object or creature that is the effect of an ongoing spell (such as a monster summoned by summon monster) is in the area, apply the caster check to end the spell that conjured that object or creature (returning it whence it came) in addition to attempting to dispel one spell targeting the creature or object.
+
  You may choose to automatically succeed on caster checks against any spell that you have cast.
