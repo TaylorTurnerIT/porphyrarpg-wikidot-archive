@@ -1,4 +1,5 @@
 title:Delayed Reaction
+**Delayed Reaction**
 Transmutation
 **Level** 3 (complex)
 **Casting Time** 1 immediate action 
@@ -6,7 +7,7 @@ Transmutation
 **Range** close (10 ft./level) 
 **Target** one creature 
 **Duration** 1 round 
-**Saving Throw** Will negates
-**Spell Resistance** yes
+**Saving Throw** Will negates 
+**Spell Resistance** yes 
 
-The target is unable to react to things going on around her, delaying her action until after your next turn.
+The target is unable to react to things going on around you, delaying their action until after your next turn.
