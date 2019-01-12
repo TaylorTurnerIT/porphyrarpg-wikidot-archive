@@ -1,4 +1,16 @@
 title:Darkvision
 **Darkvision (Ex or Su)** A creature with darkvision can see in dark areas without penalty but not in blackness. They are [[[blinded]]] in blackness.
 
-**Format:** darkvision 60 ft.; **Location:** Senses.
+**Format:** darkvision; **Location:** Senses.
+-----
+**Darkvision**
+Transmutation
+**Level** 2 (complex)
+**Components** V, S, M (a pinch of dried carrot)
+**Range** touch
+**Target** creature touched
+**Duration** 1 hour/level
+**Saving Throw** Will negates (harmless)
+**Spell Resistance** yes (harmless)
+
+The subject gains the ability to see in areas of low-light and darkness without penalty.
