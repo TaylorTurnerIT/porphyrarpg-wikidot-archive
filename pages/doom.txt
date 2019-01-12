@@ -1,6 +1,6 @@
 title:Doom
 **Doom**
-Necromancy [fear, mind]
+Necromancy [fear]
 **Level** 1 (simple)
 **Casting Time** 1 standard action
 **Components** V, S, F (a broken skull)
@@ -10,4 +10,4 @@ Necromancy [fear, mind]
 **Saving Throw** Will negates
 **Spell Resistance** yes
 
-This spell fills a single subject with a feeling of horrible dread that causes it to become [[[shaken]]].
+This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.
