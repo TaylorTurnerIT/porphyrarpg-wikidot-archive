@@ -1,4 +1,5 @@
 title:Fog Cloud
+**Fog Cloud**
 Conjuration [air, water]
 **Level** 2 (complex)
 **Casting Time** 1 standard action
@@ -9,6 +10,5 @@ Conjuration [air, water]
 **Saving Throw** none
 **Spell Resistance** no
 
-A bank of fog billows out from the point you designate. The fog obscures all sight, including [[[darkvision]]], beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
-
-A moderate wind disperses the fog in 4 rounds; a strong wind disperses the fog in 1 round.
+A bank of fog billows out from the point you designate. The fog obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
+   A moderate wind disperses the fog in 4 rounds; a strong wind disperses the fog in 1 round.
