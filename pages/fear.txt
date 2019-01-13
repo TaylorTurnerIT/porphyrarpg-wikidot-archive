@@ -1,5 +1,6 @@
 title:Fear
-Necromancy [fear, mind]
+**Fear**
+Necromancy [fear]
 **Level** 4 (simple)
 **Casting Time** 1 standard action
 **Components** V, S, M (the heart of a hen)
@@ -9,4 +10,4 @@ Necromancy [fear, mind]
 **Saving Throw** Will partial
 **Spell Resistance** yes
 
-An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
+An invisible cone of terror causes each living creature in the area to become panicked unless it suc-ceeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
