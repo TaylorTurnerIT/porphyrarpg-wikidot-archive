@@ -1,0 +1,13 @@
+title:Halt Undead
+**Halt Undead**
+Necromancy
+**Level** 3 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (a piece of garlic)
+**Range** medium (50 ft./level)
+**Targets** up to three undead creatures, no two of which can be more than 30 ft. apart
+**Duration** 1 round/level
+**Saving Throw** Will negates (see text)
+**Spell Resistance** yes
+
+This spell renders as many as three undead creatures immobile (as if paralyzed). A nonintelligent un-dead creature gets no saving throw; an intelligent undead creature does. If the spell is successful, it renders the undead creature immobile for the duration of the spell (similar to the effect of hold per-son on a living creature). The effect is broken if the halted creatures are attacked or take damage.
