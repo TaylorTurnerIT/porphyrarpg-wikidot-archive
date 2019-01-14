@@ -1,4 +1,5 @@
 title:Major Curse
+**Major Curse**
 Necromancy [curse]
 **Level** 5 (simple)
 **Casting Time** 1 standard action
@@ -9,4 +10,4 @@ Necromancy [curse]
 **Saving Throw** Will negates
 **Spell Resistance** yes
 
-This spell functions as bestow curse, except the DC to remove the curse is equal to the save DC + 5. You may use major curse to inflict someone with a major [[[spellblight]]].
+This spell functions as [[[bestow curse]]], except the DC to remove the curse is equal to the save DC + 5. You may use major curse to inflict someone with a major spellblight.
