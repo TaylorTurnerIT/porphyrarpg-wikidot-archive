@@ -1,5 +1,6 @@
 title:Protection From Energy
-Abjuration [air, earth, fire, metal, water, wood]
+**Protection from Energy**
+Abjuration [acid, cold, electricity, fire, radiant, sonic]
 **Level** 3 (simple)
 **Casting Time** 1 standard action
 **Components** V, S, F (a quartz crystal)
@@ -9,5 +10,4 @@ Abjuration [air, earth, fire, metal, water, wood]
 **Saving Throw** Fortitude negates (harmless)
 **Spell Resistance** yes (harmless)
 
-Protection from energy grants temporary immunity to the type of energy you specify when you cast it (acid, cold, electricity, fire, or sonic). When the spell absorbs 12 points per caster level of energy damage (to a maximum of 120 points at 10th level), it is discharged.
-Protection from energy overlaps (and does not stack with) resist energy. If a character is warded by protection from energy and resist energy, the protection spell absorbs damage until its power is exhausted.
+Protection from energy grants temporary immunity to the type of energy you specify when you cast it (acid, cold, electricity, fire, or sonic). When the spell absorbs 10 points per caster level of energy damage (to a maximum of 120 points at 12th level), it is discharged.
