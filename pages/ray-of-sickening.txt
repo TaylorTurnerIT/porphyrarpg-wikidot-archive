@@ -1,5 +1,6 @@
 title:Ray Of Sickening
+**Ray of Sickening**
 Necromancy [disease]
 **Level** 1 (simple)
 
-This spell functions as [[[ray of exhaustion]]], except the target is sickened if it fails its save and unaffected if it makes its save.
+This spell functions as [[[ray of exhaustion]]], except the target is [[[sickened]]] if it fails its save.
