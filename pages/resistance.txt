@@ -1,7 +1,7 @@
 title:Resistance
 **Resistance**
 Abjuration
-**Level** 0th (simple)
+**Level** 0 (simple)
 **Casting Time** 1 standard action
 **Components** V, S, F (a miniature cloak)
 **Range** touch
@@ -10,4 +10,4 @@ Abjuration
 **Saving Throw** Will negates (harmless)
 **Spell Resistance** yes (harmless)
 
-You imbue the subject with magical energy that protects it from harm, granting it a +1 resistance bonus on saves.
+You imbue the subject with magical energy that protects it from harm, granting it +1 resistance bonus on saves.
