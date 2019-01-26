@@ -10,4 +10,4 @@ Abjuration [acid, cold, electricity, fire, radiant, sonic]
 **Saving Throw** Fortitude negates (harmless)
 **Spell Resistance** yes (harmless)
 
-Protection from energy grants temporary immunity to the type of energy you specify when you cast it (acid, cold, electricity, fire, or sonic). When the spell absorbs 10 points per caster level of energy damage (to a maximum of 120 points at 12th level), it is discharged.
+Protection from energy grants temporary immunity to the type of energy you specify when you cast it (acid, cold, electricity, fire, radiant, or sonic). When the spell absorbs 10 points per caster level of energy damage (to a maximum of 120 points at 12th level), it is discharged.
