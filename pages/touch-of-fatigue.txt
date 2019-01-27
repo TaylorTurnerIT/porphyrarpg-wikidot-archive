@@ -1,0 +1,13 @@
+title:Touch Of Fatigue
+**Touch of Fatigue**
+Necromancy [negative energy]
+**Level** 0 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (a drop of sweat)
+**Range** touch
+**Target** creature touched
+**Duration** 1 round/level
+**Saving Throw** Fortitude negates
+**Spell Resistance** yes
+
+You channel negative energy through your touch, fatiguing the target. You must succeed on a caster check to strike a target. The subject is immediately fatigued for the spell’s duration.
