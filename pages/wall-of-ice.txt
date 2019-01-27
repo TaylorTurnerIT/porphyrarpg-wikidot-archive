@@ -1,0 +1,15 @@
+title:Wall Of Ice
+**Wall of Ice**
+Evocation [cold, wall]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (a piece of quartz or rock crystal)
+**Range** medium (50 ft./level)
+**Effect** anchored plane of ice, up to one 10-ft. square/level 
+**Duration** 1 min./level
+**Saving Throw** Reflex negates; see text
+**Spell Resistance** yes
+
+This spell creates an anchored plane of ice. Fire can breach a wall of ice, and it deals full damage to the wall (3 hp/inch of thicknes in a 5 ft. section). The wall is 1 inch thick per caster level. It covers up to a 10-foot-square area per caster level (so a 10th-level you can create a wall of ice 100 feet long and 10 feet high, a wall 50 feet long and 20 feet high, or any other combination of length and height that does not exceed 1,000 square feet). 
+
+   Even when the ice has been broken through, a sheet of frigid air remains. Any creature stepping through it (including the one who broke through the wall) takes 1d6 points of cold damage + 1 point per caster level (no save).
