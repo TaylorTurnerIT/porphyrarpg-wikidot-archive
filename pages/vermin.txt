@@ -5,13 +5,13 @@ This type includes insects, arachnids, other arthropods, worms, and similar inve
 * d8 Hit Die.
 * Base attack bonus equal to 3/4 total Hit Dice (medium progression).
 * Good Fortitude saves.
-* Skill points: none
+* **Skill points:** none
+-----
+Traits: Vermin possess the following traits (unless otherwise noted in a creature’s entry).
 
-**Traits:** Vermin possess the following traits (unless otherwise noted in a creature’s entry).
-
-* **Mindless:** No Intelligence score, and immunity to emotion and mind descriptors.
-* **Senses:** [[[darkvision]]]
-* **Proficiencies:** natural weapons.
+* **Mindless:** no Intelligence score, and immune to mind and emotion descriptors.
+* **Senses:** darkvision, tremorsense (varies)
+* **Proficiencies:** natural weapons 
 * **Metabolism:** breathe, eat, sleep
 -----
 **Vermin**
