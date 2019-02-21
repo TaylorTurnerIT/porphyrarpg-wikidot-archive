@@ -1,0 +1,22 @@
+title:Black Bear
+**Black Bear (CR 3)**
+Medium [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+__Defense__
+**AC** 17, flat-footed 14 (+3 Dex, +4 natural)
+**HP** 32 (5d8+10)
+**Fort** +6, **Ref** +7, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +4 (1d6+1 plus grab), bite +4 (1d6+1)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 13, **Dex** 15, **Con** 15, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +3; **CMB** +9; **CMD** 20 (24 vs. trip)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Endurance]]], [[[Run]]], [[[Skill Focus]]] ([[[Survival]]])
+**Skills** [[[Athletics]]] +9, [[[Perception]]] +9, [[[Survival]]] +4
+__Ecology__
+**Environment** forest
+**Organization** solitary or pair
+**Treasure** none
