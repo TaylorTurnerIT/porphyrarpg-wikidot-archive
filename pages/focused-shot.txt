@@ -1,0 +1,7 @@
+title:Focused Shot
+**Focused Shot (Combat)**
+Your anatomical insight adds deadliness to your shots.
+**Prerequisites:** Int 13, [[[Point Blank Shot]]]
+**Benefit:** As a standard action, you may make an attack with a bow or crossbow and add your Intelligence modifier on the damage roll. You must be within 30 feet of your target to deal this extra damage. Creatures immune to critical hits or precision damage are immune to this extra damage.
+-----
+**(BAB +9):** Your Focused Shot extends to a range of 50 feet, you may also add your Intelligence modifier on rolls to confirm critical hits.
