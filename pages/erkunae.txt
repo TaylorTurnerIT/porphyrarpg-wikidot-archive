@@ -25,7 +25,7 @@ Erkunae characters are defined by class levels and have the following racial cha
 * **Medium:** Erkunae are medium creatures with no penalties or bonuses due to size.
 * **Normal Speed:** Base speed for erkunae is 30 feet.
 * **Castle Dwellers:** Many erkunae never leave the halls of their ancient, endless castle homes. They gain +1 to [[[Knowledge]]] (dungeoneering), [[[Knowledge]]] (engineering), and on [[[Sap]]] checks. 
-* **Court Intrigue:** Erkunae are naturals to the Machiavellian world of royal courts. They gain +1 on [[[Diplomancy]]], [[[Knowledge]]] (nobility), and [[[Sense Motive]]] checks.
+* **Court Intrigue:** Erkunae are naturals to the Machiavellian world of royal courts. They gain +1 on [[[Diplomacy]]], [[[Knowledge]]] (nobility), and [[[Sense Motive]]] checks.
 * **Duel of Honor:**  Erkunae solve many of their conflicts with blades, to differing levels of satisfaction, whether “number of cuts” or to the death. They gain +1 to hit when when fighting with a one-handed weapon and a free hand.
 * **Pact with the Elder Powers:** Ancient pacts, promises, sacrifices and bonds have been made between the Erkunae and various Powers From Beyond, so that servants of these lords will come when the Erkunae call. This behaves as a limited type of summon monster spell-like ability with different characteristics. An Erkuna makes a choice of the nature of their Pact when they come of age:
  * **Powers of Death:** Once per day, summon the skeleton of one who swore themselves to the Pact. This skeleton serves until destroyed, and can be armed and armored as the erkuna sees fit. The nature of this servant increases with level, it has the same HD as the erkunae that called it, and 8 hit points at first level. At 6th level, this becomes a skeletal champion
