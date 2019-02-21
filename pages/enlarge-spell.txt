@@ -1,0 +1,7 @@
+title:Enlarge Spell
+**Enlarge Spell (Metamagic)**
+You can increase the range of your spells.
+**Benefit:** You can alter a spell with a range of close, medium, or long to double. An enlarged spell uses up a spell slot one level higher than the spell’s actual level.
+   Spells whose ranges are not defined by distance, as well as spells whose ranges are not close, medium, or long, do not benefit from this feat.
+-----
+**(CL 5th):** You may prepare or use Enlarge Spell once per day without using a higher spell slot.
