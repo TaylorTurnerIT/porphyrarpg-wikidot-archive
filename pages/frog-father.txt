@@ -1,39 +1,29 @@
-title:Frog Father
-Frog Father CR 5
-
-XP 1,600
-N Huge animal
-Init +1; Senses low-light vision, scent; Perception +10
-
-DEFENSE
-
-AC 18, touch 9, flat-footed 17 (+1 Dex, +9 natural, –2 size)
-hp 57 (6d8+30)
-Fort +10, Ref +8, Will +4
-
-OFFENSE
-
-Speed 30 ft., swim 30 ft.
-Melee bite +8 (3d6+9 plus grab), tongue +8 (grab)
-Space 15 ft.; Reach 10 ft. (30 ft. with tongue)
-Special Attacks fast swallow, pull (tongue, 10 ft.), swallow whole (2d6 bludgeoning damage, AC 14, 5 hp), tongue
-
-STATISTICS
-
-Str 23, Dex 13, Con 20, Int 1, Wis 10, Cha 6
-Base Atk +4; CMB +12; CMD 23 (27 vs. trip)
+title:Frog, Frog Father
+**Frog Father (CR 5)**
+Huge [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 20
+__Defense__
+**AC** 18, flat-footed 17 
+(+1 Dex, +9 natural, –2 size)
+**HP** 57 (6d8+30)
+**Fort** +10, **Ref** +8, **Will** +4
+__Offense__
+**Speed** 30 ft., swim 30 ft.
+**Melee** bite +8 (3d6+9 plus [[[grab]]]), tongue +8 ([[[grab]]])
+**Space** 15 ft.; **Reach** 10 ft. (30 ft. with tongue)
+**Special Attacks** [[[fast swallow]]], [[[pull]]] (tongue, 10 ft.), [[[swallow whole]]] (2d6 bludgeoning damage, AC 14, 5 hp), tongue
+__Statistics__
+**Str** 23, **Dex** 13, **Con** 20, **Int** 1, **Wis** 10, **Cha** 6
+**Base Atk** +4; **CMB** +12; **CMD** 23 (27 vs. [[[trip]]])
+**Combat Maneuver** +4 grapple
 Feats Iron Will, Lightning Reflexes, Skill Focus (Acrobatics)
 Skills Acrobatics +12 (+20 jumping), Perception +10, Stealth +2, Swim +14; Racial Modifiers +4 Acrobatics (+12 jumping), +4 Perception, +4 Stealth
 
-SPECIAL ABILITIES
-
-Tongue (Ex)
-A frog father’s tongue is a primary attack with three times the reach of its bite. Its tongue deals no damage but can be used to grab. The frog does not gain the grappled condition when grappling with its tongue.
-
-ECOLOGY
-
-Environment warm marshes or water
-Organization solitary or pair
-Treasure none
+__Ecology__
+**Environment** marine, marsh
+**Organization** solitary or pair
+**Treasure** none
+__Special Abilities__
+**Tongue (Ex)** A frog father’s tongue is a primary attack with three times the reach of its bite. Its tongue deals no damage but can be used to grab. The frog does not gain the grappled condition when grappling with its tongue.
 
 Frog fathers devour entire hives of monstrous vermin and any livestock that stray too close to their marshes, but happily gulp down any prey that crosses their paths. Their long, sticky tongues allow them to capture and restrain prey while they determine whether they want to consume it. A frog father’s chosen prey has little chance of escaping, as the frog’s powerful throat muscles allow it to swallow even large creatures rapidly.
