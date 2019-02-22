@@ -1,0 +1,36 @@
+title:Raptor, Giant Falcon
+**Giant Falcon (CR 2)**
+Large [[[animal]]]
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 23
+__Defense__
+**AC** 15, flat-footed 12 
+(+3 Dex, +3 natural, –1 size)
+**HP** 16 (3d8+3)
+**Fort** +4, **Ref** +6, **Will** +2
+__Offense__
+**Speed** 10 ft., fly 80 ft.
+**Melee** 2 talons +4 (1d6+3), bite +4 (1d8+3)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[rend]]] (2 talons, 1d6+3)
+__Statistics__
+**Str** 17, **Dex** 17, **Con** 13, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +2; **CMB** +6; **CMD** 19
+**Feats** [[[Flyby Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** Perception +11, Stealth +5
+__Ecology__
+**Environment** mountains
+**Organization** solitary, team (2–5), or pack (4–7)
+**Treasure** none
+
+Giant falcons are birds of prey that build their nests high atop mountains, cliffs, or other places, inaccessible to most other creatures. They are nocturnal hunters that enjoy swooping down on unsuspecting prey, scooping it up, and flying back to their nest to dine on the meal.
+
+Giant falcons prey on animals such as birds (normal and giant), reptiles, and rodents. Prized meals include snakes (both normal and giant), dire rats, and small humanoids. Prey is captured and carried to the nest, where it is devoured later or fed to the young. Mating season for giant falcons varies, but typically occurs during the summer months. The female lays 1d4+2 eggs which hatch about two months later. Within 40 days, the young falcons are fully feathered and capable of hunting. Many leave the nest for good and go out on their own.
+
+A typical giant falcon stands nine feet tall and has a wingspan of up to 18 feet. Feather coloration varies, but typically ranges from brownish-red to brown. Its eyes are brown and its wings are tapered. The giant falcon has a short, slim tail consisting of brown, white, and black feathers. Most giant falcons have a light-colored chest with white predominant on the neck and throat and slowly fading as it reaches the abdomen.
+
+Giant falcons are generally solitary hunters, though excursions consisting of up to four of these creatures are not unheard of. Such hunting teams communicate with each other, relaying their position as well as the position of their target through vocalizations consisting of loud squawks and cries. A giant falcon attacks by swooping down on its foe and raking with its talons and stabbing with its beak.
+-----
+**Training a Giant Falcon**
+A giant falcon must be trained before it can bear a rider in combat. To be trained, a giant falcon must have a friendly attitude toward the trainer (this can be achieved through a successful [[[Diplomacy]]] check). Training a friendly giant falcon requires six weeks of work and a successful DC 25 [[[Handle Animal]]] check. Riding a giant falcon requires an exotic saddle. A giant falcon can fight while carrying a rider, but the rider cannot also attack unless he or she makes a successful [[[Ride]]] check.
+
+Giant falcon eggs are worth 1,500 gp each on the open market, while young bring the sum of 3,000 gp apiece. Professional trainers charge up to 1,000 gp to rear or train a giant falcon.
