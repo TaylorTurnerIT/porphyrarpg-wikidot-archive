@@ -1,0 +1,10 @@
+title:Fiery Creature
+**Fiery Creature (CR +0 or +1)**
+Fiery creatures are native denizens of the Elemental Plane of Fire, and act as conduits to the burning energies of their home plane. A fiery creature’s CR increases by 1 only if the base creature has 5 or more HD.
+
+**Rebuild Rules: Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to fire as noted on the table below; Attacks gains bonus fire damage as noted on the table below on attacks with natural weapons and metal weapons.
+
+||~ Hit Dice||~ 	DR||~ Resist Fire||~ Fire Damage||
+||1–4	||—	||10||	1||
+||5–10||	3/—||	15||	2d6||
+||11+	||5/—||	20	||3d6||
