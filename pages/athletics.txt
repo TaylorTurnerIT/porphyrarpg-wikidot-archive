@@ -1,5 +1,5 @@
 title:Athletics
-(Str; Armor Check Penalty)
+**(Str*; [[[Armor Check Penalty]]])**
 Athletics combines three primary abilities. The ability to climb surfaces, the ability to jump hazards, and the ability to swim.
 
 **Climbing Check:** You are skilled at scaling vertical surfaces, from smooth city walls to rocky cliffs. With a successful Athletics check, you can advance up, down, or across a slope, wall, or other steep incline (or even across a ceiling, provided it has handholds) at one-quarter your normal speed. A slope is considered to be any incline at an angle measuring less than 60 degrees; a wall is any incline at an angle measuring 60 degrees or more.
@@ -64,3 +64,7 @@ If you are underwater, either because you failed a Athletics check or because yo
 Each hour that you swim, you must make a DC 20 Athletics check or take 1d6 points of nonlethal damage from fatigue.
 
 **Action:** Athletics is part of movement, so it’s generally part of a move action (and may be combined with other types of movement in a move action). Each move action that includes any climbing, jumping, or swimming requires a separate Athletics check. Catching yourself or another falling character doesn’t take an action.
+
+**Restriction:** You may not make Athletics checks to swim if you are in heavy armor or carrying a heavy load.
+
+**Special:** Creatures of Tiny or smaller size may use there Dexterity modifier instead of Strength for Athletics skill checks.
