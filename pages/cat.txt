@@ -15,7 +15,7 @@ __Statistics__
 **Str** 3, **Dex** 15, **Con** 8, **Int** 2, **Wis** 12, **Cha** 7
 **Base Atk** +0; **CMB** +0; **CMD** 6 (10 vs. [[[trip]]])
 **Feats** [[[Weapon Finesse]]]
-**Skills** [[[Athletics]]] +6, [[[Perception]]] +5, [[[Stealth]]] +8; **Racial Modifiers** use Dex modifier for Athletics checks.
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +5, [[[Stealth]]] +8
 __Ecology__
 **Environment** plains, urban
 **Organization** solitary, pair, or pack (3–12)
