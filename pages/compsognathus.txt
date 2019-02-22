@@ -1,0 +1,26 @@
+title:Compsognathus
+**Dinosaur, Compsognathus (CR 1/2)**
+Tiny [[[animal]]]
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 14
+__Defense__
+**AC** 15, flat-footed 13 
+(+2 Dex, +1 natural, +2 size)
+**HP** 6 (1d8+2)
+**Fort** +4, **Ref** +4, **Will** +0
+__Offense__
+**Speed** 40 ft., swim 20 ft.
+**Melee** bite +1 (1d3–1 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 8, **Dex** 15, **Con** 14, **Int** 2, **Wis** 11, **Cha** 5
+**Base Atk** +0; **CMB** +0; **CMD** 9
+**Feats** [[[Improved Initiative]]]
+**Skills** Athletics +3 (+11 swim), Perception +4
+__Ecology__
+**Environment** forest, plains
+**Organization** solitary, pair, or pack (5–20)
+**Treasure** none
+__Special Abilities__
+**Poison (Ex)** Bite—injury; //save// Fort DC 12; //track// Strength; frequency 1/round for 4 rounds; effect Healthy—Weakened—Impaired—Staggered; cure 1 save.
+
+The compsognathus is a small dinosaur that moves in swift, darting motions. Its bite injects a venom that causes numbness and weakness, a trait that the animal uses to bring down larger prey. A comp-sognathus measures 3 feet long and weighs 15 pounds.
