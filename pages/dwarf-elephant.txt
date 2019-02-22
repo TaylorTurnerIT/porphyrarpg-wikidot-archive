@@ -1,0 +1,24 @@
+title:Elephant Dwarf Elephant
+**Dwarf Elephant (CR 1)**
+Medium [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 16
+__Defense__
+**AC** 17, flat-footed 15
+(+2 Dex, +5 natural)
+**HP** 11 (2d8+2)
+**Fort** +4, **Ref** +5, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +5 (1d8+4), slam +5 (1d6+4)
+**Space** 5 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 18, **Dex** 15, **Con** 13, **Int** 2, **Wis** 14, **Cha** 7
+**Base Atk** +1; **CMB** +5; **CMD** 17 (21 vs. trip)
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Perception]]] +10, [[[Survival]] +7
+__Ecology__
+**Environment** hills, jungle
+**Organization** solitary or herd (3–20)
+**Treasure** none
+
+Dwarf elephants are much smaller than other elephants, living in isolated environments such as closed-of vales or small islands. Furred arctic variants live in islands of green heated by volcanic activity. There are rumors of albino dwarf elephants living in ruins, caverns, and sewers.
