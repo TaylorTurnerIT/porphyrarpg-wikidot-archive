@@ -1,0 +1,20 @@
+title:Frog, Poisonous Frog
+**Frog, Poisonous (CR 1/2)**
+Tiny [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]]; **Notice** 13
+__Defense__
+**AC** 13, flat-footed 12 
+(+1 Dex, +2 size)
+**HP** 4 (1d8)
+**Fort** +2, **Ref** +3, **Will** –1
+__Offense__
+**Speed** 10 ft., swim 20 ft.
+**Melee** bite +3 (1 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 2, **Dex** 12, **Con** 11, **Int** 1, **Wis** 9, **Cha** 10
+**Base Atk** +0; **CMB** –1; **CMD** 5 (9 vs. trip)
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +5 (+13 swim), [[[Perception]]] +3; **Racial Modifier** jump checks are unaffected by speed.
+__Special Abilities__
+**Poison (Ex; Con)** Injury; //save// Fort DC 10; //track// Constitution; //frequency// 1/round for 6 rounds; //effect// Healthy—Weakened—Impaired—Disabled—Unconscious; //cure// 1 save
