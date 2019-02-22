@@ -1,0 +1,24 @@
+title:Herd Animal, Dwarf Cattle
+**Herd Animal, Dwarf Cattle (CR 1)**
+Medium [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 17
+__Defense__
+**AC** 13, flat-footed 11
+(+2 Dex, +1 natural)
+**hp** 11 (2d8+2)
+**Fort** +4, **Ref** +5, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +3 (1d4+3)
+**Special Attacks** [[[powerful charge]]] (gore, 1d8+3)
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 13, **Int** 2, **Wis** 14, **Cha** 7
+**Base Atk** +1; **CMB** +3; **CMD** 15 (19 vs. trip)
+**Feats** [[[Endurance]]]
+**Skills** Athletics +7 (+11 jump), Perception +7
+__Ecology__
+**Environment** forest, jungle, mountains, underground
+**Organization** solitary or herd (2–30)
+**Treasure** none
+
+Dwarf cattle are varieties of bovines that live in isolated habitats, such as hidden vales, islands, and large caverns. They eat grass, lichen and moss. They are territorial, but can be scared off. Often the bull will challenge intruders until wounded, and the entire herd will then retreat.
