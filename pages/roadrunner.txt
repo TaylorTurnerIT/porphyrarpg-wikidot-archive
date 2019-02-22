@@ -1,0 +1,24 @@
+title:Roadrunner
+**Roadrunner (CR 1/6)**
+Tiny [[[animal]]]
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 14
+__Defense__
+**AC** 15, flat-footed 13
+(+2 Dex, +1 natural, +2 size)
+**HP** 6 (1d8+2)
+**Fort** +4, **Ref** +4, **Will** +0
+__Offense__
+**Speed** 50 ft., fly 30 ft.
+**Melee** bite +1 (1d3–2)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 6, **Dex** 15, **Con** 14, **Int** 2, **Wis** 11, **Cha** 5
+**Base Atk** +0; **CMB** +0; **CMD** 9
+**Feats** [[[Improved Initiative]]]
+**Skills** [[[Perception]]] +4, [[[Survival]]] +4
+__Ecology__
+**Environment** desert, plains
+**Organization** solitary or pair
+**Treasure** none
+
+The roadrunner is a small bird that moves in swift, darting motions. A roadrunner measures 2 feet long and weighs up to a pound.
