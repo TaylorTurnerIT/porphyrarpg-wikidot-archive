@@ -1,0 +1,6 @@
+title:Demon Fever
+**Demon Fever**
+**Type** disease, injury; **Save** Fortitude DC 18
+**Track** physical; **Frequency** 1/day
+**Effect** At the impaired state, penalties from the weakened state become permanent until victim receives [[[heal]]]
+**Cure** 2 consecutive saves
