@@ -16,6 +16,10 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 5 (9 vs. trip)
 **Feats** [[[Weapon Finesse]]]
 **Skills** [[[Athletics]]] +5 (+13 swim), [[[Perception]]] +3; **Racial Modifier** jump checks are unaffected by speed.
+__Ecology__
+**Environment** marine, marsh
+**Organization** solitary, pair, or army (3–12)
+**Treasure** none
 __Special Abilities__
 **Poison (Ex; Con)** Injury; //save// Fort DC 10; //track// Constitution; //frequency// 1/round for 6 rounds; //effect// Healthy—Weakened—Impaired—Disabled—Unconscious; //cure// 1 save
 
