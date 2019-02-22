@@ -1,0 +1,10 @@
+title:Metallic Creature
+**Metallic Creature (CR +0 or +1)**
+Metallic creatures are native denizens of the Plane of Metal, and generally have a silver or golden coloration. A metallic creature’s CR increases by 1 only if the base creature has 5 or more HD.
+
+**Rebuild Rules: Senses** gain [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to sonic as noted on the table below; **Speed** base land speed increases by +10 ft.; **Attacks** gains bonus sonic damage as noted on the table below on attacks with natural weapons and metal weapons.
+
+||~ Hit Dice||~ 	DR||~ 	Resist Sonic||~ Sonic Damage||
+||1–4	||—	||10||	1||
+||5–10||	3/—	||15||	1d6||
+||11+||	5/—	||20||	2d6||
