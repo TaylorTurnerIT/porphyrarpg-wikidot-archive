@@ -1,0 +1,26 @@
+title:Creature Loresight
+**Creature Loresight**
+Divination [dragon]
+**Level**: 1 (complex)
+**Casting Time** Standard action
+**Components** V
+**Range** touch
+**Target** creature touched
+**Duration** instantaneous
+**Saving Throw** Will negates
+**Spell Resistance** Yes
+
+You learn something significant about a creature (living or dead) that you touch. Go through this list, in order—the first bit of lore you don’t know, you learn magically:
+
+# Creature’s race or type.
+# Creature’s name.
+# Creature’s class.
+# How the creature died.
+# Creature’s most recent, basic goal (obtain food, carry out the orders of its superior, get some sleep, etc.).
+# Creature’s attitude toward you.
+# Creature that this creature interacted with most recently (other than you).
+# Creature’s most valuable possession.
+# Location of the creature’s home or lair. 
+# Creature’s current thoughts.
+
+Multiple castings allow you to gain multiple bits of information. If you know all of the above information, this spell teaches you nothing.
