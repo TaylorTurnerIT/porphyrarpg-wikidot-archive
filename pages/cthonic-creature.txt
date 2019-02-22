@@ -4,7 +4,7 @@ Chthonic creatures are native denizens of the Elemental Plane of Earth. They pro
 
 **Rebuild Rules:** **Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to acid as noted on the table below; **Speed** gains a burrow speed equal to half its highest speed (leaves no tunnel); **Attacks** gains bonus acid damage as noted on the table below on attacks with natural weapons.
 
-||~ Hit Dice||~ DR|| 	Resist Acid	||~ Acid  Damage||
+||~ Hit Dice||~ DR||~ Resist Acid	||~ Acid  Damage||
 ||1–4	||—	||10||	1||
 ||5–10||	3/—||	15||	1d6||
 ||11+	||5/—	||20||	2d6||
