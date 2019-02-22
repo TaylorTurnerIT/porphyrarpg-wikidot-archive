@@ -1,0 +1,7 @@
+title:Deafening Critical
+**Deafening Critical (Critical)**
+Your critical hits cause enemies to lose their hearing.
+**Prerequisites:** Base attack bonus +13.
+**Benefit:** Whenever you score a critical hit against an opponent, the victim is permanently deafened. A successful Fortitude save reduces the deafness to 1 round. This feat has no effect on deaf creatures. 
+-----
+**(BAB +18):** On a failed save you are staggered for 1d4 rounds as well, on a succesful save the deafness lasts 1d6 rounds.
