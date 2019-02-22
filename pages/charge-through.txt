@@ -1,0 +1,7 @@
+title:Charge Through
+**Charge Through (Combat)**
+You can overrun enemies when charging.
+**Prerequisites:** [[[Improved Overrun]]], [[[Power Attack]]]
+**Benefit:** When making a charge, you can attempt to overrun one creature in the path of the charge as a free action. If you successfully overrun that creature, you can complete the charge. If the overrun is unsuccessful, the charge ends in the space directly in front of that creature.
+-----
+**(BAB +6):** You may charge through ally squares to reach your intended target without negatively impacting your allies.
