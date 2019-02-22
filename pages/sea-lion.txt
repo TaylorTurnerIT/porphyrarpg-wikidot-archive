@@ -1,0 +1,24 @@
+title:Sea Lion
+**Sea Lion (CR 1)**
+Medium [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+__Defense_
+**AC** 14, flat-footed 12
+(+2 Dex, +2 natural)
+**HP** 13 (2d8+4)
+**Fort** +5, **Ref** +5, **Will** +1
+__Offense__
+**Speed** 5 ft., swim 50 ft.
+**Melee** bite +3 (1d6+3 plus [[[trip]]])
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 15, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +1; **CMB** +3; **CMD** 15
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** Athletics +7 (+15 swim), Perception +9
+**SQ** [[[hold breath]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary, pair, or pod (3-12)
+**Treasure** none
+
+Sea lions are sleek relatives of the seal, with a longer muzzle and small external ears. They have powerful forelimbs that are long for being an aquatic mammal. Pups are heavily furred and carry a stronger resemblance to land mammals.
