@@ -1,0 +1,26 @@
+title:Object Loresight
+**Object Loresight**
+Divination [dragon]
+**Level** 1 (complex)
+**Casting Time** one standard action
+**Components** V
+**Range:** touch
+**Target** one object
+**Duration** instantaneous
+**Saving Throw** Will negates (harmless)
+**Spell Resistance** Yes
+
+You learn something significant about an object you touch. Go through this list, in order; the first bit of lore you do not know, you learn through this spell:
+
+# Age of object. 
+# Name of last creature to touch the object.
+# Race of last creature to touch the object.
+# Name of the object’s creator (a natural object, like a rock, was created by nature).
+# Race of the object’s creator.
+# Object’s purpose.
+# Material(s) that makes up the object.
+# Location of the object’s creation.
+# Name of the most recent owner of the object.
+# Magical ability of the object.
+
+Multiple castings allow you to gain multiple bits of information. If you know all of the above information, this spell teaches you nothing.
