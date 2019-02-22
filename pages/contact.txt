@@ -25,5 +25,3 @@ title:Contact
  * rules:
   * maxLength: 5000
 [[/module]]
-
-= All information you provide us is covered by this site's [[[legal:privacy policy]]].
