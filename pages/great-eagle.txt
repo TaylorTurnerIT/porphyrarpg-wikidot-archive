@@ -1,0 +1,23 @@
+title:Great Eagle
+**Great Eagle (CR 2)**
+Medium [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 18
+__Defense__
+**AC** 15, flat-footed 13
+(+2 Dex, +3 natural)
+**HP** 16 (3d8+3)
+**Fort** +4, **Ref** +5, **Will** +3
+__Offense__
+**Speed** 10 ft., fly 80 ft.
+**Melee** 2 talons +3 (1d6+2), bite +3 (1d6+2)
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 12, **Int** 2, **Wis** 15, **Cha** 7
+**Base Atk** +2; **CMB**–1; **CMD** 11
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Perception]]] +8, [[[Stealth]]] +8
+__Ecology__
+**Environment** mountains
+**Organization** solitary or pair
+**Treasure** none
+
+Larger than normal eagles, great eagles are rare and magnificent creatures that can roam long distances. They are powerful combatants but poor fliers, subsisting as much on carrion as on fish and prey animals.
