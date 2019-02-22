@@ -1,7 +1,7 @@
 title:Frog, Frog Father
 **Frog Father (CR 5)**
 Huge [[[animal]]]
-**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 20
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 22
 __Defense__
 **AC** 18, flat-footed 17 
 (+1 Dex, +9 natural, –2 size)
@@ -15,10 +15,9 @@ __Offense__
 __Statistics__
 **Str** 23, **Dex** 13, **Con** 20, **Int** 1, **Wis** 10, **Cha** 6
 **Base Atk** +4; **CMB** +12; **CMD** 23 (27 vs. [[[trip]]])
-**Combat Maneuver** +4 grapple
-Feats Iron Will, Lightning Reflexes, Skill Focus (Acrobatics)
-Skills Acrobatics +12 (+20 jumping), Perception +10, Stealth +2, Swim +14; Racial Modifiers +4 Acrobatics (+12 jumping), +4 Perception, +4 Stealth
-
+**Combat Maneuver** +4 [[[grapple]]]
+**Feats** [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** Athletics +15 (+23 swimming), Perception +12, Stealth -4
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary or pair
