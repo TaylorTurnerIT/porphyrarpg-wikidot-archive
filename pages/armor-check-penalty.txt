@@ -1,0 +1,14 @@
+title:Armor Check Penalty
+**Armor Check Penalty:** The type of armor you wear and how much loot you are hauling around the dungeon affects your ability to perform a number of tasks. Armor check penalty simulates this reduction of performance.
+
+In general:
+
+* ACP from armor and shields stack.
+* ACP for encumbrance overlaps.
+
+Armor check penalty if you are proficient with a type of armor or shield applies to any of the following actions:
+
+* Dodge bonuses to AC (cannot be reduced below zero)
+* Reflex saves.
+* Skill Checks ([[[Acrobatics]]], [[[Athletics]]], [[[Disable Device]]], [[[Escape Artist]]], [[[Sleight of Hand]]], [[[Stealth]]])
+* Caster checks for spellcasters
