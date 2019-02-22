@@ -1,0 +1,7 @@
+title:Dreadful Carnage
+**Dreadful Carnage (Combat)**
+Slaying an enemy demoralizes your other nearby foes.
+**Prerequisites:** [[[Power Attack]]], base attack bonus +11.
+**Benefit:** Whenever you reduce an enemy to 0 or fewer hit points, you can make an Intimidate check to demoralize all enemies within 30 feet as a free action. Enemies that cannot see both you and the enemy you reduced to 0 or fewer hit points are unaffected.
+-----
+**(BAB +16):** You may demoralize opponents within 30 feet as a free action whenever you confirm a critical hit.
