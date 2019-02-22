@@ -1,0 +1,7 @@
+title:Missile Shield
+**Missile Shield (Combat)**
+You are skilled at deflecting ranged attacks with your shield.
+**Prerequisites:** [[[Shield Focus]]].
+**Benefit:** You must be using a shield to use this feat. Once per round when you would normally be hit with an attack from a ranged weapon (not including spell effects, natural attacks, or massive ranged weapons), you may deflect it so that you take no damage, as if you had the Deflect Arrows feat. You must be aware of the attack and not flat-footed.
+-----
+**(BAB +10):** Now, once per round when you would normally be hit with a ranged attack spell (including rays and similar magical effects), you may deflect it so that you take no damage from it. Your shield suffers the full effects of the spell or effect, if applicable.
