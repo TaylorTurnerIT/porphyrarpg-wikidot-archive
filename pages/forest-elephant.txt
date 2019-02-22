@@ -1,0 +1,25 @@
+title:Elphant, Forest
+**Forest Elephant (CR 4)**
+Large [[[animal]]]
+**Init** 10; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 22
+__Defense__
+AC 16, flat-footed 16
+(+7 natural, –1 size)
+**HP** 42 (5d8+20)
+**Fort** +10, **Ref** +4, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +8 (2d6+6), slam +8 (1d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[trample]]] (2d6+9; R-DC 18)
+__Statistics__
+**Str** 22, **Dex** 10, **Con** 19, **Int** 2, **Wis** 13, **Cha** 5
+**Base Atk** +3; **CMB** +10; **CMD** 20 (24 vs. trip)
+**Feats** [[[Endurance]]], [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Perception]]] +12, [[[Survival]]] +9
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary or herd (3–20)
+**Treasure** none
+
+Forest elephants are smaller cousins of jungle and plains elephants that live in environments that are less abundant in food.
