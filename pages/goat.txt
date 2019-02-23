@@ -14,10 +14,7 @@ __Statistics__
 **Str** 12, **Dex** 13, **Con** 12, **Int** 2, **Wis** 11, **Cha** 5
 **Base Atk** +0; **CMB** +0; **CMD** 11 (15 vs. trip)
 **Feats** [[[Nimble Moves]]]
-
-
-Skills Acrobatics +1 (+5 when jumping), Climb +5, Survival +0 (+4 to find food); Racial Modifiers +4 Acrobatics when jumping, +4 Survival to find food
-
+**Skills** Athletics +5, Survival +4
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or herd (3-12)
