@@ -17,7 +17,7 @@ Anpur player characters are defined by class levels—they do not possess racial
 * **Standard Languages:** Anpur characters begin play speaking Common and Gnoll. Anpur with high intelligence scores can choose from Aquan, Auran, Ignan, Old Porphyran, Sphinx and Terran.
 -----
 **Race Traits**
-[[module ListPages category="*" order="title" perPage="150" +tag="race-trait, anpur" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" +tag="race-trait" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
