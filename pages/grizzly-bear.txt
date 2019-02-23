@@ -1,0 +1,27 @@
+title:Grizzly Bear
+Grizzly Bear (CR 4)
+Large [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+__Defense__
+**AC** 16, flat-footed 15 
+(+1 Dex, +6 natural, –1 size)
+**HP** 42 (5d8+20)
+**Fort** +8, **Ref** +5, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +7 (1d6+5 plus [[[grab]]]), bite +7 (1d6+5)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 21, **Dex** 13, **Con** 19, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +3; **CMB** +9; **CMD** 20 (24 vs. trip)
+**Combat Manuevers** +4 grapple
+**Feats** [[[Endurance]]], [[[Run]]], [[[Skill Focus]]] ([[[Survival]]])
+**Skills** [[[Athletics]]] +5 (+13 swim), [[[Perception]]] +9, [[[Survival]]] +9
+__Ecology__
+**Environment** forest
+**Organization** solitary or pair
+**Treasure** none
+
+A large, powerful omnivore, the grizzly bear inhabits many of the world’s forested hills. Equally happy consuming nuts, berries, fish, or small mammals, the grizzly is nonetheless fiercely territorial, and will chase off—or, failing that, kill and eat—any intruders it views as competition.
+
+When faced with a foe or small group of threats, the grizzly attempts to subdue or kill with its claws. When it can, the bear tries to grab a single target to deal continual damage until that target is dead, unconscious, or escapes.
