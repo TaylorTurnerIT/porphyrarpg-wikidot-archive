@@ -16,7 +16,10 @@ Anpur player characters are defined by class levels—they do not possess racial
 * **Weapon Familiarity:** Anpur are proficient with khopeshes, longbows, shortbows, temple swords, and all flails. 
 * **Standard Languages:** Anpur characters begin play speaking Common and Gnoll. Anpur with high intelligence scores can choose from Aquan, Auran, Ignan, Old Porphyran, Sphinx and Terran.
 -----
-
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" +tag="race-trait, anpur" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 -----
 **Ecology**
 To other races, they are known as city-gnolls or man-jackals, but the children of Anubis call themselves the anpur. They are a peculiar race, feared by those who look upon their jackal-like visage and don’t understand their fascination with death. Some of the anpur engage human society, trying to learn and evolve their understandings, while others keep to themselves and perform their sacred duties in solitude.
