@@ -16,18 +16,12 @@ __Offense__
 __Statistics__
 **Str** 15, **Dex** 13, **Con** 14, **Int** —, **Wis** 12, **Cha** 5
 **Base Atk** +3; **CMB** +4; **CMD** 15 (23 vs. trip)
-**Skills** Athletics +2 (+10 swim)
+**Skills** [[[Athletics]]] +2 (+10 swim)
 __Ecology__
-
-
-Environment temperate or warm water
-
-Organization solitary, pair, or brood (3–8)
-
-Treasure incidental
-
-SPECIAL ABILITIES
-
-Extending Jaw (Ex) A giant dragonfly nymph can extend its jaws with surprising speed. Not only does this extend the nymph's reach with its bite attack, but during the surprise round, a nymph gains a +4 bonus on attack rolls with its bite.
+**Environment** marine
+**Organization** solitary, pair, or brood (3–8)
+**Treasure** incidental
+__Special Abilites__
+**Extending Jaw (Ex)** A giant dragonfly nymph can extend its jaws with surprising speed. Not only does this extend the nymph's reach with its bite attack, but during the surprise round, a nymph gains a +4 bonus on attack rolls with its bite.
 
 Giant dragonflies lay clutches of eggs in swampy terrain or areas of standing water. Their young, called nymphs, voraciously eat carrion and small prey, growing and maturing rapidly until they sprout fully functional wings and become adult dragonflies.
