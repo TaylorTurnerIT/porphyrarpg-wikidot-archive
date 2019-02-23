@@ -1,0 +1,10 @@
+title:Wooden Creature
+**Wooden Creature (CR +0 or +1)**
+Wooden creatures are native denizens of the Elemental Plane of Wood, and act as conduits to the radiant energies of their home plane. A wooden creature’s CR increases by 1 only if the base creature has 5 or more HD.
+
+**Rebuild Rules: Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to radiance as noted on the table below; **Attacks** gains bonus radiance damage as noted on the table below on attacks with natural weapons and metal weapons.
+
+||~ Hit Dice||~ DR||~ Resist Radiance	||~ Radiant Damage||
+||1–4||	—||	5||	1||
+||5–10||	3/—||	10||	1d4||
+||11+||	5/—||	15||	2d4||
