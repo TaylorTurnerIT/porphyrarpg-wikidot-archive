@@ -1,0 +1,27 @@
+title:Orca
+**Orca (CR 5)**
+Huge [[[animal]]]
+**Init** 16; **Senses** [[[blindsight]]] 120 ft., [[[low-light vision]]]; **Notice** 24
+__Defense__
+**AC** 16, flat-footed 14 
+(+2 Dex, +6 natural, –2 size)
+**HP** 67 (9d8+27)
+**Fort** +9, **Ref** +8, **Will** +5
+__Offense__
+**Speed** swim 80 ft.
+**Melee** bite +13 (2d6+12)
+**Space** 15 ft.; **Reach** 10 ft.
+__Statistics__
+**Str** 27, **Dex** 15, **Con** 16, **Int** 2, **Wis** 15, **Cha** 6
+**Base Atk** +6; **CMB** +16; **CMD** 28
+**Feats** [[[Endurance]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Athletics]]], [[[Perception]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +20 (+28 vs. swim), [[[Perception]]] +14
+**SQ** [[[hold breath]]]
+__Ecology__
+**Environment** cold oceans
+**Organization** solitary, pair, or pod (3–20)
+**Treasure** none
+__Special Abilities__
+**Hold Breath (Ex)** An orca can hold its breath for a number of minutes equal to 6 times its Constitution score before it risks drowning.
+
+The orca, or “killer whale,” is actually the largest species of dolphin. Adult orcas are typically 15–25 feet long and weigh 8,000–12,000 pounds
