@@ -5,28 +5,20 @@ Small [[[animal]]]
 __Defense__
 **AC** 13, flat-footed 12 
 (+1 Dex, +1 natural, +1 size)
-**HP*** 4 (1d8)
-
-Fort +2, Ref +3, Will +1
-
+**HP** 4 (1d8)
+**Fort** +2, **Ref** +3, **Will** +1
 __Offense__
-
-Speed 10 ft., swim 60 ft.
-Melee bite +0 (1d4–1)
-
+**Speed** 10 ft., swim 60 ft.
+**Melee** bite +0 (1d4–1)
 __Statistics__
-
-Str 8, Dex 13, Con 11, Int 2, Wis 13, Cha 6
-Base Atk +0; CMB –2; CMD 9 (can’t be tripped)
-Feats Skill Focus (Swim)
-
-Skills Perception +5, Swim +14; Racial Modifiers +4 Perception
-SQ hold breath
-
+**Str** 8, **Dex** 13, **Con** 11, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +0; **CMB** –2; **CMD** 9 (can’t be tripped)
+**Feats** [[[Skill Focus]]] ([[Athletics]]])
+**Skills** [[[Athletics]]] +6 (+14 swim), [[[Perception]]] +5
+**SQ** hold breath
 __Ecology__
-
-Environment any oceans
-Organization solitary, pair, or rookery (3–22)
-Treasure none
+**Environment** marine
+**Organization** solitary, pair, or rookery (3–22)
+**Treasure** none
 
 Sleek-bodied aquatic mammals, seals spend the majority of their lives in the water, whether in the harbors of tropical ports or amid wandering icebergs. They prefer rocky beaches, upon which they rest and raise their young, and from which they dive to hunt fish, sea birds, squid, and other small aquatic creatures. They are well known for their vocal communications consisting of barks, grunts, and flipper slaps—a trait that causes many humanoids to remark on their intelligence and the ease with which they can be trained.
