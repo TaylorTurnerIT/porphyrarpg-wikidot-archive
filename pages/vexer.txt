@@ -72,7 +72,7 @@ Vexations marked with an asterisk add effects to a vexer’s irksome maneuvers. 
 A vexer can select a rogue talent in place of a vexation, treating his vexer level as his rogue level. At 10th level, a vexer qualifies for advanced rogue talents like a rogue.
 
 [[module ListPages category="*" order="title" perPage="250" tags="vexation" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
+* [[[%%name%%|%%title%%]]] 
 [[/module]]
 
 
