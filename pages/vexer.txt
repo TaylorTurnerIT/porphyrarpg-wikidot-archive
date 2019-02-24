@@ -49,9 +49,9 @@ If a character with the fate’s favored faith trait takes levels in the Vexer c
 **Pranks (Ex):** A vexer can cunningly sabotage his foes by moving a few small things around and setting things up just right, similar to setting a trap. As a standard action that does not provoke attacks of opportunity, a vexer can make a special combat maneuver against a target that is not aware of the vexer. If the target has trap sense or some similar ability, they can use this bonus to their Perception roll to notice the prank. If the combat maneuver is not successful, the target becomes aware of the vexer’s presence and can act normally. If the combat maneuver is successful, the target is not affected by the maneuver until they take a specific action which triggers the effect of the maneuver. This action is chosen when the combat maneuver is attempted. Below is a list of combat maneuvers that can be attempted using this ability, followed by a list of actions that trigger the effect of a maneuver.
 
 ||~ Combat Maneuvers||~ Triggering Actions||
-||[[[Check]]]||[[[Attack]]]||
-||[[[Dirty Trick]]]||[[[Move]]]||
-||[[[Disarm]]]||[[[Cast a spell]]]||
-||[[[Trip]]]||[[[Manifest a power]]]||
-||[[[Reposition]]]||[[[Draw a weapon or retrieve an item on their person]]]||
-||[[[Sunder]]]||[[[Draw a weapon or retrieve an item on their person]]] ||
+||[[[Check]]]||Attack||
+||[[[Dirty Trick]]]||Move||
+||[[[Disarm]]]||Cast a spell||
+||[[[Trip]]]||Manifest a power||
+||[[[Reposition]]]||Draw a weapon or retrieve an item on their person||
+||[[[Sunder]]]||Draw a weapon or retrieve an item on their person ||
