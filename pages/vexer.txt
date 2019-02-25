@@ -89,3 +89,8 @@ A vexer cannot use confounding strike against a creature with concealment.
 **Slick Moves (Ex):** At 8th level, the vexer adds his luck bonus to his CMB and CMD.
 
 **Lethal Maneuver (Ex; Cha; precision):** At 20th level, a vexer becomes incredibly deadly when using combat maneuvers. Each time the the vexer successfully attempts an irksome maneuver, he can choose one of the following three effects: the target can be put to sleep for 1d4 hours, paralyzed for 2d6 rounds, or slain. Regardless of the effect chosen, the target can attempt a Fortitude save to negate the additional effect. Once a creature has been the target of a master maneuver, regardless of whether or not the save is successful, that creature is immune to that vexer’s lethal maneuver for 24 hours.
+-----
+++ Archetypes
+[[module ListPages category="*" order="title" perPage="250" tags="vexer-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]] 
+[[/module]]
