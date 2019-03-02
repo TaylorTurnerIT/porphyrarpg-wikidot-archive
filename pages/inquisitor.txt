@@ -54,8 +54,9 @@ You can cast only a certain number of spells of each spell level each day. Your 
 
 **Inquisitions (Wis):** Inquisitions grant you the tools necessary for the fight against enemies of the faith. If an inquisition's granted power calls for a saving throw, the DC of the save is equal to 10 + 1/2 your inquisitor level + your Wisdom modifier. Unless otherwise stated, the caster level for granted power spell-like abilities is equal to your class level.
 
-[[module ListPages category="*" order="title" perPage="250" tags="inquisition" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" +tag="inquisition" separate="no"]]
 * [[[%%name%%|%%title%%]]]
+[[/module]]
 
 **Judgment (Su):** Starting at 1st level, you can pronounce judgment upon your foes as a swift action. Starting when the judgment is made, you receive a bonus or special ability based on the type of judgment made.
 
