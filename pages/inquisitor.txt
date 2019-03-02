@@ -52,3 +52,6 @@ You can cast only a certain number of spells of each spell level each day. Your 
 **Spellbook:** You begin play with a spellbook containing any four 0th-level spells plus two 1st-level spells from your spell list. At each new level, you gain two new spells of any spell level or levels that you can cast (based on your new level) for you spellbook. Additionally, at each new spell level you add your domain spells to your spellbook (including 1st level). At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to you spellbook if it is on your spell list.
 
 **Inquisitions (Wis):** Inquisitions grant you the tools necessary for the fight against enemies of the faith. If an inquisition's granted power calls for a saving throw, the DC of the save is equal to 10 + 1/2 your inquisitor level + your Wisdom modifier. Unless otherwise stated, the caster level for granted power spell-like abilities is equal to the inquisitor's class level.
+
+[[module ListPages category="*" order="title" perPage="250" tags="inquisition" separate="no"]]
+* [[[%%name%%|%%title%%]]]
