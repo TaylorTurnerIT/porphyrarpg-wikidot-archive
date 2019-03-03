@@ -2,4 +2,4 @@ title:Sunder
 **Sunder**
 You can attempt to sunder an item held or worn by your opponent as part of an attack action in place of a melee attack.
 
-If your attack is successful, you deal damage to the item normally. Damage that exceeds the object’s Hardness is subtracted from its hit points. If an object has equal to or less than half its total hit points remaining, it gains the broken condition. If the damage you deal would reduce the object to less than 0 hit points, you can choose to destroy it. If you do not choose to destroy it, the object is left with only 1 hit point and the broken condition.
+If your attack is successful, you deal damage to the item normally. Damage that exceeds the object’s Hardness is subtracted from its hit points. If an object has equal to or less than half its total hit points remaining, it gains the [[[broken]]] condition. If the damage you deal would reduce the object to less than 0 hit points, you can choose to destroy it. If you do not choose to destroy it, the object is left with only 1 hit point and the [[[broken]]] condition.
