@@ -1,6 +1,8 @@
 title:Section 15
 This page contains links to the various s15 listings from Open Game Sources.
 
-[[module ListPages category="*" order="title" perPage="250" +tag="s15" separate="no"]]
+-----
+**Paizo**
+[[module ListPages category="*" order="title" perPage="250" tag="+s15 +paizo" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
