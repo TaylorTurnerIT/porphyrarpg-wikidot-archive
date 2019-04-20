@@ -15,9 +15,9 @@ __Offense__
 **Melee** 2 slams +3 (1d3)
 **Space** 2-1/2 ft.; **Reach** 0 ft.
 __Statistics__
-Str 10, Dex 14, Con —, Int —, Wis 1, Cha 1
-Base Atk +1; CMB +1; CMD 11
-SQ construction Points (additional attack, strong), flaws (flammable)
-Special Abilities
-Flammable (Ex, +1 CP) The object gains vulnerability to fire.
-Strong (Ex, 1 CP) The object is unusually strong for its size, gaining a +4 bonus to its Strength.
+**Str** 10, **Dex** 14, **Con** —, **Int** —, **Wis** 1, **Cha** 1
+**Base Atk** +1; **CMB** +1; **CMD** 11
+**SQ** construction Points (additional attack, strong), flaws (flammable)
+__Special Abilities__
+**Flammable (Ex, 1 CP)** The object gains vulnerability to fire.
+**Strong (Ex, 1 CP)** The object is unusually strong for its size, gaining a +4 bonus to its Strength.
