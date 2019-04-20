@@ -18,12 +18,12 @@ __Statistics__
 **Base Atk** +4; **CMB** +8; **CMD** 19 (can’t be tripped)
 **Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Athletics]]] +10, [[[Perception]]] +10, [[[Survival]]] +7
-Ecology
-Environment Realms Within (Lithanos)
-Organization solitary
-Treasure none
-Special Abilities
-Vulnerability to Water (Ex) For every 2 gallons of water that hit a sandling or when targeted with effects with the water descriptor, it is slowed (as described by the slow spell) for 1 round.
+__Ecology__
+**Environment** Realms Within (Lithanos)
+**Organization** solitary
+**Treasure** none
+__Special Abilities__
+**Vulnerability to Water (Ex)** For every 2 gallons of water that hit a sandling or when targeted with effects with the water descriptor, it is slowed (as described by the [[[slow]]] spell) for 1 round.
 
 Sandlings are creatures from Lithanos. A sandling in its natural form resembles a mound of sand that covers a 10-foot area. They are most often summoned to the Material Plane by clerics and wizards, though on occasion a sandling slips through a vortex connecting the Elemental Plane of Earth to the Material Plane. Sandlings live on a diet of minerals only and cannot digest plants, herbs, meat, or other substances. Opponents killed by a sandling are left for scavengers.
 
