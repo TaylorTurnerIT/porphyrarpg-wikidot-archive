@@ -3,18 +3,18 @@ title:Warrior Doll
 Animated object
 Tiny [[[construct]]]
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 5
-Defense
-AC 18, flat-footed 16 
+__Defense__
+**AC** 18, flat-footed 16 
 (+2 Dex, +4 natural, +2 size)
-HP 5 each (1d10)
-Fort +0, Ref +2, Will –5
-Defensive Abilities hardness 5; Immune construct traits
-Vulnerable fire
-Offense
-Speed 30 ft.
-Melee 2 slams +3 (1d3)
-Space 2-1/2 ft.; Reach 0 ft.
-Statistics
+**HP** 5 each (1d10)
+**Fort** +0, **Ref** +2, **Will** –5
+**Defensive Abilities** [[[hardness]]] 5; **Immune** construct traits
+**Vulnerable** fire
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +3 (1d3)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
 Str 10, Dex 14, Con —, Int —, Wis 1, Cha 1
 Base Atk +1; CMB +1; CMD 11
 SQ construction Points (additional attack, strong), flaws (flammable)
