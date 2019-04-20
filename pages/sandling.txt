@@ -10,14 +10,14 @@ __Defense__
 **DR** 5/--; **Immune** acid, elemental traits
 **Vulnerable** water
 __Offense__
-Speed 30 ft., burrow 20 ft.
-Melee bite +6 (1d8+4)
-Space 10 ft.; Reach 5 ft
-STATISTICS
-Str 17, Dex 13, Con 13, Int 4, Wis 11, Cha 11
-Base Atk +4; CMB +8; CMD 19 (can’t be tripped)
-Feats Power Attack, Skill Focus (Perception)
-Skills Perception +10
+**Speed** 30 ft., burrow 20 ft.
+**Melee** bite +6 (1d8+4)
+**Space** 10 ft.; **Reach** 5 ft
+__Statistics__
+**Str** 17, **Dex** 13, **Con** 13, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +8; **CMD** 19 (can’t be tripped)
+**Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +10, [[[Perception]]] +10, [[[Survival]]] +7
 Ecology
 Environment Realms Within (Lithanos)
 Organization solitary
