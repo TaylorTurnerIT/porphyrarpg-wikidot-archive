@@ -1,6 +1,6 @@
 title:Grioth
 **Grioth (CR 1)**[[footnote]] [[[The Dragon's Demand]]] [[/footnote]]
-Medium [[[monstrous humanoid]]]
+Medium [[[monstrous humanoid]]] ([[[psionic]]])
 **Init** 14; **Senses** [[[blindsight]]] 20 ft., [[[see in blackness]]]; Notice 16 (20 in blackness)
 __Defense__
 **AC** 14, flat-footed 10 
@@ -28,7 +28,7 @@ __Special Abilities__
 **Mindshock (Su; mind, Cha +2)** When a grioth damages a creature with a [[[voidglass]]] weapon, a surge of the grioth’s violent psychic energy pulses through the weapon, causing an additional 1d4 points of nonlethal damage. On a critical hit, the creature struck must also succeed at a DC 12 Will save or be confused for 1d2 rounds. 
 **Poison (Ex; Con)** Bite—injury; //save// Fort DC 12; //frequency// 1/round for 6 rounds; //effect// shaken for 1 round; //cure// 1 save.
 __Ecology__
-**Environment** underground
+**Environment** underground, void
 **Organization** solitary, pair, gathering (3–6 plus 1 3rd-level [[[cleric]]]), or cult (7–20 plus 2–6 3rd-level [[[clerics]]], 2–4 3rd level [[[barbarians]]], and 1 7th-level [[[cleric]]])
 **Treasure** NPC gear (masterwork [[[voidglass]]] [[[kukri]]], other treasure)
 
