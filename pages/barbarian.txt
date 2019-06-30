@@ -1,0 +1,46 @@
+title:Barbarian
+**Barbarian**
+For some heroes, the rage that lives within them can't be contained. Whether this fury is a product of heritage or of nature, these adventurers have learned to harness it, turning its power against their foes. The primal warriors known as barbarians transform their rage into a potent weapon on a battlefield. Heedless of their wounds and possessed of unstoppable bloodlust, these savage brutes are the embodiment of war.
+
+**Hit Die:** d12.
+**Starting Gold:** 140 gp
+
+**Class Skills**
+Your class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Escape Artist]]] (Dex), [[[Handle Animal]]] (Wis/Cha), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (nature) (Int), [[[Perception]]] (Wis), [[[Ride]]] (Dex), [[[Sap]]] (Str), [[[Scrutiny]]] (Int/Wis), [[[Survival]]] (Wis), and [[[Swim]]] (Str).
+**Skill Ranks per Level:** 4 + Int modifier.
+
+**Table: Barbarian**
+||~ Level||~ BAB||~ Fort||~ Ref ||~ Will||~ Special||
+||1st||	+1||	+2||	+0||	+0||	Fast movement, rage||
+||2nd||	+2||	+3||	+0||	+0||	Rage power, uncanny dodge||
+||3rd	||+3	||+3	||+1	||+1	||Danger sense +1||
+||4th	||+4	||+4	||+1||	+1||	Rage power||
+||5th	||+5	||+4	||+1	||+1||	Improved uncanny dodge||
+||6th||	+6||	+5||	+2||	+2	||Danger sense +2, rage power||
+||7th||	+7||	+5||	+2||	+2||	Damage reduction 1/—||
+||8th||	+8||	+6||	+2||	+2||	Rage power||
+||9th||	+9||	+6||	+3||	+3||	Danger sense +3||
+||10th||	+10||	+3||	+3||	Damage reduction 2/—, rage power||
+||11th||	+11||	+7||	+3||	+3||	Greater rage||
+||12th	||+12||+8	||+4||	+4	||Danger sense +4, rage power||
+||13th	||+13||	+8||	+4	||+4	||Damage reduction 3/—||
+||14th||+14||	+9||	+4	||+4||	Indomitable will, rage power||
+||15th	||+15||	+9||	+5	||+5||	Danger sense +5||
+||16th	||+16||	+10||	+5	||+5||	Damage reduction 4/—, rage power||
+||17th	||+17||	+10||	+5||	+5||	Tireless rage||
+||18th	||+18||	+11||	+6||	+6	||Danger sense +6, rage power||
+||19th	||+19||	+11||	+6||	+6||	Damage reduction 5/—||
+||20th	||+20||	+12||	+6||	+6||	Mighty rage, rage power||
+
+**Class Features**
+The following are the class features of the barbarian.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (unarmed, simple, martial), armor (light, medium), and shields.
+
+**Fast Movement (Ex):** Your base speed is faster than the norm for your race by 10 feet. This benefit applies only when you are wearing medium or lighter armor, and not carrying a heavy load. Apply this bonus before modifying the your speed because of any load carried or armor worn. This bonus stacks with any other bonuses to the your base speed.
+
+**Rage (Ex; Con):** You can call upon inner reserves of strength and ferocity, granting you additional combat prowess. At 1st level, you can rage for a number of rounds per day equal to 4 + your Constitution modifier. For each level after 1st you possess, you can rage for 2 additional rounds per day. Temporary increases to Constitution, such as that gained from [[[bear's endurance]]], do not increase the total number of rounds that you can rage per day. You can enter a rage as a free action. The total number of rounds of rage per day is renewed after resting for 8 hours, although these hours need not be consecutive.
+
+While in a rage, you gain a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws. In addition, you take a –2 penalty to Armor Class. You also gain 2 temporary hit points per Hit Die. These temporary hit points are lost first when a character takes damage, disappear when the rage ends, and are not replenished if you enter a rage again within 1 minute of your previous rage. While in a rage, you cannot use any Charisma-, Dexterity-, or Intelligence-based skill or any ability that requires patience or concentration.
+
+You can end your rage as a free action, and are fatigued for 1 minute after a rage ends. You can't enter a new rage while fatigued or exhausted, but can otherwise enter a rage multiple times per day. If you fall unconscious, your rage immediately ends.
