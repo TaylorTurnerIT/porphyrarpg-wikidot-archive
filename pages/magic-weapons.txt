@@ -3,7 +3,7 @@ title:Magic Weapons
 Magic weapons have enhancement bonuses ranging from +1 to +5. They apply these bonuses to both attack and damage rolls when used in combat. All magic weapons are also masterwork weapons.
 
 Some magic weapons have special abilities. Special abilities count as additional bonuses for determining the market value of the item, but do not modify attack or damage bonuses. A single weapon cannot have a modified bonus higher than +10. A weapon with a special ability must also have at least a +1 enhancement bonus.
-Weapons or ammunition can be made of an unusual material. Roll d%: 01–95 indicates that the item is of a standard sort, and 96–100 indicates that it is made of a special material (see [[[Equipment]]]).
+Weapons or ammunition can be made of an unusual material. Roll d%: 01–95 indicates that the item is of a standard sort, and 96–100 indicates that it is made of a special material.
 
 **Caster Level for Weapons:** The caster level of a weapon is equal to 3 times the enhancement bonus of the weapon or the enhancement bonus of the special ability if it was higher.
 
