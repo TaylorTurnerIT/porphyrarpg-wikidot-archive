@@ -44,3 +44,11 @@ The following are the class features of the barbarian.
 While in a rage, you gain a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws. In addition, you take a –2 penalty to Armor Class. You also gain 2 temporary hit points per Hit Die. These temporary hit points are lost first when a character takes damage, disappear when the rage ends, and are not replenished if you enter a rage again within 1 minute of your previous rage. While in a rage, you cannot use any Charisma-, Dexterity-, or Intelligence-based skill or any ability that requires patience or concentration.
 
 You can end your rage as a free action, and are fatigued for 1 minute after a rage ends. You can't enter a new rage while fatigued or exhausted, but can otherwise enter a rage multiple times per day. If you fall unconscious, your rage immediately ends.
+
+**Rage Powers (Ex):** As you gain levels, you learn to use your rage in new ways. At 2nd level and every 2 levels thereafter, you gain a rage power. You gain the benefit of rage powers only while raging. Some of these powers are always active during a rage, and others require you to take an action to use them. Unless otherwise noted, you cannot select an individual power more than once.
+
+Some of the following rage powers are stances. Activating a stance rage power is a move action. You can't have more than one stance rage power active at a time. If you activate a stance rage power while another one is active, the current stance immediately ends. The stance can be intentionally ended at the beginning of your turn as a free action; otherwise, it lasts until the rage ends.
+
+[[module ListPages category="*" order="title" perPage="250" tag="rage-power" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
