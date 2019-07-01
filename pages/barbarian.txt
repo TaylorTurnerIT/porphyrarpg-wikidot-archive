@@ -52,3 +52,22 @@ Some of the following rage powers are stances. Activating a stance rage power is
 [[module ListPages category="*" order="title" perPage="250" tag="rage-power" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Uncanny Dodge (Ex):** At 2nd level, you gain the ability to react to danger before your senses would normally allow you to do so. You cannot be caught flat-footed, nor do you lose your Dexterity bonus to AC if immobilized. You can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against you.
+
+If you already have uncanny dodge from a different class, you automatically gains improved uncanny dodge instead.
+
+**Danger Sense (Ex):** At 3rd level, you gain a +1 bonus on Reflex saves to avoid traps and a +1 dodge bonus to AC against attacks by traps. In addition, you gain a +1 bonus on [[[Perception]]] checks to avoid being surprised by a foe. These bonuses increase by 1 every 3 levels thereafter (to a maximum of +6 at 18th level). This ability counts as trap sense for any feat or class prerequisite, and can be replaced by any archetype class feature that replaces trap sense. The bonuses gained from this ability stack with those gained from trap sense.
+
+**Improved Uncanny Dodge (Ex):** At 5th level, you can no longer be flanked. This defense denies enemies the ability to sneak attack you by flanking you, unless the attacker has at least 4 more levels in a class that provides sneak attack than the you have barbarian levels.
+
+If you also have uncanny dodge from another class, levels from the classes that grant uncanny dodge stack to determine the minimum level required to flank you.
+
+**Damage Reduction (Ex):** At 7th level, you gain damage reduction. Each time you take damage from a weapon or natural attack, subtract 1 from the damage taken. At 10th level and every 3 levels thereafter, this damage reduction rises by 1 point (up to 5 points at 19th level). Damage reduction can reduce damage to 0, but not below 0.
+
+**Greater Rage (Ex):** At 11th level, a barbarian's bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saves while raging increases to +3. In addition, the amount of temporary hit points gained when entering a rage increases to 3 per Hit Die.
+
+**Indomitable Will (Ex):** At 14th level, you gain a +4 bonus on Will saves to resist enchantment spells while raging. This bonus stacks with all other modifiers, including the morale bonus on Will saves you gain during your rage.
+
+**Tireless Rage (Ex):** At 17th level, you are no longer fatigued at the end of your rage. 
+**Mighty Rage (Ex):** At 20th level, your bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saves while raging increases to +4. In addition, the amount of temporary hit points gained when entering a rage increases to 4 per Hit Die.
