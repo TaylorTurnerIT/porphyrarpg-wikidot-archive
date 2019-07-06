@@ -16,3 +16,46 @@ Your class skills are [[[Autohypnosis]]] (Wis), [[[Heal]]] (Wis), [[[Handle Anim
 **Brujo**
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||||||||||||||~  Spells per Day||
 |||||||||||| ||~ 1||~ 2||~  3||~  4||~ 5||~  6||~  7||~  8||~  9||
+||1st|| +0|| +2|| +0|| +2 ||Cabal, cantrips, cursed strike, curse pool, eschew materials||3 ||—|| — ||—|| —|| — ||— ||— ||—||
+||2nd ||+1|| +3 ||+0 ||+3 ||Cursed bond ||4 ||— ||— ||— ||— ||— ||— ||— ||—||
+||3rd ||+2 ||+3 ||+1|| +3|| Steal image ||5 ||— ||— ||—|| — ||— ||— ||— ||—||
+||4th ||+3 ||+4 ||+1 ||+4 ||Animal shape ||1/day|| 6|| 3 ||— ||— ||—|| — ||— ||— ||—||
+||5th ||+3|| +4|| +1|| +4|| Bonus feat|| 6|| 4 ||— ||— ||— ||—|| —|| —|| —||
+||6th ||+4 ||+5 ||+2 ||+5 ||Improved cursed bond ||6 ||5 ||3 ||—|| —|| — ||— ||— ||—||
+||7th ||+5 ||+5 ||+2 ||+5 ||Animal shape 2/day ||6 ||6 ||4 ||— ||— ||— ||— ||— ||—||
+||8th ||+6 ||+6 ||+2 ||+6 ||Borrow body ||6 ||6 ||5 ||3|| — ||— ||— ||— ||—||
+||9th ||+6 ||+6 ||+3 ||+6 ||Cabal power, cursed strike (100 ft.)||6|| 6|| 6|| 4|| —|| —|| —|| —|| —||
+||10th|| +7|| +7|| +3|| +7|| Animal shape 3/day ||6|| 6|| 6|| 5|| 3|| —|| —|| —|| —||
+||11th ||+8 ||+7 ||+3|| +7|| Bonus feat ||6 ||6 ||6 ||6 ||4 ||— ||— ||— ||—||
+||12th ||+9 ||+8 ||+4 ||+8 ||Steal body ||6 ||6 ||6 ||6 ||5|| 3|| —|| —|| —||
+||13th ||+9 ||+8 ||+4 ||+8 ||Animal shape 4/day ||6 ||6 ||6 ||6 ||6 ||4 ||— ||— ||—||
+||14th ||+10|| +9 ||+4 ||+9 ||Greater cursed bond ||6 ||6 ||6 ||6 ||6 ||5|| 3|| —|| —||
+||15th ||+11|| +9 ||+5 ||+9 ||Borrow body 2/day ||6|| 6|| 6|| 6|| 6|| 6|| 4|| —||—||
+||16th ||+12|| +10|| +5|| +10|| Animal shape 5/day ||6|| 6|| 6|| 6|| 6|| 6|| 5|| 3|| —||
+||17th ||+12|| +10|| +5|| +10|| Bonus feat|| 6|| 6|| 6|| 6|| 6|| 6|| 6|| 4|| —||
+||18th ||+13|| +11|| +6 ||+11 ||Cabal power, cursed strike (400 ft.) ||6 ||6 ||6 ||6 ||6 ||6 ||6 ||5 ||3||
+||19th ||+14||+11 ||+6|| +11 ||Greater image ||6|| 6|| 6|| 6|| 6|| 6|| 6|| 6|| 4||
+||20th ||+15|| +12|| +6|| +12|| Animal shape (at will, [[[pass without trace]]])|| 6 ||6 ||6 ||6 ||6|| 6|| 6|| 6|| 6||
+
+
+**Class Features**
+The following are class features of the brujo.
+
+**Weapon and Armor Proficiency:** You are proficient with all weapons (simple, hand crossbow, hand axe, throwing axe, truncheon, short sword, natural weapons).
+
+**Cabals (Ex, Sp, Su):** Cabals among the extremely loose brotherhood of brujo give direction to the temperament of these fractious mages of the wild, a means to define themselves, and that which they wish to control, and that which they hate and wish to destroy. What may be the only inviolable rule in the collectivity of brujo is that one must never fight (directly, anyway) a fellow member of one’s cabal. Each cabal starts play with a specialty ability that increases in power at 9th and 18th levels. Using these powers is a swift action. The totem animal for each cabal can be spoken to by members of that cabal as if they had speak with animals (for that species only) and, at 4th level and higher can be assumed
+with the animal shape ability as a free action, instead of a standard one. The elemental weakness incurred by all cabals influences a direction for that cabal’s hatred, and causes them to suffer accordingly: 
+* Air (vulnerable to electricity, -2 to saving throws against spells with the air or electricity descriptors). 
+* Earth (vulnerable to acid, -2 to saving throws against spells with the acid or earth descriptors). 
+* Fire (vulnerable to fire, -2 to saving throws against spells with the fire descriptors). 
+* Metal (vulnerable to sonic, -2 to saving throws against spells with the metal or sonic descriptors).
+* Water ([[[vulnerable]]] to cold, -2 to saving throws against spells with the cold or water descriptors). 
+* Wood ([[[vulnerable]]] to radiant, -2 to saving throws against spells with the radiant or wood descriptors).
+
+[[module ListPages category="*" order="title" perPage="250" tag="rage-power -stance" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Cantrips (Cha):** Brujo can prepare a number of cantrips, or 0-level spells, each day, as noted on Table: Brujo Spells Known. These spells are cast like any other spell, but they are not expended when cast and may be used again. 
+
+**Curse Pool (Su; Cha):** A brujo uses points from his curse pool to fuel his cursed strikes and some other abilities. A brujo starts play with a curse pool of 3 points plus his Charisma modifier, and adds 2 points every level after level 1. This pool renews when the brujo prepares spells slots for the day.
