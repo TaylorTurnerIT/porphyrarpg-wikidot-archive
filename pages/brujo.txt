@@ -43,8 +43,8 @@ The following are class features of the brujo.
 
 **Weapon and Armor Proficiency:** You are proficient with all weapons (simple, hand crossbow, hand axe, throwing axe, truncheon, short sword, natural weapons).
 
-**Cabals (Ex, Sp, Su):** Cabals among the extremely loose brotherhood of brujo give direction to the temperament of these fractious mages of the wild, a means to define themselves, and that which they wish to control, and that which they hate and wish to destroy. What may be the only inviolable rule in the collectivity of brujo is that one must never fight (directly, anyway) a fellow member of one’s cabal. Each cabal starts play with a specialty ability that increases in power at 9th and 18th levels. Using these powers is a swift action. The totem animal for each cabal can be spoken to by members of that cabal as if they had speak with animals (for that species only) and, at 4th level and higher can be assumed
-with the animal shape ability as a free action, instead of a standard one. The elemental weakness incurred by all cabals influences a direction for that cabal’s hatred, and causes them to suffer accordingly: 
+**Cabals (Ex, Sp, Su):** Cabals among the extremely loose brotherhood of brujo give direction to the temperament of these fractious mages of the wild, a means to define themselves, and that which they wish to control, and that which they hate and wish to destroy. What may be the only inviolable rule in the collectivity of brujo is that one must never fight (directly, anyway) a fellow member of one’s cabal. Each cabal starts play with a specialty ability that increases in power at 9th and 18th levels. Using these powers is a swift action. The totem animal for each cabal can be spoken to by members of that cabal as if they had speak with animals (for that species only) and, at 4th level and higher can be assumed with the animal shape ability as a free action, instead of a standard one. The elemental weakness incurred by all cabals influences a direction for that cabal’s hatred, and causes them to suffer accordingly: 
+
 * Air ([[[vulnerable]]] to electricity, -2 to saving throws against spells with the air or electricity descriptors). 
 * Earth ([[[vulnerable]]] to acid, -2 to saving throws against spells with the acid or earth descriptors). 
 * Fire ([[[vulnerable]]] to fire, -2 to saving throws against spells with the fire descriptors). 
@@ -56,14 +56,14 @@ with the animal shape ability as a free action, instead of a standard one. The e
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-**Cantrips (Cha):** Brujo can prepare a number of cantrips, or 0-level spells, each day, as noted on Table: Brujo Spells Known. These spells are cast like any other spell, but they are not expended when cast and may be used again. 
+**Cantrips (Cha):** You can prepare a number of cantrips, or 0-level spells, each day, as noted on Table: Brujo Spells Known. These spells are cast like any other spell, but they are not expended when cast and may be used again. 
 
-**Curse Pool (Su; Cha):** A brujo uses points from his curse pool to fuel his cursed strikes and some other abilities. A brujo starts play with a curse pool of 3 points plus his Charisma modifier, and adds 2 points every level after level 1. This pool renews when the brujo prepares spells slots for the day.
+**Curse Pool (Su; Cha):** You use points from your curse pool to fuel your cursed strikes and some other abilities. You start play with a curse pool of 3 points plus your Charisma modifier, and adds 2 points every level after level 1. This pool renews when you renew your spells slots for the day.
 
-**Cursed Strike (Su; curse; Cha):** Perhaps even more fearsome than their spellcasting ability is the brujo ability to focus their ire to curse targets. By expending point(s) from their curse pool they can inflict penalties to attack rolls, armor class, and skill checks of their enemies on a one for one basis, up to a penalty equal to half the brujo’s level (minimum 1). The curse lasts 1 minute per brujo level.
+**Cursed Strike (Su; curse; Cha):** Perhaps even more fearsome than their spellcasting ability is your ability to focus your ire to curse targets. By expending point(s) from your curse pool you can inflict penalties to attack rolls, armor class, and skill checks of your enemies on a one for one basis, up to a penalty equal to half the your level (minimum 1). The curse lasts 1 minute per brujo level.
 
-The brujo can use a cursed strike as an immediate action when making a melee attack or melee caster check, before the attack is rolled. If used in melee the target receives no save against the curse, but the curse fails on a miss and wastes the points from the curse pool. 
+You can use a cursed strike as an immediate action when making a melee attack or melee caster check, before the attack is rolled. If used in melee the target receives no save against the curse, but the curse fails on a miss and wastes the points from the curse pool. 
 
-At 1st level, the brujo may make a cursed strike at a range of 30 ft. When used at range the target may make a Will save to negate the effect. At 9th level, the ranged curse can be used at a range of 100 ft. At 18th level the maximum range is 400 ft.
+At 1st level, you may make a cursed strike at a range of 30 ft. When used at range the target may make a Will save to negate the effect. At 9th level, the ranged curse can be used at a range of 100 ft. At 18th level the maximum range is 400 ft.
 
-**Eschew Materials:** A brujo gains [[[Eschew Materials]]] as a bonus feat at 1st level.
+**Eschew Materials:** You gain [[[Eschew Materials]]] as a bonus feat at 1st level.
