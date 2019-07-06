@@ -73,3 +73,36 @@ At 1st level, you may make a cursed strike at a range of 30 ft. When used at ran
 You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on //Table: Brujo//. In addition, you receive bonus spells per day if you have a high Charisma score. Your selection of spells is extremely limited. You begin play knowing 4 0-level spells and 2 1st level spells of his choice. At each brujo level, you gain one or more new spells, as indicated on //Table: Brujo Spells Known//. Unlike spells per day, the number of spells you know is not affected by your Charisma score; the numbers on //Table: Brujo Spells Known// are fixed.
 
 Upon reaching 4th level, and at every even-numbered level after that, you can choose to learn a new spell in place of one you already know. In effect, you lose the old spell in place of the new one. The spell’s level must be the same as the one being exchanged. You may swap out only a single spell at any given level, and must choose whether or not to swap the spell at the same time that you gain spells known for the level.
+
+||||||||||||||||||||||~ Brujo Spells Known||
+||~ Level||~  0th||~  1st||~  2nd||~  3rd||~  4th||~  5th||~  6th||~  7th||~ 8th||~  9th||
+||1st|| 4|| 2|| — ||— ||— ||—|| —|| — ||— ||—||
+||2nd ||5 ||2 ||— ||— ||— ||— ||— ||— ||— ||—||
+||3rd ||5 ||3 ||— ||— ||— ||— ||— ||— ||— ||—||
+||4th|| 6 ||3 ||1|| —|| —|| —|| —|| —|| —|| —||
+||5th ||6 ||4 ||2|| — ||— ||— ||— ||— ||—|| —||
+||6th|| 7|| 4 ||2 ||1 ||— ||— ||— ||— ||—|| —||
+||7th ||7 ||5|| 3|| 2|| —|| —|| — ||— ||— ||—||
+||8th ||8 ||5 ||3 ||2 ||1 ||— ||— ||— ||— ||—||
+||9th ||8 ||5 ||4 ||3 ||2 ||— ||— ||— ||— ||—||
+||10th ||9 ||5 ||4 ||3 ||2 ||1|| —|| —|| —|| —||
+||11th ||9 ||5 ||5|| 4|| 3|| 2|| —|| —|| —|| —||
+||12th ||9 ||5 ||5 ||4|| 3 ||2 ||1 ||— ||—|| —||
+||13th ||9 ||5 ||5 ||4 ||4 ||3|| 2|| —|| —|| —||
+||14th ||9|| 5|| 5|| 4 ||4 ||3|| 2 ||1|| — ||—||
+||15th ||9 ||5 ||5|| 4|| 4|| 4|| 3|| 2|| —|| —||
+||16th ||9|| 5|| 5|| 4|| 4|| 4|| 3|| 2|| 1|| —||
+||17th ||9 ||5 ||5 ||4 ||4 ||4 ||3 ||3 ||2|| —||
+||18th ||9|| 5|| 5|| 4|| 4|| 4|| 3|| 3|| 2|| 1||
+||19th ||9 ||5 ||5 ||4 ||4 ||4 ||3|| 3|| 3|| 2||
+||20th ||9 ||5 ||5|| 4|| 4|| 4 ||3 ||3 ||3|| 3||
+
+**Magic Consumption (Ex):** You may consume the magic of a potion or scroll as a full-round action. The magic you consume can be used for one of two purposes:
+
+# You can use the magic to restore lost curse points on a point per spell level basis
+# You can exchange the spell stored in the potion or scroll with one of your known spells if it is on your spell list.
+
+**Cursed Bond (Ex or Sp): **At 2nd level a you form a cursed bond of shared ire. This bond takes the form of a bonded fetish. 
+
+Your bond with a fetish imbues a set of homemade objects with the power to protect yourself. The fetish grants DR 1/magic to the brujo until you fail a saving throw vs. a spell specifically targeted at him,
+whereupon the fetish will negate the spell or effect. The fetish then becomes inert until the next time the you renew your spell slots. The fetish can negate spells of any spell level the you can cast, a higher-level spell does not trigger the fetish. Spells that the brujo voluntarily fail his saving throw against do not activate the fetish. The fetish is a set of small talismans and trophies the brujo collects over time. It cannot be sundered as it is not a single object, but if all the brujo’s fetishes are taken, it takes him one hour each day over a week’s time to create enough new ones to activate the ability again. Fetishes have no monetary cost.
