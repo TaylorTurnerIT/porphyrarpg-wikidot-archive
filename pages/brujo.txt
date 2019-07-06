@@ -105,3 +105,21 @@ Upon reaching 4th level, and at every even-numbered level after that, you can ch
 **Cursed Bond (Ex or Sp):** At 2nd level a you form a cursed bond of shared ire. This bond takes the form of a bonded fetish. 
 
 Your bond with a fetish imbues a set of homemade objects with the power to protect yourself. The fetish grants DR 1/magic to the brujo until you fail a saving throw vs. a spell specifically targeted at him, whereupon the fetish will negate the spell or effect. The fetish then becomes inert until the next time the you renew your spell slots. The fetish can negate spells of any spell level the you can cast, a higher-level spell does not trigger the fetish. Spells that the brujo voluntarily fail his saving throw against do not activate the fetish. The fetish is a set of small talismans and trophies the brujo collects over time. It cannot be sundered as it is not a single object, but if all the brujo’s fetishes are taken, it takes him one hour each day over a week’s time to create enough new ones to activate the ability again. Fetishes have no monetary cost.
+
+**Steal Image (Su):** An iconic power of the brutish brujo is the ability to capture the image of an opponent, which gives the brujo protection from them for a time. You capture these images on small fetishes on yourself, tiny statuettes or framed pictures. At 3rd level, you can own 1 image fetish, and create and own another for every 3 levels past 3rd, to a maximum of 6 at 18th level. Image fetishes are created with a full-round action when in the presence of a member of a monster type or subtype and give a +2 profane bonus to armor class and attack rolls against creatures of that type. A stolen image has hardness 3 and 1 hit point; lost or destroyed images can be replaced up to the brujo’s maximum.
+
+**Animal Shape (Su):** At 4th level, you gain the ability to turn himself into any Small or Medium animal and back again once per day. Your options for new forms  include all creatures with the animal type. This ability functions as a [[[beast shape I]]] spell, except as noted here. The effect lasts for 1 hour per brujo level, or until you change back. Changing form is a standard action that doesn’t provoke an attack of opportunity. The form chosen must be one you are familiar with. You lose his ability to speak while in animal form because he is limited to the sounds a normal animal can make, but you can communicate with other animals of the same general grouping as the new form; you cannot cast spells. 
+
+You can use this ability once per day at 4th level, and an additional time per day for every three levels of brujo, to a maximum of five times per day at 16th level. At 20th level, you can assume animal form at will, and gains the power of [[[pass without trace]]] in animal form. At 7th level, you can use animal shape as [[[beast shape II]]] to change into a Large or Tiny animal. At 10th level, you can use animal shape as [[[beast shape III]]] to change into a Huge or Diminutive animal.
+
+**Bonus Feat:** At levels 5, 11 and 16, you gain a bonus feat from the Item Creation or the Metamagic feat list. You must meet all prerequisites for the bonus feat.
+
+**Improved Cursed Bond:** At 6th level your fetish’s DR becomes 2/silver, and it can absorb two spells per day before going inert.
+
+**Greater Cursed Bond:** At 14th level, your fetish’s DR becomes 3/adamantine, and his fetish will negate three spells per day.
+
+**Borrow Body (Sp):** At 8th level, a brujo can use [[[marionette possession]]] as a spell-like power once per day as a swift action, and can use it an additional time per day at 15th level. Any creature summoned by the brujo count as willing targets. A summoned creature possessed by this effect has the duration of the summoning extended to the duration of the possession.
+
+**Steal Body (Sp):** At 12th level, a brujo can use [[[possession]]] as a spell-like ability.
+
+**Greater Image (Su):** At 19th level, the bonuses to armor class and attack rolls granted by the steal image class ability increase to +4.
