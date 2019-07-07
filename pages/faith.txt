@@ -8,7 +8,8 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Duchess Hadriel||Unmarried female aristocrats, social climbers, bureaucrats||	[[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[retribution-domain|Retribution]]], [[[trickery-domain|Trickery]]]||	Sickle||	Negative||
 ||Duke Ibolis||	Hermits, misanthropes, schizophrenics	||[[[fear-domain|Fear]]], [[[night-domain|Night]]], [[[time-domain|Time]]], [[[void-domain|Void]]]||	any (selected at 1st level)	||Negative||
 ||Duke Mastema||	Gladiators, mercenaries, privateers||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[strength-domain|Strength]]], [[[war-domain|War]]]||	Trident and net||	Negative||
-||Duke Melektus	||Architects, doctors, courtiers and sadists, necromancers||	Healing, (3 missing)	||Lance	||Either||
+||Duke Melektus	||Architects, doctors, courtiers and sadists, necromancers||[[[healing-domain|Healing]]], [[[disease-domain|Disease]]], [[[dream-domain|Dream]]], [[[undead-domain|Undead]]]	||Lance	||Either||
+
 ||Lord Sathax	||All devil-worshippers, lawful evil rulers and aristocrats||Knowledge, Nobility (2 missing)||	Heavy flail	||Negative||
 ||Prince Kram-Hotep||	Bankers, builders, slavers	||Artifice, Cold, (2 missing)||	Whip	||Negative||
 ||The Chained Queen||	Police, jailers, bounty hunters||	Community, (3 missing)	||Garrote||	Negative||
