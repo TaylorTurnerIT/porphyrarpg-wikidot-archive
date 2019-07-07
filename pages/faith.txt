@@ -45,20 +45,22 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 -----
 ++ Protean Lords
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Amaelianesses||Farmers, healers, Artisans||	[[[healing-domain|Healing]]], Protection, Sun (1 missing)||	Longspear||	Positive||
-||A’sevelix||	Dragons, executioners, iconoclasts	||(1 missing) [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],[[[destruction-domain|Destruction]]], Scalykind	||Scythe||	Negative||
-||Jassisifrax	||Writers, missionaries, orators||	[[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], (1 missing)  [[[knowledge-domain|Knowledge]]], Sun	||Bladed scarf||	Either||
-||Kekissendri	||Anarchists, assassin guilds, rebels	||(1 missing)  [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], War||	Scimitar||	Either||
-||Ressiheksis	||Ascetics, scholars, seers	||(1 missing)  [[[knowledge-domain|Knowledge]]], Rune, Void||Qu[[[art-domain|Art]]]erstaff||	Either||
-||Sessenaileama||	Arsonists, martyrs, soldiers||	(1 missing)  Darkness, [[[destruction-domain|Destruction]]], [[[fire-domain|fire]]]	||Greatsword	||Negative||
-||Solekniamendra	||Saboteurs, burrowing creatures, lepers||	(1 missing)  Darkness, [[[destruction-domain|Destruction]]], [[[e[[[art-domain|Art]]]h-domain|E[[[art-domain|Art]]]h]]]||	Knucke axe	||Negative||
-||Vestrivissia||Adventurers, gamblers, thieves||	(1 missing)  [[[luck-domain|Luck]]], [[[glory-domain|Glory]]], Trickery||	Rapier	||Positive||
+||Amaelianesses||Farmers, healers, artisans||[[[healing-domain|Healing]]], [[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[sun-domain|Sun]]]||Longspear||Positive||
+||A’sevelix||Dragons, executioners, iconoclasts||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[war-domain|War]]]||Scythe||Negative||
+||Jassisifrax||Writers, missionaries, orators||[[[art-domain|Art]]], [[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[sun-domain|Sun]]]||Bladed scarf||Either||
+||Kekissendri||Anarchists, assassin guilds, rebels	||(1 missing)  [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Scimitar||Either||
+||Ressiheksis||Ascetics, scholars, seers||[[fate-domain|Fate]]],  [[[knowledge-domain|Knowledge]]], [[[rune-domain|Rune]]], [[[void-domain|Void]]]||Quarterstaff||	Either||
+||Sessenaileama||Arsonists, martyrs, soldiers||[[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[fire-domain|fire]]], [[[night-domain|Night]]]	||Greatsword ||Negative||
+||Solekniamendra	||Saboteurs, burrowing creatures, lepers|| [[[disease-Domain]]], [[[destruction-domain|Destruction]]], [[[eart-domain|Earth]]], [[[night-domain|Night]]]||Knucke axe||Negative||
+||Vestrivissia||Adventurers, gamblers, thieves||	[[[luck-domain|Luck]]], [[[glory-domain|Glory]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Rapier||Positive||
+
+
 ||Y’malikorim	||Alchemists, constructs, craftsmen||	[[[artifice-domain|Artifice]]], (1 missing)  [[[magic-domain|magic]]], Trickery||	Light hammer	||Either||
 ||Y’Tinasni	||Artists, astrologers, madmen	||(1 missing)  [[[Madness-domain|Madness]]], Water, Void||	Morningstar	||Either||
 ||Zaelendris	||Ghosts, undertakers, necromancers||	(1 missing)  [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],[[[magic-domain|magic]]], Repose	||Light pick||	Either||
 ||Zelasindrillis||	Bards, flyers, illuminati, wanderers||	Air, (1 missing)  [[[magic-domain|magic]]], Travel||	Composite longbow||	Either||
-
-**Psychopomp Ushers**
+-----
+++ Psychopomp Ushers
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||Anguta	||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]], [[[strength-domain|Strength]]], Water||	Hooked axe||	Either||
 ||Anubis	||Anpur, gnolls, zendiqi||	[[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]], Protection, Repose, War	||Flail||	Either||
