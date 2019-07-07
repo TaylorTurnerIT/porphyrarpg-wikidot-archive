@@ -3,7 +3,7 @@ title:Crocodile
 
 **Crocodile (CR 2)**
 Large [[[animal]]]
-**Init** +1; **Senses** [[[low-light vision]]]; Notice 20
+**Init** 11; **Senses** [[[low-light vision]]]; Notice 20
 __Defense__
 **AC** 14, flat-footed 13 
 (+1 Dex, +4 natural, –1 size)
