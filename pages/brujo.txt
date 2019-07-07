@@ -51,7 +51,7 @@ The following are class features of the brujo.
 * Metal ([[[vulnerable]]] to sonic, -2 to saving throws against spells with the metal or sonic descriptors).
 * Water ([[[vulnerable]]] to cold, -2 to saving throws against spells with the cold or water descriptors). 
 * Wood ([[[vulnerable]]] to radiant, -2 to saving throws against spells with the radiant or wood descriptors).
-
+-----
 [[module ListPages category="*" order="title" perPage="250" tag="cabal" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
