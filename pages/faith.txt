@@ -16,14 +16,15 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 
 **Demon Lords**
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Ayporos||Addicts, administrators, embezzlers, smugglers||	[[[knowledge-domain|Knowledge]]], Repose (2 missing)||	Spear||	Negative||
-||Balakor	||Living ghouls, necromancers, refugees of Bhaal-aak||	Darkness, [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],Ruins (1 missing)||	Light hammer||	Negative||
-||Buer||The dying, the maimed, poachers||[[[animal-domain|Animal]]], [[[healing-domain|Healing]]] (2 missing)||Starknife||	Negative||
-||The Dark Mistress||	Evening Shade assassins, fetchlings, skulks, residents of Shadowlight||	[[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], [[[e[[[art-domain|Art]]]h-domain|E[[[art-domain|Art]]]h]]], (2 missing)||	Any light slashing weapon||	Negative||
-||Gomm-Thog||	Bugbears, cave giants, goblins, orcs, trolls||	[[[strength-domain|Strength]]] (3 missing)	||Greatclub	||Negative||
-||Karzerothine||	Drow, half-drow, driders, sentient vermin, and those who dwell below.||	Darkness, Verminkind (2 missing)||	Heavy flail	||Negative||
-||Lord of Many Forms||	Dopplegangers, oozes, wizards of the transmutation school||	(3 missing), Trickery	||Unarmed strike|| Negative||	
-||Morcheox||	Apocalyptics, astronomers, lycanthropes	||[[[fire-domain|fire]]], Void (2 missing)	||Bola	||Negative||
+||Ayporos||Addicts, administrators, embezzlers, smugglers||[[[disease-domain|Disease]]], [[[knowledge-domain|Knowledge]]], [[[plant-domain|Plant]]], [[[repose-domain|Repose]]]||	Spear||	Negative||
+||Balakor	||Living ghouls, necromancers, refugees of Bhaal-aak||[[[death-domain|Death]]], [[[Destruction-domain|Destruction]]], [[[Earth-domain|Earth]]], [[[undead-domain|Undead]]]||Light hammer||	Negative||
+||Buer||The dying, the maimed, poachers||[[[animal-domain|Animal]]], [[[healing-domain|Healing]]],[[[renewal-domain|Renewal]]], [[[wood-domain|Wood]]]||Starknife||Negative||
+||The Dark Mistress||Evening Shade assassins, fetchlings, skulks, residents of Shadowlight||	[[[charm-domain|Charm]]], [[[eart-domain|Earth]]], [[[glory-domain|Glory]]], [[[night-domain|Night]]]||Any light slashing weapon||Negative||
+||Gomm-Thog||Bugbears, cave giants, goblins, orcs, trolls||[[[destruction-domain|Destruction]]], [[[strength-domain|Strength]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]||Greatclub||Negative||
+||Karzerothine||	Drow, half-drow, driders, sentient vermin, and those who dwell below.||[[[animal-domain|Animal]]], [[[magic-domain|Magic]]], [[[night-domain|Night]]], [[[vermin-domain|Vermin]]]||Heavy flail	||Negative||
+||Lord of Many Forms||Dopplegangers, oozes, wizards of the transmutation school||[[[liberation-domain|Liberation]]], [[[luck-domain|Luck]]], [[[Madness-domain|Madness]]], [[[trickery-domain|Trickery]]]||Unarmed strike|| Negative||	
+||Morcheox||	Apocalyptics, astronomers, lycanthropes	||[[[fire-domain|fire]]], [[[night-domain|Night]]], [[[travel-domain|Travel]]], [[[void-domain|Void]]]||Bola||Negative||
+
 ||Naehemoth	||Berserkers, madmen, seekers of forbidden lore||	Darkness, [[[Madness-domain|Madness]]] (2 missing)||	Machete	||Negative||
 ||Pasiphae||	Evil wizards and bards, cheaters and philanderers, trapbuilders, dwarves||	[[[artifice-domain|Artifice]]], [[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], (2 missing)||	Dwarven double waraxe||	Negative||
 ||Pazuzu	||Antipaladins, harpies, tengus	||Air, [[[animal-domain|Animal]]], (2 missing)	||Longbow||	Negative||
