@@ -10,59 +10,61 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Duke Mastema||	Gladiators, mercenaries, privateers||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[strength-domain|Strength]]], [[[war-domain|War]]]||	Trident and net||	Negative||
 ||Duke Melektus	||Architects, doctors, courtiers and sadists, necromancers||[[[healing-domain|Healing]]], [[[disease-domain|Disease]]], [[[dream-domain|Dream]]], [[[undead-domain|Undead]]]	||Lance	||Either||
 
-||Lord Sathax	||All devil-worshippers, lawful evil rulers and aristocrats||Knowledge, Nobility (2 missing)||	Heavy flail	||Negative||
-||Prince Kram-Hotep||	Bankers, builders, slavers	||Artifice, Cold, (2 missing)||	Whip	||Negative||
-||The Chained Queen||	Police, jailers, bounty hunters||	Community, (3 missing)	||Garrote||	Negative||
+||Lord Sathax	||All devil-worshippers, lawful evil rulers and aristocrats||[[[[[[knowledge-domain|Knowledge]]]-domain|[[[knowledge-domain|Knowledge]]]]]], [[[mind-domain|Mind]]], [[[nobility-domain|Nobility]]], [[[strength-domain|Strength]]]||	Heavy flail	||Negative||
+
+||Prince Kram-Hotep||	Bankers, builders, slavers	||[[[artifice-domain|Artifice]]], Cold, (2 missing)||	Whip	||Negative||
+||The Chained Queen||	Police, jailers, bounty hunters||	[[[community-domain|Community]]], (3 missing)	||Garrote||	Negative||
 
 **Demon Lords**
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Ayporos||Addicts, administrators, embezzlers, smugglers||	Knowledge, Repose (2 missing)||	Spear||	Negative||
-||Balakor	||Living ghouls, necromancers, refugees of Bhaal-aak||	Darkness, Death, Ruins (1 missing)||	Light hammer||	Negative||
-||Buer||The dying, the maimed, poachers||Animal, Healing (2 missing)||Starknife||	Negative||
-||The Dark Mistress||	Evening Shade assassins, fetchlings, skulks, residents of Shadowlight||	Charm, Earth, (2 missing)||	Any light slashing weapon||	Negative||
-||Gomm-Thog||	Bugbears, cave giants, goblins, orcs, trolls||	Strength (3 missing)	||Greatclub	||Negative||
+||Ayporos||Addicts, administrators, embezzlers, smugglers||	[[[knowledge-domain|Knowledge]]], Repose (2 missing)||	Spear||	Negative||
+||Balakor	||Living ghouls, necromancers, refugees of Bhaal-aak||	Darkness, [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],Ruins (1 missing)||	Light hammer||	Negative||
+||Buer||The dying, the maimed, poachers||[[[animal-domain|Animal]]], [[[healing-domain|Healing]]] (2 missing)||Starknife||	Negative||
+||The Dark Mistress||	Evening Shade assassins, fetchlings, skulks, residents of Shadowlight||	[[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], [[[e[[[art-domain|Art]]]h-domain|E[[[art-domain|Art]]]h]]], (2 missing)||	Any light slashing weapon||	Negative||
+||Gomm-Thog||	Bugbears, cave giants, goblins, orcs, trolls||	[[[strength-domain|Strength]]] (3 missing)	||Greatclub	||Negative||
 ||Karzerothine||	Drow, half-drow, driders, sentient vermin, and those who dwell below.||	Darkness, Verminkind (2 missing)||	Heavy flail	||Negative||
 ||Lord of Many Forms||	Dopplegangers, oozes, wizards of the transmutation school||	(3 missing), Trickery	||Unarmed strike|| Negative||	
-||Morcheox||	Apocalyptics, astronomers, lycanthropes	||Fire, Void (2 missing)	||Bola	||Negative||
-||Naehemoth	||Berserkers, madmen, seekers of forbidden lore||	Darkness, Madness (2 missing)||	Machete	||Negative||
-||Pasiphae||	Evil wizards and bards, cheaters and philanderers, trapbuilders, dwarves||	Artifice, Charm, (2 missing)||	Dwarven double waraxe||	Negative||
-||Pazuzu	||Antipaladins, harpies, tengus	||Air, Animal, (2 missing)	||Longbow||	Negative||
-||Tajam’muhur	||Slum dwellers, tribal humanoids, vandals||	Destruction, (3 missing)||	Whip||	Negative||
+||Morcheox||	Apocalyptics, astronomers, lycanthropes	||[[[fire-domain|fire]]], Void (2 missing)	||Bola	||Negative||
+||Naehemoth	||Berserkers, madmen, seekers of forbidden lore||	Darkness, [[[Madness-domain|Madness]]] (2 missing)||	Machete	||Negative||
+||Pasiphae||	Evil wizards and bards, cheaters and philanderers, trapbuilders, dwarves||	[[[artifice-domain|Artifice]]], [[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], (2 missing)||	Dwarven double waraxe||	Negative||
+||Pazuzu	||Antipaladins, harpies, tengus	||Air, [[[animal-domain|Animal]]], (2 missing)	||Longbow||	Negative||
+||Tajam’muhur	||Slum dwellers, tribal humanoids, vandals||	[[[destruction-domain|Destruction]]], (3 missing)||	Whip||	Negative||
 ||Thurin’Waethil	||Berbalangs, chupacabras, giant bats, vrolikai, vargouilles||	(2 missing), Protection, War||	Longsword	||Negative||
-||Yog Muan ||	Anti-theists, murderers, species supremacists	||Death (3 missing)||	Any	||Negative||
+||Yog Muan ||	Anti-theists, murderers, species supremacists	||[[[death-domain|Death]]] (3 missing)||	Any	||Negative||
 ||Zaqqit||	Antipaladins, fallen nobility, forlarren, giants, turncoats	(3 missing)|| Nobility||	Greatsword||	Negative||
 
 
 **Dragon Thanes**
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Dervayî||	Alien races, femanx	||Darkness, Knowledge, Scalykind, Void||	Rapier	||Either||
-||Douhaja Zmieja||Merfolk, skum, undines||Destruction, Scalykind, Strength, Water||Harpoon||	Negative||
-||Id Shidiin	||City dwellers||	Artifice, Luck, Madness, Scalykind||	Dagger||	Either||
-||Mangkon	||Chosen ones, selected followers||	Community, Healing, Rune, Scalykind||	Tonfa||	Positive||
+||Dervayî||	Alien races, femanx	||Darkness, [[[knowledge-domain|Knowledge]]], Scalykind, Void||	Rapier	||Either||
+||Douhaja Zmieja||Merfolk, skum, undines||[[[destruction-domain|Destruction]]], Scalykind, [[[strength-domain|Strength]]], Water||Harpoon||	Negative||
+||Id Shidiin	||City dwellers||	[[[artifice-domain|Artifice]]], [[[luck-domain|Luck]]], [[[Madness-domain|Madness]]], Scalykind||	Dagger||	Either||
+||Mangkon	||Chosen ones, selected followers||	[[[community-domain|Community]]], [[[healing-domain|Healing]]], Rune, Scalykind||	Tonfa||	Positive||
 ||The Nameless Hunger||Kobolds, lizardfolk, and serpentfolk	||Air, (2 missing), Scalykind||	Battleaxe||	Negative||
 ||Olha Pasom||	Elves and half-elves||	(2 missing), Scalykind, War||	Elven Curveblade||	Positive||
-||The Porphyrite Wyrm||Magi dragons, spellcasters||Magic, Porphyrite, Scalykind, Trickery||	Spear	||Negative||
-||Umhlab||Barbarian tribes||	Destruction, Scalykind, Strength (1 missing)||	Greatclub||	Either||
+||The Porphyrite Wyrm||Magi dragons, spellcasters||[[[magic-domain|magic]]], Porphyrite, Scalykind, Trickery||	Spear	||Negative||
+||Umhlab||Barbarian tribes||	[[[destruction-domain|Destruction]]], Scalykind, [[[strength-domain|Strength]]] (1 missing)||	Greatclub||	Either||
 
 **Protean Lords of Porphyra**
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Amaelianesses||Farmers, healers, artisans||	Healing, Protection, Sun (1 missing)||	Longspear||	Positive||
-||A’sevelix||	Dragons, executioners, iconoclasts	||(1 missing) Death, Destruction, Scalykind	||Scythe||	Negative||
-||Jassisifrax	||Writers, missionaries, orators||	Charm, (1 missing)  Knowledge, Sun	||Bladed scarf||	Either||
-||Kekissendri	||Anarchists, assassin guilds, rebels	||(1 missing)  Community, Liberation, War||	Scimitar||	Either||
-||Ressiheksis	||Ascetics, scholars, seers	||(1 missing)  Knowledge, Rune, Void||Quarterstaff||	Either||
-||Sessenaileama||	Arsonists, martyrs, soldiers||	(1 missing)  Darkness, Destruction, Fire	||Greatsword	||Negative||
-||Solekniamendra	||Saboteurs, burrowing creatures, lepers||	(1 missing)  Darkness, Destruction, Earth||	Knucke axe	||Negative||
-||Vestrivissia||Adventurers, gamblers, thieves||	(1 missing)  Luck, Glory, Trickery||	Rapier	||Positive||
-||Y’malikorim	||Alchemists, constructs, craftsmen||	Artifice, (1 missing)  Magic, Trickery||	Light hammer	||Either||
-||Y’Tinasni	||Artists, astrologers, madmen	||(1 missing)  Madness, Water, Void||	Morningstar	||Either||
-||Zaelendris	||Ghosts, undertakers, necromancers||	(1 missing)  Death, Magic, Repose	||Light pick||	Either||
-||Zelasindrillis||	Bards, flyers, illuminati, wanderers||	Air, (1 missing)  Magic, Travel||	Composite longbow||	Either||
+||Amaelianesses||Farmers, healers, [[[art-domain|Art]]]isans||	[[[healing-domain|Healing]]], Protection, Sun (1 missing)||	Longspear||	Positive||
+||A’sevelix||	Dragons, executioners, iconoclasts	||(1 missing) [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],[[[destruction-domain|Destruction]]], Scalykind	||Scythe||	Negative||
+||Jassisifrax	||Writers, missionaries, orators||	[[[[[[charm-domain|Charm]]]-domain|[[[charm-domain|Charm]]]]]], (1 missing)  [[[knowledge-domain|Knowledge]]], Sun	||Bladed scarf||	Either||
+||Kekissendri	||Anarchists, assassin guilds, rebels	||(1 missing)  [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], War||	Scimitar||	Either||
+||Ressiheksis	||Ascetics, scholars, seers	||(1 missing)  [[[knowledge-domain|Knowledge]]], Rune, Void||Qu[[[art-domain|Art]]]erstaff||	Either||
+||Sessenaileama||	Arsonists, m[[[art-domain|Art]]]yrs, soldiers||	(1 missing)  Darkness, [[[destruction-domain|Destruction]]], [[[fire-domain|fire]]]	||Greatsword	||Negative||
+||Solekniamendra	||Saboteurs, burrowing creatures, lepers||	(1 missing)  Darkness, [[[destruction-domain|Destruction]]], [[[e[[[art-domain|Art]]]h-domain|E[[[art-domain|Art]]]h]]]||	Knucke axe	||Negative||
+||Vestrivissia||Adventurers, gamblers, thieves||	(1 missing)  [[[luck-domain|Luck]]], [[[glory-domain|Glory]]], Trickery||	Rapier	||Positive||
+||Y’malikorim	||Alchemists, constructs, craftsmen||	[[[artifice-domain|Artifice]]], (1 missing)  [[[magic-domain|magic]]], Trickery||	Light hammer	||Either||
+||Y’Tinasni	||[[[art-domain|Art]]]ists, astrologers, madmen	||(1 missing)  [[[Madness-domain|Madness]]], Water, Void||	Morningstar	||Either||
+||Zaelendris	||Ghosts, undertakers, necromancers||	(1 missing)  [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]]],[[[magic-domain|magic]]], Repose	||Light pick||	Either||
+||Zelasindrillis||	Bards, flyers, illuminati, wanderers||	Air, (1 missing)  [[[magic-domain|magic]]], Travel||	Composite longbow||	Either||
 
 **Psychopomp Ushers**
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Anguta	||Ith’n ya’roo, coastal barbarians, Sikoyans	||Animal, Death, Strength, Water||	Hooked axe||	Either||
-||Anubis	||Anpur, gnolls, zendiqi||	Death, Protection, Repose, War	||Flail||	Either||
+||Anguta	||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]], [[[strength-domain|Strength]]], Water||	Hooked axe||	Either||
+||Anubis	||Anpur, gnolls, zendiqi||	[[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]], Protection, Repose, War	||Flail||	Either||
+||Black Crow	||Disaffected youth, oracles, victims of crime, tengu||	[[[art-domain|Art]]], Darkness, [[[[[[death-domain|Death]]]-domain|[[[death-domain|Death]]]]]],[[[Madness-domain|Madness]]]||	Shortbow	||Either||
 ||Ereshkigal||	Cultists, exiled drow, the elderly	||[[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[liberation-domain|Liberation]]], [[[time-domain|Time]]]||	Battleaxe	||Either||
 ||The Ghost in the Machine	||[[[artifice-domain|Artifice]]]rs, boggles, tinker gnomes, technologists||	[[[artifice-domain|Artifice]]], [[[death-domain|Death]]], [[[knowledge-domain|Knowledge]]], [[[metal-domain|Metal]]]||Gnome pincher||	Either||
 ||The Guedia	||Non-zendiqi Porphyrans, brujo	||[[[charm-domain|Charm]]], [[[community-domain|Community]]], [[[death-domain|Death]]], [[[pleasure-domain|Pleasure]]]||	Monk’s spade	||Either||
