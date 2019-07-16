@@ -57,3 +57,20 @@ Your class skills are [[[Athletics]]] (Str), [[[Diplomacy]]] (Cha), [[[Heal]]] (
 ||18th	||9||5||5||4||4||4||3||3||	2||	1||
 ||19th	||9||5||5||4||4||4||3||3||	3||	2||
 ||20th||9||5||5||4||4||4||3||3||	3||	3||
+
+**Class Features**
+The following are the class features of the oracle.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple), armor (light, medium), and shields (not tower shields).
+
+**Spells (Cha):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells listed in your mystery, and spells with the negative energy and positive energy descriptors. You do not need to prepare spells to cast them but you only know a limited number of spells as any time. To learn or cast a spell, an oracle must have a Charisma score equal to at least 10 + the spell level.
+
+Like other spellcasters, you can cast only a certain number of spells per day of each spell level. You receive bonus spells per day if you have a high Charisma score.
+
+Unlike other spellcasters, your selection of spells is extremely limited. You begins play knowing four 0-level spells and two 1st-level spells of your choice. At each new oracle level, you gain one or more new spells, as indicated on the spells known table. 
+
+In addition to the spells gained as you gain levels, you also add all of either the **cure** spells or the **inflict** spells to your list of spells known. These spells are added as soon as you can cast them. This choice is made when the oracle gains her first level and cannot be changed.
+
+Upon reaching 4th level, and at every oracle level after that, you can choose to learn a new spell in place of one you already know. In effect, you lose the old spell in exchange for the new one. The new spell's level must be the same as that of the spell being exchanged. You may swap only a single spell at any given level, and must choose whether or not to swap the spell at the same time that she gains new spells known for the level. You cannot swap any cure or inflict spells, nor can you swap any spells gained from your mystery.
+
+You can cast any spell you know at any time, assuming you have not yet used up your spells per day for that spell level.
