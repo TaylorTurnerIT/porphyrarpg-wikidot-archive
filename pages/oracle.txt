@@ -74,3 +74,31 @@ In addition to the spells gained as you gain levels, you also add all of either 
 Upon reaching 4th level, and at every oracle level after that, you can choose to learn a new spell in place of one you already know. In effect, you lose the old spell in exchange for the new one. The new spell's level must be the same as that of the spell being exchanged. You may swap only a single spell at any given level, and must choose whether or not to swap the spell at the same time that she gains new spells known for the level. You cannot swap any cure or inflict spells, nor can you swap any spells gained from your mystery.
 
 You can cast any spell you know at any time, assuming you have not yet used up your spells per day for that spell level.
+
+**Fate Pool (Su):** At 1st level, you gain a reservoir of opportunity energy that you can draw upon to alter the fate of you and others. This fate pool has a number of points equal to ½ your oracle level + your Charisma modifier. This pool refreshes once per day when you regain your spell slots. 
+
+At 1st level, you can expand 1 fate point from your fate pool to do any of the following:
+
+* activate a rally spell effect as a standard action (duration 1 minute)
+* activate a sanctuary spell effect as an immediate action (duration 1 minute)
+* reroll a saving throw and take the second result as a free action
+* reroll a damage roll and take the second result as a free action
+
+At 5th level, you can spell 1 fate point from your fate pool to do any of the following:
+
+* reroll a caster check or an attack roll and take the second result as a free action.
+* force an opponent to reroll an attack roll, damage roll, or saving throw as a free action
+
+**Mystery:** You draw upon a divine mystery to grant your spells and powers. This mystery also grants additional class skills and other special abilities. This mystery can represent a devotion to one ideal, prayers to deities that support the concept, or a natural calling to champion a cause. Regardless of its source, the mystery manifests in a number of ways as the oracle gains levels. You must pick one mystery upon taking your first level of oracle. Once made, this choice cannot be changed.
+
+At 2nd level, and every two levels thereafter, you learn an additional spell derived from your mystery. 
+
+[[module ListPages category="*" order="title" perPage="150" +tag="mystery" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]] 
+
+**Oracle's Curse (Ex):** You are cursed, but this curse comes with a benefit as well as a hindrance. This choice is made at 1st level, and once made, it cannot be changed. Your curse cannot be removed or dispelled without the aid of a deity. Your curse is based on your oracle level. You must choose one of the following curses.
+
+[[module ListPages category="*" order="title" perPage="150" +tag="oracle-curse" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
