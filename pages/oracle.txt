@@ -102,3 +102,11 @@ At 2nd level, and every two levels thereafter, you learn an additional spell der
 [[module ListPages category="*" order="title" perPage="150" +tag="oracle-curse" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Orisons:** You learn a number of orisons, or 0-level spells, as noted on  the Spells Known table. These spells are cast like any other spell, but they do not consume any slots and may be used again.
+
+**Revelation:** At 1st level, 3rd level, and every four levels thereafter (7th, 11th, and so on), you uncover a new secret about your mystery that grants you powers and abilities. You must select a revelation from the list of revelations available to your mystery or from the universal list below. If a revelation is chosen at a later level, you gain the abilities and bonuses granted by that revelation based on your current level. Unless otherwise noted, activating the power of a revelation is a standard action.
+
+> There are no current universal revelations but it is a reasonable design space.
+
+**Final Revelation:** At 20th level, you learn the final revelation about your mystery, granting you amazing powers and abilities. The nature of these bonuses depends upon your mystery.
