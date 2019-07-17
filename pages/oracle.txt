@@ -89,7 +89,9 @@ At 5th level, you can spell 1 fate point from your fate pool to do any of the fo
 * reroll a caster check or an attack roll and take the second result as a free action.
 * force an opponent to reroll an attack roll, damage roll, or saving throw as a free action
 
-**Mystery:** You draw upon a divine mystery to grant your spells and powers. This mystery also grants additional class skills and other special abilities. This mystery can represent a devotion to one ideal, prayers to deities that support the concept, or a natural calling to champion a cause. Regardless of its source, the mystery manifests in a number of ways as the oracle gains levels. You must pick one mystery upon taking your first level of oracle. Once made, this choice cannot be changed.
+**Mystery (Cha):** You draw upon a divine mystery to grant your spells and powers. This mystery also grants additional class skills and other special abilities. This mystery can represent a devotion to one ideal, prayers to deities that support the concept, or a natural calling to champion a cause. Regardless of its source, the mystery manifests in a number of ways as the oracle gains levels. You must pick one mystery upon taking your first level of oracle. Once made, this choice cannot be changed.
+
+You must choose from among the following mysteries. Unless otherwise noted, the DC to save against mystery revelations is equal to 10 + 1/2 the oracle's level + the oracle's Charisma modifier.
 
 At 2nd level, and every two levels thereafter, you learn an additional spell derived from your mystery. 
 
@@ -105,7 +107,7 @@ At 2nd level, and every two levels thereafter, you learn an additional spell der
 
 **Orisons:** You learn a number of orisons, or 0-level spells, as noted on  the Spells Known table. These spells are cast like any other spell, but they do not consume any slots and may be used again.
 
-**Revelation:** At 1st level, 3rd level, and every four levels thereafter (7th, 11th, and so on), you uncover a new secret about your mystery that grants you powers and abilities. You must select a revelation from the list of revelations available to your mystery or from the universal list below. If a revelation is chosen at a later level, you gain the abilities and bonuses granted by that revelation based on your current level. Unless otherwise noted, activating the power of a revelation is a standard action.
+**Revelation (Cha):** At 1st level, 3rd level, and every four levels thereafter (7th, 11th, and so on), you uncover a new secret about your mystery that grants you powers and abilities. You must select a revelation from the list of revelations available to your mystery or from the universal list below. If a revelation is chosen at a later level, you gain the abilities and bonuses granted by that revelation based on your current level. Unless otherwise noted, activating the power of a revelation is a standard action.
 
 > There are no current universal revelations but it is a reasonable design space.
 
