@@ -63,7 +63,7 @@ The following are the class features of the oracle.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple), armor (light, medium), and shields (not tower shields).
 
-**Spells (Cha):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells listed in your mystery, and spells with the negative energy and positive energy descriptors. You do not need to prepare spells to cast them but you only know a limited number of spells as any time. To learn or cast a spell, an oracle must have a Charisma score equal to at least 10 + the spell level.
+**Spells (Cha):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all divination spells, all spells listed in your mystery, and spells with the negative energy and positive energy descriptors. You do not need to prepare spells to cast them but you only know a limited number of spells as any time. To learn or cast a spell, an oracle must have a Charisma score equal to at least 10 + the spell level.
 
 Like other spellcasters, you can cast only a certain number of spells per day of each spell level. You receive bonus spells per day if you have a high Charisma score.
 
