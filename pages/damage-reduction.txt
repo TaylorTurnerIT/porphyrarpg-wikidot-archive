@@ -16,9 +16,9 @@ If a creature has damage reduction from more than one source, the creature gets 
    Weapons with an enhancement bonus of +3 or greater can ignore some types of damage reduction, regardless of their actual material or alignment. The following table shows what type of enhancement bonus is needed to overcome some common types of damage reduction.
 
 ||~ DR Type||~ Enhancement Bonus||
-||cold iron/silver||	+3||
-||adamantine	||+4||
-||mercurial, platinum	||+5||
+||cold iron, hellstone, silver||	+3||
+||adamantine, dreamstone, fire-forged steel, mawine||+4||
+||geranite, mercurial, platinum	||+5||
 -----
 **Common Damage Reductions**
 * **Agathion:** [[[hellstone]]]
