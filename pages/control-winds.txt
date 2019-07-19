@@ -1,13 +1,14 @@
 title:Control Winds
+**Control Winds**
 Transmutation [air, weather]
-Level 5 (exotic)
-Casting Time 1 standard action
-Components V, S
-Range 40 ft./level
-Area 40 ft./level radius cylinder 40 ft. high
-Duration 10 min./level
-Saving Throw Fortitude negates
-Spell Resistance no
+**Level** 5 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 40 ft./level
+**Area** 40 ft./level radius cylinder 40 ft. high
+**Duration** 10 min./level
+**Saving Throw** Fortitude negates
+**Spell Resistance** no
 
 You alter wind force in the area surrounding you. You can make the wind blow in a certain direction or manner, increase its strength, or decrease its strength. The new wind direction and strength persist until the spell ends or until you choose to alter your handiwork, which requires concentration. You may create an “eye” of calm air up to 80 feet in diameter at the center of the area if you so desire, and you may choose to limit the area to any cylindrical area less than your full limit.
 
