@@ -6,25 +6,23 @@ __Defense__
 **AC** 23, flat-footed 18 
 (+4 Dex, +1 dodge, +9 natural, –1 size)
 **HP** 114 (12d10+48)
-**Fort** +10, **Ref** +12, **Will** +10
+**Fort** +8, **Ref** +12, **Will** +10
 __Offense__
 **Speed** 20 ft., swim 60 ft.
 **Melee** 2 slams +17 (2d6+6) or mwk trident +18/+13/+8 (2d6+9)
 **Space** 10 ft.; **Reach** 10 ft.
 **Special Attacks** vortex (1/10 minutes, 10–50 ft. tall, 1d8+4 damage, DC 22), water mastery, water’s fury
-**Spell-Like Abilities** (CL 12th; caster check +15)
+**Spell-Like Abilities** (CL 12th; caster check +19)
 Constant—[[[detect creature]]], [[[detect magic]]], [[[water walk]]]
 At will—[[[create water]]], [[[invisibility]]], [[[plane shift]]], [[[purify food and drink]]], [[[quench]]]
 5/day—[[[control water]]], [[[gaseous form]]], [[[obscuring mist]]], [[[water breathing]]]
-3/day—[[[see invisibility]]]
+3/day—[[[see invisible]]]
 1/day—[[[persistent image]]] (Wd-DC 18)
 1/year—grant 1 wish
-
-STATISTICS
-
-Str 23, Dex 19, Con 18, Int 14, Wis 15, Cha 16
-Base Atk +12; CMB +19; CMD 34
-Feats Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Improved InitiativeB, Improved Natural Attack, Power Attack
+__Statistics__
+**Str** 23, **Dex** 19, **Con** 18, **Int** 14, **Wis** 15, **Cha** 16
+**Base Atk** +12; **CMB** +19; **CMD** 34
+**Feats** [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Dodge]]], [[[Improved Initiative]]], Improved Natural Attack, Power Attack
 Skills Craft (any one) +17, Diplomacy +18, Knowledge (planes) +17, Perception +17, Sense Motive +17, Spellcraft +17, Stealth +15, Swim +29
 Languages Aquan, Auran, Common, Ignan, Terran; telepathy 100 ft.
 SQ change shape (water elemental, humanoid or giant, alter self, elemental body III, or giant form I)
