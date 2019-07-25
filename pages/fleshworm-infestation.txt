@@ -1,0 +1,13 @@
+title:Fleshworm Infestation
+**Fleshworm Infestation**
+Conjuration [summon]
+**Level** 4 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** creature touched
+**Duration** 1 round/level (D)
+**Saving Throw** Fortitude partial (see text)
+**Spell Resistance** yes
+
+With a touch, you cause an infestation of ravenous worms to manifest in the target’s flesh. The target must make a Fortitude save every round. Failure means it takes 1d6 hit points of damage and 2 points of Dexterity damage, and is [[[staggered]]] for 1 round. If it makes the save, it takes no hit point or Dexterity damage and is only [[[sickened]]] for 1 round.
