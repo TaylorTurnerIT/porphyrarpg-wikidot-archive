@@ -4,4 +4,4 @@ Your critical hits recharge your expended focus.
 **Prerequisites:** [[[Improved Critical]]], proficiency with weapon, base attack bonus +8.
 **Benefit:** When you confirm a critical hit on an attack where you expended psionic focus, you automatically regain your psionic focus after the results of the attack are determined.
 -----
-**(Base Atk)**
+**(BAB +16)** When you confirm a critical hit, you aslo regain a number of power points equal to the weapons critical multiplier.
