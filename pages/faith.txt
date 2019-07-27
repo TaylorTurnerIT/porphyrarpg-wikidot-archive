@@ -52,15 +52,8 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Drothos||Fire giants, pyromaniacs||[[[earth-domain|Earth]]], [[[fate-domain|Fate]]], [[[magic-domain|Magic]]], [[[porphyran-domain|Porphyran]]]||Flambard||Negative||
 ||Enor Ashlord||Ash giants, druids, zendiqi||[[[disease-domain|Disease]]], [[[earth-domain|Earth]]], [[[elementalist-domain|Elementalist]]], [[[plant-domain|Plant]]]||Sickle||Either||
 ||Firelord Mal’eket||Antipaladins, efreeti, warlords||[[[charm-domain|Charm]]], [[[fire-domain|Fire]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]||Falchion||Negative||
-
-Greenlord
-Renegade elves, kech
-Glory, [[[protection-domain|Protection]]], [[[rune-domain|Rune]]], [[[wood-domain|Wood]]]
-Earthbreaker
-Positive
-Ice Tyrant
-Frost giants, ith’n ya’roo
-Fear, Strength, War, Water
+||[[[Greenlord]]]||Renegade elves, kech||[[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]], [[[wood-domain|Wood]]]||Earthbreaker||Positive||
+||Ice Tyrant||Frost giants, ith’n ya’roo||[[[fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[war-domain|War]]], [[[water-domain|Water]]]
 Warhammer
 Negative
 Kurofu the Shadow
@@ -80,7 +73,7 @@ Aklys
 Either
 Poison Wave
 Aquatic humanoids, explorers, pirates
-Retribution, Travel, Water, Weather
+Retribution, Travel, [[[water-domain|Water]]], Weather
 Harpoon
 Negative
 Rabisada
@@ -92,12 +85,12 @@ Garotte
 Either
 S’sluun, the Naga Empress
 Naga, royalty, serpentfolk
-Dream, Nobility, Scalykind, Water
+Dream, Nobility, Scalykind, [[[water-domain|Water]]]
 Sawtooth sabre
 Either
 Sadiya Shifra
 Duelists, dancers, high society
-Art, Chivalry, [[[metal-domain|Metal]]], War
+Art, Chivalry, [[[metal-domain|Metal]]], [[[war-domain|War]]]
 Two-bladed sword
 Negative
 Wind of Jewels
