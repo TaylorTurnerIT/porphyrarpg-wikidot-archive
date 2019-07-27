@@ -48,9 +48,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Ashamar Shining||Glassblowers, gemcutters||[[[artifice-domain|Artifice]]], [[[fire-domain|Fire]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]]||Blowgun||Either||
 ||[[[Banyan Vines]]]||Criminal networks, merchants||[[[community-domain|Community]]], [[[death-domain|Death]]], [[[time-domain|Time]]], [[[wood-domain|Wood]]]||Whip|| Negative||
 ||[[[Bireti Stiel]]]||Engineers, miners, smiths||[[[artifice-domain|Artifice]]], [[[community-domain|Community]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]]||Warhammer||Positive||
-Djinnlord Qarryn
-Gnolls, slavers, sphinx
-Air, Animal, Elementalist, Mind
+||Djinnlord Qarryn||Gnolls, slavers, sphinx||[[[air-domain|Air]]], [[[animal-domain|Animal]]], [[[elementalist-domain|Elementalist]]], Mind||
 Staff
 Either
 Drothos
@@ -60,7 +58,7 @@ Flambard
 Negative
 Enor Ashlord
 Ash giants, druids, zendiqi
-[[[disease-domain|Disease]]], Earth, Elementalism, Plant
+[[[disease-domain|Disease]]], Earth, [[[elementalist-domain|Elementalist]]], Plant
 Sickle
 Either
 Firelord Mal’eket
@@ -80,7 +78,7 @@ Warhammer
 Negative
 Kurofu the Shadow
 Oni, samsaran, tengu
-Air, [[[death-domain|Death]]], Night, Vermin
+[[[air-domain|Air]]], [[[death-domain|Death]]], Night, Vermin
 Chakram
 Negative
 Lord Grunzol Firestorm
@@ -117,7 +115,7 @@ Two-bladed sword
 Negative
 Wind of Jewels
 Desert dwellers, nomads, treasure hunters
-Air, [[[healing-domain|Healing]]], Luck, [[[repose-domain|Repose]]]
+[[[air-domain|Air]]], [[[healing-domain|Healing]]], Luck, [[[repose-domain|Repose]]]
 Shuriken
 Either
 -----
