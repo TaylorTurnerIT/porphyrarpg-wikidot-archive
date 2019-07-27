@@ -53,25 +53,11 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Enor Ashlord||Ash giants, druids, zendiqi||[[[disease-domain|Disease]]], [[[earth-domain|Earth]]], [[[elementalist-domain|Elementalist]]], [[[plant-domain|Plant]]]||Sickle||Either||
 ||Firelord Mal’eket||Antipaladins, efreeti, warlords||[[[charm-domain|Charm]]], [[[fire-domain|Fire]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]||Falchion||Negative||
 ||[[[Greenlord]]]||Renegade elves, kech||[[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]], [[[wood-domain|Wood]]]||Earthbreaker||Positive||
-||Ice Tyrant||Frost giants, ith’n ya’roo||[[[fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[war-domain|War]]], [[[water-domain|Water]]]
-Warhammer
-Negative
-Kurofu the Shadow
-Oni, samsaran, tengu
-[[[air-domain|Air]]], [[[death-domain|Death]]], Night, Vermin
-Chakram
-Negative
-Lord Grunzol Firestorm
-Giants, lizardfolk, nomads
-[[[elementalist-domain|Elementalist]]], [[[fire-domain|Fire]]], Renewal, Sun
-Spiked armor
-Negative
-Najim
-Derro, sentient oozes
-[[[artifice-domain|Artifice]]], [[[earth-domain|Earth]]], Knowledge, Void
-Aklys
-Either
-Poison Wave
+||Ice Tyrant||Frost giants, ith’n ya’roo||[[[fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[war-domain|War]]], [[[water-domain|Water]]]||Warhammer||Negative||
+||Kurofu the Shadow||Oni, samsaran, tengu||[[[air-domain|Air]]], [[[death-domain|Death]]], [[[night-domain|Night]]], [[[vermin-domain|Vermin]]]||Chakram||Negative||
+||Lord Grunzol Firestorm||Giants, lizardfolk, nomads||[[[elementalist-domain|Elementalist]]], [[[fire-domain|Fire]]], [[[renewal-domain|Renewal]]], [[[sun-domain|Sun]]]||Spiked armor||Negative||
+||Najim||Derro, sentient oozes||[[[artifice-domain|Artifice]]], [[[earth-domain|Earth]]], [[[knowledge-domain|Knowledge]]], [[[void-domain|Void]]]||Aklys||Either||
+||Poison Wave||
 Aquatic humanoids, explorers, pirates
 Retribution, Travel, [[[water-domain|Water]]], Weather
 Harpoon
