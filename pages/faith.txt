@@ -47,11 +47,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[Apieca Merista]]]||Cultists, eco-terrorists||[[[disease-domain|Disease]]], [[[healing-domain|Healing]]], [[[repose-domain|Repose]]], [[[wood-domain|Wood]]]||Lance||Either||
 ||Ashamar Shining||Glassblowers, gemcutters||[[[artifice-domain|Artifice]]], [[[fire-domain|Fire]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]]||Blowgun||Either||
 ||[[[Banyan Vines]]]||Criminal networks, merchants||[[[community-domain|Community]]], [[[death-domain|Death]]], [[[time-domain|Time]]], [[[wood-domain|Wood]]]||Whip|| Negative||
-Bireti Stiel
-Engineers, miners, smiths
-[[[artifice-domain|Artifice]]], [[[community-domain|Community]]], [[[magic-domain|Magic]]], Metal
-Warhammer
-Positive
+||[[[Bireti Stiel]]]||Engineers, miners, smiths||[[[artifice-domain|Artifice]]], [[[community-domain|Community]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]]||Warhammer||Positive||
 Djinnlord Qarryn
 Gnolls, slavers, sphinx
 Air, Animal, Elementalist, Mind
@@ -106,7 +102,7 @@ Rabisada
 Redhand
 Mad prophets, hermits,
 scavengers
-Destruction, Elementalist, Madness, Metal
+Destruction, Elementalist, Madness, [[[metal-domain|Metal]]]
 Garotte
 Either
 S’sluun, the Naga Empress
@@ -116,7 +112,7 @@ Sawtooth sabre
 Either
 Sadiya Shifra
 Duelists, dancers, high society
-Art, Chivalry, Metal, War
+Art, Chivalry, [[[metal-domain|Metal]]], War
 Two-bladed sword
 Negative
 Wind of Jewels
