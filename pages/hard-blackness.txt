@@ -1,0 +1,13 @@
+title:Hard Blackness
+**Hard Blackness**
+Evocation [darkness, devilism]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, M (onyx worth 100 gp)
+**Range** touch
+**Target** object touched
+**Duration** 15 min./level
+**Saving Throw** none
+**Spell Resistance** no
+
+Coalescing darkness into a semi-palpable form, this spell is identical to [[[blackness]]] except as noted, and that all terrain, even that of air and water, is considered difficult, and total movement is reduced by 5 feet. Ranged attacks, should an target even be visible, are at -2 for every 5 feet of hard blackness that they pass through; this stacks with underwater penalties.
