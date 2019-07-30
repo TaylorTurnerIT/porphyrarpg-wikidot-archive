@@ -1,0 +1,13 @@
+title:Odious Betrayal
+**Odious Betrayal**
+Enchantment [devilism, negative energy]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (broken chain)
+**Range** close (10 ft./level)
+**Target** creature under compulsion effect
+**Duration** instantaneous
+**Saving Throw** none
+**Spell Resistance** yes
+
+This spell can only be cast on beings currently under the effect of a spell or effect with the mind descriptor, though it does not matter whether they have made the saving throw to avoid the full effect of that spell. The spell also works on beings that are currently sharing the effects of a teamwork feat or a spell or effect that links two beings together willingly, in which case, it would truly be an act of betrayal. The target takes 1d4 points of negative energy damage per caster level, and is stunned for one round, and shaken the next, as it bewilderedly looks around for the being that betrayed it so odiously.
