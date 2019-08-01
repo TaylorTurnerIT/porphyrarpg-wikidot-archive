@@ -1,0 +1,10 @@
+title:Vim
+**Vim**[[footnote]] [[[Ultimate Psionics]]] [[/footnote]]
+**Discipline:** 0 (simple)
+**Display:** Ma, O
+**Manifesting Time:** 1 standard action
+**Range:** personal
+**Target:** you
+**Duration:** 1 min./level
+
+You suffuse yourself with power, gaining 1 temporary hit point. This temporary hit point overlaps (does not stack) with temporary hit points from any source, including previous manifestations of this power.
