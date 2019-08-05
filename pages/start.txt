@@ -2,6 +2,6 @@ title:Welcome to the Porphyra Roleplaying Game Wiki
 This site is a work-in-progress.
 
 [[module PageCalendar category="doc"]]
-[[module ListPages category="doc" perPage="7" date="@URL" separate="false" prependLine="||~ Page||~ Date created||~ Created by ||"]]
+[[module ListPages perPage="7" date="@URL" separate="false" prependLine="||~ Page||~ Date created||~ Created by ||"]]
 || %%linked_title%% || %%date%% || %%author%% ||
 [[/module]]
