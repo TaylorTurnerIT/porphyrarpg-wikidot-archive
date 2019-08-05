@@ -1,6 +1,10 @@
 title:Welcome to the Porphyra Roleplaying Game Wiki
 This site is a work-in-progress. Below are the number of changes each month and a listing of new pages created.
 
+[[module CountPages]]
+%%total%% active pages.
+[[/module]]
+
 [[module PageCalendar]]
 [[module ListPages perPage="25" date="@URL" separate="false" prependLine="||~ Page||~ Date created||"]]
 || %%linked_title%% || %%date%% ||
