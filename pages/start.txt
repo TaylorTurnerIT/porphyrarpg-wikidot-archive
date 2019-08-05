@@ -6,5 +6,6 @@ This site is a work-in-progress. Below are the number of changes each month and 
 [[/module]]
 
 [[module PageCalendar]]
-
-[[module NewPage category="blog" button="New Blog Entry" tags="blog"]]
+[[module ListPages perPage="10" date="@URL" separate="false" prependLine="||~ Page||~ Date created||"]]
+|| %%linked_title%% || %%date%% ||
+[[/module]]
