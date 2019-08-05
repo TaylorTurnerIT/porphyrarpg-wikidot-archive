@@ -1,0 +1,2 @@
+title:Blog
+[[module NewPage category="blog" button="New Blog Entry" tags="blog"]]
