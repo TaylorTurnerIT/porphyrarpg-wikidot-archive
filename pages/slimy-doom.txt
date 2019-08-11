@@ -2,5 +2,5 @@ title:Slimy Doom
 **Slimy Doom**
 **Type** disease, contact; **Save** Fortitude DC 14
 **Track** physical; **Frequency** 1/day
-**Effect** At the impaired state and beyond, penalties from the weakened state become permanent until the victim receives [[[heal]]] or [[[restoration]]]
+**Effect** At the impaired state and beyond, penalties from the weakened state become permanent until the victim receives [[[heal]]]
 **Cure** 2 consecutive saves
