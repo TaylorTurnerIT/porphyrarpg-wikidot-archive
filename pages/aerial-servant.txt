@@ -21,14 +21,14 @@ __Statistics__
 **Feats** [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]),, [[[Weapon Focus]]] (slam)
 **Skills** [[[Knowledge]]] (planes) +12, [[[Perception]]] +21, [[[Survival]]] +15
 **Languages** Auran, Common
-**SQ** [[[improved tracking]]], [[[link with caster]]]
+**SQ** [[[improved tracking]]], [[[link with summoner]]]
 __Ecology__
 **Environment** Realms Within (Atmosphaira)
 **Organization** solitary
 **Treasure** none
 __Special Abilities__
 **Improved Tracking (Ex)** An aerial servant takes no penalty to [[[Survival]]] checks when tracking and moving at any speed.
-**Link with Caster (Ex)** When summoned, an aerial servant creates a mental link between itself and the caster who summoned it. Should the aerial servant fail the mission it has been assigned, it returns to the caster and attacks him. The aerial servant can find the caster as long as they both are on the same plane of existence. If the caster leaves the plane, the link is temporarily broken. Once the caster returns or the aerial servant enters the plane the caster is on, the link is immediately reestablished and the aerial servant moves at full speed toward the caster’s current location. Only when the aerial servant or caster is destroyed, is the link permanently broken.
+**Link with Summoner (Ex)** When summoned, an aerial servant creates a mental link between itself and the caster who summoned it. Should the aerial servant fail the mission it has been assigned, it returns to the caster and attacks him. The aerial servant can find the caster as long as they both are on the same plane of existence. If the caster leaves the plane, the link is temporarily broken. Once the caster returns or the aerial servant enters the plane the caster is on, the link is immediately reestablished and the aerial servant moves at full speed toward the caster’s current location. Only when the aerial servant or caster is destroyed, is the link permanently broken.
 **Natural Invisibility (Su)** This ability is constant, allowing an aerial servant to remain invisible even when attacking. Against foes that cannot pinpoint it, the aerial servant gains a +20 bonus on Stealth checks when moving, or +40 when standing still—these bonuses are not included in the statistics above. This ability does not function when an aerial servant is on the Astral Plane or Ethereal Plane, but instead grants the creature concealment (20% miss chance). 
 **Wind Blast (Su; air; Con)** Once every 1d4 rounds, as a standard action, an aerial servant can release a blast of wind in an 80-foot line. A creature struck takes 4d8 points of damage and those up to the aerial servant’s size or smaller are knocked down and back 2d10 feet. An affected creature can attempt a Reflex save to reduce the damage by half and avoid being knocked down.
 
