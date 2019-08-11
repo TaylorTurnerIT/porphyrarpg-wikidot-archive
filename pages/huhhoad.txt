@@ -20,20 +20,20 @@ __Offense__
    At will—quickened [[[burning hands]]] (R-DC 16)
    3/day—[[[scorching ray]]], [[[shatter]]] (F-DC 17)
    1/day—[[[detonate]]] (R-DC 19), [[[disintegrate]]], summon (level 5, 2d4 [[[nunnoad]]] or 1 [[[huhhoad]]], 65%)
-Statistics
-Str 24, Dex 17, Con 27, Int 16, Wis 18, Cha 21
-Base Atk +12; CMB +20; CMD 33
-Combat Maneuvers +4 drag
-Feats Cleave, Improved Drag, Improved Initiative, Power Attack, Quicken Spell-Like Ability (burning hands), Weapon Focus (slam)
-Skills Acrobatics +18, Deception +20, Diplomacy +20, Knowledge (arcana) +18, Knowledge (planes) +18, Perception +19, Scrutiny +19, Sense Motive +19, Stealth +14
-Languages Ogdoadt, Ignan
-Ecology
-Environment Realms Beyond (Savage Rumpus)
-Organization solitary, pair, or raid
-Treasure standard
-Special Abilities
-Breath Weapon (Ex; fire; Con) A huhhoad can use its breath weapon every 1d4 rounds. 
-Searing Aura (Su; fire, metal) At will, as a free action, a huhhoad can surround itself with an aura of blistering heat in a 10-foot radius. Any creature in the area is affected as if by a heat metal spell, except that the damage applies to all creatures, even those not wearing metal armor. Creatures actually wearing metal armor take double damage.  Once the effect reaches the level of “searing”, it does not lessen until the creature leaves the searing aura, at which time the effect lessens to “hot” and then “warm” over 2 rounds, as the spell.
+__Statistics__
+**Str** 24, **Dex** 17, **Con** 27, **Int** 16, **Wis** 18, **Cha** 21
+**Base Atk** +12; **CMB** +20; **CMD** 33
+**Combat Maneuvers** +4 [[[drag]]]
+**Feats** [[[Cleave]]], [[[Improved Drag]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[burning hands]]]), [[[Weapon Focus]]] (slam)
+**Skills** [[[Acrobatics]]] +18, [[[Deception]]] +20, [[[Diplomacy]]] +20, [[[Knowledge]]] (arcana) +18, [[[Knowledge]]] (planes) +18, [[[Perception]]] +19, [[[Scrutiny]]] +19, [[[Sense Motive]]] +19, [[[Stealth]]] +14
+**Languages** Ogdoadt, Ignan
+__Ecology__
+**Environment** Realms Beyond (Savage Rumpus)
+**Organization** solitary, pair, or raid
+**Treasure** standard
+__Special Abilities__
+**Breath Weapon (Ex; fire; Con)** A huhhoad can use its breath weapon every 1d4 rounds. 
+**Searing Aura (Su; fire, metal)** At will, as a free action, a huhhoad can surround itself with an aura of blistering heat in a 10-foot radius. Any creature in the area is affected as if by a [[[heat metal]]] spell, except that the damage applies to all creatures, even those not wearing metal armor. Creatures actually wearing metal armor take double damage.  Once the effect reaches the level of “searing”, it does not lessen until the creature leaves the searing aura, at which time the effect lessens to “hot” and then “warm” over 2 rounds, as the spell.
 
 Huhhoad are the most violent of all ogdoad, reveling indestruction for its own sake. On the Material Plane, they tend to live near underwater volcanoes, sometimes swimming within the very magma. Huhhoad stand around 12 feet tall and weigh approximately 1,250 pounds.
 
