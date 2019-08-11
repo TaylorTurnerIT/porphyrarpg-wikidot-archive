@@ -1,2 +1,7 @@
 title:Blog
 [[module NewPage category="blog" button="New Blog Entry" tags="blog"]]
+-----
+**Blog Entries**
+[[module ListPages category="*" order="title" perPage="150" +tag="blog" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
