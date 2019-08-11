@@ -7,12 +7,14 @@ __Defense__
 **AC** 24, flat-footed 18 
 (+6 Dex, +8 natural)
 **HP** 138 (12d10+72)
-Fort +10; Ref +14; Will +10
-Defensive Abilities natural invisibility; DR 10/magic; Immune
-elemental traits
-Speed 60 ft., fly 60 ft. (perfect)
-Melee 2 slams +19 (2d8+6 plus grab)
-Special Attacks constrict (2d8+6), wind blast
+**Fort** +10; **Ref** +14; **Will** +10
+**Defensive Abilities** [[[natural invisibility]]]
+**DR** 10/--; **Immune** elemental traits
+__Offense__
+**Speed** 60 ft., fly 60 ft.
+**Melee** 2 slams +19 (2d8+6 plus [[[grab]]])
+**Special Attacks** [[[constrict]]] (2d8+6), [[[wind blast]]]
+__Statistics__
 Str 23, Dex 22, Con 23, Int 4, Wis 10, Cha 11
 Base Atk +12; CMB +18 (+22 grapple); CMD 34
 Feats Alertness, Combat Reflexes, Improved Initiative, Iron
