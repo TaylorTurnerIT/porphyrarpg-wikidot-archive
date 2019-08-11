@@ -18,33 +18,20 @@ __Offense__
 **Spell-Like Abilities** (CL 21st; caster check +27)
 At will—[[[alter self]]], [[[detonate]]] (R-DC 20), [[[color spray]]] (W-DC 17), [[[confusion]]] (W-DC 20), [[[detect magic]]], [[[dispel
 magic]]], [[[entropic shield]]], [[[identify]]], [[[invisibility]]], [[[levitate]]], [[[rage]]], [[[read magic]]], [[[see invisible]]], [[[shatter]]] (F-DC 18)
-
-
-3/day—banishment (W-DC 23), disintegrate,
-frightful aspect, greater teleport, power word blind
-2/day—summon (level 6, 2d6 nunnoad, 1d4+1 kukkoad
-or 1d2 huhhoad, 65%)
-1/day—fi nger of death (F-DC 22), harm (W-DC
-22), heal.
-statistics
-Str 20, Dex 21, Con 25, Int 18, Wis 18, Cha 23
-Base Atk +21; CMB +27; CMD 42
-Combat Maneuvers +4 drag
-Feats Cleave, Combat Refl exes, Dreadful Carnage,
-Furious Focus, Improved Critical (greatsword), Improved
-Drag, Improved Initiative, Outfl ank, Power
-Attack, Weapon Focus (greatsword), Vital Strike
-Skills Acrobatics +29, Deception +30, Knowledge (arcana)
-+28, Knowledge (planese) +28, Perception +28,
-Profession (weaponsmith) +28, Scrutiny +28, Sense
-Motive +28, Spellcraft +28, Stealth +25
-Languages Ogdoadt
-ecOlOgy
-Environment Realms Beyond (Savage Rumpus)
-Organization solitary, pair, or horde (1–2 plus 4–10
-huhhoad, 3–6 kukkoad, and 10–30 nunnoad)
-Treasure NPC gear (+3 leather armor, +2 inevitablebane
-greatsword, other treasure)
+3/day—[[[banishment]]] (W-DC 23), [[[disintegrate]]], [[[frightful aspect]]], [[[greater teleport]]], [[[power word blind]]] 
+2/day—summon (level 6, 2d6 [[[nunnoad]]], 1d4+1 [[[kukkoad]]] or 1d2 [[[huhhoad]]], 65%)
+1/day—[[[finger of death]]] (F-DC 22), [[[harm]]] (W-DC 22), [[[heal]]]
+__Statistics__
+**Str** 20, **Dex** 21, **Con** 25, **Int** 18, **Wis** 18, **Cha** 23
+**Base Atk** +21; **CMB** +27; **CMD** 42
+**Combat Maneuvers** +4 drag
+**Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Critical]]] (greatsword), [[[Improved Drag]]], [[[Improved Initiative]]], [[[Outflank]]], [[[Power Attack]]], [[[Weapon Focus]]] (greatsword), [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +29, [[[Deception]]] +30, [[[Knowledge]]] (arcana) +28, [[[Knowledge]]] (planes) +28, [[[Perception]]] +28, [[[Profession]]] (weaponsmith) +28, [[[Scrutiny]]] +28, [[[Sense Motive]]] +28, [[[Spellcraft]]] +28, [[[Stealth]]] +25
+**Languages** Ogdoadt
+__Exology__
+**Environment** Realms Beyond (Savage Rumpus)
+**Organization** solitary, pair, or horde (1–2 plus 4–10 [[[huhhoad]]], 3–6 [[[kukkoad]]], and 10–30 [[[nunnoad]]])
+**Treasure** NPC gear (+3 [[[leather armor]]], +2 [[[creature-bane|inevitablebane]]] [[[greatsword]]], other treasure)
 
 Annoad are the enigmatic, secretive leaders of the ogdoad race. While they hold sway over their subjects’ fates, it is uncertain whether they themselves serve other beings in turn. Their swords hold special significance to them, and stealing such a blade or taking one by force is sure to bring the wrath of all ogdoad upon the thief.
 
