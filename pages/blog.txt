@@ -3,5 +3,5 @@ title:Blog
 -----
 **Blog Entries**
 [[module ListPages category="*" order="created_at" perPage="150" +tag="blog" separate="no"]]
-* [[[%%name%%|%%title%%]]]
+* [[[blog:%%name%%|%%title%%]]]
 [[/module]]
