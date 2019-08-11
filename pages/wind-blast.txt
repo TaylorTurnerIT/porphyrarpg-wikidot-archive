@@ -1,4 +1,4 @@
 title:Wind Blast
-**Wind Blast (Su; air; Con)** Once every 1d4 rounds, as a standard action, a creature can release a blast of wind in an 80-foot line. A creature struck takes 4d8 points of damage and those up to the creature’s size or smaller are knocked down and back 1d4 squares (5-20 ft.) An affected creature can attempt a Reflex save to reduce the damage by half and avoid being knocked down.
+**Wind Blast (Su; air; Con)** Once every 1d4 rounds, as a standard action, a creature can release a blast of wind in an 80-foot line. A creature struck takes 1d8 points of damage (per 3 HD) and those up to the creature’s size or smaller are knocked down and back 1d4 squares (5-20 ft.) An affected creature can attempt a Reflex save to reduce the damage by half and avoid being knocked down.
 
 **Format:** wind blast (4d8; R-DC XX); **Location** special attacks
