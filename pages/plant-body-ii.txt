@@ -1,7 +1,7 @@
 title:Plant Body II
 **Plant Shape II**
 Transmutation [polymorph, wood]
-**Level alchemist** 6 (complex)
+**Level** 6 (complex)
 
 This spell functions as [[[plant shape I]]] except that it also allows you to assume the form of a Large creature of the plant type. If the creature has immunity or resistance to any elements, you gain energy resistance 20 to those elements. If the creature has vulnerabilty to an element, you gain that vulnerabilty.
 
