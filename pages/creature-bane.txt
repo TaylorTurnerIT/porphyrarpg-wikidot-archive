@@ -1,0 +1,23 @@
+title:Bane Weapon
+**Bane (DC 23)**
+Moderate conjuration; **CL** 8th; **Price** +1 bonus
+__Description__
+A bane weapon excels against certain foes. Against a designated foe, the weapon’s enhancement bonus is +2 better than its actual bonus. It also deals an extra 2d6 points of damage against the foe. It will also radiate light as the spell as a constant effect when within 30 ft of the designated foe. To randomly determine a weapon’s designated foe, roll on the following table.
+
+||~ d%||~ Designated Foe||
+||01–05||Aberrations||
+||06–09||Animals||
+||10–16||Constructs||
+||17–22||Dragons||
+||23–27||Fey||
+||28–60||Humanoids (pick one subtype)||
+||61–65||Magical beasts||
+||66–70||Monstrous humanoids||
+||71–72||Oozes||
+||73–88||Outsiders (pick one subtype)||
+||89–90||Plants||
+||91–98||Undead||
+||99–100||Vermin||
+
+__Construction__
+[[[Craft Magic Arms and Armor]]], 1st level summon spell
