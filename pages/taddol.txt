@@ -54,3 +54,14 @@ Taddol player characters are defined by class levels—they do not possess racia
 * **Mountaineer:** You are immune to altitude sickness and do not lose your Dexterity bonus to AC when climbing or making [[[Acrobatics]]] checks to cross narrow or slippery surfaces.
 * **Two Heads:** You gain a +4 racial bonus on [[[Perception]]] checks.
 * **Languages:** You begin play speaking Common and Taddol, which is a pidgin of Elven, Giant, Goblin and Orc. Creatures that can speak any two of these languages may succeed on a DC 15 Intelligence check to understand the Taddol tongue. Each additional language in common with the pidgin reduces the DC by 5. Check once for each piece of information. Taddols with high Intelligence scores can choose from the following: Elven, Giant, Goblin, and Orc.
+-----
+**Alternative Racial Characteristics**
+Below is a selection of racial characteristics that could be selected by taddol 
+characters in place of the racial characteristics listed earlier.
+
+* **All-Around Vision:** Your two heads grant you a +8 racial bonus on [[[Perception]]] checks. You cannot be flanked. This replaces the mountaineer and two heads racial traits (although you still possess two heads). 
+* **Double Headbutt:** You possess a devastating headbutt. This counts as a natural attack which deals 1d8 points of bludgeoning damage. This replaces the healthy and multi-talented racial traits. 
+* **Mountain Climber Magic:** You can use [[[feather fall]]] and [[[monkeyfish]]] as a spell-like abilities, each once per day. This replaces the Mountaineer and multi-talented racial traits.
+* **Somatic Adept:** You gain a +4 racial bonus to caster checks when casting spells with somatic components. This replaces the dual-minded racial trait. 
+* **Two-fold Contempt:** You gain [[[Skill Focus]]] ([[[Intimide]]]) as a bonus feat. In addition, you gain a +2 racial bonus when attempting to demoralize creatures that are larger than you. This replaces the healthy racial trait. 
+* **Two-Weapon Adept:** You gain the [[[Two-Weapon Fighting]]], even if you do not meet the prerequisite. In addition, you can ignore the Dexterity-related requirements when selecting the any feat that begins with Two-Weapon. This replaces the multi-talented and dual-minded racial traits.
