@@ -1,0 +1,14 @@
+title:Hammer Of Change
+**Hammer of Change**
+Moderate transmutation; **CL** 7th
+**Slot** weapon; **Price** 4,500 gp
+__Description__
+This handy +1 light hammer is able to convert or change out sums of money in a single blow. 
+
+* Striking a single gold piece will turn the coin into 10 silver pieces. 
+* Striking a single silver piece will turn the coin into 10 copper pieces.
+* Striking a stack of 10 copper pieces will turn the stack into a single silver piece. 
+* Striking a stack of 10 silver pieces will turn the stack into a single gold piece. 
+* Lastly, once per day if the hammer is used to destroy an object, the shards of the object turn into coins equal to half the object’s price. 
+__Construction__
+[[[Craft Magic Arms and Armor]]], 4th level transmutation spell; **Cost** 2,500 gp, 450 craft
