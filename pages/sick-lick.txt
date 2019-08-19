@@ -1,0 +1,13 @@
+title:Sick Lick
+**Sick Lick**
+Necromancy [taddol]
+**Level** 1 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Targets** creature or creatures touched (up to one/level)
+**Duration** instantaneous
+**Saving Throw** Will negates (see text) 
+**Spell Resistance** yes
+
+Creatures you lick (with a caster check) become sickened for 1d4+1 rounds. The licked creature is also shaken on the following round unless it makes a successful Will saving throw.
