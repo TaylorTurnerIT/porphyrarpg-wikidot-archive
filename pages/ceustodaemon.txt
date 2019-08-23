@@ -1,24 +1,20 @@
 title:Daemon, Ceustodaemon (CR 6)
 **Ceustodaemon (CR 6)**[[footnote]] Daemon, Ceustodaemon (Guardian Daemon) from the Tome of Horrors, Revised © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Ian McDowall. [[/footnote]]
 Large [[[outsider]]] ([[[daemon]]])
-**Init** 11; **Senses** [[[darkvision]]], detect good, detect magic, see invisibility; Perception +15
-
-DEFENSE
-
-AC 20, touch 10, flat-footed 19 (+1 Dex, +10 natural, –1 size)
-hp 68 (8d10+24)
-Fort +9, Ref +3, Will +8
-DR 10/good or silver; Immune acid, death effects, disease, mind-affecting effects, paralysis, poison, polymorph effects, sleep effects; Resist cold 10, electricity 10, fire 10
-
-OFFENSE
-
-Speed 30 ft.
-Melee bite +11 (2d6+4), 2 claws +11 (1d6+4)
-Space 10 ft.; Reach 10 ft. 
-Special Attacks breath weapon (30-ft. cone; 6d6 fire damage; Reflex DC 17 for half; usable once every 1d4 rounds)
-Spell-Like Abilities (CL 8th; concentration +10)
-
-Constant— detect good, detect magic, see invisibility 
+**Init** 11; **Senses** [[[darkvision]]], [[[detect creature]]], [[[detect magic]]], [[[see invisibile]]]; **Notice** 25
+__Defense__
+**AC** 20, flat-footed 19 
+(+1 Dex, +10 natural, –1 size)
+**HP** 68 (8d10+24)
+**Fort** +5, **Ref** +7, **Will** +8
+**DR** 10/[[[geranite]]]; **Immune** acid, death effects, disease, poison; **Resist** cold 10, electricity 10, fire 10
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +11 (2d6+4), 2 claws +11 (1d6+4)
+**Space** 10 ft.; **Reach** 10 ft. 
+**Special Attacks** [[[breath weapon]]] (30-ft. cone; 6d6 fire damage; R-DC 17 for half; usable once every 1d4 rounds)
+**Spell-Like Abilities** (CL 8th; caster check +10)
+Constant—[[[detect creature]]], [[[detect magic]]], [[[see invisibile]]] 
 At will— dimension door 
 3/day— dispel magic, fly 
 1/day— hold monster (DC 17), slow (DC 15)
