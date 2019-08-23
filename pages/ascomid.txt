@@ -14,23 +14,16 @@ __Offense__
 **Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** poison, spores, [[[trample]]] (2d8+6, R-DC 17)
 __Statistics__
-Str 18, Dex 13, Con 17, Int —, Wis 11, Cha 1
-Base Atk +5; CMB +10; CMD 21 (can’t be tripped)
-Feats Improved OverrunB
-
-SPECIAL ABILITIES
-
-Poison (Ex)
-Spores—inhaled; save Fort DC 16; frequency 1/round for 6 rounds; effect 1d2 Str damage; cure 2 saves. The save DC is Constitution-based.
-
-Spores (Ex)
-Once per round as a free action, an ascomoid can release a jet of deadly spores to a range of 30 feet. Upon impacting a solid surface, such as a wall or creature, the jet billows out into a cloud of spores that fills a 10-foot-radius spread. This cloud lasts for 1 round before dispersing. Any creature in the cloud must make a DC 16 Fortitude save or become nauseated as long as it remains in the cloud. Any creature that fails to save against this nausea is also exposed to the ascomoid’s poison (see above). The save DC is Constitution-based.
-
-ECOLOGY
-
-Environment underground
-Organization solitary or cluster (2-8)
-Treasure none
+**Str** 18, **Dex** 13, **Con** 17, **Int** —, **Wis** 11, **Cha** 1
+**Base Atk** +5; **CMB** +10; **CMD** 21 (can’t be tripped)
+**Feats** [[Improved Overrun]]]^^B^^
+__Ecology__
+**Environment** underground
+**Organization** solitary or cluster (2-8)
+**Treasure** none
+__Special Abilities__
+**Poison (Ex; Con)** Spores—inhaled; //save// Fort DC 16; //track/// Strength; //frequency// 1/round for 6 rounds; //effect// W(1-6), I(1-4), H(1-4); //cure// 2 saves. 
+**Spores (Ex; poison; Con)**Once per round as a free action, an ascomoid can release a jet of deadly spores to a range of 30 feet. Upon impacting a solid surface, such as a wall or creature, the jet billows out into a cloud of spores that fills a 10-foot-radius spread. This cloud lasts for 1 round before dispersing. Any creature in the cloud must make a DC 16 Fortitude save or become nauseated as long as it remains in the cloud. Any creature that fails to save against this nausea is also exposed to the ascomoid’s poison (see above). 
 
 Oversized fungi, ascomoids are frequently mistaken for giant puff balls until they begin to move, rolling toward any living prey that they sense. Once they have crushed the life out of a creature, they quickly move on, leaving spores behind in their victim’s body to grow new ascomoids. Ascomoids can grow to a width of 10 feet, but they rarely weigh more than 400 pounds.
 
