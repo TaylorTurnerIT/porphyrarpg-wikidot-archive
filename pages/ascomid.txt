@@ -6,18 +6,14 @@ __Defense__
 **AC** 17, flat-footed 16 
 (+1 Dex, +7 natural, -1 size)
 **HP** 52 (7d8+21)
-Fort +8, Ref +3, Will +2
-DR 10/piercing; Immune plant traits; Resist electricity 10, fire 10
-
-OFFENSE
-
-Speed 40 ft.
-Melee slam +8 (2d8+6)
-Space 10 ft.; Reach 5 ft.
-Special Attacks poison, spores, trample (2d8+6, DC 17)
-
-STATISTICS
-
+**Fort** +8, **Ref** +3, **Will** +2
+**DR** 10/piercing; **Immune** plant traits; **Resist** electricity 10, fire 10
+__Offense__
+**Speed** 40 ft.
+**Melee** slam +8 (2d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** poison, spores, [[[trample]]] (2d8+6, R-DC 17)
+__Statistics__
 Str 18, Dex 13, Con 17, Int —, Wis 11, Cha 1
 Base Atk +5; CMB +10; CMD 21 (can’t be tripped)
 Feats Improved OverrunB
