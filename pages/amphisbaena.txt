@@ -5,36 +5,26 @@ Large [[[magical beast]]]
 __Defense__
 **AC** 19, touch 11, flat-footed 17 
 (+2 Dex, +8 natural, –1 size)
-**HP** 45 (6d10+12)
-Fort +6, Ref +7, Will +3
-Defensive Abilities split; Immune petrification; Resist cold 10
-
-OFFENSE
-
-Speed 20 ft., climb 20 ft., swim 20 ft.
-Melee 2 bites +8 (1d8+2 plus poison)
-Space 10 ft.; Reach 5 ft.
-
-STATISTICS
-
-Str 14, Dex 15, Con 13, Int 2, Wis 13, Cha 4
-Base Atk +6; CMB +9; CMD 21 (can’t be tripped)
-Feats Skill Focus (Stealth), Toughness, Weapon Focus (bite)
-Skills Acrobatics +10 (+6 jump), Climb +10, Perception +11, Stealth +11, Swim +10; Racial Modifiers +8 Climb, +8 Acrobatics, +4 Perception, +4 Stealth, +8 Swim
-
-SPECIAL ABILITIES
-
-Poison (Ex)
-Bite—injury; save Fort DC 14; frequency 1/round for 6 rounds; effect 1d3 Con; cure 1 save.
-
-Split (Su)
-An amphisbaena functions normally even if cut in half. If dealt a critical hit with a slashing weapon, the creature is cut in half but continues to function as two separate creatures, each with half the original amphisbaena’s current hit points (rounded down) after the damage from the critical hit is applied. Once split, an amphisbaena cannot be split again. If left alone for 1 minute, the split amphisbaena can rejoin its two halves and become a single whole creature again (add the two creatures’ hit points together). If one of the split creatures is slain, the amphisbaena can regrow the lost portion over the course of 1d3 weeks.
-
-ECOLOGY
-
-Environment temperate hills or underground
-Organization solitary or pack (2–5)
-Treasure incidental
+**HP** 51 (6d10+18)
+**Fort** +6, **Ref** +7, **Will** +3
+**Defensive Abilities** [[[split]]]; **Immune** petrification; **Resist** cold 10
+__Offense__
+**Speed** 20 ft., climb 20 ft., swim 20 ft.
+**Melee** 2 bites +8 (1d8+2 plus poison)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 13, **Int** 2, **Wis** 13, **Cha** 4
+**Base Atk** +6; CMB +9; CMD 21 (can’t be tripped)
+**Feats** [[[Skill Focus]]] ([[[Stealth]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
+**Skills** Acrobatics +11, Stealth +7
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** hills, underground
+**Organization** solitary or pack (2–5)
+**Treasure** incidental
+__Special Abilities__
+**Poison (Ex; Con)**Bite—injury; //save// Fort DC 14; //track// Constitution; //frequency// 1/round for 6 rounds; //effect// W(1-2)--I(1-2)--H(1-4)--D(1-4)--dead; //cure// 1 save.
+**Split (Su)** An amphisbaena functions normally even if cut in half. If dealt a critical hit with a slashing weapon, the creature is cut in half but continues to function as two separate creatures, each with half the original amphisbaena’s current hit points (rounded down) after the damage from the critical hit is applied. Once split, an amphisbaena cannot be split again. If left alone for 1 minute, the split amphisbaena can rejoin its two halves and become a single whole creature again (add the two creatures’ hit points together). If one of the split creatures is slain, the amphisbaena can regrow the lost portion over the course of 1d3 weeks.
 
 The reclusive amphisbaena is a dreaded viper with a head at either end of its thick, serpentine coils. It travels in a strange, undulant crawl akin to that of a sidewinder, looping the coils of its long body back and forth and keeping both of its heads at the alert. Amphisbaenas are said to have formed from the blood of medusas, and while such stories are highly suspect, the creatures possess a natural immunity to petrification, which make them favored pets of medusas or other creatures with the petrification ability.
 
