@@ -1,9 +1,7 @@
 title:Giant Tick
 **Giant Tick (CR 1)**[[footnote]] **Tick, Giant & Dragon from the Tome of Horrors, Revised © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
-
-XP 400
-N Small vermin
-Init +0; Senses darkvision 60 ft., scent; Perception +0
+Small [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
 
 DEFENSE
 
