@@ -15,9 +15,9 @@ __Offense__
 **Special Attacks** [[[breath weapon]]] (30-ft. cone; 6d6 fire damage; R-DC 17 for half; usable once every 1d4 rounds)
 **Spell-Like Abilities** (CL 8th; caster check +10)
 Constant—[[[detect creature]]], [[[detect magic]]], [[[see invisibile]]] 
-At will— dimension door 
-3/day— dispel magic, fly 
-1/day— hold monster (DC 17), slow (DC 15)
+At will—[[[dimension door]]]
+3/day—[[[dispel magic]]], [[[fly]]] 
+1/day—[[[hold monster]]] (W-DC 17), [[[slow]]] (W-DC 15)
 STATISTICS
 
 Str 18, Dex 13, Con 16, Int 11, Wis 14, Cha 15
