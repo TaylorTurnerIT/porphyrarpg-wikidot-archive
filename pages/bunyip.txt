@@ -1,7 +1,7 @@
 title:Bunyip
 **Bunyip (CR 3)**[[footnote]] Bunyip from the Tome of Horrors, Revised © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Dermot Jackson. [[/footnote]]
 Medium [[[magical beast]]] ([[[aquatic]]])
-**Init** 13; **Senses** [[[darkvision]]], [[[keen scent]]] 180 ft.; **Notice** 18
+**Init** 13; **Senses** [[[darkvision]]], [[[keen scent]]] 180 ft.; **Notice** 13
 __Defense__
 **AC** 15, touch 13, flat-footed 12 
 (+3 Dex, +2 natural)
@@ -15,25 +15,15 @@ __Statistics__
 **Str** 13, **Dex** 16, **Con** 13, **Int** 2, **Wis** 11, **Cha** 7
 **Base Atk** +5; **CMB** +6; **CMD** 19
 **Feats** [[[Improved Critical]]] (bite)^^B^^, [[[Skill Focus]]] ([[[Perception]]]), [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Focus]]] (bite)
-**Skills** 
-
-Escape Artist +5, Perception +8, Stealth +10, Swim +9; Racial Modifiers +8 Swim
+**Skills** [[[Escape Artist]]] +8, [[[Perception]]] +3, [[[Stealth]]] +10
 **SQ** [[[amphibious]]]
-
 __Ecology__
 **Environment** marine
 **Organization** solitary or pair
 **Treasure** none
-
-SPECIAL ABILITIES
-
-Blood Rage (Ex) 
-A bunyip’s blood rage ability activates whenever it detects blood in the water using its keen scent, but otherwise functions as the universal monster rule of the same name.
-
-Roar (Su) 
-A bunyip’s roar is supernaturally loud and horrifying. When a bunyip roars (a standard action the creature can perform at will), all hearing creatures with 4 or fewer HD within a 100-foot spread must succeed on a DC 13 Will save or become panicked for 2d4 rounds. Whether or not the save is successful, creatures in the area are immune to the roar of that bunyip for 24 hours. This is a sonic, mind-affecting fear effect. The save DC is Constitution-based.
-
-
+__Special Abilities__
+**Blood Rage (Ex)**  A bunyip’s blood rage ability activates whenever it detects blood in the water using its [[[keen scent]]], but otherwise functions as the universal monster rule of the same name.
+**Roar (Su; fear, sonic; Con)** A bunyip’s roar is supernaturally loud and horrifying. When a bunyip roars (a standard action), all hearing creatures with 4 or fewer HD within a 100-foot spread must succeed on a DC 13 Will save or become panicked for 2d4 rounds. Whether or not the save is successful, creatures in the area are immune to the roar of that bunyip for 24 hours. 
 
 The bunyip is a fierce and avid hunter, possessing a primal ruthlessness that seems almost evil in its rapacity. A bunyip typically inhabits large freshwater inlets or sheltered coastal sea caves where food is plentiful—the bunyip is equally at home in fresh or salt water. It prefers feeding on animals of Small size or larger, though it isn’t averse to eating humanoids when presented the opportunity. Bunyips are quite territorial, and readily attack when intruders threaten their hunting grounds. Bunyips mate annually, during the late spring. During this period, bunyips become even more aggressive. After mating, couples split, with the female wandering off to find a place to birth a small litter of four to six pups. Females watch their pups for a few days, until they become independent enough for the mothers to move on.
 
