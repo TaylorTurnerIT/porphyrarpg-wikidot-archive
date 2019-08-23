@@ -16,7 +16,8 @@ __Offense__
 __Statistics__
 **Str** 18, **Dex** 13, **Con** 17, **Int** —, **Wis** 11, **Cha** 1
 **Base Atk** +5; **CMB** +10; **CMD** 21 (can’t be tripped)
-**Feats** [[Improved Overrun]]]^^B^^
+**Combat Manuevers** +4 overrun
+**Feats** [[[Improved Overrun]]]^^B^^
 __Ecology__
 **Environment** underground
 **Organization** solitary or cluster (2-8)
