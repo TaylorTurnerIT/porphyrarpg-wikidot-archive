@@ -2,19 +2,16 @@ title:Giant Tick
 **Giant Tick (CR 1)**[[footnote]] **Tick, Giant & Dragon from the Tome of Horrors, Revised © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
 Small [[[vermin]]]
 **Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
-
-DEFENSE
-
-AC 16, touch 11, flat-footed 16 (+5 natural, +1 size)
-hp 13 (2d8+4)
-Fort +5, Ref +0, Will +0
-Immune mind-affecting effects
-
-OFFENSE
-
-Speed 20 ft., climb 20 ft.
-Melee bite +2 (1d4 plus grab, attach, and disease)
-Special Attacks blood drain (1 Constitution)
+__Defense__
+**AC** 16, flat-footed 16 
+(+5 natural, +1 size)
+**HP** 13 (2d8+4)
+**Fort** +5, **Ref** +0, **Will** +0
+**Immune** emotion, mind
+__Offense__
+**Speed** 20 ft., climb 20 ft.
+**Melee** bite +2 (1d4 plus [[[grab]]], [[[attach]]], and [[[disease]]])
+**Special Attacks** [[[blood drain]]] (1 Con)
 
 STATISTICS
 
