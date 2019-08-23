@@ -6,30 +6,26 @@ __Defense__
 **AC** 17, touch 17, flat-footed 12; **SR** 13
 (+4 Dex, +1 dodge, +2 size)
 **HP** 7 (1d6+4)
-Fort +1, Ref +6, Will +4; +2 vs. illusions
-DR 5/cold iron; SR 12
+**Fort** +1, **Ref** +6, **Will** +4; +2 vs. illusions
+**DR** 5/[[[cold iron]]]
 __Offense__
-Speed 20 ft.
-Melee short sword +6 (1d2–2/19–20)
-Space 2–1/2 ft.; Reach 0 ft.
-Spell-Like Abilities (CL 7th; concentration +10)
-
-At will—dancing lights, mending, prestidigitation
-1/day—lesser confusion (DC 14), dimension door (self only), mirror image, ventriloquism (DC 14)
-
-STATISTICS
-
-Str 7, Dex 18, Con 12, Int 14, Wis 15, Cha 17
-Base Atk +0; CMB +2; CMD 11
-Feats Dodge, Improved InitiativeB, Weapon FinesseB
-Skills Acrobatics +8 (+4 jump), Bluff +7, Craft (any one) +6, Escape Artist +8, Handle Animal +4, Perception +8, Sense Motive +6, Stealth +16 (+20 in forest); Racial Modifiers +2 Perception, +4 Stealth in forests
-Languages Common, Elven, Gnome, Sylvan
-
-ECOLOGY
-
-Environment temperate forests or plains
-Organization solitary, gang (2–5), or band (7–12)
-Treasure standard
+**Speed** 20 ft.
+**Melee** short sword +5 (1d2–2/19–20)
+**Space** 2–1/2 ft.; **Reach** 0 ft.
+**Spell-Like Abilities** (CL 7th; caster check +10)
+   At will—[[[dancing lights]]], [[[mending]]], [[[prestidigitation]]]
+   1/day—[[[lesser confusion]]] (W-DC 14), [[[dimension door]]], [[[mirror image]]], [[[ventriloquism]]] (Wd-DC 14)
+__Statistics__
+**Str** 7, **Dex** 18, **Con** 12, **Int** 14, **Wis** 15, **Cha** 17
+**Base Atk** +0; **CMB** +2; **CMD** 11
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]^^B^^
+**Skills** [[[Acrobatics]]] +8, [[[Deception]]] +7, [[[Handle Animal]]] +7, [[[Heal]]] +6, [[[Knowledge]]] (local) +6, [[[Knowledge]]] (nature) +6, [[[Perception]]] +6, [[[Survival]]] +6
+**SQ** grace, immortal
+**Languages** Common, Elven, Gnome, Sylvan
+__Ecology__
+**Environment** forests, plains
+**Organization** solitary, gang (2–5), or band (7–12)
+**Treasure** standard
 
 Brownies make their homes in the trunks of hollow trees, small earthy burrows, and even under porches and within the crawlspaces of farmhouses. Often attired in clothes that appear to be made of plants or leaves, brownies wear belts lined with pouches and tools. Whatever language they choose to speak is often is riddled with odd pronunciations and colloquialisms.
 
