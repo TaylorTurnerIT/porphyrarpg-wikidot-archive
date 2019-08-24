@@ -1,38 +1,31 @@
 title:Carbuncle
 **Carbuncle (CR 1/2)**[[footnote]] Carbuncle from the Tome of Horrors, Revised, © 2002, Necromancer Games, Inc.; Authors Scott Greene, based on original material by Albie Fiore. [[/footnote]]
-Small [[[aberration]]]
-**Init** 10; **Senses** [[[darkvision]]]; **Notice** 18
+Tiny [[[aberration]]]
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 18
 __Defense__
-**AC** 16, flat-footed 14 
-(+2 insight, +3 natural, +1 size)
+**AC** 18, flat-footed 15 
+(+1 Dex, +2 insight, +3 natural, +2 size)
 **HP** 7 (1d8+3)
-**Fort** +1; **Ref** +0; **Will** +6
+**Fort** +1; **Ref** +3; **Will** +6
 **Defensive Abilities** foresight
 __Offense__
 **Speed** 10 ft.
-**Melee** bite +1 (1d3 –2)
-**Special Attacks** discord
+**Melee** bite +2 (1d3 –2)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** discord (W-DC 14)
 __Statistics__
-
-Str 7, Dex 10, Con 12, Int 10, Wis 18, Cha 8
-Base Atk +0; CMB –3; CMD 9 (+13 vs. trip)
-Feats Toughness, Weapon FinesseB
-Skills Escape Artist +4, Knowledge (any) +4, Perception +8, Stealth +8
-Languages telepathy 100 ft.
-
-SPECIAL ABILITIES
-
-Discord (Su)
-As a standard action, a carbuncle can sow discord in a creature within 30 feet using its telepathy ability. It can use this ability once per round to affect one creature. An affected creature must succeed on a DC 14 Will save or fall into loud bickering and arguing with those around him. Meaningful communication is impossible. If the affected creatures have different alignments, there is a 50% chance that they attack each other. Bickering lasts 5d4 rounds. Fighting begins 1d4 rounds into the bickering and lasts 2d4 rounds. This is a mind-affecting effect. The save DC is Wisdom-based.
-
-Foresight (Su)
-A carbuncle has a +2 insight bonus to AC and Reflex saves. This ability is always active and cannot be negated or dispelled.
-
-ECOLOGY
-
-Environment temperate forests
-Organization solitary
-Treasure none (forehead gem worth 500 gp)
+**Str** 7, **Dex** 12, **Con** 12, **Int** 10, **Wis** 18, **Cha** 8
+**Base Atk** +0; CMB –4; CMD 8 (+12 vs. trip)
+**Feats** [[[Toughness]]]
+**Skills** [[[Escape Artist]]] +5, [[[Knowledge]]] (nature) +4, [[[Perception]]] +8, [[[Stealth]]] +13
+**Languages** telepathy 100 ft.
+__Ecology__ 
+**Environment** forest, swampe
+**Organization** solitary
+**Treasure** none (forehead gem worth 500 gp)
+__Special Abilities__
+**Discord (Su; mind; Wis)** As a standard action, a carbuncle can sow discord in a single creature within 30 feet. An affected creature must succeed on a DC 14 Will save or fall into loud bickering and arguing with those around him. Meaningful communication is impossible. There is a 50% chance that they attack each other. Bickering lasts 5d4 rounds. Fighting begins 1d4 rounds into the bickering and lasts 2d4 rounds. 
+**Foresight (Su)** A carbuncle has a +2 insight bonus to AC and Reflex saves. This ability is always active and cannot be negated or dispelled.
 
 Deep in the tangled underbrush of forests and in the remote regions of dismal swamps and bogs lives a strange creature called the carbuncle. The carbuncle is a withdrawn creature and seeks to avoid encounters. Should it seek interaction, a carbuncle often begins by proudly announcing the value of the gem in its forehead just to watch the reaction such information arouses.
 
