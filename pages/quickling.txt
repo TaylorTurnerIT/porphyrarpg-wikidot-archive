@@ -1,7 +1,7 @@
 title:Quickling
 **Quickling (CR 3)**[[footnote]] [[[Bestiary 2]]] [[/footnote]]
 Small [[[fey]]]
-**Init** 17; **Senses** [[[low-light vision]]]; **Notice** 21
+**Init** 17; **Senses** [[[low-light vision]]]; **Notice** 19
 __Defense__
 **AC** 19, flat-footed 19 
 (+7 Dex, +1 dodge, +1 size)
@@ -18,40 +18,23 @@ __Statistics__
 **Str** 8, **Dex** 24, **Con** 11, **Int** 15, **Wis** 15, **Cha** 14
 **Base Atk** +2; **CMB** +0; **CMD** 17
 **Feats** [[[Dodge]]], [[[Spring Attack]]]^^B^^, [[[Weapon Finesse]]]
-**Skills**
-
-
-
-Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Knowledge (nature) +9, Perception +11, Stealth +18 (+26 in natural surroundings), Survival +6; Racial Modifiers +2 Perception, +8 Stealth in natural surroundings
-Languages Aklo, Common
-SQ poison
-Combat Gear 5 doses of kava leaf poison; Other Gear dagger
+**Skills** [[[Acrobatics]]] +14, [[[Deception]]] +9, [[[Escape Artist]]] +14, [[[Knowledge]]] (local) +9, [[[Knowledge]]] (nature) +9, [[[Perception]]] +9, [[[Stealth]]] +14, [[[Survival]]] +9
+**Languages** Aklo, Common
+**SQ** grace, immortal, [[[poison use]]]
+**Combat Gear** 5 doses of kava leaf poison; **Other Gear** dagger
 __Ecology__
 **Environment** forests
 **Organization** gang (2-4) or band (4-11 plus 1 6-HD leader)
 **Treasure** no coins; 50% goods; 50% items
+__Special Abilities__
+**Natural Invisibility (Su)** A quickling is invisible when motionless. It loses this invisibility and remains visible for 1 round in any round in which it takes any action other than a free action.
+**Poison Use (Ex)** A quickling is never at risk of poisoning itself when handling poison. They usually use kava leaf poison on their daggers.
 
+**Kava Leaf Poison**
+**Type** ingestion or injury; **save** F-DC 15; **track** none; **frequency** 1/min. for 2 min.; **effect** sleep 1 hour; **cure** 1 save.
 
-
-
-SPECIAL ABILITIES
-
-Natural Invisibility (Su)
-A quickling is invisible when motionless. It loses this invisibility and remains visible for 1 round in any round in which it takes any action other than a free action.
-
-Poison Use (Ex)
-A quickling is never at risk of poisoning itself when handling poison. They usually use kava leaf poison on their daggers.
-
-Kava Leaf Poison
-
-Type ingestion or injury; save DC 15; frequency 1/min. for 2 min.; effect sleep 1 hour; cure 1 save.
-Supernatural Speed (Su)
-A quickling moves with incredible speed. Save for when it remains motionless (at which point it is invisible), a quickling’s shape blurs and shimmers with this speed, granting it concealment (20% miss chance). In addition, this ability grants the quickling evasion and uncanny dodge (as the rogue abilities of the same name).
-
-Slow Susceptibility (Ex)
-A quickling that succumbs to a slow effect loses its supernatural speed ability and is sickened.
-
-
+**Supernatural Speed (Su)** A quickling moves with incredible speed. Save for when it remains motionless (at which point it is invisible), a quickling’s shape blurs and shimmers with this speed, granting it concealment (20% miss chance). In addition, this ability grants the quickling evasion and uncanny dodge (as the rogue abilities of the same name).
+**Slow Susceptibility (Ex)** A quickling that succumbs to a [[[slow]]] effect loses its supernatural speed ability and is sickened.
 
 Believed to be the offspring of an elf and a brownie (see that entry), the quickling is an evil faerie creature that hates all other races (especially the other fey races). How they came to be evil and malign is still a mystery, but legend speaks of the first quicklings as being great sorcerers. Elven scholars believe these quickling sorcerers unleashed some spark of the arcane that was never meant for mortal creatures.
 
