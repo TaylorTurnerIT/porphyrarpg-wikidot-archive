@@ -17,11 +17,22 @@ __Offense__
 __Statistics__
 **Str** 8, **Dex** 24, **Con** 11, **Int** 15, **Wis** 15, **Cha** 14
 **Base Atk** +2; **CMB** +0; **CMD** 17
-**Feats** [[[Dodge]]], Spring AttackB, Weapon Finesse
-Skills Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Knowledge (nature) +9, Perception +11, Stealth +18 (+26 in natural surroundings), Survival +6; Racial Modifiers +2 Perception, +8 Stealth in natural surroundings
+**Feats** [[[Dodge]]], [[[Spring Attack]]]^^B^^, [[[Weapon Finesse]]]
+**Skills**
+
+
+
+Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Knowledge (nature) +9, Perception +11, Stealth +18 (+26 in natural surroundings), Survival +6; Racial Modifiers +2 Perception, +8 Stealth in natural surroundings
 Languages Aklo, Common
 SQ poison
 Combat Gear 5 doses of kava leaf poison; Other Gear dagger
+__Ecology__
+**Environment** forests
+**Organization** gang (2-4) or band (4-11 plus 1 6-HD leader)
+**Treasure** no coins; 50% goods; 50% items
+
+
+
 
 SPECIAL ABILITIES
 
@@ -40,11 +51,7 @@ A quickling moves with incredible speed. Save for when it remains motionless (at
 Slow Susceptibility (Ex)
 A quickling that succumbs to a slow effect loses its supernatural speed ability and is sickened.
 
-ECOLOGY
 
-Environment temperate forests
-Organization gang (2-4) or band (4-11 plus 1 6-HD leader)
-Treasure no coins; 50% goods; 50% items
 
 Believed to be the offspring of an elf and a brownie (see that entry), the quickling is an evil faerie creature that hates all other races (especially the other fey races). How they came to be evil and malign is still a mystery, but legend speaks of the first quicklings as being great sorcerers. Elven scholars believe these quickling sorcerers unleashed some spark of the arcane that was never meant for mortal creatures.
 
