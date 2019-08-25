@@ -1,7 +1,7 @@
 title:Demon, Shadow Demon
 **Shadow Demon (CR 7)**[[footnote]] Demon, Shadow from the Tome of Horrors Complete © 2011, Necromancer Games, Inc., published and distributed by Frog God Games; Author: Scott Greene, based on original material by Neville White. [[/footnote]]
 Medium [[[outsider]]] ([[[demon]]], [[[incorporeal]]])
-**Init** 18; **Senses** [[[darkvision]]]; **Notice** 30
+**Init** 18; **Senses** [[[darkvision]]]; **Notice** 22
 __Defense__
 **AC** 18, flat-footed 14; **SR** 17 
 (+4 deflection, +4 Dex)
@@ -10,9 +10,9 @@ __Defense__
 **DR** 10/cold iron; **Defensive Abilities** [[[incorporeal]]]; **Immune** cold, electricity, poison; **Resist** acid 10, fire 10
 **Weaknesses** [[[sunlight powerlessness]]]
 __Offense__
-**Speed** fly 40 ft. 
+**Speed** fly 40 ft.; sprint
 **Melee** 2 incorporeal claws +11 (1d6 plus 1d6 cold), incorporeal bite +11 touch (1d8 plus 1d6 cold)
-**Special Attacks** [[[pounce]]], sprint, shadow blend
+**Special Attacks** [[[pounce]]], shadow blend
 **Spell-Like Abilities** (CL 10th; caster check +14)
 At will—[[[blackness]]], [[[fear]]] (W-DC 18), [[[greater teleport]]], [[[telekinesis]]] (W-DC 19)
 3/day—[[[shadow conjuration]]] (Wd-DC 18), [[[shadow evocation]]] (Wd-DC 19)
@@ -21,26 +21,17 @@ __Statistics__
 **Str** —, **Dex** 18, **Con** 17, **Int** 14, **Wis** 14, **Cha** 19
 **Base Atk** +7; **CMB** +11; **CMD** 25
 **Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]]
-
-Skills Acrobatics +14, Bluff +14, Fly +22, Knowledge (local) +12, Knowledge (planes) +12, Perception +20, Sense Motive +12, Stealth +14; Racial Modifiers +8 Perception
-Languages Abyssal, Common; telepathy 100 ft.
-
-SPECIAL ABILITIES
-
-Sprint (Ex)
-Once per minute, a shadow demon increase its fly speed to 240 feet for 1 round.
-
-Shadow Blend (Su)
-During any conditions other than bright light, a shadow demon can disappear into the shadows as a move-equivalent action, effectively becoming invisible. Artificial illumination or light spells of 2nd level or lower do not negate this ability.
-
-Sunlight Powerlessness (Ex)
+**Skills** [[[Acrobatics]]] +14, [[[Deception]]] +14, [[[Knowledge]]] (local) +12, [[[Knowledge]]] (planes) +12, [[[Perception]]] +12, [[[Sense Motive]]] +12, [[[Spellcraft]]] +12, [[[Stealth]]] +14
+**Languages** Abyssal, Common; telepathy 100 ft.
+__Ecology__
+**Environment** Realms Beyond (Abyss)
+**Organization** solitary, pair, or haunt (3–8)
+**Treasure** standard
+__Special Abilities__ 
+**Sprint (Ex)** Once per minute, a shadow demon increase its fly speed to 240 feet for 1 round.
+**Shadow Blend (Su)** During any conditions other than bright light, a shadow demon can disappear into the shadows as a move-equivalent action, effectively becoming invisible. Artificial illumination or light spells of 2nd level or lower do not negate this ability.
+**Sunlight Powerlessness (Ex)**
 A shadow demon is utterly powerless in bright light or natural sunlight and flees from it. A shadow demon caught in such light cannot attack and can take only a single move or standard action. A shadow demon that is possessing a creature using magic jar is not harmed by sunlight, but if it is struck by a sunbeam or sunburst spell while possessing a creature, the shadow demon is driven out of its host automatically.
-
-ECOLOGY
-
-Environment any (Abyss)
-Organization solitary, pair, or haunt (3–8)
-Treasure standard
 
 Tales of demonic possession are common, used often by the ignorant to explain strange or violent behavior. While the majority of such cases are merely manifestations of madness or derangement, those that are legitimate possessions are often the work of shadow demons.
 
