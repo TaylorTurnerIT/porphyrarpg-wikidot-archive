@@ -1,13 +1,13 @@
-title:Shadow Demon
-**Shadow Demon (CR 7)**
+title:Demon, Shadow Demon
+**Shadow Demon (CR 7)**[[footnote]] Demon, Shadow from the Tome of Horrors Complete © 2011, Necromancer Games, Inc., published and distributed by Frog God Games; Author: Scott Greene, based on original material by Neville White. [[/footnote]]
 Medium [[[outsider]]] ([[[demon]]], [[[incorporeal]]])
 **Init** 18; **Senses** [[[darkvision]]]; **Notice** 30
 _Defense__
 **AC** 18, flat-footed 14 
 (+4 deflection, +4 Dex)
 **HP** 59 (7d10+21)
-**Fort** +5, Ref +11, Will +7
-Defensive Abilities incorporeal; DR 10/cold iron or good; Immune cold, electricity, poison; Resist acid 10, fire 10; SR 17
+**Fort** +5, **Ref** +11, **Will** +7
+**DR** 10/cold iron or good; Defensive Abilities incorporeal;  Immune cold, electricity, poison; Resist acid 10, fire 10; SR 17
 Weaknesses sunlight powerlessness
 
 OFFENSE
