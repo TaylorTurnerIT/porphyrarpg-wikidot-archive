@@ -2,9 +2,25 @@ title:Oracle Spell List
 The oracle spell list contains all simple spells, all negative-energy spells, all positive-energy spells, and all divinations. 
 * In addition they add either all "cure" spells or "inflict" spells and the spells from their mystery.
 
+**0th Level**
 [[tabview]]
-[[tab 0th Level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level0 +simple +negative-energy +positive-energy +divination" separate="no"]]
+[[tab Simple]]
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +simple" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Divination]]
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +divination" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Negative Energy]]
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +negative-energy" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Positive-Energy]]
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +positive-energy" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
