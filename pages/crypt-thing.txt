@@ -16,9 +16,11 @@ __Offense__
 **Spell-Like Abilities** (CL 8th; caster check +10)
 3/day–[[[dimension door]]] (swift)
 __Statistics__
-Str 19, Dex 14, Con —, Int 13, Wis 14, Cha 15
-Base Atk +6; CMB +10; CMD 23
-Feats Alertness, Dodge, Improved Initiative, Lightning Reflexes
+**Str** 19, **Dex** 14, **Con** —, **Int** 13, **Wis** 14, **Cha** 15
+**Base Atk** +6; **CMB** +10; **CMD** 23
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
+
+Alertness, Dodge, Improved Initiative, Lightning Reflexes
 Skills Bluff +6, Intimidate +13, Knowledge (arcana) +6, Knowledge (dungeoneering) +5, Knowledge (history) +3, Perception +15, Sense Motive +15, Stealth +9
 Languages Common
 __Special Abilities__
