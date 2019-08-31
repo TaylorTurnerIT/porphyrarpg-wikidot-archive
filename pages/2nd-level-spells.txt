@@ -150,4 +150,8 @@ title:2nd Level Spells
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
+[[tab divination]]
+[[module ListPages category="*" order="title" perPage="250" tags="level2 +divination" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
 [[/tabview]]
