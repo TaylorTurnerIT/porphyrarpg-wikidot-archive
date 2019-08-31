@@ -12,25 +12,19 @@ __Offense__
 **Melee** bite +6 (2d6+4)
 **Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** screech
+__Statistics__
+**Str** 17, **Dex** 15, **Con** 16, **Int** 6, **Wis** 13, **Cha** 6
+**Base Atk** +4; **CMB** +8; **CMD** 20
+**Feats** [[[Fast Flight]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Acrobatics]]] +9, [[[Perception]]] +8
+**Languages** Undercommon (cannot speak)
+__Ecology__
+**Environment** forests, hills, underground
+**Organization** solitary or colony (2–8)
+**Treasure** incidental
+__Special Abilities__
+**Screech (Su; sonic; Con)** Once per day as a standard action, a mobat can produce an ear-splitting screech that stuns non-mobats in a 20-foot-radius burst. All creatures within the area must make a DC 15 Fortitude save or be staggered for 1d3 rounds. Other mobats and urdefhans are immune to this effect.
 
-STATISTICS
-
-Str 17, Dex 15, Con 16, Int 6, Wis 13, Cha 6
-Base Atk +4; CMB +8; CMD 20
-Feats Flyby Attack, Skill Focus (Stealth)
-Skills Fly +8, Perception +6 (+10 when using blindsense), Stealth +5; Racial Modifiers +4 Perception when using blindsense
-Languages Undercommon (cannot speak)
-
-SPECIAL ABILITIES
-
-Screech (Su)
-Once per day as a standard action, a mobat can produce an ear-splitting screech that stuns non-mobats in a 20-foot-radius burst. All creatures within the area must make a DC 15 Fortitude save or be staggered for 1d3 rounds. Other mobats and urdefhans are immune to this effect. This is a sonic mind-affecting effect. The save DC is Constitution-based.
-
-ECOLOGY
-
-Environment temperate or warm forests, hills, or underground
-Organization solitary or colony (2–8)
-Treasure incidental
 
 Mobats are magical giant bats with wolfish grins and immense wingspans. Survivors of a lost era, they are rarely seen beyond the dark forests and deep caves they haunt. Although mobats are omnivores, they vastly prefer the flavor of fresh meat over that of other prey.
 
