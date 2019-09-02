@@ -1,0 +1,38 @@
+title:Flail Snail
+**Flail Snail (CR 4)**[[footnote]] [[[Flail Snail]]] from the **Tome of Horrors, Revised**, © 2002, Necromancer Games, Inc.; Author Scott Greene, based on original material by Simon Tilbrook. [[/footnote]]
+Large [[[magical beast]]]
+**Init** 9; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 60 ft.; **Notice** 15
+__Defense__
+**AC** 18, flat-footed 18 
+(–1 Dex, +10 natural, –1 size)
+**HP** 30 (4d10+8)
+**Fort** +6, **Ref** +3, **Will** +2
+**Defensive Abilities** retraction, warp magic; **Immune** poison; **Resist** fire 10
+__Offense__
+**Speed** 10 ft., climb 10 ft.
+**Melee** 4 slams +7 (1d4+3)
+**Space** 10 ft.; **Reach** 10 ft.
+__Statistics__
+**Str** 16, **Dex** 8, **Con** 14, **Int** 5, **Wis** 12, **Cha** 8
+**Base Atk** +4; **CMB** +8; **CMD** 17 (can't be tripped)
+**Feats** [[[Power Attack]]], [[[Weapon Focus]]] (slam)
+**Skills** [[[Perception]]] +8, [[[Stealth]]] +2
+**Languages** Flail Snail (sign language, slime writing, cannot speak)
+**SQ** mucus, slime rope, suction
+__Ecology__
+**Environment** underground
+**Organization** solitary, pair, or rout (3–30)
+**Treasure** standard
+__Special Abilities__
+**Mucus (Ex; Con)** As a free action, a flail snail can excrete a trail of mucus that covers its space and lasts for 10 minutes. This mucus comes in two types: slimy and sticky. A character who attempts to move through an area covered in slippery mucus must make a DC 14 Reflex save each round or fall prone. Sticky mucus transforms squares into difficult terrain. Only one type of mucus can be in effect at a time in any one square. Flail snails can move through either type of slime with ease. A square of mucus exposed to a fire source dries and reverts to normal.
+**Retraction (Ex)** A flail snail can pull its fleshy parts into its shell as a swift action, increasing its natural armor bonus by +6, but it cannot move or attack while retracted. It can return to normal as a free action.
+**Slime Rope (Ex)** A flail snail can turn its mucus into a ropelike strand up to 60 feet long, and can use this rope to hang itself and up to 1,000 extra pounds from the ceiling indefinitely, or to lower itself safely at a speed of 20 feet per round. It can climb back up this rope at a speed of 10 feet per round. Once the snail breaks contact with the rope, the slime decomposes in 1d4 rounds. While the slime rope exists, other creatures can climb the rope with a DC 20 [[[Athletics]]] check.
+**Suction (Ex)** A flail snail's foot adheres to surfaces so well that its 10-foot climb speed applies even to perfectly sheer surfaces and ceilings, with no chance of the flail snail falling off unless it is actively pinned and peeled away as part of a grapple.
+**Warp Magic (Su)** Anytime a spell targets a flail snail, there is an 80% chance that it produces a random effect instead of affecting the snail. Only spells that directly target the flail snail are warped; area effect spells are not affected. If a spell is warped, roll 1d10 and consult the following table.
+
+||1–3||	Spell misfires. For the next 1d4 rounds, the caster must make a DC 15 caster check to successfully cast spells.||
+||4–6||	Spell misfires. The creature nearest the flail snail is affected as if the spell had been cast on it instead.||
+||7–9||	Spell fails. Nothing happens.||
+||10||	Spell rebounds on caster (as [[[spell turning]]]).||
+
+Flail snails are intelligent gastropods that subsist on fungus, mold, and vermin, though they may attack larger creatures in self-defense. Known for their magic-warping shells and club-like tentacles, flail snails roam slowly through subterranean caverns writing great epics in their slime trails.
