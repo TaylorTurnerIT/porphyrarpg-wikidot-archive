@@ -1,0 +1,16 @@
+title:Ooze
+**Ooze**
+An ooze is an amorphous or mutable creature, usually mindless. An ooze has the following features.
+
+* d8 Hit Die.
+* Base attack bonus equal to 3/4 total Hit Dice.
+* Good Fortitude saves.
+* **Skill points:** 2 + Int modifier (minimum 2) per Hit Die. However, most oozes are mindless and gain no skill points or feats. Oozes do not have any class skills.
+-----
+**Traits:** An ooze possesses the following traits (unless otherwise noted in a creature’s entry).
+
+* **Senses:** [[[blindsight]]], [[[blind]]] (immune to effects dependent on sight)
+* **Immune:** disease, flanking, paralysis, poison, polymorph, precision damage, stunning
+* **Mindless:** No Intelligence score, and immune to emotion, fear, and mind descriptors.
+* **Proficiencies:** natural weapons
+* **Metabolism:** breathe, eat
