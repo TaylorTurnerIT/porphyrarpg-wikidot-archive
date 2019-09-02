@@ -3,7 +3,7 @@ title:Mihstu
 Medium [[[outsider]]] ([[[air]]], [[[elemental]]])
 **Init** 20; **Senses** [[[darkvision]]]; **Notice** 23
 __Defense__
-**AC** 22, flat-footed 15; SR 15 
+**AC** 22, flat-footed 15; **SR** 15 
 (+6 Dex, +1 dodge, +5 natural)
 **HP** 92 (8d10+48)
 **Fort** +8, **Ref** +12, **Will** +10
