@@ -9,34 +9,20 @@ __Defense__
 **Fort** +5, **Ref** +2, **Will** +1
 __Offense__
 **Speed** 5 ft., swim 60 ft.
-
-Melee bite +4 (1d4+3), tail slap –1 (1d4+1)
-
-Space 10 ft.; Reach 5 ft.
-
-STATISTICS
-
-Str 16, Dex 9, Con 15, Int 2, Wis 12, Cha 11
-
-Base Atk +2; CMB +6; CMD 15
-
-Feats Endurance
-
-Skills Perception +6, Swim +11
-
-SQ water dependency
-
-ECOLOGY
-
-Environment any water
-
-Organization solitary, pair, or school (3–16)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Water Dependency (Ex) A hippocampus can survive out of the water for 1 minute per point of Constitution. Beyond this limit, a hippocampus runs the risk of suffocation, as if it were drowning.
+**Melee** bite +4 (1d4+3), tail slap –1 (1d4+1)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 16, **Dex** 9, **Con** 15, **Int** 2, **Wis** 12, **Cha** 11
+**Base Atk** +2; **CMB** +6; **CMD** 15
+**Feats** [[[Endurance]]]
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +6 
+**SQ** water dependency
+__Ecology__
+**Environment** marine, swamp
+**Organization** solitary, pair, or school (3–16)
+**Treasure** none
+__Special Abilities__
+**Water Dependency (Ex)** A hippocampus can survive out of the water for 1 minute per point of Constitution. Beyond this limit, a hippocampus runs the risk of suffocation, as if it were drowning.
 
 A hippocampus's scales vary in color from ivory to deep green to cerulean blue with shades of silver. Aquatic races such as merfolk and locathahs often train hippocampi as steeds or as draft animals used to pull cunningly designed underwater carriages. In the wild, hippocampi prefer to dwell in relatively shallow waters where their favorite food (seaweed and kelp) is more plentiful and larger predators are less common. These creatures often travel in large schools, analogous to free-roaming herds of wild horses on the surface world.
 
