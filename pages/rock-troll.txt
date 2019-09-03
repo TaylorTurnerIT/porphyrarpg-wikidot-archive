@@ -14,11 +14,10 @@ __Offense__
 **Space** 10 ft.; **Reach** 10 ft.
 **Special Attacks** [[[rend]]] (2 claws, 1d6+9)
 __Statistics__
-Str 25, Dex 12, Con 24, Int 5, Wis 9, Cha 6
-Base Atk +7; CMB +15; CMD 26
-
-Feats Intimidating Prowess, Iron Will, Power Attack, Weapon Focus (claw)
-
+**Str** 25, **Dex** 12, **Con** 24, **Int** 5, **Wis** 9, **Cha** 6
+**Base Atk** +7; **CMB** +15; **CMD** 26
+**Feats**[[[Cleave]]], [[[Iron Will]]], [[[Power Attack]]], [[[Weapon Focus]]] (claw)
+**Skills** 
 Skills Climb +11, Intimidate +10, Perception +6
 
 Languages Giant
