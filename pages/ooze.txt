@@ -9,7 +9,7 @@ An ooze is an amorphous or mutable creature, usually mindless. An ooze has the f
 -----
 **Traits:** An ooze possesses the following traits (unless otherwise noted in a creature’s entry).
 
-* **Senses:** [[[blindsight]]], [[[blind]]] (immune to effects dependent on sight)
+* **Senses:** [[[blindsight]]], blind (immune to effects dependent on sight)
 * **Immune:** disease, flanking, paralysis, poison, polymorph, precision damage, stunning
 * **Mindless:** No Intelligence score, and immune to emotion, fear, and mind descriptors.
 * **Proficiencies:** natural weapons
