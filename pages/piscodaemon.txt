@@ -10,7 +10,7 @@ __Defense__
 **DR** 10/[[[geranite]]]; **Immune** acid, death effects, disease, poison; **Resist** cold 10, electricity 10, fire 10
 __Offense__
 **Speed** 30 ft., swim 50 ft.
-**Melee** 2 claws +18 (2d6+7/18-20/×3 plus grab and 1d6 bleed), tentacles +18 (1d10+3 plus poison)
+**Melee** 2 claws +18 (2d6+7/18-20/×3 plus grab and 1d6 bleed), tentacles +18 (1d10+7 plus poison)
 **Special Attacks** [[[constrict]]] (2d6+10)
 **Spell-Like Abilities** (CL 11th; caster check +14)
 Constant—[[[detect magic]]], [[[see invisible]]]
