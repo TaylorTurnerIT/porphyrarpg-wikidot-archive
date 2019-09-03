@@ -1,44 +1,27 @@
 title:Nereid
-**Nereid (CR 10)**[[footnote]] **[[[Nereid]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
+**Nereid (CR 12)**[[footnote]] **[[[Nereid]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
 Medium [[[fey]]] ([[[water]]])
 **Init** 19; **Senses** [[[low-light vision]]]; **Notice** 31
 **Aura** beguiling aura (30-ft., W-DC 23)
-
-DEFENSE
-
-AC 25, touch 25, flat-footed 15 (+5 deflection, +9 Dex, +1 dodge)
-
-hp 126 (12d6+84)
-
-Fort +11, Ref +17, Will +14
-
-Defensive Abilities transparency; DR 10/cold iron; Immune cold, poison; SR 21
-
-Weaknesses shawl
-
-OFFENSE
-
-Speed 30 ft., swim 60 ft.
-
-Melee touch +10 (poison)
-
-Ranged spray +15 touch (poison)
-
-Special Attacks drowning kiss
-
-Spell-Like Abilities (CL 12th; concentration +17)
-
-At will—control water, suggestion (DC 18; only against creatures that are currently fascinated by her beguiling aura)
-
-1/day—summon monster VI (water elementals only)
-
-STATISTICS
-
-Str 11, Dex 29, Con 24, Int 14, Wis 22, Cha 21
-
-Base Atk +6; CMB +15; CMD 37
-
-Feats Ability Focus (beguiling aura), Agile Maneuvers, Defensive Combat Training, Dodge, Mobility, Weapon Finesse
+__Defense__
+**AC** 25, flat-footed 15; **SR** 21 
+(+5 deflection, +9 Dex, +1 dodge)
+**HP** 186 (12d6+144)
+**Fort** +11, **Ref** +17, **Will** +14
+**DR** 10/cold iron; **Defensive Abilities** transparency; **Immune** cold, poison
+**Weaknesses** shawl
+__Offense__
+**Speed** 30 ft., swim 60 ft.
+**Melee** slam +15/+19 (1d6 + poison)
+**Ranged** spray +20 (poison)
+**Special Attacks** drowning kiss
+**Spell-Like Abilities** (CL 12th; caster check +17)
+At will—[[[control water]]], [[[suggestion]]] (W-DC 18)
+1/day—[[[summon monster VI]]] (water subtype)
+__Statistic__
+**Str** 11, **Dex** 29, **Con** 24, **Int** 14, **Wis** 22, **Cha** 21
+**Base Atk** +6; **CMB** +15; **CMD** 37
+**Feats** [[[Ability Focus]]] (beguiling aura), [[[Agile Maneuvers]]], [[[Defensive Combat Training]]], [[[Dodge]]], [[[Spring Attack]]], [[[Weapon Finesse]]]
 
 Skills Bluff +20, Escape Artist +24, Knowledge (nature) +17, Perception +21, Perform (sing) +20, Sense Motive +21, Stealth +24, Swim +23
 
