@@ -1,0 +1,22 @@
+title:FAQ
+This is the page for organizing **Frequently Asked Questions (FAQ)**.
+-----
+**Poison**
+
+#Question re poison. The numbers in the brackets don’t make any sense. //Ex// belladonna w 1-3 I 1-2 h 1-2 d1 over six rounds? How do you get six it’s confusing. 
+
+**Answer** The duration of poison is extended by 2 rounds if you get hit with multiple doses. Some effect lines are longer to allow for more serious consequences.
+
+This is how belladonna should play out in terms of mechanics.
+
+* Round 1 - (4 points of poison damage); -1 penalty to Strength-based d20 rolls
+* Round 2 - (4 points of poison damage); -2 penalty to Strength-based d20 rolls  
+* Round 3 - (4 points of poison damage); -3 penalty to Strength-based d20 rolls  
+* Round 4 - (4 points of poison damage); -3 penalty to Strength-based d20 rolls, -1 from any other Strength rolls
+* Round 5 - (4 points of poison damage); -3 penalty to Strength-based d20 rolls, -2 from any other Strength rolls
+* Round 6 - (4 points of poison damage); -3 penalty to Strength-based d20 rolls, -2 from any other Strength rolls; [[[staggered]]] (1st round)
+* Round 7 (if multiple doses) - (4 points of poison damage); -3 penalty to Strength-based d20 rolls, -1 from any other Strength rolls; [[[staggered]]] (2nd round)
+* Round 8 (if multiple doses) - (4 points of poison damage); -3 penalty to Strength-based d20 rolls, -1 from any other Strength rolls; [[[staggered]]] (2nd round); [[[disabled]]]
+
+[[[Disabled]]] is the end state. So at most belladonna conditions will disable you, but the 32 points of poison damage may still kill. 
+-----
