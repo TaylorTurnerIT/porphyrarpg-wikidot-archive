@@ -21,7 +21,7 @@ __Statistics__
 **Str** 8, **Dex** 13, **Con** 11, **Int** 8, **Wis** 13, **Cha** 10
 **Base Atk** +0; **CMB** –2; **CMD** 9
 **Feats** [[[Point-Blank Shot]]]
-**Skills** [[[Athletics]]] +3, [[[Handle Animals]]] +5, [[[Perception]]] +5, [[[Sleight of Hand]]] +5, [[[Stealth]]] +9
+**Skills** [[[Athletics]]] +3, [[[Handle Animal]]] +5, [[[Perception]]] +5, [[[Sleight of Hand]]] +5, [[[Stealth]]] +9
 **Languages** Undercommon
 **SQ** grace, immortal, vermin empathy +4
 __Ecology__
