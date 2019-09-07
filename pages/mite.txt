@@ -21,28 +21,16 @@ __Statistics__
 **Str** 8, **Dex** 13, **Con** 11, **Int** 8, **Wis** 13, **Cha** 10
 **Base Atk** +0; **CMB** –2; **CMD** 9
 **Feats** [[[Point-Blank Shot]]]
-**Skills**
-
- Climb +7, Handle Animal +0, Perception +5, Ride +2, Sleight of Hand +9, Stealth +13; Racial Modifiers +4 Sleight of Hand, +4 Stealth
+**Skills** [[[Athletics]]] +3, [[[Handle Animals]]] +5, [[[Perception]]] +5, [[[Sleight of Hand]]] +5, [[[Stealth]]] +9
 **Languages** Undercommon
 **SQ** grace, immortal, vermin empathy +4
 __Ecology__
 **Environment** underground
 **Organization** solitary, band (2–8), or tribe (9–20 plus 1 chieftain of 2nd–4th level and 2–6 giant vermin)
 **Treasure** standard (dagger, 6 darts, other treasure)
-
-
-SPECIAL ABILITIES
-
-Hatred (Ex)
-Mites receive a +1 bonus on attack rolls against humanoid creatures of the dwarf or gnome subtype due to special training against these hated foes.
-
-Vermin Empathy (Ex)
-This ability functions as a druid’s wild empathy, save that a mite can only use this ability on vermin. A mite gains a +4 racial bonus on this check. Vermin are normally mindless, but this empathic communication imparts on them a modicum of implanted intelligence, allowing mites to train Medium vermin and use them as mounts. Vermin empathy treats swarms as if they were one creature possessing a single mind—a mite can thus use this ability to influence and direct the actions of swarms with relative ease.
-
-ECOLOGY
-
-
+__Special Abilities__
+**Hatred (Ex)**Mites receive a +1 bonus on attack rolls against dwarves and gnomes due to special training against these hated foes.
+**Vermin Empathy (Ex)** Mites may use [[[Handle Animal]]] to alter the attitude of vermin as if they were using [[[Diplomacy]]]. Mites gain a +4 racial bonus to such checks.
 
 Descended from even smaller fey, the mites are among the most pitiful and craven dwellers of the dark. Hideously ugly, even goblins have been known to mock mites for their homely appearances, mockery most mites take to heart and nurture for weeks, months, or even years in their tiny homes, until their distress and anger finally overcome their natural cowardice and impel them forth on short-lived bouts of bloody vengeance from the doubtful safety of a spider’s back.
 
