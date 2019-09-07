@@ -15,29 +15,20 @@ __Offense__
 Constant—[[[detect creature]]]
 At will—[[[aid]]], [[[charm monster]]] (W-DC 18), [[[detonate]]] (R-DC 18), [[[discern lies]]] (W-DC 18), [[[dispel magic]]], [[[invisibility]]], [[[plane shift]]] (W-DC 19), [[[remove curse]]], [[[remove disease]]], [[[remove fear]]]
 3/day—[[[cure serious wounds]]], [[[mirror image]]], [[[resonating word]]] (W-DC 21)
-1/day—[[[frightful aspect]]], [[[heal]]], [[[hold monster]]] (DC 19)
+1/day—[[[frightful aspect]]], [[[heal]]], [[[hold monster]]] (W-DC 19)
 __Statistics__
 **Str** 21, **Dex** 19, **Con** 18, **Int** 19, **Wis** 18, **Cha** 19
 **Base Atk** +14; **CMB** +19; **CMD** 33
-**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Toughness]]]
-
-Skills Diplomacy +21, Fly +25, Intimidate +21, Knowledge (planes) +21, Knowledge (religion) +21, Perception +29, Sense Motive +25, Stealth +21, Survival +27, Swim +27; Racial Modifiers +4 Perception
-
-Languages Celestial, Draconic, Infernal; truespeech
-
-SQ amphibious
-
-ECOLOGY
-
-Environment any good-aligned plane
-
-Organization solitary, pair, or squad (3–6)
-
-Treasure double (+3 morningstar, other treasure)
-
-SPECIAL ABILITIES
-
-Solid Blow (Su) If a monadic deva strikes an opponent twice in 1 round with its mace, that creature takes an extra 1d8+10 points of damage.
+**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Sense Motive]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +21, [[[Athletics]]] +22, [[[Diplomacy]]] +21, [[[Intimidate]]] +21, [[[Knowledge]]] (planes) +21, [[[Knowledge]]] (religion) +21, [[[Perception]]] +21, [[[Sense Motive]]] +27, [[[Stealth]]] +21, [[[Survival]]] +21
+**Languages** Celestial, Draconic, Infernal; truespeech
+**SQ** amphibious
+__Ecology__
+**Environment** Realms Beyond (Celestial Towers)
+**Organization** solitary, pair, or squad (3–6)
+**Treasure** double (+3 morningstar, other treasure)
+__Special Abilities__
+**Solid Blow (Su)** If a monadic deva strikes an opponent twice in 1 round with its mace, that creature takes an extra 1d8+10 points of damage.
 
 Monadic devas are stoic watchers of the Ethereal Plane and the Elemental Planes. They search those planes for fiendish enclaves, battle evil planar monsters such as xills, and act as celestial liaisons to the genies and elementals. They have been known to broker temporary peace between warring elemental factions, often using their inherent magic to end hostilities long enough for negotiations to take place. In the armies of the good planes, they are leaders and officers, and after centuries of service to a deity, they may be transformed into astral devas.
 
