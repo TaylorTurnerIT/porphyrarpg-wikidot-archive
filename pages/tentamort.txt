@@ -16,21 +16,14 @@ __Statistics__
 **Str** 15, **Dex** 13, **Con** 14, **Int** 1, **Wis** 14, **Cha** 6
 **Base Atk** +4; **CMB** +6; **CMD** 17 (can't be tripped)
 **Combat Maneuvers** +4 grapple
-**Feats** Improved Initiative, Lightning Reflexes, Weapon Focus (tentacle)
-
-Skills Climb +10, Perception +11
-
-ECOLOGY
-
-Environment any marshes or underground
-
-Organization solitary, pair, or brood (3–6)
-
-Treasure incidental
-
-SPECIAL ABILITIES
-
-Poison (Ex) Sting—injury; save Fort DC 15; frequency 2 rounds; effect 1d4 Con plus nausea; cure 1 save.
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Weapon Focus]]] (tentacle)
+**Skills** [[[Athletics]]] +11, [[[Perception]]] +11
+__Ecology__
+**Environment** swamp, underground
+**Organization** solitary, pair, or brood (3–6)
+**Treasure** incidental
+__Special Abilities__
+**Poison (Ex; poison; Con)** Sting—injury; save F-DC 15; frequency 2 rounds; track Con; effect I(2,4,6)-H(1-4) plus [[[nauseated]]]; cure 1 save.
 
 Tentamorts are eerie ambush predators, preferring to let prey come to them rather than seeking food out, and relying on their excellent senses to warn them of approaching meals. A tentamort possesses several tentacles, most of which are used for locomotion but two of which have evolved for singular purposes in securing food. One of these longer tentacles is covered with tiny, sticky nodules and is capable of constricting prey, while the other ends in a long, thin stinger. The tentamort's method of attack is to grab its prey with its constricting tentacle and sting the grappled target with the other. Tentamort poison is particularly horrific, as it swiftly liquefies the creature's internal organs into a rancid slurry the monster can then drink with the same stinger, siphoning out the fluid with foul sucking sounds. Larger creatures often require multiple stings (and multiple failed saving throws against the venom) before they can be fully absorbed by a tentamort. Tentamorts are almost mindless, possessing just enough intellect to make crude animal judgments about peril and food. Once a tentamort has grabbed prey, it tends to focus entirely on that creature, ignoring attacks upon it from other sources as long as its current victim remains a source of nutrition. After a tentamort finishes consuming a creature, all that typically remains are the bones and skin.
 
