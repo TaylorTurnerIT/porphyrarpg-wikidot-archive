@@ -1,7 +1,7 @@
 title:Demon, Nabasu
 **Demon, Nabasu (CR 8)**[[footnote]] **[[[nabasu-demon|Demon, Nabasu]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
 Medium [[[outsider]]] ([[[demon]]], [[[native]]])
-**Init** 17; **Senses** [[[darkvision]]]; **Notice** 33
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 25
 __Defense__
 **AC** 22, flat-footed 18; **SR** 19 
 (+3 Dex, +1 dodge, +8 natural)
@@ -15,27 +15,19 @@ __Offense__
 **Spell-Like Abilities** (CL 8th; caster check +12)
 At will—[[[blackness]]], [[[greater teleport]]], [[[telekinesis]]] (W-DC 19)
 3/day—[[[enervation]]], [[[silence]]] (W-DC 16), [[[vampiric touch]]]
-1/day—mass [[[hold person]]] (W-DC 21), [[[regenerate]]], summon (level 4, 1 nabasu 30% or 1d4 babaus 30%)
+1/day—mass [[[hold person]]] (W-DC 21), summon (level 4, 1 nabasu 30% or 1d4 babaus 30%)
 __Statistics__
 **Str** 22, **Dex** 17, **Con** 22, **Int** 15, **Wis** 16, **Cha** 19
 **Base Atk** +9; **CMB** +15; **CMD** 29
 **Feats** [[[Cleave]]], [[[Combat Expertise]]], [[[Dodge]]], [[[Improved Initiative]]], [[[Power Attack]]]
-**Skills** [[[Acrobatics]]] +15, 
-
-8
-
-Acrobatics +15, Fly +15, Knowledge (arcana) +14, Knowledge (planes) +14, Perception +23, Sense Motive +15, Stealth +15 (+23 in shadowy conditions), Survival +15; Racial Modifiers +8 Perception, +8 Stealth in shadowy areas
-
+**Skills** [[[Acrobatics]]] +15, [[[Autohypnosis]]] +15, [[[Knowledge]]] (arcana) +14, [[[Knowledge]]] (planes) +14, [[[Perception]]] +15, [[[Sense Motive]]] +15, [[[Stealth]]] +15, [[[Survival]]] +15
 **Languages** Abyssal, Celestial, Draconic; telepathy 100 ft.
 __Ecology__
 **Environment** any
 **Organization** solitary
 **Treasure** standard
-
-SPECIAL ABILITIES
-
-Consume Life (Su) When a nabasu creates a ghoul with its gaze attack, it gains a growth point. It gains a bonus equal to its growth point total on attack rolls, CMB rolls, saving throws, caster level checks, and skill checks. Its maximum hit points increase by 10 for each growth point, and its caster level for spell-like abilities increases by 1. For every 2 growth points, its natural armor bonus, SR, and CR increase by 1. Every time it gains a growth point it makes a DC 30 caster level check—success indicates it matures (gaining both the advanced and the giant simple templates) and plane shifts to the Abyss in a burst of smoke. A nabasu can have a maximum of 20 growth points—it automatically matures if it has not done so already when it reaches 20 growth points.
-
-Death-Stealing Gaze (Su) As a free action once per day per growth point (minimum of 1/day), a nabasu can activate its death-stealing gaze for a full round. All living creatures within 30 feet must succeed on a DC 18 Fortitude save or gain a negative level. A humanoid slain in this manner immediately transforms into a ghoul under the nabasu's control. A nabasu's gaze can only create one ghoul per round—if multiple humans perish from the gaze in a round, the nabasu picks which human becomes a ghoul. The save DC is Charisma-based.
+__Special Abilities__
+**Consume Life (Su)** When a nabasu creates a ghoul with its gaze attack, it gains a growth point. It gains a bonus equal to its growth point total on attack rolls, CMB rolls, saving throws, caster level checks, and skill checks. Its maximum hit points increase by 10 for each growth point, and its caster level for spell-like abilities increases by 1. For every 2 growth points, its natural armor bonus, SR, and CR increase by 1. Every time it gains a growth point it makes a DC 30 caster level check—success indicates it matures (gaining both the advanced and the giant simple templates) and plane shifts to the Abyss in a burst of smoke. A nabasu can have a maximum of 20 growth points—it automatically matures if it has not done so already when it reaches 20 growth points.
+**Death-Stealing Gaze (Su; negative energy; Cha)** As a free action once per day per growth point (minimum of 1/day), a nabasu can activate its death-stealing gaze for a full round. All living creatures within 30 feet must succeed on a DC 18 Fortitude save or gain a negative level. A humanoid slain in this manner immediately transforms into a ghoul under the nabasu's control. A nabasu's gaze can only create one ghoul per round—if multiple humans perish from the gaze in a round, the nabasu picks which human becomes a ghoul.
 
 Nabasus are birthed directly into the Material Plane from the Abyss, where they feed on innocent souls to mature. Only when finally sated can a nabasu return to the Abyss. Rumor holds that even then the nabasu's lifecycle does not change, and that further developments await them as they continue to grow. These vile demons form from the souls of evil gluttons, particularly from cannibals, blood-drinkers, and those who prefer the tang of undead flesh.
