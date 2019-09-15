@@ -7,3 +7,13 @@ title:Errata
 **Q:** The Knowledge Domain makes reference to a spell called [[[distant sense]]] but I can’t find it in the book.
 
 **A:** You are correct it is not in the book. I have added it to the Porphyra website for now.
+-----
+**Q:** Am I blind? I can't find Starknife in the weapon tables. It's in the individual descriptions.
+
+**A:** No, somewhere along the way the starknife got deleted from the weapon table. Use this
+
+> **Cost** 24 gp; **Weight** 3 lbs.
+> **Damage** 1d3 (small), 1d4 (medium); **Critical** x3; **Type** piercing
+> **Range** Increment 20 ft. (thrown)
+> **Category** light; **Proficiency** martial
+> **Weapon Groups** light blades, thrown
