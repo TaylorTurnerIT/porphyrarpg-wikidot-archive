@@ -1,51 +1,32 @@
 title:Slithering Tracker
 **Slithering Tracker (CR 4)**[[footnote]] **[[[Slithering Tracker]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
 Small [[[ooze]]]
-**Init** 14; **Senses** [[[blindsense]]] 30 ft.; **Notice** 17
+**Init** 14; **Senses** [[[blindsense]]] 60 ft.; **Notice** 17
 __Defense__
 **AC** 15, flat-footed 11 
 (+4 Dex, +1 size)
 **HP** 42 (4d8+24)
-
-Fort +7, Ref +5, Will +1
-
-Immune mind-affecting effects, ooze traits
-
-OFFENSE
-
-Speed 10 ft., climb 10 ft.
-
-Melee 2 slams +7 (1d6+3 plus grab and paralysis)
-
-Special Attacks blood drain (1d2 Constitution), grab (Colossal)
-
-STATISTICS
-
-Str 16, Dex 18, Con 23, Int 11, Wis 10, Cha 1
-
-Base Atk +3; CMB +5 (+9 grapple); CMD 19 (can't be tripped)
-
-Feats Skill Focus (Perception), Skill Focus (Stealth)
-
-Skills Climb +11, Perception +7, Stealth +20; Racial Modifiers +8 Stealth
-
-Languages Undercommon (cannot speak)
-
-SQ transparent
-
-ECOLOGY
-
-Environment any ruins or underground
-
-Organization solitary or pair
-
-Treasure incidental
-
-SPECIAL ABILITIES
-
-Paralysis (Ex) Any creature that is hit by a slithering tracker's slam attack comes into contact with the anesthetizing slime it secretes. The opponent must succeed on a DC 18 Fortitude save or be paralyzed—at the end of each round thereafter, the paralyzed victim can attempt a new Fortitude save to recover from this paralysis. When a victim recovers from a slithering tracker's paralysis, the victim is staggered for 1d6 rounds. This DC is Constitution-based.
-
-Transparent (Ex) Because of its lack of coloration, a slithering tracker is difficult to discern from its surroundings in most environments. The slithering tracker gains a +8 racial bonus on Stealth checks as a result, and can move at full speed without taking a penalty on Stealth checks. A creature that fails to notice a slithering tracker and walks into it automatically takes damage as if struck by the slithering tracker's slam attack and is immediately subject to a grab attempt and paralysis by the ooze.
+**Fort** +10, Ref +5, Will +1
+**Immune** ooze traits
+__Offense__
+**Speed** 10 ft., climb 10 ft.
+**Melee** 2 slams +7 (1d6+3 plus [[[grab]]] and [[[paralysis]]])
+**Special Attacks** [[[blood drain]]] (1d2 Constitution)
+__Statistics__
+**Str** 16, **Dex** 18, **Con** 23, **Int** 11, **Wis** 10, **Cha** 1
+**Base Atk** +3; **CMB** +5; **CMD** 19 (can't be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Perception]]] +7, [[[Stealth]]] +12
+**Languages** Undercommon (cannot speak)
+**SQ** transparent
+__Ecology__
+**Environment** ruins, underground
+**Organization** solitary or pair
+**Treasure** incidental
+__Special Abilities__
+**Paralysis (Ex; Con)** Any creature that is hit by a slithering tracker's slam attack comes into contact with the anesthetizing slime it secretes. The opponent must succeed on a DC 18 Fortitude save or be paralyzed—at the end of each round thereafter, the paralyzed victim can attempt a new Fortitude save to recover from this paralysis. When a victim recovers from a slithering tracker's paralysis, the victim is staggered for 1d6 rounds.
+**Transparent (Ex)** Because of its lack of coloration, a slithering tracker is difficult to discern from its surroundings in most environments. The slithering tracker gains a +8 racial bonus on Stealth checks as a result, and can move at full speed without taking a penalty on Stealth checks. A creature that fails to notice a slithering tracker and walks into it automatically takes damage as if struck by the slithering tracker's slam attack and is immediately subject to a grab attempt and paralysis by the ooze.
 
 An alien inhabitant of the dark underworld, the slithering tracker is a glistening creature of transparent ooze, typically about 3 inches thick and at least 3 feet in diameter. When still, it looks like a wet patch of stone or a patch of condensation on a wall. Comparatively slow moving, the slithering tracker relies on its transparency and knack for ambushing to surprise prey.
 
