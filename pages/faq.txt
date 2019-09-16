@@ -20,3 +20,18 @@ This is how belladonna should play out in terms of mechanics.
 
 [[[Disabled]]] is the end state. So at most belladonna conditions will disable you, but the 32 points of poison damage may still kill. 
 -----
+**Question** Previously, Porphyra was compatible with Pathfinder 1 and I thought all the basic classes were usable in the Porphyra setting. I realize this newest release is no longer using the Pathfinder compatible logo and that some basic classes are absent from the roster such as bard, Druid, sorcerer, hunter. 
+
+Do you have any plans to release a publication in which these classes will be detailed, or do they not exist in the new Porphyra setting?
+
+**Answer:** Even now, the bard, druid, sorcerer, and hunter should be mostly compatible with what we are trying to do. So if you wanted to play one of those classes you could probably just continue to do so with the Pathfinder 1e rules. 
+
+We will be updating the majority of classes as we go along. If the update is minor, they will likely just appear on the website like:
+
+* [[[Arcanist]]]
+* [[[Barbarian]]]
+* [[[Brujo]]] (from Paths of Power II)
+* [[[Inquisitor]]]
+* [[[Oracle]]] (currently in playtest)
+
+We are also running a playtest on our druid and our bard which have had more significant changes.
