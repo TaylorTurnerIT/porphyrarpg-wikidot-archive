@@ -75,7 +75,7 @@ Upon reaching 4th level, and at every oracle level after that, you can choose to
 
 You can cast any spell you know at any time, assuming you have not yet used up your spells per day for that spell level.
 
-**Fate Pool (Su):** At 1st level, you gain a reservoir of opportunity energy that you can draw upon to alter the fate of you and others. This fate pool has a number of points equal to ½ your oracle level + your Charisma modifier. This pool refreshes once per day when you regain your spell slots. 
+**Fate Pool (Su; free action; Cha):** At 1st level, you gain a reservoir of opportunity energy that you can draw upon to alter the fate of you and others. This fate pool has a number of points equal to ½ your oracle level + your Charisma modifier. This pool refreshes once per day when you regain your spell slots. 
 
 At 1st level, you can expand 1 fate point from your fate pool to do any of the following:
 
