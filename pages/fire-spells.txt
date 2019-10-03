@@ -1,0 +1,6 @@
+title:Fire Spells
+[[tab Fire Spells]]
+[[module ListPages category="*" order="title" perPage="20" tags="level0 level1 level2 +fire -healing -positive-energy -negative-energy" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
