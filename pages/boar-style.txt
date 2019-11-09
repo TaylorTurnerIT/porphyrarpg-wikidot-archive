@@ -1,0 +1,9 @@
+title:Boar Style
+**Boar Style (Style)**
+Your sharp teeth and nails rip your foes open.
+**Prerequisites:** [[[Intimidate]]] 3 ranks, proficiency with unarmed attacks
+**Benefit:** You can deal bludgeoning damage or slashing damage with your unarmed strikes—changing damage type is a free action. While using this style, once per round when you hit a single foe with two or more unarmed strikes, you can tear flesh. When you do, you deal 2d6 extra points of damage with the attack.
+-----
+**(Intimidate 6 ranks):** You add piercing damage to the damage types you can deal with your unarmed strikes. Further, you gain a +2 bonus on [[[Intimidate]]] checks to demoralize opponents. Whenever you tear an opponent's flesh, you can spend a free action to make an Intimidate check to demoralize that opponent.
+-----
+**([[[Intimidate]]] 9 ranks):** You can make an [[[Intimidate]]] check to demoralize an opponent as a move action. Whenever you tear an opponent's flesh, once per round at the start of that opponent's turn you take 1d6 bleed damage. The bleed damage dealt while using Boar Style persist even if you later switch to a different style.
