@@ -1,0 +1,6 @@
+title:Disruptive Spell
+**Disruptive Spell (Metamagic)**
+Your magical energies cling to enemies, interfering with their spellcasting.
+**Benefit:** Targets affected by a disruptive spell must make caster checks when using spells or spell-like abilities (DC equals 15 + spell level) for 1 round. Targets that avoid the spell's effects avoid this feat's effect as well. A disruptive spell uses up a spell slot one level higher than the spell's actual level.
+-----
+**(CL 5):** You may prepare or use Disruptive Spell once per day without using a higher spell slot.
