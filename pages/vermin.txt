@@ -9,11 +9,15 @@ This type includes insects, arachnids, other arthropods, worms, and similar inve
 -----
 Traits: Vermin possess the following traits (unless otherwise noted in a creature’s entry).
 
+* **Senses:** [[[darkvision]]], [[[tremorsense]]] (varies)
 * **Mindless:** no Intelligence score, and immune to mind and emotion descriptors.
 * **Camouflage:** Within their listed environment, they creatures should gain a +2 to +8 circumstance bonus on their [[[Stealth]]] checks.
-* **Senses:** darkvision, tremorsense (varies)
-* **Proficiencies:** natural weapons 
+* **Proficiencies:** natural weapons
 * **Metabolism:** breathe, eat, sleep
+
+
+
+
 -----
 **Vermin**
 [[module ListPages category="*" order="title" perPage="250" tag="vermin +monster" separate="no"]]
