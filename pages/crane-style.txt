@@ -1,0 +1,9 @@
+title:Crane Style
+**Crane Style (Style)**
+Your unarmed fighting techniques blend poise with graceful defense.
+**Prerequisites:** [[[Dodge]]], base attack bonus +2, proficiency with unarmed strikes
+**Benefit:** You take only a –2 penalty on attack rolls for fighting defensively. While using this style and fighting defensively or using the total defense action, you gain an additional +1 dodge bonus to your Armor Class.
+-----
+**(BAB +5):** When fighting defensively with at least one hand free, you gain a +4 dodge bonus to AC against melee attacks. If a melee attack misses you by 4 or less, you lose this dodge bonus until the beginning of your next turn. If you using the total defense action instead, you can deflect one melee attack that would normally hit you. An attack so deflected deals no damage and has no other effect. You do not expend an action when using this feat, but you must be aware of the attack and not flat-footed.
+-----
+**(BAB +8):** Whenever you deflect an opponent’s attack using this feat or lose the dodge bonus from this feat because an attack missed you by 4 or less, you can make an attack of opportunity against the attacker after the attack misses. In addition, when you deflect an attack using Crane Wing while taking the total defense action, you may make an attack of opportunity against that opponent.
