@@ -1,0 +1,9 @@
+title:Panther Style
+**Panther Style (Style)**
+You can strike back at enemies who attack you when you move.
+**Prerequisites:** Wis 13, [[[Combat Reflexes]]], proficiency with unarmed strike
+**Benefit:** While using this style, when an opponent makes an attack of opportunity against you for moving through a threatened square, you can spend a swift action to make a retaliatory unarmed strike attack against that opponent. Your attack is resolved after the triggering attack of opportunity.
+-----
+**(BAB +5):** You can spend a free action, instead of spending a swift action, to make a retaliatory unarmed strike. You can make a number of retaliatory unarmed strikes on your turn equal to one-half your character level.
+-----
+**(BAB +10):** Your retaliatory unarmed strikes are resolved before the triggering attacks. If your retaliatory unarmed strike deals damage to an opponent, that opponent takes a –2 penalty on attack and damage rolls with the triggering attack of opportunity.
