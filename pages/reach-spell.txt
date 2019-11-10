@@ -1,0 +1,6 @@
+title:Reach Spell
+**Reach Spell (Metamagic)**
+Your spells go farther than normal.
+**Benefit:** You can alter a spell with a range of touch, close, or medium to increase its range to a higher range category, using the following order: touch, close, medium, and long. A reach spell uses up a spell slot one level higher than the spell's actual level for each increase in range category.
+-----
+**(CL 5):** You may prepare or use Reach Spell once per day without using a spell slot one level higher.
