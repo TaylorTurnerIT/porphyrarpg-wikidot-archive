@@ -1,0 +1,7 @@
+title:Improved Dirty Trick
+**Improved Dirty Trick (Combat)**
+You are skilled at pulling dirty tricks on your foes.
+**Prerequisites:** Int 13
+**Benefit:** You do not provoke an attack of opportunity when performing a dirty trick combat maneuver. In addition, you receive a +2 bonus on checks made to attempt a dirty trick. You also receive a +2 bonus to your Combat Maneuver Defense when an opponent tries a dirty trick on you.
+-----
+**(BAB +6):** You receive an additional +2 bonus on checks made to attempt a dirty trick. Whenever you successfully perform a dirty trick, the penalty lasts for 1d4 rounds, plus 1 round for every 5 by which your attack exceeds the target’s CMD. In addition, removing the condition requires the target to spend a standard action.
