@@ -1,0 +1,9 @@
+title:Kirin Style
+**Kirin Style (Style)**
+Your study and your grace allows you to exploit your enemies' weaknesses.
+**Prerequisites:** Int 13, [[[Knowledge]]] (arcana) 6 ranks, [[[Knowledge]]] (one other) 1 rank, proficiency in unarmed strikes.
+**Benefit:** While using this style, you can spend a swift action to make a Knowledge check to identify a single creature (DC 15 + the creature's CR for this purpose). If you succeed at the check, while using this style, you gain a +2 bonus on saving throws against that creature's attacks, as well as a +2 dodge bonus to AC against that creature's attacks of opportunity. These bonuses last for as long as you use this style. If you cease combat with the creature during this time and resume it later, you can attempt the check again.
+-----
+**(Knowledge [arcana] 9 ranks, Knowledge [one other] 3 ranks):** You gain a +2 insight bonus on Knowledge checks made to identify creatures. As a swift action, after you have hit an indentified creature with a melee or ranged attack, you can add twice your Intelligence modifier in damage (minimum 2).
+-----
+**(Knowledge [arcana] 12 ranks, Knowledge [one other] 5 ranks):** You may take 10 on a Knowledge check to identify a creature. If a creature you have identified ends its turn within your threatened area, you can spend a use of your attacks of opportunity that round to move up to 5 feet times your Intelligence modifier. You must end your move in a square threatened by the creature. This move does not provoke attacks of opportunity.
