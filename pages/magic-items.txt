@@ -1,0 +1,94 @@
+title:Magic Items
+**Magic Items**
+When detect magic identifies a magical aura, this information refers to the magic school of the spell placed within the potion, scroll, or wand, or information in the items description.
+
+**Using Items**
+To use a magic item, it must be activated. Activating a magic item is a standard action unless the item description indicates otherwise.
+The four ways to activate magic items are described below.
+
+**Command Word (Rings, Rods, Wondrous Items):** If no activation method is suggested either in the magic item description assume that a command word is needed to activate it. Command word activation means that a character speaks the word and the item activates.
+
+A command word is some seemingly nonsensical word, or a word or phrase from an ancient language no longer in common use. Activating a command word magic item is a standard action and does not provoke attacks of opportunity.
+
+Sometimes the command word to activate an item is written right on the item. Occasionally, it might be hidden within a pattern or design engraved on, carved into, or built into the item, or the item might bear a clue to the command word.
+
+The [[[Knowledge]]] (arcana), [[[Knowledge]]] (history), or [[[Scrutiny]]] skills might be useful in helping to identify command words or deciphering clues regarding them. A successful check against DC 30 is needed to come up with the word itself. If that check is failed, succeeding on a second check (DC 25) might provide some insight into a clue. The spells [[[detect magic]]], [[[identify]]], and [[[analyze dweomer]]] all reveal command words if the properties of the item are successfully identified.
+
+**Spell Completion (Scrolls):** A scroll is a spell that is mostly finished. The preparation is done for the caster. All that’s left to do is perform the finishing parts of the spellcasting. To use a spell completion item safely, you must be of high enough caster level and have the spell on your spell list. If you can’t already cast the spell, there’s a chance you’ll make a mistake. Activating a spell completion item is a standard action and provokes attacks of opportunity exactly as casting a spell does.
+
+**Spell Trigger (Staves, Wands):** Spell trigger items can be used by anyone who possesses the spells they want to cast from the item on their spell list. Activating a spell trigger item is a standard action and does not provoke attacks of opportunity.
+
+**Use Activated (Armor, Potions, Rods, Rings, Weapons, Wondrous Items):** This type of item simply has to be used in order to activate it. Use activation is generally straightforward and self-explanatory.
+
+Unless stated otherwise, activating a use-activated magic item is either a standard action or not an action at all and does not provoke attacks of opportunity, unless the use involves performing an action that provokes an attack of opportunity in itself. If the use of the item takes time before a magical effect occurs, then use activation is a standard action. If the item’s activation is subsumed in its use and takes no extra time use, activation is not an action at all.
+
+Use activation doesn’t mean that if you use an item, you automatically know what it can do. You must know what the item can do and then use the item in order to activate it, unless the benefit of the item comes automatically, such as from drinking a potion or swinging a sword.
+-----
+**Size and Magic Items**
+Magic garments are made to be easily adjustable, or they adjust themselves magically to the wearer. Size should not keep characters of various kinds from using magic items.
+-----
+**Magic Item Slots**
+Many magic items need to be donned by a character who wants to employ them or benefit from their abilities. It’s possible for a creature with a humanoid-shaped body to wear as many as 16 magic items at the same time. However, each of those items must be worn at a particular part of the body, known as a “slot.”
+
+A humanoid-shaped body can be decked out in magic gear consisting of one item from each of the following groups, keyed to which slot on the body the item is worn.
+
+* **Armor:** suits of armor.
+* **Belts:** belts and girdles.
+* **Body:** robes and vestments.
+* **Chest:** mantles, shirts, and vests.
+* **Eyes:** eyes, glasses, and goggles.
+* **Feet:** boots, shoes, and slippers.
+* **Hands:** gauntlets and gloves.
+* **Head:** circlets, crowns, hats, helms, and masks.
+* **Headband:** headbands and phylacteries.
+* **Legs:** leggings and pants
+* **Neck:** amulets, brooches, medallions, necklaces, periapts, and scarabs.
+* **Ring (up to two):** rings.
+* **Shield:** shields.
+* **Shoulders:** capes and cloaks.
+* **Wrist:** bracelets and bracers.
+
+Of course, a character may carry or possess as many items of the same type as you wishes. Additional items beyond those in the slots listed above have no effect.
+
+Some items can be worn or carried without taking up a slot on a character’s body. The description of an item indicates when an item has this property.
+-----
+**Repairing Magic Items**
+Repairing a magic item requires material components equal to half the cost to create the item, and requires half the time.
+-----
+**Purchasing Magic Items**
+Magic items are valuable, and most major cities have at least one or two purveyors of magic items, from a simple potion merchant to a weapon smith that specializes in magic swords. Of course, not every item in this book or any supplement is available in every town.
+-----
+**Magic Item Descriptions**
+Each general type of magic item gets an overall description, followed by descriptions of specific items.
+
+General descriptions include notes on activation, random generation, and other material. The AC, hardness, hit points, and break DC are given for typical examples of some magic items. The AC list is for an unattended magic item.
+
+Some individual items, notably those that just store spells, don’t get full-blown descriptions. Reference the spell’s description for details, modified by the form of the item. Assume that the spell is cast at the minimum level required to cast it.
+
+Items with full descriptions have their powers detailed, and each of the following topics is covered in notational form as part of its entry.
+
+**DC:** The Spellcraft DC to identify the properties of a magic item using detect magic is listed in the name bar of each item.
+
+**Aura:** Most of the time, a [[[detect magic]]] spell reveals the school of magic associated with a magic item and the strength of the aura an item emits.
+
+**Caster Level (CL):** The next item in a notational entry gives the caster level of the item, indicating its relative power.
+
+**Slot:** Magic items can only be utilized if worn or wielded in their proper slots. If the slot lists “none,” the item must be held or otherwise carried to function.
+
+**Price:** This is the cost, in gold pieces, to purchase the item, if it is available for sale. Generally speaking, magic items can be sold by PCs for half this value.
+
+**Weight:** This is the weight of an item.
+
+**Description:** This section of a magic item describes the item’s powers and abilities.
+
+**Construction:** With the exception of artifacts, most magic items can be built by a spellcaster with the appropriate item creation feats, craft points, and prerequisites.
+
+**Requirements:** Certain requirements must be met in order for a character to create a magic item. These include feats, spells, and miscellaneous requirements such as level, skill ranks, and race or kind.
+
+A spell prerequisite may be provided by a character who has prepared the spell.
+
+It is possible for more than one character to cooperate in the creation of an item, with each participant providing one or more of the prerequisites. In some cases, cooperation may even be necessary.
+
+If two or more characters cooperate to create an item, they must agree among themselves who will be considered the creator for the purpose of determinations where the creator’s level must be known.
+
+**Cost:** This is the cost in gold pieces to create the item. Generally this cost is equal to half the price of an item, but additional material components might increase this number. The cost to create includes the base cost plus the costs of the components.
