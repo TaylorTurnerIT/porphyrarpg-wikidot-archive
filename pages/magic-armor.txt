@@ -1,0 +1,16 @@
+title:Magic Armor
+**Magic Armor**
+In general, magic armor protects the wearer to a greater extent than nonmagical armor. Magic armor bonuses are enhancement bonuses, never rise above +5, and stack with regular armor bonuses. All magic armor is also masterwork armor.
+
+In addition to an enhancement bonus, armor may have special abilities. Special abilities usually count as additional bonuses for 
+determining the market value of an item. A suit of armor cannot have an effective bonus higher than +10. A suit of armor with a special ability must also have at least a +1 enhancement bonus.
+
+A suit of armor or a shield may be made of an unusual material. Roll d%: 01–95 indicates that the item is of a standard sort, and 96–100 indicates that it is made of a [[[special material]]].
+
+**Caster Level for Armor and Shields:** The caster level of a magic shield or magic armor is equal to three times the enhancement bonus of the item or the caster level of any special abilities if they are higher.
+
+**Shields:** Shield enhancement bonuses do not act as attack or damage bonuses when the shield is used in a shield bash. A shield could be built that also acted as a magic weapon, but the cost of the enhancement bonus on attack rolls would need to be added into the cost of the shield and its enhancement bonus to AC.
+
+A shield cannot have an effective bonus (enhancement plus special ability bonus equivalents) higher than +10. A shield with a special ability must also have at least a +1 enhancement bonus.
+
+**Activation:** You benefit from magic armor and shields by wearing them. If armor or a shield has a special ability that the user needs to activate, then the user usually needs to utter the command word.
