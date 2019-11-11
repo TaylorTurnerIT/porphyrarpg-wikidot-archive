@@ -92,3 +92,5 @@ It is possible for more than one character to cooperate in the creation of an it
 If two or more characters cooperate to create an item, they must agree among themselves who will be considered the creator for the purpose of determinations where the creator’s level must be known.
 
 **Cost:** This is the cost in gold pieces to create the item. Generally this cost is equal to half the price of an item, but additional material components might increase this number. The cost to create includes the base cost plus the costs of the components.
+-----
+* [[[Magic Armor]]]
