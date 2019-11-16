@@ -23,49 +23,53 @@ Assistants who have the appropriate Item Creation feat contribute craft points a
 
 It doesn’t matter who contributes the gold piece cost that goes toward creating the item. Only the primary creator can contribute experience points toward the creation of a magic item.
 
-> For example, Billy has 1,000 gp and a masterwork breastplate, and wants to help Verazial imbue the sword with a +1 enhancement bonus (turning it into a +1 breastplate). This task would normally cost 100 craft points. Verazial must supply at least half of this, or 50 craft points. Billie doesn’t have Craft Magic Arms and Armor or Master Craftsman, so you must spend twice as many craft points to achieve the same contribution. Assuming you are the only assistant, you could contribute up to half the effort required to
+> For example, Billy has 1,000 gp and a masterwork breastplate, and wants to help Verazial imbue the sword with a +1 enhancement bonus (turning it into a +1 breastplate). This task would normally cost 100 craft points. Verazial must supply at least half of this, or 50 craft points. Billie doesn’t have Craft Magic Arms and Armor or Master Craftsman, so you must spend twice as many craft points to achieve the same contribution. Assuming you are the only assistant, you could contribute up to half the effort required to achieve the goal (100 craft points). Since your craft points only count for half value, you have to spend 100 craft points to contribute 50 points worth of value. When those 100 points are added to Verazial’s contribution, the gold pieces spent on materials, and the masterwork breastplate, the process is completed the next morning.
 
-Table: Sample Crafted Items
-Item
-Market Price
-Craft Cost
-Arrows, 100
-5 gp
-2 gp, 5 sp, 1 craft
-Acid
-10 gp
-5 gp, 1 craft
-Chainmail
-150 gp
-75 gp, 15 craft
-Lock, simple
-20 gp
-10 gp, 2 craft
-Scroll of cure light wounds
-25 gp
-12.5 gp, 3 craft
-Masterwork chainmail
-300 gp
-150 gp, 30 craft
-Potion of cure moderate wounds
-150 gp
-75 gp, 15 craft
-Masterwork greatsword
-350 gp
-175 gp, 35 craft
-+ 1 chainmail 1
-1,000 gp
-500 gp, 100 craft
-Wand of fireball
-11,250 gp
-5,625 gp, 1,125 craft
-+5 chainmail 1
-25,000 gp
-12,500 gp, 2,500 craft
-Robe of the archmagi
-75,000 gp
-37,500 gp, 7,500 craft
-Staff of power
-235,000 gp
-117,500 gp, 23,500 craft
-1 The market prices and craft costs for these items assume that you already have the masterwork item to be enhanced.
+||||||~ Table: Sample Crafted Items||
+||~ Item||~ Market Price ||~ Craft Cost||
+||Arrows, 100||5 gp||2 gp, 5 sp, 1 craft||
+||Acid||10 gp||5 gp, 1 craft||
+||Chainmail||150 gp||75 gp, 15 craft||
+||Lock, simple||20 gp||10 gp, 2 craft||
+||Scroll of cure light wounds||25 gp||12.5 gp, 3 craft||
+||Masterwork chainmail||300 gp||150 gp, 30 craft||
+||Potion of cure moderate wounds||150 gp||75 gp, 15 craft||
+||Masterwork greatsword||350 gp||175 gp, 35 craft||
+||+ 1 chainmail||1,000 gp||500 gp, 100 craft||
+||Wand of fireball||11,250 gp||5,625 gp, 1,125 craft||
+||+5 chainmail||25,000 gp||12,500 gp, 2,500 craft||
+||Robe of the archmagi||75,000 gp||37,500 gp, 7,500 craft||
+||Staff of power||235,000 gp||117,500 gp, 23,500 craft||
+
+-----
+**Gaining Craft Points**
+A 1st-level character has 100 craft points. With each class level gained, you gain a number of craft points equal to your new level × 100. A 2nd-level character can have as many as 300 total craft points, and so forth, all the way up to a 20th-level character, who would have a total of 21,000 craft points (assuming you never spent any).
+
+Creatures with Intelligence of 3 or higher have craft points as a character whose level equals their total Hit Dice. A night nag (8 HD), for instance, has the craft points of an 8th-level character. If that night nag gained a class level, it would gain an additional 900 craft points. Of course, not all creatures can use their craft points—despite being at least reasonably intelligent, a griffon or pegasus is unlikely to be in a position to craft an item or assist another character in crafting an item. The game master must use their best judgment when determining whether a creature can use its craft points.
+
+Creatures with Intelligence of 2 or lower (or without an Intelligence score) never gain craft points.
+
+||||~ Table: Craft Points Gained||
+||~ By Level Character Level||~ Craft Points Gained Total Craft Points^^1^^||
+||1st||100||100||
+||2nd||200||300||
+||3rd||300||600||
+||4th||400||1,000||
+||5th||500||1,500||
+||6th||600||2,100||
+||7th||700||2,800||
+||8th||800||3,600||
+||9th||900||4,500||
+||10th||1,000||5,500||
+||11th||1,100||6,600||
+||12th||1,200||7,800||
+||13th||1,300||9,100||
+||14th||1,400||10,500||
+||15th||1,500||12,000||
+||16th||1,600||13,600||
+||17th||1,700||15,300||
+||18th||1,800||17,100||
+||19th||1,900||19,000||
+||20th||2,000||21,000||
+
+^^1^^ Subtract any craft points already spent from this total, and add any craft points gained from feats.
