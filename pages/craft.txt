@@ -1,0 +1,71 @@
+title:Crafting
+**Crafting**
+These crafting rules are designed specifically for Porphyra campaigns that don’t offer a lot of “downtime” to the PCs because frankly they should be out making the world a better place. It unifies the rules for crafting items and creating magic items, while also replicating a character’s ability to come up with just the thing you need for a specific task in the nick of time. It glosses over the realities of such work-tool kits, alchemical reagents, laboratories, long hours of toil, and the like—to keep the game moving along at an exciting pace. After all, fighting giants, demons, and dragons is generally a lot more fun than waiting for Verazial to finish crafting a new suit of magic armor.
+
+To craft an item a character with the appropriate item creation feat (such as Craft Masterwork Armor, Brew Potion, or Craft Staff; see below) can pay one-tenth the item’s market price in craft points (minimum 1 point; round up) and also pay material costs equal to one-half the item’s market price. Once the character declares that you are spending these craft points and gold pieces, the item is automatically completed one day later (typically the next morning).
+
+Though this makes it appear as if the item was created “instantly,” the assumption is that the character has actually been working on it for a while, but only now got around to finishing it. For instance, Verazial might have been tinkering with Billie’s breastplate for some time, but only now has finished improving its enhancement bonus. The system simply assumes that characters are always working on various projects in their spare time, whether between forays into the dungeon, while on the road, or even while gathered around the campfire after battling mites in the Purple Mountain. Thus, when the time comes, they simply spend the requisite gold and craft points, and the item is “finished” one day later.
+
+To spend craft points toward the creation of an alchemical, masterwork, or magic item, you must have the requisite Item Creation feat (such as [[[Craft Masterwork Armor]]] for creating a masterwork chain shirt) or assist someone who does (see Assisting, below). Crafting nonmasterwork armor and weapons or simple items—tools, chests, saddles, and the like—doesn’t require an Item Creation feat and is left to NPCs in your campaign to furnish such items. Anyone who helps with the creation of such an item can contribute craft points at the normal rate.
+
+You can reduce the amount of craft points required by increasing the amount of time you spend working on the item. For magic items, each 8-hour day spent working on the item reduces the craft point cost by 100.
+
+> **Example One**
+> A masterwork suit of full plate armor has a market price of 1,650 gp. A character would pay one-half of this price and spend 165 craft points to complete it one day later.
+
+> **Example Two**
+> A +2 longsword has a market price of 8,000 gp (not including the material cost of the masterwork longsword itself). Assuming you had the [[[Craft Magic Arms and Armor]]] feat, you could spend 4,000 gp and 800 craft points to finish it “instantly”. If you wanted, you could save 200 craft points by spending two 8-hour days working on the item.
+-----
+**Assisting**
+In addition to the primary crafter who must have the appropriate Item Creation feat up to three assistants can contribute craft points to the creation of the item.
+
+Assistants who have the appropriate Item Creation feat contribute craft points at full normal value. For untrained assistants (those who don’t have the appropriate Item Creation feat), each craft point contributed counts as 1/2 point of assistance. The primary creator must contribute at least half of the craft points required to create an item.
+
+It doesn’t matter who contributes the gold piece cost that goes toward creating the item. Only the primary creator can contribute experience points toward the creation of a magic item.
+
+> For example, Billy has 1,000 gp and a masterwork breastplate, and wants to help Verazial imbue the sword with a +1 enhancement bonus (turning it into a +1 breastplate). This task would normally cost 100 craft points. Verazial must supply at least half of this, or 50 craft points. Billie doesn’t have Craft Magic Arms and Armor or Master Craftsman, so you must spend twice as many craft points to achieve the same contribution. Assuming you are the only assistant, you could contribute up to half the effort required to
+
+Table: Sample Crafted Items
+Item
+Market Price
+Craft Cost
+Arrows, 100
+5 gp
+2 gp, 5 sp, 1 craft
+Acid
+10 gp
+5 gp, 1 craft
+Chainmail
+150 gp
+75 gp, 15 craft
+Lock, simple
+20 gp
+10 gp, 2 craft
+Scroll of cure light wounds
+25 gp
+12.5 gp, 3 craft
+Masterwork chainmail
+300 gp
+150 gp, 30 craft
+Potion of cure moderate wounds
+150 gp
+75 gp, 15 craft
+Masterwork greatsword
+350 gp
+175 gp, 35 craft
++ 1 chainmail 1
+1,000 gp
+500 gp, 100 craft
+Wand of fireball
+11,250 gp
+5,625 gp, 1,125 craft
++5 chainmail 1
+25,000 gp
+12,500 gp, 2,500 craft
+Robe of the archmagi
+75,000 gp
+37,500 gp, 7,500 craft
+Staff of power
+235,000 gp
+117,500 gp, 23,500 craft
+1 The market prices and craft costs for these items assume that you already have the masterwork item to be enhanced.
