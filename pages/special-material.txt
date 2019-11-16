@@ -13,3 +13,9 @@ Each of the special materials described below has a definite game effect. All ma
 ||Light weapon||x1||
 ||One-Handed weapon||x2||
 ||Two-Handed weapon||x4||
+
+-----
+**Special Materials**
+[[module ListPages category="*" order="title" perPage="250" tag="special-material" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
