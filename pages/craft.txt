@@ -49,8 +49,8 @@ Creatures with Intelligence of 3 or higher have craft points as a character whos
 
 Creatures with Intelligence of 2 or lower (or without an Intelligence score) never gain craft points.
 
-||||~ Table: Craft Points Gained||
-||~ By Level Character Level||~ Craft Points Gained Total ||Craft Points^^1^^||
+||||||~ Table: Craft Points Gained||
+||~ By Level Character Level||~ Craft Points Gained Total ||~ Craft Points^^1^^||
 ||1st||100||100||
 ||2nd||200||300||
 ||3rd||300||600||
