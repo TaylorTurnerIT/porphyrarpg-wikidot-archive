@@ -98,3 +98,22 @@ three enhancements (selected prior to casting):
 Music is a supernatural force similar to magic but it is only available to bards. If the music allows a saving throw the DC for notes is 11 + Cha modifier, for chords is 13 + Cha modifier, and for melodies is 15 + Cha modifier.
 
 While singing, you can take any action other than music, activating magic items by spell completion (such as scrolls), or activating magic items by magic word (such as wands).
+
+**Music**
+[[tabview]]
+[[tab Notes (DC 11 + Cha)]]
+[[module ListPages category="*" order="title" perPage="20" tags="note" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Chords (DC 13 + Cha)]]
+[[module ListPages category="*" order="title" perPage="20" tags="chord" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Melody (DC 15 + Cha)]]
+[[module ListPages category="*" order="title" perPage="20" tags="melody" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
