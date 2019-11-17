@@ -14,7 +14,7 @@ All skills are class skills for bards.
 **Table: Bard**
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||~ 	Music||
 || || || || || || ||~ Notes||~ Chords||~ 	Melodies||
-||1	||+0	||+0||	+2||	+2	||Bardic knowledge and skill, everyday hero	||3	||--	||-- ||
+||1	||+0	||+0||	+2||	+2	||Bardic knowledge and skill, everyday hero, magic of music||3	||--	||-- ||
 ||2	||+1	||+0||	+3||	+3	||--||	4	|| --||	--||
 ||3	||+2	||+1||	+3||	+3||	Bonus feat||	5|| --||	--||
 ||4	||+3	||+1	||+4	||+4	||Hero point +1	||6	|| --||	--||
@@ -64,6 +64,8 @@ The following are the class features of the bard.
 Each day you regain your hero points at the start of each day.
 
 At 4th level, 8th, 12th, 16th and 20th level, you gain an additional +1 hero point which increases your maximum hero point pool. 
+
+**Magic of Music (Ex):** At 1st level, you may determine if an item is magical by holding it and concentrating as a full round action. If the item is magical you may make a performer check in place of [[[Spellcraft]]] to determine its properties.
 
 **Bonus Feat:** At 3rd level, you may select a bonus feat for which you qualify. You gain an additional feat at levels 7th, 11th, 15th, and 19th. 
 
