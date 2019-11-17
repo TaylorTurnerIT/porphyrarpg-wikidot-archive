@@ -14,30 +14,31 @@ All skills are class skills for bards.
 **Table: Bard**
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||~ 	Music||
 || || || || || || ||~ Notes||~ Chords||~ 	Melodies||
-1	+0	+0	+2	+2	Bardic knowledge and skill, everyday hero	3	--	--
-2	+1	+0	+3	+3	--	4	--	--
-3	+2	+1	+3	+3	Bonus feat	5	--	--
-4	+3	+1	+4	+4	Hero point +1	6	--	--
-5	+3	+1	+4	+4	Weave notes	7	--	--
-6	+4	+2	+5	+5	--	8	0	--
-7	+5	+2	+5	+5	Bonus feat	8	1	--
-8	+6	+2	+6	+6	Hero point +1	9	2	--
-9	+6	+3	+6	+6	--	9	3	--
-10	+7	+3	+7	+7	Recognizable hero	10	4	--
-11	+8	+3	+7	+7	Bonus feat	10	5	--
-12	+9	+4	+8	+8	 Hero point +1, weave chords	11	6	--
-13	+9	+4	+8	+8	--	11	7	0
-14	+10	+4	+9	+9	--	12	8	1
-15	+11	+5	+9	+9	Bonus feat	12	8	2
-16	+12	+5	+10	+10	Hero point +1	13	9	3
-17	+12	+5	+10	+10	--	13	9	4
+||1	||+0	||+0||	+2||	+2	||Bardic knowledge and skill, everyday hero	||3	||--	||--||
+||2	||+1	||+0||	+3||	+3	||--||	4	||--||	--||
+||3	||+2	||+1||	+3||	+3||	Bonus feat||	5||	--||	--||
+||4	||+3	||+1	||+4	||+4	||Hero point +1	||6	||--||	--||
+||5||	+3||	+1	||+4	||+4	||Weave notes||	7	||--||	--||
+||6||	+4	||+2	||+5	||+5	||--||	8||	0	||--||
+||7||	+5	||+2	||+5	||+5	||Bonus feat||	8	||1||	--||
+||8||	+6||	+2	||+6||	+6	||Hero point +1||	9||	2||	--||
+||9||	+6	||+3||	+6||	+6||	--||	9	||3	||--||
+||10||	+7||	+3||	+7||	+7	||Recognizable hero||	10||	4	||--||
+||11||+8||	+3	||+7||	+7||	Bonus feat||	10||	5||	--||
+||12||	+9	||+4	||+8	||+8	|| Hero point +1, weave chords||	11||	6||	--||
+||13||	+9	||+4||	+8||	+8||	--||	11||	7	||0||
+||14||	+10	||+4||	+9	||+9||	--||	12	||8	||1||
+||15	||+11	||+5	||+9||	+9||	Bonus feat||	12||	8||	2||
+||16	||+12||	+5	||+10||	+10	||Hero point +1	||13||	9||	3||
+||17	||+12||	+5	||+10||	+10||	--||	13||	9	||4||
 18	+13	+6	+11	+11	--	14	10	5
 19	+14	+6	+11	+11	Bonus feat	14	10	6
 20	+15	+6	+12	+12	 Hero point +1, true hero, weave melodies	15	11	7
-Class Abilities
+
+**Class Abilities**
 The following are the class features of the bard.
 
-Weapon and Armor Proficiency: You are proficient with simple weapons and three martial weapons of your choice. You are proficient with light armor, one type of medium armor of your choice, and bucklers. 
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple; 3 martial of your choice) and armor (bucklers, light; 1 medium type). 
 
 Music (Su): You work supernatural acts through your music. There are three types of musical magic: notes, chords, and melodies. Music requires that you sing, chant, or speak. You may accompany your music with instrumentation but it is not necessary to create the music. You gain a number of music slots each day that can be used to create notes, chords, or melodies depending on your level.
    Music varies in its complexity and length. Notes can be used as move actions, chords as a standard action, and melodies as a full round action. Using music in threatened squares will draw an attack of opportunity. 
