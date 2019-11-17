@@ -13,7 +13,7 @@ All skills are class skills for bards.
 
 **Table: Bard**
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||||||~ 	Music||
-|| || || || || ||~ Notes||~ Chords||~ 	Melodies||
+|| || || || || || ||~ Notes||~ Chords||~ 	Melodies||
 1	+0	+0	+2	+2	Bardic knowledge and skill, everyday hero	3	--	--
 2	+1	+0	+3	+3	--	4	--	--
 3	+2	+1	+3	+3	Bonus feat	5	--	--
