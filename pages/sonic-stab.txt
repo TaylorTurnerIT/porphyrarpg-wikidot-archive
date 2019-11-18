@@ -1,0 +1,9 @@
+title:Sonic Stab
+**Sonic Stab**
+Evocation [sonic]
+**Range:** Touch
+**Target:** One creature or object
+**Duration:** 1 round
+**Saving Throw:** None
+
+Your piercing note creates a sonic dagger that you can use to make a performer check in melee combat against an opponent’s AC. The attack inflicts 1d8 points of damage + 1 point per caster level (maximum 1d8 + 20).
