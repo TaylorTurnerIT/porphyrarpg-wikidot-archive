@@ -1,0 +1,8 @@
+title:Heal Wound
+**Heal Wound**
+Conjuration [healing, sonic]
+**Range:** Touch
+**Target:** Creature touched
+**Duration:** Instantaneous
+
+As [[[minor healing]]], except you heal 3d6 hit points.
