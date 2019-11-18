@@ -6,7 +6,8 @@ Abjuration [sonic]
 **Duration:** Instantaneous
 **Saving Throw:** See text
 
-This soothing melody frees a creature from enchantments, transmutations, curses, and petrification (as well as other magical transformations). You can reverse even an instantaneous effect, such as flesh to stone. For each such effect, you make a Perform against a DC of 11 + the effect’s caster level. Success means that the creature is free of the spell, curse, or effect. For cursed magic items, the DC is 25.
+This soothing melody frees a creature from enchantments, transmutations, curses, and petrification (as well as other magical transformations). You can reverse even an instantaneous effect, such as flesh to stone. For each such effect, you make a performer check against a DC of 11 + the effect’s caster level. Success means that the creature is free of the spell, curse, or effect. For cursed magic items, the DC is 25.
+
 Some spells have a special property that makes them impervious to dispel magic; remove condition will work, but only on spells of 5th level or lower. For instance, bestow curse cannot be dispelled by dispel magic, but remove condition can get rid of it.
 
 If the effect comes from some permanent magic item, such as a cursed sword, this music does not remove the curse from the item but merely frees the victim from the item’s effects, leaving the item still cursed. For example, a cursed sword of berserking not only causes the wielder to become berserk but always returns to the wielder’s hand if discarded. Remove condition allows the victim to be rid of the sword (and the berserking effect), but the sword’s curse remains intact and affects the next person to pick it up (even if it’s the remove condition recipient again).
