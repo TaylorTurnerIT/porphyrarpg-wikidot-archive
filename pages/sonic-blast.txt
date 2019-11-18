@@ -1,0 +1,9 @@
+title:Sonic Blast
+**Sonic Blast**
+Evocation [sonic]
+**Range:** 50 feet
+**Area:** Cone
+**Duration:** Instantaneous
+**Saving Throw:** Reflex half
+
+As [[[songstrike]]], except for the increased range, plus this music inflicts 1d4 points of damage per level to a maximum of 10d4.
