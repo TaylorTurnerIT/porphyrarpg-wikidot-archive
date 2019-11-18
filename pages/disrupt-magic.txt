@@ -1,0 +1,21 @@
+title:Disrupt Magic
+**Disrupt Magic**
+Abjuration [sonic]
+**Range:** 100 feet
+**Target or Area:** 30-foot-radius burst
+**Duration:** Instantaneous
+
+Because magic is powerful, so, too, is the ability to disrupt magic. You can use a complex melody to end ongoing spells within an area. A disrupted spell ends as if its duration had expired. Some spells, as detailed in their descriptions, can’t be defeated by dispel magic—these are not affected by disrupt magic, either. Disrupt magic can disrupt (but not counter) the ongoing effects of supernatural abilities as well as spells. Disrupt magic affects spell-like effects just as it affects spells.
+
+Note: The effects of spells with Instantaneous durations can’t be disrupted, because the magic effect is already over before the disrupt magic can take effect. Thus, you can’t use disrupt magic to repair fire damage caused by a fireball or to turn a petrified character back to flesh. (The magic has departed, leaving only perfectly normal stone or burnt flesh in its wake.)
+
+For each creature in the area that is the target of one or more spells, you make a musical disruption check against the spell with the highest caster level. A performer check is made against a DC of 11 + the spell’s caster level. If that fails, you make performer checks against progressively weaker spells until you disrupt one spell (which discharges the disrupt magic on that target) or fail all your checks.
+
+The creature’s magic items are not affected. For each object with one or more active spells, make musical disruption checks as with creatures. Magic items are not affected.
+
+To disrupt each ongoing area or effect spell centered within the disrupt magic target area, make a separate performer check. For each ongoing spell whose area overlaps the disrupt magic target area, make a musical disruption check to end the effect, but only within the disrupt magic target area.
+
+For objects or creatures subject to the effect of an ongoing spell—such as a monster summoned by monster summoning— in the area, make a musical disruption check to end the spell that conjured the object or creature (returning it whence it came), in addition to attempting to disrupt spells targeting
+the creature or object. 
+
+You may choose to automatically succeed in disruption checks against any spell that you yourself have cast.
