@@ -1,0 +1,9 @@
+title:Sonic Dart
+**Sonic Dart**
+Evocation [Sonic]
+**Range:** 50 feet
+**Target:** One creature or object
+**Duration:** Instantaneous
+**Saving Throw:** None
+
+You create a tiny missile of sonic energy that flies forth at a target you designate. To hit the target, you must make a performer check against the target’s AC. A success inflicts 1d4 points of sonic damage plus an additional 1d4 points of sonic damage per three caster levels (to a maximum of 3d4).
