@@ -1,0 +1,9 @@
+title:Fumble Field
+**Fumble Field**
+Evocation [sonic]
+**Range:** 50 feet
+**Area:** 25-foot diameter
+**Duration:** 1 round/level
+**Saving Throw:** Reflex negates
+
+With powerful sounds, you create a sonic field that disrupts actions. Anyone moving into, out of, or through the field must make a saving throw or fall down. Unaffected creatures in the field must continue to make saving throws each round to resist the field’s effects. Attacks, skill and ability checks, and further Reflex saving throws made by affected creatures in the field suffer a –4 penalty. Spells suffer a -3 caster check penalty. Once outside the field, characters are no longer affected, whether they succeeded at the saving throw or not.
