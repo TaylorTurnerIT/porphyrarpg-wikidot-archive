@@ -1,0 +1,10 @@
+title:Hamony Of Flight
+**Harmony of Flight**
+Transmutation [sonic]
+**Range:** Personal or touch
+**Target:** You or creature touched
+**Duration:** 10 minutes/level
+
+The music recipient (you or the creature you touch) can fly with a speed of 60 feet (40 feet if the creature wears medium or heavy armor), carried aloft by your music. You can fly up at half speed and descend at double speed. Using the harmony of flight music requires as much concentration as walking, so you can attack or cast spells normally. A harmony of flight recipient can charge but not run. You cannot carry aloft more weight than your heavy load weight, plus any armor you wear. 
+
+Should the music duration expire while you are still aloft, the magic fails slowly. You drop 60 feet per round for 1d6 rounds. If you reach the ground, you are safe. If not, you fall the rest of the distance (falling damage is 1d6 points per 10 feet of fall). Since dispelling a music effectively ends it, you also fall in this way if the harmony of flight music is dispelled.
