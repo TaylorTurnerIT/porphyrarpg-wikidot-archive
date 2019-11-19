@@ -57,88 +57,48 @@ GMs should use the description as functional characteristics, and roleplay them 
 * **Free City:** Libertarian laws allow for no form of slavery or servitude, and many escaped slaves and runaways live here. Use of compulsion spells is likely to be prohibited.
 * **Gambling:** Casinos, vice, drug use, and all manner of self-indulgence is widely practiced in this settlement. Add 10% to the settlement’s purchase limit.
 * **God Ruled:** The community is not so much theocratic as ruled by the omens and dreams of the populace as to how the settlement should be run in a specific deity’s name. One extra dice is added to the number of medium magic items available.
-•
-Good Roads: The settlement is near a well-maintained highway, making travel easy.
-•
-Guilds: All production and commerce is governed by highly specialized trade guilds.
-•
-Insular: The settlement is far from any others, and the folk don’t take kindly to strangers.
-•
-Legendary Marketplace: All peoples come to trade here. There is effectively no limits on commerce, purchase or base level, and virtually any magic item can be found or manufactured.
-•
-Living Forest: The settlement is constructed from the living matter of an enormous forest. Druidic spellcasting is available at 2 levels higher here.
-•
-Majestic: A beautiful and grand city of highly advanced culture. Spellcasting is one level higher and 1d8 is added to the number of the highest magic items available here.
-•
-Militarized: Never a city block without a soldier on it, always ready for war or defense.
-•
-Mobile: The entire city can be moved, whether as a ‘tent city’ on camelback, a floating city, or on the back of a machine. The settlement will have a 10% discount on all weapons.
-•
-Morally Permissive: Several offences that would be seen as illegal from a moral standpoint are of no consequence in this settlement, due to lax morals. -1 to divine spellcasting available.
-•
-Peacebonding: By law, all weapons must be checked into an armory or bound up with a string and wax seal; disobedience results in heavy fine and/or punishment.
-•
-Phantasmal: At times, the community is “not there”, existing on another plane for a time. Conjuration spells are cast at +2 caster level here.
-•
-Planar Crossroads: This settlement is near a busy interplanar portal or gate, and sees much interdimensional traffic and magic. +1 to Spellcasting and increase Base Purchase Limit by 25%.
-•
-Planned Community: Unlike most settlements which evolve over time, this settlement was built all at once in an orderly fashion, with no “slums” or unplanned areas.
-•
-Population Surge: A young, vital population has produced a lot of children, who run everywhere through this settlement.
-•
-Porphyrite Proximity: A porphyrite border is near, all shops sell porphyrite flakes for easy transport, but all outsiders who buy it are carefully recorded and “checked up on”.
-•
-Racial Enclave: The population is made up of one race, all others are seen as visitors at best.
-•
-Resettled Ruins: The settlement is within the fallen walls of a previous civilization, with corresponding bits of lore and dungeon adventures nearby. +1d3 magic items for each category.
-•
-Religious Tolerance: The fair-minded citizens allow any religion to practice in their settlement, provided no citizens that do not wish it come to harm.
-•
-Romantic: The population is particularly love-minded, perhaps due to their patron deity. Small gifts are commonly exchanged, doubling the number of minor magic items available.
-•
-Royal Accommodations: The local ruler lives in this settlement. Prices are 10% higher due to widespread inflation and taxation due to palace upkeep.
-•
-Rural: No matter the size of the settlement, the population behaves as though it were among a sleepy town with few sophisticated entertainments.
-•
-Sacred Animal: One or more breeds of animal are sacred and cannot be killed or kept captive in this settlement. In Landed territories, this is often the favored animal of the sponsoring deity.
-•
-Sexist: One of the genders has no more rights than a pet. That gender cannot spend more than 5 gp without special dispensation.
-•
-Slumbering Monster: There is a terrible beast, sleeping god, or ancient war-machine held in the settlement- which could awaken at any time, bringing a CR 15+ threat to the place!
-5
-•
-Small-Folk Settlement: The settlement is built by, for, and inhabited by Small races, making it uncomfortable for Medium races; they are very noticeable there.
-•
-Therapeutic: The environment is conducive to healing, healing and curing spells are cast at +1 caster level within the community, and many beings come to the region for healing.
-•
-Trading Post: The primary purpose of the settlement is trade; double the Purchase Limit.
-•
-Under-City: There is a city beneath the city, inhabited by servant folk, forges and machinery, or ancient forgotten catacombs sheltering a hidden race. Access could be public or concealed.
-•
-Unholy Site: The settlement is a haven for those worship evil god(s) and practice vile and socially disapproved-of practices. Those not of that faith are poorly treated, Spellcasting +1.
-•
-Untamed: This settlement is situated in a wilderness setting, and encounters of that type can and will happen right up to the gates of the settlement.
-•
-Well-Educated: The inhabitants of the settlement generally have a high degree of education, and there are well-stocked libraries and universities that can provide answers to player questions.
-Disadvantages
+* **Good Roads:** The settlement is near a well-maintained highway, making travel easy.
+* **Guilds:** All production and commerce is governed by highly specialized trade guilds.
+* **Insular:** The settlement is far from any others, and the folk don’t take kindly to strangers.
+* **Legendary Marketplace:** All peoples come to trade here. There is effectively no limits on commerce, purchase or base level, and virtually any magic item can be found or manufactured.
+* **Living Forest:** The settlement is constructed from the living matter of an enormous forest. Druidic spellcasting is available at 2 levels higher here.
+* **Majestic:** A beautiful and grand city of highly advanced culture. Spellcasting is one level higher and 1d8 is added to the number of the highest magic items available here.
+* **Militarized:** Never a city block without a soldier on it, always ready for war or defense.
+* **Mobile:** The entire city can be moved, whether as a ‘tent city’ on camelback, a floating city, or on the back of a machine. The settlement will have a 10% discount on all weapons.
+* **Morally Permissive:** Several offences that would be seen as illegal from a moral standpoint are of no consequence in this settlement, due to lax morals. -1 to divine spellcasting available.
+* **Peacebonding:** By law, all weapons must be checked into an armory or bound up with a string and wax seal; disobedience results in heavy fine and/or punishment.
+* **Phantasmal:** At times, the community is “not there”, existing on another plane for a time. Conjuration spells are cast at +2 caster level here.
+* **Planar Crossroads:** This settlement is near a busy interplanar portal or gate, and sees much interdimensional traffic and magic. +1 to Spellcasting and increase Base Purchase Limit by 25%.
+* **Planned Community:** Unlike most settlements which evolve over time, this settlement was built all at once in an orderly fashion, with no “slums” or unplanned areas.
+* **Population Surge:** A young, vital population has produced a lot of children, who run everywhere through this settlement.
+* **Porphyrite Proximity:** A porphyrite border is near, all shops sell porphyrite flakes for easy transport, but all outsiders who buy it are carefully recorded and “checked up on”.
+* **Racial Enclave:** The population is made up of one race, all others are seen as visitors at best.
+* **Resettled Ruins:** The settlement is within the fallen walls of a previous civilization, with corresponding bits of lore and dungeon adventures nearby. +1d3 magic items for each category.
+* **Religious Tolerance:** The fair-minded citizens allow any religion to practice in their settlement, provided no citizens that do not wish it come to harm.
+* **Romantic:** The population is particularly love-minded, perhaps due to their patron deity. Small gifts are commonly exchanged, doubling the number of minor magic items available.
+* **Royal Accommodations:** The local ruler lives in this settlement. Prices are 10% higher due to widespread inflation and taxation due to palace upkeep.
+* **Rural:** No matter the size of the settlement, the population behaves as though it were among a sleepy town with few sophisticated entertainments.
+* **Sacred Animal:** One or more breeds of animal are sacred and cannot be killed or kept captive in this settlement. In Landed territories, this is often the favored animal of the sponsoring deity.
+* **Sexist:** One of the genders has no more rights than a pet. That gender cannot spend more than 5 gp without special dispensation.
+* **Slumbering Monster:** There is a terrible beast, sleeping god, or ancient war-machine held in the settlement- which could awaken at any time, bringing a CR 15+ threat to the place!
+* **Small-Folk Settlement:** The settlement is built by, for, and inhabited by Small races, making it uncomfortable for Medium races; they are very noticeable there.
+* **Therapeutic:** The environment is conducive to healing, healing and curing spells are cast at +1 caster level within the community, and many beings come to the region for healing.
+* **Trading Post:** The primary purpose of the settlement is trade; double the Purchase Limit.
+* **Under-City:** There is a city beneath the city, inhabited by servant folk, forges and machinery, or ancient forgotten catacombs sheltering a hidden race. Access could be public or concealed.
+* **Unholy Site:** The settlement is a haven for those worship evil god(s) and practice vile and socially disapproved-of practices. Those not of that faith are poorly treated, Spellcasting +1.
+* **Untamed:** This settlement is situated in a wilderness setting, and encounters of that type can and will happen right up to the gates of the settlement.
+* **Well-Educated:** The inhabitants of the settlement generally have a high degree of education, and there are well-stocked libraries and universities that can provide answers to player questions.
+-----
+**Disadvantages**
 Just as a settlement can have unusual qualities, it can also suffer from disadvantages. There’s no limit to the number of disadvantages a community can suffer, but most do not have disadvantages, since a settlement plagued by disadvantages for too long eventually collapses. A disadvantage can arise as the result of an event or action taken by a powerful or influential NPC or PC. Likewise, by going on a quest or accomplishing a noteworthy deed, a group of heroes can remove a settlement’s disadvantage. Several disadvantages are listed below.
-•
-Atheistic: No gods are worshiped in the settlement, and no healing magic may be cast. No outsiders may be summoned in the settlement’s borders.
-•
-Bureaucratic Nightmare: Bewildering rules for engaging in trade or commerce. Simply making a financial transaction requires a DC 10 Persuasion check.
-•
-Fascistic: Totalitarian government enforces brutal laws with all-powerful soldiers. Rulebreakers are punished severely, as are most outsiders who are not sponsored.
-•
-Ignorant: The people of the settlement are ignorant, and proud of it. Virtually no information or produce of the outside world can be acquired here.
-•
-Magically Deadened: For whatever natural or supernatural reason, magic does not work well here. Reduce all magic item quantities by 2 and spellcasting levels by 4. Caster levels are impeded by 2 levels when in this settlement.
-•
-Magical Dead Zone: Magic does not work in this settlement or indicated part of the settlement, nor do any magic items. Magic weapons work as masterwork items.
-•
-Rampant Inflation: Common in boom towns or those under military rule. Any individual price of an item is 10-200% more expensive (1d20x10%).
-•
-Soul Crushing: An oppressive air destroys the will of the people of this settlement. Those there for more than 24 hours suffer a -2 penalty on all Will saves.
-•
-Polluted: Due to waste disposal, war, or magical reasons, those who stay there for more than 24 hours suffer a -2 penalty on all Fortitude saves.
-•
-Wild Magic Zone: Due to physical or metaphysical reasons, magic use is unpredictable here.
+
+* **Atheistic:** No gods are worshiped in the settlement, and no healing magic may be cast. No outsiders may be summoned in the settlement’s borders.
+* **Bureaucratic Nightmare:** Bewildering rules for engaging in trade or commerce. Simply making a financial transaction requires a DC 10 Persuasion check.
+* **Fascistic:** Totalitarian government enforces brutal laws with all-powerful soldiers. Rulebreakers are punished severely, as are most outsiders who are not sponsored.
+* **Ignorant:** The people of the settlement are ignorant, and proud of it. Virtually no information or produce of the outside world can be acquired here.
+* **Magically Deadened:** For whatever natural or supernatural reason, magic does not work well here. Reduce all magic item quantities by 2 and spellcasting levels by 4. Caster levels are impeded by 2 levels when in this settlement.
+* **Magical Dead Zone:** Magic does not work in this settlement or indicated part of the settlement, nor do any magic items. Magic weapons work as masterwork items.
+* **Rampant Inflation:** Common in boom towns or those under military rule. Any individual price of an item is 10-200% more expensive (1d20x10%).
+* **Soul Crushing:** An oppressive air destroys the will of the people of this settlement. Those there for more than 24 hours suffer a -2 penalty on all Will saves.
+* **Polluted:** Due to waste disposal, war, or magical reasons, those who stay there for more than 24 hours suffer a -2 penalty on all Fortitude saves.
+* **Wild Magic Zone:** Due to physical or metaphysical reasons, magic use is unpredictable here.
