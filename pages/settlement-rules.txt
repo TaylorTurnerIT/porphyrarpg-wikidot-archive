@@ -29,55 +29,34 @@ Just like nations, towns and cities are ruled by governments. A settlement’s g
 
 * **Alliance:** Rule by elected or chosen delegates who must consult with their fellows in nearby settlements, forts or towns.
 * **Autocracy:** Rule by a single person chosen by the people, though the title may vary widely; mayor, prince, lord. Their word is law and what they say goes in all affairs.
-•
-Colonial: Rule by a person or group from another land, typically over transplanted settlers and oppressed natives. The government is more interested in taxes than the colonists’ welfare.
-3
-•
-Council: Rule by a group of aristocrats or guild leaders, often in conflict.
-•
-Dynasty: One family rules the settlement in an autocratic or council fashion.
-•
-Military: The ruler is also a military commander, and some military force has a large or primary presence in the settlement. All citizens should be prepared for war.
-•
-Plutocracy: The very richest citizens rule, and all status, and rights, are determined by wealth.
-•
-Utopian Experiment: A perfect democracy where all citizens have equal say in all things, without static leaders. Usually short-lived.
-Settlement Qualities
+* **Colonial:** Rule by a person or group from another land, typically over transplanted settlers and oppressed natives. The government is more interested in taxes than the colonists’ welfare.
+* **Council:** Rule by a group of aristocrats or guild leaders, often in conflict.
+* **Dynasty:** One family rules the settlement in an autocratic or council fashion.
+* **Military:** The ruler is also a military commander, and some military force has a large or primary presence in the settlement. All citizens should be prepared for war.
+* **Plutocracy:** The very richest citizens rule, and all status, and rights, are determined by wealth.
+* **Utopian Experiment:** A perfect democracy where all citizens have equal say in all things, without static leaders. Usually short-lived.
+-----
+**Settlement Qualities**
 Settlements often have unusual qualities that make them unique. Listed below are several different qualities that can affect the way that communities function or perceive themselves. A settlement’s type determines how many qualities it can have—once a quality is chosen, it cannot be changed.
-GMs should use the description as functional characteristics, and roleplay them aggressively. Some qualities have quantitative effects.
-•
-Abundant: Fertile land and resources gives the settlement large quantities of food, which costs little and leaves no one in need. Food provisions for players are acquired automatically.
-•
-Abstinent: Some product or behaviour is not allowed, under pain of legal sanction. This could be some intoxicant like drugs or alcohol, but could be some function like brothels or music.
-•
-Anthropomorphizing: This quality means a significant population of the race of anumus, a magically engineered people created from treasured pets. The rights of all animals in the settlement is paramount.
-•
-Artist’s Colony: The pursuit of the arts in this settlement is the focus of the people, and always at the forefront. Bards and other artistic people will be lauded, gaining +5 to skill checks to earn money.
-•
-Asylum: A hospital for the mad is present in the settlement, administered by clerics of the Madness domain. This often leads to odd lore being held, as mad wizards often end up here.
-•
-City of the Dead: The settlement is built over, next to, or within a massive cemetery, boneyard, necropolis or mausoleum. This creates a gloomy atmosphere and likely influence of Death domain clerics and perhaps the increased use of undead servitors. There is a static +2 bonus to Knowledge (history) and (nobility) checks here.
-•
-Cruel Watch: The police force of the settlement is very observant and strict. No crime is too small to be heavily punished, and the populace generally know the criteria well.
-•
-Decadent: Vast wealth and ancient, proud heritage makes the settlement amoral and prone to sins of the flesh and shocking entertainments. Purchase limit increases by 25%.
-•
-Defensible: Location of the settlement makes it easy to defend, giving the citizens a high degree of self-confidence. The citizens are always ready to defend their homes.
-•
-Desecrated/Hallowed: The settlement is under a permanent desecrate or hallow spell, due to deific interference in the nature of the land. The populace is likewise dedicated to that deity.
-•
-Eldritch: The presence of otherworldly magic is pervasive here, with many spontaneous spellcasters present. Increase the spellcasting available by 1 level.
 
-•
-Famed Breeders: Any kind of exotic or mundane mount can be purchased here for 10% less than the listed price, including hippogriffs, pegasi, tamed tigers, mawgriffs, and the like.
-•
-Financial Center: Money and its management are the focus of this settlement, and the base value and purchase limit are increased by 40%. Police presence is very obvious.
-•
-Free City: Libertarian laws allow for no form of slavery or servitude, and many escaped slaves and runaways live here. Use of compulsion spells is likely to be prohibited.
-•
-Gambling: Casinos, vice, drug use, and all manner of self-indulgence is widely practiced in this settlement. Add 10% to the settlement’s purchase limit.
-•
-God Ruled: The community is not so much theocratic as ruled by the omens and dreams of the populace as to how the settlement should be run in a specific deity’s name. One extra dice is added to the number of medium magic items available.
+GMs should use the description as functional characteristics, and roleplay them aggressively. Some qualities have quantitative effects.
+
+* **Abundant:** Fertile land and resources gives the settlement large quantities of food, which costs little and leaves no one in need. Food provisions for players are acquired automatically.
+* **Abstinent:** Some product or behaviour is not allowed, under pain of legal sanction. This could be some intoxicant like drugs or alcohol, but could be some function like brothels or music.
+* **Anthropomorphizing:** This quality means a significant population of the race of anumus, a magically engineered people created from treasured pets. The rights of all animals in the settlement is paramount.
+* **Artist’s Colony:** The pursuit of the arts in this settlement is the focus of the people, and always at the forefront. Bards and other artistic people will be lauded, gaining +5 to skill checks to earn money.
+* **Asylum:** A hospital for the mad is present in the settlement, administered by clerics of the Madness domain. This often leads to odd lore being held, as mad wizards often end up here.
+* **City of the Dead:** The settlement is built over, next to, or within a massive cemetery, boneyard, necropolis or mausoleum. This creates a gloomy atmosphere and likely influence of Death domain clerics and perhaps the increased use of undead servitors. There is a static +2 bonus to [[[Knowledge]]] (history) and (nobility) checks here.
+* **Cruel Watch:** The police force of the settlement is very observant and strict. No crime is too small to be heavily punished, and the populace generally know the criteria well.
+* **Decadent:** Vast wealth and ancient, proud heritage makes the settlement amoral and prone to sins of the flesh and shocking entertainments. Purchase limit increases by 25%.
+* **Defensible:** Location of the settlement makes it easy to defend, giving the citizens a high degree of self-confidence. The citizens are always ready to defend their homes.
+* **Desecrated/Hallowed:** The settlement is under a permanent desecrate or hallow spell, due to deific interference in the nature of the land. The populace is likewise dedicated to that deity.
+* **Eldritch:** The presence of otherworldly magic is pervasive here, with many spontaneous spellcasters present. Increase the spellcasting available by 1 level.
+* **Famed Breeders:** Any kind of exotic or mundane mount can be purchased here for 10% less than the listed price, including hippogriffs, pegasi, tamed tigers, mawgriffs, and the like.
+* **Financial Center:** Money and its management are the focus of this settlement, and the base value and purchase limit are increased by 40%. Police presence is very obvious.
+* **Free City:** Libertarian laws allow for no form of slavery or servitude, and many escaped slaves and runaways live here. Use of compulsion spells is likely to be prohibited.
+* **Gambling:** Casinos, vice, drug use, and all manner of self-indulgence is widely practiced in this settlement. Add 10% to the settlement’s purchase limit.
+* **God Ruled:** The community is not so much theocratic as ruled by the omens and dreams of the populace as to how the settlement should be run in a specific deity’s name. One extra dice is added to the number of medium magic items available.
 •
 Good Roads: The settlement is near a well-maintained highway, making travel easy.
 •
