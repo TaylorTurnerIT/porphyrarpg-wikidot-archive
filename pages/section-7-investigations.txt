@@ -1,0 +1,23 @@
+title:Section 7 Investigations
+**Section 7 Investigations**
+These mercenary investigators seek out strange and paranormal
+activity to report to their mysterious, anonymous superiors.
+**Location** Benvie ([[[Pinnacle Lands]]]) and Junt ([[[Trade Consortium of Blix]]])
+__Requirements__
+**Initiation Fee** must have had an encounter with a creature or phenomenon that defies rational explanation
+**Initiation Exam** [[[Knowledge]]] (any) or [[[Perception]]] DC 20
+**Offerings** 200 gp/service period
+__Membership__
+**Obeisance Check** [[[Deception]]], [[[Intimidate]]], [[[Perception]]], [[[Stealth]]]
+**Service Period** 3 months
+**Excommunication** 3 consecutive failed Obeisance checks
+__Tasks__
+**Fund Research (+1 Fame)** Once per service period, you can
+sponsor a fellow Investigator’s ongoing investigations by paying her offering for that service period (200 gp). You can sponsor a peer only once per year, and even then only if your Fame score exceeds 20.
+**Investigate an Event (+2 Fame)** Once per service period, you can undertake a mission for your superiors. You gain fame only if you successfully reveal the reason behind some unexplained event.
+**Take Evidence (+1 Fame)** Once per service period, you can confiscate a unique item relevant to your investigations and submit it to your superiors for further research and documentation. The item must be unique and worth 1,000 gp per point of Fame you possess. The value of such an item often comes from its rarity or unusual nature, not from its magical properties or component materials.
+__Awards__
+**Academically Prepared (5 PP)** You’ve spent a day reviewing reports of events similar to one you’re about to investigate. Choose a [[[Knowledge]]] skill. You gain a +2 circumstance bonus on that skill and a +2 circumstance bonus on Will saving throws to resist fear effects for the duration of one mission (maximum duration of 1 week).
+**Memory Purge (50 Fame, 10 PP)** You can request a team of Investigator magic-users to wipe the memory of a 24-hour period from an individual. You must know where the target is, and she must either be willing to undergo the wipe or be unprepared for it. The person you wish to affect must be of a character level equal to or less than yours. The 24-hour period does not need to be the last 24 hours, and Investigator magic-users typically fulfill their work within 3 days of the request being made. While some targets might escape Investigator agents, Section 7’s success rate is quite good. You can choose yourself as the target of a memory purge.
+**Restricted Access (20 Fame, 2 PP)** You can request additional
+information relating to your investigation from your superiors. While you can’t request specific materials, what you receive proves useful to your work. Support typically takes the form of some rare book or esoteric manuscript that, when referenced, grants a +2 circumstance bonus on all [[[Knowledge]]] checks related to your investigation. Occasionally, though, this might be an unusual magic item with a value less than 1,000 gp × your current Fame or a strangely specific mundane item. Any materials granted to you are delivered anonymously within 1 week of the request, and you are expected to return them at the end of your mission or within 1 month (whichever is shorter). Failure to return items decreases your Fame score by 5.
