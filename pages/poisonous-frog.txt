@@ -15,12 +15,12 @@ __Statistics__
 **Str** 2, **Dex** 12, **Con** 11, **Int** 1, **Wis** 9, **Cha** 10
 **Base Atk** +0; **CMB** –1; **CMD** 5 (9 vs. trip)
 **Feats** [[[Weapon Finesse]]]
-**Skills** [[[Athletics]]] +5 (+13 swim), [[[Perception]]] +3; **Racial Modifier** jump checks are unaffected by speed.
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +3; **Racial Modifier** jump checks are unaffected by speed.
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or army (3–12)
 **Treasure** none
 __Special Abilities__
-**Poison (Ex; Con)** Injury; //save// Fort DC 10; //track// Constitution; //frequency// 1/round for 6 rounds; //effect// Healthy—Weakened—Impaired—Disabled—Unconscious; //cure// 1 save
+**Poison (Ex; Con)** Injury; //save// Fort DC 10 (0 damage); //track// Constitution; //frequency// 1/round; //effect// W(1-6)—I(1-4)—D(1-4)—Unconscious; //cure// 1 save
 
 Poisonous frogs are a bright green color, with additional bright yellow, red, or blue markings. They are just over a foot long and weigh 10 pounds. The poison of poisonous frogs is often gathered by primitive tribes and used to coat darts and arrows for hunting.
