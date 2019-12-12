@@ -16,9 +16,10 @@ __Offense__
 __Statistics__
 **Str** 23, **Dex** 14, **Con** 19, **Int** 6, **Wis** 12, **Cha** 13
 **Base Atk** +11; **CMB** +18; **CMD** 30 (34 vs. trip)
-**Feats** [[[Blind-Fight]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Feats** [[[Blind-Fight]]], [[[Charge Through]]], [[[Improved Overrun]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Vital Strike]]]
+**Skills** 
 
-5
+
 
 Feats Alertness, Blind-Fight, Cleave, Improved Vital Strike, Power Attack, Vital Strike
 Skills Climb +14, Diplomacy +8, Fly +10, Intimidate +8, Perception +10, Sense Motive +10, Stealth +5, Survival +8, Swim +13
