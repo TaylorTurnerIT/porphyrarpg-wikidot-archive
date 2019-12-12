@@ -15,7 +15,7 @@ __Offense__
 **Special Attacks** [[[pull]]] (filament, 10 feet)
 __Statistics__
 **Str** 17, **Dex** 12, **Con** 17, **Int** —, **Wis** 10, **Cha** 4
-**Base Atk** +2; **CMB** +5; [[[CMD]]] 16 (28 vs. trip)
+**Base Atk** +2; **CMB** +5; **CMD** 16 (28 vs. trip)
 **Combat Manuevers** +4 drag
 __Ecology__
 **Environment** underground
