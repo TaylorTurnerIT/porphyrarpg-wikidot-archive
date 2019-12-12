@@ -48,11 +48,10 @@ cities are very cosmopolitan, with virtually every race known present and squabb
 **Intrigues**
 * The Mercantile Senate has been infiltrated by some kind of shapechanger, causing unrest within the Consortium both in the Labor Unions and the Import Syndicates. Magic use is illegal in the Senate, so subtlety will have to suffice.
 * Isolated outbreaks of Bon Flue have been reported in the outlying boggle villages of the Consortium. Could a new Depression be looming on the horizon? Do the boggles even care?
-* The sinister Tuthon Barony has been exporting some of the rare goods typically found in the Consortium via the Import Syndicates.
-Where have the Tuthoni been getting them? There is likely a smuggler in the midst of Blix.
+* The sinister Tuthon Barony has been exporting some of the rare goods typically found in the Consortium via the Import Syndicates. Where have the Tuthoni been getting them? There is likely a smuggler in the midst of Blix.
 
 -----
 **Additional Information**
-[[module ListPages category="*" order="title" perPage="250" tags="blix" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="trade-consortium-of-blix" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
