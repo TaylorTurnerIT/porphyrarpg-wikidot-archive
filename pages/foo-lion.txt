@@ -1,53 +1,33 @@
 title:Foo Lion
 **Foo Lion (CR 4)**[[footnote]] [[[Bestiary 3]]] [[/footnote]]
-Large outsider
+Large outsider (foo creature)
 **Init** 17; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 19
+__Defense__
+**AC** 17, flat-footed 14 
+(+3 Dex, +5 natural, –1 size)
+**HP** 42 (5d10+15)
+**Fort** +4, Ref +7, Will +5
+**DR** 5/bludgeoning; **Defensive Abilities** paired protectors, stony defense 5/day; **Immune** disease, paralysis, poison, sleep
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +8 (1d8+6 plus [[[grab]]]), 2 claws +8 (1d4+6)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +8, 1d4+6)
+__Statistics__
+**Str** 23, **Dex** 17, **Con** 17, **Int** 6, **Wis** 12, **Cha** 6
+**Base Atk** +3; **CMB** +10; **CMD** 23 (27 vs. trip)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]]^^B^^, [[[Run]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +9, [[[Sense Motive]]] +9, [[[Stealth]]] +7
+**Languages** Celestial, Common
+**SQ** freeze
+__Ecology__
+**Environment** Realms Beyond (Wilderlands)
+**Organization** solitary or pair
+**Treasure Value** none
+__Special Abilities__
+**Paired Protectors (Su):** When two or more foo creatures are within 30 feet of one another, they both gain a +4 luck bonus to their armor class. 
+**Stony Defense (Su):** A foo lion can harden its skin to unyielding stone as an immediate action (5/day). It gains hardness 8 until the end of its next turn, but its speed is reduced by 10 feet for the same duration.
+**Freeze (Ex):** A foo lion can hold itself so still it appears to be a statue. A foo creature that uses freeze can take 10 on its [[[Stealth]]] check to hide in plain sight as a stone statue. 
 
-
-DEFENSE
-
-AC 17, touch 12, flat-footed 14 (+3 Dex, +5 natural, –1 size)
-
-hp 42 (5d10+15)
-
-Fort +7, Ref +7, Will +4
-
-Defensive Abilities paired protectors, stony defense 5/day; DR 5/bludgeoning; Immune poison, disease, paralysis, sleep
-
-OFFENSE
-
-Speed 40 ft.
-
-Melee bite +8 (1d8+6 plus grab), 2 claws +8 (1d4+6)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks pounce, rake (2 claws +8, 1d4+6)
-
-STATISTICS
-
-Str 23, Dex 17, Con 17, Int 6, Wis 12, Cha 6
-
-Base Atk +3; CMB +10 (+14 grapple); CMD 23 (27 vs. trip)
-
-Feats Improved Initiative, Iron WillB, Run, Skill Focus (Perception)
-
-Skills Acrobatics +11 (+15 when jumping), Perception +9, Stealth +8 (+16 in undergrowth); Racial Modifiers +4 Acrobatics, +4 Perception, +4 Stealth (+8 in undergrowth)
-
-Languages Celestial, Common
-
-SQ freeze
-
-ECOLOGY
-
-Environment any (Nirvana)
-
-Organization solitary or pair
-
-Treasure none
-
-Foo creatures are benevolent guardian spirits that hail originally from the Outer Plane of Nirvana, where they spend their days cavorting in the idyllic wilds or aiding that realm's inhabitants, particularly the agathions, in their work. Yet while they come from Nirvana, foo creatures are often encountered on the Material Plane as well, for they are favorite conjurations of many cultures and religions.
-
-Countless species of foo creatures exist—for if an animal dwells upon the Material Plane, it is certain that somewhere in the vast wilds of Nirvana its spiritual double frolics and plays. Nonetheless, certain foo creatures are more common than others, and the most often encountered of all are dogs and lions.
-
-A foo creature can be called to the Material Plane for any reason a conjurer can imagine—these monsters are generally much more intelligent than their mundane counterparts, and can not only follow complex orders but can speak and converse as well. Typically, a foo creature is contacted to serve for a time as a guardian—by adopting its statue form using its freeze ability, a foo creature can appear as little more than an ornate decoration astride the facade of a building or standing guard over a fountain in a city plaza. They are not as often called upon to serve as soldiers in armies, for foo creatures detest war. They generally dislike serving as mounts as well, although for particularly pious and kindly folk, they have been known to make exceptions.
+Foo lions are benevolent guardian spirits that hail originally from the Wilderlands, where they spend their days cavorting in the idyllic wilds or aiding that realm's inhabitants, particularly the agathions, in their work. Yet while they come from the Wilderlands, foo lions are often encountered on Porphyra as well, for they are favorite conjurations of many cultures and religions.
