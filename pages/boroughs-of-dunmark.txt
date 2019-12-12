@@ -41,6 +41,6 @@ The major settlements of Dunmark are:
 * A young woman working in Howard House seeks aid when patients start going missing, and no one seems to be doing anything about it.
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="dunmark" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" +tag="dunmark boroughs-of-dunmark" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
