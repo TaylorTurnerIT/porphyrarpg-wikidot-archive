@@ -1,0 +1,21 @@
+title:Fetchling
+Superficially, fetchlings resemble unnaturally lithe—bordering on fragile—humans. Their adopted home has drained their skin and hair of bright colors. Their complexion ranges from stark white to deep black, and includes all the various shades of gray between those two extremes. Their eyes are pupilless and pronounced, and they typically glow a luminescent shade of yellow or greenish yellow, though rare individuals possess blue-green eyes. While their hair tends to be stark white or pale gray, many fetchlings dye their hair black. Some members of higher station or those who dwell on the Material Plane dye their hair with more striking colors, often favoring deep shades of violet, blue, and crimson.
+
+**Fetchling Racial Characteristics**
+Fetchling player characters are defined by class levels—they do not possess racial hit dice. As a fetchling, you possess the following racial characteristics.
+* **+2 Dexterity, +2 Charisma, –2 Wisdom:** You are quick and forceful, but often strange and easily distracted by errant thoughts.
+* **Planar Heritage:** You are a humanoid creature with the [[[planar]]] subtype.
+* **Medium:** You are a Medium creature and receive no bonuses or penalties due to your size.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Skilled:** You gain a +2 racial bonus on [[[Knowledge]]] (planes) and [[[Stealth]]] checks.
+* **Shadow Blending (Su):** Attacks against you in dim light have a 50% miss chance instead of the normal 20% miss chance. This ability does not grant total concealment; it just increases the miss chance.
+* **Shadowy Resistance:** You have cold resistance 5 and electricity resistance 5.
+* **Spell-Like Abilities (Sp; Cha):** You can use //[[[disguise self]]]// once per day as a spell-like ability. You can assume the form of any humanoid creature using this spell-like ability.
+* **Languages:** You begin play speaking Common. Fetchlings with a high Intelligence scores can choose from the following: Aklo, Aquan, Auran, Draconic, D'ziriak (understanding only, cannot speak), Ignan, Terran, and any regional human tongue.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="fetchling" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
