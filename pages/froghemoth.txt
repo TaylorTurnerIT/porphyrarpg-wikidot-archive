@@ -1,7 +1,7 @@
 title:Froghemoth
 **Froghemoth (CR 13)**
 Huge aberration
-**Init** 15; **Senses** [[[all-around vision]]], [[[blindsight]]] 30 ft., [[[darkvision]]]; **Notice** 26
+**Init** 15; **Senses** [[[all-around vision]]], [[[blindsight]]] 30 ft., [[[darkvision]]]; **Notice** 30
 __Defense__
 **AC** 28, flat-footed 27 
 (+1 Dex, +19 natural, –2 size)
@@ -18,23 +18,11 @@ __Statistics__
 **Base Atk** +12; **CMB** +24; **CMD** 35
 **Combat Maneuvers** +4 grapple
 **Feats** [[[Cleave]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]])
-**Skills**
-
- Perception +16, Stealth +14 (+22 in marshes), Swim +18; Racial Modifiers +8 Perception, +8 Stealth in marshes
-
-ECOLOGY
-
-Environment temperate marsh
-
-Organization solitary
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-All-Around Vision (Ex) A froghemoth's stalked eyes allow it to see in all directions at once. It cannot be flanked.
-
-Slowed by Electricity (Ex) Although a froghemoth is immune to damage from electricity, whenever it would otherwise take such damage it is instead slowed for 1 round.
+**Skills** [[[Perception]]] +20, [[[Stealth]]] +18
+__Ecology__
+**Environment** marsh
+**Organization** solitary
+**Treasure Value** 11,600 gp
 
 Thankfully rare, the froghemoth is one of the deep swampland's most ferocious and monstrous predators. Capable of catching and eating dinosaurs and even dragons, the froghemoth is a frighteningly effective ambush hunter. When lying in wait for prey, the immense creature secrets itself in deep marsh pools and mud so that only the top of its eyestalk emerges from the surface. The froghemoth's eyes are incredibly keen, but even more impressive is the monster's tongue. Like a snake, a froghemoth can "taste" its surroundings with extraordinary accuracy.
 
