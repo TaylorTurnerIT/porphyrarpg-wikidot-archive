@@ -1,0 +1,18 @@
+title:Boggle
+Boggles are small, green-skinned, hairless goblinoids. A boggle’s eyes are generally red, but may also be orange or violet. These goblinoids are known for their long, donkey-like ears that move according to their mood. This race has short legs and long arms that end in four digits—three fingers and a thumb.
+
+Boggles dress in mismatched and patchwork clothes that are cobbled together more for functionality than fashion. The typical individual of this race has a hodge-podge of pouches, tool clips, and other bags placed conveniently around their body. Some boggles even sport mechanical appendages; a specialty of some boggle craftsmen.
+
+**Boggle Racial Characteristics**
+Boggle player characters are defined by class levels—they do not possess racial hit dice. As a boggle, you possess the following racial characteristics.
+* **+2 Dexterity, +2 Intelligence, -2 Wisdom:** You are nimble and extremely smart, though they often get lost in their own thoughts. 
+* **Goblinoid:** You are a humanoid of the [[[goblinoid]]] subtype.
+* **Small:** You are a Small creatures and gain a +1 size bonus to your AC, a +1 size bonus on attack rolls, a -1 penalty to your CMB and CMD, and a +4 size bonus on [[[Stealth]]] checks.
+* **Fast Speed:** Like goblins, you are fast for your size, and have a base speed of 30 feet. 
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Bookworm:** You treat all [[[Knowledge]]] skills as class skills. If they treat all [[[Knowledge]]] skills as class skills from their class they instead recieve a +2 racial bonus on three of those skills.
+* **Dodge Catastrophes:** Once per day, when you must make a Reflex save against area attacks with the electricity, fire, or acid descriptors, you may the roll the save twice and keep the better result. 
+* **Mechanical Genius:** You gain a +2 racial bonus to skill checks which they must apply to one of the following: [[[Disable Device]]], [[[Profession]]] (engineer), or [[[Use Magic Device]]]. All three of these skills are always considered class skills.
+* **Technologist:** You gain the [[[Technologist]]] feat as a bonus feat.
+* **Weapon Familiarity:** You are proficient with light hammers and treat any weapon with the word “boggle” in it as a martial weapon. 
+* **Languages:** Boggles begin play speaking Common and Goblin. Boggles with high intelligence scores can choose any of these bonus languages: Draconic, Dwarven, Giant, Gnome, Halfling, or Orcish.
