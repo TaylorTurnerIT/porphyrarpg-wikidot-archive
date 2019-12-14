@@ -4,28 +4,29 @@ Anumi, from the neck down are identical to very fit Medium humans. Their skin to
 **Anumus Racial Characteristics**
 Anumus player characters are defined by class levels—they do not possess racial hit dice. As an anumus, you have the following racial characteristics.
 
-* **+2 Strength:** You are strong, and you gain an additional bonus and penalty as defined as your animal type (below).
+* **+2 Strength:** You are strong, and you gain an additional bonus and penalty as defined as your anumi type (below).
 * **Medium:** You are a Medium creatures and have no bonuses or penalties due to size.
 * **Anumus:** You are a [[[humanoid]]] with the [[[anumus]]] subtype.
-* **Normal Speed:** You have a base land speed of 30 feet unless your animal type (below) states otherwise.
+* **Normal Speed:** You have a base land speed of 30 feet unless your anumi type (below) states otherwise.
 * **Keen Senses:** You receive a +2 racial bonus on [[[Perception]]] skill checks.
-Languages: Anumi begin play speaking Common. Anumi with high intelligence scores can choose any normally available languages they want.
-Subracial Characteristics: All anumi have one subrace that corresponds to the type of animal that they originated from. This subrace grants them additional racial traits as described below.
+* ***Languages:** You begin play speaking Common. Anumi with high intelligence scores can choose any normally available languages they want.
 
-Amphibian Subracial Characteristics
-
-+2 Wisdom, -2 Charisma: Amphibian anumi are wise, but are known to be somewhat crude.
-Amphibious: Amphibian can breathe both air and water.
-Leaper: Amphibian gain a +4 racial bonus to Acrobatics checks for jumping.
-Sticky Tongue: Amphibians have the sticky tongue racial trait from the advanced race guide.
-Water Child: Amphibian gain a +4 racial bonus on Swim checks, can always take 10 while swimming, and may choose Aquan as a bonus language.
-Arachnid Subracial Characteristic
-
-+2 Intelligence, -2 Charisma: Arachnid anumi are known to be quite clever, though give off a very creepy vibe.
-Darkvision: Arachnid anumi can see in the dark up to 60 feet.
-Bite: Arachnid anumi have a primary bite attack that deals 1d4 points of damage.
-Climb: Arachnids have a climb speed of 20 ft, and gain a +8 racial bonus on Climb checks.
-Resistant: Arachnids gain a +2 racial bonus on saving throws vs. poison and mind-affecting ef-fects.
-Slinky: Arachnids gain a +2 racial bonus on Stealth checks.
-Other Anumi Types (+10 RP)
+**Anumi Type Characteristics:** All anumi have one subrace that corresponds to the type of animal that they originated from. This subrace grants them additional racial traits as described below.
+-----
+**Amphibian Anumi Characteristics**
+* **+2 Wisdom, -2 Charisma:** You anumi are wise, but are known to be somewhat crude.
+* **Amphibious:** You can breathe both air and water.
+* **Leaper:** You gain a +4 racial bonus to [[[Acrobatics]]] or [[[Athletics]]] checks for jumping.
+* **Sticky Tongue:** You have the [[[sticky tongue]]] racial trait from the advanced race guide.
+* **Water Child:** You gain a +4 racial bonus on [[[Athletics]]] checks to swim, can always take 10 while swimming, and may choose Aquan as a bonus language.
+-----
+**Arachnid Anumi Characteristic**
+* **+2 Intelligence, -2 Charisma:** You anumi are known to be quite clever, though give off a very creepy vibe.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Bite:** You have a primary bite attack that deals 1d4 points of damage.
+* **Climb:** You have a climb speed of 20 ft, and gain a +8 racial bonus on [[[Athletics]]] checks to climb.
+* **Resistant:** Poison gain a +2 racial bonus on saving throws vs. the poison and mind descriptors.
+* **Slinky:** You gain a +2 racial bonus on [[[Stealth]]] checks.
+-----
+**Other Anumi Types**
 Other anumus species are certainly possible and even plausible. One simple way of adding new types is to find the type that is closest and either use that or swap out a few traits to make a better match. For example, to create a wolverine anumus, the Gamemaster may decide that the bear anumus is the closest equivalent. Bear’s might could be easily exchanged for boarish ferocity, to make a completely new species; the wolverine anumus. Of course, the Gamemaster may decide to design entirely new racial traits, as well. When doing so, it is important to note that most physical traits are somewhat supernaturally manifested—the anumus is still basically human from the neck down.
