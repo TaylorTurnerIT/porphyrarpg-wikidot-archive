@@ -13,11 +13,8 @@ Half-harpy player characters are defined by class levels—they do not possess r
 * **Humanoid:** You are a humanoid creature with the [[[harpuiai]]] subtype.
 * **Normal Speed:** You have a base speed of 30 feet.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
-
-
-Mildly Empathic: Harpidite have good intuition about the emotions and thoughts of other people, tapping into their moods. They receive a +2 racial bonus on Sense Motive skill checks, and they always treat Sense Motive as a class skill, due to this minor empathy.
-Birdsong Voice: The harpidite’s voice is an instrument itself, being able to command an incredible range and melt even the hardest of hearts. Half-harpies receive a +2 racial bonus on Perform (sing) skill checks.
-Enthralling Song: Half-harpies add +1 to the DC of spells they cast with the sonic descriptor or spells of the charm subschool. In addition, half-harpies with a Charisma of 12 or higher may use enthrall twice per day as a spell-like ability (caster level is equal to the half-harpy’s character level). The DC for enthrall is equal to 12 + the half-harpy’s Charisma modifier.
-Harpy Blood: Harpidite count as both humans and harpies for any effect related to race.
-Weapon Familiarity: Harpidite treat any weapon with the word “harpy” in its name as a martial weapon.
-Languages: Half-harpies begin play speaking Common. Harpidite with high Intelligence scores can choose any languages they want (except secret languages, such as Druidic).
+* **Mildly Empathic:** You have good intuition about the emotions and thoughts of other people, tapping into their moods. You gain a +2 racial bonus on [[[Sense Motive]]] skill checks, and they always treat [[[Sense Motive]]] as a class skill, due to this minor empathy.
+* **Birdsong Voice:** Your voice is an instrument itself, being able to command an incredible range and melt even the hardest of hearts. You receive a +2 racial bonus on Profession (singer) skill checks, can identify the exact pitch of any note. You may use [[[Profession]]] (singer) in place of [[[Deception]]] to mimic another's voice that you have heard.
+* **Enthralling Song (Sp; Cha):** You add +1 to the DC of spells they cast with the emotion, mind, or sonic descriptors. In addition, you may use [[[enthrall]]] twice per day as a spell-like ability.
+* **Weapon Familiarity:** You treat any weapon with the word “harpy” in its name as a martial weapon.
+* **Languages:** Half-harpies begin play speaking Common. Harpidite with high Intelligence scores can choose any languages they want (except secret languages, such as Druidic).
