@@ -31,6 +31,7 @@ Forest gnomes player characters are defined by class levels—they do not posses
 * **Enchantment Resistance:** You gain a +2 racial saving throw bonus against enchantment spells and effects.
 * **Gnome Magic (Sp; Cha):** You add +1 to the DC of any saving throws against illusion spells that they cast. You also gain the following spell-like abilities: 1/day—[[[dancing lights]]], [[[ghost sound]]], [[[prestidigitation]]], and [[[speak with animals]]]. The caster level for these effects is equal to the gnome's level.
 * **Keen Senses:** You receive a +2 racial bonus on [[[Perception]]] checks.
+* **Obsessive:** You receive a +2 racial bonus on a [[[Profession]]] skill of your choice.
 * **Warden of Nature:** You must often protect their homes against unnatural or pestilential infestations. You gain a +2 dodge bonus to AC against aberrations, oozes, and vermin, and a +1 racial bonus on attack rolls against them because of their special training.
 * **Languages:** You begin play speaking Common, Gnome, and Old Porphyran. Gnomes with high Intelligence scores can choose from the following: Dwarven, Elven, Giant, Goblin, Ignan, and Orc.
 -----
