@@ -9,7 +9,7 @@ Anumus player characters are defined by class levels—they do not possess racia
 * **Anumus:** You are a [[[humanoid]]] with the [[[anumus]]] subtype.
 * **Normal Speed:** You have a base land speed of 30 feet unless your anumi type (below) states otherwise.
 * **Keen Senses:** You receive a +2 racial bonus on [[[Perception]]] skill checks.
-* ***Languages:** You begin play speaking Common. Anumi with high intelligence scores can choose any normally available languages they want.
+* **Languages:** You begin play speaking Common. Anumi with high intelligence scores can choose any normally available languages they want.
 
 **Anumi Type Characteristics:** All anumi have one subrace that corresponds to the type of animal that they originated from. This subrace grants them additional racial traits as described below.
 -----
