@@ -6,7 +6,7 @@ Anumus player characters are defined by class levels—they do not possess racia
 
 * **+2 Strength:** You are strong, and you gain an additional bonus and penalty as defined as your anumi type (below).
 * **Medium:** You are a Medium creatures and have no bonuses or penalties due to size.
-* **Anumus:** You are a [[[humanoid]]] with the [[[anumus]]] subtype.
+* **Anumus:** You are a [[[humanoid]]] with the [[[anumi]]] subtype.
 * **Normal Speed:** You have a base land speed of 30 feet unless your anumi type (below) states otherwise.
 * **Keen Senses:** You receive a +2 racial bonus on [[[Perception]]] skill checks.
 * **Languages:** You begin play speaking Common. Anumi with high intelligence scores can choose any normally available languages they want.
