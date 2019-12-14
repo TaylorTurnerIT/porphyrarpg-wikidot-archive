@@ -39,3 +39,7 @@ The major settlements of Jengu-Na are:
 * The Empress is more curious about the outside world than she wishes to be known by her court, government, and race. To this end she has employed a clawful of her most loyal agents to gather first-hand information for her, and they in turn have built a network of foreigners to bring in rumors, goods, books, and more.
 * ‘Someone’ has come into possession of an ancient Saurian artifact from the Empire’s heyday, when it reached far past its current borders. That it is very powerful is obvious, just as it is equally obvious that it needs something—knowledge, sacred water, something unique—from the Empire to make it work.
 * Anyone who has been to Smuggler’s Rest knows there is vast profit to be made by those willing to break Imperial law and bring in items desired by the Jengu-Na: religious works, histories, arms and armor, exotic meats and medicines. In exchange they will be paid in wonders of Jengu-Na. The deal is probably the easiest part, getting in and out may prove more difficult.
+-----
+[[module ListPages category="*" order="title" perPage="250" tag="jengu-na" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
