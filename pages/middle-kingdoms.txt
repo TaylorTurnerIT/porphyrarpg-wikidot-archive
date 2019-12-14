@@ -73,3 +73,7 @@ The major settlements of the Middle Kingdoms are:
 * Whispers run rampant in the village taverns of Vinterre. The time quickly approaches that the serfs will raise arms against the nobility. A lone rebel comes to the PCs pleading for help to postpone the attack, claiming the knighthood is already aware of the plan. Driven by passion, none of the conspirators listen but will the PCs?
 * The ancient ruins of Greencastle are often haunted by runaway serfs cum bandits, pockets of hunted humanoids, and cells of cultists forbidden by the Church. Young Midlanders and even youth from other nearby nations cut their teeth exploring the ruins, and some even find interesting items or a stake in recovered loot to start their careers as adventurers in the larger world of Porphyra.
 * Some amazing sights are said to be seen at the High Nexus, an elemental portal from which water flows to supply the Sen, Lon and West Rivers, not to mention Lakes Kor and Gerana. Its proximity to the extra-dimensional Wall of Sleep can generate any imaginable vision or appearance, and usually stays in the realm of dream... When the PCs visit for the first time, though, it could be the moment of a bubble of weird extra-planar creatures breaks through, and have to be hunted down in the unprepared countryside. The weird beings include: akata, cacodaemons, protean voidworms, small to medium elementals, food dogs, or even dretch demons!
+-----
+[[module ListPages category="*" order="title" perPage="250" tag="middle-kingdoms" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
