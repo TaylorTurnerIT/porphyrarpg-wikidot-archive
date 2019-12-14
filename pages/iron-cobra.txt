@@ -1,7 +1,7 @@
 title:Iron Cobra
 **Iron Cobra (CR 2)**
 Small [[[construct]]]
-**Init** 12; **Senses** darkvision; **Notice** 10
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
 __Defense__
 **AC** 20, flat-footed 18; **SR** 10 
 (+2 Dex, +7 natural, +1 size)
