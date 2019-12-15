@@ -6,11 +6,12 @@ Avoodim player characters are defined by class levels—they do not possess raci
 * **Humanoid:** You are a humanoid creature with the [[[planar]]] subtype.
 * **Normal Speed:** You have a basic speed of 30 ft.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
-Celestial Resistance: The avoodim’s origin gives them acid resistance 5, cold resistance 5, and electricity resistance 5.
-Forge of Heaven: Avoodim prefer to create their own weapons, and gain a +2 bonus on all Craft or Profession checks to create objects from metal or stone.
-Heavenly Hatred: Avoodim resent all extraplanar beings, and gain an attack bonus of +1 against all outsiders.
-Shared Agony: An avood can let another taste the despair it constantly feels. They may use doom 1/day as a spell-like ability, with a caster level equal to the Hit Dice of the character.
-Eternal Despair: The casting out of the avoodim has left the race with damaged psyches, constantly struggling against the wave of despair over what they have lost. Avoodim suffer -2 on saves vs. fear and despair effects. Also, once per day, when a natural 20 is rolled for a GM-directed skill check, ability check, saving throw or attack roll, the player must reroll. This choice is at the GM’s discretion.
-Languages: Avoodim characters start play speaking Common and Celestial. Avoodim with high intelligence can choose from the following: Abyssal, Aquan, Auran, Infernal, Ignan, and Terran.
-On Porphyra
-There are large populations of avoodim in the Holdfast of the Celestial Parishes. Most Avoodim consider the Celestial Parishes to be their homeland on the Material Plane.
+* **Celestial Resistance:** You have acid resistance 5, cold resistance 5, and electricity resistance 5.
+* **Forge of Heaven:** You prefer to create their own weapons, and gain a +2 bonus on all [[[Profession]]] checks to create objects from metal or stone.
+* **Heavenly Hatred:** You resent all extraplanar beings, and gain an attack bonus of +1 against all outsiders.
+* **Shared Agony (Sp; Cha):** You can let another taste the despair it constantly feels. They may use [[[doom]]] 1/day as a spell-like ability, with a caster level equal to the Hit Dice of the character.
+* **Eternal Despair:** The casting out of the avoodim has left you with a damaged psyche, constantly struggling against the wave of despair over what they have lost. You suffer -2 on saves vs. fear and despair effects. Also, once per day, when a natural 20 is rolled for a GM-directed skill check, ability check, saving throw or attack roll, the player must reroll. This choice is at the GM’s discretion.
+* **Languages:** You begin play speaking Common and Celestial. Avoodim with high intelligence can choose from the following: Abyssal, Aquan, Auran, Infernal, Ignan, and Terran.
+
+**On Porphyra**
+There are large populations of avoodim in the [[[Holdfast of the Celestial Parishes]]]. Most Avoodim consider the Celestial Parishes to be their homeland on the Material Plane.
