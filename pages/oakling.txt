@@ -10,12 +10,8 @@ Oakling player characters are defined by class levels—they do not possess raci
 * **+2 Strength, +2 Wisdom, -2 Charisma:** You are strong and clever, but their frigid personalities often alienate them from others.
 * **Medium Size:** You are a Medium creature with no bonuses or penalties due to size.
 * **Humanoid Plant:** You are a humanoid creature with the [[[plantae]]] subtype.
-
-
-
-Normal Speed: Oaklings move at base speed of 30 feet.
-Humanoid Plant: 
-Protective Sap: An injured oakling who is at less than half of his maximum hit-point total gains a natural armor bonus of +2, due the tar-like sap oozing from his wounds.
-Rooted Foot: Oaklings can stand up from being prone as a swift action instead of a move-equivalent action.
-Sun Heal: Oaklings can heal themselves when exposed to sunlight. In sunlit conditions (magical or true), once per day as a standard action, the oakling can heal 2 points of damage per character level. Using this ability also provides the oakling with one meal’s worth of nourishment.
-Languages: Oakling begin play speaking Common and Plant (see sidebar on this page). Oaklings with high Intelligence scores can choose from the following: Dwarven, Elven, Halfling, Gnome, Goblin, Orc or Sylvan.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Protective Sap:** When you reduced to half of your maximum hit-point total, you gain a natural armor bonus of +2, due the tar-like sap oozing from his wounds.
+* **Rooted Foot:** You can stand up from being prone as a swift action without drawing an attack of opportunity.
+* **Sun Heal:** You can heal yourself when exposed to sunlight. In sunlit conditions (magical or true), once per day as a standard action, the oakling can heal 2 points of damage per character level. 
+* **Languages:** You begin play speaking Common and Plant (see sidebar on this page). Oaklings with high Intelligence scores can choose from the following: Dwarven, Elven, Halfling, Gnome, Goblin, Orc or Sylvan.
