@@ -1,0 +1,37 @@
+title:Ratfolk
+Typical ratfolk are average 4 feet tall and weigh 80 pounds. They often wear robes to stay cool in the desert or conceal their forms in cities, as they know other humanoids find their rodent features distasteful. Ratfolk have a strong attraction to shiny jewelry, especially copper, bronze, and gold, and many decorate their ears and tails with small rings made of such metals. They are known to train giant rats (dire rats with the giant creature simple template), which they often use as pack animals and mounts.
+
+**Bilgerat Racial Characteristics**
+Bilgerat player characters are defined by class levels—they do not possess racial hit dice. All bilgerat characters possess the following racial characteristics.
+
+* **+2 Dexterity, +2 Intelligence, -2 Wisdom:** You are deft and sharp of mind, but are easily distracted.
+* **Rat-like Humanoid:** You are a humanoid with the [[[rodentia]]] subtype.
+* **Small:** You are small creatures, and thus gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a -1 penalty on combat maneuver checks and to their CMD, and a +4 size bonus on Stealth checks.
+* **Slow Speed:** You have a base speed of 20 feet.
+* **Carrion Sense**: You have a natural ability to sniff out carrion. This ability functions as the scent ability, but only for corpses and badly wounded creatures (creatures with 25% or fewer hit points).
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Dexterous Combatant:** You gain [[[Agile Maneuvers]]] as a bonus feat.
+* **Natural Weapons:** You have a bite attack that deals 1d2 points of damage.
+* **Plagueborn:** You gain a +2 racial bonus on saving throws against disease, poisons, and becoming nauseated or sickened.
+* **Scavenger:** You gain a +4 racial bonus on [[[Perception]]] checks made to find hidden objects (including traps and secret doors), determine whether food is spoiled, or identify a potion by taste.
+* **Ratspeaker (Ex):** You have the ability to converse with rodents as if subject to a continual //[[[speak with animals]]]// spell, but with rodents only.
+* **Rodent Empathy:** You gain a +4 bonus on [[[Handle Animal]]] checks made to influence rodents.
+* **Swarming:** You are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes’ detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be flanking that foe as if they were in two opposite squares.
+* **Wharf Prowler:** You gain a +1 racial bonus on [[[Stealth]]] checks and do not lose their Dexterity bonus to AC when making [[[Athletics]]] checks to climb or [[[Acrobatics]]] checks to cross narrow or slippery surfaces.
+* **Languages:** You begin play speaking Common. Bilgerats with high Intelligence scores can choose from the following: Draconic, Gnoll, Maenad, and Undercommon.
+-----
+**Last Kingdom Ratfolk Racial Characteristics**
+Last Kingdom Ratfolk are defined by their class levels—they do not possess racial Hit Dice. As a Last Kingdom ratfolk, you have the following racial traits.
+
+* **–2 Strength, +2 Dexterity, +2 Intelligence:** Ratfolk are agile and clever, yet physically weak.
+* **Rat-like Humanoid:** You are a humanoid with the [[[rodentia]]] subtype.
+* **Small:** You are Small and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a –1 penalty on CMB and to CMD, and a +4 size bonus on Stealth checks.
+* **Slow Speed:** You have a base speed of 20 feet.
+* **Carrion Sense**: You have a natural ability to sniff out carrion. This ability functions as the scent ability, but only for corpses and badly wounded creatures (creatures with 25% or fewer hit points).
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Poison Use:** You are skilled with poison and never risk accidentally poisoning themselves when applying it to weapons.
+* **Rodent Empathy:** You gain a +4 bonus on [[[Handle Animal]]] checks made to influence rodents.
+* **Swarming:** You are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes’ detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be flanking that foe as if they were in two opposite squares.
+* **Kit-Basher:** You gain a +2 bonus on [[[Profession]]] (alchemist), [[[Disable Device]]], and [[[Perception]]].
+* **Weapon Familiarity:** You are proficient with bo staff, blowgun, kusarigama, meteor hammer, and treat any weapon with the word “ratfolk” in its name as a martial weapon.
+* **Languages:** You begin play speaking Common. Ratfolk with high intelligence can choose from any of the following bonus languages: Aklo, Draconic, Dwarven, Gnoll, Gnome, Goblin, Halfling, Orc, and Undercommon.
