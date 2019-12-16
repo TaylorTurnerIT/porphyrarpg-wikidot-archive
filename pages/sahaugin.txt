@@ -1,0 +1,19 @@
+title:Sahaugin
+**Sahuagin Racial Characteristics**
+Sahuagin player characters are defined by class levels—they do not possess racial hit dice. As a sahuagin, you possess the following racial characteristics.
+* **+2 Strength, +2 Intelligence, -2 Charisma:** You are muscular and calculating but severe and intolerant.
+* **Medium:** You are a Medium creature and have no bonuses or penalties due to their size.
+* **Sharky Humanoid:** You are a humanoid with the [[[charcodon]]] subtype.
+* **Normal Speed:** You have a base speed of 30 feet and a swim speed of 30 ft.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Blood Frenzy:** Once per day, when you take damage in combat you can fly into a frenzy on your next turn. The frenzy lasts for a number of rounds equal to 1 + your Constitution modifier (minimum 1) granting you a +2 racial bonus on attack and damage rolls.
+* **Natural Attacks:** You have a natural bite attack and two natural claw attacks that deal 1d4 points of damage on a successful hit. These are primary attacks.
+* **Speak with Sharks (Ex):** You can communicate telepathically with sharks to a distance of 150 feet. This communication is limited to simple concepts, such as “come here,” “defend me,” or  "attack this target.” This is a supernatural ability.
+* **Weapon Proficiency:** You are proficient with tridents and treat any weapon with the word “sahuagin” in its name as a martial weapon.
+* **Languages:** You begin play speaking Common and Aquan. Sahuagin with high Intelligence scores can choose from the following: Abyssal, Elven, Draconic, and Undercommon.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="sahuagin" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
