@@ -18,7 +18,7 @@ __Statistics__
 **Base Atk** +2; **CMB** +5; **CMD** 17 (can't be tripped)
 __Ecology__
 **Environment** forest, jungle, underground
-**Organization** patch (creeper plus 1–6 [[[yellow musk zombies]]])
+**Organization** patch (creeper plus 1–6 [[[yellow-musk-zombie|yellow musk zombies]]])
 **Treasure Value** 3d6 gp
 __Special Abilities__
 **Create Yellow Musk Zombie (Su)** As a full-round action, a yellow musk creeper can bore dozens of tendrils into the brain of a helpless creature within reach, such as a creature entranced by its pollen. This attack inflicts 1d4 points of Intelligence damage per round. When a creature is reduced to 0 Intelligence, it dies, and the tendrils break off inside its brain. One hour later, the creature animates as a [[[yellow musk zombie]]].
