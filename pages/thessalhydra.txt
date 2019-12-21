@@ -1,16 +1,16 @@
 title:Thessalhydra
 **Thessalhydra (CR 18)**
 Gargantuan [[[aberration]]]
+**Init** 25; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 41
+__Defense__
+**AC** 33, flat-footed 18
+(+15 Dex, +12 natural, –4 size)
+**HP** 310 (20d8+220); **fast healing** 15
+**Fort** 
 
++17, Ref +21, Will +19
 
-
-Init +15; Senses darkvision 60 ft., low-light vision, scent;
-Perception +31
-DEFENSE
-AC 33, touch 21, flat-footed 18 (+15 Dex, +12 natural, –4 size)
-hp 310 (20d8+220); fast healing 15
-Fort +17, Ref +21, Will +19
-Defensive Abilities all-around vision; Immune acid
+**Defensive Abilities** [[[all-around vision]]]; **Immune** acid
 OFFENSE
 Speed 40 ft., swim 20 ft.
 Melee bite +27 (3d6+10/19–20 plus 2d6 acid), 8 snake bites +25
