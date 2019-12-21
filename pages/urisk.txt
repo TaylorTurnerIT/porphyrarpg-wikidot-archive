@@ -1,0 +1,22 @@
+title:Urisk
+**Urisk Racial Characteristics**[[footnote]] Fehr's Ethnology Collected [[/footnote]]
+Urisk player characters are defined by class levels—they do not possess racial hit dice. As a urisk, you possess the following racial characteristics.
+
+* **Dexterity +2, Constitution +2, Charisma -4:** You are nimble and hearty from life in their mountainside homes, but are lonely, odd, and often reclusive.
+* **Medium:** You are a Medium creature and suffer no penalties or benefits due to size.
+* **Fey Creatures:** You are a humanoid creature with the [[[witchborn]]] subtype.
+* **Normal Speed:** You have a base land speed of 30 feet.
+* **Low-light Vision:** You can see in areas of low-light without penalty.
+* **Urisk Horns:** You have a pair of horns that are arranged differently for each individual, and hooves instead of feet. They can gore with the horns as a primary attack dealing 1d6 damage. The ‘hands’ of a urisk are not as well-formed as a human’s, more suited to climbing and occasional quadrupedal motion; urisks suffer a -1 racial penalty to attacks with manufactured weapons. You, naturally, cannot wear shoes, hats, or helms, nor benefit from magical footwear or headgear, though they can wear magic horsehoes.
+* **Fey Resistance:** Due to your fey connections, you have DR/cold iron, equal to half of your character level, rounded down (minimum 1; maximum 5)
+* **Firefriend:** You are unafraid of fire, and can occasionally be seen basking in the center of a campfire. Your fey nature gives them fire resistance 5.
+* **Ghostfire Dancer (Sp; Cha):** As well as their fondness for incendiary fire, a favorite pastime, and one of the few communal activities, is to channel their fey gift for fire into ghostly colored shapes and colors, with which they light up the nights of the high country. You can use the spell //[[[faerie fire]]]// once a day as a spell-like ability, using their character level as a caster level.
+* **Spirit of the Mountains:** Adept at hiding from travelers in the mountains, and also adept at appearing out of nowhere in that setting, you gain +4 on Stealth checks when in a mountains or hills.
+* **Languages:** You start playing speaking Common and Sylvan. Urisk characters with high intelligence can choose from the following list: Draconic, Dwarven, Giant, Gnoll, Gnomish, and Terran.
+
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="urisk" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
