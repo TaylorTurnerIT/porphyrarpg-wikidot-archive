@@ -10,14 +10,15 @@ __Defense__
 **Defensive Abilities** [[[all-around vision]]]; **Immune** acid
 __Offense__
 **Speed** 40 ft., swim 20 ft.
-**Melee** bite +27 (3d6+10/19–20 plus 2d6 acid), 8 snake bites +25 (1d8+5/19–20 plus 1d6 acid), pincer +24 (2d8+5 plus grab)
+**Melee** bite +27 (3d6+10/18–20 plus 2d6 acid), 8 snake bites +27 (1d8+10/18–20 plus 1d6 acid), pincer +26 (2d8+10 plus grab)
 **Ranged** 8 acid spits +26 (2d6 acid)
 **Space** 20 ft.; **Reach** 20 ft. (30 ft. with snake bites, 40 ft. with pincer)
 **Special Attacks** [[[breath weapon]]] (160-ft. line, 20d6 acid damage, Reflex DC 31 half, usable every 1d4 rounds), [[[constrict]]] (2d6+10), [[[pounce]]]
 __Statistics__
 **Str** 31, **Dex** 40, **Con** 32, **Int** 2, **Wis** 24, **Cha** 9
 **Base Atk** +15; **CMB** +29; **CMD** 54 (58 vs. trip)
-**Feats** [[[Bleeding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Improved Critical]]] (bite, snake bites), [[[Multiattack]]], [[[Skill Focus]]] (Perception), [[[Weapon Finesse]]], [[[Weapon Focus]]] (bite, snake bites)
+**Combat Manuevers** +4 grapple
+**Feats** [[[Bleeding Critical]]] (F-DC 25), [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Improved Critical]]] (bite, snake bites), [[[Multiattack]]], [[[Skill Focus]]] (Perception), [[[Weapon Finesse]]], [[[Weapon Focus]]] (bite, snake bites)
 **Skills** [[[Athletics]]] +33, [[[Perception]]] +36
 __Ecology__
 **Environment** marsh
