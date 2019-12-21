@@ -48,13 +48,12 @@ Zif player characters are defined by class levels—they do not possess racial h
 * **Snail-Bodied Aberrations:** You are bizarre humanoid snail-people of the [[[aberrant]]] type. 
 * **Slow Speed:** You have a base speed of 20 feet.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
-
-* **Inborn Knowledge:** At first level, zifs gain an additional skill rank which they must apply to a [[[Knowledge]]] skill. This [[[Knowledge]]] skill is always considered a class skill for this zif.
-* **Odd Anatomy:** A zif cannot equip items to its feet slot, as it has no feet. However, the zif can wear one additional belt slot item. As it has a non-humanoid form, most armor for zif will have to be specially made, costing double the listed price. Incidentally, [[[ophiduan scale]]] for semiferum ophiduans fits zif perfectly.
-* **Protective Shell:** A zif can pull its entire body into the shell on its back as a standard action to avoid most damage. While inside the shell, the zif is blinded, paralyzed, and gains DR 5/—. While in the shell, the only action that a zif can do is come out of his shell as a standard action, which ends the above effects immediately.
-* **Shell-Caste Magic:** Zif are assigned a caste when they mature, that gains a constant spell-like ability (the caster level is equal to the zif’s character level). Choose from one of the following: //[[[detect magic]]]//, //[[[detect poison]]]//, //[[[detect secret doors]]]//, //[[[detect undead]]]//.
-* **Sucker Foot:** A zif gains a +4 racial bonus on [[[Climb]]] skill checks, and suffers a -4 penalty to [[[Acrobatics]]] checks to jump. In addition, it gains a +4 racial bonus on its CMD versus trip and bull rush maneuvers.
-* **Languages:** Zif begin play speaking Common, and their racial language, Zif. Zifs with high Intelligence scores can choose from any language available to the core races.
+* **Inborn Knowledge:** At first level, you gain an additional skill rank which they must apply to a [[[Knowledge]]] skill. This [[[Knowledge]]] skill is always considered a class skill for you.
+* **Odd Anatomy:** You cannot equip items to its feet slot, as it has no feet. However, you can wear one additional belt slot item. As you have odd body type, most armor for you will have to be specially made, costing double the listed price. 
+* **Protective Shell:** You can pull its entire body into the shell on its back as a standard action to avoid most damage. While inside the shell, the zif is blinded, paralyzed, and gains DR 5/—. While in the shell, the only action that you can do is come out of your shell as a standard action, which ends the above effects immediately.
+* **Shell-Caste Magic:** You are assigned a caste when they mature, that gains a constant spell-like ability (the caster level is equal to the zif’s character level). Choose from one of the following: //[[[detect magic]]]//, //[[[detect poison]]]//, //[[[detect secret doors]]]//, //[[[detect creature]]]//.
+* **Sucker Foot:** You gain a +4 racial bonus on [[[Athletics]]] skill checks, and suffers a -4 penalty to [[[Acrobatics]]] checks to jump. In addition, it gains a +4 racial bonus on its CMD versus trip and bull rush maneuvers.
+* **Languages:** You begin play speaking Common, and their racial language, Zif. Zifs with high Intelligence scores can choose from any language available to the core races.
 
 -----
 **See Also**
