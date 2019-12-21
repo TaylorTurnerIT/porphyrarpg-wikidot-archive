@@ -1,35 +1,24 @@
 title:Thessalhydra
 **Thessalhydra (CR 18)**
 Gargantuan [[[aberration]]]
-**Init** 25; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 41
+**Init** 25; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 46
 __Defense__
 **AC** 33, flat-footed 18
 (+15 Dex, +12 natural, –4 size)
 **HP** 310 (20d8+220); **fast healing** 15
-**Fort** 
-
-+17, Ref +21, Will +19
-
+**Fort** +17, **Ref** +21, **Will** +19
 **Defensive Abilities** [[[all-around vision]]]; **Immune** acid
-OFFENSE
-Speed 40 ft., swim 20 ft.
-Melee bite +27 (3d6+10/19–20 plus 2d6 acid), 8 snake bites +25
-(1d8+5/19–20 plus 1d6 acid), pincer +24 (2d8+5 plus grab)
-Ranged 8 acid spits +26 touch (2d6 acid)
-Space 20 ft.; Reach 20 ft. (30 ft. with snake bites, 40 ft. with pincer)
-Special Attacks breath weapon (160-ft. line, 20d6 acid damage,
-Reflex DC 31 half, usable every 1d4
-rounds), constrict (2d6+10), pounce
-STATISTICS
-Str 31, Dex 40, Con 32, Int 2, Wis 24, Cha 9
-Base Atk +15; CMB +29; CMD 54 (58 vs. trip)
-Feats Bleeding Critical, Combat Reflexes, Critical
-Focus, Improved Critical (bite, snake bites),
-Multiattack, Skill Focus (Perception),
-Weapon Finesse, Weapon Focus (bite),
-Weapon Focus (snake bites)
-Skills Perception +31, Swim +26
-
+__Offense__
+**Speed** 40 ft., swim 20 ft.
+**Melee** bite +27 (3d6+10/19–20 plus 2d6 acid), 8 snake bites +25 (1d8+5/19–20 plus 1d6 acid), pincer +24 (2d8+5 plus grab)
+**Ranged** 8 acid spits +26 (2d6 acid)
+**Space** 20 ft.; **Reach** 20 ft. (30 ft. with snake bites, 40 ft. with pincer)
+**Special Attacks** [[[breath weapon]]] (160-ft. line, 20d6 acid damage, Reflex DC 31 half, usable every 1d4 rounds), [[[constrict]]] (2d6+10), [[[pounce]]]
+__Statistics__
+**Str** 31, **Dex** 40, **Con** 32, **Int** 2, **Wis** 24, **Cha** 9
+**Base Atk** +15; **CMB** +29; **CMD** 54 (58 vs. trip)
+**Feats** [[[Bleeding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Improved Critical]]] (bite, snake bites), [[[Multiattack]]], [[[Skill Focus]]] (Perception), [[[Weapon Finesse]]], [[[Weapon Focus]]] (bite, snake bites)
+**Skills** [[[Athletics]]] +33, [[[Perception]]] +36
 __Ecology__
 **Environment** marsh
 **Organization** solitary
