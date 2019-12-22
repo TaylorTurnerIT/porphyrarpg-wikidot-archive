@@ -88,35 +88,58 @@ A creature's total number of Hit Dice depends on a number of factors, but the tw
 ||[[[Fey]]]||2||3||4||5||6||8||10||12||13||15||17||18||20||22||23||25||26||28||31||33||37||
 ||[[[Humanoid]]]||||||||||||||||||||||||||||||||||||||||||Class Level +1||
 
-Table: Size
-Size	Minimum CR	Maximum CR	Base Str	Base Dex	Base Con
-Fine	—	2	1	18	8
-Diminutive	—	4	1	16	8
-Tiny	—	6	2	14	8
-Small	—	—	6	12	8
-Medium	—	—	10	10	10
-Large	2	—	18	8	14
-Huge	4	—	26	6	18
-Gargantuan	6	—	34	6	22
-Colossal	8	—	42	6	26
-Step 4: Size
+-----
+**Step 4: Size**
 Now that you have the creature's average statistics, it's time to pick its size. Most creatures range in size from Small to Huge, but other sizes are not uncommon. A creature's size sets a baseline for its physical ability scores and its natural weapon damage (as noted in the Natural Attacks description in the Universal Monster Rules—see Appendix 3, pages 297–306). You should pick a size that fits well with the creature's intended role in the game and Challenge Rating. If you decide to give a creature an unusual size for its CR or HD, you should justify the unusual choice in the monster's description to account for the discrepancy—in most cases, such unusually sized monsters should be highly magical in nature. See Table: Size for more information on creature sizes and expected scores.
 
-Minimum/Maximum CR: These values list the minimum and the maximum challenge ratings a creature of the indicated size should fall between.
+**Table: Size**
+||~ Size	||~  Minimum CR||~ 	Maximum CR||~ Base Str||~ Base Dex||~ Base Con||
+||Fine||	—	||2	||1	||18||	8||
+||Diminutive||	—	||4	||1	||16||	8||
+||Tiny	||—	||6	||2	||14	||8||
+||Small	||—	||—	||6	||12||	8||
+||Medium	||—	||—	||10||	10||	10||
+||Large	||2	||—	||18||	8||	14||
+||Huge	||4	||—	||26||	6||	18||
+||Gargantuan	||6	||—	||34	||6||	22||
+||Colossal	||8	||—	||42	||6	||26||
 
-Base Str, Base Dex, Base Con: These list the average scores for a creature of this size. Your specific monster's Strength, Dexterity, or Constitution might vary greatly from these numbers, but if they do, you should pay close attention to how these variances affect its other statistics.
+**Minimum/Maximum CR:** These values list the minimum and the maximum challenge ratings a creature of the indicated size should fall between.
 
-Step 5: Abilities
+**Base Str, Base Dex, Base Con:** These list the average scores for a creature of this size. Your specific monster's Strength, Dexterity, or Constitution might vary greatly from these numbers, but if they do, you should pay close attention to how these variances affect its other statistics.
+-----
+**Step 5: Abilities**
 Once you have determined a creature's size, type, and Hit Dice, it's time to move on to its ability scores. The bonuses granted from these ability scores should increase a creature's hit points, attack bonuses, and saving throws to the approximate values presented on Table: Monster Statistics by CR.
 
 A creature's physical ability scores (Strength, Dexterity, and Constitution) should be relatively close to the base values presented on Table: Size, depending on its size. Creatures with a few Hit Dice but a high average hit point total should have a higher than normal Constitution.
 
 A creature's mental ability scores (Intelligence, Wisdom, and Charisma) are largely defined by the creature's concept. The base for all of these abilities is 10. Creatures that rely on spells and spell-like abilities in combat should have one mental ability score that stands out (usually Charisma). Creatures incapable of speech have an Intelligence score of 2 or lower. Unintelligent undead, constructs, oozes, plants, and vermin rarely have an Intelligence score.
-
-Step 6: Skills and Feats
+-----
+**Step 6: Skills and Feats**
 Using Table: Creature Statistics by Type, determine how many skill ranks your creature has based on its type and Hit Dice. Assign these ranks as determined by the creature's concept. A creature’s class skills are determined by its type. Creatures with a low Intelligence typically only have ranks in Dexterity- and Strength-based skills.
 
 After you have assigned skills, it's time to assign the creature's feats. Each creature with an Intelligence score receives a number of feats equal to 1 + 1 per every 2 Hit Dice after the first (so, 1 at 1 HD, 2 at 3 HD, etc.). A creature must qualify to take a feat as normal. See Table 1–6 for a quick feat calculation chart.
+
+**Table: Creature Statistics by Type**
+||~ Type	||~ Hit Die	||~ Base Attack Bonus (BAB)||~ 	Good Saving Throws||~ 	Skill Ranks@@*@@||
+||[[[Aberration]]]||	d8||	HD × 3/4 (Medium BAB)	||Will	||4 + Int mod per HD||
+Animal	d8	HD × 3/4 (Medium BAB)	Fort, Ref	2 + Int mod per HD||
+Construct	d10	HD (Fast BAB)	—	2 + Int mod per HD||
+Dragon	d12	HD (Fast BAB)	Fort, Ref, Will	6 + Int mod per HD||
+Fey	d6	HD × 1/2 (Slow BAB)	Ref, Will	6 + Int mod per HD||
+Humanoid	d8	HD × 3/4 (Medium BAB)	Varies (any one)	2 + Int mod per HD||
+Magical beast	d10	HD (Fast BAB)	Fort, Ref	2 + Int mod per HD||
+Monstrous humanoid	d10	HD (Fast BAB)	Ref, Will	4 + Int mod per HD||
+Ooze	d8	HD × 3/4 (Medium BAB)	—	2 + Int mod per HD||
+Outsider	d10	HD (Fast BAB)	Varies (any two)	6 + Int mod per HD||
+Plant	d8	HD × 3/4 (Medium BAB)	Fort	2 + Int mod per HD||
+Undead	d8	HD × 3/4 (Medium BAB)	Will	4 + Int mod per HD||
+||[[[Vermin]]]||	d8	||HD × 3/4 (Medium BAB)	||Fort	||2 + Int mod per HD||
+@@*@@ As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die. Creatures with an Intelligence score of "—" gain no skill points or feats.
+
+
+
+
 
 Table: Statistics Summary
 HD	Fast BAB	Medium BAB	Slow BAB	Good Save	Bad Save	Feats
@@ -163,22 +186,6 @@ Repeat this process for a creature's saving throws. If the saving throws are too
 
 When determining a creature's speed, first decide if it has any alternative modes of movement, such as burrow, climb, fly, or swim. Most Medium creatures have a base speed of 30 feet. Quadrupeds and Large creatures increase this by 10 feet each. Smaller creatures decrease this base speed by 10 feet. If a creature is particularly fast or slow, modify the base speed by 10 feet. Burrow and climb speeds are usually half a creature's base speed, while flying speeds are roughly double. Remember to give a creature the appropriate skills for any unusual movement methods.
 
-Table: Creature Statistics by Type
-Type	Hit Die	Base Attack Bonus (BAB)	Good Saving Throws	Skill Ranks*
-Aberration	d8	HD × 3/4 (Medium BAB)	Will	4 + Int mod per HD
-Animal	d8	HD × 3/4 (Medium BAB)	Fort, Ref	2 + Int mod per HD
-Construct	d10	HD (Fast BAB)	—	2 + Int mod per HD
-Dragon	d12	HD (Fast BAB)	Fort, Ref, Will	6 + Int mod per HD
-Fey	d6	HD × 1/2 (Slow BAB)	Ref, Will	6 + Int mod per HD
-Humanoid	d8	HD × 3/4 (Medium BAB)	Varies (any one)	2 + Int mod per HD
-Magical beast	d10	HD (Fast BAB)	Fort, Ref	2 + Int mod per HD
-Monstrous humanoid	d10	HD (Fast BAB)	Ref, Will	4 + Int mod per HD
-Ooze	d8	HD × 3/4 (Medium BAB)	—	2 + Int mod per HD
-Outsider	d10	HD (Fast BAB)	Varies (any two)	6 + Int mod per HD
-Plant	d8	HD × 3/4 (Medium BAB)	Fort	2 + Int mod per HD
-Undead	d8	HD × 3/4 (Medium BAB)	Will	4 + Int mod per HD
-Vermin	d8	HD × 3/4 (Medium BAB)	Fort	2 + Int mod per HD
-* As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die. Creatures with an Intelligence score of "—" gain no skill points or feats.
 Step 8: Special Abilities and Qualities
 Monsters are different from characters in that they can have all sorts of different special abilities and qualities. Each of these is tied closely to the creature's concept, allowing it to fill a specific role in the game. For examples, look at monsters in this book. Monsters should use abilities from the Universal Monster Rules whenever possible, instead of creating new yet similar abilities—when you do create new abilities, use the Universal Monster Rules as a template for how to present and create the new abilities.
 
