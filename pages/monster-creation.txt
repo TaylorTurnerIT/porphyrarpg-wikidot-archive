@@ -66,24 +66,23 @@ A creature with higher than normal attack bonuses will often deal lower damage, 
 ||~ Die Type||~ Average Result||~ Die Type||~ Average Result||~ Die Type||~ Average Result||~ Die Type||~ Average Result||~ Die Type||~ Average Result||~ Die Type||~ Average Result||
 ||~ d4	||2.5||~ d6||	3.5||~ d8	||4.5||~ d10	||5.5||~ d12||	6.5||~ d20||	10.5||
 
+**Primary Ability DC:** This is the average difficulty class (DC) for any spells, spell-like abilities, and special abilities (such as breath weapons) possessed by a creature of this CR that relies on such attacks in combat. If an ability is particularly powerful, it might have a lower DC to compensate.
 
-Primary Ability DC: This is the average difficulty class (DC) for any spells, spell-like abilities, and special abilities (such as breath weapons) possessed by a creature of this CR that relies on such attacks in combat. If an ability is particularly powerful, it might have a lower DC to compensate.
+**Secondary Ability DC:** This is the average DC for spells and special abilities for a creature that does not rely on such attacks in combat. Generally, a DC should not be lower than this number.
 
-Secondary Ability DC: This is the average DC for spells and special abilities for a creature that does not rely on such attacks in combat. Generally, a DC should not be lower than this number.
+**Good Save:** This is the average saving throw bonus for a creature of this CR if the saving throw is one of the creature's good saving throws.
 
-Good Save: This is the average saving throw bonus for a creature of this CR if the saving throw is one of the creature's good saving throws.
-
-Poor Save: This is the average saving throw bonus for a creature of this CR if the saving throw is one of the creature's poor saving throws.
-
-Step 3: Hit Dice
+**Poor Save:** This is the average saving throw bonus for a creature of this CR if the saving throw is one of the creature's poor saving throws.
+-----
+**Step 3: Hit Dice**
 The next step in creating a monster is to determine the approximate number of Hit Dice it has. Hit Dice determine a wide variety of other statistics, including the creature's feats, skills, hit points, attack bonuses, and special ability DCs.
 
 A creature's total number of Hit Dice depends on a number of factors, but the two most important are its CR and its type. Table: Creature Hit Dice lists the average number of Hit Dice for each creature type, depending on its CR. While many of the monsters in this book are close to these values, some are not. This is because they have higher or lower average hit points to balance out their Armor Class or resistances.
 
-Table: Creature Hit Dice
-Creature Type	Challenge Rating
-1/2	1	2	3	4	5	6	7	8	9	10	11	12	13	14	15	16	17	18	19	20
-Aberration	1	2	3	4	5	7	9	10	12	14	15	16	17	19	20	22	24	26	28	30	34
+**Table: Creature Hit Dice**
+||~ Creature Type|||||||||||||||||||||||||||||||~ 	Challenge Rating||
+|| ||~ 1/2||~ 	1||~ 	2||~	3||~ 4||~	5||~	6||~	7||~	8||~	9||~	10||~	11||~	12||~	13||~	14||~	15||~	16||~	17||~	18||~	19||~	20||
+||[[[Aberration]]]||1||2||3||4||5||7||9||10||12||14||15||16||17||19||20||22||24||26||28	||30||	34||
 Animal	1	2	3	4	5	7	9	10	12	14	15	16	17	19	20	22	24	26	28	30	34
 Construct	1	2	3	4	5	6	8	9	10	12	13	14	16	18	19	20	21	23	25	28	31
 Dragon	1	2	3	4	5	6	7	8	9	11	12	13	14	16	17	18	19	21	23	25	29
