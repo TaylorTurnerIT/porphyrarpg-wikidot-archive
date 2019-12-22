@@ -127,54 +127,18 @@ After you have assigned skills, it's time to assign the creature's feats. Each c
 ||[[[Construct]]]||	d10	||HD (Fast BAB)||	—||	2 + Int mod per HD||
 ||[[[Dragon]]]	||d12||	HD (Fast BAB)||	Fort, Ref, Will||	6 + Int mod per HD||
 ||[[[Fey]]]||	d6||	HD × 1/2 (Slow BAB)||	Ref, Will||	6 + Int mod per HD||
-||[[[Humanoid]]]	||d8	||HD × 3/4 (Medium BAB)	||Varies (any one)||	2 + Int mod per HD||
+||[[[Humanoid]]]	||||||||By Character Class||
 ||[[[Magical beast]]]||	d10||	HD (Fast BAB)	||Fort, Ref||	2 + Int mod per HD||
 ||[[[Monstrous humanoid]]]||	d10||	HD (Fast BAB)||	Ref, Will||	4 + Int mod per HD||
-||[[[Ooze]]]||d8	||HD × 3/4 (Medium BAB)	||—	||2 + Int mod per HD||
-||[[[Outsider]]]||	d10||	HD (Fast BAB)	||Varies (any two)||	6 + Int mod per HD||
+||[[[Ooze]]]||d8	||HD × 3/4 (Medium BAB)	||Fort	||2 + Int mod per HD||
+||[[[Outsider]]]||	d10||	HD (Fast BAB)	||Ref, Will||	6 + Int mod per HD||
 ||[[[Plant]]]||	d8	||HD × 3/4 (Medium BAB)	||Fort||	2 + Int mod per HD||
 ||[[[Undead]]]||	d8||	HD × 3/4 (Medium BAB)	||Will||	4 + Int mod per HD||
 ||[[[Vermin]]]||	d8	||HD × 3/4 (Medium BAB)	||Fort	||None||
 @@*@@ As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die. Creatures with an Intelligence score of "—" gain no skill points or feats.
-
-
-
-
-
-Table: Statistics Summary
-HD	Fast BAB	Medium BAB	Slow BAB	Good Save	Bad Save	Feats
-1	+1	+0	+0	+2	+0	1
-2	+2	+1	+1	+3	+0	1
-3	+3	+2	+1	+3	+1	2
-4	+4	+3	+2	+4	+1	2
-5	+5	+3	+2	+4	+1	3
-6	+6	+4	+3	+5	+2	3
-7	+7	+5	+3	+5	+2	4
-8	+8	+6	+4	+6	+2	4
-9	+9	+6	+4	+6	+3	5
-10	+10	+7	+5	+7	+3	5
-11	+11	+8	+5	+7	+3	6
-12	+12	+9	+6	+8	+4	6
-13	+13	+9	+6	+8	+4	7
-14	+14	+10	+7	+9	+4	7
-15	+15	+11	+7	+9	+5	8
-16	+16	+12	+8	+10	+5	8
-17	+17	+12	+8	+10	+5	9
-18	+18	+13	+9	+11	+6	9
-19	+19	+14	+9	+11	+6	10
-20	+20	+15	+10	+12	+6	10
-21	+21	+15	+10	+12	+7	11
-22	+22	+16	+11	+13	+7	11
-23	+23	+17	+11	+13	+7	12
-24	+24	+18	+12	+14	+8	12
-25	+25	+18	+12	+14	+8	13
-26	+26	+19	+13	+15	+8	13
-27	+27	+20	+13	+15	+9	14
-28	+28	+21	+14	+16	+9	14
-29	+29	+21	+14	+16	+9	15
-30	+30	+22	+15	+17	+10	15
-Step 7: Other Statistics
-Using Table: Monster Statitics by CR, Table: Creature Statistics by Type, and Table: Statistics Summary, you can now determine many of the creature's other statistics.
+-----
+**Step 7: Other Statistics**
+Using Table: Monster Statitics by CR and Table: Creature Statistics by Type, you can now determine many of the creature's other statistics.
 
 When building a creature's Armor Class, start by adding armor, shield, and natural armor bonuses to its Dexterity modifier. If a creature does not wear armor, give it a tougher hide to get it near its average AC. Remember that creatures with higher hit point totals might have a lower Armor Class, whereas creatures with fewer hit points might have a higher Armor Class. If a creature's Armor Class deviates from the average by more than 5 points, it might not be the right CR.
 
@@ -185,14 +149,14 @@ Use Table: Average Die Results to determine the number of damage dice, combined 
 Repeat this process for a creature's saving throws. If the saving throws are too high, consider altering the ability scores on which they are based.
 
 When determining a creature's speed, first decide if it has any alternative modes of movement, such as burrow, climb, fly, or swim. Most Medium creatures have a base speed of 30 feet. Quadrupeds and Large creatures increase this by 10 feet each. Smaller creatures decrease this base speed by 10 feet. If a creature is particularly fast or slow, modify the base speed by 10 feet. Burrow and climb speeds are usually half a creature's base speed, while flying speeds are roughly double. Remember to give a creature the appropriate skills for any unusual movement methods.
-
-Step 8: Special Abilities and Qualities
+-----
+**Step 8: Special Abilities and Qualities**
 Monsters are different from characters in that they can have all sorts of different special abilities and qualities. Each of these is tied closely to the creature's concept, allowing it to fill a specific role in the game. For examples, look at monsters in this book. Monsters should use abilities from the Universal Monster Rules whenever possible, instead of creating new yet similar abilities—when you do create new abilities, use the Universal Monster Rules as a template for how to present and create the new abilities.
 
 Most special abilities that cause damage, such as breath weapons, give a save (Fortitude, Reflex, or Will depending on the ability). The DC for almost all special abilities is equal to 10 + 1/2 the creature's Hit Dice + a relevant ability modifier (usually Constitution or Charisma depending on the ability). Special abilities that add to melee and ranged attacks generally do not allow a save, as they rely on the attacks hitting to be useful.
 
 Special senses and resistances to certain energy types are common in creatures of CR 5 and lower. Damage reduction, energy immunities, and regeneration are more common in creatures above CR 5. Spell resistance and immunities become more common above CR 10. As a general rule a creature's spell resitance should equal its CR + 11.
-
+-----
 **Step 9: Treasure**
 A creature should have an amount of treasure appropriate to its CR. See Table: by CR for a list of treasure totals based on CR. For some creatures, their treasure consists of the loot from their recent meals strewn across their lairs, while for others it consists of a greed-fueled hoard or even gear it uses in combat. Make sure to account for any weapons or armor that the creature is using, as determined by step 7.
 
