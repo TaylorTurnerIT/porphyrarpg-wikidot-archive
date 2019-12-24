@@ -1,0 +1,5 @@
+title:Robot
+**Robot Subtype:** Robots are intelligent constructs created by advanced scientific means. They have the following traits, unless otherwise noted.
+
+* **Intelligent:** Robots are intelligent, and thus have skills and feats as appropriate for their Hit Dice. The following are class skills for robots: [[[Athletics]]], [[[Disable Device]]], [[[Knowledge]]] (all), [[[Linguistics]]], [[[Perception]]], [[[Sense Motive]]], and [[[Stealth]]].
+* **Vulnerable:** Critical hits and electricity. Whenever a robot takes extra damage from a critical hit, it must succeed at a DC 15 Fortitude save or be stunned for 1 round. If the robot succeeds at the save, it is staggered for 1 round.
