@@ -1,7 +1,7 @@
 title:Wyvern
 **Wyvern (CR 6)**
 Large [[[dragon]]]
-**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 34
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 24
 __Defense__
 **AC** 19, flat-footed 18 
 (+1 Dex, +9 natural, –1 size)
@@ -18,7 +18,7 @@ __Statistics__
 **Base Atk** +7; **CMB** +12; **CMD** 23
 **Combat Manuevers** +4 grapple
 **Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]])
-**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +14, [[[Sense Motive]]] +11, [[[Stealth]]] +7
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +14, [[[Sense Motive]]] +14, [[[Stealth]]] +7
 **Languages** Draconic
 __Ecology__
 **Environment** hills
