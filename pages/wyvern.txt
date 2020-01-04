@@ -1,0 +1,28 @@
+title:Wyvern
+**Wyvern (CR 6)**
+Large [[[dragon]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 31
+__Defense__
+**AC** 19, flat-footed 18 
+(+1 Dex, +9 natural, –1 size)
+**HP** 73 (7d12+28)
+**Fort** +9, **Ref** +6, **Will** +8
+**Immune** sleep, paralysis
+__Offense__
+**Speed** 20 ft., fly 60 ft.
+**Melee** sting +10 melee (1d6+4 plus [[[poison]]]), bite +10 melee (2d6+4 plus [[[grab]]]), 2 wings +5 (1d6+2)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attack** [[[rake]]] (2 talons +10, 1d6+4)
+Statistics
+Str 19, Dex 12, Con 18, Int 7, Wis 12, Cha 9
+Base Atk +7; CMB +12; CMD 23
+Combat Manuevers +4 grapple
+Feats Flyby Attack, Improved Initiative, Iron Will, Skill Focus (Perception)
+Skills Acrobatics +11, Perception +11, Sense Motive +11, Stealth +7
+Languages Draconic
+Ecology
+Environment hills
+Organization solitary, pair, or flight (3–6)
+Treasure Value 2,000 gp
+Special Abilities
+Wyvern Poison (Ex; Con) Sting—injury; save F-DC 17 (7 poison damage) track Con; effect W(4)—I(4)—H(1-2)—D(1-2)—death; cure 2 consecutive saves.
