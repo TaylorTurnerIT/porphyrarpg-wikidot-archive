@@ -21,8 +21,8 @@ __Offense__
 __Statistics__
 **Str** 35, **Dex** 19, **Con** 29, **Int** 10, **Wis** 26, **Cha** 16
 **Base Atk** +17; **CMB** +33; **CMD** 47
-**Combat Manuevers** +4 awesome blow, bull rush
-**Feats** Combat Reflexes, Dodge, Great Fortitude, Improved Awesome Blow, Improved Bull Rush, Multiattack, Power Attack, Vital Strike, Wind Stance
+**Combat Manuevers** +4 [[[awesome blow]]], [[[bull rush]]]
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Multiattack]]], [[[Power Attack]]], [[[Vital Strike]]], [[[Wind Stance]]]
 **Skills** [[[Acrobatics]]] +24, [[[Athletics]]] +32, [[[Deception]]] +23, [[[Heal]]] +28, [[[Knowledge]]] (religion) +20, [[[Perception]]] +28
 **Languages** Abyssal, Celestial, Draconic; [[[telepathy]]]
 __Ecology__
