@@ -1,0 +1,30 @@
+title:Amber Skeleton
+**Amber Skeleton (CR 6)** [[footnote]] [[[Tome of Horrors IV]]] [[/footnote]]
+Medium [[[construct]]]
+**Init** 9; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 21, flat-footed 21 
+(–1 Dex, +12 natural)
+**HP** 89 (9d10+40)
+**Fort** +3; **Ref** +2; **Will** +3
+**DR** 10/—; **Immune** construct traits, magic
+**Vulnerable** water
+__Offense__
+**Speed** 30 ft.
+**Melee** spear +14/+9 (1d8+7 plus 2d6 fire) or 2 slams +14 (1d8+5 plus 2d6 fire)
+**Special Attacks** fire bolt, heated body
+__Statistics__ 
+**Str** 21, **Dex** 9, **Con** —, **Int** —, **Wis** 11, **Cha** 1
+**Base Atk** +9; **CMB** +14; **CMD** 23
+__Ecology__
+**Environment** any
+**Organization** solitary or gang (2–5)
+**Treasure Value** none
+__Special Abilities__
+**Fire Bolt (Su; fire; Con)** Once per round, as a standard action, an amber skeleton can discharge a line of fire from its spear. The bolt has a range of 40 feet and deals 6d6 points of fire damage against a single target (Reflex save DC 14 for half). 
+**Heated Body (Ex; fire; Con)** Any creature striking an amber skeleton unarmed or with natural weapons takes 2d6 points of fire damage (no save). Weapons striking an amber skeleton take this same fire damage unless the attacker succeeds on a DC 14 Fortitude save. Damage caused to weapons in this manner is not halved, but hardness does prevent some of the damage dealt.
+**Immunity to Magic (Ex)** An amber skeleton is immune to spells or spell-like abilities that allow spell resistance. Certain spells and effects function differently against it, as noted:
+* A magical attack that deals fire damage heals 1 point of damage for each 3 points of damage the attack would otherwise deal. If the amount of healing would cause the amber skeleton to exceed its full normal hit points, it gains any excess as temporary hit points. An amber skeleton gets no saving throw against fire effects.
+**Vulnerability to Water (Ex)** A significant amount of water, such as that created by a create water spell, the contents of a large bucket, or a blow from a water elemental, that strikes an amber skeleton forces the creature to make a DC 20 Fortitude save to avoid being staggered for 2d4 rounds. An amber skeleton that is immersed in water must make a DC 20 Fortitude save each round (the DC increases by +1 each subsequent round) or take 1d6 points of damage each round until the water is gone.
+
+Amber skeletons are constructed and used by high level spellcasters, often acting as guardians to keep secret some unknown or lost knowledge. An amber skeleton appears as an amber-colored skeleton, about 7 feet tall, with two large gemstones that function as eyes. It is often mistaken for an undead creature. The gemstones can be pried out of a destroyed amber skeleton with a DC 20 Strength check. Each gemstone is worth 1,000 gp if fully intact and not damaged when it is removed.
