@@ -1,2 +1,37 @@
 title:Addath
 **Addath (CR 16)**[[footnote]] [[[Tome of Horrors IV]]] [[/footnote]]
+Huge [[[aberration]]]
+**Init** 16; **Senses** [[[blindsight]]] 60 ft., [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 36
+__Defense__
+**AC** 28, flat-footed 26; **SR** 22
+(+2 Dex, +18 natural, –2 size)
+**HP** 220 (21d8+126)
+**Fort** +15; **Ref** +11; **Will** +14
+**DR** 15/[[[cold iron]]]; **Defensive Abilities** bristles, spider poison immunity;**Resist** cold 20, fire 20
+__Offense__
+**Speed** 40 ft., climb 40 ft.
+**Melee** 4 tentacles +24 (2d6+10/18-20 plus [[[grab]]]), bite +24 (4d6+10 plus [[[poison]]])
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** bristles, [[[constrict]]] (2d6+10), [[[poison]]], [[[swallow whole]]] (4d6+15 acid damage, AC 19, 22 hp)
+__Statistics__
+**Str** 31, **Dex* 15, **Con** 23, **Int** 12, **Wis** 14, **Cha** 14
+**Base Atk** +15; **CMB** +27; **CMD** 39 (51 vs. trip)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Bleeding Critical]]], [[[Cleave]]], [[[Critical Focus]]], [[[Great Fortitude]]], [[[Improved Critical]]] (tentacle), [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Vital Strike]]], [[[Weapon Focus]]] (bite, tentacle)
+**Skills** [[[Acrobatics]]] +26, [[[Escape Artist]]] +26, [[[Perception]]] +26, [[[Stealth]]] +18, [[[Survival]]] +26
+**Languages** Common, Undercommon
+__Ecology__
+**Environment** underground
+**Organization** solitary
+**Treasure Value** 25,000 gp
+__Special Abilities__
+**Addath Poison (Ex; poison; Con)** Bristles or bite—injury; save F-DC 26 (16 poison damage); track Strength; effect W(3,6)—I(3,6)—H(1-2)—D(1-2)--dead; cure 2 consecutive saves. 
+**Bristles (Ex; poison; Dex)** Long bristles cover the addath’s spidery legs. With the addath’s erratic movements in combat, any creature adjacent to and attacking the addath has a chance of being hit by the bristles. Each time a creature attacks an addath with a melee attack it must make a DC 22 Reflex save to avoid being punctured by several bristles. Each time a creature is punctured by these bristles, it takes 1d6 points of piercing damage and is exposed to the addath’s poison. A creature that grapples an addath is automatically hurt by these bristles.
+**Spider Poison Immunity (Ex)** An addath is immune to the venom of all arachnids. 
+**Tentacles (Ex)** The addath’s tentacles are always a primary attack for the creature. It can transfer a grabbed creature from a tentacle to its mouth as a move action.
+
+The addath is a fearsome subterranean hunter that makes its home in caves, caverns, and ruins. It is a highly aggressive predator that paralyzes its victim, carries it back to its nest, and devours it at its leisure. Addaths do not spin webs, but live in large tunnels and chambers or within ruined structures that can accommodate their massive size. Addath lairs are typically littered with the bones and carcasses of uneaten meals and so emanate the stench of death that is easily detectable (and functions as a warning to others not to intrude).
+
+An addath stands almost 20 feet tall. Its body is dark in color and covered with dark (usually black) hairs. Its legs are long and sleek and covered in deadly black bristles. The creature’s mouth is located on its underside and is surrounded by four long tentacles. The tentacles are slick and hairless and either dark brown or black in color. The creature’s eyes, tiny and almost undetectable are spaced evenly around its central form. 
+
+Addaths, when hunting, attack from ambush, usually clinging to an overhang or ceiling and waiting for prey to pass beneath. Some prefer hiding in shadows and springing out when prey is detected, and still others prefer hiding in huge pits and holes, rushing forth whenever their tremorsense detects movement in the area. Addaths attack by grabbing their prey with their tentacles biting it repeatedly. Addaths try to stay in melee range at all times, knowing eventually a creature can’t help but contact its poisonous bristles.
