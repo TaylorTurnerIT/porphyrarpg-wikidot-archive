@@ -59,9 +59,9 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||Najim||Derro, sentient oozes||[[[artifice-domain|Artifice]]], [[[earth-domain|Earth]]], [[[knowledge-domain|Knowledge]]], [[[void-domain|Void]]]||Aklys||Either||
 ||Poison Wave||Aquatic humanoids, explorers, pirates|| [[[retribution-domain|Retribution]]], [[[travel-domain|Travel]]], [[[water-domain|Water]]], [[[weather-domain|Weather]]]||Harpoon||Negative||
 ||[[[Rabisada Redhand]]]||Mad prophets, hermits, scavengers||[[[destruction-domain|Destruction]]], [[[elementalist-domain|Elementalist]]], [[[madness-domain|Madness]]], [[[metal-domain|Metal]]]||Garotte||Either||
-||S’sluun, the Naga Empress||Naga, royalty, serpentfolk||[[[dream-domain|Dream]]], [[[nobility-domain|Nobility]]], [[[scalykind-domain|Scalykind]]], [[[water-domain|Water]]]||Sawtooth sabre||Either||
+||[[[ssluun|S’sluun]]], the Naga Empress||Naga, royalty, serpentfolk||[[[dream-domain|Dream]]], [[[nobility-domain|Nobility]]], [[[scalykind-domain|Scalykind]]], [[[water-domain|Water]]]||Sawtooth sabre||Either||
 ||[[[Sadiya Shifra]]]||Duelists, dancers, high society||[[[art-domain|Art]]], [[[chivalry-domain|Chivalry]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Two-bladed sword||Negative||
-||Wind of Jewels||Desert dwellers, nomads, treasure hunters||[[[air-domain|Air]]], [[[healing-domain|Healing]]], [[[luck-domain|Luck]]], [[[repose-domain|Repose]]]||Shuriken||Either||
+||[[[Wind of Jewels]]]||Desert dwellers, nomads, treasure hunters||[[[air-domain|Air]]], [[[healing-domain|Healing]]], [[[luck-domain|Luck]]], [[[repose-domain|Repose]]]||Shuriken||Either||
 -----
 ++ Protean Lords
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
@@ -81,11 +81,11 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 -----
 ++ Psychopomp Ushers
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||Anguta	||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
-||Anubis	||Anpur, gnolls, zendiqi||	[[[death-domain|Death]]], [[[protection-domain|Protection]]], [[[repose-domain|Repose]]], [[[war-domain|War]]]||Flail||	Either||
-||Black Crow	||Disaffected youth, oracles, victims of crime, tengu||	[[[art-domain|Art]]], [[[death-domain|Death]]],[[[Madness-domain|Madness]]], [[[night-domain|Night]]]||	Shortbow	||Either||
-||Ereshkigal||	Cultists, exiled drow, the elderly	||[[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[liberation-domain|Liberation]]], [[[time-domain|Time]]]||	Battleaxe	||Either||
-||The Ghost in the Machine	||[[[artifice-domain|Artifice]]]rs, boggles, tinker gnomes, technologists||	[[[artifice-domain|Artifice]]], [[[death-domain|Death]]], [[[knowledge-domain|Knowledge]]], [[[metal-domain|Metal]]]||Gnome pincher||	Either||
-||The Guedia	||Non-zendiqi Porphyrans, brujo	||[[[charm-domain|Charm]]], [[[community-domain|Community]]], [[[death-domain|Death]]], [[[pleasure-domain|Pleasure]]]||	Monk’s spade	||Either||
-||Hecate	||Iskandari, Jheriaks, witches||[[[death-domain|Death]]], [[[deism-domain|Deism]]], [[[magic-domain|magic]]], [[[plant-domain|Plant]]]||Dagger||	Either||
-||Hermes||Iskandari, Jheriaks, merchants||[[[death-domain|Death]]], [[[rune-domain|Rune]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Longsword||	Either||
+||[[[Anguta]]]||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
+||[[[Anubis]]]||Anpur, gnolls, zendiqi||	[[[death-domain|Death]]], [[[protection-domain|Protection]]], [[[repose-domain|Repose]]], [[[war-domain|War]]]||Flail||	Either||
+||[[[Black Crow]]]||Disaffected youth, oracles, victims of crime, tengu||	[[[art-domain|Art]]], [[[death-domain|Death]]],[[[Madness-domain|Madness]]], [[[night-domain|Night]]]||	Shortbow	||Either||
+||[[[Ereshkigal]]]||	Cultists, exiled drow, the elderly	||[[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[liberation-domain|Liberation]]], [[[time-domain|Time]]]||	Battleaxe	||Either||
+||[[[The Ghost in the Machine]]]||[[[artifice-domain|Artifice]]]rs, boggles, tinker gnomes, technologists||	[[[artifice-domain|Artifice]]], [[[death-domain|Death]]], [[[knowledge-domain|Knowledge]]], [[[metal-domain|Metal]]]||Gnome pincher||	Either||
+||[[[The Guedia]]]||Non-zendiqi Porphyrans, brujo	||[[[charm-domain|Charm]]], [[[community-domain|Community]]], [[[death-domain|Death]]], [[[pleasure-domain|Pleasure]]]||	Monk’s spade	||Either||
+||[[[Hecate]]]||Iskandari, Jheriaks, witches||[[[death-domain|Death]]], [[[deism-domain|Deism]]], [[[magic-domain|magic]]], [[[plant-domain|Plant]]]||Dagger||	Either||
+||[[[Hermes]]]||Iskandari, Jheriaks, merchants||[[[death-domain|Death]]], [[[rune-domain|Rune]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Longsword||	Either||
