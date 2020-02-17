@@ -1,0 +1,111 @@
+title:Tome Of Horrors IV
+**15. COPYRIGHT NOTICE**
+* **Open Game License v 1.0a** © 2000, Wizards of the Coast, Inc.
+* **System Reference Document**, © 2000, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, based on material by E. Gary Gygax and Dave Arneson. 
+* **Modern System Reference Document**, © 2002–2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.
+* **Pathfinder RPG Core Rulebook**, © 2009, Paizo Publishing, LLC; Author: Jason Bulmahn, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+* **Pathfinder Advanced Player’s Guide**, © 2010, Paizo Publishing, LLC; Author Jason Bulmahn.
+* **Pathfinder RPG Bestiary**, © 2009, Paizo Publishing, LLC; Author: Jason Bulmahn, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+* **Pathfinder Roleplaying Game: Bonus Bestiary**, © 2009, Paizo Publishing, LLC; Author: Jason Bulmahn.
+* **Pathfinder Roleplaying Game Bestiary 2**, © 2010, Paizo Publishing, LLC; Authors Wolfgang Baur, Jason Bulmahn, Adam Daigle, Graeme Davis, Crystal Frasier, Joshua J. Frost, Tim Hitchcock, Brandon Hodge, James Jacobs, Steve Kenson, Hal MacLean, Martin Mason, Rob McCreary, Erik Mona, Jason Nelson, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, Owen K.C. Stephens, James L. Sutter, Russ Taylor, and Greg A. Vaughan, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+* **Pathfinder Roleplaying Game Bestiary 3**, © 2011, Paizo Publishing, LLC; Authors Jesse Benner, Jason Bulmahn, Adam Daigle, James Jacobs, Michael Kenway, Rob McCreary, Patrick Renie, Chris Sims, F. Wesley Schneider, James L. Sutter, and Russ Taylor, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+* **Pathfinder RPG GameMastery Guide**, © 2010 Paizo Publishing, LLC; Authors Cam Banks, Wolfgang Baur, Jason Buhlman, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Jashua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreart, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K Reynolds, F. Wesley Schneider, Amber Scott, Doug Seacat, Mike Selinker, Lisa Stevens, James L Sutter, Russ Taylor, Penny Williams, Teeuwynn Woodruff.
+* **Pathfinder Chronicles: Classic Treasures Revisited**. Copyright 2010, Paizo Publishing, LLC; Authors: Jacob Burgess, Brian Cortijo, Jonathan H. Keith, Michael Kortes, Jeff Quick, Amber Scott, Todd Stewart, and Russ Taylor.
+* **Pathfinder Companion: Adventurer’s Armory**. Copyright 2010, Paizo Publishing, LLC; Authors: Jonathan Keith, Hal Maclean, Jeff Quick, Christopher Self, JD Wiker, and Keri Wiker.
+* **Pathfinder Roleplaying Game Ultimate Combat**. © 2011, Paizo Publishing, LLC; Authors: Jason Bulmahn, Tim Hitchcock, Colin McComb, Rob McCreary, Jason Nelson, Stephen Radney-MacFarland, Sean K Reynolds, Owen K.C. Stephens, and Russ Taylor.
+* **Pathfinder Adventure Path #43: The Haunting of Harrowstone**. © 2011, Paizo Publishing,LLC; Author: Michael Kortes.
+* **Pathfinder Adventure Path #55: The Wormwood Mutiny**, © 2012, Paizo Publishing, LLC; Author Richard Pett.
+* **Aberrations**, © 2003, Necromancer Games, Inc; Author Casey Christofferson.
+* **Asgard Magazine #2**, © 2001, ENWorld.
+* **Chaos Rising**, © 2003, Necromancer Games, Inc; Author James Collura.
+* **City of Brass**, © 2007, Necromancer Games, Inc.; Authors Casey Christofferson and Scott Greene, with Clark Peterson.
+* **Encyclopaedia Arcane: Necromancy Beyond the Grave**, © 2001, Mongoose Publishing; Authors Matthew Sprange, Teresa Capsey, William J. Pennington, Erica Balsley, Scott Greene.
+* **The Genius Guide To: Ice Magic**, © 2010, Super Genius Games. Author Owen K.C. Stephens.
+* **The Lost City of Barakus**, © 2003 Necromancer Games, Inc; Authors W.D.B. Kenower, Bill Webb.
+* **Seas of Blood: Fantasy on the High Seas**, © 2001, Mongoose Publishing; Authors Matthew Sprange, Theresa Capsey, Ian Barstow, Scott Greene (uncredited), Erica Balsley (uncredited). 
+* **The Eamonvale Incursion** Copyright 2007 Necromancer Games, Inc.; Author Nathan Douglas Paul, with Jack Barger.
+* **The Grey Citadel** Copyright 2003, Necromancer Games, Inc.; Author Nathan Douglas Paul.
+* **Original Spell Name Compendium** Copyright 2002 Clark Peterson; based on NPC-named spells from the Player’s Handbook that were renamed in the System Reference Document. The Compendium can be found on the legal page of www.necromancergames.com.
+* **Tome of Horrors Copyright** 2002, Necromancer Games, Inc.; Authors: Scott Greene, with Clark Peterson, Erica Balsley, Kevin Baase, Casey Christofferson, Lance Hawvermale, Travis Hawvermale, Patrick Lawinger, and Bill Webb; Based on original content from TSR. 
+* **Creature Collection** Copyright 2000, Clark Peterson.
+* **Creature Collection Revised** Copyright 2003, White Wolf Publishing, Inc.
+* **Relics & Rituals** Copyright 2001, Clark Peterson
+* **Creature Collection 2: Dark Menagerie** Copyright 2001, White Wolf Publishing
+* **Mithril: City of the Golem** Copyright 2001, White Wolf Publishing, Inc
+* **Hollowfaust: City of the Necromancers** Copyright 2001, White Wolf Publishing, Inc.
+* **The Wise & the Wicked Copyright 2001**, White Wolf Publishing, Inc.
+* **The Divine and the Defeated Copyright 2001**, White Wolf Publishing, Inc.
+* **Burok Torn: City Under Siege** Copyright 2002, White Wolf Publishing, Inc.
+* **Vigil Watch: Warrens of the Ratmen** Copyright 2002, White Wolf Publishing, Inc.
+* **Secrets and Societies** Copyright 2002, White Wolf Publishing, Inc.
+* **Wilderness & Wasteland** Copyright 2002, White Wolf Publishing, Inc.
+* **Scarred Lands Campaign Setting: Ghelspad**, Copyright 2002, White Wolf Publishing, Inc.
+* **Relics & Rituals 2: Lost Lore** Copyright 2002, White Wolf Publishing, Inc.
+* **Serpent in the Fold: Serpent Amphora Cycle, Book I** Copyright 2002, White Wolf Publishing, Inc.
+* **Calastia: Throne of the Black Dragon** Copyright 2002, White Wolf Publishing, Inc.
+* **Scarred Lands Gazetteer: Termana** Copyright 2002, White Wolf Publishing, Inc.
+* **The Serpent and the Scepter: Serpent Amphora Cycle, Book II**, White Wolf Publishing, Inc.
+* **Hornsaw: Forest of Blood** Copyright 2003, White Wolf Publishing, Inc.
+The Penumbral Dragon Copyright 2003, White Wolf Publishing, Inc.
+Shelzar: City of Sins Copyright 2003, White Wolf Publishing, Inc.
+The Serpent Citadel: Serpent Amphora Cycle, Book III, White Wolf Publishing, Inc.
+Blood Bayou Copyright 2003, White Wolf Publishing, Inc.
+Player’s Guide to Wizards, Bards & Sorcerers Copyright 2003, White Wolf Publishing, Inc.
+Player’s Guide to Fighters and Barbarians Copyright 2003, White Wolf Publishing, Inc.
+Player’s Guide to Clerics and Druids Copyright 2003, White Wolf Publishing, Inc,
+Player’s Guide to Rangers and Rogues Copyright 2003, White Wolf Publishing
+Scarred Lands Campaign Setting: Termana Copyright 2003, White Wolf Publishing
+Vigil Watch: Secrets of the Asaatthi Copyright 2003, White Wolf Publishing
+The Faithful and the Forsaken Copyright 2003, White Wolf Publishing
+Creature Collection III: Savage Bestiary Copyright 2003, White Wolf Publishing, Inc.
+Advanced Bestiary Copyright 2004, Green Ronin Publishing, LLC; Author Matthew Sernett
+The Book of Taverns Copuright 2002, Necromancer Games, Inc; Author Chris Jones
+Arms and Armor Copyright 2001, Bastion Press, Inc.
+Bard’s Gate Copyright 2006 Necromancer Games, Inc.; Authors Clark Peterson, Casey
+Christofferson and Shane Glodoski based on original material created by Clark Peterson and
+Bill Webb.
+The Wizard’s Amulet Copyright 2000-2002, Clark Peterson and Bill Webb Necromancer
+Games, Inc.
+Crucible of Freya Copyright 2000 Clark Peterson and Bill Webb, Necromancer Games, Inc.
+Demons and Devils Copyright 2000 Clark Peterson and Bill Webb, Necromancer Games, Inc.
+Tomb of Abysthor Copyright 2001, Necromancer Games, Inc., Authors Clark Peterson and
+Bill Webb.
+Rappan Athuk Reloaded Copyright 2006 Necromancer Games, Inc.; Authors Bill Webb,
+Clark Peterson, WDB Kenower, Casey Christofferson, and Greg Raglund; based on the
+original creation of Bill Webb.
+Rappan Athuk—The Dungeon of Graves: The Upper Levels Copyright 2000 Clark Peterson
+and Bill Webb, Necromancer Games, Inc.
+Rappan Athuk II—The Dungeon of Graves: The Middle Levels Copyright 2001 Bill Webb
+and Clark Peterson, Necromancer Games, Inc.
+Rappan Athuk III—The Dungeon of Graves: The Lower Levels Copyright 2002
+Necromancer Games, Inc., Authors Bill Webb, W.D.B. Kenower and Clark Peterson.
+Tome of Horrors II Copyright 2004 Necromancer Games, Inc.; Author: Scott Greene;
+Additional Authors: Erica Balsley, Kevin Baase, Casey Christofferson, Jim Collura, Meghan
+Greene, Lance Hawvermale, Bill Kenower, Patrick Lawinger, Nathan Paul, Clark Peterson,
+Bill Webb and Monte Cook.
+Wilderlands of High Fantasy Player’s Guide Copyright 2003, Necromancer Games, Inc. and
+Judges Guild; Authors Bob Bledsaw and Clark Peterson based on original material by Bob
+Bledsaw, Bill Owen and Bryan Hinnen.
+Necropolis, Copyright 2002, Necromancer Games, Inc; Authors Gary Gygax, Scott Greene,
+Clark Peterson and Bill Webb; based on oiginal material by Gary Gygax.
+The Slumbering Tsar Saga- Copyright 2012 Bill Webb and Greg Vaughan, Frog God Games
+The Black Monastery- Copyright 2011 Bill Webb and Mark R. Shipley, Frog God Games
+Splinters of Faith, Copyright 2010, Author Gary Schotter & Jeff Harkness.
+The Fane of the Fallen, Copyright 2010, Author William Loran Christensen.
+The Hollow Mountain, Copyright 2011, Author Uri Kurlianchik.
+The Northlands Saga: Vengeance of the Long Serpent, Copyright 2010, Frog God Games,
+Author Kenneth Spencer.
+The Northlands Saga: Beyond the Wailing Mountains, Copyright 2011, Frog God Games,
+Author Kenneth Spencer.
+The Northlands Saga: The Curse of Sven Oakenfist, Copyright 2011, Frog God Games,
+Author Kenneth Spencer.
+One Night Stands: Jungle Ruins of Madaro-Shanti, Copyright 2010, Frog God Games,
+Author Scott Casper.
+One Night Stands: Spire of Iron and Crystal, Copyright 2011, Frog God Games, Author
+Scott Casper.
+One Night Stands: Dread Saecaroth, Copyright 2012, Frog God Games, Author James C.
+Boney
+The Tome of Horrors IV, Copyright 2013, Frog God Games, LLC; Authors: Erica Balsley,
+Casey Christofferson, Jim Collura, Lance Hawvermale, Patrick Lawinger, Phillip Larwood,
+Greg A. Vaughan, and Bill Webb, based on material by Jonathan Tweet, Monte Cook, and
+Skip Williams.
