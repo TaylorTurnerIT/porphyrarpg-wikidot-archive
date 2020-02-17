@@ -1,0 +1,58 @@
+title:Fire Crab
+**Fire Crab, Small (CR 1/2)** [[footnote]] [[[Tome of Horrors IV]]] [[/footnote]]
+Tiny [[[vermin]]] ([[[fire]]])
+**Init** 22; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 18, flat-footed 16 
+(+2 Dex, +4 natural, +2 size)
+**HP** 5 (1d8+1)
+**Fort** +3; **Ref** +2; **Will** +0
+**Immune** fire, vermin traits
+__Offense__
+**Speed** 30 ft., swim 20 ft.
+**Melee** 2 claws +0 (1d2–2 plus [[[grab]]] and heat)
+**Space** 2–1/2 ft.; **Reach** 0 ft.
+**Special Attacks** [[[constrict]]] (1d2–2), heat (1d4 fire damage)
+__Statistics__
+**Str** 7, **Dex** 15, **Con** 12, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +0; **CMB** +0; **CMD** 8 (20 vs. trip)
+**Combat Maneuvers** +4 grapple
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** Realms Within (Ignatius)
+**Organization** solitary or clutch (2–20)
+**Treasure Value** none
+
+These small crabs are about the size of a man’s fist. They are a deep reddish color, tapering to yellow on the underbelly. The fire crab’s heat extends roughly 3 to 5 ft.
+
+Fire crabs are omnivorous; they feed on other animals and any plant life that survives the fire crabs native environment. The fire crabs may survive temperatures lower than 100 degrees for 1 hour per point of Constitution, or run the risk of freezing.
+
+-----
+**Fire Crab, Medium (CR 2)**
+Medium vermin (fire)
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 15 
+(+1 Dex, +5 natural)
+**HP** 19 (3d8+6)
+**Fort** +5; **Ref** +2; **Will** +1
+**Immune** fire, vermin traits
+__Offense__
+**Speed** 30 ft., swim 20 ft.
+**Melee** 2 claws +4 (1d4+2 plus [[[grab]]] and [[[heat]]])
+**Special Attacks** [[[constrict]]] (1d4+2), heat (+1d6 fire damage)
+__Statistics__
+**Str** 14, **Dex** 12, **Con** 14, **Int** –, **Wis** 10, **Cha** 2
+**Base Atk** +2; **CMB** +4; **CMD** 15
+**Combat Maneuvers** +4 grapple
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** Realms Within (Ignatius)
+**Organization** solitary or clutch (2–20)
+**Treasure Value** none
+
+Significantly larger than their cousins, the medium fire crab is a monstrosity slightly larger than a dog. The pincers, if they could extend fully (the joints of a fire crab almost turn in on themselves), would reach some 10 ft. or more.
+
+The coloration of a medium fire crab varies from a bright red to nearly maroon in older specimens.
+
+Fire crabs are omnivorous; they feed on other animals and any plant life that survives the fire crabs native environment. The fire crabs may survive temperatures lower than 100 degrees for 1 hour per point of Constitution, or run the risk of freezing.
