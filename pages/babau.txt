@@ -21,7 +21,6 @@ __Statistics__
 **Str** 21, **Dex** 13, **Con** 20, **Int** 14, **Wis** 13, **Cha** 16
 **Base Atk** +7; **CMB** +12; **CMD** 23
 **Feats** [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Stealth]]])
-
 **Skills** [[[Athletics]]] +15, [[[Acrobatics]]] +11, [[[Disable Device]]] +11, [[[Escape Artist]]] +11, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Sleight of Hand]]] +11, [[[Stealth]]] +11
 **Languages** Abyssal, Celestial, Draconic; telepathy
 __Ecology__
