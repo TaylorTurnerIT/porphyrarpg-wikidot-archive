@@ -1,0 +1,34 @@
+title:Frost Men
+**Frost Man (CR 2)** [[footnote]] Frost Man from the Tome of Horrors Complete, Copyright 2011, Necromancer Games, Inc., published and distributed by Frog God Games; Author Scott Greene, based on original material by Julian Lawrence. [[/footnote]]
+Medium [[[monstrous humanoid]]]
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 17
+__Defense__
+**AC** 15, flat-footed 14 
+(+2 armor, +1 Dex, +2 natural)
+**HP** 26 (4d10+4)
+**Fort** +2; **Ref** +5; **Will** +4
+**Immune** cold
+**Vulnerable** fire
+__Offense__
+**Speed** 30 ft.
+**Melee** morningstar +4 (1d8)
+**Ranged** longbow +5 (1d8/x3)
+**Special Attacks** ice blast 2/day (30 ft. cone, R-DC 13 half, 3d6 cold)
+__Statistics__
+**Str** 10, **Dex** 12, **Con** 12, **Int** 10, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +4; **CMD** 15
+**Feats** [[[Blind-Fight]]], [[[Skill Focus]]] ([[[Survival]]])
+**Skills** [[[Athletics]]] +7, [[[Perception]]] +7, [[[Stealth]]] +8, [[[Survival]]] +10
+**Languages** Common, Frost Man
+__Ecology__
+**Environment** arctic, underground
+**Organization** solitary
+**Treasure** standard
+__Special Abilities__
+**Ice Blast (Su; cold; Con)** Twice per day as a standard action, a frost man can release a blast of freezing mist in a 30-foot cone from the eye underneath its eye patch. A frost man can remove its eye patch as a free action. A creature in the area takes 3d6 points of cold damage (DC 13 Reflex for half).
+
+Frost men are hunters that make their home in the cold regions of the world. Each carries his personal belongings in small sacks and takes them wherever he goes. A frost man’s body radiates cold out to 30 feet, though not enough to deal damage.
+
+There is much speculation on the society of frost men. Other beings only encounter them as lone males. Speculation suggests that there must be villages somewhere with women and children, perhaps buried deep in cold mountain caves. Tribes that are aware of frost men fear them greatly for their deadly talent and refer to them as “ice demons.”
+
+Frost men appear in the outside world occasionally and wish only to go about their unknown business undisturbed. Anyone bothering them can expect to be attacked. A frost man usually opens combat with its ice blast before moving in to kill off anything not subsequently frozen to death.
