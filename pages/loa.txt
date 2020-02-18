@@ -1,0 +1,35 @@
+title:Psychopomp, Loa
+**Psychopomp, Loa (CR 5)**
+Medium [[[outsider]]] ([[[psychopomp]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[spiritsense]]], **Notice** 21
+**Aura** possession 30 ft.
+__Defense__
+**AC** 20, flat-footed 17; **SR** 16
+(+2 Dex, +1 dodge, +7 natural)
+**HP** 45 (6d10+12)
+**Fort** +4, **Ref** +7, **Will** +9
+**DR** 5/adamantine; **Immune** death, disease, poison; **Resist** cold 10, electricity 10
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +9 (1d6+3)
+**Spell-Like Abilities** (CL 6th, caster check +9)
+At will—[[[invisibility]]], [[[speak with dead]]]
+3/day—[[[toshiros-hideous-laughter|toshiro’s hideous laughter]]] (W-DC 15), [[[unnatural lust]]] (W-DC 15)
+1/day—[[[fear]]] (W-DC 17)
+__Statistics__
+**Str** 16, **Dex** 14, **Con** 14, **Int** 10, **Wis** 14, **Cha** 16
+**Base Atk** +6; **CMB** +9; **CMD** 21
+**Feats** [[[Ability Focus]]] (possession), [[[Dodge]]], [[[Power Attack]]]
+**Skills** [[[Deception]]] +12, [[[Intimidate]]] +12, [[[Knowledge]]] (local) +9, [[[Knowledge]]] (religion) +9, [[[Perception]]] +11, [[[Sense Motive]]] +11
+**Languages** Abyssal, Celestial, Infernal, Old Porphyran
+**SQ** shape change (horse form only, as [[[beast shape II]]]), spirit touch
+__Ecology__
+**Environment** Realms Between (Purgatory)
+**Organization** solitary, pair or congregation (3-12)
+**Treasure Value** 1,550 gp
+__Special Abilities__
+**Aura of Possession (Su; mind; Cha)** Any conjuration school spell cast within 30 ft. of a loa is an invitation to possession. The loa can, as an immediate action, disappear and inhabit the spell-caster’s body if they have no more than 12 Hit dice; the conjuration spell is lost. Spell resistance applies, and protection from good or evil is proof against possession. This possession lasts 6 rounds at most, though a reluctant host gets a saving throw on the second and subsequent rounds of DC 18 Will to expel the loa. While inhabiting a host, the loa grants it all of the defensive abilities it possesses (if better than the host’s) but otherwise uses all of the host’s statistics. A loa can always possess the body of any horse that enters its aura of possession. If the host is killed or the loa expelled, the loa emerges, visible and unharmed. After a target has been possessed by a loa, it is immune to possession by that loa for 24 hours. 
+
+Unlike many of the outsider race of psychopomps, the garrulous loa spend a lot of time with mortals, and especially enjoy possessing them for short periods of time to enjoy the sensations of mortal life, like drinking, smoking and eating. They are protective of regions of mortals that allow this intrusion, and often inform them of the perils of tampering with the machinery of mortality, all the while keeping an eye out for such abuses, such as traffic with outsiders, animating the dead, and creating soulless monstrosities that mock the mortal image. This interference causes friction with more uncaring psychopomps, but loa do what they do, nonetheless.
+ 
+The Sahili people of the Brown Coast revere and serve loa as intermediaries between mortals and the Ushers of the psychopomps, their cultural pantheon. Loa roam the countryside there, participating in religious ceremonies and protecting the people from incursions of undead from the accursed Cities of the Dead in the Almuut Peninsula.
