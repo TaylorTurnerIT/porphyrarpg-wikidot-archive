@@ -1,0 +1,32 @@
+title:Winter Wolf
+**Winter Wolf (CR 5)**
+Large [[[magical beast]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 20
+__Defense__
+**AC** 17, flat-footed 16 
+(+1 Dex, +7 natural, –1 size)
+**HP** 57 (6d10+24)
+**Fort** +9, **Ref** +6, **Will** +3
+**Immune** cold
+**Vulnerable** fire
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +10 (1d8+7 plus 1d6 cold and trip)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** breath weapon (15-ft. cone, 6d6 cold damage, R-DC 17 half; 3/day)
+__Statistics__
+**Str** 20, **Dex** 13, **Con** 18, **Int** 9, **Wis** 13, **Cha** 10
+**Base Atk** +6; **CMB** +12; **CMD** 23 
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Run]]], [[[Skill Focus]] ([[[Perception]]])
+**Skills** [[[Perception]]] +10, [[[Survival]]] +10
+**Languages** Common, Giant
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** arctic, forest
+**Organization** solitary, pair, or pack (6–11)
+**Treasure Value** 
+
+Winter wolves are larger, smarter, more ferocious variants of worgs with white fur and a deadly breath weapon.
+
+A typical winter wolf is 8 feet long, stands 4-1/2 feet tall at the shoulder, and weighs about 450 pounds. Winter wolves will often ally themselves with frost giants, hill giants, and other large humanoids, serving entire tribes of giants as both scouts and guards.
