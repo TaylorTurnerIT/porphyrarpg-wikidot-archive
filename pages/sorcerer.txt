@@ -63,7 +63,6 @@ The sorcerer's class skills are [[[Acrobatics]]] (Dex), [[[Autohypnosis]]] (Wis)
 **Class Features**
 All of the following are class features of the sorcerer.
 
-
 **Weapon and Armor Proficiency:** You are proficient with all simple weapons and with light armor. 
 
 **Spells (Cha):** You are able to select simple spells for your spells known. You are never able to learn spells with the healing or positive energy descriptors. These spells make up your spell list. You can cast any spell she knows without preparing it ahead of time. To learn or cast a spell, you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a sorcerer's spell is 10 + the spell level + your Charisma modifier.
@@ -87,3 +86,19 @@ At 7th level, and every six levels thereafter, you receive one bonus feat, chose
 **Cantrips:** You learn a number of cantrips, or 0-level spells, as noted on //Table: Sorcerer Spells Known// under "Spells Known." These spells are cast like any other spell, but they do not consume any slots and may be used again.
 
 **Eschew Materials:** You gain [[[Eschew Materials]]] as a bonus feat at 1st level.
+
+**Sorcery Pool (Su):** Your mixed heritage provides you with a pool of magical energy that your can draw on to alter your magic, learn new spells, or cast unknown spells. Your sorcery pool can hold a maximum of 3 sorcery points. Your sorcery pool goes up and down throughout the day but cannot go higher than your maximum. Your sorcery pool may be used to accomplish any of the following effects:
+
+* Spend 1 point as a swift action to reduce the cost of a metamagic feat by 1 spell level.
+* Spend 1 point as a swift action to learn a spell that you have witnessed or have successfully saved against, replacing another spell from your spells known list of equal level.
+* Spend 3 points to cast any spell you want up to your maximum spell level.
+
+You can recovery 1 point to your sorcery pool by:
+
+* Choosing to fail a save against a harmful spell of at least 1st level.
+* Scoring a critical hit with a targeted spell.
+* Overcoming the spell resistance of a creature with your spellcasting.
+
+Your sorcery pool increases by 1 point at level 8 and level 16.
+
+**Consume Magic (Ex)** As a full round action, you may make a caster check (as a dispel check) to consume the magic of a limited charge magic item that you hold. If successful, you gain sorcery points equal to 1 point (for a scroll), 2 points (for a potion), or 3 points (for a wand). If consumed these items are rendered non-magical.
