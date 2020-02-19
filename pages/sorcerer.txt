@@ -62,3 +62,24 @@ The sorcerer's class skills are [[[Acrobatics]]] (Dex), [[[Autohypnosis]]] (Wis)
 
 **Class Features**
 All of the following are class features of the sorcerer.
+
+
+**Weapon and Armor Proficiency:** You are proficient with all simple weapons and with light armor. 
+
+**Spells (Cha):** You are able to select simple spells for your spells known. You are never able to learn spells with the healing or positive energy descriptors. These spells make up your spell list. You can cast any spell she knows without preparing it ahead of time. To learn or cast a spell, you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a sorcerer's spell is 10 + the spell level + your Charisma modifier.
+
+You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on //Table: Sorcerer//. In addition, you receive bonus spells per day if you have a high Charisma score (see //Table: Ability Modifiers and Bonus Spells///).
+
+Your selection of spells is extremely limited. You begin play knowing four 0-level spells and two 1st-level spells of your choice from your spell. At each new sorcerer level, you gain one or more new spells, as indicated on //Table: Sorcerer Spells Known//. 
+
+Unlike many other spellcasters, you do not need to prepare your spells in advance nor do you need to carry a spellbook to store your magical knowledge. You can cast any spell you know at any time if you have not yet used up your spells per day for that spell level.
+
+**Bloodline:** You have a source of magic somewhere in your heritage that grants you spells, bonus feats, an additional class skill, and other special abilities. This source can represent a blood relation or an extreme event involving a creature somewhere in the family's past. Regardless of the source, this influence manifests in a number of ways as the you gain levels. You must pick one bloodline upon taking your first level of sorcerer. Once made, this choice cannot be changed.
+
+At 3rd level, and every two levels thereafter, you learn an additional spell, derived from your bloodline. These spells are in addition to the number of spells given on //Table: Sorcerer Spells Known//. These spells cannot be exchanged for different spells.
+
+At 7th level, and every six levels thereafter, you receive one bonus feat, chosen from a list specific to each bloodline. You must meet the prerequisites for these bonus feats.
+
+[[module ListPages category="*" order="title" perPage="250" tag="sorcerer-bloodline" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
