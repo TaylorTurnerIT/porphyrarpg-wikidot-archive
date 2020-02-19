@@ -83,3 +83,7 @@ At 7th level, and every six levels thereafter, you receive one bonus feat, chose
 [[module ListPages category="*" order="title" perPage="250" tag="sorcerer-bloodline" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Cantrips:** You learn a number of cantrips, or 0-level spells, as noted on //Table: Sorcerer Spells Known// under "Spells Known." These spells are cast like any other spell, but they do not consume any slots and may be used again.
+
+**Eschew Materials:** You gain [[[Eschew Materials]]] as a bonus feat at 1st level.
