@@ -21,7 +21,7 @@ The erkunae are a race of people similar in many ways to humans, but they have a
 Erkunae characters are defined by class levels and have the following racial characteristics.
 
 * **+2 Strength, +2 Intelligence, -2 Constitution:** The Erkunae have a long martial and academic tradition of conditioning, but inbreeding has resulted in weak overall health.
-* **Human Blood:** Erkunae are an ancient race of decadent near-humans with strange customs and traditions. They are humanoids with the human subtype.
+* **Human Blood:** Erkunae are an ancient race of decadent near-humans with strange customs and traditions. They are humanoids with the [[[human]]] subtype.
 * **Medium:** Erkunae are medium creatures with no penalties or bonuses due to size.
 * **Normal Speed:** Base speed for erkunae is 30 feet.
 * **Castle Dwellers:** Many erkunae never leave the halls of their ancient, endless castle homes. They gain +1 to [[[Knowledge]]] (dungeoneering), [[[Knowledge]]] (engineering), and on [[[Sap]]] checks. 
