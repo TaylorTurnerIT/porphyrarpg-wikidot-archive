@@ -46,7 +46,7 @@ The following are the class features of the wizard.
 
 **Patron:** You magical knowledge is shaped by a mysterious patron. A patron may be a philosophy, an otherworldly being, or a universal concept. Each patron grants you an additional class skill, a bonus feat, a patron gift at 1st level, and additional patron gift at 7th level. This choice must be made at 1st level, and once made, it cannot be changed. 
 
-[[module ListPages category="*" order="title" perPage="250" tag="witch-patron" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="patron" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
