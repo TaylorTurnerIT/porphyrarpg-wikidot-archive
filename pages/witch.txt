@@ -12,6 +12,6 @@ The witch’s class skills are [[[Deception]]] (Cha), [[[Handle Animal]]] (Wis/C
 **Skill Ranks per Level:** 2 + Int modifier.
 
 **Table: Witch**
-||~ Level||~ Fort||~ Ref||~ Will||~ Special||~ Spells Per Day||
+||~ Level||~ Fort||~ Ref||~ Will||~ Special||||||||||||||||||||~ Spells Per Day||
 ||||||||||~ ||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||~ 7||~ 8||~ 9||
-||1 ||+2 ||+0||+2||Cantrips, patron, poison use||3||2||-||-||-||-||-||-||-||
+||1 ||+2 ||+0||+2||Cantrips, patron, poison use||3||2||-||-||-||-||-||-||-||-||
