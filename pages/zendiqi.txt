@@ -21,7 +21,7 @@ Adventurers: There are many motivations for zendiqi to adventure abroad, leaving
 Zendiqi are defined by their class levels—they do not possess racial Hit Dice. All zendiqi have the following racial characteristics.
 
 * **+2 bonus to any one ability score:** Zendiqi are human and gain +2 to any single ability score.
-* **Human Blood:** Zendiqi are humanoids of the human subtype.
+* **Human Blood:** Zendiqi are humanoids of the [[[human]]] subtype.
 * **Normal Speed:** Zendiqi have a base speed of 30 feet.
 * **Desert Runner:** The arid ancestral home of the zendiqi has caused them to adapt over the millennia, and they receive a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue, exhaustion, or other ill effects from running, forced marches, starvation, thirst, or hot or cold environments.
 * **Death to the Divine Architects:** Elves and orcs are seen by the zendiqi as architects of The Calling; they gain a +1 racial bonus to attack rolls against creatures with the elf or orc subtype.
@@ -29,4 +29,4 @@ Zendiqi are defined by their class levels—they do not possess racial Hit Dice.
 * **Smell the Muhartik:** Once per day as a standard action, a zendiqi can smell the air to detect the presence of deist spellcasters within 60 ft. 
 * **Strength of the Kafir:** The philosophy of Kafir requires a refusal to accept the existence of the New Gods. Zendiqi gain a +2 racial bonus to saving throws vs. deist spells, and apply -2 per character level on both healing, and damage caused by channeling positive or negative energy; this includes cure spells, though a zendiqi would be unlikely to allow one to be cast upon them.
 * **The Old Way:** Zendiqi still cling to the veneration of the elemental lords, silent though they may be. When they come of age, zendiqi choose a bayit, or home element, and gain resistance 5 to that particular energy type: acid (earth-ard), cold (water- targ), electricity (air- gana), fire (fire- nar), light (wood- arg), or sonic (metal-tara).
-* **Xenophobic:** Zendiqi are xenophobic and begin play speaking only Old Porphyran, a human language unrelated to the Common tongue. Zendiqi with high intelligence can choose languages from the following list: Common, Gnoll, Sphinx, and one of the elemental tongues; Aquan, Auran, Ignan or Terran. They may also choose sign language as a starting language, as well as through the [[[Linguistics]]] skill.
+* **Xenophobic:** Zendiqi are xenophobic and begin play speaking only Old Porphyran and Common. Zendiqi with high intelligence can choose languages from the following list: Common, Gnoll, Sphinx, and one of the elemental tongues; Aquan, Auran, Ignan or Terran. They may also choose sign language as a starting language, as well as through the [[[Linguistics]]] skill.
