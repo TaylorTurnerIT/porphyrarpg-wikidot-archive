@@ -18,7 +18,7 @@ __Statistics__
 **Str** 20, **Dex** 13, **Con** 18, **Int** 9, **Wis** 13, **Cha** 10
 **Base Atk** +6; **CMB** +12; **CMD** 23 
 **Combat Maneuvers** +4 grapple
-**Feats** [[[Improved Initiative]]], [[[Run]]], [[[Skill Focus]] ([[[Perception]]])
+**Feats** [[[Improved Initiative]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +10, [[[Survival]]] +10
 **Languages** Common, Giant
 **SQ** [[[camouflage]]]
