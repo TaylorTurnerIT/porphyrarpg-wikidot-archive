@@ -63,3 +63,9 @@ The following are the class features of the wizard.
 **Spellbooks:** You must study your spellbook each day to prepare your spells. You cannot prepare any spell not recorded in your spellbook, except for read magic, which all spellcasters can prepare from memory.
 
 You begin play with a spellbook containing all 0-level spells plus three 1st-level spells of your choice from your spell list. You also select a number of additional 1st-level spells equal to your Intelligence modifier to add to the spellbook from your spell list. At each new level, you gain two new spells of any spell level or level that you can cast for your spellbook. At any time, you can also add spells found in other spellbooks or scrolls to your own if they are on your spell list.
+
+**Witchery (Ex, Su; Int)** At 2nd, 4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th level, you gain an additional source of power know as witchery. Witchery options may include access to feats, new abilities, powerful hexes, or alter your spell list. 
+
+[[module ListPages category="*" order="title" perPage="250" tag="witchery" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
