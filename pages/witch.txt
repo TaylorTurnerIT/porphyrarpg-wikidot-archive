@@ -53,3 +53,7 @@ The following are the class features of the wizard.
 **Cantrips:** You can prepare a number of cantrips, or 0th level spells, each day, as noted on //Table: Witch// under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
 
 **Poison Use (Ex):** You are skilled in the use of poison and never risk accidentally poisoning yourself when applying poison to a weapon.
+
+**Spellbooks:** You must study your spellbook each day to prepare your spells. You cannot prepare any spell not recorded in your spellbook, except for read magic, which all spellcasters can prepare from memory.
+
+You begin play with a spellbook containing all 0-level spells plus three 1st-level spells of your choice from your spell list. You also select a number of additional 1st-level spells equal to your Intelligence modifier to add to the spellbook from your spell list. At each new level, you gain two new spells of any spell level or level that you can cast for your spellbook. At any time, you can also add spells found in other spellbooks or scrolls to your own if they are on your spell list
