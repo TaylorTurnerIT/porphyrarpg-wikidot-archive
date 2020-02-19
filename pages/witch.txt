@@ -1,0 +1,17 @@
+title:Witch
+**Witch**[[footnote]] playtest [[/footnote]]
+Few spellcasters evoke as much awe and fear, by their name alone, as the witch. Standing between the wizard and the druid, between the natural world and the hells below, the witch is master of spirits and elements, the natural world and the mortal mind.
+
+**Role:** Witches engage in magic that alters the natural world, inflict harms upon their enemy, and provide healing to their allies. The blend of witches' spells makes them adept at filling different roles, from seer to healer. Some witches travel about, seeking greater knowledge and better understanding of the mysterious powers that guide them.
+
+**Hit Die:** d6.
+**Starting Gold:** 110 gp.
+
+**Class Skills**
+The witch’s class skills are [[[Deception]]] (Cha), [[[Handle Animal]]] (Wis/Cha), [[[Heal]]] (Wis), [[[Knowledge]]] (arcana) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (nature) (Int), [[[Profession]]] (Wis), [[[Scrutiny]]] (Int/Wis), [[[Spellcraft]]] (Int), and [[[Use Magic Device]]] (Cha).
+**Skill Ranks per Level:** 2 + Int modifier.
+
+**Table: Witch**
+||~ Level||~ Fort||~ Ref||~ Will||~ Special||~ Spells Per Day||
+||||||||||~ ||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||~ 7||~ 8||~ 9||
+||1 ||+2 ||+0||+2||Cantrips, patron, poison use||3||2||-||-||-||-||-||-||-||
