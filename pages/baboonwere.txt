@@ -1,0 +1,37 @@
+title:Baboonwere
+**Baboonwere (CR 2)** [[footnote]] [[[Tome of Horrors IV]]] [[/footnote]]
+Medium [[[magical beast]]] ([[[shapechanger]]])
+**Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 16
+__Defense__
+**AC** 16, flat-footed 13 
+(+2 armor, +3 Dex, +1 natural)
+**HP** 15 (2d10+4)
+Fort +5; Ref +6; Will +1
+DR 5/cold iron
+__Offense__
+**Speed** 30 ft.
+**Melee** longsword +5 (1d8+1), bite +0 (1d6 plus [[[disease]]]) or bite +5 (1d6+1 plus [[[disease]]])
+**Special Attacks** [[[weapon intuition]]]
+__Statistics__
+**Str** 13, **Dex** 17, **Con** 14, **Int** 11, **Wis** 12, **Cha** 12
+**Base Atk** +2; **CMB** +3; **CMD** 16
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +6
+**Languages** Common
+**SQ** [[[animal empathy]]] (baboon), [[[change shape]]] (baboon, hybrid, human; [[[polymorph]]])
+__Ecology__
+**Environment** forest, jungle, plains
+**Organization** solitary, pair, gang (1–2 plus 6–10 baboons), or troop (3–6 plus 10–20 baboons) 
+**Treasure Value** leather armor, longsword, 525 gp
+__Special Abilities__
+Change Shape (Su) A baboonwere has three forms. Its natural form is that of a baboon, but
+it can also take the form of a human or human-baboon hybrid. A baboonwere’s human form is fixed—it cannot assume different human forms. A baboonwere can only use its diseased bite in hybrid or baboon form. In baboon form, it functions as a baboon. In its hybrid form, a baboonwere can make a bite attack as a secondary attack, while in human form it lacks its bite entirely. A baboonwere can shift into any of its three alternate forms as a move action. Equipment does not meld with the new form between human and hybrid forms but does between those forms and its baboon form. 
+**Disease (Ex; disease; Con)** Filth Fever: Bite—injury; save F-DC 13; onset 1d3 days; frequency 1/day; track physical; cure 2 consecutive saves.
+
+Baboonweres are evil baboons born with the ability to assume human or hybrid human form. Baboonweres are most often found among normal baboons, though some prefer to maintain their human form and live amongst ordinary people in small towns and villages. Usually when the livestock and cattle begin turning up missing or slain is when the baboonwere moves on, before the finger of suspicion is pointed its way.
+
+In its hybrid form, a baboonwere stands just over 5 feet tall and weighs roughly 130 pounds. Its hair tends to be either light brown or dark brown. Eyes are always brown.
+
+Baboonweres fight with weapons, usually longswords, short swords, and spears or crossbows and a diseased bite. Slain foes are dragged back to their lairs and eaten at the baboonwere’s leisure.
+
+Baboonweres are frequently found among normal baboons and are indistinguishable from them when in animal form.
