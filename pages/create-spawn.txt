@@ -1,0 +1,4 @@
+title:Create Spawn
+**Create Spawn (Su)** A target slain by this creature becomes a listed creature in a specified time limit. Spawn may be under the control of their creator until their creature is slain. 
+
+//Format:// create spawn ( XX rounds/days; new form); //Location// Special Attacks
