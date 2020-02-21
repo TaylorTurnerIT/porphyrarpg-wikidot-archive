@@ -60,7 +60,7 @@ title:Monsters By Type
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
-[[tab vermin]]
+[[tab Vermin]]
 [[module ListPages category="*" order="title" perPage="250" tags="monster +vermin" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
