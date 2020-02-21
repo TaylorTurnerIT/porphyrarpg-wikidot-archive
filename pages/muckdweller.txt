@@ -19,9 +19,9 @@ __Statistics__
 **Languages** Draconic
 **SQ** dextrous swimmer
 __Ecology__
-**Environment** swamp
+**Environment** Marsh
 **Organization** solitary, pack (3–7), or swarm (8–17)
-**Treasure** standard
+**Treasure Value** 65 gp
 __Special Abilities__
 **Blinding Spray (Ex; Con)** By filling its mouth with muddy water, a muckdweller can fire a concentrated stream of muck in a 10-foot line. A creature in the area must succeed at a DC 10 Reflex save or be blinded for 1d2 rounds. A muckdweller must spend a move action to refill its mouth with muddy water to use its spray again.
 **Dextrous Swimmer (Ex)** A muckdweller moves through water gracefully. It uses its Dexterity modifier instead of its Strength modifier on Swim checks.
