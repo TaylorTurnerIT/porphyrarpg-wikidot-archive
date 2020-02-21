@@ -1,7 +1,17 @@
-title:Monsters By Cr
+title:Monsters By CR
 [[tabview]]
+[[tab CR 1/8]]
+[[module ListPages category="*" order="title" perPage="250" tags="monster +CR1-8" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
 [[tab CR 1/4]]
 [[module ListPages category="*" order="title" perPage="250" tags="monster +CR1-4" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab CR 1/2]]
+[[module ListPages category="*" order="title" perPage="250" tags="monster +CR1-2" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
