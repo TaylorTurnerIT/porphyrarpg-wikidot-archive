@@ -1,6 +1,6 @@
 title:Taniwha
 **Taniwha (CR 6)**[[footnote]] [[[Bestiary 6]]] [[/footnote]]
-Large [[[magical beast]]] ([[[aquatic]]])
+Large [[[magical beast]]] ([[[amphibious]]])
 **Init** 12; **Senses** [[[darkvision]]], [[[detect poison]]]; **Notice** 26
 __Defense__
 **AC** 19, flat-footed 17; **SR** 18
@@ -23,7 +23,6 @@ __Statistics__
 **Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Knowledge]]] [nature]),[[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]]), [[[Power Attack]]]
 **Skills** [[[Knowledge]]] (nature) +12, [[[Perception]]] +16, [[[Sense Motive]]] +16
 **Languages** Aquan, Common, Sylvan
-**SQ** [[[amphibious]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary
