@@ -1,0 +1,8 @@
+title:Monsters By Subtype
+[[tabview]]
+[[tab Aberrant]]
+[[module ListPages category="*" order="title" perPage="250" tags="aberrant" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[/tabview]]
