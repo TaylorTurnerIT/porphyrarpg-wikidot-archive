@@ -1,0 +1,8 @@
+title:Sonic Subtype
+**Sonic Subtype:** Creatures of the sonic subtype are composed of living, semisolid sound. They possess tremorsense to 60 ft., and are immune to visual effects. All sonic beings possess the following aura:
+
+* **Senses:** [[[blindsense]]] 120 ft.
+* **Aura of Noise (Ex; sonic; Cha):** All those within 30 ft. who fail their saving throw are deafened for that round; those within the aura must save each round to avoid this condition.  Those within the aura must also make a Perception check to hear any normal speech by their companions, equal to 10 plus the sonic being’s CR. 
+* **Defensive Abilities:** [[[compression]]], [[[incorporeal]]] (limited; cannot pass through solid objects)
+* **Immune:** sonic
+* **Weakness:** Magical silence causes them 1d6 points of damage per round.
