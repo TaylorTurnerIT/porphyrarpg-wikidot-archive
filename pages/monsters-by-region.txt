@@ -8,6 +8,8 @@ Little is known of Old Dunmark. The locals do not care to talk or even speculate
 [[/module]]
 [[/tab]]
 [[tab Freeport]]
+Freeport is a vast port city with most of its industry centered on its harbors and dry docks. Shipbuilding and all things nautical are the pride of Freeport; everything else is a secondary concern. As conditions in some of the city’s smaller wards can demonstrate, life can be very hard for those who come to Freeport poor or end up that way due to the designs of others. Slavery, while not entirely approved of here, is not illegal and press ganging is commonplace.
+
 [[module ListPages category="*" order="title" perPage="250" tags="freeport +monster" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
