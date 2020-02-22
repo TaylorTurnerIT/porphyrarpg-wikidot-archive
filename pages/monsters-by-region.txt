@@ -1,6 +1,8 @@
 title:Monsters By Region
 [[tabview]]
 [[tab Boroughs of Dunmark]]
+Little is known of Old Dunmark. The locals do not care to talk or even speculate on the past. Instead, they are content to live their safe, quiet lives, as they have “always” done. According to records of the surrounding regions, Dunmark is one of the original lands of Porphyra. The population is almost exclusively human of Kayanoi stock, and speak Aklo with a decided maritime—one might even say Aquan accent. 
+
 [[module ListPages category="*" order="title" perPage="250" tags="boroughs-of-dunmark +monster" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
