@@ -163,10 +163,6 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Human]]
 [[include human]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="human" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Incorporeal]]
 [[include incorporeal]]
@@ -205,10 +201,6 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Ogdoad]]
 [[include ogdoad]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="ogdoad" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Planar]]
 [[include planar]]
