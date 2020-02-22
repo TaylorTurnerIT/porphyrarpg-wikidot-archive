@@ -22,7 +22,7 @@ title:Monsters By Subtype
 [[/module]]
 [[/tab]]
 [[tab Air]]
-[[include Air-Subtype]]
+[[include Air]]
 
 [[module ListPages category="*" order="title" perPage="250" tags="air +subtype" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
