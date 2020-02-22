@@ -1,0 +1,8 @@
+title:Agathion Subtype
+**Agathion Subtype:** Agathions are beast-aspect outsiders native to the Wilderlands. They have the following traits.
+
+* **Immune:** electricity, petrification
+* **Resist:** cold 10, sonic 10
+* **Saves:** +4 vs. poison
+* **Lay on Hands:** 1/day per 2 HD; As a standard action, you may heal a creature 1d6 hit points/2 HD by touching them. You may only heal a creature once per day.
+* **Languages:** Celestial, Infernal, and Draconic unless otherwise noted plus [[[animalspeech]]], [[[truespeech]]]
