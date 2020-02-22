@@ -176,7 +176,7 @@ title:Monsters By Subtype
 [[/module]]
 [[/tab]]
 [[tab Inevitable]]
-[[inevitable]]
+[[include inevitable]]
 -----
 [[module ListPages category="*" order="title" perPage="250" tags="inevitable" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
