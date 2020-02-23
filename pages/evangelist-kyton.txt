@@ -17,7 +17,6 @@ __Statistics__
 **Str** 15, **Dex** 17, **Con** 14, **Int** 11, **Wis** 12, **Cha** 12
 **Base Atk** +8; **CMB** +10; **CMD** 23
 **Feats** [[[Blind-Fight]]], [[[Improved Initiative]]], [[[Skilled]]] ([[[Intimidate]]], [[[Perception]]]), [[[Weapon Focus]]] (chain)
-
 **Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +13, [[[Escape Artist]]] +14, [[[Intimidate]]] +16, [[[Perception]]] + 16, [[[Profession]]] (blacksmith) +12
 **Languages** Common, Infernal
 **SQ** chain armor
