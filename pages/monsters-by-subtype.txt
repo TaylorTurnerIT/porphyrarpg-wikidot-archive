@@ -178,6 +178,15 @@ title:Monsters By Subtype
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
+[[/tab]]
+[[tab Kyton]]
+[[include kyton]]
+-----
+[[module ListPages category="*" order="title" perPage="250" tags="kyton" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+
 [[tab Lampetra]]
 [[include lampetra]]
 -----
