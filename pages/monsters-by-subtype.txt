@@ -294,7 +294,6 @@ title:Monsters By Subtype
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
-[[/tabview]]
 [[tab Zicree]]
 [[include zicree]]
 -----
