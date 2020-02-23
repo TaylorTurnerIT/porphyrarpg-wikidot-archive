@@ -30,10 +30,6 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Angel]]
 [[include angel]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="angel" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Amphibious]]
 [[include amphibious]]
@@ -180,12 +176,7 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Kyton]]
 [[include kyton]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="kyton" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
-
 [[tab Lampetra]]
 [[include lampetra]]
 -----
