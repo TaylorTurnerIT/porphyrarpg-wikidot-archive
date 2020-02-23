@@ -6,3 +6,8 @@ title:Angel
 * **Immune** acid, cold, petrification.
 * **Resistance** electricity 10, fire 10.
 * **Truespeech (Su)** All angels can speak with any creature that has a language, as though using a [[[tongues]]] spell.
+-----
+**Angels of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="angel" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
