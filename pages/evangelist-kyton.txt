@@ -1,0 +1,34 @@
+title:Kyton, Evangelist
+**Kyton, Evangelist (CR 6)**
+Medium [[[outsider]]] ([[[kyton]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 24
+__Defense__
+**AC** 21, flat-footed 18; **SR** 15
+(+4 armor, +3 Dex, +4 natural)
+**HP** 60 (8d10+16); [[[regeneration]]] 2 (silver)
+**Fort** +4, **Ref** +9, Will +7
+**DR** 5/silver; **Immune** cold
+__Offense__
+**Speed** 30 ft.
+**Melee** 4 chains +11 (2d4+2)
+**Space** 5 ft; **Reach** 5 ft. (10 ft. with chains)
+**Special Attacks** dancing chains, unnerving gaze (30 ft., W-DC 16 negates; shaken 1d3 rounds)
+__Statistics__
+**Str** 15, **Dex** 17, **Con** 14, **Int** 11, **Wis** 12, **Cha** 12
+**Base Atk** +8; **CMB** +10; **CMD** 23
+**Feats** [[[Blind-Fight]]], [[[Improved Initiative]]], [[[Skilled]]] ([[[Intimidate]]], [[[Perception]]]), [[[Weapon Focus]]] (chain)
+
+**Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +13, [[[Escape Artist]]] +14, [[[Intimidate]]] +16, [[[Perception]]] + 16, [[[Profession]]] (blacksmith) +12
+**Languages** Common, Infernal
+**SQ** chain armor
+__Ecology__
+**Environment** Realms Between (Plane of Shadow; Oubliette)
+**Organization** solitary, pair, link (3–6), or chain (7–20)
+**Treasure Value** 2,000 gp
+__Special Abilities__
+**Chain Armor (Ex)* * The chains that adorn a kyton grant it a +4 armor bonus.
+**Dancing Chains (Su; Cha)** A kyton can control up to four chains within 20 feet as a standard action, making the chains dance or move as it wishes. In addition, a kyton can increase these chains’ length by up to 15 feet and cause them to sprout razor-edged barbs. These chains attack as effectively as the kyton itself. If a chain is in another creature’s possession, the creature can attempt a DC 15 Will save to break the kyton’s power over that chain. If the save is successful, the kyton cannot attempt to control that particular chain again for 24 hours or until the chain leaves the creature’s possession. A kyton can climb chains it controls at its normal speed without making [[[Athletics]]] checks. 
+
+Often classified among the ranks of the infernal and called chain devils by the uninitiated, the sadomasochistic kytons are not true devils. Many suggest that kytons were natives of Hell who existed there before the advent of devilkind, while others hypothesize they were later brought to the plane by some sadistic power. Regardless of their origins, kytons roam the planes in their lust to cause and receive suffering, seeking pain through violent abductions and sadistic debauches.
+
+The kyton presented here is a typical member of this fiendish race of outsiders, but is by no means the only type of its kind. Just as there are numerous different species of demon and devil, rumor holds that different kinds of kytons dwell in their jangling cities in Hell and on the Plane of Shadow. These kytons are invariably more powerful than the one presented here, often having spell-like abilities or hideous and unsettling special attacks along the themes of torture and pain. Rumor holds that the most powerful kytons are completely inhuman, and that these monsters are the true progenators of the kyton race—the kyton presented here but the result of unholy dalliances with their unfortunate victims.
