@@ -1,0 +1,27 @@
+title:Perry Enchanter
+**0th Level**
+[[tabview]]
+[[tab Enchantment]]
+[[module ListPages category="*" order="title" perPage="20" tags="level0 +enchantment" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
+-----
+**1st Level**
+[[tabview]]
+[[tab Enchantment]]
+[[module ListPages category="*" order="title" perPage="20" tags="level1 +enchantment" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
+-----
+**2nd Level**
+[[tabview]]
+[[tab Enchantment]]
+[[module ListPages category="*" order="title" perPage="20" tags="level2 +enchantment" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
