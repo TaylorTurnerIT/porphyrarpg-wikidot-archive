@@ -1,0 +1,23 @@
+title:Sacred Snout
+**Sacred Snout**
+These draconic inquisitors literally sniff out the things that concern their dragon thane masters most.
+
+**Frightful Presence (Ex; fear; Cha):** This special quality, gained at 1st level, makes your very presence unsettling to foes. Activating this ability is a free action that is part of an attack or charge. Opponents within range who witness the action may become shaken or frightened. The range is 30 feet, and the duration is one round per inquisitor level. This ability affects only opponents with the same amount or fewer Hit Dice or levels than the sacred snout has. An affected opponent can resist the effects with a successful Will save. An opponent that succeeds on the saving throw is immune to that same creature’s frightful presence for 24 hours. On a failed save, the opponent is shaken, or frightened if the opponent has 4 less Hit Dice than the sacred snout.
+
+This replaces stern gaze and cunning initiative.
+-----
+**Detect Dragons (Sp):** At 2nd level, as a full round action, you can focus on a single object or creature to determine if it is draconic in nature. This includes creatures with draconic ancestry and objects created by dragons or made from dragon parts, in a similar manner to detect animals and plants, though each level/round of detection requires a full round.
+
+This replaces detect creature.
+-----
+**Treasure Scent (Ex):** You can sniff out the presence of gold, silver, copper, platinum, and precious stones. You add your inquisitor level to [[[Perception]]] checks when actively seeking such material. With the GM’s permission, other rare and valuable materials can be included for this ability.
+
+This replaces track.
+-----
+**Weapon of the Divine Exhalations (Su):** At 5th level, you can imbue one of her weapons with the [[[corrosive]]], [[[frost]]], [[[flaming]]], [[[radiance]]], [[[shock]]], or [[[sonic]]] weapon special abilities as a swift action. You must select one such weapon special ability type when she uses this ability. Once selected, the type can be changed as a swift action. This ability only functions while the you wield the weapon. If dropped or taken, the weapon resumes granting this ability if it is returned to the inquisitor before the duration expires. This ability lasts for a number of rounds per day equal to the inquisitor’s level. These rounds do not need to be consecutive.
+
+This replaces bane.
+
+**Greater Weapon of the Divine Exhalations (Su):** At 12th level, whenever you use your weapon of the divine exhalations ability, the amount of bonus energy damage dealt by the weapon increases to 2d6.
+
+This replaces greater bane.
