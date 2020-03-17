@@ -1,0 +1,22 @@
+title:Devouring Rainbow
+**Devouring Rainbow**
+Illusion [mind, The Nameless Hunger]
+School illusion [pattern] (mind-affecting)
+**Level** 2 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, M (gem dust and prism worth 50 gp)
+**Range** 15 ft.
+**Area of Effect** cone-shaped burst
+**Duration** instantaneous
+**Saving throw** Reflex negates, 5 required
+**Spell Resistance** yes
+
+Though claiming the powers of the rainbow, the emanations this spell creates draw instead from the iconic might of chromatic dragons, and manifests as a blast of eye-searing color of red, blue, green black, and hard white light. A saving throw is required for each beam, negating its effect, and the individual color effects are as follows, lasting 1 round/caster level unless otherwise indicated:
+
+* **Red:** -1 to attacks. Magical beasts are immune.
+* **Blue:** -1 to armor class. Monstrous humanoids are immune.
+* **Green:** -1 to saving throws. Fey are immune.
+* **Black:** confused for 1 round. Aberrations are immune.
+* **White:** 1d8 +1/three caster levels positive energy damage. Humanoids are immune.
+
+Dragons are immune to this spell.
