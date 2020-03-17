@@ -63,6 +63,10 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[Sadiya Shifra]]]||Duelists, dancers, high society||[[[art-domain|Art]]], [[[chivalry-domain|Chivalry]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Two-bladed sword||Negative||
 ||[[[Wind of Jewels]]]||Desert dwellers, nomads, treasure hunters||[[[air-domain|Air]]], [[[healing-domain|Healing]]], [[[luck-domain|Luck]]], [[[repose-domain|Repose]]]||Shuriken||Either||
 -----
+++ Great Old Ones
+||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
+||[[[Cthulhu]]]]||Zif, artists, dreamers, visionaries||[[[art-domain|Art]]], [[[death-domain|Death]]], [[[dream-domain|Dream]]], [[[madness-domain|Madness]]]||dagger||Negative||
+-----
 ++ Protean Lords
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Amaelianesses]]]||Farmers, healers, artisans||[[[healing-domain|Healing]]], [[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[sun-domain|Sun]]]||Longspear||Positive||
@@ -71,7 +75,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[Kekissendri]]]||Anarchists, assassin guilds, rebels	|| [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Scimitar||Either||
 ||[[[Ressiheksis]]]||Ascetics, scholars, seers||[[[fate-domain|Fate]]],  [[[knowledge-domain|Knowledge]]], [[[rune-domain|Rune]]], [[[void-domain|Void]]]||Quarterstaff||	Either||
 ||[[[Sessenaileama]]]||Arsonists, martyrs, soldiers||[[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[fire-domain|fire]]], [[[night-domain|Night]]]	||Greatsword ||Negative||
-||[[[Solekniamendra]]]||Saboteurs, burrowing creatures, lepers|| [[[disease-Domain]]], [[[destruction-domain|Destruction]]], [[[earth-domain|Earth]]], [[[night-domain|Night]]]||Knucke axe||Negative||
+||[[[Solekniamendra]]]||Saboteurs, burrowing creatures, lepers|| [[[disease-Domain|Disease]]], [[[destruction-domain|Destruction]]], [[[earth-domain|Earth]]], [[[night-domain|Night]]]||Knucke axe||Negative||
 ||[[[Vestrivissia]]]||Adventurers, gamblers, thieves||	[[[luck-domain|Luck]]], [[[glory-domain|Glory]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Rapier||Positive||
 ||[[[Y’malikorim]]]||Alchemists, constructs, craftsmen||	[[[artifice-domain|Artifice]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]], [[[trickery-domain|Trickery]]]||Light hammer||Either||
 ||[[[Y’Tinasni]]]||Artists, astrologers, madmen	||[[[art-domain|Art]]],  [[[Madness-domain|Madness]]], [[[water-domain|Water]]], [[[void-domain|Void]]]||	Morningstar	||Either||
