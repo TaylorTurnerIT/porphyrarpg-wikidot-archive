@@ -1,10 +1,7 @@
 title:Thoqqua
-**Thoqqua**
-//This creature's thick, serpentine body is protected by dense, horny plates. A visible haze of heat rises from its red-hot scales.//
-
 **Thoqqua (CR 2)**
 Medium [[[outsider]]] ([[[elemental]]])
-**Init** +1; **Senses** [[[darkvision]]] 60 ft., [[[tremorsense]]] 60 ft.; Notice 20
+**Init** 11; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; Notice 20
 **Aura** molten body
 __Defense__
 **AC** 15, flat-footed 14 
