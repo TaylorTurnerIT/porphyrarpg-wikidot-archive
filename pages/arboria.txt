@@ -1,0 +1,27 @@
+title:Arboria
+**Arboria**
+Plane of Wood
+The Plane of Wood exists at the center of the universe—an endless land of forests and jungles where there is no natural path that can take hold and all plants seem to listen to every sound and shine in the warm of eternal sunlight. Here the world is rich with life and there is a pervading sense of calm.
+**Category** Realms Within
+__Traits__
+**Gravity** subjective directional
+**Time** normal
+**Realm** immeasurable
+**Structural** lasting
+**Essence** wood-dominant
+**Magic** enhanced wood or impeded metal
+__Denizens__
+**Core Divinities** none
+**Other Divinities** [[[Apieca Merista]]], [[[Banyan Vines]]], [[[Greenlord]]]
+**Outsiders** [[[wood elemental]]]
+**Petitioners** wood pneuma (woody, treant-like forms)
+* **Qualities** immunity to radiance and wood, stability
+__Infusions__
+**Basic** You gain a +2 bonus on [[[Knowledge]]] (nature) checks and a +2 bonus on saving throws against wood and radiance.
+**Improved** You can use <needed> once per day as a spell‑like ability.
+**Greater** You can use <needed> once per day as a spell‑like ability.
+-----
+**Monsters of Arboria**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +arboria" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
