@@ -12,7 +12,7 @@ __Defense__
 __Offense__
 **Speed** 60 ft., fly 60 ft.
 **Melee** 2 slams +19 (2d8+6 plus [[[grab]]])
-**Special Attacks** [[[constrict]]] (2d8+6), [[[wind blast]]] (4d8; R-DC 22)
+**Special Attacks** [[[air mastery]]], [[[constrict]]] (2d8+6), [[[wind blast]]] (4d8; R-DC 22)
 __Statistics__
 **Str** 23, **Dex** 22, **Con** 23, **Int** 4, **Wis** 10, **Cha** 11
 **Base Atk** +12; **CMB** +18; **CMD** 34
@@ -22,7 +22,7 @@ __Statistics__
 **Languages** Auran, Common
 **SQ** [[[improved tracking]]], [[[link with summoner]]]
 __Ecology__
-**Environment** Realms Within (Atmosphaira)
+**Environment** Realms Within ([[[Atmosphaira]]])
 **Organization** solitary
 **Treasure** none
 __Special Abilities__
