@@ -10,3 +10,8 @@ __Ecology__
 **Treasure** none
 __Special Abilities__
 **Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
+-----
+**Common Air Elementals**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +air +elemental" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
