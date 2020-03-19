@@ -20,3 +20,8 @@ __Infusions__
 **Basic** You gain a +2 bonus on [[[Athletics]]] checks to swim and a +2 bonus on saving throws against water and cold.
 **Improved** You can use [[[control water]]] once per day as a spell‑like ability.
 **Greater** You can use [[[vortex]]] once per day as a spell‑like ability.
+-----
+**Monsters of Oceanus**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +oceanus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
