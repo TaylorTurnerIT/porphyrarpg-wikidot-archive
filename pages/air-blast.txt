@@ -1,0 +1,6 @@
+title:Air Blast
+**Air Blast**
+**Element** air; **Type** simple blast (Sp); **Level** —; **Burn** 0
+**Blast Type** physical; **Damage** bludgeoning
+
+You batter a single foe with a gust of air.
