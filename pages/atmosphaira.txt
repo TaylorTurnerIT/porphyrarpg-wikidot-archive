@@ -20,3 +20,8 @@ __Infusions__
 **Basic** You gain a +2 bonus on [[[Acrobatics]]] checks and a +2 bonus on saving throws against air or electricity.
 **Improved** You can use [[[air walk]]] once per day as a spell‑like ability.
 **Greater** You can use [[[wind walk]]] once per day as a spell‑like ability.
+-----
+**Monsters of Atmosphaira**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +atmosphaira" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
