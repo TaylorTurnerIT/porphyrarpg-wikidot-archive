@@ -1,0 +1,8 @@
+title:Potion Of Sleep
+**Potion of Sleep (DC 16)**
+Faint enchantment; **CL** 1st
+**Slot** none; **Price** 50 gp; **Weight** —
+__Description__
+The smokey liquid in this vial has an ethereal quality. When you drink the liquid, if you possess 4 HD or fewer you fall asleep immediately for 1 minute. If forced to drink the liquid, you may make a Fortitude save (DC 11) to negate its effect.
+__Construction__
+[[[Brew Potion]]]; [[[sleep]]]; **Cost** 25 gp, 5 craft
