@@ -1,0 +1,6 @@
+title:Air Shroud, Greater
+**Air Shroud, Greater** 
+**Element** air; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite** [[[air shroud]]]
+
+Your air shroud improves, granting you the benefits of life bubble. When you accept burn to grant the benefit to others, the benefit lasts until the next time your burn is removed.
