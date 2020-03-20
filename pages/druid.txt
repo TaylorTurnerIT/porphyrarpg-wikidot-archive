@@ -1,0 +1,63 @@
+title:Druid
+**Druid**
+Within the purity of the elements and the order of the wilds lingers a power beyond the marvels of civilization. Furtive yet undeniable, these primal magics are guarded over by servants of philosophical balance known as druids. Allies to beasts and manipulators of nature, these misunderstood protectors of the wild strive to shield their lands from all who would threaten them and prove the might of the wilds to those who lock themselves behind city walls. Rewarded for their devotion with incredible powers, druids gain unparalleled shape-shifting abilities, the companionship of mighty beasts, and the power to call upon nature's wrath. The mightiest temper powers akin to storms, earthquakes, and volcanoes with primeval wisdom long abandoned and forgotten by civilization.
+
+**Role:** While some druids might keep to the fringe of battle, allowing summoned creatures to fight while they confound foes with the powers of nature, others transform into deadly beasts and savagely wade into combat. Druids worship personifications of elemental forces, natural powers, or nature itself. Typically this means devotion to a nature deity, though druids are just as likely to revere vague spirits, animalistic demigods, or even specific awe-inspiring natural wonders.
+
+**Hit Die:** d8
+**Starting Gold:** 140 gp
+
+**Class Skills**
+Your class skills are [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis), [[[Diplomacy]]] (Int), [[[Handle Animal]]] (Wis/Cha), [[[Heal]]] (Wis), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (local) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (religion) (Int), [[[Knowledge]]] (planes) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Scrutiny]]] (Int/Wis), [[[Spellcraft]]] (Int), and [[[Survival]]] (Wis).
+**Skill Ranks per Level:** 4 + Int modifier.
+
+**Table: Druid**
+||~ Level||~ BAB||~ 	Fort||~ Ref||~ Will||~ Special||||||||||||||||||~ Spells||
+||||||||||||~ ||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||~ 7th||~ 8th||~ 9th||
+||1||	+0||	+2||	+0||	+2||	Nature sense, orisons, spontaneous casting, summon nature’s ally I||3||2||--||--||--||--||--||--||--||--||
+2	+1	+3	+0	+3	Favored terrain (1st), terrain stride	4	3	--	--	--	--	--	--	--	--
+3	+2	+3	+1	+3	Magic expansion, summon nature’s ally II	4	3	2	--	--	--	--	--	--	--
+4	+3	+4	+1	+4	Resist nature’s lure	4	4	3	--	--	--	--	--	--	--
+5	+3	+4	+1	+4	Summon nature’s ally III	4	4	3	2	--	--	--	--	--	--
+6	+4	+5	+2	+5	Bonus feat, magic expansion	4	4	4	3	--	--	--	--	--	--
+7	+5	+5	+2	+5	Favored terrain (2nd), summon nature’s ally IV	4	5	4	3	2	--	--	--	--	--
+8	+6	+6	+2	+6	Venom immunity	4	5	4	4	3	--	--	--	--	--
+9	+6	+6	+3	+6	Magic expansion, summon nature’s ally V	4	5	5	4	3	2	--	--	--	--
+10	+7	+7	+3	+7	Bonus feat	4	5	5	4	4	3	--	--	--	--
+11	+8	+7	+3	+7	Summon nature’s ally VI	4	5	5	5	4	3	2	--	--	--
+12	+9	+8	+4	+8	Favored terrain (3rd), magic expansion	4	5	5	5	4	4	3	--	--	--
+13	+9	+8	+4	+8	A thousand faces, summon nature’s ally VII	4	5	5	5	5	4	3	2	--	--
+14	+10	+9	+4	+9	Bonus feat	4	5	5	5	5	4	4	3	--	--
+15	+11	+9	+5	+9	Magic expansion, summon nature’s ally VIII	4	5	5	5	5	5	4	3	2	--
+16	+12	+10	+5	+10	Timeless body	4	5	5	5	5	5	4	4	3	--
+17	+12	+10	+5	+10	Favored terrain (4th), summon nature’s ally IX	4	5	5	5	5	5	5	4	3	2
+18	+13	+11	+6	+11	Bonus feat, magic expansion,	4	5	5	5	5	5	5	4	4	3
+19	+14	+11	+6	+11	Gate	4	5	5	5	5	5	5	5	4	3
+20	+15	+12	+6	+12	Home ground	4	5	5	5	5	5	5	5	4	4
+ 
+Class Features
+The following are class features of the druid.
+Weapon and Armor Proficiency: You are proficient with weapons (simple, shortbow, longbow), natural weapons, armor (light, medium) and shields (except tower shields). You will not wear metal armor or use metal shields.
+Bonus Languages: Your bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her race.
+   You also know Druidic, a secret language known only to druids, which you learn upon becoming a 1st-level druid. Druids are forbidden to teach this language to nondruids.
+Nature Sense (Ex): You gain a bonus on Knowledge (nature) and Survival checks equal to ½ your level (minimum +1).
+Orisons (Wis): You can prepare a number of orisons, or 0th-level spells, each day, as noted on Table: Druid under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
+Spells (Wis): You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, and all spells with animal, healing, polymorph, and wood descriptors. You must choose and prepare your spells in advance.
+To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a your spell is 10 + the spell level + your Wisdom modifier.
+Like other spellcasters, you can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on Table: Druid. In addition, you receive bonus spells per day if you have a high Wisdom score (see p. 8).
+Your spells are stored within your spellbook (often referred to as a prayerbook by the faithful) which must be on hand when your spells are being prepared.
+Spellbook: You begin play with a spellbook containing any 0th-level spells plus three 1st-level spells from your spell list. You also select a number of additional 1st-level spells equal to your Wisdom modifier from your spell list to add to the spellbook. At each new level, you gain two new spells of any spell level or levels that you can cast (based on your new level) for you spellbook. Additionally, at each new spell level you add your domain spells to your spellbook (including 1st level). At any time, you can also add spells found in other spellbooks or scrolls to your own. You can only add a spell to your spellbook if it is on your spell list.
+Spontaneous Casting (polymorph): You can channel stored spell energy into polymorph spells that you haven’t prepared ahead of time. You can “lose” a prepared spell in order to cast any polymorph spell of the same level or lower. While under the effects of a polymorph spell, you may still speak normally and cast spells you have prepared.
+Summon Nature’s Ally I (Sp; summon; Wis): At 1st level, you can cast summon nature’s ally I as a spell-like ability a number of times per day equal to 3 + your spellcasting modifier. Drawing on this ability uses up the same power you would use to cast any summoning spell. As a result, you can use this ability only when you do not have another spell with the summon descriptor active. You can cast this spell as a standard action, and the creatures remain for 1 minute per level. At 3rd level, and every 2 levels thereafter, the power of this ability increases by 1 spell level, allowing him to summon more powerful creatures (to a maximum of summon nature’s ally IX at 17th level). At 19th level, this ability can be used as gate or summon nature’s ally IX. If used as gate, you must pay any required material components. 
+Favored Terrain (Ex): At 2nd level, you may select a type of terrain from the list of terrains in Monsters of Porphyra 3 (reprinted below). You gain a +2 bonus on initiative checks and Knowledge (geography), Perception, Stealth, and Survival skill checks when you are in this terrain. When you travel through your favored terrain you leaves no trail and cannot be tracked if you do not wish.
+   At 7th level and every five levels thereafter, you may select an additional favored terrain. In addition, at each such interval, the skill bonus and initiative bonus in any one favored terrain (including the one just selected, if so desired), increases by +2.
+Terrain: cold, desert, forest, hills, jungle, magic-dead regions, marine, mountains, plains, porphyrite fields, Realm Between, Realms Beyond, Realms Within, ruins, swamp, underground, urban, void
+Terrain Stride (Ex): Starting at 2nd level, you may move through difficult terrain while in your favored terrain at your normal speed and without taking damage or suffering any other impairment. 
+Magic Expansion (Ex): At 3rd, 6th, 9th, 12th, 15th, and 18th level, you may add one of the following descriptors to your list of spells that you know:
+Descriptors: air, disease, earth, fire, metal, negative energy, poison, positive energy, water, weather, wood
+Resist Nature's Lure (Ex): Starting at 4th level, you gain a +4 bonus on saving throws against the spell-like and supernatural abilities of fey as well as against any effect with the wood descriptor.
+Bonus Feat: At level 6th, 10th, 14th, and 18th level, you gain a bonus General, Item Creation, or Metamagic feat for which you meet the prerequisites.
+Venom Immunity (Ex): At 9th level, you gain immunity to all poisons.
+A Thousand Faces (Su; polymorph): At 13th level, you gain the ability to change you appearance at will, as if using the alter self spell, but only while in her normal form.
+Timeless Body (Ex): After attaining 16th level, you no longer take ability score penalties for aging and cannot be magically aged. Any penalties you have already incurred are removed. You no longer die from old age. 
+Home Terrain (Su): At 20th level, you know every living thing in your favored terrain. You gain a +8 bonus to Diplomacy checks within your favored terrains. In addition, while in your favored terrains, you gain a +4 bonus to you caster level and you no longer draw attacks of opportunity when spellcasting.
