@@ -20,19 +20,12 @@ __Statistics__
 **Str** 18, **Dex** 19, **Con** 14, **Int** 14, **Wis** 15, **Cha** 15
 **Base Atk** +7; **CMB** +12; **CMD** 27
 **Feats** [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Wind Stance]]]
-**Skills**
-
- Appraise +12, Craft (any one) +12, Fly +20, Knowledge (planes) +12, Perception +12, Sense Motive +12, Spellcraft +12, Stealth +10
-
+**Skills** [[[Acrobatics]]] +14, [[[Knowledge]]] (planes) +12, [[[Knowledge]]] (history) +12, [[[Perception]]] +12, [[[Sense Motive]]] +12, [[[Spellcraft]]] +12
 **Languages** Aquan, Auran, Common, Ignan, Terran; [[[telepathy]]]
 __Ecology__
 **Environment** Realms Within ([[[Atmosphaira]]])
 **Organization** solitary, pair, company (3–6), or band (7–10)
 **Treasure Value** 1,235 gp plus masterwork scimitar
-
-SPECIAL ABILITIES
-
-Air Mastery (Ex) Airborne creatures take a –1 penalty on attack and damage rolls against a djinni.
 
 The djinn (singular djinni) are genies from the Plane of Air. They are said to be made of the stuff of clouds, with the strength of the mightiest storms. A djinni is about 10 feet tall and weighs about 1,000 pounds.
 
