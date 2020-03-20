@@ -20,7 +20,7 @@ __Statistics__
 **Str** 16, **Dex** 19, **Con** 16, **Int** 25, **Wis** 20, **Cha** 19
 **Base Atk** +9; **CMB** +12; **CMD** 30
 **Feats** [[[Combat Casting]]], [[[Combat Expertise]]], [[[Combat Reflexes]]], [[[Iron Will]]], [[[Weapon Focus]]] (bite)
-**Skills** [[[Acrobatics]]] +12, [[[Appraise]]] +12, [[[Deception]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (all) +14, [[[Perception]]] +15, [[[Sense Motive]]] +12, [[[Stealth]]] +11, [[[Use Magic Device]]] +9
+**Skills** [[[Acrobatics]]] +12, [[[Deception]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (any six) +14, [[[Perception]]] +15, [[[Sense Motive]]] +12, [[[Stealth]]] +11, [[[Use Magic Device]]] +9
 **Languages** Abyssal, Aklo, Aquan, Celestial, Common, Draconic, Giant, Infernal; telepathy
 **SQ** cooperative scrying, hive mind
 __Ecology__
