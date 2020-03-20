@@ -5,7 +5,7 @@ Small outsider ([[[earth]]], [[[earth]]])
 __Defense__
 **AC** 17, flat-footed 14 
 (+2 Dex, +1 dodge, +3 natural, +1 size)
-**HP** 19 (3d10+3); **fast healing** 2 (magma or lave)
+**HP** 19 (3d10+3); **fast healing** 2 (magma or lava)
 **Fort** +2, **Ref** +5, **Will** +3
 **DR** 5/magic; **Immune** acid, fire
 __Offense__
@@ -21,7 +21,7 @@ __Statistics__
 **Skills** [[[Deception]]] +8, [[[Knowledge]]] (planes) +4, [[[Perception]]] +6, [[[Stealth]]] +12
 **Languages** Auran, Common
 __Ecology__
-**Environment** Realms Within ([[[Ignatius]]])
+**Environment** Realms Within ([[[Ignatius]]], [[[Lithanos]]])
 **Organization** solitary, pair, gang (3–6), mob (7–12)
 **Treasure Value** 800 gp
 __Special Abilities__
