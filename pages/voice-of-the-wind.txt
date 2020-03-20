@@ -1,0 +1,6 @@
+title:Voice Of The Wind
+**Voice of the Wind** 
+**Element** air; **Type** utility (Sp); **Level** 1; **Burn** 0
+**Saving Throw** none; **Spell Resistance** yes
+
+When you whisper, you can have the wind carry your voice to the ears of anyone you can see within 120 feet, as if they were one of the targets of a [[[message]]] spell you cast. Alternatively, you can send your voice to a distant location as if casting [[[whispering wind]]].
