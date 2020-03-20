@@ -1,7 +1,7 @@
 title:Caulborn
 **Caulborn (CR 7)**
 Medium [[[outsider]]]
-**Init** 14; **Senses** [[[blindsense]]] 60 ft., [[[darkvision]]], [[[thoughtsense]]]; **Notice 25
+**Init** 14; **Senses** [[[blindsense]]] 60 ft., [[[darkvision]]], [[[thoughtsense]]]; **Notice** 25
 __Defense__
 **AC** 19, flat-footed 15 
 (+4 deflection, +4 Dex, +1 natural)
@@ -32,7 +32,7 @@ __Special Abilities__
 **Cooperative Scrying (Sp; scrying; Cha)** Three or more caulborn joining hands can scry on a place or creature as if using the [[[scrying]]] spell (W-DC 20), but with no limit to the spell's duration so long as at least three of the caulborn involved continue to join hands and concentrate. This ability functions at CL 7th (or at the highest CL available to the most powerful caulborn in the group).
 **Hive Mind (Ex)** As long as there are at least two caulborn within 300 feet of each other, if one caulborn in the group is aware of a particular danger, they all are. No caulborn in a group is considered flanked or flat-footed unless all of them are.
 **Psychic Deflection (Su)** A caulborn adds its Charisma modifier as a deflection bonus to its AC. The caulborn loses this bonus when unconscious.
-**Thoughtsense (Su)** A caulborn notices and locates living, conscious creatures within 60 feet, just as if it possessed the blindsight ability. Spells such as nondetection or mind blank make an affected creature undetectable by this sense.
+
 
 Caulborn are a race of telepathic prophets and historians who subsist on the psychic energy of others. They wander the planes in search of new facts and concepts to add to the pulsating brain-sacks that serve as their collective memories. When a band of caulborn find a particularly interesting site, they settle down to dwell there for many years until they feel that they have learned all there is to know about the location.
 
