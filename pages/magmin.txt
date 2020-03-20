@@ -1,0 +1,39 @@
+title:Magmin
+**Magmin (CR 3)**
+Small [[[outsider]]] ([[[elemental]]], [[[fire]]])
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 17
+**Aura** searing aura (20 ft., F-DC 14)
+__Defense__
+**AC** 17, flat-footed 17 
+(+6 natural, +1 size)
+**HP** 30 (4d10+8)
+**Fort** +3, **Ref** +4, **Will** +6
+**DR** 5/magic; **Immune** elemental traits, fire
+__Offense__
+**Speed** 30 ft.
+**Melee** slam +7 (1d6+2 plus 1 fire and burn)
+**Special Attacks** burn (1d6, R-DC 14)
+__Statistics__
+**Str** 15, **Dex** 11, **Con** 15, **Int** 8, **Wis** 10, **Cha** 10
+**Base Atk** +4; **CMB** +5; **CMD** 15
+**Feats** [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +7, [[[Athletics]]] +9, [[[Perception]]] +7, [[[Sense Motive]]] +7, [[[Stealth]]] +11
+**Languages** Ignan
+**SQ** heated flesh
+__Ecology__
+**Environment** Realms Within ([[[Ignatius]]])
+**Organization** solitary or gang (2–8)
+**Treasure Values** 800 gp
+__Special Abilities__
+**Heated Flesh (Ex; fire; Con)** Any metal weapon striking a magmin must succeed at a DC 14 Fortitude save or melt and gain the broken condition. Another strike by the same weapon causes the metal weapon to be destroyed if it fails a second save. Wood weapons are destroyed after only one failed save. Unarmed and natural attacks made against the magmin deal 1 point of fire damage to the attacker. 
+Searing Aura (Ex; fire; Con) A magmin radiates extremely high temperatures, and any creature that starts its turn within 20 feet of a magmin must succeed at a DC 14 Fortitude save or take 1d6 points of fire damage. 
+
+While magmins populate the Plane of Fire, they sometimes slip through elemental rifts into the Material Plane. These rifts usually occur in places of searing heat, such as volcanoes or underground rivers of magma, or in places of strong, unpredictable magic. The latter scenario usually results in more problematic entrances, as magmins tend to accidently set fire to any nearby flammable objects.
+
+Though not courageous, these small outsiders still make formidable foes against any creature without resistance to their intense heat. Their touch incinerates clothing, and creatures that strike their bodies with steel run the risk of reducing their weapons to slag. Magmins' best defense in their homes on the Plane of Fire is in their sheer numbers. Their settlements, dotted with magma pools and leaping geysers of molten rock, teem with staggering numbers of the creatures.
+
+Magmins are paranoid and untrusting. Always fearful of the larger denizens of the Plane of Fire, magmins harangue any interlopers with dozens of questions, asking where they are going, where they came from, and what they are doing near the magmins' precious magma pools. If travelers' answers are unsatisfactory, the magmins try to shuffle the creatures off as quickly as possible. Those who refuse to leave risk being thrown into a pool of liquid rock.
+
+Magmins take great pride in the cultivation of their magma pools. Each magma pool has a different purpose, such as bathing, cooking meals, or relaxation. Magmins add minerals and salts to these pools to properly season them for their intended uses. Cooking pools (sometimes called "murder pools" by strangers) burn hotter than most others, and relaxation pools are generally darker than bathing pools.
+
+Upon reaching adulthood, magmins stand 4 feet tall, their dense compositions giving them a weight of 300 pounds.
