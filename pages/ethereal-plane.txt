@@ -22,3 +22,8 @@ Plane, against creatures native to the Ethereal Plane, or against creatures on t
 **Improved** Your sense of sight on the Ethereal Plane improves greatly, and you can see clearly in the Ghost World. You can
 gain nourishment and water from ectoplasm as if it were a tasteless food, and once per day you can use [[[ectoplasmic snare]]] as a spell-like ability.
 **Greater** You can step from reality into the In-Between to travel and explore. Once per day you can use [[[ethereal jaunt]]] as a spell-like ability.
+-----
+**Monsters of Ethereal Plane**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +ethereal-plane" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
