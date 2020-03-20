@@ -1,0 +1,7 @@
+title:Thundering Infusion
+**Thundering Infusion** 
+**Element** air; **Type** substance infusion; **Level** 1; **Burn** 1
+**Associated Blasts** [[[electric blast]]], [[[thunderstorm blast]]]
+**Saving Throw** Fortitude negates
+
+Your lightning brings with it a peal of thunder. Whenever your infused blast hits a foe and penetrates spell resistance, that foe becomes deafened, even if the blast doesn't deal damage.
