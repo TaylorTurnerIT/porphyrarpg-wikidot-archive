@@ -1,0 +1,7 @@
+title:Thunderstorm Blast
+**Thunderstorm Blast**
+**Element** air; **Type** composite blast (Sp); **Level** —; **Burn** 2
+**Prerequisites** primary element (air), expanded element (air)
+**Blast Type** physical; **Damage** half bludgeoning, half electricity
+
+You batter a single foe with a gust of air crackling with electricity.
