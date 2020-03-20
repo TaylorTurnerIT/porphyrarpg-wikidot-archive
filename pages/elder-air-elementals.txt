@@ -1,0 +1,34 @@
+title:Elder Air Elementals
+**Elder Air Elemental (CR 11)**
+Huge [[[outsider]]] ([[[air]]], [[[elemental]]])
+**Init** 25; **Senses** [[[darkvision]]]; **Notice** 29
+__Defense__
+**AC** 28, flat-footed 16; +4 vs. AoO 
+(+11 Dex, +1 dodge, +8 natural, –2 size)
+**HP** 152 (16d10+64)
+**Fort** +9, **Ref** +21, **Will** +10
+**DR** 10/—; **Immune** elemental traits
+__Offense__
+**Speed** fly 100 ft.
+**Melee** 2 slams +25 (2d8+9)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[air mastery]]], dextrous attacks, whirlwind (R-DC 27)
+__Statistics__
+**Str** 28, **Dex** 33, **Con** 18, **Int** 10, **Wis** 11, **Cha** 11
+**Base Atk** +16; **CMB** +27; **CMD** 49
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +30, [[[Escape Artist]]] +30, [[[Knowledge]]] (nature) +19, [[[Knowledge]]] (planes) +19, [[[Perception]]] +19, [[[Stealth]]] +22
+**Languages** Auran
+__Ecology__
+**Environment** Realms Within ([[[Atmosphaira]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+
+Air elementals are fast, flying creatures made of living air. Primitive and territorial, they resent being summoned or doing the bidding of mortals, and much prefer to spend their time on the Plane of Air, swooping and racing through the endless skies.
+
+Although all air elementals of a similar size have identical statistics, the exact appearance of an air elemental can vary wildly between individuals. One might be an animated vortex of wind and smoke, while another might be a smoky bird-like creature with glowing eyes and wind for wings.
+
+An air elemental prefers to attack flying or otherwise airbone targets, not only because its mastery over flight gives it a slight advantage, but also because it detests the thought of having to touch the ground. An air elemental can move underwater, and although it is an elemental and thus runs no risk of drowning, it has no ranks in Swim and loses much of its speed and mobility when underwater.
+
+||~ Elemental||~ Height||~ Weight||~ 	Whirlwind Save DC	||~ Whirlwind Height ||
+||Elder||40 ft.||	12 lbs.||	27||	10–60 ft.||
