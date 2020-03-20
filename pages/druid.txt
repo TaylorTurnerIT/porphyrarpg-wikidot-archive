@@ -33,14 +33,19 @@ Your class skills are [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis), [[[Diplom
 ||17||+12||+10||+5||+10||Favored terrain (4th), summon nature’s ally IX||4||5||5||5||5||5||5||3||2||
 ||18||+13||+11||+6||+11||Bonus feat, magic expansion||4||5||5||5||5||5||5||4||4||3||
 ||19||+14||+11||+6||+11||Gate||4||5||5||5||5||5||5||5||4||	3||
-||20||+15	+12	+6	+12	Home ground	4	5	5	5	5	5	5	5	4	4
+||20||+15||+12||+6||+12||Home ground||4||5||5||5||5||5||5||5||4||4||
  
-Class Features
+**Class Features**
 The following are class features of the druid.
-Weapon and Armor Proficiency: You are proficient with weapons (simple, shortbow, longbow), natural weapons, armor (light, medium) and shields (except tower shields). You will not wear metal armor or use metal shields.
-Bonus Languages: Your bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her race.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, shortbow, longbow), natural weapons, armor (light, medium) and shields (except tower shields). You will not wear metal armor or use metal shields.
+
+**Bonus Languages:** Your bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her race.
+
    You also know Druidic, a secret language known only to druids, which you learn upon becoming a 1st-level druid. Druids are forbidden to teach this language to nondruids.
-Nature Sense (Ex): You gain a bonus on Knowledge (nature) and Survival checks equal to ½ your level (minimum +1).
+
+**Nature Sense (Ex):** You gain a bonus on [[[Knowledge]]] (nature) and [[[Survival]]] checks equal to ½ your level (minimum +1).
+
 Orisons (Wis): You can prepare a number of orisons, or 0th-level spells, each day, as noted on Table: Druid under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
 Spells (Wis): You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, and all spells with animal, healing, polymorph, and wood descriptors. You must choose and prepare your spells in advance.
 To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a your spell is 10 + the spell level + your Wisdom modifier.
