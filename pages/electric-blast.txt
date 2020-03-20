@@ -1,0 +1,6 @@
+title:Electric Blast
+**Electric Blast** 
+**Element** air; **Type** simple blast (Sp); **Level** —; **Burn** 0
+**Blast Type** energy; **Damage** electricity
+
+You shoot an arc of electricity to shock a single foe.
