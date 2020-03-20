@@ -1,0 +1,21 @@
+title:Special Materials
+**Special Materials**
+Weapons and armor can be crafted using materials that have innate special properties. If you make a suit of armor or a weapon out of more than one special material, you get the benefit of only the most prevalent material. However, you can build a double weapon with each head made of a different special material.
+
+Each of the special materials described below has a definite game effect. All materials that can be used to create weapons and armor have a base cost. This cost is modified in the following way:
+
+||~ Type of Item||~ Base Cost Multiplier||
+||Light Armor||x1||
+||any shield||x1||
+||Medium Armor||x2||
+||Heavy Armor||x3||
+||Ammunition||x0.1||
+||Light weapon||x1||
+||One-Handed weapon||x2||
+||Two-Handed weapon||x4||
+
+-----
+**Sample Special Materials**
+[[module ListPages category="*" order="title" perPage="20" tags="special-material" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
