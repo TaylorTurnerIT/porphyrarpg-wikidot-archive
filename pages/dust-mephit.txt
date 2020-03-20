@@ -1,17 +1,17 @@
 title:Dust Mephit
 **Mephit, Dust (CR 3)**
-Small outsider ([[[air]]], [[[elemental]]])
+Small outsider ([[[air]]])
 **Init** 16; **Senses** [[[darkvision]]]; **Notice** 16
 __Defense__
 **AC** 17, flat-footed 14 
 (+2 Dex, +1 dodge, +3 natural, +1 size)
 **HP** 19 (3d10+3); **fast healing** 2 (dusty areas)
 **Fort** +2, **Ref** +5, **Will** +3
-**DR** 5/magic; **Immune** elemental traits
+**DR** 5/magic
 __Offense__
 **Speed** 30 ft., fly 50 ft.
 **Melee** 2 claws +5 (1d3+1)
-**Special Attacks** [[[air mastery]]], [[[breath weapon]]] (2/day; 15-foot cone, 1d4 slashing [dust] plus sickened 3 rounds, R-DC 13 for half; +1 racial bonus)
+**Special Attacks** [[[breath weapon]]] (2/day; 15-foot cone, 1d4 slashing [dust] plus sickened 3 rounds, R-DC 13 for half; +1 racial bonus)
 **Spell-Like Abilities** (CL 3rd; caster check +5)
 1/day—[[[summon]]] (level 2, 1 air mephit 25%), [[[wind wall]]]
 1/hour—[[[blur]]]
