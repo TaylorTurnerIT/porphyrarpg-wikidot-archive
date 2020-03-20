@@ -1,0 +1,27 @@
+title:Wysp, Fire
+**Fire Wysp (CR 2)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
+Tiny [[[outsider]]] ([[[elemental]]], [[[fire]]]], [[[wysp]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 17
+**Aura** [[[wysp|resonance]]] (30 ft.)
+__Defense__
+**AC** 14, flat-footed 12
+(+2 Dex, +2 size)
+**HP** 19 (3d10+3)
+**Fort** +2, **Ref** +5, **Will** +4
+**Immune** elemental traits, fire
+__Offense__
+**Speed** 60 ft, fly 20 ft. 
+**Melee** 2 tendrils +9 (1d3+2 plus burn)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** burn (1d6 fire; R-DC 14)
+__Statistics__
+**Str** 10, **Dex** 15, **Con** 12, **Int** 10, **Wis** 13, **Cha** 13
+**Base Atk** +3; **CMB** +3; **CMD** 13 (can't be tripped)
+**Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Deception]]] +7, [[[Intimidate]]] +7, [[[Knowledge]]] (arcana) +6, [[[Perception]]] +7, [[[Sense Motive]]] +7, [[[Stealth]]] +16
+**Languages** Ignan
+**SQ** [[[wysp|living battery]]], [[[wysp|servitor]]]
+__Ecology__
+**Environment** Realms Within ([[[Ignatius]]]), Realms Between ([[[Ethereal Plane]]])
+**Organization** solitary, cloud (3-8), symphony (10-40 plus 1 wysp conductor), or retinue (1-6 plus a powerful elemental creature)
+**Treasure Value** none
