@@ -10,7 +10,7 @@ __Defense__
 **DR** 10/adamantine and magic; **Immune** acid, elemental traits
 __Offense__
 **Speed** 30 ft.
-**Melee** mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 bludgeoning), mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 bludgeoning) or 2 slams +14 (1d4+5 plus 1d6 bludgeoning)
+**Melee** mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 acid), mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 acid) or 2 slams +14 (1d4+5 plus 1d6 acid)
 **Special Attacks** [[[earth mastery]]], beckoning dance, elemental veil
 **Spell-Like Abilities** (CL 9th; caster check +14)
 At will—[[[stoneskin]]] (self only), [[[stone call]]]
