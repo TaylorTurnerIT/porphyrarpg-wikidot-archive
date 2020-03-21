@@ -9,7 +9,7 @@ __Defense__
 **Fort** +2, **Ref** +5, **Will** +3
 **DR** 5/magic; **Immune** elemental traits
 __Offense__
-**Speed** 30 ft., fly 50 ft.
+**Speed** 30 ft.
 **Melee** 2 claws +5 (1d3+1)
 **Special Attacks** [[[breath weapon]]] (2/day; 15-foot cone, 1d8 bludgeoning [rocks], R-DC 13 for half; +1 racial bonus)
 **Spell-Like Abilities** (CL 3rd; caster check +5)
