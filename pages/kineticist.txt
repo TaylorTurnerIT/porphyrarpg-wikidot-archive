@@ -44,7 +44,7 @@ The following are the class features of the kineticist.
 
 [[tabview]]
 [[tab Air]]
-[[include air]]
+[[include air-element]]
 -----
 **Simple Blasts**
 [[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +simple-blast" separate="no"]]
