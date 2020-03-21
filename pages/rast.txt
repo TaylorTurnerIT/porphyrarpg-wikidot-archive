@@ -16,7 +16,7 @@ __Statistics__
 **Str** 14, **Dex** 12, Con 17, Int 3, Wis 13, Cha 12
 **Base Atk** +6; **CMB** +8; **CMD** 19 (can't be tripped)
 **Combat Maneuvers** +4 grapple
-**Feats**[[[Flyby Attack]]], [[[Improved Initiative]]], [[[Weapon Focus]]] (claw)
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Weapon Focus]]] (claw)
 **Skills** [[[Perception]]] +10, [[[Stealth]]] +10
 **Languages** Ignan (cannot speak)
 __Ecology__
