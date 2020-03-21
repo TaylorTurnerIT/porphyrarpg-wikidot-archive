@@ -1,0 +1,10 @@
+title:Hazard
+**Hazards**
+In a dungeon’s damp, dark recesses, molds and fungi thrive. For purposes of spells and other special effects, all slimes, molds, and fungi are treated as plants. Like traps, dangerous slimes and molds have CRs, and characters earn XP for encountering them.
+
+A form of glistening organic sludge coats almost anything that remains in the damp and dark for too long. This kind of slime, though it might be repulsive, is not dangerous. Molds and fungi flourish in dark, cool, damp places. While some are as inoffensive as the normal dungeon slime, others are quite dangerous. Mushrooms, puffballs, yeasts, mildew, and other sorts of bulbous, fibrous, or flat patches of fungi can be found throughout most dungeons.
+-----
+**Hazards of Porphyra**
+[[module ListPages category="*" order="title" perPage="20" tags="hazard" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
