@@ -1,0 +1,37 @@
+title:Cacodaemon
+**Cacodaemon (CR 2)** [[footnote]][[[Bestiary 2]]][[/footnote]]
+Tiny [[[outsider]]] ([[[daemon]]])
+**Init** 14; **Senses** [[[darkvision]]], [[[detect creature]]], [[[detect magic]]]; **Notice** 17
+__Defense__
+**AC** 16, flat-footed 16 
+(+4 natural, +2 size)
+**HP** 19 (3d10+3); **fast healing** 2
+**Fort** +2, **Ref** +5, **Will** +4
+**DR** 5/[[[geranite]]]; **Immune** acid, death, disease, poison; **Resist** cold 10, electricity 10, fire 10
+__Offense__
+**Speed** 5 ft., fly 50 ft.
+**Melee** bite +6 (1d4+1 plus [[[disease]]])
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** soul lock
+**Spell-Like Abilities** (CL 6th; concentration +7)
+Constant—[[[detect creature]]], [[[detect magic]]]
+At will—[[[invisibility]]]
+3/day—[[[lesser confusion]]] (W-DC 12)
+__Statistics___
+**Str** 12, **Dex** 11, **Con** 13, **Int** 8, **Wis** 13, **Cha** 12
+**Base Atk** +3; **CMB** +1; **CMD** 12
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]]
+**Skills** [[[Acrobatics]]] +6, [[[Deception]]] +7, [[[Knowledge]]] (planes) +5, [[[Perception]]] +7, [[[Stealth]]] +14
+**Languages** Abyssal, Common, Infernal; [[[telepathy]]]
+**SQ** [[[change shape]]] (2 of the following forms: lizard, octopus, Small scorpion, venomous snake, [[[polymorph]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Perdition]]])
+**Organization** solitary or swarm (2–10)
+**Treasure Value** 550 gp
+__Special Abilities__
+**Disease (Su; disease; Con)** Cacodaemonia: Bite—injury; save F-DC 12; onset 1 day; track mental; effect standard plus while infected, the cacodaemon can telepathically communicate with the creature over any distance on the same plane; cure 2 consecutive saves.
+**Soul Lock (Su; death)** Once per day as a full-round action, a cacodaemon can ingest the spirit of any sentient creature that has died within the last minute. This causes a soul gem to grow inside of the cacodaemon's gut, which it can regurgitate as a standard action. A soul gem is a fine-sized object with 1 hit point and hardness 2. Destroying a soul gem frees the soul within, though it does not return the deceased creature to life. 
+
+Any [[[daemon]]], [[[devil]]], [[[demon]]] and the like can, as a standard action, ingest a soul gem. Doing so frees the soul within, but condemns it to one of the lower planes (though the soul can be returned to life as normal). The outsider gains fast healing 2 for a number of rounds equal to its Hit Dice.
+
+The least of daemonkind, cacodaemons spawn from eddies of angry, violent, and demented souls amid the mists of Abaddon. Dim-witted but utterly evil, they endlessly seek to cause pain and indulge their hunger for mortal souls. Many more powerful fiends keep cacodaemons as pets, if only to be able to harvest the tiny creatures' soul gems.
