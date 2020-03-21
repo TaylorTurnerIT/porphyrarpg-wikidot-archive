@@ -7,6 +7,6 @@ title:Plane Attunement
 * Benefits against listed outsider as if subject to a constant [[[protection from outsiders]]]
 * If the listed creature (varies according to Plane) succeeds on a melee attack against the warded creature, the offending attacker takes 1d6 points of Strength damage (Fortitude negates).
 
-**Format** perdition attunement (F-DC XX); **Location:** Aura
+**Format** perdition attunement (F/W-DC XX); **Location:** Aura
 -----
 **Perdition:** Wards against [[[agathion|agathions]]]
