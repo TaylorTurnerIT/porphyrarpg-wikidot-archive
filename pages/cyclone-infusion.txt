@@ -2,6 +2,6 @@ title:Cyclone Infusion
 **Cyclone Infusion**
 **Element** air; **Type** form infusion; **Level** 4; **Burn** 3
 **Associated Blasts** [[[air blast]]], [[[blizzard blast]]], [[[sandstorm blast]]], [[[thunderstorm blast]]]
-**Saving Throw (Dex)** Reflex half
+**Saving Throw** Reflex half
 
 You create a circular rush of wind. All creatures and objects within a 20-foot-radius burst centered on you take half your blast's normal amount of damage.
