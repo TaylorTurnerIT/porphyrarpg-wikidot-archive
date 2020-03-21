@@ -20,3 +20,8 @@ __Infusion__
 **Basic** none
 **Improved** none
 **Greater** none
+-----
+**Lands of Porphyra**
+[[module ListPages category="*" order="title" perPage="20" tags="Land" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
