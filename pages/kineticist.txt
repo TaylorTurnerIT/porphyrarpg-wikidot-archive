@@ -66,5 +66,30 @@ The following are the class features of the kineticist.
 [[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion1" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion2" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
 [[/tab]]
+
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion3" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion4" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion5" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion6" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
 [[/tabview]]
