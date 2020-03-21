@@ -72,6 +72,23 @@ As your body becomes more and more suffused with you element, you begin to gain 
 **Infusion Specialization (Ex):** At 5th level, whenever you use one or more infusions with a blast, you reduce the combined burn cost of the infusions by 1. This can't reduce the total cost of the infusions used below 0. She reduces the burn cost by 1 additional point at 8th, 11th, 14th, 17th, and 20th levels.
 
 
+**Metakinesis (Su):** At 5th level, you gain the ability to alter your kinetic blasts as if with metamagic feats by accepting burn. By accepting 1 point of burn, you can empower her kinetic blast (as if using [[[Empower Spell]]]). At 9th level, by accepting 2 points of burn, you can maximize her kinetic blast as if using [[[Maximize Spell]]]. At 13th level, by accepting 3 points of burn, you can quicken her kinetic blast as if using [[[Quicken Spell]]]. At 17th level, by accepting 4 points of burn, you can use your kinetic blast twice with the same standard action, or swift action if you also uses metakinesis to quicken the blast. When you use a double kinetic blast, all modifications, such as metakinesis and infusions, apply to both of the blasts, but the kineticist needs to pay the burn cost only once.
+
+**Internal Buffer (Su):** At 6th level, your study of your body and the elemental forces that course through it allow you to form an internal buffer to store extra energy. The buffer starts empty and doesn't replenish each day, but you can accept 1 point of burn to add 1 point to the buffer as a full-round action, to a maximum of 1 point total. This maximum increases to 2 points at 11th level and to 3 points at 16th level. 
+
+Once you add points to your buffer, they remain indefinitely until you spend them. When you would otherwise accept burn, you can spend 1 point from your buffer to avoid accepting 1 point of burn. You cannot spend more than 1 point from your buffer in this way for a single wild talent. Points spent from the internal buffer don't activate elemental overflow or add to its effects. Similarly, this buffer can be used to exceed the limit on the number of points of burn you can accept in a single turn.
+
+**Expanded Element (Su):** At 7th level, you learn to use another element or expands your understanding of your own element. You can choose any element, including your primary element. You gain one of that element's simple blast wild talents that you do not already possess. You also gain all composite blast wild talents whose prerequisites you meet, as well as the basic wild talent of her chosen expanded element. You don't gain the defense wild talent of the expanded element.
+
+If your expanded element is different from your primary element, you treat your kineticist level as 4 levels lower for the purpose of determining which wild talents you can learn from your expanded element.
+
+If you choose to expand your understanding of an element you already has, you gain an additional utility wild talent or infusion of your choice from that element.
+
+At 15th level, you can either select a new element or expand your understanding of your original element. You can't select the same element you selected at 7th level unless it is your primary element. You gain all the benefits from your new expanded element as listed above. However, if the kineticist selected your primary element as your expanded element at both 7th and 15th levels, your mastery of that element increases. For wild talents of your element, you gain a +1 bonus on manifester checks, damage rolls, caster level, and save DCs.
+
+**Supercharge (Su):** At 11th level, when using gather power as a move action, you can reduce the total burn cost of a single wild talent by 2 points instead of 1. When using gather power for 1 full round, you can reduce the burn cost of a single wild talent by 3 points instead of 2.
+
+
 [[tabview]]
 [[tab Air]]
 [[include aerokinesis]]
