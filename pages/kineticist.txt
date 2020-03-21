@@ -65,6 +65,12 @@ At 5th, 11th, and 17th levels, you can replace one of your infusions with anothe
 
 **Elemental Defense (Su):** At 2nd level, you gain your element's defense wild talent.
 
+**Elemental Overflow (Ex):** At 3rd level, your body surges with energy from your chosen element whenever you accept burn, causing her to glow with a nimbus of fire, weep water from her pores, or experience some other thematic effect. In addition, you receive a bonus on your manifester check with kinetic blasts equal to the total number of points of burn you currently have, to a maximum bonus of +1 for every 3 kineticist levels you possess. You also receive a bonus on damage rolls with you kinetic blast equal to double the bonus on attack rolls. You can suppress the visual effects of elemental overflow by concentrating for 1 full round, but doing so suppresses all of this ability's other benefits, as well. The next time the kineticist uses any wild talent, the visual effects and benefits return instantly.
+
+As your body becomes more and more suffused with you element, you begin to gain more powerful benefits. Starting at 6th level, whenever you has at least 3 points of burn, you gain a +2 size bonus to two physical ability scores of your choice. You also gain a chance to ignore the effects of a critical hit or sneak attack equal to 5% × her current number of points of burn. At 11th level, whenever you have at least 5 points of burn, these bonuses increase to a +4 size bonus to one physical ability score of your choice and a +2 size bonus to each of your other two physical ability scores. At 16th level, whenever you have at least 7 points of burn, these bonuses increase to a +6 size bonus to one physical ability score of your choice, a +4 size bonus to a second physical ability score of your choice, and a +2 size bonus to the remaining physical ability score.
+
+**Infusion Specialization (Ex):** At 5th level, whenever you use one or more infusions with a blast, you reduce the combined burn cost of the infusions by 1. This can't reduce the total cost of the infusions used below 0. She reduces the burn cost by 1 additional point at 8th, 11th, 14th, 17th, and 20th levels.
+
 
 [[tabview]]
 [[tab Air]]
