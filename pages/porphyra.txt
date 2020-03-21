@@ -23,5 +23,5 @@ __Infusion__
 -----
 **Lands of Porphyra**
 [[module ListPages category="*" order="title" perPage="20" tags="Land" separate="no"]]
-# [[[%%name%%|%%title%%]]]
+* [[[%%name%%|%%title%%]]]
 [[/module]]
