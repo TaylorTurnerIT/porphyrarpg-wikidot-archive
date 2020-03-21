@@ -23,5 +23,5 @@ __Infusions__
 -----
 **Monsters of Atmosphaira**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +atmosphaira" separate="no"]]
-# [[[%%name%%|%%title%%]]]
+* [[[%%name%%|%%title%%]]]
 [[/module]]
