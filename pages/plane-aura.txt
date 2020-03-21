@@ -4,7 +4,7 @@ title:Plane Attunement
 * +4 deflection bonus to AC and SR
 * +4 resistance bonus to saves
 * May roll twice to resist any enchantment effect
-* Hedges outsiders 
+* Benefits against listed outsider as if subject to a constant [[[protection from outsiders]]]
 * If the listed creature (varies according to Plane) succeeds on a melee attack against the warded creature, the offending attacker takes 1d6 points of Strength damage (Fortitude negates).
 
 **Format** perdition attunement (F-DC XX); **Location:** Aura
