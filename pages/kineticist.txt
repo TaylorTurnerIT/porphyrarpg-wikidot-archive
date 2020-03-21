@@ -91,5 +91,69 @@ The following are the class features of the kineticist.
 [[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion6" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion7" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion8" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +form-infusion9" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Substance Infusion**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion1" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion2" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion3" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion4" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion5" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion6" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion7" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion8" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +substance-infusion9" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
+
 [[/tab]]
 [[/tabview]]
