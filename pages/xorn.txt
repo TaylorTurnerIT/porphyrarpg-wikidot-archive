@@ -1,0 +1,32 @@
+title:Xorn
+**Xorn (CR 6)**
+Medium [[[outsider]]] ([[[earth]]])
+**Init** 10; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 24
+__Defense__
+**AC** 21, flat-footed 21 
+(+11 natural)
+**HP** 73 (7d10+35)
+**Fort** +5, **Ref** +5, **Will** +5
+**DR** 5/bludgeoning; **Immune** acid, cold, fire, flanking; **Resist** electricity 10
+__Offense__
+**Speed** 20 ft., burrow 20 ft.; [[[earth glide]]]
+**Melee** bite +10 (4d6+3), 3 claws +10 (1d4+3)
+__Statistics__
+**Str** 17, **Dex** 10, **Con** 17, **Int** 10, **Wis** 11, **Cha** 10
+**Base Atk** +7; **CMB** +10; **CMD** 20 (22 vs. trip)
+**Combat Maneuvers** +4 bull rush
+**Feats** [[[Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Athletics]]] +13, [[[Intimidate]]] +10, [[[Knowledge]]] (dungeonering) +10, [[[Perception]]] +14, [[[Stealth]]] +10, [[[Survival]]] +10
+**Languages** Common, Terran
+__Ecology__
+**Environment** Realms Within ([[[Lithanos]]])
+**Organization** solitary, pair, or cluster (3–6)
+**Treasure Value** 2,000 gp (precious metals, gems, and magic gems or jewelry only)
+__Special Abilities__
+**All-Around Vision (Ex)** A xorn sees in all directions at the same time, giving it a +4 racial bonus on Perception checks. A xorn cannot be flanked.
+
+Strange creatures as big around as they are tall, xorns have little interest in natives of [[[Porphyra]]]—except for the gems and precious metals they might be carrying. Lurking beneath the surface for what might seem long stretches of time to humans, a xorn might wait months, even years, for the right treat to come along, assaulting the being carrying its favorite meal, such as a certain gemstone or the right sort of silver. Adventurers who frequent regions inhabited by xorns often carry with them small chunks of raw ore or relatively inexpensive gemstones or crystals to use as bribes. While the price of a gemstone or piece of metal is often in direct proportion to the object's flavor and desirability as a meal, most xorns are quite gluttonous and prefer quantity over quality when it comes to food
+
+Treasure found carried by a xorn or stashed in its lair amounts to little more than snacks set aside for another day. An offering of a particularly delicious (and expensive) jewel or piece of precious metal can swiftly secure a xorn's temporary allegiance. Since xorns can swim through solid rock with ease, they make excellent guides in underground regions.
+
+Xorns grow in size as they age. The youngest xorns are approximately 3 feet in size, and can be represented by applying the young simple template to the statistics presented here. The most commonly encountered xorns are about 5 feet tall (and wide), while the largest are 8 feet or more and weigh upward of 9,000 pounds. These elder xorns are giant advanced xorns, but some even greater xorns exist as well, with upward of 15 Hit Dice.
