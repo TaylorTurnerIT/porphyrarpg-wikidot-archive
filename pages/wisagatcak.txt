@@ -1,0 +1,40 @@
+title:Wisagatcak
+**Wisagatcak (CR 14)**[[footnote]] [[[Planar Adventures]]] [[/footnote]]
+Small [[[outsider]]]
+**Init** 17; **Senses** [[[see in blackness]]], [[[tremorsense]]] 30 ft.; **Notice** 34
+**Aura** insidious whispers (60 ft., W-DC 23)
+__Defense__
+**AC** 30, flat-footed 22; **SR** 23 
+(+7 Dex, +1 dodge, +11 natural, +1 size)
+**HP** 200 (16d10+112)
+**Fort** +14, **Ref** +17, **Will** +15
+**DR** 10/[[[blood crystal]]]; **Immune** cold
+__Offense__
+**Speed** 50 ft., burrow 20 ft., climb 40 ft.
+**Melee** bite +22 (1d8+5 plus weakness), gore +22 (2d4+5), 4 talons +22 (1d6+5)
+**Special Attacks** [[[rake]]] (2 talons, 1d6+5), ravage flesh
+**Spell-Like Abilities** (CL 14th; caster check +19)
+At will—[[[dimension door]]], [[[whispering wind]]]
+3/day—[[[air walk]]], [[[azimuths-freezing-sphere|Azimuth's freezing sphere]]] (R-DC 21)
+1/day—[[[polar ray]]], [[[wall of ice]]]
+__Statistics__
+**Str** 21, **Dex** 24, **Con** 25, **Int** 18, **Wis** 20, **Cha** 21
+**Base Atk** +16; **CMB** +20; **CMD** 38 (48 vs. trip)
+**Combat Maneuvers** +4 trip
+**Feats** [[[Acrobatic Steps]]], [[[Combat Expertise]]], [[[Combat Reflexes]]], [[[Dodge]]], [[[Great Fortitude]]], [[[Improved Trip]]], [[[Lunge]]], [[[Nimble Moves]]]
+**Statistics** 
+**Skills** [[[Acrobatics]]] +26, [[[Athletics]]] +24, [[[Bluff]]] +24, [[[Intimidate]]] +24 [[[Knowledge]]] (arcana) +23, [[[Knowledge]]] (planes) +23, [[[Perception]]] +24, [[[Sense Motive]]] +24, [[[Stealth]]] +30, [[[Survival]]] +24
+**Languages** Common, Infernal; telepathy
+__Ecology__
+**Environment** arctic, Realms Beyond ([[[Nine Hells]]], [[[Seven Circles]]])
+**Organization** solitary or wave (2–8)
+**Treasure Value** 15,000 gp
+__Special Abilities__
+**Insidious Whispers (Su; insanity, mind; Cha)** The wisagatcak relentlessly assaults intelligent creatures within 60 feet with an onslaught of telepathic whispering consisting of dark temptations and horrifying promises that can drive victims mad. If a creature begins its turn within the area of a wisagatcak’s insidious whispers, it must succeed at a DC 23 Will save or take 1 point of Wisdom damage. Once a creature  takes 4 points of Wisdom damage from insidious whispers (from one or multiple overlapping auras), it becomes afflicted with [[[paranoia]]]. A character suffering from paranoia is immune to further Wisdom damage from insidious whispers. 
+**Ravage Flesh (Su)** If a wisagatcak hits a target with at least three of its attacks, it can attempt to rake the foe. Once a wisagatcak
+has raked a foe, it can automatically attempt to rake that foe in the following round and gains a +4 bonus on attack and damage rolls with its rake attacks. If a wisagatcak successfully damages the same foe with its rake attack in 2 successive rounds, it gains the effects of [[[haste]]] in the following round. 
+**Weakness (Su; Con)** A creature bitten by a wisagatcak must succeed at a DC 25 Fortitude save or take 1 point of Strength drain. 
+
+Though wisagatcaks do not have a true hive mind, waves of these creatures are intimidatingly coordinated when hunting prey. Although they are outsiders and do not need to feed to survive, wisagatcaks enjoy the taste of warm flesh. A single wisagatcak can reduce a human body to its skeleton with unsettling speed.
+
+A wisagatcak has a leg span of 5 feet and weighs 60 pounds.
