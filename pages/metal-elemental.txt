@@ -3,3 +3,30 @@ title:Metal Elemental
 Metal elementals are the embodiment of metal, with all the strength and flexibility of that element. Most seem to be made from liquid iron or steel, since these are the most common metals in use by humanity and the appearance and form of an elemental are always, to some extent, shaped by the expectations of the observer. Some regions, however, are home to brass or bronze metal elementals. In any case, all metal elementals are capable of absorbing any type of metal, whatever they appear to be made from themselves.
 
 Though philosophers would say that the NewGod Wars was a terrible event for all sides, they would have to concede that the metal elementals had a very good war. Using Erkusaa as an ally port, metal elementals were able to move easily into the Clandoms of the Fourlands and hold back the expansion of the deist forces from both Mount Xoa and Morah’Silvanath. Those territories experienced no growth during the war.
+
+**Metal Elemental**
+Outsider ([[[elemental]]], [[[metal]]])
+**Skills** Metal elementals gain a +4 racial bonus on Perception checks
+**Languages** Koinkin
+__Ecology__
+**Environment** Realms Within ([[[The Forge]]])
+**Organization** solitary, pair, or gang (3-8)
+**Treasure** none
+__Special Abilities__
+**Absorb (Ex; Str)** Any time a metal elemental is struck or touched by a metal object, the elemental can draw the object into its body. It heals 1d4 hit points per full 4 lbs. of object weight. The wielder may make a Reflex save to avoid the absorption, and if the object is magical it can make a Fortitude save as well to avoid being drawn in.
+**Extrude (Ex)** A metal elemental can create slam attacks of a variety of shapes. It can change its slam damage from bludgeoning to piercing or slashing as a swift action.
+**Metal Mastery (Ex)** Creatures wielding metal weapons or wearing metal armor take a -1 penalty to attack and damage rolls against a metal elemental.
+
+||~ Elemental||~ Height||~ Weight||
+||Small||4 ft.||130 lbs.||
+||Medium||8 ft.||1,250 lbs.||
+||Large||16 ft.||10,000 lbs.||
+||Huge||22 ft.||80,000 lbs.||
+||Greater||26 ft.||90,000 lbs.||
+||Elder||30 ft.||99,000 lbs.||
+
+-----
+**Common Metal Elementals**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +metal +elemental" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
