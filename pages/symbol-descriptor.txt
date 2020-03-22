@@ -1,2 +1,2 @@
 title:Symbol Descriptor
-These spells allow you to scribe a potent rune of power upon a surface. Once triggered, the symbol becomes active and glows, lasting for 10 minutes per caster level or until is has exhausted its power.
+These spells allow you to scribe a potent rune of power upon a surface. Once triggered, the symbol becomes active and glows, lasting for 10 minutes per caster level or until is has exhausted its power. A creature that enters the area while the symbol of death is active is subject to its effect, whether or not that creature was in the area when it was triggered. A creature need save against the symbol only once as long as it remains within the area, though if it leaves the area and returns while the symbol is still active, it must save again.
