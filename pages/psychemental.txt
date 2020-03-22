@@ -7,28 +7,17 @@ __Defense__
 **AC** 19, flat-footed 14; +4 vs. AoO; **SR** 18
 (+3 deflection, +4 Dex, +1 dodge, +1 size)
 **HP** 82 (11d10+22)
-
-Fort +7, Ref +11, Will +11
-
-Defensive Abilities incorporeal; SR 19
-
-OFFENSE
-
-Speed fly 60 ft. (perfect)
-
-Melee incorporeal touch +16 (mindwipe)
-
-Special Attacks mass erasure (DC 19), mindwipe (DC 18)
-
-Psychic Magic (CL 8th; concentration +11)
-
-20 PE —cognitive block (3 PE, DC 16), ego whip I (3 PE, DC 16), mind probe (4 PE, DC 17), mind thrust III (3 PE, DC 16), possession (5 PE, DC 18), synaptic pulse (3 PE, DC 16), thought shield III (4 PE, DC 17)
-
-STATISTICS
-
-Str —, Dex 19, Con 14, Int 15, Wis 18, Cha 17
-
-Base Atk +11; CMB +14; CMD 28
+**Fort** +7, **Ref** +11, **Will** +11
+**Defensive Abilities** incorporeal
+__Offense__
+**Speed** fly 60 ft.
+**Melee** incorporeal slam +19 (mindwipe)
+**Special Attacks** mass erasure (W-DC 19), mindwipe (W-DC 18)
+**Psychic Magic** (CL 8th; caster check +11)
+20 PE—[[[cognitive block]]] (3 PE, W-DC 16), [[[ego whip I]]] (3 PE, DC 16), [[[mind probe]]] (4 PE, DC 17), [[[mind thrust III]]] (3 PE, DC 16), [[[possession]]] (5 PE, W-DC 18), [[[synaptic pulse]]] (3 PE, DC 16), [[[thought shield III]]] (4 PE, DC 17)
+__Statistics__
+**Str** —, **Dex** 19, **Con** 14, **Int** 15, **Wis** 18, **Cha** 17
+**Base Atk** +11; **CMB** +14; **CMD** 28
 
 Feats Combat Casting, Dodge, Great Fortitude, Improved Initiative, Mobility, Spring Attack
 
