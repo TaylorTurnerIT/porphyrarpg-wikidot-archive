@@ -1,0 +1,37 @@
+title:Dorvae
+**Dorvae (CR 11)** [[footnote]][[[Bestiary 4]]][[/footnote]]
+Medium [[[outsider]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[see invisible]]]; **Notice**34
+__Defense__
+**AC** 24, flat-footed 18; +4 vs. AoO; **SR** 19 
+(+5 Dex, +1 dodge, +8 natural)
+**HP** 123 (13d10+52)
+**Fort** +8, **Ref** +13, **Will** +12
+**DR** 10/[[[blood crystal]]]; **Immune** mind, poison
+__Offense__
+**Speed** 30 ft., fly 60 ft.
+**Melee** 2 claws +18 (3d8+4/18–20 plus [[[grab]]])
+**Special Attacks** writhing snakes
+**Spell-Like Abilities** (CL 11th; caster checks +14)
+Constant—[[[see invisible]]]
+At will—[[[detect thoughts]]] (W-DC 15)
+3/day—[[[bestow curse]]] (W-DC 17), [[[dimension door]]]
+1/day—[[[feeblemind]]] (W-DC 18), [[[lesser geas]]] (W-DC 17)
+__Statistics__
+**Str** 18, **Dex** 21, **Con** 18, **Int** 17, **Wis** 14, **Cha** 17
+**Base Atk** +13; CMB +20 (+24 grapple); CMD 33
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Agile Maneuvers]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Critical]]] (claw), [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (claw)
+**Skills** [[[Acrobatics]]] +21, [[[Deception]]] +19, [[[Diplomacy]]] +19, [[[Intimidate]]] +19, [[[Knowledge]]] (planes) +19, [[[Knowledge]]] (religion) +19, [[[[Perception]]] +24, [[[Sense Motive]]] +18, [[[Stealth]]] +21
+**Languages** Abyssal, Celestial, Common, Infernal; [[[telepathy]]]
+__Ecology__
+**Environment** Realms Beyond ([[[Abyss]]], [[[Hell]]], [[[Perdition]]], [[[Seven Circles]]])
+**Organization** solitary
+**Treasure Value** 7,000 gp
+__Special Abilities__
+**Writhing Snakes (Ex)** When a dorvae succeeds at a grapple check against an opponent, the serpents of its body writhe around the grappled foe, biting wherever they can gain purchase. This deals 2d8 points of piercing damage, and the grappled foe is subject to the dorvae's supernatural poison.
+**Dorvae Poison (Su; poison; Con)** Writhing snakes—injury; save F-DC 20 (10 poison damage); track Wisdom; effect I(1-4)—H(1-4) plus lesser geas on first failed save (no HD limit); cure 3 saves.
+
+The dorvaes are a race of fiends standing apart from all others. Each dorvae prides itself on owing no allegiance to anything but itself, and is never willing to suffer a master no matter how powerful or intelligent that creature may be. Dorvaes believe all other creatures in the universe live solely to entertain the dorvaes' perverse pleasures. Cruel, selfish, and calculating, each dorvae pursues its own dark agenda and desires without guilt, empathy for its playthings, or even consideration of the possible consequences. Master manipulators, dorvaes would rather stand back and create unquestioning minions to champion their schemes.
+
+Many dorvaes meddle in the politics and power plays of evil planar beings, but a number of these fiends ply their manipulations on [[[Porphura]]]. Often they seek out primitive humanoid tribes, which they lead like vengeful and angry gods. Others look for cosmopolitan centers to manipulate, often masquerading as the mysterious leaders of foreign cults, or as the masterminds of criminal societies.
