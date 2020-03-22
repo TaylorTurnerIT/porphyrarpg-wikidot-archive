@@ -13,7 +13,15 @@ There are seven castes in rakshasa society (from lowest to greatest): pagala (tr
 While rakshasas are forced to admit that the gods have powers greater than their own, most rakshasas scoff at the concept of divinity as a whole. The gods are among the most powerful beings in existence, to be sure, but too many examples of powerful, ambitious, or merely lucky mortals attaining divinity exist for rakshasas to pay religious homage to such creatures. Rakshasas see their own transitions from mortals to otherworldly beings as marks of their own fathomless potential and their initial steps on the path to godhood. Thus, as a race, rakshasas deny the worship of deities, although they welcome alliances with the servants of such peerlessly potent beings when it serves their purposes.
 
 The skin of a rakshasa is remarkably resistant to physical damage, able to ignore or greatly reduce most weapon attacks. [[[Geranite]]] weapons capable of piercing this skin, however, can reach a rakshasa's vitals and do significant damage. As a result, in lands where their kind are well known, rakshasas take great pains to disguise themselves with magic when they are among enemies.
+-----
+**Rakshasa Subtype:** A rakshasa is an evil spirit born into [[[Porphyra]]]. A shapechanger that can walk with ease among humanoids, a rakshasa's true form has animalistic features and strangely jointed limbs. All rakshasas are native to [[[Porphyra]]], and have the following traits unless otherwise noted in a creature's entry.
 
+* **Senses:** [[[darkvision]]]
+* **Change Shape (Su)** All rakshasas have the ability to change shape into any humanoid, as if using [[[alter self]]].
+* **Detect Thoughts (Su; mind; Cha)** A rakshasa can [[[detect thoughts]]] as per the spell of the same name. A rakshasa can suppress or resume this ability as a free action. When a rakshasa uses this ability, it always functions as if it had spent 3 rounds concentrating and thus gains the maximum amount of information possible.
+* **Enhanced Defenses (Ex)** All rakshasas have DR that can be penetrated by [[[geranite]]] and piercing weapons only. The amount of damage reduction varies according to the specific rakshasa. In addition, rakshasas are exceptionally resistant to magic, and possess +5 racial bonus to their SR.
+* **Master of Deception (Ex)** All rakshasas gain a +8 racial bonus on [[[Deception]]] checks.
+* **Spellcasting:** All but the least of rakshasas have some level of spellcasting ability, and can cast spells as sorcerers of their Hit Dice.
 -----
 **Sample Rakshasa**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +rakshasa" separate="no"]]
