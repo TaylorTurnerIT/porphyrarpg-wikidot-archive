@@ -1,0 +1,27 @@
+title:The Forge
+**The Forge**
+Plane of Metal
+The Plane of Metal is a complex clockwork land of smoke, gears, and oil. The land echoes with the sound grinding and scraping metal. The land is grey and polluted with smoke.
+**Category** Realms Within
+__Traits__
+**Gravity** subjective directional
+**Time** normal
+**Realm** immeasurable
+**Structural** lasting
+**Essence** metal-dominant
+**Magic** enhanced metal or impeded wood
+__Denizens__
+**Core Divinities** none
+**Other Divinities** [[[Bireti Stiel]]], [[[Rabisada Redhand]]], [[[Sadiya Shifra]]]
+**Outsiders** [[[metal elemental]]]
+**Petitioners** metal pneuma (metallic, robotic clockwork forms)
+* **Qualities** immunity to sonic and metal, hardness 2
+__Infusions__
+**Basic** You gain a +2 bonus on [[[Knowledge]]] (engineering) checks and a +2 bonus on saving throws against sonic and metal.
+**Improved** You can use <needed> once per day as a spell‑like ability.
+**Greater** You can use <needed> once per day as a spell‑like ability.
+-----
+**Monsters of The Forge**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +the-forge" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
