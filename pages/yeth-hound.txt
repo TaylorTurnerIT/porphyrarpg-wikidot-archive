@@ -16,7 +16,7 @@ __Statistics__
 **Str** 17, **Dex** 15, **Con** 15, **Int** 6, **Wis** 14, **Cha** 10
 **Base Atk** +4; **CMB** +7; **CMD** 19
 **Combat Maneuvers** +4 trip
-**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[Acrobatics]]])
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Acrobatics]]])
 **Skills** [[[Acrobatics]]] +13, [[[Perception]]] +9, [[[Stealth]]] +10, [[[Survival]]] +9
 **Languages** Abyssal or Infernal (cannot speak)
 __Ecology__
