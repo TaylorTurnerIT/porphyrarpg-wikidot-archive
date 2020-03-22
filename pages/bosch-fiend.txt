@@ -1,0 +1,57 @@
+title:Bosch Fiend
+**Bosch Fiend**
+A bosch fiend is an example of a horde fiend, one of a multitude of damned creatures with a multitude of forms and ability. Despite their varied abilities and form they share the following characteristics.
+
+**Bosch Fiend**
+Languages Abyssal, Infernal, +1d4 random languages
+__Ecology__
+**Environment** Realms Beyond (The Nine Hells)
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Bosch fiends are a diverse group of creatures in a multitude of forms. Each bosch fiend possesses one or more special abilities based upon their form. As detailed below.
+-----
+**Bosch Fiend Menu A**
+A 1st level, 2nd level, or 3rd level bosch fiend selects one special ability for each level it possesses.
+
+* **Amphibious:** The bosch fiend gains the [[[amphibious]]] subtype. It gains a swim speed equal to it base speed +10 ft. 
+* **Blindsight:** The bosch fiend is eyeless but possesses [[[blindsight]]] 60 ft. 
+* **Bonus Feat:** The bosch fiend may select any combat feat that it qualifies for as a bonus feat. This ability can be taken multiple times.
+* **Climbing:** The bosch fiend has a climb speed equal to one-half its base speed.
+* **Energy Resistance, Lesser (Ex):** The bosch fiend gains resistance 5 to two of the following energy types: acid, cold, electricity, fire, radiant, or sonic. This ability can be taken multiple times, if the same energy types are selected the resistance value stacks.
+* **Wings, Lesser:** The bosch fiend gains wings that are capable of flight. Its fly speed is equal to its base speed.
+* **Long Limbs:** The bosch fiend’s reach with its natural attacks is increased by 5 ft. This ability can be taken multiple times and the reach increase stacks.
+* **Quadruped:** The bosch fiend’s base speed is increased by +10 ft. Additionally, quadrupeds are able to carry heavier loads and qualify for additional attack forms from menu B and C.
+* **Subterranean:** The bosch fiend can [[[see in blackness]]] and gains a burrow speed equal to one-half their base speed.
+* **Superior Body:** The bosch fiend gains +2 Str, +2 Dex, and +2 Con. This ability can be taken multiple times. Its effects stack.
+* **Superior Mind:** The bosch fiend gains +2 Int, +2 Wis, and +2 Cha. This ability can be taken multiple times. Its effects stack.
+* **Tougher Skin:** The bosch fiend’s natural armor bonus is increased by +2. This ability can be taken multiple times. Its effects stack.
+-----
+**Bosch Fiend Menu B**
+A 4th level, 5th level, or 6th level bosch fiend selects one special ability for each level it possesses greater than 3rd. Alternatively, it can select two menu A abilities in place of a single menu B ability.
+
+* **Armored Form:** Hard chitinous plates, metallic armor or warty skin covers the bosch fiend. The fiend’s natural armor bonus is increased by +4. This ability can be taken multiple times. Its effects stack.
+* ***Damage Reduction (Ex):** The bosch fiend gains DR 5/silver.
+* **Energy Attacks (Ex):** The bosch fiend deals an additional 1d6 points of acid, cold, fire, electricity, radiant, or sonic (select one) damage with its natural attacks. This ability can be taken multiple times. If the same energy type is chosen the damage stacks.
+* ***Energy Resistance, Greater (Ex):** The bosch fiend gains resistance 10 to two of the following energy types: acid, cold, electricity, fire, radiant, or sonic. This ability can be taken multiple times, if the same energy types are selected the resistance value stacks.
+* **Fiendish Weapon:** The bosch fiend is proficient and carries a +1 melee or ranged weapon. This fiendish weapon often appears to be strangely formed but acts normally as a martial weapon of their choice. This ability may be taken multiple times. Each additional time taken it can either grant the bosch fiend an additional weapon (and limb to wield it) or it increases the enhancement bonus of the weapon.
+* **Grab (Ex):** The bosch fiend gains the [[[grab]]] special ability with one natural attack. 
+* **Insane Body:** The bosch fiend gains +4 Str, +4 Dex, +4 Con. This ability can be taken multiple times. Its effects stack.
+* **Insane Mind:** The bosch fiend gains +4 Int, +4 Wis, +4 Cha. This ability can be taken multiple times. Its effects stack.
+* **Multiple Limbs:** The bosch fiend gains two additional secondary natural attack forms (hoof, pincers, tail slap, tentacle, or wing). This ability can be taken multiple times. Each additional time taken only adds one more secondary natural attack.
+* **Poisonous Bite (Ex; Con):** The bosch has an additional bite attack from fanged jaws that delivers poison as well as normal damage for its size.
+   Bosch Poison—injury; save F-DC 10 + 1/2 Hit Dice + Con modifer (DC-10 poison damage), track Con, effect W(1-4)—I(1-4); cure 2 consecutive saves
+   This ability may be taken multiple times. Each time it is taken the bosch fiend adds an additional set of fanged jaws.
+* **Serpentine:** The bosch fiend has a serpentine body that gives it the constrict special ability. This ability deals damage equal to a bite attack for its size plus 1-1/2 times its Strength modifier.
+* **Wings, Greater:** The bosch fiend gains wings that are capable of flight. Its fly speed is based on the fiend’s size as follows: Small 40 ft., Medium 60 ft.
+-----
+Bosch Fiend Menu C 
+A 7th level, 8th level, or 9th level bosch fiend selects one special ability for each level it possesses greater than 6th from this menu. Alternatively, it can select two menu B abilities in place of a single menu C ability.
+   Acidic Skin (Ex; Con): A layer of acidic slime coats a bosch fiend’s skin. Any creature that strikes it with a natural attack or unarmed strike takes 1d8 points of acid damage from this slime if it fails a Reflex save. A creature that strikes a bosch fiend with a melee weapon must make a Reflex save or the weapon takes 1d8 points of acid damage; if this damage penetrates the weapon’s hardness, the weapon gains the broken condition. 
+   Breath Weapon (Su; Con): Once per 1d4 rounds, the bosch fiend can breathe a 30 ft. line or 20 ft. cone of acid, cold, electricity, fire, or sonic damage (pick one) from one of its orifices. The breath deals 4d6 points of the appropriate damage but may be halved with a successful Reflex save. 
+   Damage Reduction, Improved (Ex): The bosch fiend gains DR 10/silver.
+   Fast Healing (Ex): The bosch fiend gains fast healing 5.
+   Fiend of Fire (Su): The bosch fiend gains the fire subtype. Additionally, it is surrounded by a fiery nimbus of energy that deals 1d6 points of fire damage each round to any creatures or objects within its reach. Combustibles within this nimbus immediately catch fire. You may not select the Fiend of Fire if you have already selected the Fiend of Ice option.
+   Fiend of Ice (Su): The bosch fiend gains the cold subtype. Additionally, it is surrounded by a chilling nimbus of energy that deals 1d6 points of cold damage each round to any creatures or objects within its reach. All terrain within it reach becomes caked with snow and ice and is treated like difficult terrain. This ice and snow will melt naturally after the fiend is gone. You may not select the Fiend of Ice if you have already selected the Fiend of Fire option.
+   Hollow Thing (Ex): The bosch fiend is hollow and can carry smaller creatures within it. The bosch fiend may allow creatures to enter it or exit is as a move action. Additionally, the bosch fiend gains the swallow whole special ability. The damage taken when swallowed is equal to ¼ the bosch fiends Hit Dice in d6s of acid damage. 
+   Trample (Ex): The bosch fiend gains the trample special ability.
