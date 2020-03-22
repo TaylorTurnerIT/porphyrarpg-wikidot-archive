@@ -20,7 +20,7 @@ __Statistics__
 **Str** 21, **Dex** 19, **Con** 22, **Int** 18, **Wis** 16, **Cha** 17
 **Base Atk** +8; **CMB** +13; **CMD** 27
 **Feats** [[[Combat Casting]]], [[[Mounted Combat]]], [[[Skill Focus]]] ([[[Deception]]]), [[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]])
-**Skills** [[[Deception]]] +17, [[[Diplomacy]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (arcana) +15, [[[Knowledge]]] (planes) +15, [[[Perception]]] +16, [[[Ride]]] +15, [[[Sense Motive]]] +16, [[[Scurtiny]]] +15, [[[Spellcraft]]] +15
+**Skills** [[[Deception]]] +17, [[[Diplomacy]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (arcana) +15, [[[Knowledge]]] (planes) +15, [[[Perception]]] +16, [[[Ride]]] +15, [[[Sense Motive]]] +16, [[[Scrutiny]]] +15, [[[Spellcraft]]] +15
 **Languages** Abyssal, Celestial, Common, Infernal
 **SQ** [[[change shape]]] (any humanoid, [[[alter self]]]), heartstone
 __Ecology__
