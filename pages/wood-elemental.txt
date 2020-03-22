@@ -1,0 +1,29 @@
+title:Wood Elemental
+**Wood Elementals**
+Wood elementals reside on the Realm Within of Arboria, inhabited almost exclusively by plants. Wood elementals serve their own purposes, most of which involve avoiding being summoned to other planes like the Material, as they dislike mortals in general.
+
+**Wood Elementals**
+**Immune** radiance
+**Languages** Arboreal
+__Ecology__
+**Environment** Realms Within ([[[Arboria]]])
+**Organization** solitary, pair, or gang (3-8)
+**Treasure** none
+__Special Abilities__
+**Rooted (Ex)** As a move action, a wood elemental may root itself to into the ground. Once rooted it gains a +8 bonus on CMD to resist bull rushes, grapples, overruns, repositions, and trips. Its natural armor also increases by +4, however it may not move while rooted. To uproot itself requires another move action.
+**Splinter (Ex; Con)** A wood elemental that confirms a critical hit leaves a number of painful splinters in the wound. The victim must make a Fortitude save or suffer the sickened condition until a [[[Heal]]] check DC 15 is used to remove the splinters.
+**Sun Regeneration (Su)** A rooted wood elemental gains fast healing 3 when in direct natural sunlight.
+
+||~ Elemental||~ Height||~ Weight||
+||Small||4 ft.||20 lbs.||
+||Medium||8 ft.||180 lbs.||
+||Large||16 ft.||1,400 lbs.||
+||Huge||22 ft.||11,000 lbs.||
+||Greater||26 ft.||12,000 lbs.||
+||Elder||30 ft.||13,000 lbs.||
+
+-----
+**Common Wood Elementals**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +wood +elemental" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
