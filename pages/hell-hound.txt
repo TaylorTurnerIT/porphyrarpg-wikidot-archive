@@ -1,48 +1,28 @@
 title:Hell Hound
 **Hell Hound (CR 3)**
 Medium [[[outsider]]] ([[[fire]]])
-
-Init +5; Senses darkvision 60 ft., scent; Perception +7
-
-DEFENSE
-
-AC 16, touch 11, flat-footed 15 (+1 Dex, +5 natural)
-
-hp 30 (4d10+8)
-
-Fort +6, Ref +5, Will +1
-
-Immune fire
-
-Weaknesses vulnerability to cold
-
-OFFENSE
-
-Speed 40 ft.
-
-Melee bite +5 (1d8+1 plus 1d6 fire)
-
-Special Attacks breath weapon (10-ft. cone, once every 2d4 rounds, 2d6 fire damage, Reflex DC 14 for half)
-
-STATISTICS
-
-Str 13, Dex 13, Con 15, Int 6, Wis 10, Cha 6
-
-Base Atk +4; CMB +5; CMD 16 (20 vs. trip)
-
-Feats Improved Initiative, Run
-
-Skills Acrobatics +8, Perception +7, Stealth +13, Survival +7; Racial Modifiers +5 Stealth
-
-Languages Infernal (cannot speak)
-
-ECOLOGY
-
-Environment any (Hell)
-
-Organization solitary, pair, or pack (3–12)
-
-Treasure incidental
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
+__Defense__
+**AC** 16, flat-footed 15 
+(+1 Dex, +5 natural)
+**HP** 30 (4d10+8)
+**Fort** +3, **Ref** +5, **Will** +4
+**Immune** fire
+**Vulnerable** cold
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +5 (1d8+1 plus 1d6 fire)
+**Special Attacks** [[[breath weapon]]] (10-ft. cone, 2/day, 2d6 fire damage, R-DC 14 for half)
+__Statistics__
+**Str** 13, **Dex** 13, **Con** 15, **Int** 6, **Wis** 10, **Cha** 6
+**Base Atk** +4; **CMB** +5; **CMD** 16 (20 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Run]]]
+**Skills** [[[Acrobatics]]] +8, [[[Perception]]] +7, [[[Stealth]]] +7, [[[Survival]]] +7
+**Languages** Ignan, Infernal (cannot speak either)
+__Ecology__
+**Environment** Realms Beyond ([[[Nine Hells]]], [[[Seven Circles]]])
+**Organization** solitary, pair, or pack (3–12)
+**Treasure** 4d6 gp
 
 A typical hell hound stands 4–5 feet tall at the shoulder and weighs 120 pounds. Efficient hunters, a favorite pack tactic is to surround prey quietly, then attack with one or two hounds, driving prey toward the rest of the pack with their fiery breath. If the prey doesn't run, the pack closes in. Hell hounds track fleeing creatures relentlessly.
 
