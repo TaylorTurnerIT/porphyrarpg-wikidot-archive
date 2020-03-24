@@ -4,27 +4,30 @@ Small [[[dragon]]] ([[[fire]]])
 **Init** 18; **Senses** [[[dragon senses]]]; **Notice** 15
 **Aura** frightful presence (120 ft.; W-DC 20)
 __Defense__
-**AC* 22, flat-footed 17; **SR** 20
+**AC* 22, flat-footed 17; +4 vs. AoO **SR** 20
 (+4 Dex, +1 dodge, +6 natural, +1 size)
 **HP** 102 (12d12+24)
-**Fort** +10, **Ref** +12, **Will** +13
+**Fort** +12, **Ref** +12, **Will** +13
 **Immune** fire, sleep, paralysis
 __Offense__
 **Speed** 20 ft., fly 90 ft.
 **Melee** bite +16 (2d4+3), 2 claws +16 (1d6+3)
 **Special Attacks** [[[breath weapon]]] (6/day; 40-ft. cone, R-DC 18, 8d6 fire)
-**Spells known** (CL 8th; caster check +12)
+**Spells known** (CL 8th; caster check +16)
 4th (4/day)—[[[combat power]]]
 3rd (6/day)—[[[protection from energy]]], [[[symbol of healing]]]
 2nd (7/day)—[[[admonishing ray]]], [[[bear’s endurance]]], [[[spear of purity]]] (W-DC 16)
 1st (7/day)—[[[bungle]]] (W-DC 15) , [[[charm person]]] (W-DC 15), [[[force armor]]], [[[protection from outsiders]]], [[[sleep]]] (F-DC 15)
 0th (at-will)—[[[detect magic]]], [[[detect poison]]], [[[disrupt undead]]], [[[guidance]]], [[[mage hand]]], [[[prestidigitation]]], [[[resistance]]], [[[stabilize]]]
 __Statistics__
-str 16, dex 18, Con 15, Int 19, wis 20, Cha 19
-base atk +12; CMb +14; CMd 29
-feats Combat Casting, Dodge, Eschew MaterialsB, Flyby
-Attack, Improved Initiative, Vital Strike, Wingover
-skills Bluff +17, Diplomacy +17, Fly +19, Heal +18,
+**Str** 16, **Dex** 18, **Con** 15, **Int** 19, **Wis** 20, **Cha** 19
+**Base Atk** +12; **CMB** +14; **CMD** 29
+**Feats** [[[Combat Casting]]], [[[Dodge]]], [[[Eschew Materials]]]^^B^^, [[[Flyby Attack]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Vital Strike]]]
+**Skills** 
+
+10 skills
+
+Bluff +17, Diplomacy +17, Fly +19, Heal +18,
 Knowledge (arcana) +17, Knowledge (local) +17,
 Knowledge (religion) +17, Spellcraft +17, Stealth +21,
 Use Magic Device +17
