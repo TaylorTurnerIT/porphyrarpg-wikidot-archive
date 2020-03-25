@@ -1,5 +1,5 @@
 title:Nameless Hunger
-**The Nameless Hunger, the Chromatic Thane**
+**The Nameless Hunger, the Chromatic Thane**[[f>image Nameless%20Hunger.tif size="small"]]
 The Iridescent Dread, The Rainbow of Five Cruelties, The Lord of Seasons
 **Worshipers:** Inhabitants of the Bazmaguyn Expanse, near Californ
 **Domains:** [[[air-domain|Air]]], [[[night-domain|Night]]], [[[porphyran-domain|Porphyran]]], [[[scalykind-domain| Scalykind]]]
@@ -17,3 +17,8 @@ The Nameless Hunger is a force of pure yearning and insatiable desire, and it is
 
 **Spell Preparation Ritual**
 The divine caster must spend the hour on their hands and feet, arching their body like a rainbow, and think of nothing else but what you desire most. Then contemplate the desires of others and focus on truth that all pleasures, no matter how bizarre and distasteful, are equal in the eyes of the Nameless Hunger, and deserve your respect. Renew your vow that you will interfere with no person’s vice, unless that vice hinders you from your own.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="nameless-hunger" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
