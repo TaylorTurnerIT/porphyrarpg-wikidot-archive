@@ -1,4 +1,5 @@
 title:Kamus
+**Kamus**
 //Lord of the Chain, The Pure//
 God of Slavery, Tyranny, Racial Purity 
 **Worshippers:** Merchant lords, slavers, xenophobes 
@@ -15,3 +16,8 @@ Kamus no longer operates in the shadows, having long since emerged into the ligh
 
 **Spell Preparation Ritual**
 Clergy of Kamus can prepare their spells either at dawn or at dusk, making that choice when they take their oaths. This ceremony is quite simple, being nothing more than a prayer spoken over a human or humanoid kneeling down to form a living altar.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="kamus" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
