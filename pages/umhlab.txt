@@ -1,5 +1,5 @@
 title:Umhlab
-**Umhlaba the Primal Thane**
+**Umhlaba the Primal Thane**[[f>image Umhlaba.tif size="small"]]
 Eater of Titans, The Formless Land, The Ever Born and Ever Dying
 **Worshipers:** Clans of the Dancing Craglands, near Giant’s Retreat
 **Domains:**[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]]
@@ -24,3 +24,8 @@ Upon their deaths, Umhlaba reincarnates his followers into the animal of their o
 
 **Spell Preparation Ritual**
 Lay upon the rocky ground and pile dirt and stones upon yourself. Imagine yourself as Umhlaba on verge of breaking loose from the planet’s crust. At the end, shake off the debris, rise up, and roar your defiance to the world!
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="umhlaba" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
