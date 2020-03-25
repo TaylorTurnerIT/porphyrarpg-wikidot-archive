@@ -1,4 +1,5 @@
 title:Ithreia
+**Ithreia**
 //Old Mother Owl, The Blinding Wind, Seasinger//
 Goddess of Birds, the Sea, and Winter
 **Worshippers:** Druids, fishermen, hunters
@@ -15,3 +16,8 @@ The faith of Ithreia teachers that change is an illusion. The seeming chaos of n
 
 **Spell Preparation Ritual**
 All the faithful learn the tenets of Ithreia in the form of a sacred set of songs called the Wintry Hymns, also a holy text, and the orders of her clerics, druids, rangers and oracles use this book to pass along knowledge of the birds, beasts, storms, and other divine secrets. A song from this text at twilight helps prepare clerics for the tests ahead of them, and to renew spells; in storms, the Hymns are sung as loud as possible, to lead lost faithful to the sound of the voices of dedicated Ithreians.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="ithreia" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
