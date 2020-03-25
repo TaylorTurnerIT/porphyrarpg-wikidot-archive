@@ -1,5 +1,5 @@
 title:Pazuzu
-**Pazuzu**
+**Pazuzu**[[f>image pazuzu.tif size="small"]]
 Lord of Air, The Forbidden Name
 **Worshipers:** Antipaladins, harpies, tengus
 **Minions:** Fiendish flying creatures, perytons, swarms, vrocks.
@@ -18,3 +18,8 @@ Like many other evil monsters of the air, traditional harpies worship the demon 
 
 **Spell Preparation Ritual**
 An adherent of Pazuzu possesses a number of amulets depicting Pazuzu in many aspects and forms, both ancient and traditional and those created at the whim of the worshipper. Chants are performed while asking for the King of Wind Demons to grant spells and power, and the amulets are worn and clinked like wind chimes or spun around the arms on their chains. The name of Pazuzu may only be spoken twice during this ritual, so as to not abuse the power that Pa- that the Forbidden Name grants.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Pazuzu" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
