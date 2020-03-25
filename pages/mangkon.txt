@@ -1,5 +1,5 @@
 title:Mangkon
-**Mangkon the Imperial Thane**
+**Mangkon the Imperial Thane**[[f>image mangkon.tif size="small"]]
 The Manifold Reflection, The Librarian of Living Scrolls, The Scribe by the River
 **Worshipers:** People of Hidden Shei, near the Gardens of Meynon
 **Domains:** [[[community-domain|Community]]], [[[healing-domain|Healing]]], [[[rune-domain|Rune]]], [[[Scalykind-domain|Scalykind]]]
@@ -15,3 +15,8 @@ Mangkon’s thanedom is a refined civilization based on academic learning, where
 
 **Spell Preparation Ritual**
 Spend one hour instructing a willing pupil in your area of expertise. If no pupils are to be found, spend the hour sharpening your own skill. No matter how accomplished you may be, there is always more to learn. Begin and end each session with the phrase “A river in constant motion cleanses all it encounters. Learn to swim, lest knowledge drown you”.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Mangkon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
