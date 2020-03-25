@@ -4,7 +4,7 @@ Small [[[dragon]]] ([[[fire]]])
 **Init** 18; **Senses** [[[dragon senses]]]; **Notice** 15
 **Aura** frightful presence (120 ft.; W-DC 20)
 __Defense__
-**AC* 22, flat-footed 17; +4 vs. AoO **SR** 20
+**AC** 22, flat-footed 17; +4 vs. AoO **SR** 20
 (+4 Dex, +1 dodge, +6 natural, +1 size)
 **HP** 102 (12d12+24)
 **Fort** +12, **Ref** +12, **Will** +13
@@ -23,42 +23,16 @@ __Statistics__
 **Str** 16, **Dex** 18, **Con** 15, **Int** 19, **Wis** 20, **Cha** 19
 **Base Atk** +12; **CMB** +14; **CMD** 29
 **Feats** [[[Combat Casting]]], [[[Dodge]]], [[[Eschew Materials]]]^^B^^, [[[Flyby Attack]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Vital Strike]]]
-**Skills** 
-
-10 skills
-
-Bluff +17, Diplomacy +17, Fly +19, Heal +18,
-Knowledge (arcana) +17, Knowledge (local) +17,
-Knowledge (religion) +17, Spellcraft +17, Stealth +21,
-Use Magic Device +17
-languages Draconic, telepathy 100 ft.
+**Skills** [[[Acrobatics]]] +19, [[[Deception]]] +19, [[[Diplomacy]]] +19, [[[Heal]]] +20, [[[Knowledge]]] (arcana) +19, [[[Knowledge]]] (local) +19, [[[Knowledge]]] (religion) +19, [[[Spellcraft]]] +19, [[[Stealth]]] +23, [[[Use Magic Device]]] +19
+**Languages** Draconic, [[[telepathy]]]
 __Ecology__
-environment jungle, mountains
-organization solitary or pair
-Treasure standard
-speCIal abIlITIes
-spells: An alaihar casts spells as an 8th level sorcerer, and
-can cast spells from the cleric list as well as those normally
-available to sorcerers. Cleric spells are considered
-arcane spells for an alaihar, meaning that the creature
-does not need a divine focus to cast them.
-Aliahar are noble, proud and clever. Th ough they live
-relatively solitary lives, they have an affi nity for humans,
-and can develop strong bonds of friendship with them
-over the years. Alaihar cannot abide evil, and require
-honesty and virtue in their associates. Only young alaihar
-go out of their way to combat darkness; older alaihar
-tend to have a more relaxed view of life, enjoying time as
-it passes, understanding the impermanance of all things,
-and maintaining patience with other beings while trying
-to set examples for them. Alaihar can live for up to 800
-years, but most are slain before that time by hunters
-(as trophies, or for sale to spellcasters) or evil creatures.
-Th ough their appearance makes it diffi cult to identify an
-alaihar as draconic in origin, its wisdom, breath weapon,
-and mastery of magic leave little doubt they are an off -
-shoot of the great lizards.
+**Environment** jungle, mountains
+**Organization** solitary or pair
+**Treasure Value** 5,450 gp
+__Special Abilities__
+**Spells:** An alaihar casts spells as an 8th level sorcerer, and can cast spells from the simple and complex spell lists. They consider any spell with the force, positive energy, or healing descriptor to be on their spell list. 
 
-Alaihar often act as agents of Aleria, the Goddess of
-beauty, healing, and gardens. Th ey are a common sight
-in the Gardens of Meynon.
+Aliahar are noble, proud and clever. Though they live relatively solitary lives, they have an affinity for humans, and can develop strong bonds of friendship with them over the years. Alaihar cannot abide evil, and require honesty and virtue in their associates. Only young alaihar go out of their way to combat darkness; older alaihar tend to have a more relaxed view of life, enjoying time as it passes, understanding the impermanence of all things, and maintaining patience with other beings while trying to set examples for them. Alaihar can live for up to 800 years, but most are slain before that time by hunters (as trophies, or for sale to spellcasters) or evil creatures. Though their appearance makes it difficult to identify an alaihar as draconic in origin, its wisdom, breath weapon,
+and mastery of magic leave little doubt they are an off - shoot of the great lizards.
+
+Alaihar often act as agents of [[[Aleria]]], the Goddess of beauty, healing, and gardens. They are a common sight in the [[[Gardens of Meynon]]].
