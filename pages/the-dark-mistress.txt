@@ -1,5 +1,5 @@
 title:The Dark Mistress
-**The Dark Mistress**
+**The Dark Mistress**[[f>image dark%20mistress.tif size="small"]]
 Shade’s Sister, Shadowlight’s Lady
 Succubus Queen of the Evening Shades
 **Worshippers:** Evening Shade assassins, fetchlings, skulks, residents of Shadowlight
@@ -19,3 +19,8 @@ Followers of the Dark Mistress are open in their devotion, legitimized by the ex
 
 **Spell Preparation Ritual**
 In Shadowlight, followers of the Dark Mistress are subject to exhaustive oral tests by high-ranking examiners in the hour before dawn to grant their spells; in the field, a minor form of knife-pattern must be completed while crooning a short paean to the Dark Mistress. Any poisons to be used during the day are quickly created as part of the ritual (+1 to [[[Profession]]] checks).
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Dark-Mistress" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
