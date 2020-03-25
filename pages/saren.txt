@@ -1,4 +1,5 @@
 title:Saren
+**Saren**[[f>image SAREN.png size="small"]]
 //The Tusked God, The Untamed, The Great Warden//
 God of Forests, Animals and Lust
 **Worshippers:** Druids, foresters, sylvan creatures
@@ -15,3 +16,8 @@ As a wilderness god, Saren’s followers typically wear only the hides of the be
 
 **Spell Preparation Ritual**
 Sarenites pray for their spells in the nude, often a trial in the winter. The most important ritual in Saren’s faith is the Great Hunt, in which all the members of a tribe or coven seek out a colossal Dire Boar, supposedly sent by Saren himself to test them. The Hunt endures until the Boar is vanquished, potentially lasting weeks. When the Boar is killed, the hide, bones and tusk are considered holy and are used to make blessed weapons and armor, while the meat is consumed in a feast lasting days.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Saren" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
