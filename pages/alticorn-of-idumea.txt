@@ -23,7 +23,7 @@ __Statistics__
 **Str** 34, **Dex** 15, **Con** 24, **Int** 13, **Wis** 21, **Cha** 24
 **Base Atk** +14; **CMB** +30; **CMD** 43 (47 vs. trip)
 **Combat Maneuvers** +4 sunder
-**Feats** [[[Bleeding Assault]]], [[[Dodge]]], [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Multiattack]]], [[[Power Attack]]], [[[Toughness]]]
+**Feats** [[[Bloody Assault]]], [[[Dodge]]], [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Multiattack]]], [[[Power Attack]]], [[[Toughness]]]
 **Skills** [[[Acrobatics]]] +29, [[[Escape Artist]]] +29, [[[Intimidate]]] +24, [[[Knowledge]]] (engineering) +18, [[[Knowledge]]] (planes) +18, [[[Perception]]] +22, [[[Sense Motive]]] +22
 **Languages** Celestial, Common, Infernal; [[[truespeech]]]
 __Ecology__
