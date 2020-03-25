@@ -1,5 +1,5 @@
 title:Ferrakus
-**Ferrakus**
+**Ferrakus**[[f>image FERRAKUS.png size="small"]]
 //Lord Beneath, The Earthtremor//
 God of Mountains, Mining, and Caverns
 **Worshippers:** Earthbound races, miners, stonecrafters
@@ -16,3 +16,8 @@ There are two sects of Ferrakus’ church. The first is the most common: shrines
 
 **Spell Preparation Ritual**
 Priests of Ferrakus usually spend most of their time underground and rarely know what time it is in the sunlit world. As such, they innately feel when they can draw upon the power of their god each workday and prepare their prayers before bed. A full rest is part of their preparations, meaning a priest of Ferrakus that is interrupted while sleeping fails to regain their spells until they get at least six hours of restful sleep.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Ferrakus" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
