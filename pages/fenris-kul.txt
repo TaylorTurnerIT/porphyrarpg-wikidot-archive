@@ -1,4 +1,5 @@
 title:Fenris Kul
+**Fenris Kul**[[f>image FENRIS%20KUL.png size="small"]]
 //The Breaker, Lord of the Burning Throne//
 God of Destruction, Evil and Trickery
 **Worshippers:** Madmen, terrorists, suicidal fanatics
@@ -17,3 +18,8 @@ Clerics of Fenris Kul seek to purify the world by visiting destruction upon it. 
 
 **Spell Preparation Ritual**
 Clerics of Fenris Kul practice The Breaking as a nightly ritual, destroying sacrificial offerings (such as livestock or humans) or objects made by another, with weapons, hand, or fire. Sincerity is the key to this devotion; Kulites cannot cheat the Lord of the Burning Throne by snapping a twig in two. They believe that, as their god feeds from the breaking of all things, only by being put in the crucible can the world survive—to be incarnated for purification again. When preparing for battle, more fanatical followers of Fenris Kul will set themselves alight, using protective magic to maximize their ability to do harm to others.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="fenris-kul" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
