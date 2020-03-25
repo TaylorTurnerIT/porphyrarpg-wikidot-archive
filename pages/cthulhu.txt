@@ -1,5 +1,5 @@
 title:Cthulhu
-**Cthulhu**
+**Cthulhu**[[f>image cthulu%20symbol-F-color.tif size="small"]]
 //Great Old One of death, revival, timelessness, and dreams.//
 **Worshipers:** Zif, artists, dreamers, visionaries
 **Domains:** [[[art-domain|Art]]], [[[death-domain|Death]]], [[[dream-domain|Dream]]], [[[madness-domain|Madness]]]
@@ -26,3 +26,8 @@ A cleric of Cthulhu may substitute one or both of the associated codes of conduc
 
 * Great Cthulhu speaks to you in your dreams, each night you must get 10 hours of uninterrupted sleep.
 * Perform a fortune telling or reading for a stranger at no cost. The process must be formal.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="cthulhu" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
