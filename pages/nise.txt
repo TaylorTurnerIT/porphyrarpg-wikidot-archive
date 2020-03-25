@@ -1,4 +1,5 @@
 title:Nise
+**Nise**[[f>image NISE.png size="small"]]
 //Sister of Battle, Stormmaiden, Pain Mistress//
 Goddess of War, Weather, and Blood
 **Worshippers:** Pirates, sailors, soldiers
@@ -15,3 +16,8 @@ Clerics of Nise are organized in a very militaristic manner, and they are almost
 
 **Spell Preparation Ritual**
 Sacrifice of small animals or a blood tithe from a self-inflicted cut is necessary for supplication to Nise. Rare is the Nisian that does not weep during her prayers. The clergy consider the Blood Moon a good omen and a holy night. They will often make more significant blood sacrifices at this time to honor the pain of their goddess.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Nise" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
