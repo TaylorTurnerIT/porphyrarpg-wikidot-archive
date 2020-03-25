@@ -1,4 +1,5 @@
 title:Paletius
+**Paletius**[[f>image PALETIUS.png size="small"]]
 //He Above, The All-Seeing Eye//
 God of Knowledge, Magic and the Sun
 **Worshippers:** Scholars, storytellers, wizards
@@ -17,3 +18,8 @@ He Above is a popular deity with adventurers; more active Scholars make excellen
 
 **Spell Preparation Ritual**
 Since Paletius considers teaching and study acts of devotion, he has little in the way of formalized ritual—his priests greet the dawn each day and are asked to preside over summer festivals, but his temples are more like libraries than typical places of worship. A Paletian denied the sun will attempt to make a fire or a magical light to pray before.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Paletius" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
