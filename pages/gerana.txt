@@ -1,4 +1,5 @@
 title:Gerana
+**Gerana**[[f>image GERANA.png size="small"]]
 //The True Arbitress, Lady Justice//
 Goddess of Justice, Valor and Chivalry
 **Worshippers:** Knights, rulers, honest citizens
@@ -15,3 +16,8 @@ Gerana’s places of worship are always solid buildings that serve many practica
 
 **Spell Preparation Ritual**
 Those loyal to Gerana select a preferred time of day to pray for and prepare their spells when they take their vows, and must adhere to that time strictly, from then on. During peaceful times, the various churches and temples sponsor festivals on the first day of the year, which they call “Gerana’s Dawn.” The festival’s intent is to lift the spirits of the people, celebrate another year lived, and for all to reflect on “the good of it.” These festivals involve food, drink, and contests of skill and wit.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="gerana" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
