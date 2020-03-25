@@ -1,5 +1,5 @@
 title:Pasiphae
-**Pasiphae**
+**Pasiphae**[[f>image Pasiphae.tif size="small"]]
 Mistress of Puzzles, the Confounder
 **Worshippers:** Evil wizards and bards, cheaters and philanderers, trapbuilders, dwarves
 **Minions:** Amalgamated monsters (chimerae, crowolves, minotaurs, owlbears), derro
@@ -18,3 +18,8 @@ Pasiphae’s followers fancy themselves a sophisticated lot, and find themselves
 
 **Spell Preparation Ritual**
 Pasiphaeans pray to their twisted lord on their backs, contorting themselves at the angle of a circle described by their twisting limbs. Any devices they bear are laid outside the circle, and a praying follower of Pasiphae can quickly seize them if come upon by enemies. The marks made on a dirty floor by the movements during this ritual can sometimes be used to prophesy the events of the day (+2% to divination percentages.)
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Pasiphae" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
