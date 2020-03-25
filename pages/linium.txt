@@ -1,4 +1,5 @@
 title:Linium
+**Linium**[[f>image LINIUM.png size="small"]]
 //Forgefather, Maker of Ways//
 God of Constructs, Contracts, Labor and Devotion
 **Worshippers:** Craftsman, lawmakers, wizards
@@ -15,3 +16,8 @@ Temples dedicated to Linium are filled with pungent incense smoke, and feature c
 
 **Spell Preparation Ritual**
 Priests must be able to focus in order to commune with the spirit of Linium. They burn incense, chant, and pray under the rising sun. If a travelling cleric cannot prepare spells under these conditions, they must expend one spell of their highest level to create a holy conduit, glowing with divine light, through which they may commune with the Maker of Ways.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="linium" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
