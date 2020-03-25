@@ -1,5 +1,5 @@
 title:Dervayî
-**Dervayî the Outer Thane**
+**Dervayî the Outer Thane**[[f>image dervayi.tif size="small"]]
 The Moon Keeper, Crosser of Gulfs, The Starsister
 **Worshipers:** Denizens of Faroff Merluck, on First Moon
 **Domains:** [[[knowledge-domain|Knowledge]]], [[[night-domain|Domain]]], [[[scalykind-domain|Scalykind]]], [[[void-domain|Void]]]
@@ -18,3 +18,8 @@ The followers of Dervayî are a vast assortment of alien beings brought from oth
 
 **Spell Preparation Ritual**
 From each star to the next and all that lies between, through infinite time and space, there are always new wonders to behold and contemplate. Each priest of Dervayî must focus on a different aspect of reality each day to gain their divine spells. Such practices include, but are not limited to, focusing on the nature of a single pebble, gazing upon a single star, or researching the theoretical origins of the multiverse.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Dervayî" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
