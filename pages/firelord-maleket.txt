@@ -1,5 +1,5 @@
 title:Firelord Mal'eket
-**Firelord Mal’eket**
+**Firelord Mal’eket**[[f>image Final-Firelord-C.tif size="small"]]
 Master of the Furnace, The Brass Tower, Smokey Jack
 **Worshipers:** Antipaladins, efreeti, warlords
 **Domains:** [[[charm-domain|Charm]]], [[[fire-domain|Fire]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]
@@ -17,3 +17,8 @@ On the Material Plane, Mal’Eket is most revered by the descendants of the [[[O
 
 **Spell Preparation Ritual**
 Chanting before a small flame before spitting on it to extinguish, then inhaling the smoke is a quick ritual of the Order of Smoke that has been observed. The Order has also been known to communicate via smoke signals, between their mountain holdfasts.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="firelord-maleket" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
