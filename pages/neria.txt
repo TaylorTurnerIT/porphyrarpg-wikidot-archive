@@ -1,4 +1,5 @@
 title:Neria
+**Neria**[[f>image NERIA.png size="small"]]
 //Dreamspeaker, Oracle of Fate, Singer of Songs//
 Goddess of Music and Visions
 **Worshippers:** Advisors, musicians, visionaries
@@ -15,3 +16,8 @@ Neria’s lay priests are called Augurs, clerics who also serve as fortuneteller
 
 **Spell Preparation Ritual**
 Augurs, Lucids and Ovates all prepare their spells the same way: through lengthy meditation just before bed. They must meditate with a sachet of herbs and fragrant oils in their hands, a small poppet typically stuffed with lavender, spice, and flower petals. This sachet is something they must make themselves and is changed every season.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Neria" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
