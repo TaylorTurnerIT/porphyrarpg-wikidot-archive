@@ -1,5 +1,5 @@
 title:Morcheox
-**Morcheox (The Rogue Moon)**
+**Morcheox (The Rogue Moon)**[[f>image Morcheox.tif size="small"]]
 The Flaming Moon, IT Alone
 **Worshippers:** Apocalyptics, astronomers, lycanthropes
 **Minions:** Fiendish void beast creatures, evil lycanthropes, wolves
@@ -18,3 +18,8 @@ Morcheox’s followers are singular, and rarely form cult cells of more than 3 o
 
 **Spell Preparation Ritual**
 Chant before a miniature obsidian obelisk, mirroring Morcheox’s physical form, while wearing the black mask and robes of your order. If your supplications are well-received, a spark will glow from within the prayer-obelisk and your spells will be granted to you. This item can be used to make an ioun stone at the appropriate level, reducing the price by 100 gp/caster level.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="morcheox" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
