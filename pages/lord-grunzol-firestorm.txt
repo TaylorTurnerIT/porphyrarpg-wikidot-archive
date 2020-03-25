@@ -1,5 +1,5 @@
 title:Lord Grunzol Firestorm
-**Lord Grunzol Firestorm**
+**Lord Grunzol Firestorm**[[f>image Final-Grunzol-C.tif size="small"]]
 Emir of the West, Child of the Sun, Old Sparky
 **Worshipers:** Giants, lizardfolk, nomads
 **Domains:** [[[elementalist-domain|Elementalist]]], [[[fire-domain|Fire]]], [[[renewal-domain|Renewal]]], [[[sun-domain|Sun]]]
@@ -17,3 +17,8 @@ Grunzol’s adherents are few, but those few are devoted in the extreme, being a
 
 **Spell Preparation Ritual**
 Application of pigments of red and yellow as the sun is greeted is reported to be the modern ritual, the ancient, complicated recitals and observance lost in the utter destruction of the Al’Mahk Empire. Rediscovery of those rituals could bring profitable access to various ruins and magic items in the devastated southeast.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="lord-grunzol-firstorm" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
