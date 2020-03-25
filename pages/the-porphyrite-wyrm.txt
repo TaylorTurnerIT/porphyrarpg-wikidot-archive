@@ -1,5 +1,5 @@
 title:Porphyrite Wyrm
-**The Porphyrite Wyrm, Dragonlord of the Quarter**
+**The Porphyrite Wyrm, Dragonlord of the Quarter**[[f>image Porphyrite%20Wyrm.tif size="small"]]
 The Purple Wyrm, The Beast Pursuable, Reptilius Rex of the Quarter
 **Worshipers:** Magi dragons, seekers of power, inhabitants of the Quarter
 **Domains:** [[[magic-domain|magic]]], [[[porphyran-domain|Porphyran]]], [[[Scalykind-domain|Scalykind]]], [[[trickery-domain|Trickery]]]
@@ -16,3 +16,8 @@ More is known about who opposes the Porphyrite Wyrm than those who serve it. The
 
 **Spell Preparation Ritual**
 Spellcasters loyal to the Porphyrite Wyrm always gain [[[prestidigitation]]] as a 0-level cantrip or orison, and it is counted as the type of spell that the caster uses. The adherent levitates a porphyrite flake for the allotted hour, contemplating the tiny visions they see in its facets. An adherent always keeps several flakes or larger pieces of porphyrite on their person.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Porphyrite-Wyrm" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
