@@ -1,4 +1,5 @@
 title:Shade
+**Shade**[[f>image SHADE.png size="small"]]
 //Master of Murder, Prince of Thieves//
 God of Thievery, Subterfuge and Crime
 **Worshippers:** Assassin, criminals, thieves
@@ -15,3 +16,8 @@ Clerics of Shade (shadelings) manage a vast network of secret guilds. They compi
 
 **Spell Preparation Ritual**
 Shadelings conduct their services in the darkest hour of night, as many guilds operate covertly behind false fronts, posing as extravagant stores or popular inns. Due to competition from rival guilds and Rajuki influence, and elaborate system of question, answer and contract must be signed in almost all dealings and activities, a fact probably exacerbated by the Shadelings’ growing dependence on the bureaucratic machinations of the Lyvalian cult.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Shade" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
