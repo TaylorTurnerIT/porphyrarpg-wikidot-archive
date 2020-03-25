@@ -1,5 +1,5 @@
 title:Buer
-**Buer**
+**Buer**[[f>image Buer.tif size="small"]]
 The Giver, The Extinctor
 **Worshippers:** The dying, the maimed, poachers
 **Minions:** Fiendish animals, liches, revenants
@@ -18,3 +18,8 @@ The cult of Buer consists of forest-dwellers, even evil fey, who practice foul r
 
 **Spell Preparation Ritual**
 Buerites must perform a complex and painful set of yogic exercises that seek to emulate the unholy configuration of Buer’s form, the “Five-Legged Stag”. This exercise is typically performed naked, and outdoors if possible. The cult favors togas of earthy colors instead of any ecclesiastical trappings.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Buer" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
