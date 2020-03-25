@@ -1,5 +1,5 @@
 title:Naehemoth
-**Naehemoth**
+**Naehemoth**[[f>image Naehemoth.tif size="small"]]
 Whisperer in the Darkness, The Crawling Evil
 Ascended Qlippoth
 **Worshippers:** Berserkers, madmen, seekers of forbidden lore
@@ -19,3 +19,8 @@ Naehemoth’s occasional followers follow a simple method of worship; learn and 
 
 **Spell Preparation Ritual**
 Smear the secretions of a dried furorem beetle (included in a spell component pouch) inside your eyelids, and experience the brief but intense hallucinations the toxins within give you (staggered during spell preparation.) Invoke the name of Naehemoth while you ride out the colors without light. Ingestion by others is the same as [[[small centipede poison]]], and will deplete your stock (restock for 10 gp.)
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="naehemoth" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
