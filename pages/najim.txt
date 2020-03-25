@@ -1,4 +1,5 @@
 title:Najim
+**Najim**[[f>image Final-Najim-C.tif size="small"]]
 //The Hidden God, The Starfallen, the Betrayed//
 **Worshipers:** Derro, sentient oozes; potentially, astronomers, inventors, seekers of forbidden knowledge
 **Domains:** [[[artifice-domain|Artifice]]], [[[earth-domain|Earth]]], [[[knowledge-domain|Knowledge]]], [[[void-domain|Void]]]
@@ -14,3 +15,8 @@ A few seekers mad enough to sense Najim’s buried and comatose thoughts have fo
 
 **Spell Preparation Ritual**
 Najim does not as yet grant spells, but among those sensitive or mad enough to know It, meditation under the stars, or facsimiles underground, are somehow important.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="najim" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
