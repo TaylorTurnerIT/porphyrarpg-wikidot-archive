@@ -1,4 +1,5 @@
 title:Ice Tyrant
+**Ice Tyrant**[[f>image Final-Ice%20Tyrant-C.tif size="small"]]
 //The Glacier King, Jarl of Jarls, Old Frosty//
 **Worshipers:** Frost giants, northern barbarians, ith’n ya’roo
 **Domains:** [[[Fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[war-domain|War]]], [[[water-domain|Water]]]
@@ -18,3 +19,8 @@ A fairly strong cult to the Ice Tyrant still exists in the Northlands, though he
 
 **Spell Preparation Ritual**
 The ritual of drawing runes in the snow or on ice with one’s blood has been retained almost in its entirety from the old days; even the southern-ranging sea reavers offer blood libations to the waters whenever the mood is upon them. The feeding of a captured enemy to a handy polar bear is also held to be a very good omen.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Ice-Tyrant" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
