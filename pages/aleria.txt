@@ -1,4 +1,5 @@
 title:Aleria
+**Aleria**[[f>image ALERIA.png size="small"]]
 //The Love of Life//
 Goddess of Beauty, Healing, and Plants
 **Worshippers:** Gardeners, healers, lovers
@@ -16,3 +17,8 @@ Aleria, the ‘Love of Life’, exemplifies elegance, devotion to life and the n
 
 **Spell Preparation Ritual** 
 Priests of Aleria consider dawn sacred and prepare their spells at this time. They have many different means of doing so, each one as befits their place in the community. They have in common the Meadowlark’s Hymn, a mental prayer that lasts a minute and is accompanied by a melodic bird song.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="aleria" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
