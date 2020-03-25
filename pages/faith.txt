@@ -83,12 +83,14 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[Rajuk Amon-Gore]]]||Assassins, doomsayers, necromancers||[[[art-domain]]], [[[death-domain|Death]]], [[[disease-domain|Disease]]], [[[undead-domain|Undead]]]||Shortsword||Negative||
 ||[[[Rolterra]]]||Rabble rousers, revolutionaries|| [[[liberation-domain|Liberation]]], [[[magic-domain|Magic]]], [[[time-domain|Time]]], [[[travel-domain|Travel]]]||Scythe||Negative||
 ||[[[Saren]]]||Druids, foresters, sylvan creatures||[[[animal-domain|Animal]]], [[[charm-domain|Charm]]], [[[plant-domain|Plant]]], [[[renewal-domain|Renewal]]]||Greatclub||Positive||
-
-
-
-
-
-
+||[[[Shade]]]||Assassins, criminals, thieves||[[[death-domain|Death]]], [[[luck-domain|Luck]]], [[[night-domain|Night]]], [[[trickery-domain|Trickery]]]||Kukri||Negative||
+||[[[Shankhil]]]||Farmers, judges, morticians||[[[fate-domain|Fate]]], [[[night-domain|Night]]], [[[repose-domain|Repose]]], [[[sun-domain|Sun]]]||Scizore||Either||
+||[[[Tulis]]]||Slaves, the oppressed, the poor||[[[glory-domain|Glory]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[strength-domain|Strength]]]||Longsword||Positive||
+||[[[Toma Thule]]]||City officials, nobility, paladins||[[[chivalry-domain|Chivalry]]], [[[community-domain|Community]]], [[[glory-domain|Glory]]], [[[nobility-domain|Nobility]]]||Warhammer||Positive||
+||[[[Ul’Ul]]]||Artists, dancers, farmers, madmen||[[[art-domain]]], [[[madness-domain|Madness]]], [[[porphyran-domain|Porphyran]]], [[[weather-domain|Weather]]]||Bladed Scarf||Either||
+||[[[Veiloaria]]]||Adventurers, innkeepers, travelers||[[[air-domain|Air]]], [[[deism-domain|Deism]]], [[[renewal-domain|Renewal]]], [[[travel-domain|Travel]]||Staff||Positive||
+||[[[Vortain]]]||Addicts, anarchists, drug merchants ||[[[disease-domain|Disease]]], [[[madness-domain|Madness]]], [[[undead-domain|Undead]]], [[[vermin-domain|Vermin]]]||Flail||Negative||
+||[[[Yolana]]]||Freedom fighters, historians, spies||[[[knowledge-domain|Knowledge]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[time-domain|Time]]] ||Sai||Positive||
 -----
 ++ Great Old Ones
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
