@@ -1,5 +1,5 @@
 title:Jassisifrax
-**Jassisifrax of the Echoing Emptiness**
+**Jassisifrax of the Echoing Emptiness**[[f>image Jassisifrax%20the%20Echoing%20Emptiness.png size="small"]]
 The Cry in the Wilderness
 **Worshipers:** Writers, Missionaries, Orators
 **Domains:** [[[art-domain|Art]]], [[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[sun-domain|Sun]]]
@@ -17,3 +17,8 @@ Clerics of the Echoing Emptiness are solitary, itinerant figures dressed in blue
 
 **Spell Preparation Ritual**
 Beginning with the most powerful of your spells, down to the lowest orison or cantrip, take the first letter of each memorized incantation and compose a poem with each line starting with each of those letters. Understand that meaning and beauty comes from this simple creation even if only heard by yourself, but with each spell then cast, you impart a piece of this onto the world at large.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="jassisifrax" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
