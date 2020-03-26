@@ -1,5 +1,5 @@
 title:A'sevelix
-**A’sevelix the Devouring Obsequies**[[f>image A%27sevelix%20the%20devouring%20obsequies.png size="medium"]]
+**A’sevelix the Devouring Obsequies**[[f>image A%27sevelix%20the%20devouring%20obsequies.png size="small"]]
 The Lord of Entropy, The Cyclical Wyrm
 **Worshipers:** Dragons, executioners, iconoclasts
 **Domains:** [[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[war-domain|War]]]
@@ -21,3 +21,8 @@ The followers of the now largely distant Lord of Entropy are few in number and l
 
 **Spell Preparation Ritual**
 In the end, everything succumbs to the ever-gnawing onslaught of entropy. Mountains crumble to sand, flesh weakens, and even the sidereal furnaces in the heavens flicker and fade. Devotees of the Cyclical Wyrm acknowledge this by breaking a created object, snapping a living branch, or shedding their own blood.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="asevelix" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
