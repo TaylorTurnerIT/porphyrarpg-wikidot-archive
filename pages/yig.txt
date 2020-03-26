@@ -1,5 +1,5 @@
 title:Yig
-**Yig**
+**Yig**[[f<image Yig%20symbol-F-low.jpg size="small"]]
 //The father of serpents, Great Old One of serpent-people, saurians, and secrecy.//
 **Worshipers:** Serpentfolk, lizardfolk, warriors
 **Domains:** [[[earth-domain|Earth]]], [[[mind-domain|Mind]]], [[[scalykind-domain|Scalykind]]], [[[war-domain|War]]]
@@ -25,3 +25,9 @@ When a cleric selects two domains from their associated faiths they take on the 
 A cleric of Yig may substitute one or both of the associated codes of conduct for the ones listed in their domains. 
 * You must take steps to hide your true nature. You must present yourself in disguise to others or shield them from the true nature of your faith.
 * We are all serpents in Yig’s eyes. You must carry a poisoned weapon or voluntarily fail a saving throw against the poison descriptor.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="yig" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
