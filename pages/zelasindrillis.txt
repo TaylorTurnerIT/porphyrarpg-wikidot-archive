@@ -1,5 +1,5 @@
 title:Zelasindrillis
-**Zelasindrillis the Unplaced Harmony**
+**Zelasindrillis the Unplaced Harmony**[[f>image Zelasindrillis%20the%20Unplaced%20Harmony.png size="small"]]
 The Lord of Spaces Between
 **Worshipers:** Bards, flyers, illuminati, wanderers
 **Domains:** [[[air-domain|Air]]], [[[magic-domain|Magic]]], [[[nobility-domain|Nobility]]], [[[travel-domain|Travel]]]
@@ -17,3 +17,8 @@ The ranks of the clergy themselves are heavily biased towards those descended (o
 -----
 **Spell Preparation Ritual**
 Give thanks to the Lord of Space Between by burning a small bit of incense not within the confines of a structure, but into the open air. Sing or play music in a high place, feeling the wind upon your face and knowing the freedom and grace of the open, limitless sky.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="zelasindrillis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
