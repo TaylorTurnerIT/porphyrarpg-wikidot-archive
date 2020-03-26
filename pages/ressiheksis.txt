@@ -1,5 +1,5 @@
 title:Ressiheksis
-**Ressiheksis the Sybil’s Song**
+**Ressiheksis the Sybil’s Song**[[f>image Ressiheksis%20the%20Cybil%27s%20Song.png size="small"]]
 The Blinded Omniscience
 **Worshipers:** Ascetics, scholars, seers
 **Domains:** [[[fate-domain|Fate]]],  [[[knowledge-domain|Knowledge]]], [[[rune-domain|Rune]]], [[[void-domain|Void]]]
@@ -19,3 +19,8 @@ The church of the Sybil’s Song is most often a solitary affair, with only a ra
 
 **Spell Preparation Ritual**
 Cover your eyes, stare into a candle flame, or sit alone is perfect darkness. Eschewing your sight, open your mind and senses to the world around you that would otherwise be dim, distant, and unseen amid the shadow cast by your vision. Whisper your prayers to the Sybil’s Song and then regain your sight, knowing that at times it may cloud true understanding.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="ressiheksis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
