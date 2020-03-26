@@ -1,5 +1,5 @@
 title:Kekissendri
-**Kekissendri the Bladed Cadence**
+**Kekissendri the Bladed Cadence**[[f>image Kekissendri%20the%20Bladed%20Cadence.png size="small"]]
 The Lord of Dissonant Concord, the Anarch Wyrm
 **Worshipers:** Anarchists, assassin guilds, rebels
 **Domains:** [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]
@@ -17,3 +17,8 @@ Kekissendri’s anarchist priests zealously emulate their patron’s servitor ke
 
 **Spell Preparation Ritual**
 Whisper a prayer to the Anarch Wyrm while holding a blade in your hands. Slowly run the blade along your lips, gracing the edge with your tongue, fully aware of the risk of injuring yourself. Any blood spilt is a lesson learned and a metaphor for the blood which must be shed in Kekissendri’s name.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="Kekissendri" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
