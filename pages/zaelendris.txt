@@ -1,5 +1,5 @@
 title:Zaelendris
-**Zaelendris the Lament of Whispering Wounds**
+**Zaelendris the Lament of Whispering Wounds**[[f>image Zaelendris%20the%20Lament%20of%20Whispering%20Wounds.png size="small"]]
 The Haunted
 **Worshipers:** Ghosts, gravediggers, necromancers
 **Domains:** [[[death-domain|Death]]], [[[magic-domain|Magic]]], [[[repose-domain|Repose]]], [[[undead-domain|Undead]]]
@@ -17,3 +17,8 @@ True to their patron’s name and portfolio, the church of the Haunted most comm
 
 **Spell Preparation Ritual**
 Think back upon the name and face of a deceased person, either an enemy or a friend. Dig your fingers into the earth as if into the soil of a grave, knowing that the dirt and loam derives from the death of other creatures long passed. Whisper your prayers to the Haunted, asking the dead to intercede and carry your words to the Lament of Whispering Wounds.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="zaelendris" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
