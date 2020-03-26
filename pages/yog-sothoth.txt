@@ -1,5 +1,5 @@
 title:Yog-Sothoth
-**Yog-Sothoth**
+**Yog-Sothoth**[[f>image yog-shothoth-F-low.jpg size="small"]]
 **Worshipers:** Wizards, seekers, thieves 
 **Domains:** [[[fate-domain|Fate]]], [[[liberation-domain|Liberation]]], [[[magic-domain|Magic]]], [[[void-domain|Void]]]
 **Energy Channeled:** Positive
@@ -22,3 +22,9 @@ When a cleric selects two domains from their associated faiths they take on the 
 A cleric of Yog-Sothoth may substitute one or both of the associated codes of conduct for the ones listed in their domains. 
 * You are the opener of ways, you must open any closed container or door that your find. 
 * You may not keep secrets from others. Upon meeting a new person, you must share a unique secret with them.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="yog-sothoth" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
