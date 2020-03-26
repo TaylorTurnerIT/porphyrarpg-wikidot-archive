@@ -1,5 +1,5 @@
 title:Hermes
-**Hermes**
+**Hermes**[[f>image hermes%20colors.tif size="medium"]]
 The Swift Messenger, The Shepherd, The Speedy Taker
 **Worshippers:** Iskandari, Jheriaks, merchants
 **Domains:** [[[death-domain|Death]]], [[[rune-domain|Rune]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]
@@ -15,3 +15,8 @@ Skandari and Continuance clerics of Hermes dress in loose robes displaying well-
 
 **Spell Preparation Ritual**
 Followers of Hermes pick and pray over fresh flowers, invoking their patron Usher, and then burn the blossoms, making an offering; those who are traveling where flowers are not accessible bring dried blooms for this purpose. Some Hermetians prefer a divine focus of a snake coiled around a staff instead of the Usher- normative mask.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="hermes" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
