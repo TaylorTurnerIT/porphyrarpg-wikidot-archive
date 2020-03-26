@@ -1,5 +1,5 @@
 title:Anubis
-**Anubis** 
+**Anubis** [[f>image anubis%20colors.tif size="medium"]]
 //The Great Embalmer, Protector of Tombs, Corpse-Barker//
 **Worshippers:** [[[Anpur]]], [[[gnoll|gnolls]]], [[[zendiqi]]]
 **Domains:** [[[death-domain|Death]]], [[[protection-domain|Protection]]], [[[repose-domain|Repose]]], [[[war-domain|War]]]
@@ -14,3 +14,8 @@ Among the anpur, Anubis ranks second only to Lord Ankh, the anpur incarnation of
 
 **Spell Preparation Ritual**
 Though less ritualized than the clerics of Lord Ankh/[[[Shankhil]]], anpur Anubians preside over the arrangement of mausoleums and pyramids with an eye to community defense, and are the lead celebrants in the anpur embalming rituals.  All races pray at dawn, holding a feather up to the sun’s first rays, symbolizing a soul’s worth.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="anubis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
