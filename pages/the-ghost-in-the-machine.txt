@@ -1,5 +1,5 @@
 title:The Ghost In The Machine
-**The Ghost in the Machine**
+**The Ghost in the Machine**[[f>image ghost%20in%20the%20machine%20colors.tif size="medium"]]
 The Great Gremlin, Pattern Discrepancy Phenomena (PDP), The Glitch
 **Worshippers:** Artificers, boggles, tinker gnomes, technologists
 **Domains:** [[[artifice-domain|Artifice]]], [[[death-domain|Death]]], [[[knowledge-domain|Knowledge]]], [[[metal-domain|Metal]]]
@@ -15,3 +15,8 @@ Followers of The Ghost in the Machine are not tolerated in the industry and tech
 
 **Spell Preparation Ritual**
 Spell preparation rituals for followers of the PDP are intended to look like mindless ditties and tappings… dadada da dada, d’d’d’d da da… Their metal masks are used as oil-pans or trays for screws and bolts, when not in use.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="ghost-in-the-machine" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
