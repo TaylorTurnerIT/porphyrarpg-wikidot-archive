@@ -1,5 +1,5 @@
 title:Ereshkigal
-**Ereshkigal**
+**Ereshkigal**[[f>image ereshikigal%20colors.tif size="small"]]
 Mistress of Ghosts, Queen of the Underworld, The Pale Empress
 **Worshippers:** Cultists, exiled drow, the elderly
 **Domains:** [[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[liberation-domain|Liberation]]], [[[time-domain|Time]]]
@@ -15,3 +15,8 @@ The church of Ereshkigal is often characterized as a cult, as they serve inwardl
 
 **Spell Preparation Ritual**
 Adherents of Ereshkigal engage in droning chants while drawing in the dust with the butt of their ceremonial weapon, forgotten runes in a lost script. They must adhere to several taboos regarding magic; they may not cast the spell remove disease, and may only summon aeons or psychopomps from the Realms Beyond.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="ereshkigal" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
