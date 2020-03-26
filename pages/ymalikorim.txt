@@ -1,5 +1,5 @@
 title:Y'malikorim
-**Y’malikorim the Silent Susurrus**
+**Y’malikorim the Silent Susurrus**[[f>image Y%27malikorim%20the%20Silent%20Susurrus.png size="small"]]
 The Ghost in the Machines
 **Worshipers:** Alchemists, Craftsmen, Constructs
 **Domains:**[[[artifice-domain|Artifice]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]], [[[trickery-domain|Trickery]]]
@@ -17,3 +17,8 @@ Largely restricted to the Clockwork Lands, the Silent Susurrus still finds solit
 
 **Spell Preparation Ritual**
 Etch the sign of the Silent Sussurus upon a gear or other small piece of a greater device, marking the logical and structured with the name of Y’malikorim. Incorporate this piece into a machine as a perpetual prayer to Chaos dwelling within the flesh of a thing of Law, or else retain this symbol on your person until such time as you can.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="ymalikorim" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
