@@ -1,5 +1,5 @@
 title:Hastur
-**Hastur (The King in Yellow)**
+[[f>image hastur%20symbol-color.tif size="small"]]**Hastur (The King in Yellow)**
 //Great Old One of ennui, decadence, immortality, and lost hope.//
 **Worshipers:** Actors, astronomers, patriarchs, poets
 **Domains:** [[[charm-domain|Charm]]], [[[madness-domain|Madness]]], [[[rune-domain|Rune]]], [[[trickery-domain|Trickery]]]
@@ -24,3 +24,8 @@ A cleric of Hastur may substitute one or both of the associated codes of conduct
 
 * You must produce and perform some work of drama from a monologue to a simple scene.
 * You must work actively to suppress rationalism and encourage another to act solely on their emotional impulses.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="hastur" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
