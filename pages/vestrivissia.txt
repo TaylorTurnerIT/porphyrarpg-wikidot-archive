@@ -1,5 +1,5 @@
 title:Vestrivissia
-**Vestrivissia the Mocking Canticle**
+**Vestrivissia the Mocking Canticle**[[f>image Vestrivissia%20the%20Mocking%20Canticle.png size="small"]]
 The Lord of Arrogant Whimsy
 **Worshipers:** Adventurers, gamblers, thieves
 **Domains:**  [[[luck-domain|Luck]]], [[[glory-domain|Glory]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]
@@ -17,3 +17,8 @@ The Mocking Canticle’s followers make the churches of other gods their own, en
 
 **Spell Preparation Ritual**
 Whisper a prayer to the Mocking Canticle while holding a stolen object of veneration belonging to another faith. Recite prayers to Vestrivissia penned into the margins of a prayer book of another god, fully aware of the taunting, blessed blasphemy the act engenders.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="vestrivissia" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
