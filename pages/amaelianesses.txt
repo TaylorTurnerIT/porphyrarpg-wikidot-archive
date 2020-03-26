@@ -1,5 +1,5 @@
 title:Amaelianesses
-**Amaelianesses the Lilting Song in the Aftermath**
+**Amaelianesses the Lilting Song in the Aftermath**[[f>image Amaelianesses%20the%20Lilting%20Song%20in%20the%20Aftermath.png size="small"]]
 The Lord of Rebirth, the Bright Twin
 **Worshipers:** Farmers, healers, artisans
 **Domains:** [[[healing-domain|Healing]]], [[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[sun-domain|Sun]]]
@@ -19,3 +19,8 @@ The Bright Twin possesses the widest following of any of the Protean Lords outsi
 -----
 **Spell Preparation Ritual**
 Understand that life is resurgent, crawling back from the edge of death and destruction with the inevitability of the sun rising in the morning sky each and every day. Prepare your spells at daybreak as the first rays of light fall upon your bare flesh and whisper a prayer of thanksgiving that you are alive. Finish your prayers by bowing in the dirt, no matter how lush or how barren, and reach out your tongue. Taste the earth, knowing that this day you will touch the world with vitality and creation.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="amaelianesses" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
