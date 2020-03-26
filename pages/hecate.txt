@@ -1,5 +1,5 @@
 title:Hecate
-**Hecate**
+**Hecate**[[f>image hecate%20colors.tif size="medium"]]
 The Crone, Key-Maiden, Our Lady of Witches
 **Worshippers:** Iskandari, Jheriaks, witches
 **Domains:** [[[death-domain|Death]]], [[[deism-domain|Deism]]], [[[magic-domain|magic]]], [[[plant-domain|Plant]]]
@@ -15,3 +15,8 @@ Statues and small shrines to Hecate are common in Iskandar, less so in the Conti
 
 **Spell Preparation Ritual**
 The Three-Faced Women create complex herbal infusions when they prepare their spells (and as They prefer to be underground when doing so, but a hut or shallow cave will do in a pinch. In larger areas, they do so in groups of three, and list the occasions of undead they have defeated.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="hecate" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
