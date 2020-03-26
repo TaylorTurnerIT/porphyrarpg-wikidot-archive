@@ -1,5 +1,5 @@
 title:Tsathoggua
-**Tsathoggua (Bokrug)**
+**Tsathoggua (Bokrug)**[[f>image Tsathoggua-F-low.jpg size="small"]]
 //Great Old One of darkness, indolence, and vengeance.//
 **Worshipers:** Grippli, Sikayans, visionaries
 **Domains:** [[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[night-domain|Night]]], [[[renewal-domain|Renewal]]].
@@ -23,3 +23,8 @@ When a cleric selects two domains from their associated faiths they take on the 
 A cleric of Tsathoggua may substitute one or both of the associated codes of conduct for the ones listed in their domains. 
 * You must utterly destroy one object of value to you, returning it to its true formless nature.
 * You must spread fear by demoralizing foes in combat or choose to fail a saving throw against the fear descriptor.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="tsathoggua" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
