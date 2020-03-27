@@ -1,0 +1,25 @@
+title:Carnage Beetle
+**Beetle, Carnage (CR 1/2)**
+Tiny [[[vermin]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 12
+__Defense__
+**AC** 18, flat-footed 14
+(+2 Dex, +4 natural, +2 size)
+**HP** 6 (1d8+2)
+**Fort** +4, **Ref** +2, **Will** +2
+**Immune** mind, emotion
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +2 (1d4-2)
+**Special Attacks** gas burst
+__Statistics__
+**Str** 6, **Dex** 15, **Con** 15, **Int** —, **Wis** 15, **Cha** 2
+**Base Atk** +0; **CMB** -4; **CMD** 8
+__Ecology__
+**Environment** any
+**Organization** solitary or nest (10-20)
+**Treasure Value** none
+__Special Abilities__
+**Gas Burst (Ex; poison; Con)** Once per day, a carnage beetle can release a cloud of noxious gas in a 10 ft. radius burst. All creatures within the burst must make a Fortitude save DC 12, or be nauseated for 1d4 rounds. 
+
+Carnage beetles are vermin that consume the decaying tissue of dead animals. They are common on the battlefield and other sites of mass slaughter. They have been known to swarm as well.
