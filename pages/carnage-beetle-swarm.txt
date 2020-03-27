@@ -1,5 +1,5 @@
 title:Carnage Beetle Swarm
-**Carnage Beetle Swarm (CR 5)**
+**Carnage Beetle Swarm (CR 5)**[[f>image Final-Gore%20Beetle-C.jpg size="medium"]]
 Tiny [[[vermin]]] ([[[swarm]]])
 **Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 12
 __Defense__
@@ -7,7 +7,7 @@ __Defense__
 (+2 Dex, +4 natural, +2 size)
 **HP** 52 (8d8+16)
 **Fort** +8, **Ref** +4, **Will** +4
-**Defensive Abilities swarm traits; **Immune** emotion, mind
+**Defensive Abilities** swarm traits; **Immune** emotion, mind
 __Offense__
 **Speed** 30 ft., climb 20 ft.
 **Melee** swarm (2d6 plus bleed)
