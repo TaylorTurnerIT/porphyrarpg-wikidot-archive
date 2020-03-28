@@ -1,0 +1,30 @@
+title:Deathspire Beetle
+**Beetle, Deathspire (CR 8)**
+Gargantuan [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]] 90 ft.; **Notice** 10
+**Aura** rough shell (1d8 slashing)
+__Defense__
+**AC** 20, flat-footed 20
+(+14 natural, -4 size)
+**HP** 105 (14d8+98)
+**Fort** +16, **Ref** +4, **Will** +4
+**DR** 5/adamantine; **Immune** emotion, mind
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +18 (4d8+18 plus poison plus trip)
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** volatile acid (30 ft. cone or 60 ft. line, 7/day, R-DC 24, 14d6 acid plus 3d6 fire)
+__Statistics__
+**Str** 34, **Dex** 10, **Con** 24, **Int** —, **Wis** 10, **Cha** 13
+**Base Atk** +10; **CMB** +26; **CMD** 36 (44 vs. trip)
+**Combat Maneuvers** +4 trip
+__Ecology__
+**Environment** any
+**Organization** solitary, or pair
+**Treasure** none
+__Special Abilities__
+**Acid Spray (Ex; acid, fire; Con)** 7/day as a standard action the deathspire beetle can spray a cone or line of volatile acid at its opponents. If the target fails their Reflex save the acid ignites for an additional 3d6 points of fire damage. 
+**Deathspire Poison (Ex; poison; Con)** Bite—injury; save F-DC 24 (14 poison damage); track Dexterity; effect W(1-6)—I(1-6)—H(1-4); cure 2 consecutive saves.
+**Rough Shell (Ex)** Despite its stony appearance the shell of a gothic beetle is quite sharp. Any foe who attacks the gothic beetle with a natural or unarmed attack suffers 1d8 points of slashing damage.
+
+Deathspire beetles are a more dangerous, advanced form of the [[[gothic beetle]]]. They hail from the [[[Empire of the Dead]]].
