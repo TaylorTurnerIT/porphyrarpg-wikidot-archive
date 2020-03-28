@@ -1,0 +1,4 @@
+title:Universal Monster Resource
+[[module ListPages category="*" order="title" perPage="50" tags="UMR" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
