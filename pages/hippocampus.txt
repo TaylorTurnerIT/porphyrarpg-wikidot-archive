@@ -16,7 +16,7 @@ __Statistics__
 **Base Atk** +2; **CMB** +6; **CMD** 15
 **Feats** [[[Endurance]]]
 **Skills** [[[Athletics]]] +8, [[[Perception]]] +6 
-**SQ** water dependency
+**SQ** [[[camouflage]]], water dependency
 __Ecology__
 **Environment** marine, swamp
 **Organization** solitary, pair, or school (3–16)
