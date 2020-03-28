@@ -1,0 +1,30 @@
+title:Gothic Beetle
+**Beetle, Gothic (CR 4; XP 1,200)**
+Large [[[vermin]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 10
+**Aura** rough shell (1d4 slashing)
+__Defense__
+**AC** 17, flat-footed 16
+(+1 Dex, +7 natural, -1 size)
+**HP** 45 (6d8+18)
+**Fort** +8, **Ref** +3, **Will** +2
+**Immune** emotion, mind
+__Offense__
+**Speed** 40 ft., fly 30 ft. 
+**Melee** bite +7 (2d8+4)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** acid spray (30 ft. cone, 3/day, R-DC 16, 6d6 acid)
+__Statistics__
+**Str** 18, **Dex** 12, **Con** 16, **Int** —, **Wis** 10, **Cha** 13
+**Base Atk** +4; **CMB** +9; **CMD** 20 (28 vs. trip)
+__Ecology__
+**Environment** any
+**Organization** solitary, pair, cluster (3-16)
+**Treasure Value** none
+__Special Abilities__
+**Acid Spray (Ex; acid; Con)** 3/day, the gothic beetle can spray a cone of acid at its opponents.
+**Rough Shell (Ex)** Despite its stony appearance the shell of a gothic beetle is quite sharp. Any foe who attacks the gothic beetle with a natural or unarmed attack suffers 1d4 points of slashing damage.
+
+Gothic beetles are enormous, voracious creatures of destruction. Their mandibles easily rend other living things, and their sharp carapaces vaguely resemble gothic cathedrals.
+
+Gothic beetles hail from the Empire of the Dead.
