@@ -3,7 +3,7 @@ title:Mobogo
 This grotesque creature looks like a gigantic toad with leathery wings, fangs, horns, and three bulbous eyes.
 
 **Mobogo (CR 10)**
-Huge [[[magical beast]]] ([[[aquatic]]])
+Huge [[[magical beast]]] ([[[amphibious]]])
 **Init** +2; **Senses** [[[darkvision]]] 60 ft., [[[low-light vision]]]; Notice 28
 __Defense__
 **AC** 24, flat-footed 22 
@@ -26,7 +26,7 @@ __Statistics__
 **Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Overrun]]], [[[Iron Will]]], [[[Power Attack]]]
 **Skills** [[[Athletics]]] +25 (+33 jump, swim), [[[Perception]]] +18 
 **Languages** Boggard; [[[speak with animals]]]
-**SQ** [[[amphibious]]], marsh stride
+**SQ** [[[camouflage]]], [[[environment-stride|marsh stride]]]
 __Ecology__
 **Environment** marsh
 **Organization** solitary or gang (2–4)
