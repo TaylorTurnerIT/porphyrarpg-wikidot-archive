@@ -14,3 +14,9 @@ A fey is a creature with supernatural abilities and connections to nature or to 
 * **Grace:** Fey creatures add their Charisma modifier to their attack rolls and to their hit points as a luck modifier. 
 * **Immortal:** Fey creatures never die of old age, nor do they suffer the effects of aging.
 * **Metabolism:** breathe, eat, and sleep.
+-----
+**Sample Fey**
+
+[[module ListPages category="*" order="title" perPage="250" tags="fey" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
