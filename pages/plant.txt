@@ -9,7 +9,8 @@ This type comprises vegetable creatures. A plant creature has the following feat
 -----
 **Traits:** A plant creature possesses the following traits (unless otherwise noted in a creature’s entry).
 
-* **Senses:** Low-light vision.
+* **Senses:** [[[low-light vision]]]
 * **Immune:** emotion, fear, mind, paralysis, poison, polymorph, sleep, stunning
 * **Proficiency:** weapons (natural)
+* **Camouflage:** Within their listed environment, they creatures should gain a +2 to +8 circumstance bonus on their [[[Stealth]]] checks.
 * **Metabolism:** breathe, eat
