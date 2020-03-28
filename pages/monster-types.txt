@@ -1,0 +1,4 @@
+title:Monster Types
+[[module ListPages category="*" order="title" perPage="20" tags="type" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
