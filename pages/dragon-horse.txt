@@ -17,10 +17,10 @@ __Statistics__
 **Base Atk** +10; **CMB** +18; **CMD** 32 (36 vs. trip)
 **Feats** [[[Dodge]]], [[[Fast Flight]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Toughness]]]
 **Skills** [[[Acrobatics]]] +16, [[[Knowledge]]] (planes) +13, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Survival]]] +17
+**SQ** [[[camouflage]]], shift planes
 **Languages** Auran, Common, Draconic; telepathy 100 ft.
-**SQ** shift planes
 __Ecology__
-**Environment** Realms Within (Atmosphaira)
+**Environment** Realms Between ([[[Astral Plane]]], [[[Ethereal Plane]]]), Realms Within ([[[Atmosphaira]]])
 **Organization** solitary
 **Treasure** none
 __Special Abilities__
