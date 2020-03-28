@@ -1,6 +1,6 @@
 title:Bunyip
 **Bunyip (CR 3)**[[footnote]] Bunyip from the Tome of Horrors, Revised © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Dermot Jackson. [[/footnote]]
-Medium [[[magical beast]]] ([[[aquatic]]])
+Medium [[[magical beast]]] ([[[amphibious]]])
 **Init** 13; **Senses** [[[darkvision]]], [[[keen scent]]] 180 ft.; **Notice** 13
 __Defense__
 **AC** 15, touch 13, flat-footed 12 
@@ -16,7 +16,7 @@ __Statistics__
 **Base Atk** +5; **CMB** +6; **CMD** 19
 **Feats** [[[Improved Critical]]] (bite)^^B^^, [[[Skill Focus]]] ([[[Perception]]]), [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Focus]]] (bite)
 **Skills** [[[Escape Artist]]] +8, [[[Perception]]] +3, [[[Stealth]]] +10
-**SQ** [[[amphibious]]]
+**SQ**[[[camouflage]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary or pair
