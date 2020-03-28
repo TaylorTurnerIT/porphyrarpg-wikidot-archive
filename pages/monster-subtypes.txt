@@ -1,4 +1,4 @@
 title:Monster Subtypes
-[[module ListPages category="*" order="title" perPage="75" tags="subtype" separate="no"]]
+[[module ListPages category="*" order="title" perPage="75" tags="subtype creature-subtype" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
