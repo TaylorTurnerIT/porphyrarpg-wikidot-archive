@@ -20,7 +20,7 @@ __Statistics__
 **Base Atk** +5; **CMB** +10; **CMD** 23
 **Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Weapon Focus]]] (sting)
 **Skills** [[[Stealth]]] +7, [[[Survival]]] +9
-**SQ** camouflage, no breath
+**SQ** [[[camouflage]]], [[[no breath]]]
 __Ecology__
 **Environment** underground, void
 **Organization** solitary
