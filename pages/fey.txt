@@ -17,6 +17,6 @@ A fey is a creature with supernatural abilities and connections to nature or to 
 -----
 **Sample Fey**
 
-[[module ListPages category="*" order="title" perPage="250" tags="fey" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="fey +Monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
