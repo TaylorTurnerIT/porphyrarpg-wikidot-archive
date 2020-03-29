@@ -11,8 +11,8 @@ A swarm has the characteristics of its type, except as noted here. A swarm has a
 * **Immune (All):** combat maneuvers, critical hits, emotion, fear, flanking, mind, precision damage, spells that target a specific number of creatures. 
 * **Immune (Fine, Diminuitive, Tiny):** half-damage from slashing and piercing weapons
 * **Vulnerable:** area of effect spells, splash weapons, high winds (Fine, Dimimuitive, Tiny only)
-* **Space (Fine, Diminuitive, Tiny):** four 5-ft. squares (shapeable, contiguous); **Reach** 0 ft.
-* **Space (Other):** 4 x normal space as 5 ft. squares (shapeable, continguous); **Reach** normal
+* **Space (Fine, Diminuitive, Tiny):** four 5-ft. squares (shapeable); **Reach** 0 ft.
+* **Space (Other):** 4 x normal space as 5 ft. squares (shapeable); **Reach** normal
 * **Swarm Attack:** creatures with the swarm subtype deal automatic damage to any creature whose space they occupy at the end of their move or any creatures within their reach. The amount of damage a swarm deals is based on its Hit Dice and their Strength bonus (but not Strength penalty). Spellcasting or concentrating on spells within the area of a swarm requires a caster check (DC 20 + spell level). Using skills that involve patience and concentration requires a DC 20 Will save.
 
 **Table: Swarm Damage by Size**
