@@ -1,0 +1,15 @@
+title:Baleful Illusion
+**Baleful Illusion**
+Illusion [fear]
+**Level** 2 (complex)
+**Casting** Time 1 round
+**Components** V, S
+**Range** touch
+**Target** creature touched
+**Duration** 1 round/level
+**Saving Throw** Will disbelief
+**Spell Resistance** yes
+
+The target is struck with fear and believes that a superior foe is attacking him relentlessly. If the target fails his Will save, he can only defend himself, which means that for the duration of this spell, the target takes the total defense action.
+
+Every round, the target gets a new saving throw with a +1 bonus, until either the spell ends or he is successful.
