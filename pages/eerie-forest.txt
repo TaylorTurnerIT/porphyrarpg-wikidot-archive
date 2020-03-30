@@ -1,0 +1,13 @@
+title:Eerie Forest
+**Eerie Forest** 
+Illusion [fear, wood] 
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Target** a 60 ft.-radius area of forest
+**Duration** 10 min./level (D)
+**Saving Throw** Will negates
+**Spell Resistance** no
+
+With this spell, the caster temporarily enchants a small area of forest so that those walking in it gets an eerie feeling that unnerves them. The trees seem to move and branches seem to grab them. The caster can designate one creature per caster level as safe from this spell, but everyone else in the area must make a Will save or become shaken for the duration of the spell. Creatures of less than 2 HD are not shaken, but frightened instead. Once a creature leaves the eerie forest, the fear effect ends 1d4 rounds later.
