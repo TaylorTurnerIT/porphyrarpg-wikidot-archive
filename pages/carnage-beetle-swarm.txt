@@ -12,7 +12,7 @@ __Offense__
 **Speed** 30 ft., climb 20 ft.
 **Melee** swarm (2d6 plus bleed)
 **Space** 10 ft.; **Reach** 0 ft.
-**Special Attacks** [[[bleed]]] (1d4), consume, [[[distraction]]] (F-DC 16), gas burst
+**Special Attacks** [[[bleed]]] (1d4), consume, distraction (F-DC 16), gas burst
 __Statistics__
 **Str** 10, **Dex** 15, **Con** 15, **Int** —, **Wis** 15, **Cha** 2
 **Base Atk** +6; **CMB** —; **CMD** —
