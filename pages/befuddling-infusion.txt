@@ -1,0 +1,13 @@
+title:Befuddling Infusion
+**Befuddling Infusion**
+Conjuration [mind, protean lord]
+**Level** 4 (complex)
+**Casting Time** 1 swift action
+**Components** V, S
+**Range** personal
+**Target** you
+**Duration** see text
+**Saving Throw** see text
+**Spell Resistance** no
+
+You infuse a swirling, befuddling mass of chaotic energy into the next single target spell you cast. Upon casting, the affected spell (if it is made before the end of the next round) confuses the target (as per the spell confusion), in addition to the spell’s normal effect. The target is only confused if it fails the save for the spell, and is automatically confused with no save if the spell does not grant a save.
