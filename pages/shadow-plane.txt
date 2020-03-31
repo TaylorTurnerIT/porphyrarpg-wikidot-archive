@@ -13,7 +13,7 @@ __Traits__
 **Structural** morphic (see Shifting Shadows)
 **Essence** mixed
 **Magic** enhanced and impeded (see below)
-__Denizens__DENIZENS
+__Denizens__
 **Core Divinities** 
 **Other Divinities** kyton demagogues
 **Outsiders** [[[d’ziriak]]], [[[fetchling]]], [[[kyton]]], [[[owb]]], [[[shae]]]
@@ -31,3 +31,9 @@ Spells with the light descriptor or that use or generate light or fire are imped
 
 **Shifting Shadows**
 Parts of the Shadow Plane continually flow into other planes. As a result, creating a precise map of the plane is next to impossible, despite the presence of landmarks. In addition, certain spells, such as shadow conjuration and shadow evocation, modify the base material of the Shadow Plane. The utility and power of these spells here become enhanced (see above) as they are able to tap into the morphic nature of the realm.
+
+-----
+**Monsters of The Shadow Plane**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +shadow-plane" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
