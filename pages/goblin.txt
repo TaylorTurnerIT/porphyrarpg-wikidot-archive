@@ -18,3 +18,8 @@ Goblin player characters are defined by class levels—they do not possess racia
 * **Skill Training:** You always treat two of the following as class skills: [[[Disable Device]]], [[[Knowledge]]] (engineering), [[[Ride]]], or [[[Stealth]]].
 * **Weapon Familiarity:** You are proficient with the [[[dogslicer]]] and the [[[horsechopper]]], and treat any weapon with the word “goblin” in it as martial weapons.
 * **Languages:** You begin play speaking Common and Goblin. Goblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Gnoll, Gnome, Halfling, Old Porphyran, and Orc.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="20" tags="goblin" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
