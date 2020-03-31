@@ -12,8 +12,8 @@ __Offense__
 **Melee** 2 claws +14 (1d3-1 plus curse of uncertainty), tail slap +9 (1d4-1)
 **Special Attacks** hypnotic gaze, real illusions
 **Spell-Like Abilities** (CL 8th; caster check +10)
-3/day—[[[blur]]], [[[eerie forest]]] (W-DC 17), [[[invisibility]]], [[[phantasmal killer]]] (WF-DC 18), [[[shadow conjuration]]] (W-DC 18), [[[wandering star motes]]] (W-DC 18)
-At-will—[[[alluring voices]]] (W-DC 16), [[[baleful illusion]]] (W-DC 16), [[[minor image]]] (W-DC 16), [[[misdirection]]] (W-DC 16), [[[ventriloquism]]]
+3/day—[[[blur]]], [[[eerie forest]]] (W-DC 19), [[[invisibility]]], [[[phantasmal killer]]] (WF-DC 20), [[[shadow conjuration]]] (W-DC 20), [[[wandering star motes]]] (W-DC 20)
+At-will—[[[alluring voices]]] (W-DC 18), [[[baleful illusion]]] (W-DC 18), [[[minor image]]] (Wd-DC 18), [[[misdirection]]] (W-DC 18), [[[ventriloquism]]]
 __Statistics__
 **Str** 8, **Dex** 20, **Con** 17, **Int** 19, **Wis** 18, **Cha** 15
 **Base Atk** +8; **CMB** +6; **CMD** 21 (25 vs. trip)
