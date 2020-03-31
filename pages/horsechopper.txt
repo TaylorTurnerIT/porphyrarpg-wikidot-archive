@@ -1,0 +1,9 @@
+title:Horsechopper
+**Horsechopper**
+**Weapon Class:** martial
+**Weapon Group:** polearms
+
+Crafted by goblins for battling horses, this weapon is essentially a long-handled halberd with an enlarged hook on the blade. Most horsechoppers are sized for Small creatures.
+
+||~ Two-Handed Melee Weapons||~ Price||~ Dmg (S)||~ Dmg (M)||~ Critical||~ Range||~ Weight||~ Type||~ Special||
+||Horsechopper||10 gp||1d8||	1d10||	×3||	—||	12 lbs.||	P or S||	[[[Reach]]], [[[trip]]]||
