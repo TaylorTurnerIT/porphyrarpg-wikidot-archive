@@ -8,7 +8,7 @@ __Defense__
 **HP** 76 (8d10+32); **[[[fast healing]]]** 2
 **Fort** +6, **Ref** +12, **Will** +8
 **Immune** cold
-**Weaknesses** light sensitivity
+**Weaknesses** [[[light sensitivity]]]
 __Offense__
 **Speed** 5 ft., fly 60 ft.
 **Melee** 2 claws +12 (1d8+4 plus 1d6 cold)
