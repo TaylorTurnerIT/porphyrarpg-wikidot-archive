@@ -19,7 +19,7 @@ __Statistics__
 **Str** 16, **Dex** 22, **Con** 18, **Int** 21, **Wis** 13, **Cha** 17
 **Base Atk** +4; **CMB** +7; **CMD** 23
 **Feats** [[[Combat Expertise]]], [[[Iron Will]]]
-**Skills** [[[Acrobatics]]] +13, [[[Deception]]] +10, [[[Diplomacy]]] +10, [[[Intimidate]]] +10, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (planes) +12, [[[Perception]]] +8, [[[Scutiny]]] +12, [[[Sense Motive]]] +8, [[[Stealth]]] +13, [[[Use Magic Device]]] +10
+**Skills** [[[Acrobatics]]] +13, [[[Deception]]] +10, [[[Diplomacy]]] +10, [[[Intimidate]]] +10, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (planes) +12, [[[Perception]]] +8, [[[Scrutiny]]] +12, [[[Sense Motive]]] +8, [[[Stealth]]] +13, [[[Use Magic Device]]] +10
 **Languages** Aklo, Common, Shae
 **SQ** [[[camouflage]]]
 __Ecology__
