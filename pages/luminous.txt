@@ -1,0 +1,4 @@
+title:Luminous
+**Luminous (Ex or Su; light)** A creature with this light to a given intensity and radius. If no intensity is listed the light is considered to be normal light.
+
+**Format:** luminous (intensity, radius); **Location:** SQ
