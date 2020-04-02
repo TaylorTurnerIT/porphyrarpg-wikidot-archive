@@ -1,0 +1,13 @@
+title:Chaotic Breath
+**Chaotic Breach**
+Conjuration [slithering symphony, teleportation]
+**Level** 5 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Area** 10-ft.-radius burst
+**Duration** instantaneous, see text
+**Saving Throw** Fortitude negates
+**Spell Resistance** no
+
+You move from one point to another, as per [[[dimension door]]]. Upon appearing in your new location, rather than being dazed, you cause a detonation of disruptive energy in a 10 ft. radius burst centered on yourself. All creatures caught in this area except yourself are nauseated for 1d4 rounds unless they make a successful Fortitude save. Creatures making the save are only sickened for the same duration.
