@@ -1,0 +1,13 @@
+title:Fleshbreak Touch
+**Fleshbreak Touch**
+Transmutation [slithering symphony]
+**Level** 4 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** creature touched
+**Duration** see text
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+You touch a creature, infusing them with a burst of chaotic energy. The target creature must succeed on a Will save or be dazed for 1 round and have any DR they possess negated for 1d4 rounds.
