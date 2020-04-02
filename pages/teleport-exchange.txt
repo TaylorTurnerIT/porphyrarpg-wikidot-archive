@@ -1,0 +1,13 @@
+title:Teleport Exchange
+**Teleport Exchange**
+Transmutation [teleportation]
+**Level** 6 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Target** any two creatures no more than 50 ft. apart
+**Duration** instantaneous
+**Saving Throw** Will negates, see text
+**Spell Resistance** yes
+
+This particularly devious spell allows you to exchange the location of two creatures, and they need not be willing. You select two creatures within range of the spell, no more than 50 ft. apart from one another, and if both creatures fail a Will save (if unwilling) they instantly swap positions and suffer whatever conditions (if any) may be present in their new location. You cannot be subject to your own casting of the spell.
