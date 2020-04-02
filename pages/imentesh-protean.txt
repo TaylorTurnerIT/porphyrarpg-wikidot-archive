@@ -1,0 +1,38 @@
+title:Protean, Imentesh
+**Protean, Imentesh (CR 10) **
+Large [[[outsider]] ([[[protean]]], [[[shapechanger]]])
+**Init** 17; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]], [[[detect creature]]]; **Notice** 30
+__Defense__
+**AC** 25, flat-footed 22; **SR** 21
+(+3 Dex, +13 natural, –1 size)
+**HP** 123 (13d10+52); **fast healing** 5
+**Fort** +8, **Ref** +11, **Will** +14
+**DR** 10/[[[dreamstone]]]; **Defensive Abilities** amorphous anatomy;  **Immune** acid, polymorph; **Resist** electricity 10, sonic 10
+__Offense__
+**Speed** 30 ft., fly 30 ft., swim 30 ft.
+**Melee** bite +19 (2d6+7), 2 claws +19 (1d8+7), tail +19 (1d8+7 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[constrict]]] (1d8+7), inflict [[[warpwave]]], sneak attack +4d6
+**Spell-Like Abilities** (CL 10th; caster check +15)
+Constant—[[[detect creature]]], [[[freedom of movement]]], [[[tongues]]]
+At will—[[[dimension door]]], [[[make whole]]], [[[major creation]]], [[[shatter]]] (W/F-DC 17), [[[shrink item]]]
+3/day—[[[boneshatter]]] (F-DC 19), [[[dispel magic]]], [[[slow]]] (W-DC 18)
+1/day—[[[break enchantment]]], [[[haste]]], [[[polymorph any object]]] (F-DC 23), [[[suffocation]]] (F-DC 20)
+__Statistics__
+**Str** 24, **Dex** 17, **Con** 18, **Int** 23, **Wis** 18, **Cha** 21
+**Base Atk** +13; **CMB** +21; **CMD** 34 (can't be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Combat Expertise]]], [[[Combat Reflexes]]], [[[Improved Feint]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Skilled]]] ([[[Diplomacy]]], [[[Intimidate]]])
+**Skills** [[[Acrobatics]]] +19, [[[Athletics]]] +23, [[[Deception]]] +21, [[[Diplomacy]]] +25, [[[Disable Device]]] +19, [[[Intimidate]]] +25, [[[Knowledge]]] (arcana) +22, [[[Knowledge]]] (planes) +22, [[[Knowledge]]] (any one) +22, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +15
+**Languages** Abyssal, Protean
+**SQ** [[[change shape]]] ([[[greater polymorph]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Discordant Oblivion]]])
+**Organization** solitary, pair, or envoy (3–10)
+**Treasure Value** 5,450 gp
+__Special Abilities__
+**Inflict Warpwave (Su; Con)** As a standard action, an imentesh can inflict a [[[warpwave]]] upon any corporeal creature within 100 feet. The target can resist the warpwave's effects with a DC 20 Fortitude save. If the imentesh wishes, it can use this ability as a swift action, but if it does so, it is affected by the warpwave as well unless it resists the effects with its own Fortitude save. 
+
+Missionaries of chaos and heralds of reality's eventual unraveling, imenteshes are the proteans most likely to be encountered outside of the [[[Discordant Oblivion]]]. Despite their sometimes loquacious and courtly manner, imenteshes' entropic agenda is ever at the front of their minds, and this inherent madness is evident in the soft, telepathic susurrus that constantly surrounds them, threatening to warp the minds of the weak-willed.
+
+An imentesh is 15 feet long and weighs 1,200 pounds.
