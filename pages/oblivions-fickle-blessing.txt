@@ -1,0 +1,13 @@
+title:Oblivion's Fickle Blessing
+**Oblivion’s Fickle Blessing**
+Abjuration [slithering symphony]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 20 ft.
+**Area** 20-ft.-radius emanation, centered on you
+**Duration** 1 round/level
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+You create a movable bubble of flickering chaotic energies centered on yourself that subtly twists fate for those within its radius based on their allegiance. Allies receive a +2 deflection bonus to AC and a +2 morale bonus to saves while within the bubble’s area and for 1 round once outside. Enemies receive a -2 penalty to AC and a -2 penalty to saves while within the bubble’s area and 1 round once outside. Creatures that are neither allies nor enemies suffer receive no bonus and suffer no penalty.
