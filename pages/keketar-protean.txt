@@ -1,0 +1,40 @@
+title:Protean, Keketar
+**Protean, Keketar (CR 17)**
+Large [[[outsider]]] ([[[protean]]], [[[shapechanger]]])
+**Init** 15; **Senses** [[[blindsense]]] 60 ft., [[[darkvision]]], [[[detect creature]]]; **Notice** 43
+**Aura** spatial riptide (30 ft.)
+__Defense__
+**AC** 32, flat-footed 27; **SR** 28
+(+5 Dex, +18 natural, –1 size)
+**HP** 287 (23d10+161); **fast healing** 10
+**Fort** +16; **Ref** +22, **Will** +22
+**DR** 15/[[[dreamstone]]]; **Defensive Abilities** amorphous anatomy; **Immune** acid, polymorph; **Resist** electricity 10, sonic 10
+__Offense__
+**Speed** 40 ft., fly 40 ft., swim 40 ft.
+**Melee** bite +31 (4d8+9 plus [[[warpwave]]]), 2 claws +31 (2d6+9 plus [[[warpwave]]]), tail slap +31 (2d8+9 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[constrict]]] (1d8+9)), reshape reality
+**Spell-Like Abilities** (CL 17th; caster check +28)
+
+Constant—[[[detect creature]]], [[[freedom of movement]]], [[[tongues]]]
+At will—[[[boneshatter]]] (F-DC 21), [[[greater dispel magic]]], [[[greater teleport]]], [[[major creation]]], [[[move earth]]], [[[shatter]]] (W/F-DC 19)
+3/day—quickened [[[confusion]]] (W-DC 21), empowered [[[boneshatter]]] (F-DC 21), [[[polymorph any object]]] (F-DC 25), [[[suffocation]]] (F-DC 22)
+1/day—[[[disintegrate]]] (F-DC 23), [[[prismatic spray]]] (V-DC 24), [[[prismatic sphere]]] (V-DC 26), reshape reality
+__Statistics__
+**Str** 29, Dex 21, Con 24, Int 20, Wis 25, Cha 24
+**Base Atk** +23; CMB +33; CMD 48 (can't be tripped)
+**Combat Maneuvers** +4 bull rush, grapple
+**Feats** [[[Combat Casting]]], [[[Combat Expertise]]], [[[Combat Reflexes]]], [[[Empower Spell-like Ability]]] ([[[boneshatter]]]), [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Power Attack]]], [[[Quicken Spell-like Ability]]] ([[[confusion]]]), [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +31, [[[Athletics]]] +35, [[[Deception]]] +33, [[[Diplomacy]]] +33, [[[Intimidate]]] +34, [[[Knowledge]]] (arcana) +31, [[[Knowledge]]] (planes) +31, [[[Knowledge]]] (any one) +31, [[[Perception]]] +33, [[[Sense Motive]]] +33, [[[Stealth]]] +31
+**Languages** Abyssal, Protean
+**SQ** [[[change shape]]] ([[[greater polymorph]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Discordant Oblivion]]])
+**Organization** solitary or chorus (2–4)
+**Treasure Value** 32,000
+__Special Abilities__
+**Reshape Reality (Sp; Cha)** This ability functions as the spell [[[mirage arcana]]] heightened to a 9th-level spell, except the changes created are quasi-real, like those created by [[[shadow conjuration]]]. A creature that interacts with reshaped reality may make a DC 26 Will save to see through the semi-real illusion. Terrain can provide concealment, and against foes who do not make the Will save to see through the facade, reshaped reality can provide cover. For disbelievers, quasi-real objects and terrain have only 20% normal hardness and hit points, and break DCs are 10 lower than normal. Dangerous terrain cannot exceed 5d6 points of damage per round (1d6 per round against disbelievers). This ability cannot damage existing structures, nor does it function in areas where planar travel is prohibited.
+**Spatial Riptide (Su; Con)** Any non-protean teleporting into or out of the protean's aura must make a DC 28 Fortitude save or enter a state of suspended animation (identical to temporal stasis) for 1d3 rounds; success means the creature is merely nauseated for 1 round. 
+**Warpwave (Su; Con)** A creature struck by a keketar's claw or bite must make a DC 28 Fortitude save or be affected by a [[[warpwave]]].
+
+Priests and prophets, keketars are the leaders of their race, guiding proteans in their sacred mission to return all existence to primal chaos.
