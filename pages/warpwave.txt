@@ -1,0 +1,26 @@
+title:Warpwave
+**About Warpwaves**
+Many proteans, particularly the imenteshes, have the ability to create and manipulate ripples in reality known as warpwaves. Yet even a protean can’t predict what effects a warpwave might have. When a creature is affected by a warpwave, roll 1d20 and consult the table below to see what effect the entropic energies have.
+
+**Table: Warpwave Effects**
+||~ d20||~ Warpwave effect||
+||1||Target takes 2 Strength damage.||
+||2||Target takes 2 Dexterity damage.||
+||3||Target takes 2 Constitution damage.||
+||4||Target takes 2 Intelligence damage.||
+||5||Target takes 2 Wisdom damage.||
+||6||Target takes 2 Charisma damage.||
+||7||Target gains 1 negative level.||
+||8||Target is blinded or deafened for 1d4 rounds.||
+||9||Target is confused for 1d4 rounds.||
+||10||Target is entangled by filaments of energy for 1d4 rounds.||
+||11||Target becomes fatigued (or exhausted if already fatigued).||
+||12||Target becomes nauseated for 1d4 rounds.||
+||13||Target is stunned for 1d4 rounds.||
+||14||Target is sickened for 1d4 rounds.||
+||15||Target is staggered for 1d4 rounds.||
+||16||Target gains 4d6 temporary hit points.||
+||17||Target is affected by a [[[heal]]] spell (CL = protean’s HD).||
+||18||Target is turned to stone.||
+||19||Target is affected by [[[baleful polymorph]]] (CL = protean’s HD).||
+||20||Portions of target’s body burst with energy of a random type (choose between acid, cold, electricity, or fire), dealing 4d6 points of damage of the appropriate type to the target.||
