@@ -1,0 +1,24 @@
+title:Mug Of The Drunken Wyrm
+**Mug of the Drunken Wyrm (DC 30)**
+Strong transmutation; **CL** 15th
+**Slot** none; **Price** 100,000 gp; **Weight** 2 lb.
+__Description__
+Seemingly crafted from the hollowed out horn of a [[[naunet protean]]], this drinking vessel’s surface is carved into intricate swirling designs and cavorting, laughing -and seemingly inebriated- proteans. Upon holding the mug it fills with either a fine wine, frothy beer, or other alcoholic beverage whose exact nature and effects are unknown until imbibed as a standard action. The mug can be used up to 3 times a day, and the contents evaporate if poured out or into another container, expending a use by the responsible character in the process.
+
+Roll on the chart below to determine the effect of each use of the mug.
+
+||~ Roll||~ Effect||
+||01-05||Suffer the effects of a [[[warpwave]]], no save||
+||06-10||Confused for 10 rounds (DC 20 Will to negate)||
+||11-15||Paralyzed for 30 minutes and appear as dead (DC 20 Fortitude to negate)||
+||16-25||Anarchic water (as holy water, but damage dealt to archons, devils, and inevitables)||
+||25-50||Effects of a [[[heal]]] spell||
+||51-60||Vomit a shower of gemstones worth 5d100 gp||
+||61-70||Gain +4 natural armor for 12 hours||
+||71-80||Gain DR 5/mercurial for 12 hours||
+||81-90||Gain +3 luck bonus to AC, attacks, checks, damage, and saves for 12 hours||
+||90-95||Gain immunity to disease and poison for 24 hours||
+||96-100||Gender switches for 24 hours||
+
+__Construction__
+[[[Craft Wondrous Item]]], 8th level polymorph spell, 7th level transmutation spell, 6th level healing spell; Cost 50,000 gp, 10,000 craft
