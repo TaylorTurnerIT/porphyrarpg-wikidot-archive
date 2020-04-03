@@ -16,7 +16,8 @@ __Statistics__
 **Base Atk** +3; **CMB** +9; **CMD** 20 (24 vs. trip)
 **Combat Manuevers** +4 grapple
 **Feats** [[[Endurance]]], [[[Run]]], [[[Skill Focus]]] ([[[Survival]]])
-**Skills** [[[Athletics]]] +5 (+13 swim), [[[Perception]]] +9, [[[Survival]]] +9
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +9, [[[Survival]]] +9
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary or pair
