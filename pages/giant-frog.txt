@@ -18,10 +18,11 @@ __Statistics__
 **Combat Maneuvers** +4 grapple
 **Feats** [[[Lightning Reflexes]]]
 **Skills** [[[Athletics]]] +7 (+8 swim), [[[Perception]]] +4
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or army (3–8)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Tongue (Ex)** A giant frog's tongue is a primary attack with reach equal to three times the frog's normal reach (15 feet for a Medium giant frog). A giant frog's tongue deals no damage on a hit, but can be used to grab. A giant frog does not gain the grappled condition while using its tongue in this manner.
 
