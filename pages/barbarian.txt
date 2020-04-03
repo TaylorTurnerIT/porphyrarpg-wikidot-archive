@@ -79,6 +79,6 @@ If you also have uncanny dodge from another class, levels from the classes that 
 **Mighty Rage (Ex):** At 20th level, your bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saves while raging increases to +4. In addition, the amount of temporary hit points gained when entering a rage increases to 4 per Hit Die.
 
 + Archetypes
-[[module ListPages category="*" order="title" perPage="250" tag="archetype" +tag="barbarian" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="barbarian-archetype" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
 [[/module]]
