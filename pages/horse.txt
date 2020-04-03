@@ -19,11 +19,11 @@ __Statistics__
 **Base Atk** +1; **CMB** +5; **CMD** 17 (21 vs. trip)
 **Feats** [[[Endurance]]], [[[Run]]]^^B^^
 **Skills** [[[Perception]]] +6, [[[Survival]]] +6
-**SQ** docile
+**SQ** [[[camouflage]]], docile
 __Ecology__
 **Environment** plains
 **Organization** solitary, pair, or herd (3–30)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Docile (Ex)** Unless specifically combat-trained, a horse's hooves are treated as secondary attacks.
 
