@@ -16,6 +16,7 @@ __Statistics__
 **Base Atk** +2; **CMB** +1; **CMD** 13
 **Feats** [[[Toughness]]]
 **Skills** [[[Perception]]] +6, [[[Survival]]] +6
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary, pair, or group (3–8)
