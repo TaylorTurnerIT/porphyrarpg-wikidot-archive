@@ -18,12 +18,12 @@ __Statistics__
 **Str** 19, **Dex** 12, **Con** 17, **Int** 1, **Wis** 12, **Cha** 2
 **Base Atk** +2; **CMB** +7 (+11 grapple); **CMD** 18 (22 vs. trip)
 **Feats** [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
-**Skills** [[[Athletics]]] +4 (+12 swim), [[[Perception]]] +10, [[[Stealth]]] +6 (+14 in water); **Racial Modifiers** +8 on [[[Stealth]]] in water
-**SQ** [[[hold breath]]]
+**Skills** [[[Athletics]]] +4, [[[Perception]]] +10, [[[Stealth]]] +6
+**SQ** [[[camouflage]]], [[[hold breath]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or colony (3–12)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Death Roll (Ex)** When grappling a foe of its size or smaller, a crocodile can perform a death roll upon making a successful grapple check. As it clings to its foe, it tucks in its legs and rolls rapidly, twisting and wrenching its victim. The crocodile inflicts its bite damage and knocks the creature prone. If successful, the crocodile maintains its grapple.
 **Hold Breath (Ex)** A crocodile can hold its breath for a number of rounds equal to 4 times its Constitution score before it risks drowning.
