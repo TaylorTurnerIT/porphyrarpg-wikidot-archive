@@ -15,10 +15,11 @@ __Statistics__
 **Str** 14, **Dex** 15, **Con** 13, **Int** 2, **Wis** 14, **Cha** 7
 **Base Atk** +1; **CMB** +3; **CMD** 15 (19 vs. trip)
 **Feats** [[[Endurance]]]
-**Skills** Athletics +7 (+11 jump), Perception +7
+**Skills** [[[Athletics]]] +7, [[[Perception]]] +7
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, jungle, mountains, underground
 **Organization** solitary or herd (2–30)
-**Treasure** none
+**Treasure Value** none
 
 Dwarf cattle are varieties of bovines that live in isolated habitats, such as hidden vales, islands, and large caverns. They eat grass, lichen and moss. They are territorial, but can be scared off. Often the bull will challenge intruders until wounded, and the entire herd will then retreat.
