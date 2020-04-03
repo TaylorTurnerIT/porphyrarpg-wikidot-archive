@@ -16,7 +16,8 @@ __Statistics__
 **Base Atk** +3; **CMB** +8; **CMD** 20
 **Combat Maneuvers** +4 trip
 **Feats** [[[Run]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (bite)
-**Skills** Perception +12, Stealth +6
+**Skills** [[[Perception]]] +12, [[[Stealth]]] +6
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary, pair, or pack (3–8)
