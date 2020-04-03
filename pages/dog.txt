@@ -17,7 +17,8 @@ __Statistics__
 **Str** 13, **Dex** 13, **Con** 15, **Int** 2, **Wis** 12, **Cha** 6
 **Base Atk** +0; **CMB** +0; **CMD** 11 (15 vs. trip)
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
-**Skills** [[[Athletics]]] +5 (+9 jumping), [[[Perception]]] +8, [[[Survival]]] +1 (+5 scent tracking); **Racial Modifiers** +4 Survival when tracking by scent
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +8, [[[Survival]]] +1 (+5 scent tracking); **Racial Modifiers** +4 Survival when tracking by scent
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or pack (3–12)
