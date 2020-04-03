@@ -19,10 +19,11 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 12 (16 vs. [[[trip]]])
 **Feats** [[[Lightning Reflexes]]], [[[Run]]]^^B^^
 **Skills** [[[Perception]]] +5, [[[Survival]]] +5
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** plains
 **Organization** solitary, pair, or herd (3–50)
-**Treasure** none
+**Treasure Value** none
 
 A typical antelope stands a bit less than 3 feet at the shoulder, measures 4 feet in length, and weighs 60 pounds. In some species, both males and females have horns; in others, only males. Females that lack horns have the same statistics but lack an effective attack.
 
