@@ -17,9 +17,10 @@ __Statistics__
 **Base Atk** +3; **CMB** +10; **CMD** 20 (24 vs. trip)
 **Feats** [[[Endurance]]], [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +12, [[[Survival]]] +9
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, jungle
 **Organization** solitary or herd (3–20)
-**Treasure** none
+**Treasure Value** none
 
 Forest elephants are smaller cousins of jungle and plains elephants that live in environments that are less abundant in food.
