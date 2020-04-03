@@ -17,10 +17,11 @@ __Statistics__
 **Base Atk** +5; **CMB** +14; **CMD** 25 (29 vs. trip)
 **Feats** [[[Improved Initiative]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (bite)
 **Skills** [[[Perception]]] +15, Stealth +3
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary, pair, or colony (3–6)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Ramming Snout (Ex)** When a kaprosuchus charges, it can ram an opponent with the calcified tip of its snout. This attack has the same attack bonus as the kaprosuchus’s bite attack, and it deals an amount of bludgeoning damage equal to the kaprosuchus’s bite damage. If the attack is successful, the kaprosuchus can attempt a trip combat maneuver against the target as a free action.
 
