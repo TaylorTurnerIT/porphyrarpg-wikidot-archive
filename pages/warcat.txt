@@ -17,7 +17,8 @@ __Statistics__
 **Base Atk** +12; **CMB** +26; **CMD** 40 (44 vs. [[[trip]]])
 **Combat Manuevers** +4 grapple
 **Feats** [[[Cleave]]], [[[Endurance]]], [[[Lunge]]], [[[Improved Critical]]] (bite, claw), [[[Iron Will]]], [[[Power Attack]]], [[[Run]]]
-**Skills** Athletics +12 (+20 climb, swim), Perception +19, Stealth +15 
+**Skills** [[[Athletics]]] +12, [[[Perception]]] +19, [[[Stealth]]] +15 
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** hills, mountains
 **Organization** solitary or pair
