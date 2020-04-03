@@ -15,12 +15,13 @@ __Statistics__
 **Str** 8, **Dex** 15, **Con** 14, **Int** 2, **Wis** 11, **Cha** 5
 **Base Atk** +0; **CMB** +0; **CMD** 9
 **Feats** [[[Improved Initiative]]]
-**Skills** Athletics +3 (+11 swim), Perception +4
+**Skills** [[[Athletics]]] +3, [[[Perception]]] +4
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, plains
 **Organization** solitary, pair, or pack (5–20)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
-**Poison (Ex; Con)** Bite—injury; //save// Fort DC 12; //track// Strength; frequency 1/round for 4 rounds; effect Healthy—Weakened—Impaired—Staggered; cure 1 save.
+**Poison (Ex; Con)** Bite—injury; save Fort DC 12 (2 poison damage); track Strength; effect W(1-4); cure 1 save.
 
 The compsognathus is a small dinosaur that moves in swift, darting motions. Its bite injects a venom that causes numbness and weakness, a trait that the animal uses to bring down larger prey. A comp-sognathus measures 3 feet long and weighs 15 pounds.
