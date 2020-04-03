@@ -14,11 +14,12 @@ __Statistics__
 **Str** 13, **Dex** 17, **Con** 16, **Int** 2, **Wis** 15, **Cha** 8
 **Base Atk** +1; **CMB** +2; **CMD** 15 (19 vs. trip)
 **Feats** [[[Run]]]^^B^^, [[[Skill Focus]]] (Athletics)
-**Skills** Athletics +9, Perception +7
+**Skills** [[[Athletics]]] +9, [[[Perception]]] +7
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or herd (3–20)
-**Treasure** none
+**Treasure Value** none
 
 True masters of the wild, deer gracefully glide through meadows and among the thickets of the deepest forests. Found in all climates and most terrains, deer form tightly knit herds for protection. These creatures fall victim to predators, and many humanoids hunt the animals for food and hides. They’re not picky eaters, and consume all manner of plant material. In areas where humanoids live, deer can become pests as they graze in fields and destroy gardens in search of food.
 
