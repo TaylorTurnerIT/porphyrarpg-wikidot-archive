@@ -18,10 +18,11 @@ __Statistics__
 **Combat Maneuvers** +4 grapple
 **Feats** [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Stealth]]])
 **Skills** Athletics +11 (+19 climb, swim), Perception +7, Stealth +0
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or army (3-6)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Tongue (Ex)** A goliath frog's tongue is a primary attack with three times the reach of its bite. Its tongue deals no damage but can be used to grab. The frog does not gain the grappled condition when grappling with its tongue.
 
