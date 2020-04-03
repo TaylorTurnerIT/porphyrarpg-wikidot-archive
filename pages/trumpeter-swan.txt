@@ -15,9 +15,10 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 11
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +8, [[[Survival]]] +5
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or flock (3–10)
-**Treasure** none
+**Treasure Value** none
 
 Swans are large and aggressive waterfowl. The average adult trumpeter swan is 5 feet long and weighs around 25 pounds.
