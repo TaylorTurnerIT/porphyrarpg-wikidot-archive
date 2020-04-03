@@ -19,10 +19,11 @@ __Statistics__
 **Str** 26, **Dex** 13, **Con** 19, **Int** 2, **Wis** 15, **Cha** 10
 **Base Atk** +8; **CMB** +18; **CMD** 29
 **Feats** [[[Blind-Fight]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Nimble Moves]]], [[[Run]]]
-**Skills** [[[Perception]]] +24, [[[Survival]]] +16; **Racial Modifiers** +8 [[[Perception]]]
+**Skills** [[[Perception]]] +16, [[[Survival]]] +16
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, jungle, plains
 **Organization** solitary, pair, or pack (3–6)
-**Treasure** None
+**Treasure Value** none
 
 A huge, swift hunter, the allosaurus measures 30 feet in length and weighs 10,000 pounds.
