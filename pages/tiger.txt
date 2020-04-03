@@ -16,11 +16,12 @@ __Statistics__
 **Str** 23, **Dex** 15, **Con** 17, **Int** 2, **Wis** 12, **Cha** 6
 **Base Atk** +4; **CMB** +11 (+15 grapple); **CMD** 23 (27 vs. [[[trip]]])
 **Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (claw)
-**Skills** Athletics +6 (+10 jump), Perception +10, Stealth +7
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +10, [[[Stealth]]] +7
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, plains
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 
 Tigers stand more than 3 feet tall at the shoulder and are about 9 feet long. They weigh from 400 to 600 pounds.
 
