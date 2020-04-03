@@ -14,12 +14,12 @@ __Statistics__
 **Str** 17, **Dex** 14, **Con** 14, **Int** 2, **Wis** 13, **Cha** 11
 **Base Atk** +1; **CMB** +4; **CMD** 16
 **Feats** [[[Endurance]]]^^B^^, [[[Run]]]^^B^^, [[[Skill Focus]]] ([[[Perception]]])
-**Skills** [[[Athletics]]] +8 (+20 jump), [[[Perception]]] +9
-**SQ** crouch
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +9
+**SQ** [[[camouflage]]], crouch
 __Ecology__
 **Environment** desert, plains
 **Organization** solitary, pair, pride (5–10), or flock (11–50)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Crouch (Ex)** An ostrich can hide in plain sight as a bush or shrub by crouching down and concealing its head and legs. It makes a [[[Stealth]]] check as normal, but anyone who observes it from within 30 feet automatically sees through the ruse.
 
