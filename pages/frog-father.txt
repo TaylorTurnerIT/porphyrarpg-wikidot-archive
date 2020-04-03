@@ -17,11 +17,12 @@ __Statistics__
 **Base Atk** +4; **CMB** +12; **CMD** 23 (27 vs. [[[trip]]])
 **Combat Maneuver** +4 [[[grapple]]]
 **Feats** [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Stealth]]])
-**Skills** Athletics +15 (+23 swimming), Perception +12, Stealth -4
+**Skills** Athletics +15, Perception +12, Stealth -4
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Tongue (Ex)** A frog father’s tongue is a primary attack with three times the reach of its bite. Its tongue deals no damage but can be used to grab. The frog does not gain the grappled condition when grappling with its tongue.
 
