@@ -16,6 +16,7 @@ __Statistics__
 **Base Atk** +0; **CMB** +0; **CMD** 6 (10 vs. [[[trip]]])
 **Feats** [[[Weapon Finesse]]]
 **Skills** [[[Athletics]]] +6, [[[Perception]]] +5, [[[Stealth]]] +8
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** plains, urban
 **Organization** solitary, pair, or pack (3–12)
