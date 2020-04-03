@@ -17,9 +17,10 @@ __Statistics__
 **Base Atk** +3; **CMB** +8; **CMD** 20 (24 vs. trip)
 **Feats** [[[Endurance]]], [[[Run]]]
 **Skills** [[[Perception]]] +9, [[[Survival]]] +9
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 
 Their daunting height and bulk, combined with the intimidating antlers of the males, means that moose are rarely threatened by natural predators, and when cornered by hunters they are truly a force to be reckoned with.
