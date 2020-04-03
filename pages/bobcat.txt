@@ -16,7 +16,8 @@ __Statistics__
 **Base Atk** +2; **CMB** +3; **CMD** 18 (22 vs. trip)
 **Combat Maneuvers** +4 [[[grapple]]]
 **Feats** [[[Skill Focus]]] (Stealth), [[[Weapon Finesse]]]
-**Skills** Acrobatics +11, Athletics +1 (+9 climb), Perception +7, Stealth +8 (+11 in undergrowth); **Racial Modifiers** +4 on Stealth in undergrowth
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +1, [[[Perception]]] +7, [[[Stealth]]] +8
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** hills
 **Organization** solitary or pair
