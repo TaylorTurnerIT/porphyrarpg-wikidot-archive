@@ -16,9 +16,10 @@ __Statistics__
 **Base Atk** +0; **CMB** +0; **CMD** 9
 **Feats** [[[Improved Initiative]]]
 **Skills** [[[Perception]]] +4, [[[Survival]]] +4
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** desert, plains
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 
 The roadrunner is a small bird that moves in swift, darting motions. A roadrunner measures 2 feet long and weighs up to a pound.
