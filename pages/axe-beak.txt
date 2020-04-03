@@ -20,10 +20,11 @@ __Statistics__
 **Base Atk** +2; **CMB** +7; **CMD** 20
 **Feats** [[[Run]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +9, [[[Survival]]] +6
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** plains
 **Organization** solitary, pair, or flock (3–6)
-**Treasure** incidental
+**Treasure** 3d6 gp
 __Special Abilities__
 **Sudden Charge (Ex)** When making a charge attack, an axe beak makes a single bite attack. If successful, it may also attempt to trip its opponent as a free action without provoking an attack of opportunity. If the attempt fails, the axe beak cannot be tripped in return.
 
