@@ -14,11 +14,12 @@ __Statistics__
 **Str** 10, **Dex** 11, **Con** 15, **Int** 1, **Wis** 11, **Cha** 2
 **Base Atk** +0; **CMB** –1; **CMD** 9 (13 vs. [[[trip]]])
 **Feats** [[[Skill Focus]]] ([[[Stealth]]])
-**Skills** [[[Athletics]]] +0 (+8 swim), [[[Perception]]] +4, [[[Stealth]]] +10 (+18 in water); **Racial Modifiers** +8 [[[Stealth]]] in water
+**Skills** [[[Athletics]]] +0, [[[Perception]]] +4, [[[Stealth]]] +10
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine, marsh
 **Organization** solitary, pair, or bask (3–12)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Sprint (Ex)** Once per minute, a dwarf caiman can sprint, increasing its base speed to 30 feet for 1 round.
 
