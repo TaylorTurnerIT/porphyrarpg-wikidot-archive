@@ -17,6 +17,7 @@ __Statistics__
 **Base Atk** +4; **CMB** +10; **CMD** 22 (26 vs. trip)
 **Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
 **Skills** [[[Athletics]]] +14, [[[Perception]]] +14
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** hills, mountains, plains
 **Organization** solitary
