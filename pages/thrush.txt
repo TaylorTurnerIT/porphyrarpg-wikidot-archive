@@ -16,9 +16,10 @@ __Statistics__
 **Base Atk** +0; CMB –2; CMD 3
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +9, [[[Survival]]] +6
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary, pair, or flock (3–12)
-**Treasure** none
+**Treasure Value** none
 
 Thrushes are small, plump birds that eat fruit and insects. All thrushes are known for their beautiful songs.
