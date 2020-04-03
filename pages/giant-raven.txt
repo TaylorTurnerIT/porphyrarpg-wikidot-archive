@@ -15,11 +15,11 @@ __Statistics__
 **Base Atk** +1; **CMB** +3; **CMD** 15
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +10, [[[Survival]]] +7
-**SQ** scavenger
+**SQ** [[[camouflage]]], [[[scavenger]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or conspiracy (3–12)
-**Treasure** incidental
+**Treasure Value** 2d6 gp
 __Special Abilities__
 **Scavenger (Ex)** Giant ravens are hardy birds that often feed on carrion or even undead flesh. As a direct result of this unusual dietary habit, they gain a +4 bonus on saves to resist ingested diseases.
 
