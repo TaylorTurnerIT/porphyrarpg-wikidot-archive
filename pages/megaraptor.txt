@@ -15,8 +15,9 @@ __Statistics__
 **Str** 23, **Dex** 17, **Con** 27, **Int** 6, **Wis** 16, **Cha** 18
 **Base Atk** +3; **CMB** +10; **CMD** 23
 **Feats** [[[Improved Initiative]]], [[[Run]]]
-**Skills** [[[Athletics]]] +6 (+18 jump), [[[Perception]]] +10, [[[Stealth]]] +6
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +10, [[[Stealth]]] +6
+**SQ** [[[camouflage]]] 
 __Ecology__
 **Environment** forest, plains
 **Organization** solitary, pair, or pack (3–6)
-**Treasure** none
+**Treasure Value** none
