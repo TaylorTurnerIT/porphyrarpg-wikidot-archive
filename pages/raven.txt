@@ -16,9 +16,10 @@ __Statistics__
 **Base Atk** +0; **CMB** +0; **CMD** 6
 **Feats** [[[Weapon Finesse]]]
 **Skills** [[[Perception]]] +6, [[[Stealth]]] +14
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, hills, marsh, plains, urban
 **Organization** solitary, pair, flock (3–12), or unkindness (13–100)
-**Treasure** none
+**Treasure Value** none
 
 The raven is an omnivorous scavenger that eats carrion, insects, food waste, berries, and even small animals.
