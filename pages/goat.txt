@@ -15,6 +15,7 @@ __Statistics__
 **Base Atk** +0; **CMB** +0; **CMD** 11 (15 vs. trip)
 **Feats** [[[Nimble Moves]]]
 **Skills** Athletics +5, Survival +4
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or herd (3-12)
