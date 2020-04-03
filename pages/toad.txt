@@ -15,9 +15,10 @@ __Statistics__
 **Base Atk** +0; **CMB** –3; **CMD** 2 (6 vs. trip)
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Athletics]]] +5, [[[Perception]]] +5
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary, pair, or knot (3–100)
-**Treasure** none
+**Treasure Value** none
 
 Toads are harmless, rough-skinned amphibians.
