@@ -9,7 +9,7 @@ __Defense__
 **Fort** +5, **Ref** +4, **Will** -1
 __Offense__
 **Speed** 10 ft., swim 30 ft.
-**Melee** bite +3 (1d6+1 plus grab), 2 claws +3 (1d3+1)
+**Melee** bite +3 (1d6+1 plus [[[grab]]]), 2 claws +3 (1d3+1)
 **Special Attacks** [[[rake]]] (2 claws +3, 1d3+1)
 __Statistics__
 **Str** 12, **Dex** 13, **Con** 14, **Int** 2, **Wis** 9, **Cha** 6
