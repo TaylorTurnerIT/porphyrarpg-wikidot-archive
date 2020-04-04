@@ -17,10 +17,11 @@ __Statistics__
 **Base Atk** +2; **CMB** +6; **CMD** 19
 **Feats** [[[Flyby Attack]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** Perception +11, Stealth +5
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** mountains
 **Organization** solitary, team (2–5), or pack (4–7)
-**Treasure** none
+**Treasure Value** none
 
 Giant falcons are birds of prey that build their nests high atop mountains, cliffs, or other places, inaccessible to most other creatures. They are nocturnal hunters that enjoy swooping down on unsuspecting prey, scooping it up, and flying back to their nest to dine on the meal.
 
