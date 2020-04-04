@@ -15,12 +15,12 @@ __Statistics__
 **Str** 21, **Dex** 11, **Con** 16, **Int** 2, **Wis** 13, **Cha** 6
 **Base Atk** +3; **CMB** +9; **CMD** 19 (can’t be tripped)
 **Feats** [[[Endurance]]], [[[Weapon Focus]]] (bite)
-**Skills** Athletics +12 (+19 swim), Perception +8
-**SQ** hold breath
+**Skills** [[[Athletics]]] +12, [[[Perception]]] +8
+**SQ** [[[camouflage]]], [[[hold breath]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary, pair, or herd (3–24)
-**Treasure** none
+**Treasure Value** none
 
 Walruses normally have gray or brown hides, fading to nearly white when immersed in cold water, and turning pink from increased blood flow when basking in the sun. A thick layer of blubber serves as protection from both predators and cold.
 
