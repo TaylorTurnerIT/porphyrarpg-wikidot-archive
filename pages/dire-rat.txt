@@ -16,10 +16,11 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 12 (16 vs. trip)
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Athletics]]] +4, [[[Perception]]] +4, [[[Stealth]]] +11
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** urban
 **Organization** solitary or pack (2–20)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
 **Disease (Ex; Con)** Filth fever: Bite—injury; //save// Fort DC 11; //track// physical; //frequency// 1/day; //cure// 2 consecutive saves. 
 
