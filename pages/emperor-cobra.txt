@@ -15,12 +15,13 @@ __Statistics__
 **Str** 22, **Dex** 15, **Con** 18, **Int** 1, **Wis** 17, **Cha** 2
 **Base Atk** +4; **CMB** +11; **CMD** 23 (can't be tripped)
 **Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Focus]]] (bite)
-**Skills** [[[Athletics]]] +6 (+14 climb, swim), [[[Perception]]] +12, [[[Stealth]]] +10
+**Skills** [[[Perception]]] +12, [[[Stealth]]] +10
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marsh
 **Organization** solitary, pair, or nest (3–8)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
-**Poison (Ex; Con)** Bite—injury; //save/// Fort DC 17; //track// Constitution; //frequency// 1/round for 6 rounds; //cure// 2 consecutive saves.
+**Poison (Ex, Con)** Bite—injury; save Fort DC 17 (7 poison damage); track Constitution; effect W(1-4)—I(1-4)—H(1-3)—D(1-2)—dead; cure 1 save.
 
 Infamous among travelers for its deadly poisonous bite, the emperor cobra is a foul-tempered snake typically encountered in bogs. The snake's scales are generally a dark green, with a pale green or even ivory underbelly. Its eyes are bright red and lack the distinctive serpentine slit most snake eyes possess. Emperor cobras are often trained to serve as guardians in temples. They are 16 feet long and weigh 200 pounds.
