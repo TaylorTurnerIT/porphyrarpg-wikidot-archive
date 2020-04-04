@@ -1,0 +1,38 @@
+title:Winter-Kissed Sprite
+**Sprite, Winter-Touched (CR 1/3)** [[footnote]] [[[Reign of Winter Player's Guide]]] [[/footnote]]
+Diminutive [[[fey]]]
+**Init** 13; **Senses** [[[detect creature]]], [[[low-light vision]]]; **Notice** 16
+__Defense__
+**AC** 17, flat-footed 14 
+(+3 Dex, +4 size)
+**HP** 3 (1d6)
+**Fort** +0, **Ref** +5, **Will** +2
+**DR** 2/cold iron; **Immune** cold
+**Vulnerable** fire
+__Offense__
+**Speed** 15 ft., fly 60 ft.
+**Melee** short sword +0 (1d2–4/19–20)
+**Ranged** short bow +7 (1d2–4/x3)
+**Space** 1 ft.; **Reach** 0 ft.
+**Special Attacks** numbing cold (F-DC 10)
+**Spell-Like Abilities** (CL 5th; caster check +5)
+Constant—[[[detect creature]]]
+At will—[[[dancing lights]]], [[[daze]]] (W-DC 10)
+1/day—[[[color spray]]] (W-DC 11)
+__Statistics__
+**Str** 3, **Dex** 17, **Con** 10, **Int** 8, **Wis** 11, **Cha** 10
+**Base Atk** +0; **CMB** –1; **CMD** 5
+**Feats** [[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Acrobatics]]] +7, [[[Escape Artist]]] +7, [[[Perception]]] +6, [[[Sense Motive]]] +6, [[[Stealth]]] +19
+**Languages** Saampi, Sylvan
+**SQ** [[[luminous]]] (light, 5 ft.)
+__Ecology__
+**Environment** arctic
+**Organization** solitary, pair, troop (3–6), band (7–14), or tribe (15–40)
+**Treasure Value** 88 gp plus short sword, shortbow, 20 arrows
+__Special Abilities__
+**Numbing Cold (Su; cold; Con)** Any creature hit by a winter-touched stripe’s attacksmust succeed at  a Fortitude save or be staggered for 1 round. 
+
+Winter-kissed sprites gather in groups deep in frozen forested lands, aligned to the cause of filling with word with an unending winter. Whole tribes of winter-kissed sprites deem themselves soldiers bound to a certain person, place, or creature of importance in their lands, even if the being doesn't actually want or need protecting.
+
+A winter-kissed sprite's body is naturally luminous, icy cool light. Shortly after death, a winterkissed-sprite's body simply transforms into a small pile of snow that blows away. Winter-kissed sprites are among the smallest of fey, standing just over 9 inches in height and rarely weighing more than 1 or 2 pounds.
