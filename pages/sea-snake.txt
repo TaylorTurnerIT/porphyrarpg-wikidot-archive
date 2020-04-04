@@ -15,13 +15,13 @@ __Statistics__
 **Base Atk** +1; **CMB** -1; **CMD** 11 (can’t be tripped)
 **Feats** [[[Weapon Finesse]]]
 **Skills** [[[Athletics]]] +4 (+12 climb, swim), [[[Perception]]] +6, [[[Stealth]]] +6
-**SQ** [[[hold breath]]]
+**SQ** [[[camouflage]]], [[[hold breath]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary, pair, or nest (3–8)
-**Treasure** none
+**Treasure Value** none
 __Special Abilities__
-**Poison (Ex; Con)** Bite—injury; //save// Fort DC 12; //track// Constitution; //frequency// 1/round for 6 rounds; //cure// 1 save.
+**Poison (Ex, Con)** Bite—injury; save Fort DC 12 (2 poison damage); track Constitution; effect W(1-6)—I(1-6); cure 1 save.
 
 This nasty water-dwelling creature is a particular bane to fisherfolk in tropical seas, occasionally getting caught up in their nets and striking angrily at unwary sailors as they spill their catch out onto the deck. The sea snake tends to follow schools of fish and pick off stragglers, choosing to hunt smaller prey instead of larger foes and only attacking more formidable enemies if it feels threatened. A sea snake’s anatomy is particularly well adapted to its environment, and its single lung takes up its entire length.
 
