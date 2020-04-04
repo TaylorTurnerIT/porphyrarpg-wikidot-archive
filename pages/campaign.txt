@@ -3,5 +3,10 @@ This is the campaign page for the **Reign of Winter** Campaign Arc
 -----
 **Campaign Traits**
 [[module ListPages category="*" order="title" perPage="250" tags="row +campaign-trait" separate="no"]]
-# [[[%%name%%|%%title%%]]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Magic Items**
+[[module ListPages category="*" order="title" perPage="250" tags="row +magic-item" separate="no"]]
+* [[[%%name%%|%%title%%]]]
 [[/module]]
