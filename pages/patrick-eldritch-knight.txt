@@ -51,6 +51,7 @@ Your eldritch knight has access to all simple spells, metal spells, and force sp
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
+[[/tabview]]
 -----
 **3rd Level Spells**
 [[tabview]]
