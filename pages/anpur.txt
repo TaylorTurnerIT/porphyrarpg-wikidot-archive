@@ -4,17 +4,19 @@ title:Anpur
 **Anpur Racial Characteristics**
 Anpur player characters are defined by class levels—they do not possess racial hit dice. All anpur player characters possess the following racial characteristics.
 
-* **+2 Strength, +2 Wisdom:** Anpur are powerful, observant, and ordered in their thinking. They are quick to act and have strong predatory instincts.
-* **Humanoid:** Anpur are humanoids of the [[[gnoll]]] subtype.
-* **Medium:** Anpur are Medium humanoids with no penalty or bonus due to size.
-* **Speed:** Anpur have a basic speed of 30 ft.
-* **Darkvision:** Anpur can see in the dark up to 60 ft.
-* **Lessons From Our Ancestors:** Anpur revere their ancestors about all others. They gain a +2 racial bonus to [[[Knowledge]]] (history) and [[[Knowledge]]] (local) checks.
-* **Desert Runner:** Anpur gain a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and hot or cold environments. 
-* **Fearless:** Anpur gain a +2 racial bonus on all saving throws against the fear descriptor.
-* **Flail Specialist:** Due to their extensive training, anpur treat two-handed flails as one-handed, and one-handed flails as light weapons. Additionally, when selecting feats that require you to pick a weapon, you may select the flails weapon group instead. 
-* **Weapon Familiarity:** Anpur are proficient with khopeshes, longbows, shortbows, temple swords, and all flails. 
-* **Standard Languages:** Anpur characters begin play speaking Common and Gnoll. Anpur with high intelligence scores can choose from Aquan, Auran, Ignan, Old Porphyran, Sphinx and Terran.
+* **+2 Strength, +2 Wisdom:** You are powerful, observant, and ordered in their thinking. They are quick to act and have strong predatory instincts.
+* **Humanoid:** You are a humanoid of the [[[anubi]]] subtype.
+* **Medium:** You are a Medium humanoid with no penalty or bonus due to size.
+* **Speed:** You have a basic speed of 30 ft.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Lessons From Our Ancestors:** You revere your ancestors above all others. You gain a +2 racial bonus to [[[Knowledge]]] (history) and [[[Knowledge]]] (local) checks.
+* **Desert Runner:** You gain a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and hot or cold environments.
+* **Fearless:** You gain a +2 racial bonus on all saving throws against the fear descriptor.
+* **Flail Specialist:** Due to your extensive training, you may wield two-handed flails as one-handed, and one-handed flails as light weapons. Additionally, when selecting feats that require you to pick a weapon, you may select the flails weapon group instead.
+* **Weapon Familiarity:** You are proficient with khopeshes, longbows, shortbows, temple swords, and all flails.
+* **Standard Languages:** You begin play speaking Common and Gnoll. With a high intelligence score you may choose from Aquan, Auran, Ignan, Old Porphyran, Sphinx, and Terran.
+
+
 -----
 **Alternate Race Characteristics**
 [[module ListPages category="*" order="title" perPage="150" tags="alternate-race-characteristic +anpur" separate="no"]]
