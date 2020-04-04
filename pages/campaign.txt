@@ -1,4 +1,7 @@
 title:Campaign
 This is the campaign page for the **Reign of Winter** Campaign Arc
 -----
-**Content**
+**Campaign Traits**
+[[module ListPages category="*" order="title" perPage="250" tags="row +campaign-trait" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
