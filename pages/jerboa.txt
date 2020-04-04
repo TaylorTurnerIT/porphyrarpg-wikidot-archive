@@ -16,10 +16,11 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 4
 **Feats** [[[Improved Initiative]]]
 **Skills** Acrobatics +7, Perception +6
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** desert
 **Organization** solitary, pair, or burrow (3–8)
-**Treasure** none
+**Treasure Value** none
 
 Jerboas are desert rodents that live in burrows and hop around on long, thin legs. At night, they emerge from their burrows to eat plants and hunt insects under the light of the moon. Jerboas generally live to be around 6 years old.
 
