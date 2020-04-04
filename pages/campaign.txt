@@ -15,3 +15,8 @@ This is the campaign page for the **Reign of Winter** Campaign Arc
 [[module ListPages category="*" order="title" perPage="250" tags="row +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Traps**
+[[module ListPages category="*" order="title" perPage="250" tags="row +trap" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
