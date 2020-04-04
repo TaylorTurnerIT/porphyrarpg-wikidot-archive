@@ -15,10 +15,10 @@ __Statistics__
 **Base Atk** +1; **CMB** +3; **CMD** 15
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** Athletics +7 (+15 swim), Perception +9
-**SQ** [[[hold breath]]]
+**SQ** [[[camouflage]]], [[[hold breath]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary, pair, or pod (3-12)
-**Treasure** none
+**Treasure Value** none
 
 Sea lions are sleek relatives of the seal, with a longer muzzle and small external ears. They have powerful forelimbs that are long for being an aquatic mammal. Pups are heavily furred and carry a stronger resemblance to land mammals.
