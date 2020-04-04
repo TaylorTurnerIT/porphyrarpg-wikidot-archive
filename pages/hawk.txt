@@ -16,9 +16,10 @@ __Statistics__
 **Base Atk** +0; **CMB** +1; **CMD** 9
 **Feats** [[[Weapon Finesse]]]
 **Skills** Perception +14, Stealth +15; **Racial Modifier** +8 Perception
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 
 Falconers prize these majestic birds as trained hunting companions if raised from chicks and properly instructed.
