@@ -18,10 +18,11 @@ __Statistics__
 **Base Atk** +0; **CMB** –1; **CMD** 11
 **Feats** [[[Weapon Finesse]]]
 **Skills** [[[Acrobatics]]] +6, [[[Perception]]] +10; **Racial Modifiers** +4 [[[Perception]]]
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** mountains
 **Organization** solitary or pair
-**Treasure** none
+**Treasure Value** none
 
 Among the most majestic of raptors, these predatory birds pluck fish from streams and lakes, drop down on rodents and small mammals in alpine meadows, and have even been known to pull young mountain goats from the assumed safety of their cliffs.
 
