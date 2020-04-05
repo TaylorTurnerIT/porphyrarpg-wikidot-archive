@@ -10,10 +10,12 @@ Besides the Landed humans and the surviving Old Porphyrans from before the Calli
 Kayanoi player characters are defined by class levels—they do not possess racial hit dice. All kayanoi player characters possess the following racial characteristics.
 
 * **+2 bonus to any one ability score:** Kayanoi are human and gain +2 to any single ability score.
-* **Human Blood:** Kayanoi are humanoids of the human subtype.
+* **Human Blood:** Kayanoi are humanoids of the [[[human]]] subtype.
 * **Size:** Kayanoi are Medium creatures and thus receive no bonuses or penalties due to their size.
 * **Base Speed:** Kayanoi have a base speed of 30 feet
-* **Bonus Feat:** Kayanoi select one extra feat at 1st level.
-* **Skilled:** Kayanoi gain an additional skill rank at first level and one additional rank whenever they gain a level.
-* **Inured to Terror:** Kayanoi gain a +2 bonus on saving throws against confusion, fear, and madness effects.
-* **Linguist:** Kayanoi start out speaking Aklo and Common. Kayanoi with high Intelligence scores can learn any languages they want (except Druidic and other secret languages).
+* **Bonus Feat:** You select one extra feat at 1st level.
+* **Defense Against the Unnatural:** You know that the world is full of unnatural dangers. You gain a +2 racial bonus to AC from attacks by aberrations.
+* **Life in the Dirt:** Everyday of your life is a struggle you gain +2 racial bonus to one [[[Profession]]] skill and [[[Survival]]] checks.
+* **Superstitious:** You are superstitious of magic items and magic wielders. You gain a +1 racial bonus against spells. 
+* **Proficiency:** You are proficient with all simple weapons. 
+* **Languages:** You begin play speaking Common. Humans with high Intelligence scores can choose any languages they want (except secret languages).
