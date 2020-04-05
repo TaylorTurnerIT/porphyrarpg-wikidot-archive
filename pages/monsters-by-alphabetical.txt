@@ -3,7 +3,7 @@ title:Monsters By Alphabetical
 [[tab Alphabetical]]
 ||
 [[module ListPages category="*" order="title" perPage="500" tags="monster" separate="no"]]
-# [[[%%name%%|%%title%%]]] ||
+# ||[[[%%name%%|%%title%%]]] ||
 [[/module]]
 [[/tab]]
 [[/tabview]]
