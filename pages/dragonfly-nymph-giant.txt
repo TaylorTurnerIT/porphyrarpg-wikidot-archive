@@ -1,4 +1,4 @@
-title:Giant Dragonfly Nymph
+title:Dragonfly, Giant Dragonfly Nymph
 **Giant Dragonfly Nymph (CR 3)**
 Small [[[vermin]]] ([[[aquatic]]])
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 11
@@ -16,7 +16,8 @@ __Offense__
 __Statistics__
 **Str** 15, **Dex** 13, **Con** 14, **Int** —, **Wis** 12, **Cha** 5
 **Base Atk** +3; **CMB** +4; **CMD** 15 (23 vs. trip)
-**Skills** [[[Athletics]]] +2 (+10 swim)
+**Skills** [[[Athletics]]] +2
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary, pair, or brood (3–8)
