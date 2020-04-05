@@ -70,7 +70,7 @@ title:Monsters By Alphabetical
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
-[[tab o]]
+[[tab O]]
 [[module ListPages category="*" name="o*" order="title" perPage="500" tags="monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
