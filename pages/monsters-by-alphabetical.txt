@@ -1,7 +1,8 @@
 title:Monsters By Alphabetical
 [[tabview]]
 [[tab Alphabetical]]
-[[module ListPages category="*" order="title" perPage="500" tags="monster" separate="no"]]
++ A
+[[module ListPages category="*" name="a*" order="title" perPage="500" tags="monster" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
