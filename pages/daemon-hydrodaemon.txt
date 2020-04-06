@@ -1,5 +1,5 @@
 title:Daemon, Hydrodaemon
-**Hydrodaemon (CR 8)**[[footnote]] **[[[hydrodaemon|Daemon, Hydrodaemon]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
+**Hydrodaemon (CR 8)**[[footnote]] **[[[daemon-hydrodaemon|Daemon, Hydrodaemon]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Gary Gygax. [[/footnote]]
 Large [[[outsider]]] ([[[aquatic]]], [[[daemon]]])
 **Init** 12; **Senses** [[[darkvision]]], [[[detect magic]]]; **Notice** 23
 __Defense__
@@ -18,7 +18,7 @@ __Offense__
 Constant—[[[detect magic]]], [[[water walk]]]
 At will—[[[duruks-acid-arrow|acid arrow]]], [[[blackness]]]
 3/day—[[[control water]]], [[[greater teleport]]], [[[summon monster V]]] (water subtypes)
-1/day—[[[desecrate]]], summon (level 3, 1 hydrodaemon 50%)
+1/day—[[[desecrate]]], summon (level 3, 1 [[[daemon-hydrodaemon|hydrodaemon]]] 50%)
 __Statistics__
 **Str** 18, **Dex** 15, **Con** 18, **Int** 9, **Wis** 11, **Cha** 14
 **Base Atk** +10; **CMB** +15; **CMD** 27
