@@ -15,16 +15,16 @@ __Offense__
 **Spell-Like Abilities** (CL 12th; caster check +20)
 Constant—[[[detect creature]]], [[[tongues]]]
 At will—[[[charm monster]]] (W-DC 22), [[[detect thoughts]]] (W-DC 20), [[[ethereal jaunt]]], [[[suggestion]]] (W-DC 21), [[[greater teleport]]], [[[vampiric touch]]]
-1/day—[[[dominate person]]] (W-DC 23), [[[summon]]] (level 3, 1 [[[babau]]] 50%)
+1/day—[[[dominate person]]] (W-DC 23), [[[summon]]] (level 3, 1 [[[demon-babau|babau]]] 50%)
 __Statistics__
 **Str** 13, **Dex** 17, **Con** 20, **Int** 18, **Wis** 14, **Cha** 27
 **Base Atk** +8; **CMB** +11; **CMD** 22
-**Feats** Agile Maneuvers, Combat Reflexes, Iron Will, Weapon Finesse
-**Skills** Acrobatics +14, Deception +19, Diplomacy +19, Escape Artist +14, Intimidate +19, Knowledge (local) +15, Knowledge (nobility) +15, Perception +13, Sense Motive +13, Stealth +14
+**Feats** [[[Agile Maneuvers]]], [[[Combat Reflexes]]], [[[Iron Will]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +14, [[[Deception]]] +19, [[[Diplomacy]]] +19, [[[Escape Artist]]] +14, [[[Intimidate]]] +19, [[[Knowledge]]] (local) +15, [[[Knowledge]]] (nobility) +15, [[[Perception]]] +13, [[[Sense Motive]]] +13, [[[Stealth]]] +14
 **Languages** Abyssal, Celestial, Common, Draconic; [[[tongues]]], [[[telepathy]]]
 **SQ** change shape ([[[alter self]]])
 __Ecology__
-**Environment** Realms Beyond (Abyss)
+**Environment** Realms Beyond ([[[Abyss]]])
 **Organization** solitary, pair, or harem (3–12)
 **Treasure Value** 5,200 gp
 __Special Abilities__
