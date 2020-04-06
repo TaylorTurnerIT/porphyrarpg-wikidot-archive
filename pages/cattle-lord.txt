@@ -1,7 +1,7 @@
 title:Cattle Lord
 **Cattle Lord**
 Cattle are powerful creatures with a strong territorial instinct. You are powerfully built, with a mighty upper body and a high brow. 
-**Animal Shapes:** Medium [[[dwarf cattle]]], Large [[[aurochs]]], Huge [[[mountain auroch]]]. 
+**Animal Shapes:** Medium [[[herd-animal-dwarf-cattle|dwarf cattle]]], Large [[[aurochs]]], Huge [[[herd-animal-mountain-auroch|mountain auroch]]]. 
 **Senses:** [[[Low-light vision]]], [[[scent]]]. 
 **Natural Attacks:** Tiny gore 1d4; Small gore 1d6; Medium gore 1d8; Large gore 2d6; Huge gore 3d6. 
 **Skill Bonuses:** +4 [[[Intimidate]]].
