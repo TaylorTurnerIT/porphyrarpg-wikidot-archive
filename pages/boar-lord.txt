@@ -1,7 +1,7 @@
 title:Boar Lord
 **Boar Lord**
 You have small eyes set close together, tusk-like incisors, and a flat, up-turned nose. 
-**Animal Shapes:** Small [[[pit boar]]]; Medium common [[[boar]]]; Large [[[dire boar]]]. 
+**Animal Shapes:** Small [[[boar-pit|pit boar]]]; Medium common [[[boar]]]; Large [[[boar-dire|dire boar]]]. 
 **Senses:** [[[Low-light vision]]], [[[scent]]]. 
 **Natural Attacks:** Tiny gore 1d4; Small gore 1d6; Medium gore 1d8; Large gore 2d6; Huge gore 2d8. 
 **Animal Special Attacks: Charge Through (Ex)** During a charge, you can attempt any number of overrun combat maneuvers. These trigger attacks of opportunity normally. If you successfully overrun the target of you gore attack, you can continue moving in a straight line to the limit of your speed, potentially making additional overruns. 
