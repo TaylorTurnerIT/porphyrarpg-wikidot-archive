@@ -20,7 +20,7 @@ __Offense__
    Constant—[[[tongues]]]
    At will—[[[alter self]]]
    3/day—[[[chill metal]]], [[[chill touch]]] (F-DC 15), [[[shatter]]] (F-DC 16)
-   1/day—[[[detonate]]] (W-DC 18), summon (level 4, 1d4+1 [[[nunnoad]]] or 1d2 [[[kukkoad]]], 50%)
+   1/day—[[[detonate]]] (W-DC 18), summon (level 4, 1d4+1 [[[ogdoad-nunnoad|nunnoad]]] or 1d2 [[[ogdoad-kukkoad|kukkoad]]], 50%)
 __Statistics__
 **Str** 22, **Dex** 17, **Con** 25, **Int** 14, **Wis** 18, **Cha** 19
 **Base Atk** +8; **CMB** +15; **CMD** 28
