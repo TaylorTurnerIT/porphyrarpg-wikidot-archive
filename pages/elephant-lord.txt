@@ -1,7 +1,7 @@
 title:Elephant Lord
 **Elephant Lord**
 Elephants include smaller island and forest varieties as well as huge ones in jungle and savanna. Mammoths are similar to elephants but furred and live in cold climates. Elephant lords are heavyset, with small, widely spaced eyes and pronounced ears and noses. Elephant lords proper have little body hair and tend towards baldness, while mammoth lords have long, stringy hair. 
-**Animal Shapes:** Medium [[[dwarf elephant]]]; Large [[[forest elephant]]]; Huge [[[elephant]]]. 
+**Animal Shapes:** Medium [[[elephant-dwarf|dwarf elephant]]]; Large [[[elephant-forest|forest elephant]]]; Huge [[[elephant]]]. 
 **Senses:** [[[Low-light vision]]], [[[scent]]]. 
 **Natural Attacks:** Tiny gore 1d6; Small gore 1d8; Medium gore 1d8, slam 1d6; Large gore 2d6, slam 1d8; Huge gore 2d8, slam 2d6. 
 **Skill Bonuses:** +4 [[[Survival]]]. 
