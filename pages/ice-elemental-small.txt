@@ -11,8 +11,8 @@ __Defense__
 Vulnerable fire
 __Offense__
 **Speed** 20 ft., burrow 20 ft., swim 60 ft.; [[[snow glide]]]
-**Melee** slam +4 (1d4+1 plus 1d3 cold plus numbing cold)
-**Special Attacks** chill (1d3 cold), numbing cold (F-DC 12)
+**Melee** slam +4 (1d4+1 plus 1d3 cold plus [[[numbing cold]]])
+**Special Attacks** [[[chill]]] (1d3 cold), [[[numbing cold]]] (F-DC 12)
 __Statistics__
 **Str** 12, **Dex** 8, **Con** 13, **Int** 4, **Wis** 11, **Cha** 11
 **Base Atk** +2; **CMB** +2; **CMD** 11 (can't be tripped)
