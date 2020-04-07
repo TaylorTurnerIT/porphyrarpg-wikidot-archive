@@ -17,7 +17,16 @@ This is the campaign page for the **Reign of Winter** Campaign Arc
 [[/module]]
 -----
 **NPCs**
-[[module ListPages category="*" order="title" perPage="250" tags="row +combat-npc +skill-npc +npc" separate="no"]]
+* Combat NPCs
+[[module ListPages category="*" order="title" perPage="250" tags="row +combat-npc" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+* Skilled NPCs
+[[module ListPages category="*" order="title" perPage="250" tags="row +skilled-npc" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+* Named NPCs
+[[module ListPages category="*" order="title" perPage="250" tags="row +npc" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
