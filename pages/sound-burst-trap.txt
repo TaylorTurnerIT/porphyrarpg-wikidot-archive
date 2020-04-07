@@ -1,0 +1,6 @@
+title:Sound Burst Trap
+**Sound Burst Trap (CR 3)**
+**Type** magic; **Perception DC** 18; **Disable Device DC** 23
+__Effects__
+**Trigger** proximity (5 feet, [[[alarm]]]); **Reset** none
+**Effect** spell effect ([[[sound burst]]], 1d8 sonic damage plus stunned for 1 round, F-DC 17 negates stunned effect); **multiple targets** (all targets in a 10-foot-radius spread centered on the snowman)
