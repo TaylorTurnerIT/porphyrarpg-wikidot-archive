@@ -8,7 +8,7 @@ __Defense__
 **HP** 13 (2d10+2)
 **Fort** +1, **Ref** +2, Will +3
 **Immune** cold, electricity, elemental traits
-Vulnerable fire
+**Vulnerable** fire
 __Offense__
 **Speed** 20 ft., burrow 20 ft., swim 60 ft.; [[[ice glide]]]
 **Melee** slam +4 (1d4+1 plus 1d3 cold plus [[[numbing cold]]])
