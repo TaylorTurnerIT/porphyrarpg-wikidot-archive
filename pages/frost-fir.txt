@@ -1,0 +1,34 @@
+title:Frost Fir
+**Frost Fir (CR 1)** [[footnote]] [[[The Snows of Summer]]] [[/footnote]]
+Medium [[[plant]]]
+**Init** 10; **Senses** [[[low-light vision]]]; **Notice** 16
+__Defense__
+**AC** 13, flat-footed 13 
+(+3 natural)
+**HP** 15 (2d8+6)
+**Fort** +6, **Ref** +0, **Will** +1
+**DR** 2/slashing; **Immune** cold, plant traits
+**Vulnerable** fire
+__Offense__
+**Speed** 30 ft.
+**Melee** slam +3 (1d6+3 plus sticky resin)
+**Special Attacks** sticky resin
+__Statistics__
+**Str** 15, **Dex** 10, **Con** 16, **Int** 11, **Wis** 12, **Cha** 9
+**Base Atk** +1; **CMB** +3; **CMD** 13
+**Combat Maneuvers** +2 disarm, grapple, steal
+**Feats** [[[Power Attack]]]
+**Skills** [[[Perception]]] +6, [[[Stealth]]] +5
+**Languages** Sylvan, Treant
+**SQ** [[[acclimated]]], [[[camouflage]]], [[[freeze]]]
+__Ecology__
+**Environment** arctic, forest
+**Organization** solitary, pair, stand (3–6), or grove (7–12)
+**Treasure Value** 260 gp
+__Special Abilities__
+**Sticky Resin (Ex; Con)** A frost fir’s bark constantly exudes a sticky resin that aids its combat maneuvers and natural attacks. The resin grants a frost fir a +2 circumstance bonus on all [[[disarm]]], [[[grapple]]], and [[[steal]]] combat maneuvers, as well as on saving throws against effects that cause it to drop something it is holding. Any creature that is damaged by a frost fir’s slam attack, deals damage to a frost fir with a natural weapon or unarmed attack, or otherwise touches a frost fir, must succeed at a DC 13 Reflex save or be coated with the frost fir’s sticky resin. A creature affected by this resin takes a –2 penalty on all attack rolls and caster checks. Any enemy grappled by a frost fir takes a –2 penalty on attempts to break the grapple and to escape using the [[[Escape Artist]]] skill. Strong alcohol, universal solvent, or any amount of fire damage dealt to a creature coated in resin removes the resin. 
+
+Little known outside the colder climes and higher elevations of the world, the malevolent tree creatures known as frost firs keep to themselves and disdain any who intrude upon their forested realms. Prevailing theories among scholars suggest the species descended from treants long ago, a derivative offshoot with an exclusive affinity for evergreen trees. But despite sharing a common language, frost firs disdain treants, citing philosophical differences. The grim-minded frost firs are as cold and impassive as the windswept ice and rocks they call home. They care little for other creatures or societies, keeping their distance at all times and actively driving away any who dare to approach their groves during a reproductive cycle. Frost firs also have an especial hatred for those who create or rely upon open flames for warmth. Northern travelers often tell tales of frost fir attacks on their caravans, usually initiated with a smothering, snowy assault on any campfires. These attacks always come at night, and the frost firs never relent until such interlopers completely withdraw from their lands.
+
+Frost firs make staunch combatants, specializing in stealthy forms of guerrilla warfare. They often utilize pit traps to capture the unwary, or draw their victims into ambushes facilitated by their ability to appear as normal trees. After grappling and pinning opponents, frost firs often take them prisoner and escort them back to a frost fir grove to be butchered and used to fertilize the soil for frost fir young. Frost firs craft any remaining bones into crude trophies and gruesome signposts marking their territory and warning away others. As a result, few species treat with frost firs, and any act of Diplomacy with them
+automatically faces a starting attitude of unfriendly.
