@@ -1,0 +1,33 @@
+title:Air Elemental, Small
+**Air Elemental, Small (CR 1)**
+Small [[[outsider]]] ([[[air]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Forest** 14
+__Defense__
+**AC** 17, flat-footed 14 
+(+3 Dex, +3 natural, +1 size)
+**HP** 13 (2d10+2)
+**Fort** +4, **Ref** +6, **Will** +0
+**Defensive Abilities** [[[air mastery]]]; **Immune** electricity, elemental traits
+__Offense__
+**Speed** fly 100 ft.
+**Melee** slam +6 (1d4+1)
+**Special Attacks** [[[whirlwind-umr|whirlwind]]] (R-DC 12)
+__Statistics__
+**Str** 12, **Dex** 17, **Con** 12, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +2; **CMB** +2; **CMD** 15
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]]^^B^^, [[[Weapon Finesse]]]^^B^^
+**Skills** [[[Acrobatics]]] +8, [[[Perception]]] +5, [[[Stealth]]] +12
+**Languages** Auran
+__Ecology__
+**Environment** Realms Within ([[[Atmosphaira]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+
+Air elementals are fast, flying creatures made of living air. Primitive and territorial, they resent being summoned or doing the bidding of mortals, and much prefer to spend their time on the Plane of Air, swooping and racing through the endless skies.
+
+Although all air elementals of a similar size have identical statistics, the exact appearance of an air elemental can vary wildly between individuals. One might be an animated vortex of wind and smoke, while another might be a smoky bird-like creature with glowing eyes and wind for wings.
+
+An air elemental prefers to attack flying or otherwise airbone targets, not only because its mastery over flight gives it a slight advantage, but also because it detests the thought of having to touch the ground. An air elemental can move underwater, and although it is an elemental and thus runs no risk of drowning, it has no ranks in Swim and loses much of its speed and mobility when underwater.
+
+||~ Elemental||~ Height||~ Weight||~ Whirlwind/Vortex Save DC||~ Whirlwind/Vortex Height||
+||Small||	4 ft.||	1 lb.||	12||	10–20 ft.||
