@@ -11,6 +11,11 @@ This is the campaign page for the **Reign of Winter** Campaign Arc
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
+**Haunt**
+[[module ListPages category="*" order="title" perPage="250" tags="row +haunt" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
 **Magic Items**
 [[module ListPages category="*" order="title" perPage="250" tags="row +magic-item" separate="no"]]
 * [[[%%name%%|%%title%%]]]
