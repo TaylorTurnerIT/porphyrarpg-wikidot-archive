@@ -15,7 +15,7 @@ __Statistics__
 **Str** 17, **Dex** 10, **Con** —, **Int** —, **Wis** 10, **Cha** 10
 **Base Atk** +1; **CMB** +4; **CMD** 14
 **Feats** [[[Toughness]]]^^B^^
-**Special Qualities** staggered
+**Special Qualities** [[[staggered]]]
 __Ecology__
 **Environment** any
 **Organization** any
