@@ -15,7 +15,7 @@ __Statistics__
 **Base Atk** +1; **CMB** +3; **CMD** 15
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +10, [[[Survival]]] +7
-**SQ** [[[camouflage]]], [[[scavenger]]]
+**SQ** [[[camouflage]]], scavenger
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, or conspiracy (3–12)
