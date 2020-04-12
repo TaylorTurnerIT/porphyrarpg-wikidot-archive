@@ -1,0 +1,7 @@
+title:Splash Weapon
+**Throw Splash Weapon**
+A splash weapon is a ranged weapon that breaks on impact, splashing or scattering its contents over its target and nearby creatures or objects. To attack with a splash weapon, make a ranged attack roll against the target's AC ignoring any armor bonus. Thrown splash weapons require no weapon proficiency, but throwing a splash weapon when threatened still draws attacks of opportunity. A hit deals direct hit damage to the target, and splash damage to all creatures within 5 feet of the target. If the target is Large or larger, you choose one of its squares and the splash damage affects creatures within 5 feet of that square. Splash weapons cannot deal precision-based damage.
+
+You can instead target a specific grid intersection. Treat this as a ranged attack against AC 5. However, if you target a grid intersection, creatures in all adjacent squares are dealt the splash damage, and the direct hit damage is not dealt to any creature. You can’t target a grid intersection occupied by a creature, such as a Large or larger creature; in this case, you’re aiming at the creature.
+
+If you miss the target, roll 1d8. This determines the misdirection of the throw, with 1 falling short (off-target in a straight line toward the thrower), and 2 through 8 rotating around the target creature or grid intersection in a clockwise direction. After you determine where the weapon landed, it deals splash damage to all creatures in that square and in all adjacent squares.
