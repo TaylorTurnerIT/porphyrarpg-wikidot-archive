@@ -1,0 +1,26 @@
+title:Discordant Oblivion
+**The Discordant Oblivion**
+The Discordant Oblivion is a realm of continuous clamour. It is a rolling land of void, air, sea, and stone. Nothing and everything is known to exist within the Oblivion if one knows where to look.
+**Category** Realms Beyond
+__Traits__
+**Gravity** variable
+**Time** erratic
+**Realm** immeasurable
+**Structural** variable
+**Essence** variable
+**Magic** wild
+__Denizens__
+**Core Divinities** [[[Ul’Ul]]]
+**Other Divinities** [[[protean lord]]] 
+**Outsiders** [[[chaos beast]]], [[[protean]]]
+**Petitioners** slithering (serpentine humanoids)
+* **Qualities** resist acid 5, constrict (as slam attack)
+__Infusions__
+**Basic** <needed>
+**Improved** <needed>
+**Greater** <needed>
+-----
+**Monsters of the Discordant Oblivion**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +discordant-oblivion" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
