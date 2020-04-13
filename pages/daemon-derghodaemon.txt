@@ -23,7 +23,8 @@ __Statistics__
 **Str** 27, **Dex** 20, **Con** 22, **Int** 7, **Wis** 17, **Cha** 16
 **Base Atk** +14; **CMB** +23; **CMD** 38 (40 vs. trip)
 **Feats** [[[Cleave]]], [[[Critical Focus]]], [[[Improved Critical]]] (claws), [[[Power Attack]]], [[[Quicken Spell-Like Ability]]], [[[Sickening Critical]]], [[[Vital Strike]]]
-**Skills** [[[Intimidate]]] +20, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +18**Languages** Abyssal, Draconic, Infernal; telepathy
+**Skills** [[[Intimidate]]] +20, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +18
+**Languages** Abyssal, Draconic, Infernal; telepathy
 **SQ** swarmwalking
 __Ecology__
 **Environment** Realms Beyond ([[[Perdition]]])
