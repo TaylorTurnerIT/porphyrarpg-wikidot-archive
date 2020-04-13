@@ -1,0 +1,28 @@
+title:Debased Fey
+**Debased Fey**[[footnote]]Debased Fey from the Tome of Horrors Complete, Copyright 2011, Nec-romancer Games, Inc., published and distributed by Frog God Games; Author Scott Greene.[[/footnote]]
+Debased fey, sometimes called dark or unseelie fey, are malevolent creatures of nature. Once happy, carefree, and joyous like many other fey, the debased followed a dark path; a seed purportedly plant-ed by a dark god in an attempt to corrupt and misalign the pure and good fey of the world. Debased fey seethe with hatred for “good” fey and seek to destroy or kill them at every opportunity. A de-based fey is almost indistinguishable from a normal fey of its kind, save that its eyes burn red-fueled with a hatred for life, love, and all that is pure. Its skin darkens, changing to a deep gray or black. Its fingernails blacken and its hands reshape into wicked talons. Its teeth become jagged and pointed.
+
+**Creating a Debased Fey**
+“Debased Fey” is a template that can be added to any fey (referred to hereafter as the base fey). A debased fey retains all the base creature’s statistics and special abilities except as noted here.
+
+**CR:** Same as the base creature +1.
+
+**Defensive Abilities:** A debased fey retains all the defensive abilities of the base fey and gains the following:
+
+**Damage Reduction (Ex)** Debased fey have damage reduction based on their HD as detailed on the table below. If the base creature already has damage reduction, use its current value or the one given below, whichever is better.
+
+||~ Hit Dice||~	Damage Reduction||
+||1–7||	5/cold iron||
+||8-11||	10/cold iron||
+||12 or more||	15/cold iron||
+
+**Resistance to Fey Magic (Su)** Debased fey gain a +4 resistance bonus on all saves against the spells or spell–like abilities cast by any normal fey.
+
+**Attacks:** A debased fey retains all the attacks of the base creature and also gains claw attacks if it didn’t already have them based upon their size.
+    
+**Special Attacks:** A debased fey retains all the special attacks of the base fey and gains the follow-ing special attack.
+* **Defiling Touch (Su; Con+2)**The damage dealt by a debased fey’s natural attacks resists all magi-cal healing (though it can be healed normally through rest). A creature attempting to cast a cure spell or a heal spell on a creature damaged by a debased fey’s natural attacks must make a successful caster level check, or the spell has no effect on the injured creature.
+
+**Special Qualities:** A debased fey retains all the special qualities of the base fey.
+
+**Anathema (Su; Cha)** A debased fey has been rejected by the purity of nature. Normal plants within 20 feet wither and die if the debased fey remains in proximity for more than 5 minutes. Pure environments such as untouched forests and clear streams and ponds may become spoiled and pol-luted if the debased fey remains in that environment for more than 1 day. Plant creatures (such as shambling mounds, for example) take 1d2 points of damage each round they remain within 20 feet of a debased fey. A Fortitude save negates the damage for that round. A new save can be made each round.
