@@ -1,0 +1,38 @@
+title:Daemon, Derghodaemon
+**Daemon, Derghodaemon (CR 12)**
+Large [[[outsider]]] ([[[daemon]]])
+**Init** 15; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[detect magic]]], [[[see invisible]]]; **Notice** 30
+**Aura** feeblemind (W-DC 20)
+__Defense__
+**AC** 27, flat-footed 22; **SR** 20
+(+5 Dex, +13 natural, –1 size)
+**HP** 161 (14d10+84)
+**Fort** +4, **Ref** +9, **Will** +9
+**DR** 10/geranite; **Immune** acid, death, disease, poison; **Resist** cold 10, electricity 10, fire 10
+__Offense__
+**Speed** 40 ft.
+**Melee** 5 claws +21 (1d6+8/18–20)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[rend]]] (2 claws, 1d8+12 plus 2 Con damage)
+**Spell-like Abilities** (CL 14th; caster check +17)
+Constant—[[[detect magic]]], [[[see invisible]]]
+At will—[[[greater teleport]]] 
+3/day—[[[fear]]] (W-DC 17), quickened [[[summon swarm]]]
+1/day—[[[creeping doom]]], [[[insect plague]]], summon (level 4, 1 derghodaemon 30%)
+__Statistics__
+**Str** 27, **Dex** 20, **Con** 22, **Int** 7, **Wis** 17, **Cha** 16
+**Base Atk** +14; **CMB** +23; **CMD** 38 (40 vs. trip)
+**Feats** [[[Cleave]]], [[[Critical Focus]]], [[[Improved Critical]]] (claws), [[[Power Attack]]], [[[Quicken Spell-Like Ability]]], [[[Sickening Critical]]], [[[Vital Strike]]]
+**Skills** [[[Intimidate]]] +20, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +18**Languages** Abyssal, Draconic, Infernal; telepathy
+**SQ** swarmwalking
+__Ecology__
+**Environment** Realms Beyond ([[[Perdition]]])
+**Organization** solitary or infestation (2–6)
+**Treasure Value** 
+__Special Abilities__
+**Feeblemind Aura (Su; mind, sonic; Cha)** By grinding and clicking its mandibles and chitinous plates together (a free action), a derghodaemon can affect all creatures within 30 feet as if by a feeblemind spell. Daemons are immune to this effect, but all other creatures must make a DC 20 Will save to resist the effects. A creature that makes this save is immune to the effect for 24 hours. A creature that fails remains affected as long as the derghodaemon continues to maintain the aura and the subject remains within 30 feet of the derghodaemon. Once either condition ends, the victim of this effect can attempt a new DC 20 Will save once per minute to recover from the effect. A derghodaemon cannot use its spell-like abilities or rend attack in any round in which it uses its feeblemind aura. 
+**Swarmwalking (Su)** A derghodaemon is immune to damage or distraction effects caused by swarms.
+
+These brutal daemons personify death resulting from violent insanity, such as being murdered by a maniac or torn to shreds by a pack of rabid predators. These insectoid creatures roam the Realms Beyond, scavenging battlefields and following the inevitable trail of violence in those hostile worlds. They hunt the weak and dying along the fringe of battles, feeding off their victims' suffering until they make their kill. Attacks from a derghodaemon often come from within a cloud of biting insects.
+
+Brutish and low on intellect, derghodaemons find themselves serving as front-line fighters in fiendish armies. A derghodaemon stands 9 feet tall and weighs 800 pounds.
