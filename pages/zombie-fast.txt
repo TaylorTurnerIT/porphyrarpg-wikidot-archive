@@ -1,0 +1,10 @@
+title:Zombie, Fast
+**Fast Zombie** (CR +0)
+Unlike the standard, plodding [[[zombie]]], a fast zombie moves with a supernatural quickness.
+
+**Speed:** Increase the base creature's land speed by 10 feet.
+**Defensive Abilities:** A fast zombie does not gain DR 5/slashing.
+**Special Attacks:** A fast zombie gains the following special attack.
+* **Quick Strikes (Ex):** Whenever a fast zombie takes a full-attack action, it can make one additional slam attack at its highest base attack bonus.
+**Abilities:** As a standard zombie, except its Dexterity is increased by 2 instead of reduced by 2.
+**Special Qualities:** A fast zombie does not gain the [[[staggered]]] special quality.
