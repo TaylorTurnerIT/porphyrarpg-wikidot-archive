@@ -1,8 +1,8 @@
 title:Potion Of Feather Step
 **Potion of Feather Step (DC 16)**
 Faint transmutation; **CL** 1st
-**Slot** none; **Price** 50 gp; **Weight** —
+**Slot** none; **Price** 150 gp; **Weight** —
 __Description__
 The light amber liquid warms your insides as you drink it. For 10 minutes, you can ignore adverse movement effects of difficult terrain and make 5-ft. steps in difficult terrain.
 __Construction__
-[[[Brew potion]]]; [[[grease]]]; **Cost** 25 gp, 5 craft
+[[[Brew potion]]]; [[[grease]]]; **Cost** 75 gp, 15 craft
