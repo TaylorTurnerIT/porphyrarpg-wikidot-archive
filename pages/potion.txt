@@ -19,6 +19,24 @@ The person applying an oil is the effective caster, but the object is the target
 
 **Activation:** Drinking a potion or applying an oil requires no special skill. The user merely removes the stopper and swallows the potion or smears on the oil. The following rules govern potion and oil use.
 
-   Drinking a potion or using an oil is a standard action that provokes attacks of opportunity. An enemy may direct an attack of opportunity against the potion or oil container rather than against the character. 
+Drinking a potion or using an oil is a standard action that provokes attacks of opportunity. An enemy may direct an attack of opportunity against the potion or oil container rather than against the character. 
 
-      A character can carefully administer a potion or apply an oild to an unconscious creature as a full-round action, trickling the liquid down the creature’s throat.
+A character can carefully administer a potion or apply an oil to an unconscious creature as a full-round action, trickling the liquid down the creature’s throat.
+-----
+[[tabview]]
+[[tab minor]]
+[[module ListPages category="*" order="title" perPage="250" tags="minor +potion" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab moderate]]
+[[module ListPages category="*" order="title" perPage="250" tags="moderate +potion" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab major]]
+[[module ListPages category="*" order="title" perPage="250" tags="major +potion" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
