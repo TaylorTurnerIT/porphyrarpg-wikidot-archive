@@ -23,6 +23,10 @@ __Statistics__
 **Skills** [[[Escape Artist]]] +5, [[[Linguistics]]] +3, [[[Perception]]] +5, [[[Stealth]]] +15
 **Languages** Common, Giant, Saampi
 **SQ** soul focus
+__Ecology__
+**Environment** arctic
+**Organization** solitary, pair, or coven (3–8)
+**Treasure Value** 800 gp
 __Special Abilities__
 **Doll’s Dagger (Su; cold, paralysis; Cha)** The dagger wielded by a guardian doll is treated as a masterwork weapon and deals 1d6 points of cold damage in addition to its normal damage. Those struck by the dagger must succeed at a DC 12 Fortitude save or be paralyzed by the supernatural cold of the weapon for 1d4 rounds. If the guardian doll is destroyed, its weapon becomes a useless child’s toy.
 **Soul Focus (Su)** Thora’s soul is bound within the doll’s gemstone eye. If this soul focus remains intact, it can be used to animate another doll, using the same cost as creating a new construct. Once bound into the soul focus, the soul continues to learn. If it is put into a new doll body, the soul retains its personality and memories from its previous bodies. A soul focus has hardness 8, 12 hit points, and a break DC of 20.
