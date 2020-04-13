@@ -40,7 +40,7 @@ If you meet the requirements above but your caster level is lower than the scrol
 * Spell strikes the scroll user or an ally instead of the intended target.
 * Spell takes effect at some random location within spell range.
 * Spell’s effect on the target is contrary to the spell’s normal effect.
-* The scroll user suffers a [[[minor spellblight]]].
+* The scroll user suffers a minor [[[spellblight]]].
 * Spell has delayed effect. Sometime within the next 1d12 hours, the spell activates.
 -----
 [[tabview]]
