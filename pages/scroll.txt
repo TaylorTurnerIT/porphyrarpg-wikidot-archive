@@ -1,4 +1,47 @@
 title:Scroll
+**Scrolls**
+A scroll is a spell that has been stored in written form. A spell on a scroll can be used only once. The writing vanishes from the scroll when the spell is activated. Using a scroll is basically like casting a spell. The price of a scroll is given below. If the scroll has a material component cost, it is added to the base price and cost to create. Table: Scrolls Price gives sample prices for scrolls created at the lowest possible caster level.
+
+**Table: Scroll Price**
+||~ Spell Level||~ Simple||~ Complex||~ Exotic||
+||0th||15 gp||22.5 gp||30 gp||
+||1st||30 gp||45 gp||60 gp||
+||2nd||180 gp||240 gp||360 gp||
+||3rd||450 gp||675 gp||900 gp||
+||4th||840 gp||1,260 gp||1,680 gp||
+||5th||1,350 gp||2,025 gp||2,700 gp||
+||6th||1,980 gp||2,970 gp||3,960 gp||
+||7th||2,730 gp||4,095 gp||5,460 gp||
+||8th||3,600 gp||5,400 gp||7,200 gp||
+||9th||4,590 gp||6,885 gp||9,180 gp||
+
+**Physical Description:** A scroll is a heavy sheet of fine vellum or high-quality paper. An area about 8-1/2 inches wide and 11 inches long is sufficient to hold one spell. The sheet is reinforced at the top and bottom with strips of leather slightly longer than the sheet is wide. A scroll has AC 9, 1 hit point, hardness 0, and a [[[Sap]]] DC of 8.
+
+To protect it from wrinkling or tearing, a scroll is rolled up from both ends to form a double cylinder. The scroll is placed in a tube of ivory, jade, leather, metal, or wood. Most scroll cases are inscribed with magic symbols which often identify the owner or the spells stored on the scrolls inside.
+
+**Activation:** To activate a scroll, a spellcaster must read the spell written on it. This involves several steps and conditions.
+
+**Decipher the Writing:** The writing on a scroll must be deciphered before a character can use it or know exactly what spell it contains. This requires a [[[read magic]]] spell or a successful [[[Spellcraft]]] check. Deciphering a scroll is a full-round action. A character can decipher the writing on a scroll in advance.
+
+**Activate the Spell:** Activating a scroll requires reading the spell from the scroll. The character must be able to see and read the writing on the scroll. Activating a scroll spell is subject to disruption just as casting a normally prepared spell would be.
+To have any chance of activating a scroll spell without making any additional checks, you must meet the following requirements.
+
+* You must have the spell on your spell list.
+* You must have the requisite ability score.
+* You must have the minimum caster level.
+
+If you meet the requirements above but your caster level is lower than the scroll spell’s caster level, then you must to make a caster check (DC = scroll’s caster level + 1) to cast the spell successfully. If you fail, you must make a DC 5 Wisdom check to avoid a mishap. A natural roll of 1 always fails, whatever the modifiers. Activating a scroll is a standard action and it provokes attacks of opportunity exactly as casting a spell does.
+
+**Determine Effect:** A spell successfully activated from a scroll works exactly like a spell prepared and cast the normal way. Assume the scroll spell’s caster level is always the minimum level required to cast the spell for the character who scribed the scroll.
+
+**Scroll Mishaps:** When a mishap occurs, the spell on the scroll has a reversed or harmful effect. Possible mishaps are given below.
+
+* A surge of uncontrolled magical energy deals 1d6 points of damage per spell level to the scroll user.
+* Spell strikes the scroll user or an ally instead of the intended target.
+* Spell takes effect at some random location within spell range.
+* Spell’s effect on the target is contrary to the spell’s normal effect.
+* The scroll user suffers a [[[minor spellblight]]].
+* Spell has delayed effect. Sometime within the next 1d12 hours, the spell activates.
 -----
 [[tabview]]
 [[tab minor]]
