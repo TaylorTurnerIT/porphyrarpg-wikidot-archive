@@ -14,22 +14,14 @@ __Offense__
 **Special Attacks** [[[blood drain]]] (1 Con)
 __Statistics__
 **Str** 11, **Dex** 10, **Con** 15, **Int** —, **Wis** 11, **Cha** 2
-Base Atk +1; CMB +0 (+8 grapple); CMD 10 (22 vs. trip)
-
-Skills Climb +8, Stealth +8; Racial Modifiers +4 Stealth
-
-ECOLOGY
-
-Environment temperate forests
-
-Organization solitary, pair, cluster (3–6), or nest (7–12)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Grab (Ex) A giant tick can grab targets of any size, and has a +8 racial bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.
-
-Disease (Ex) Red ache: Bite—injury; save Fort DC 13; onset 1d3 days; frequency 1/day; effect 1d6 Str damage; cure 2 consecutive saves. The DC is Constitution-based.
+**Base Atk** +1; **CMB** +0; **CMD** 10 (22 vs. trip)
+**Combat Maneuvers** +4 grapple
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest
+**Organization** solitary, pair, cluster (3–6), or nest (7–12)
+**Treasure Value** none
+__Special Abilities__
+**Disease (Ex; disease; Con)** Red ache: Bite—injury; save F-DC 13; onset 1d3 days; frequency 1/day; track physical; cure 2 consecutive saves. 
 
 In areas where large creatures like megafauna or dinosaurs dwell, the giant tick behaves much like its smaller kin—it lies in wait in the undergrowth, and when a suitable host passes by, it drops onto the body to feed. In other areas, these vermin are much more aggressive, and actively hunt smaller prey like dogs, livestock, or even humanoids. A giant tick drains blood quickly, but once it has caused 6 points of Constitution damage, it drops off, sated, to crawl away to digest. A giant tick is 3 feet long and weighs 50 pounds.
