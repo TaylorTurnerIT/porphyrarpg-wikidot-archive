@@ -1,0 +1,11 @@
+title:Empower Spell-Like Ability
+**Empower Spell-Like Ability**
+One of this creature's spell-like abilities is particularly potent and powerful.
+**Prerequisite:** Spell-like ability at caster level 6th or higher.
+**Benefit:** Choose one of your spell-like abilities, subject to the restrictions below. The creature can use that ability as an empowered spell-like ability three times per day (or less, if the ability is normally usable only once or twice per day).
+
+When a creature uses an empowered spell-like ability, all variable, numeric effects of the spell-like ability are increased by half (+50%). Saving throws and opposed rolls are not affected. Spell-like abilities without random variables are not affected.
+
+The creature can only select a spell-like ability duplicating a spell with a level less than or equal to 1/2 its caster level (round down) – 2. 
+-----
+**(CL 12th)** You may select a second spell-like ability to empower based on the same restrictions.
