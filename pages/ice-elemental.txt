@@ -15,6 +15,6 @@ Ice elementals are creatures made of living snow and ice. They form in especiall
 
 -----
 **Common Ice Elementals**
-[[module ListPages category="*" order="title" perPage="20" tags="monster +arctic +elemental" separate="no"]]
+[[module ListPages category="*" order="title" perPage="20" tags="monster +air +water +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
