@@ -1,0 +1,8 @@
+title:Potion Of Cure Moderate Wounds
+**Potion of Cure Moderate Wounds (DC 17)**
+Faint conjuration; **CL** 3rd
+**Slot** none; **Price** 300 gp; **Weight** —
+__Description__
+The cobalt blue liquid in this vial tastes of strongly of peppermint and cures 2d8+3 points of damage.
+__Construction__
+[[[Brew Potion]]]; [[[cure moderate wounds]]]; **Cost** 150 gp, 30 craft
