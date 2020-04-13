@@ -1,0 +1,37 @@
+title:Baccae
+**Baccae (CR 3)**[[footnote]]Baccae from the Tome of Horrors Complete, Copyright 2011, Necromancer Games, Inc., published and distributed by Frog God Games; Author Scott Greene.
+[[//footnote]]
+Medium [[[fey]]]
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 17
+__Defense__
+**AC** 15, flat-footed 12 
+(+3 Dex, +2 natural)
+**HP** 52 (5d6+30)
+**Fort** +2; **Ref** +7; **Will** +3
+**DR** 5/cold iron
+__Offense__
+**Speed** 30 ft.
+**Melee** greatclub +9 (1d10+3) or 2 claws +8 (1d4+2), bite +9 (1d6+2)
+**Special Attacks** beast form, charming gaze, rage
+__Statistics__
+**Str** 15, **Dex** 16, **Con** 12, Int 11, Wis 9, Cha 16
+**Base Atk** +2; **CMB** +4; **CMD** 17
+**Feats** [[[Toughness]]], [[[Weapon Focus]]] (bite), [[[Weapon Focus]]] (greatclub)
+**Skills** [[[Deception]]] +11, [[[Diplomacy]]] +11, [[[Escape Artist]]] +11, [[[Knowledge]]] (nature) +8, [[[Knowledge]]] (religion) +8, [[[Perception]]] +7, [[[Stealth]]] +11
+**Languages** Common, Sylvan
+**SQ** [[[grace]]], [[[immortal]]]
+__Ecology__
+**Environment** forest, fills
+**Organization** solitary, pair, gang (2–4), bacchanal (11–20 plus one cleric of 3rd – 6th level)
+**Treasure Value** 800 gp
+__Special Abilities__
+**Beast Form (Su)** When angered or intoxicated, a baccae takes on a beast-like visage, growing sharpened fangs and claws. This transformation cannot be ended voluntarily and lasts for up to 1 hour.
+**Charming Gaze (Su; mind; Cha)** In human form, a baccae’s gaze can charm any creature meeting her gaze and within 30 feet. An affected creature can attempt a DC 14 Will save to resist the effects. If the save fails, the opponent acts as if affected by a [[[charm person]]] spell. A baccae can suppress this ability as a free action.
+**Rage (Su)** Once per day, a baccae in beast form can fly into berserk frenzy. This frenzy lasts for 1 minute (10 rounds). In this rage, she gains temporary bonuses to her ability scores: +4 Strength, +4 Constitution. She likewise gains a +2 morale bonus on Will saves, but takes a –2 penalty to Armor Class. A baccae cannot voluntarily end her rage.
+
+Baccae act as handmaidens for [[[Amaelianesses]]], [[Duchess Hadriel]]], [[[Enor Ashlord]]], [[[Saren]]], and [[[Ul’Ul]]]. When in peaceful playful moods, these women are comely and attractive with long hair the color of red wine. Baccae carry jugs of wine which quickly make the imbiber become complacent around them as if under the influence of a [[[calm emotions]]] spell. Baccae are a reclusive race of fairy who spend their time in their forested lair away from humankind. A baccae stands between 5 and 6 feet tall and weighs around 120 to 130 pounds. Her hair is always long and free flowing (baccae never pull it back) and always red. Eye color is either green or commonly blue. Baccae dress in loose-fitting robes of greens, browns, and tans.
+
+**Baccae Society**
+The baccae are a fey race known for their wild indulgences and extremes of emotion. The baccae brew their own wine which is used in their baccanals. This wine is the center of their worship to these strange fey.
+
+The wine has the effect of a [[[calm emotions]]] spell and requires the drinker to succeed on a DC 13 Fortitude save that increases by +1 for every cup of wine consumed. The baccae themselves have a 5% chance per cup imbibed of unleashing their bestial form and falling into a rage, attacking any non-baccae in their midst, starting with males.
