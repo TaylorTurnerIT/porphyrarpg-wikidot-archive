@@ -1,0 +1,102 @@
+title:Caver
+**Caver**
+Slavery is a scourge across much of the world, and many slaves do the best they can to escape or resist their owners. Over time, underground networks have formed to move escaped slaves to freedom. Made up mainly of slaves and former slaves, this network goes under the moniker the ”Dark” and the guides that lead slaves to freedom are called cavers.
+
+Cavers employ spelunking and mining euphemisms to mask their activities from unfriendly ears— referring to their secret hideouts as “caves”, the former slaves they escort as their “tubs”, secret messages “lights”, signposts “lanterns”, places where slaves are held “mines”, slaves still in bondage are “miners” and the secret paths they take are “tunnels” or “shafts”. A few escape routes are literally underground, but these terms are used on the surface too.
+
+The Dark is not one worldwide organization but a multitude of independent networks. Cavers often meet in secret to discuss which routes are safest, how much to bribe certain officials, what tactics work best, and to share skills to improve chances of evading capture. But there exists no chain of command, and cavers usually keep their activities and civilian identities secret from one another.
+
+Not only cavers speak of caves, mines, and spelunking, adventurers do too. Sometimes heroes unaffiliated with The Dark fall under suspicion for using the language of the cavers, resulting in violence. While this is generally good for the cause, it has given The Dark a bad reputation among adventurers.
+Finally, the skills of the caver can easily be turned to other uses. Traffickers, smugglers, insurgents, and even slavers in areas where slavery is illegal can put the methods developed by cavers to good use. Some renegade cavers have been practicing their skills outside of The Dark for generations and think of them as secrets of their own guild or order.
+
+Slavery is prolific all over Porphyra, but the most iconic slaves are the dhosari of Erkusaa. This is where 
+the lingo of the Dark comes from. Erkusaa is riddled with caves and these caves are the ancestral habitat of the dhosari. This made it natural to use caves as safe houses and escape routes. Exaggerated tales of what the Dark have done on Erkusaa are told all over the world, making these expressions famous. Dhosari might be the iconic slave race on Porphyra, but they are just a minority among slaves. Almost all races are enslaved somewhere, and the ideas and dreams of the Dark are worldwide.
+[[[Tulis]]] and [[[Rolterra]]] are the primary divine sponsors of the Dark, and the movement combines the idealism of [[[Tulia]]] with the subterfuge and organization of [[[Rolterra]]]. However, the two faiths are hostile to each other and constantly battle for the hearts and minds of both cavers and slaves.
+
+**Hit Dice:** d8
+**Starting Wealth:** 105 gp
+
+**Class Skills**
+The caver’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Diplomacy]]] (Cha), [[[Escape Artist]]] (Dex), [[[Handle Animal]]] (Wis/Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (local) (Int), [[[Knowledge]]] (nature) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sap]]] (Str), [[[Scrutiny]]] (Int/Wis), [[[Sense Motive]]] (Wis), [[[Sleight of Hand]]] (Dex), [[[Spellcraft]]] (Int), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis).
+**Skill Ranks at Each Level:** 6 + Int modifier.
+
+**Caver Class Table**
+||~ Level||~ BAB||~ Fort||~  Ref ||~ Will||~ Special||~ Spells Per Day||
+|||||||||||||| ||~ 1||~ 2||~ 3||~ 4||
+||1st||+0||+2||+0||+2||Career, cave urchin (+1), caver’s tub, swift putter (+10 ft.)||—||—||—||—||
+||2nd||+1||+3||+0||+3||Caper||—||—||—||—||
+||3rd||+2||+3||+1||+3||1st favored cave||—||—||—||—||
+||4th||+3||+4||+1||+4||Caper||0||—||—||—||
+||5th||+3||+4||+1||+4||Cave urchin (+2)||1||—||—||—||
+||6th||+4||+5||+2||+5||Caper||1||—||—||—||
+||7th||+5||+5||+2||+5||2nd favored cave||1||0||—||—||
+||8th||+6||+6||+2||+6||Caper||1||1||—||—||
+||9th||+6||+6||+3||+6||Caver’s tub (60 ft.)||2||1||—||—||
+||10th||+7||+7||+3||+7||Caper, cave urchin (+3)||2||1||0||—||
+||11th||+8||+7||+3||+7||3rd favored cave||2||1||1||—||
+||12th||+9||+8||+4||+8||Caper, swift putter (+20 ft.)||2||2||1||—||
+||13th||+9||+8||+4||+8||Caver’s tub (swift.)||3||2||1||0||
+||14th||+10||+9||+4||+9||Caper||3||2||1||1||
+||15th||+11||+9||+5||+9||Cave urchin (+4), 4th favored cave||3||2||2||1||
+||16th||+12||+10||+5||+10||Caper||3||3||2||1||
+||17th||+12||+10||+5||+10||Caver’s tub (90 ft.)||4||3||2||1||
+||18th||+13||+11||+6||+11||Caper||4||3||2||2||
+||19th||+14||+11||+6||+11||Caver’s tub (immediate), 5th favored cave||4||3||3||2||
+||20th||+15||+12||+6||+12||Caper, cave urchin (+5), end of the tunnel||4||4||3||3||
+
+**Class Features**
+The following are all the class features of the caver.
+**Weapon and Armor Proficiency:** You are proficient with simple weapons, plus the hand crossbow, long sword, rapier, sap, scorpion whip, short sword, and sword cane. You are proficient with light armor.
+
+**Spells (Wis):** You cast simple spells of level 0 to 4. Additionally, your career choice adds two additional descriptors that add spells to your spell list. You cast spells learned from the caver class while wearing light armor without incurring the normal armor check penalty to your caster checks. If you multicass, you still incur the normal armor check penalty for spells you receive from other classes.
+To learn or cast a spell, you must have a Wisdom score equal to at least 10 + the spell’s level. You can cast any spell you know without preparing it ahead of time. The saving throw DC against your spell is equal to 10 + the spell level + the caver’s Wisdom modifier.
+You can cast only a certain number of spells of each level per day. Your base daily spell allotment is given on //Table: Caver//. In addition, you receive bonus spells per day if you have a high Wisdom score.
+Your selection of spells is limited. At 1st level, you know two 0th level spells of yout choice. At each new level, you learn one or more new spells, as indicated on //Table: Caver Spells Known//. Unlike your spells per day, the number of spells you know is not affected by your Wisdom score. You cannot choose a spell that affects class features you do not have. At 5th level and every 3 levels thereafter, you can learn a single new spell in place of one you already know. The new spell’s level must be the same as that of the spell being exchanged, and you must choose whether to swap the spell at the same time you gain new spells known for the level.
+You learn several 0th level spells as noted below. These spells are cast like any other spell, but they don’t consume slots and can be used again.
+
+**Caver Spells Known**
+||~ Level||~ Spells Known||
+|| ||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||
+||1st||2||—||—||—||—||
+||2nd||3||—||—||—||—||
+||3rd||4||—||—||—||—||
+||4th||4||2||—||—||—||
+||5th||4||3||—||—||—||
+||6th||5||4||—||—||—||
+||7th||5||4||2||—||—||
+||8th||5||4||3||—||—||
+||9th||6||5||4||—||—||
+||10th||6||5||4||2||—||
+||11th||6||5||4||3||—||
+||12th||6||6||5||4||—||
+||13th||6||6||5||4||2||
+||14th||6||6||5||4||3||
+||15th||6||6||6||5||4||
+||16th||6||6||6||5||4||
+||17th||6||6||6||5||4||
+||18th||6||6||6||6||5||
+||19th||6||6||6||6||5||
+||20th||6||6||6||6||5||
+
+**Career:** At 1st level, you choose a career as the basis for your activities, picking one of the options below.
+* **Destroyer** You have awakened a monstrous heritage in your rage against slavery. You also gain a [[[bloodrager]]] bloodline and bloodline powers at 1st level, 4th level, and every 4 levels thereafter. You may select spells from two of the following descriptors (acid, air, cold, earth, electricity, fire, force, light, sonic, or water). 
+* **Forest Runner:** You are in touch with nature. You may select spells with the animal or wood descriptors. You also gain certain [[[ranger]]] class features as she advances in level: Endurance (level 1), wild empathy (level 1), combat style (level 2, 6, 10, 14, and 18), camouflage (level 12), and hide in plain sight (level 17). Camouflage and hide in plain sight work in a community covered by the favored cave ability instead of in favored terrains.
+* **Guide:** You may select spells with the fey or mind descriptors. You gain the following medium class features: haunt channeler (level 3), location channel (level 5), connection channel (level 7), ask the spirits (level 13), and astral journey (level 14).
+* **Protector:** You may select spells with the healing descriptor and the positive energy descriptor. You must select a [[[faith|patron deity]]] that is opposed to slavery. You gain the domain powers, at appropriate levels, for two domains from your patron’s portfolio. You also add the domain spells to your spell list. 
+* **Zealot:** A caver zealot may select spells with the darkness or rune descriptors. A zealot gains certain rogue class features as she advances in level: sneak attack at level 1, uncanny dodge at level 4, and improved uncanny dodge at level 8. She uses these abilities as a rogue of her caver level, including increasing sneak attack damage every 2 levels after level 1.
+
+**Cave Urchin (Ex):** An anthodite is a rare crystal formation found in caves that looks a bit like a spiky sea urchin. Its sharp spikes inspired you in the defense of your tub. You receive a +1 bonus on attack and damage rolls against creatures that have attacked members of your tub within the last minute. In addition, whenever you use the [[[aid another]]] action for a member of your tub, you add the cave urchin bonus to the normal +2 bonus conferred by aid other. At 5th level and every 5 levels thereafter, these bonuses increase by +1, to a maximum of +5 at 20th level.
+
+**Caver Tub (Ex):** As a standard action, you can designate yourself and a number of allies up to 3 + your Wisdom modifier as part of your caver tub. You are always a member of her own caver tub, even when not using this ability. Members of a tub must be within 30 feet of you at any point in each of the caver’s turns or they are no longer members of the tub. The caver must designate such allies again for them to be returned to her tub.
+
+Members of your tub share the benefits of your favored cave abilities and gain the use of any teamwork feat you know. The members of the tub need not fulfill the prerequisites of these teamwork feats. A caver tub can travel swiftly overland. Each member can use either the your speed or their own for overland travel, whichever is better.
+
+At 9th level, the range increases to 60 feet. At level 13, you can designate tub members as a swift action. At 17th level, this range increases to 90 feet. At level 19, you can designate tub members as an immediate action.
+
+**Swift Putter (Ex):** Your base land speed is 10 feet faster than the norm for your race. At 12th level, the bonus to speed increases by 20 feet.
+
+**Capers:** At 2nd level, and every 2 levels thereafter, you learn secret techniques known as capers.
+
+[[module ListPages category="*" order="title" perPage="20" tags="caper" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
