@@ -101,3 +101,13 @@ At 9th level, the range increases to 60 feet. At level 13, you can designate tub
 [[module ListPages category="*" order="title" perPage="20" tags="caper" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Favored Cave (Ex):** At 3rd level, you grow familiar with and develop trusted contacts in a particular community, called a cave. While inside the limits of this community, you gain a +2 bonus on initiative checks and [[[Knowledge]]] (local), [[[Perception]]], [[[Stealth]]], and [[[Survival]]] checks. Any ally designated as part of the your tub receives a bonus on these skills equal to half your bonus. The DC of any attempt to track you or your tub is increased by your [[[Survival]]] skill bonus.
+
+Provided that you aren’t in immediate danger, you can always find a safe place for your tub to rest in her chosen community. At such a location, you and your tub are fed, clothed, and provided with basic medical attention (as if attended by a person with a [[[Heal]]] check bonus of +10).
+
+At 7th level and every four levels thereafter, you can select an additional community in which to receive these bonuses. Each time you select a new community, the skill bonus and initiative bonus in any one chosen community (including the one just selected, if so desired) increases by 2.
+
+For the purposes of this ability, a community can be any settlement of 100 to 10,000 individuals. You can select parts of a larger community. Outlying farms, fields, and houses are considered part of a  community.
+
+**End of the Tunnel (Ex/Sp; language, mind, sonic):** Once per week at 20th level you can make a call for rebellion as a full-round action, briefly explaining your goals and asking for support. All creatures within 1,000 ft. who hear this message can choose to join your tub and remain part of the tub for one hour, as long as they stay within 1,000 ft. of you. Upon first joining the tub, they gain the benefits of [[[break enchantment]]] ritual and [[[freedom of movement]]] for one round, which is enough to free themselves of any physical confinement.
