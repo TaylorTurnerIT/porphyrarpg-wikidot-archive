@@ -7,6 +7,7 @@ Cavers employ spelunking and mining euphemisms to mask their activities from unf
 The Dark is not one worldwide organization but a multitude of independent networks. Cavers often meet in secret to discuss which routes are safest, how much to bribe certain officials, what tactics work best, and to share skills to improve chances of evading capture. But there exists no chain of command, and cavers usually keep their activities and civilian identities secret from one another.
 
 Not only cavers speak of caves, mines, and spelunking, adventurers do too. Sometimes heroes unaffiliated with The Dark fall under suspicion for using the language of the cavers, resulting in violence. While this is generally good for the cause, it has given The Dark a bad reputation among adventurers.
+
 Finally, the skills of the caver can easily be turned to other uses. Traffickers, smugglers, insurgents, and even slavers in areas where slavery is illegal can put the methods developed by cavers to good use. Some renegade cavers have been practicing their skills outside of The Dark for generations and think of them as secrets of their own guild or order.
 
 Slavery is prolific all over Porphyra, but the most iconic slaves are the dhosari of Erkusaa. This is where 
@@ -21,8 +22,8 @@ The caver’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[
 **Skill Ranks at Each Level:** 6 + Int modifier.
 
 **Caver Class Table**
-||~ Level||~ BAB||~ Fort||~  Ref ||~ Will||~ Special||~ Spells Per Day||
-|||||||||||||| ||~ 1||~ 2||~ 3||~ 4||
+||~ Level||~ BAB||~ Fort||~  Ref ||~ Will||~ Special||||||||~ Spells Per Day||
+|||||||||||| ||~ 1||~ 2||~ 3||~ 4||
 ||1st||+0||+2||+0||+2||Career, cave urchin (+1), caver’s tub, swift putter (+10 ft.)||—||—||—||—||
 ||2nd||+1||+3||+0||+3||Caper||—||—||—||—||
 ||3rd||+2||+3||+1||+3||1st favored cave||—||—||—||—||
