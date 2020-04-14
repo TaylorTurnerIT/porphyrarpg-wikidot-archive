@@ -16,10 +16,6 @@ __Denizens__
 **Outsiders** [[[wood elemental]]]
 **Petitioners** wood pneuma (woody, treant-like forms)
 * **Qualities** immunity to radiance and wood, stability
-__Infusions__
-**Basic** You gain a +2 bonus on [[[Knowledge]]] (nature) checks and a +2 bonus on saving throws against wood and radiance.
-**Improved** You can use <needed> once per day as a spell‑like ability.
-**Greater** You can use <needed> once per day as a spell‑like ability.
 -----
 **Monsters of Arboria**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +arboria" separate="no"]]
