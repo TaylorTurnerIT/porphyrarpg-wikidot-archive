@@ -1,0 +1,23 @@
+title:Wilderlands
+**The Wilderlands**
+//Forest of Life, Untamed Wilderness, Home of the Wild Beasts//
+This plane is a verdant land of untold natural wonders. It is home to the guardian agathions and foo creatures. 
+**Category** Realms Beyond
+__Traits__
+**Gravity** normal
+**Time** normal
+**Realm** immeasurable
+**Structural** lasting
+**Essence** mixed
+**Magic** enhanced (animal, healing, wood) and impeded (curse, negative energy, metal)
+__Denizens__
+**Core Divinities** [[[Saren]]] 
+**Other Divinities** <tbd>
+**Outsiders** [[[agathion]]], [[[foo creature]]], [[[moon dog]]], [[[peri]]]
+**Petitioners** cleansed (animals that symbolize the originating souls’ personalities)
+* **Qualities** resistance 10 to cold and sonic, +2 Wisdom
+-----
+**Monsters of the Wilderlands**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +Wilderlands" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
