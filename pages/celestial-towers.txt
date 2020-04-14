@@ -13,13 +13,9 @@ __Traits__
 __Denizens__
 **Core Divinities** [[[Aleria]]], [[[Gerana]]]
 **Other Divinities** [[[Veiloaria]]]
-***Outsiders** [[[angel]]]
+**Outsiders** [[[angel]]]
 **Petitioners** elect (similar to mortal forms, with glowing halos and feathered wings)
 * **Qualities** fly speed equal to base speed (average)
-__Infusions__ 
-**Basic** Your acceptance of Celestial Towers has fortified your physical endurance and bolsters your presence. You gain a +1 bonus on Fortitude saves, a +2 bonus on [[[Diplomacy]]] checks with allies, and a +2 bonus on [[[Intimidate]]] checks against enemies.
-**Improved** You can call down the Tower’s divine fury as a standard action, channeling it through your own body and expelling it all around you. Once per day, you can release this divine energy in a 30-foot-radius burst centered on you. Each enemy within the area takes 1d8 points of damage per character level you have (maximum 10d8) and is blinded for a number of rounds equal to your Charisma modifier. On a successful Will save, an affected creature takes only half damage and negates the blindness. 
-**Greater** You can keep Tower’s champions from being called home before their work is complete. Twice per day, you can use [[[breath of life]]] as a spell-like ability. 
 -----
 **Monsters of the Celestial Towers**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +celestial-towers" separate="no"]]
