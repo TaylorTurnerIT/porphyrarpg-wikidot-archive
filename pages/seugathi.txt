@@ -23,27 +23,17 @@ __Statistics__
 **Str** 16, **Dex** 20, **Con** 17, **Int** 14, **Wis** 17, **Cha** 19
 **Base Atk** +6; **CMB** +10; **CMD** 25 (can't be tripped)
 **Feats** [[[Ability Focus]]] (aura of madness), [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Weapon Finesse]]]
-**Skills**
-
- Escape Artist +17, Knowledge (religion) +14, Perception +15, Sense Motive +12, Stealth +13, Use Magic Device +16
-
+**Skills** [[[Escape Artist]]] +17, [[[Knowledge]]] (religion) +14, [[[Perception]]] +15, [[[Sense Motive]]] +12, [[[Stealth]]] +13, [[[Use Magic Device]]] +16
 **Languages** Aklo, Undercommon; [[[telepathy]]]
 **SQ** item use
 __Ecology__
 **Environment** any underground
 **Organization** single, pair, or expedition (3–8)
-**Treasure Value** 
-
-double (masterwork short sword, wand of magic missile [CL 5th, 1d20+30 charges])
-
-SPECIAL ABILITIES
-
-Aura of Madness (Su) Any sane being within 30 feet of a conscious seugathi must make a DC 20 Will save each round or become confused for 1 round. A creature that fails 5 saves in a row becomes permanently insane, as per the insanity spell. A seugathi can suppress or activate this aura as a free action. This is a mind-affecting effect. The save DC is Charisma-based.
-
-Confusion Command (Su) As an immediate action, a seugathi can issue a telepathic command to a confused creature within 30 feet. This allows the seugathi to pick a result from the confusion behavior table, rather than the confused creature rolling randomly for its actions that round.
-
-Item Use (Ex) A seugathi can utilize spell trigger devices as if it were a spellcaster of the appropriate class. As a free action by touch, it can identify all spell trigger properties an item has. Use Magic Device is a class skill for seugathis.
-
-Poison (Ex) Bite—injury; save Fort DC 17; frequency 1/round for 6 rounds; effect 1d2 Wis and deafness; cure 2 consecutive saves. Deafness persists as long as the ability damage caused by the poison lasts. The save DC is Constitution-based.
+**Treasure Value** 390 gp plus mwk short sword, wand of magic missile (CL 3rd)
+__Special Abilities__
+**Aura of Madness (Su; mind; Cha)** Any sane being within 30 feet of a conscious seugathi must make a DC 20 Will save each round or become confused for 1 round. A creature that fails 5 saves in a row becomes permanently insane, as per the [[[insanity]]] spell. A seugathi can suppress or activate this aura as a free action. 
+**Confusion Command (Su)** As an immediate action, a seugathi can issue a telepathic command to a confused creature within 30 feet. This allows the seugathi to pick a result from the confusion behavior table, rather than the confused creature rolling randomly for its actions that round.
+**Item Use (Ex)** A seugathi can utilize spell trigger devices as if it were a spellcaster of the appropriate class. As a free action by touch, it can identify all spell trigger properties an item has. [[[Use Magic Device]]] is a class skill for seugathis.
+**Poison (Ex; poison; Con)** Bite—injury; save F-DC 17 (7 poison damage); track Wisdom; effect W(1-6)—I(1-6)—H(1-2)—D(1-2)—death; while suffering the poison the creature is [[[deafened]]];  cure 2 consecutive saves. Deafness persists as long as the ability damage caused by the poison lasts.
 
 Seugathi are spawned by the hundreds by a single neothelid that has performed rituals to impregnate itself. As part of the strange process of being spawned in such rituals, the seugathi assimilates an extensive list of missions from its parent—once the seugathi completes these missions, it perishes. No single seugathi knows the purpose of these commands, but they trust that their neothelid masters have a reason for sending them on these diverse and usually cruel missions. A seugathi is 14 feet long and weighs 650 pounds.
