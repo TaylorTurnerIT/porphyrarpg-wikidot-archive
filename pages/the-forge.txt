@@ -16,10 +16,6 @@ __Denizens__
 **Outsiders** [[[metal elemental]]]
 **Petitioners** metal pneuma (metallic, robotic clockwork forms)
 * **Qualities** immunity to sonic and metal, hardness 2
-__Infusions__
-**Basic** You gain a +2 bonus on [[[Knowledge]]] (engineering) checks and a +2 bonus on saving throws against sonic and metal.
-**Improved** You can use <needed> once per day as a spell‑like ability.
-**Greater** You can use <needed> once per day as a spell‑like ability.
 -----
 **Monsters of The Forge**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +the-forge" separate="no"]]
