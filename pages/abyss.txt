@@ -15,10 +15,6 @@ __Denizens__
 **Outsiders** [[[demon|demons]]], [[[qlippoth]]]
 **Petitioners** larvae (writhing maggots with humanoid faces)
 * **Qualities** resistance 10 to cold, electricity, and fire, bite attack replaces slam attack
-__Infusions__ 
-**Basic** The horrific fecundity of the Abyss and its entropic drive to expand and consume have bolstered your body and enhanced your capacities for cruelty. You gain a +1 bonus on Fortitude saves, a +2 bonus on [[[Intimidate]]] checks to demoralize a foe, and a +2 bonus on attack rolls to confirm critical hits.
-**Improved** You can call upon the Abyss to infect and transform the surrounding terrain, afflicting it with horrors and nightmares. You can use [[[curse terrain]]] as a spell-like ability once per day.
-**Greater** You can flood a creature’s mind with horrific truths and the overwhelming chaos and evil from the Abyss. You can use [[[insanity]]] as a spell-like ability once per day.
 -----
 **Monsters of the Abyss**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +abyss" separate="no"]]
