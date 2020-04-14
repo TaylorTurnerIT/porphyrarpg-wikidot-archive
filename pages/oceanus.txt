@@ -16,10 +16,6 @@ __Denizens__
 **Outsiders** [[[genie-marid|marid]]], [[[mephit]]] (ooze and water), [[[tojanida]]], [[[water-elemental|water elementals]]] (including [[[wysp-water|water wysps]]]), and [[[veela-water|water veelas]]]
 **Petitioners** water pneuma (watery-bodied forms)
 * **Qualities** [[[aquatic]]] subtype, immunity to water and cold, swim speed 40 ft.
-__Infusions__
-**Basic** You gain a +2 bonus on [[[Athletics]]] checks to swim and a +2 bonus on saving throws against water and cold.
-**Improved** You can use [[[control water]]] once per day as a spell‑like ability.
-**Greater** You can use [[[vortex]]] once per day as a spell‑like ability.
 -----
 **Monsters of Oceanus**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +oceanus" separate="no"]]
