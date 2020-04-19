@@ -5,3 +5,8 @@ title:Daemon
 * **Resistance:** cold 10, electricity 10, fire 10 
 * **Summon (Sp; Cha):** Daemons share the ability to summon others of their kind, typically another of their type or a small number of less powerful daemons.
 * **Languages:** Abyssal, Draconic, Infernal; telepathy
+-----
+**Daemon of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="daemon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
