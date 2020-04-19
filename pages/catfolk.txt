@@ -1,3 +1,8 @@
-title:Catfolk
+title:Catfolk Subtype
 **Catfolk Subtype**
 This subtype is applied to the humanoid felines called catfolk and creatures related to catfolk.
+-----
+**Catfolk of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="catfolk" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
