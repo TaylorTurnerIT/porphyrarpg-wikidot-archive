@@ -8,3 +8,8 @@ title:Demon Lord
 * **Heightened Senses:** Demon lords gain a +10 insight bonus to initiative and [[[Perception]]] checks.
 * **Legendary Power:** Demon lords add their Charisma modifer as a profane bonus to armor class, hit points, saves, and attack rolls.
 * **Ritual Magic:** Demon lords can use ritual magic at half the normal hassle cost.
+-----
+**Demon Lords of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="angel" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
