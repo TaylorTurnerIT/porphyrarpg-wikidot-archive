@@ -1,4 +1,7 @@
 title:Monster Types
-[[module ListPages category="*" order="title" perPage="20" tags="type creature-type" separate="no"]]
+**Creature Types**
+Each creature has one type, which broadly defines its abilities. Some creatures also have one or more subtypes. A creature cannot violate the rules of its subtype without a special ability or quality to explain the difference—templates can often change a creature’s type drastically.
+
+[[module ListPages category="*" order="title" perPage="20" tags="creature-type" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
