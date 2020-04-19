@@ -1,2 +1,7 @@
 title:Beastborn
 **Beastborn Subtype:** Creatures with the beastborn subtype are not true animals but have many animal traits. They possess [[[low-light vision]]] and can be affected by any effect that targets animals.
+-----
+**Beastborn of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="beastborn" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
