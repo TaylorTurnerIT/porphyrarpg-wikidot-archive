@@ -8,3 +8,8 @@ title:Asura Subtype
 * **Elusive Aura (Su)** Asuras exist within reality but apart from it. All but the least of asuras exude an aura that affects all creatures within the area as if by a [[[nondetection]]] spell. The size of the aura is proportional to the asura’s power. The caster check to attempt divination on creatures within the aura is 15 + the spell-like ability caster level of the asura creating the aura.
 * **Regeneration (Ex)** The divine spark at the core of their being allows asuras to regenerate at varying rates. Fire spells can kill an asura.
 * **Summon (Sp)** Asuras share the ability to summon others of their kind, typically another of their type or a small number of weaker asuras.
+-----
+**Asura of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="asura" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
