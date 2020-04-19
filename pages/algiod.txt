@@ -1,2 +1,7 @@
 title:Algiod Subtype
 **Algiod Subtype:** Humanoids with the algiod subtype have a slow speed, low-light vision, and a vulnerablility to cold.
+-----
+**Algiods of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="algiod" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
