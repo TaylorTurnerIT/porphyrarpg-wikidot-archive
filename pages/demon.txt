@@ -1,7 +1,12 @@
-title:Demon
+title:Demon Subtype
 **Demon Subtype:** Demons are destructive outsiders  from the Abyss their home. Demons possess a particular suite of traits (unless otherwise noted in a creature’s entry) as summarized here.
 
 * **Immune:** electricity, poison.
 * **Resistance:** acid 10, cold 10, and fire 10.
 * **Summon (Sp; Cha):** Demons share the ability to summon others of their kind, typically another of their type or a small number of less powerful demons.
 * **Languages:** Abyssal, Celestial, Draconic; telepathy.
+-----
+**Demon of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="demon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
