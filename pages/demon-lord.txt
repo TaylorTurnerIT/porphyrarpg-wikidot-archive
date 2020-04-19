@@ -10,6 +10,6 @@ title:Demon Lord
 * **Ritual Magic:** Demon lords can use ritual magic at half the normal hassle cost.
 -----
 **Demon Lords of Porphyra**
-[[module ListPages category="*" order="title" perPage="250" tag="angel" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="demon-lord +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
