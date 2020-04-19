@@ -6,3 +6,8 @@ title:Aeon Subtype
 * **Envisaging (Su, mind)** Aeons communicate via a form of telepathy that is communicated in pictures and images but not words. Likewise, they see words as images or concepts. 
 * **Extension of All (Ex)** Aeons are connected to all things in the multiverse. They have immense access to esoteric information. They gain a racial bonus equal to 1/2 their Hit Dice on all [[[Knowledge]]] checks.
 * **Void Form (Su)** Aeons are semi-tangible and gain a deflection bonus equal to 1/4 their Hit Dice.
+-----
+**Aeon of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="aeon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
