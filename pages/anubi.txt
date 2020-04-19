@@ -1,2 +1,7 @@
 title:Anubi Subtype
 **Anubi Subtype:** Humanoids with the anubi subtype are the chosen people of Anubis. Anubi have [[[darkvision]]] and speak Gnoll as a racial language.
+-----
+**Anubi of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="anubi" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
