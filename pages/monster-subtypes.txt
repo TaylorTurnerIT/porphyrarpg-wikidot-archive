@@ -1,4 +1,7 @@
 title:Monster Subtypes
+Creature Subtypes
+Some creatures have one or more subtypes. Subtypes add additional abilities and qualities to a creature.
+
 [[module ListPages category="*" order="title" perPage="75" tags="subtype creature-subtype" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
