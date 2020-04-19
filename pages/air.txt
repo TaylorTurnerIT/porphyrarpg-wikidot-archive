@@ -1,7 +1,7 @@
 title:Air
 **Air Subtype:** A creature with the air subtype has immunity to electricity, can fly, and suffers no ill effects from natural hazards on the Plane of Air, [[[Atmosphaira]]]. Creatures with the air subtype speak Auran.
 -----
-**Angels of Porphyra**
+**Air Creatures of Porphyra**
 [[module ListPages category="*" order="title" perPage="250" tag="air +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
