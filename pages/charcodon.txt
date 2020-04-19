@@ -1,2 +1,7 @@
-title:Charcodon
-**(Charcodon):** Charcodons are shark-like humanoids. They possess the speak with sharks racial ability and can speak Aquan.
+title:Charcodon Subtype
+**Charcodon:** Charcodons are shark-like humanoids. They possess the speak with sharks racial ability and can speak Aquan.
+-----
+**Charcodons of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="charcodon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
