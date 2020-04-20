@@ -1,2 +1,7 @@
-title:Hauflin
-**(Hauflin):** Creature with the hauflin subtype are small humanoid creatures that possess low-light vision and the surefooted racial characteristics. They are trained from an early age to fight with a sling and always add it to their weapon proficiencies.
+title:Hauflin Subtype
+**Hauflin:** Creature with the hauflin subtype are small humanoid creatures that possess low-light vision and the surefooted racial characteristics. They are trained from an early age to fight with a sling and always add it to their weapon proficiencies.
+-----
+**Halflings of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="hauflin" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
