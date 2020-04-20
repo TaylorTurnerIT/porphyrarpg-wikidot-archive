@@ -1,2 +1,7 @@
-title:Dragonborn
+title:Dragonborn Subtype
 **Dragonborn Subtype:** Creatures with the dragonborn subtype are not true dragons but can be affected by any effect that targets dragons. Dragonborn can speak Draconic.
+-----
+**Dragonborn of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="dragonborn" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
