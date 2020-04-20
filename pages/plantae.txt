@@ -1,2 +1,7 @@
-title:Plantae
-**(Plantae):** Creatures with the plante subtype are humanoid creature with some plant-like characteristics. They possess a +2 racial bonus to the mind and poison descriptors. They are subject to any effect that targets plant creatures.
+title:Plantae Subtype
+**Plantae:** Creatures with the plante subtype are humanoid creature with some plant-like characteristics. They possess a +2 racial bonus to the mind and poison descriptors. They are subject to any effect that targets plant creatures.
+-----
+**Plant-Like Creatures of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="devil" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
