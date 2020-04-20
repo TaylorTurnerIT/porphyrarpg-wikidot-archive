@@ -4,3 +4,8 @@ title:Elemental
 * **Immune:** bleed, critical hits, flanking, paralysis, precision damage, poison, sleep
 * **Proficiency:** natural and any weapon, armor, or shield in their description.
 * **Metabolism:** none
+-----
+**Elementals of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="elemental" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
