@@ -7,3 +7,8 @@ title:Inevitable Subtype
 * **Saves:** An inevitable’s good saving throws are Fortitude and Will
 * **Regeneration (Ex):** Inevitables have regeneration (mercurial). The regeneration amount varies by the type of inevitable.
 * **Truespeech (Su):** An inevitable can speak with any creature that has a language, as if under the effects of a constant [[[tongues]]] spell.
+-----
+**Inevitables of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="inevitable" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
