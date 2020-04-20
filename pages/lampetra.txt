@@ -2,6 +2,6 @@ title:Lampetra Subtype
 **Lampetra Subtype:** A creature with the lampetra subtype are humanoid lamprey-folk. They possess a bite attack for their size that deals 1 point of bleed damage, they possess a +4 racial bonus to Stealth in marine environments, and they speak Aquan.
 -----
 **Lampetra of Porphyra**
-[[module ListPages category="*" order="title" perPage="250" tag="devil" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="lampetra" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
