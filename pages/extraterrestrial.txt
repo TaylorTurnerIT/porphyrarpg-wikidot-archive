@@ -1,2 +1,7 @@
-title:Extraterrestrial
+title:Extraterrestrial Subtype
 **Extraterrestrial Subtype:** A creature with the extraterrestrial subtype is come from the Void. Creatures with the extraterrestrial subtype are proficient in technological weapons and armor and suffer a -2 penalty to save vs. disease.
+-----
+**Extraterrestrials of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="extraterrestrial" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
