@@ -2,6 +2,6 @@ title:Fire Subtype
 **Fire Subtype:** A creature with the fire subtype has immunity to fire and suffers no ill effects from natural hazards on the Plane of Fire, [[[Ignatius]]]. Creatures with the fire subtype speak Ignan.
 -----
 **Fire Creatures of Porphyra**
-[[module ListPages category="*" order="title" perPage="250" tag="fire" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="fire +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
