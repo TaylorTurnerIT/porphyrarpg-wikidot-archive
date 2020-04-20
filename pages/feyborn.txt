@@ -1,2 +1,7 @@
 title:Feyborn Subtype
 **Feyborn Subtype:** Creatures with the feyborn subtype are often humanoid creatures. They have [[[low-light vision]]] or [[[darkvision]]] and can be affected by spells and effects as if they were fey.
+-----
+**Feyborns of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="feyborn" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
