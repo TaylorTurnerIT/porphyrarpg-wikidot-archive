@@ -1,2 +1,7 @@
 title:Goblinoid Subtype
 **Goblinoid Subtype:** Goblinoids are green-skinned, stealthy humanoids who live by hunting and raiding. They all speak Goblin. Goblinoids treat [[[Stealth]]] as a class skill.
+-----
+**Goblins of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="goblinoid" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
