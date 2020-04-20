@@ -1,2 +1,7 @@
-title:Elven
-**(Elven):** Creatures with the elven subtype are a race of long-lived creatures with thin frames and long pointed ears. Elven creatures are immune to magical sleep and +2 racial bonus vs. enchantment spells.
+title:Elven Subtype
+**Elven:** Creatures with the elven subtype are a race of long-lived creatures with thin frames and long pointed ears. Elven creatures are immune to magical sleep and +2 racial bonus vs. enchantment spells.
+-----
+**Elves of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="elven" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
