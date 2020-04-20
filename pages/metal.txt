@@ -1,2 +1,7 @@
 title:Metal Subtype
 **Metal Subtype:** A creature with the metal subtype has immunity to sonic and suffers no ill effects from natural hazards on the Plane of Metal, The Forge. Creatures with the metal subtype speak Koinkin.
+-----
+**Metal Creatures of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="metal +monster" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
