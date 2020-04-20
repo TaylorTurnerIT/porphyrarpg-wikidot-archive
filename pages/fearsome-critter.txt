@@ -2,3 +2,8 @@ title:Fearsome Critter Subtype
 **Fearsome Critter:** A creature with the fearsome critter subtype is a creature that lives in a remote wilderness location, and are are almost never found in dungeons, or any kind of captivity.  A fearsome critter has the following features.
 
 * **Hard to Pin Down:**  Most of the information about fearsome creatures comes from notoriously unreliable mining or lumberjack camps. As such the DC to identify them is increased by 5 and they gain a +4 competence bonus against any divination spell.
+
+**Fearsome Critters of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="fearsome-critter" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
