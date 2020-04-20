@@ -1,2 +1,7 @@
-title:Medusan
-**(Medusan):** Creatures with this subtype typically possess green skin, darkvision, and the snake hair racial characteristic.
+title:Medusan Subtype
+**Medusan:** Creatures with this subtype typically possess green skin, [[[darkvision]]], and the snake hair racial characteristic.
+-----
+**Medusans of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="medusan" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
