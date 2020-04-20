@@ -1,2 +1,7 @@
 title:Harpuiai
-**(Harpuiai):** Harpuiai share a common bloodline with the civilized or monstrous harpies of Porphyra. All harpuiai possess darkvision and the birdsong voice racial characteristic.
+**Harpuiai:** Harpuiai share a common bloodline with the civilized or monstrous harpies of Porphyra. All harpuiai possess darkvision and the birdsong voice racial characteristic.
+-----
+**Harpy of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="harpuiai" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
