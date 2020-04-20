@@ -8,3 +8,8 @@ title:Linnorm Subtype
 * **Regeneration:** A linnorm possesses regeneration that is bypassed by cold iron
 * **Special Attacks:** [[[breath weapon]]], [[[constrict]]], death curse
 * **True Seeing:** A linnorm has constant [[[true seeing]]], as per the spell of the same name
+-----
+**Linnorms of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="Linnorm" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
