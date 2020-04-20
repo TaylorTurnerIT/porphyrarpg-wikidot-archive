@@ -1,2 +1,7 @@
 title:Jotun Subtype
 **Jotun Subtype:** Creatures with this subtype are thought to descended from giant ancestors. They always treat [[[Intimidate]]] as a class skill, can be affected by things that target monstrous humanoids and can speak Giant.
+-----
+**Jotun of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="jotun" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
