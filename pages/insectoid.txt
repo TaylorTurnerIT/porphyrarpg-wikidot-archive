@@ -1,2 +1,7 @@
 title:Insectoid
 **Insectiod Subtype:** Creatures with this subtype have insect-like appearances. They have a base speed of 20 ft., a minimum natural armor bonus of +1, and speak Undercommon.
+-----
+**Insectoids of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="insectoid" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
