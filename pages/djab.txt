@@ -1,5 +1,10 @@
-title:Djab
+title:Djab Subtype
 **Djab Subtype:** Djab are powerful outsiders and guardian spirits. They were once folk heroes who became something more. They dwell in the come from The Invisible Realm. Djab possess a particular suite of traits (unless otherwise noted in a creature’s entry).
 
 * **Defensive Abilities:** immortal, sustained by belief
 * **Immune:** critical hits, precision damage
+-----
+**Djab of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="djab" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
