@@ -1,0 +1,4 @@
+title:Burrow
+**Burrow (Ex)** A creature with a burrow speed can tunnel through dirt, but not through rock unless the descriptive text says otherwise. Creatures cannot charge or run while burrowing. Most burrowing creatures do not leave behind tunnels other creatures can use (either because the material they tunnel through fills in behind them or because they do not actually dislocate any material when burrowing); see the individual creature descriptions for details.
+
+//Format:// burrow XX ft.; //Location:// Speed.
