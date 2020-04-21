@@ -7,3 +7,8 @@ title:Psychopomp
 * **Resist:** cold 10, electricity 10.
 * **Special Attacks:** attacks (ghost touch)
 * **Languages:** Abyssal, Celestial, Infernal.
+-----
+**Psychopomps of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="psychopomp" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
