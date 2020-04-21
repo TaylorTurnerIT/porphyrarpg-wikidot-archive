@@ -1,2 +1,7 @@
 title:Psionic
 **Psionic Subtype:** A creature with the psionic subtype can manifest psionic powers, possess psi-like abilities, take psionic feats, and attain psionic focus.
+-----
+**Psionic Creatures of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="psionic" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
