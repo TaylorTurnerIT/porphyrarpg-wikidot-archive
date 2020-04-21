@@ -1,2 +1,7 @@
-title:Water
+title:Water Subtype
 **Water Subtype:** A creature with the water subtype has immunity to cold and suffers no ill effects from the natural hazards on the Plane of Water, Oceanus. Creatures with the water substype speak Aquan.
+-----
+**Water Creatures of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="water +monster" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
