@@ -1,0 +1,4 @@
+title:Proficiency
+**Proficiency (Ex)** Creatures with the proficiency special quality possess proficiency in the listed weapons or armor in addition to the proficiencies listed in their monster type or subtypes.
+
+//Format:// proficiency (XXXX); //Location:// SQ
