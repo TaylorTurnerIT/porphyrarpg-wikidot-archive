@@ -6,3 +6,7 @@ Transmutation [sonic]
 **Duration:** 1 round/level
 
 With a shrill note, you begin to move faster. At 1st through 5th level, you gains a bonus of +10 feet to speed. At 6th through 10th level, the bonus is +20 feet. At 11th level and higher, it is +30 feet.
+-----
+**Burst of Speed (Ex)** This can increased multiple of its base speed on a bull rush, charge, overrun, or trample.
+
+//Format:// burst of speed (XX); //Location:// Speed
