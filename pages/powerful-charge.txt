@@ -1,4 +1,4 @@
 title:Powerful Charge
 **Powerful Charge (Ex)** When a creature with this special attack makes a charge, its attack deals extra damage in addition to the normal benefits and hazards of a charge. The attack and amount of damage from the attack is given in the creature's description.
 
-**Format:** powerful charge (gore, 4d8+24); **Location:** Special Attacks.
+//Format:// powerful charge (attack +XX, damage); //Location:// Special Attacks.
