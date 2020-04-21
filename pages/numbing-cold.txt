@@ -1,4 +1,4 @@
 title:Numbing Cold
 **Numbing Cold (Su; cold; Con)** When a creature deals cold damage to a creature, that creature must succeed on a Fortitude save or be staggered for 1 round.
 
-**Format:** numbing cold (F-DC); **Location:** attacks and Special Attacks
+**Format:** numbing cold (F-DC XX); **Location:** attacks and Special Attacks
