@@ -1,4 +1,4 @@
 title:Heat
-**Heat (Ex)** The creature generates so much heat that its mere touch deals additional fire damage. The creature's metallic melee weapons also conduct this heat.
+**Heat (Ex)** This creature generates immense amounts of heat within its body. It deals the listed fire damage on all its natural attacks and to others that strike it with natural attacks.
 
-**Format:** heat (1d6 fire); **Location:** Special Attacks.
+//Format:// heat (xd6 fire); //Location:// Special Attacks
