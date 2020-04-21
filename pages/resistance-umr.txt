@@ -1,0 +1,4 @@
+title:Resistance Umr
+**Resistance (Ex)** A creature with this resistance ignores some damage of the indicated type each time it takes damage of that kind (commonly acid, cold, electricity, or fire). The entry indicates the amount and type of damage ignored.
+
+//Format:// acid XX; //Location:// Resist
