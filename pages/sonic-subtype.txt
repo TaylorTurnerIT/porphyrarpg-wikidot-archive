@@ -6,3 +6,8 @@ title:Sonic Subtype
 * **Defensive Abilities:** [[[compression]]], [[[incorporeal]]] (limited; cannot pass through solid objects)
 * **Immune:** sonic
 * **Weakness:** Magical silence causes them 1d6 points of damage per round.
+-----
+**Sonic Creatures of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="devil" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
