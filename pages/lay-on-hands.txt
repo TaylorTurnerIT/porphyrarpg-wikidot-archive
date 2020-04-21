@@ -1,0 +1,5 @@
+title:Lay On Hands
+**Lay On Hands (Su)** Creatures with this special quality, can heal wounds (their own or those of others) by touch. Each day they can use this ability a number of times equal to 1/2 their Hit Dice. With one use of this ability, they can heal 1d6 hit points/2 Hit Dice they possesses. Using this ability is a standard action, unless the creature targets itself, in which case it is a swift action.
+Alternatively, a creature can use this healing power to deal damage to undead creatures. Using lay on hands in this way requires a successful melee attack and doesn’t provoke an attack of opportunity. Undead do not receive a saving throw against this damage.
+
+//Format:// lay on hands (xd6; x/day); //Locations:// SQ
