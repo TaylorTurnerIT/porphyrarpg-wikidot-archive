@@ -1,0 +1,6 @@
+title:Climb
+**Climb (Ex or Su)** A creature with this ability can cease or resume climbing as a free action. If the ability is supernatural, it becomes ineffective in an antimagic field, and the creature loses its ability to climb for as long as the antimagic effect persists.
+
+Creatures with a climb speed gain a +8 racial bonus to [[[Athletics]]] check to climb if they need to make a check (this bonus is not listed in the statistics block). They can always take 10 on a climb check. They are not considered flat-footed when climbing.
+
+//Format:// climb 30 ft.; //Location:// Speed
