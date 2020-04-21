@@ -1,0 +1,10 @@
+title:Aura Of Mischief
+**Aura of Mischief (Su; mind; Cha)** Hostile creatures within a prescribed range of the creature must make a Will save every round or be affected on the table below.
+
+||~ d4||~ Effect||
+||1||Acts normally, but is unable to make skill checks||
+||2||Takes a full-round action to make a [[[Profession]]] (singer) check||
+||3||Casts a spell or uses a spell-like ability of a harmless nature; otherwise roll again||
+||4||Make a double move, using a special movement type, if possible||
+
+//Format:// mischief aura (XX ft.; W-DC XX); //Location:// Aura
