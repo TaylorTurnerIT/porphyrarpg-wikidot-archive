@@ -1,4 +1,4 @@
 title:Roar
-Roar (Su; fear, sonic; Con) The creature's roar is supernaturally loud and horrifying. When the creature roars (a standard action), all hearing creatures with HD equal to the creature's CR or lower within a 100-foot spread must succeed on a Will save or become panicked for a specific duration. Whether or not the save is successful, creatures in the area are immune to the roar of that creature for 24 hours.
+**Roar (Su; fear, sonic; Con)** The creature's roar is supernaturally loud and horrifying. When the creature roars (a standard action), all hearing creatures with HD equal to the creature's CR or lower within a 100-foot spread must succeed on a Will save or become panicked for a specific duration. Whether or not the save is successful, creatures in the area are immune to the roar of that creature for 24 hours.
 
 **Format** roar (W-DC XX; duration); **Location** Special Attacks
