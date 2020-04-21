@@ -2,3 +2,7 @@ title:Dazed
 **Dazed:** The creature is unable to act normally. A dazed creature can take no actions, but has no penalty to AC.
 
    A dazed condition typically lasts 1 round.
+-----
+**Dazed (Ex)** Creatures with this special attack daze opponents for one round with a successful melee attack. If duration is longer than 1 round it is listed in a parenthetical.
+
+//Format:// dazed [duration]; //Location:// individual attacks
