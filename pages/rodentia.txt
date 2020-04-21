@@ -1,2 +1,7 @@
-title:Rodentia
-**(Rodentia):** Creatures with the rodentia subtype are rat-like humanoids. They possess darkvision, swarming, and carrion sense racial abilities.
+title:Rodentia Subtype
+**Rodentia:** Creatures with the rodentia subtype are rat-like humanoids. They possess darkvision, swarming, and carrion sense racial abilities.
+-----
+**Rodentia of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="rodentia" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
