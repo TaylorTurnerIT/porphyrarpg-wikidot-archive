@@ -1,2 +1,7 @@
 title:Wilderkin
 **Wilderkin Subtype:** Creatures with the wilderkin subtype have a strong affinity for the natural world. They possess the born to the land racial trait and [[[darkvision]]].
+-----
+**Wilderkin of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="wilderkin" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
