@@ -1,4 +1,4 @@
 title:Lifesense
-**Lifesense (Su)** The creature notices and locates living creatures within a listed distance, just as if it possessed the [[[blindsight]]] ability.
+**Lifesense (Su)** The creature notices and locates living creatures within a specified difference, just as if it possessed the [[[blindsight]]] ability. If no range is listed that ability is assumed to be 60 ft.
 
-**Format:** lifesense 60 ft.; **Location:** Senses.
+//Format:// lifesense XX ft.; //Location:// Senses.
