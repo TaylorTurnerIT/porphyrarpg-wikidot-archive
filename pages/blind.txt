@@ -1,0 +1,4 @@
+title:Blind
+**Blind (Ex)** Creatures with the blind sense cannot see creatures with normal vision. They are immune to any effect that relies on vision, such as gaze attacks. They have grown accustomed to their blindness and do not possess the blinded condition when in combat unless they cannot sense opponents with their other senses.
+
+//Format:// blind; //Location:// Senses and Immune (visual effects)
