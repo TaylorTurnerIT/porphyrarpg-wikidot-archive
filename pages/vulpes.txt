@@ -1,2 +1,7 @@
-title:Vulpes
-**(Vulpes)** Vulpes are fox-light humanoids. They possess [[[low-light vision]]] and the acrobatics racial trait.
+title:Vulpes Subtype
+**Vulpes** Vulpes are fox-light humanoids. They possess [[[low-light vision]]] and the acrobatics racial trait.
+-----
+**Vulpes of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="vulpes" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
