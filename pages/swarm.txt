@@ -27,3 +27,8 @@ A swarm has the characteristics of its type, except as noted here. A swarm has a
 
 * **Attacks of Opportunity (Ex):** A swarm deal swarm damage to any creature within its space or reach that draws an attack of opportunity. 
 * **Distraction (Fine, Diminuitive, Tiny; Ex; Con):** A creature occupying the same space as the swarm may be nauseated. Any living creature that takes damage from a creature with the distraction ability is nauseated for 1 round; a Fortitude save negates the effect.
+-----
+**Swarms of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="swarm" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
