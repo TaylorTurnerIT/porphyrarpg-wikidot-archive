@@ -1,0 +1,6 @@
+title:Push
+**Push (Ex)** A creature with the push ability can choose to make a free combat maneuver check (as a bull rush) that does not draw attacks of opportunity with a certain successful attack (often a slam attack). If successful, this check pushes a creature directly away as with a bull rush, but the distance moved is set by this ability. The type of attack that causes the push and the distance pushed are included in the creature’s description. Creatures pushed in this way do not provoke attacks of opportunity and stop if the push would move them into a solid object or creature.
+
+Creatures with the push special attack receive a +4 bonus on combat maneuver checks made for and against bull rush manuevers. Creatures with a grab attack are treated as if they possessed [[[Improved Bull Rush]]].
+
+//Format:// push (slam, XX feet); //Location:// Special Attacks and individual attacks
