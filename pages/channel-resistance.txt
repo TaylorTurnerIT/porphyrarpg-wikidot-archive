@@ -1,4 +1,4 @@
 title:Channel Resistance
-**Channel Resistance (Ex)** A creature with this special quality (usually an [[[undead]]]) is less easily affected by channel energy. A creature with channel resistance adds the bonus listed for that creature to saves made to resist the effects of channel energy, including effects that rely on the use of channel energy (such as the [[[Command Undead]]] feat).
+**Channel Resistance (Ex)** A creature with this special quality is less easily affected by channelled energy. A creature with channel resistance adds the bonus listed for that creature to saves made to resist the effects of channel energy, including effects that rely on the use of channel energy (such as the [[[Command Undead]]] feat).
 
-**Format:** channel resistance +4; **Location:** Defensive Abilities.
+//Format:// +4 channel resistance; //Location:// Saving Throws
