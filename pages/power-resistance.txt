@@ -1,0 +1,6 @@
+title:Power Resistance
+**Power Resistance (Ex)** A creature with power resistance can avoid the effects of powers and psi-like abilities that directly affect it. To determine if a power or psi-like ability works against a creature with power resistance, the caster must make a manifester level check. If the result equals or exceeds the creature’s power resistance, the power works normally, although the creature is still allowed a saving throw.
+
+Power Resistance is normally equal to (10 + 1/2 creature’s Hit Dice + Cha modifier). Some creatures with minor power resistance do not gain the Cha modifer bonus.
+
+//Format:// PR XX; //Location:// AC
