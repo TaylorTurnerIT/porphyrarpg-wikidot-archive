@@ -1,0 +1,4 @@
+title:Poison Umr
+**Poison (Ex or Su; Con)** A creature with this ability can poison those it attacks. The effects of the poison, including its save, track, effect, and cure, are included in the creature’s description.
+
+//Format:// Poison Name (Ex) Sting—injury; save F-DC XX (DC - 10 poison damage), track Con, effect W(1-6)—I(1-6)—H(1-4)—D(1-4)—dead, cure 2 consecutive saves; //Location:// Special Attacks and individual attacks
