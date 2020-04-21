@@ -1,0 +1,4 @@
+title:Adhesive
+**Adhesive (Ex; Str)** This creature exudes a powerful adhesive, holding fast any creatures or items that touch it. An adhesive-covered creature automatically grapples any creature it hits with its listed attack (often slam). Opponents so grappled cannot get free while the creature is alive without removing the adhesive first. A weapon that strikes an adhesive-coated creature is stuck fast unless the wielder succeeds on Reflex save. A successful [[[Sap]]] check at the same DC is needed to pry off a stuck weapon. Strong alcohol or universal solvent dissolves the adhesive, but the creature can still grapple normally. A creature can dissolve its adhesive at will, and the substance breaks down 5 rounds after the creature dies.
+
+//Format:// slam +X (damage plus adhesive [R-DC XX]); //Location:// individual attacks
