@@ -8,3 +8,8 @@ title:Zicree Subtype
 * **Resistance:** cold 5, electricity 5
 * **Psionics:** All zicree have psi-like abilities to one degree or another, and can detect psionics at will. All zicree are automatically assumed to be part of a psionic collective where that is necessary or possible for a psi-like power.
 * **Language:** As well as having racial [[[telepathy]]], and except where otherwise noted, zicree speak their racial language Krizlor, Femanx and Xenarch.
+-----
+**Zircee of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="zicree" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
