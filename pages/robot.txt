@@ -5,6 +5,6 @@ title:Robot
 * **Vulnerable:** Critical hits and electricity. Whenever a robot takes extra damage from a critical hit, it must succeed at a DC 15 Fortitude save or be stunned for 1 round. If the robot succeeds at the save, it is staggered for 1 round.
 -----
 **Robots of Porphyra**
-[[module ListPages category="*" order="title" perPage="250" tag="robots" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="robot" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
