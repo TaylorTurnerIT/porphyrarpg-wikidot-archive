@@ -8,6 +8,6 @@ title:Sonic Subtype
 * **Weakness:** Magical silence causes them 1d6 points of damage per round.
 -----
 **Sonic Creatures of Porphyra**
-[[module ListPages category="*" order="title" perPage="250" tag="devil" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="sonic +monster" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
