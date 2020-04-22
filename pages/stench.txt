@@ -1,4 +1,4 @@
 title:Stench
 **Stench (Ex; poison; Con)** A creature with the stench special ability secretes an oily chemical that nearly every other creature finds offensive. All living creatures (except those with the stench special ability) within 30 feet must succeed on a Fortitude save or be sickened. The duration of the sickened condition is given in the creature's descriptive text. Creatures that successfully save cannot be affected by the same creature's stench for 24 hours. 
 
-**Format:** stench (F-DC 15, 10 rounds); **Location:** Aura
+**Format:** stench (F-DC XX, time); **Location:** Aura
