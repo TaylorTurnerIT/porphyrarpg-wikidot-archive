@@ -1,4 +1,4 @@
 title:Truespeech
-**Truespeech (Su)** The creature can speak with any creature that has a language.
+**Truespeech (Su)** This creature can speak with any creature that has a language, as though using a tongues spell. This ability is always active. This can be expanded to include other creature types that do not possess a language with as a parenthetical addition.
 
-**Format:** truespeech; **Location:** Languages
+//Format:// truespeech (options); //Location:// Languages
