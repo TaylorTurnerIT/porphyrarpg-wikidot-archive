@@ -5,6 +5,6 @@ title:Glyph Of Warding Trap
 **Perception DC** 20; **Disable DC** 20
 -----
 **Glyph of Warding (CR 4)**
-**Type** magic; **Effect** spell effect ([[[bestow curse]]], -6 decrease to Con; W-DC 15)
+**Type** magic; **Effect** spell effect ([[[bestow curse]]], -6 decrease to Con) [W-DC 15]
 **Trigger** touch; **Reset** none
 **Perception DC** 20; **Disable DC** 20
