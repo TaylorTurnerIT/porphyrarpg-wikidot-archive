@@ -3,3 +3,8 @@ title:Glyph Of Warding Trap
 **Type** magic; **Effect** 3d8 cold blast (multiple targets 10 ft. area) [R-DC 15]
 **Trigger** touch; **Reset** none
 **Perception DC** 20; **Disable DC** 20
+-----
+**Glyph of Warding (CR 4)**
+**Type** magic; **Effect** spell effect ([[[bestow curse]]], -6 decrease to Con; W-DC 15)
+**Trigger** touch; **Reset** none
+**Perception DC** 20; **Disable DC** 20
