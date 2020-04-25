@@ -1,0 +1,21 @@
+title:Animated Ice Nymph
+**Animated Ice Nymph (CR 3)**
+[[[Animated object]]]
+Medium [[[construct]]]
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 5
+__Defense__
+**AC** 14, flat-footed 14 
+(+4 natural)
+**HP** 56 (3d10+40)
+**Fort** +1, **Ref** +1, **Will** –4
+**Hardness** 0; **Immune** cold, construct traits
+**Vulnerable** fire
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +5 (1d6+2)
+__Statistics__
+**Str** 14, **Dex** 10, **Con** —, **Int** —, **Wis** 1, **Cha** 1
+**Base Atk** +3; **CMB** +5; **CMD** 15
+**SQ** construction Points (additional attack, ice)
+__Special Abilities__
+**Ice (Ex, 1 CP):** The object is made of ice. Its hardness is reduced to 0, and it gains vulnerability to fire and immunity to cold.
