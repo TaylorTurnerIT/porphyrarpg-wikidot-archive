@@ -23,7 +23,7 @@ __Statistics__
 **Str** 10, **Dex** 14, **Con** 14, **Int** 18, **Wis** 12, **Cha** 8
 **Base Atk** +2; **CMB** +3; **CMD** 15
 **Feats** [[[Craft Magic Arms and Armor]]], [[[Craft Wand]]], [[[Shielded Caster]]], [[[Toughness]]]
-**Skills** [[[Acrobatics]]] +7, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (history) +2, [[[Knowledge]]] (nature) +12, [[[Knowledge]]] (religion) +2, [[[Scrutiny]]] +12, [[[Spelllcraft]]] +12, [[[Use Magic Device]]] +7
+**Skills** [[[Acrobatics]]] +7, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (history) +2, [[[Knowledge]]] (nature) +12, [[[Knowledge]]] (religion) +2, [[[Scrutiny]]] +12, [[[Spellcraft]]] +12, [[[Use Magic Device]]] +7
 **Languages** Common, Giant, Orcish, Saampi
 **SQ** exceptional resources, faith and duty, ice magic, part of the wall, poison use, salary, witchery ([[[evil eye hex]]], [[[flight]]], [[[winter-witch|frozen caress]]])
 **Combat Gear** [[[icicle wand]]], [[[potion of cure moderate wounds]]] (2), scroll of [[[animate objects]]]; **Other Gear** [[[amulet of natural armor]]] +1, [[[cloak of resistance]]] +1, [[[bracers of armor]]] +1, [[[spell component pouch]]]
