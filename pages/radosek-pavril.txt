@@ -1,1 +1,36 @@
 title:Radosek Pavril
+**Radosek Pavril (CR 5)**
+Male [[[skandari]]] [[[witch]]] ([[[winter witch]]]) 5 
+Medium [[[humanoid]]] ([[[human]]])
+**Init** 12; **Notice** 11
+__Defense__
+**AC** 18, touch 13, flat-footed 16 
+(+4 armor, +1 deflection, +2 Dex, +1 natural)
+**HP** 47 (5d6+30)
+**Fort** +6, **Ref** +3, **Will** +5
+**Defensive Abilities** cold flesh; **Resist** cold 5
+__Offense__
+**Speed** 30 ft.
+**Melee** [[[icicle wand]]] +3 (1d4/19–20 plus 1 cold)
+**Special Attacks** [[[evil eye hex]]] (7 rounds; W-DC 16), frozen carress, hatred (giants, orcs, goblinoids)
+**Spells Prepared (CL 5th; caster check +8)**
+3rd—[[[mirror sight]]], [[[summon monster III]]] (2)
+2nd—[[[cure moderate wounds]]] (2), [[[frostfall]]] (F-DC 17), [[[flurry of snowballs]]] (R-DC 17) 
+1st—2 [[[cause fear]]] (W-DC 15), [[[chill touch]]] (F-DC 15), [[[frostbite]]] (2), [[[ill omen]]]
+0th (at will)—[[[daze]]] (W-DC 14), [[[detect magic]]], [[[ray of frost]]], [[[touch of fatigue]]] (DC 14)
+**Patron** [[[winter patron]]]
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 14, **Int** 18, **Wis** 12, **Cha** 8
+**Base Atk** +2; **CMB** +3; **CMD** 15
+**Feats** [[[Craft Magic Arms and Armor]]], [[[Craft Wand]]], [[[Shielded Caster]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +7, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (history) +2, [[[Knowledge]]] (nature) +12, [[[Knowledge]]] (religion) +2, [[[Scrutiny]]] +12, [[[Spelllcraft]]] +12, [[[Use Magic Device]]] +7
+**Languages** Common, Giant, Orcish, Saampi
+**SQ** exceptional resources, faith and duty, ice magic, part of the wall, poison use, salary, witchery ([[[evil eye hex]]], [[[flight]]], [[[winter-witch|frozen caress]]])
+**Combat Gear** [[[icicle wand]]], [[[potion of cure moderate wounds]]] (2), scroll of [[[animate objects]]]; **Other Gear** [[[amulet of natural armor]]] +1, [[[cloak of resistance]]] +1, [[[bracers of armor]]] +1, [[[spell component pouch]]]
+__Special Abilities__
+**Exceptional Resources (Ex)** As Nazhena Vasilliovna’s apprentice, Radosek has access to all of the resources of the Pale Tower, granting him the same wealth as a PC. This increases his CR by 1.
+-----
+**Spellbook** (all 0th (simple, divination, transmutation, animal, cold, curse, fear, emotion, healing, poison, wood); 
+3rd—[[[mirror sight]]], [[[summon monster III]]]
+2nd—[[[cure moderate wounds]]], [[[flurry of snowballs]]], [[[frostfall]]], [[[retribution]]]
+1st—[[[bane]]], [[[cause fear]]], [[[chill touch]]], [[[deflection aura]]], [[[delusional pride]]], [[[frostbite]]], [[[ill omen]]], [[[snowball]]], [[[summon monster I]]]
