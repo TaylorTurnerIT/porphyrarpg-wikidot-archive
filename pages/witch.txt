@@ -52,7 +52,7 @@ The following are the class features of the wizard.
 
 **Poison Use (Ex):** You are skilled in the use of poison and never risk accidentally poisoning yourself when applying poison to a weapon.
 
-**Spells (Int):** You are able to access all simple spells, all divination and transmutation spells, and all spells with the animal, curse, fear, emotion, healing, poison, or wood descriptors. You are never able to cast evocation spells unless they receive them from your patron or through witchery. These spells make up the your spell list. you must choose and prepare his spells ahead of time.
+**Spells (Int):** You are able to access all simple spells, all divination and transmutation spells, and all spells with the animal, curse, fear, emotion, healing, poison, scrying, or wood descriptors. You are never able to cast evocation spells unless they receive them from your patron or through witchery. These spells make up the your spell list. you must choose and prepare his spells ahead of time.
 
    To learn, prepare, or cast a spell, you must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a your spell is 10 + the spell level + the your Intelligence modifier.
 
