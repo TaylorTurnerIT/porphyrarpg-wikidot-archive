@@ -16,6 +16,6 @@ The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heav
 -----
 **Fly (Ex or Su)** A creature with this ability can cease or resume flight as a free action. If the ability is supernatural, it becomes ineffective in an [[[antimagic field]]], and the creature loses its ability to fly for as long as the antimagic effect persists.
 
-Creatures with a fly speed gain a +8 racial bonus to [[[Acrobatic]]] check to fly if they need to make a check (this bonus is not listed in the statistics block). They can always take 10 on a fly check.
+Creatures with a fly speed gain a +8 racial bonus to [[[Acrobatics]]] check to fly if they need to make a check (this bonus is not listed in the statistics block). They can always take 10 on a fly check.
 
 //Format:// fly XX ft.; //Location:// Speed.
