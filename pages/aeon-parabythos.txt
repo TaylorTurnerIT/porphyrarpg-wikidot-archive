@@ -1,0 +1,37 @@
+title:Aeon, Parabythos
+**Aeon, Parabythos (CR 8)**[[footnote]] Monsters of Porphyra 3 [[/footnote]]
+Medium [[[outsider]]] ([[[aeon]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 27 
+__Defense__
+**AC** 21, flat-footed 18; **SR** 17; void form 
+(+2 deflection, +2 Dex, +1 dodge, +6 natural)
+**HP** 115 (10d10+60); **fast healing** 5
+**Fort** +6, **Ref** +9, **Will** +13
+**Immune** aeon immunities; **Resist** electricity 10, fire 10
+__Offense__
+**Speed** 30 ft., fly 30 ft. 
+**Melee** slam +15/+10 (1d8+5)
+**Ranged** eye blast +12/+7 (1d6+2 plus punitive duality)
+**Special Attacks** [[[iterative attacks]]] (slam, eye blast), punitive duality (F-DC 19), [[[ruinous strikes]]]
+**Spell-Like Abilities** (CL 10th; caster check +12) 
+   At will—[[[command]]] (W-DC 13), [[[doom]]] (W-DC 13), [[[glitterdust]]] (W-DC 14), [[[porphyrite passage]]]
+   3/day—[[[bestow curse]]] (W-DC 15), [[[dimensional anchor]]],  [[[dispel magic]]], [[[haste]]], [[[plane shift]]], [[[remove curse]]], [[[slow]]] (W-DC 15), [[[suggestion]]] (W-DC 14)
+   1/day—[[[charm monster]]] (W-DC 16)
+__Statistics__
+**Str** 20, **Dex** 14, **Con** 19, **Int** 11, **Wis** 19, **Cha** 14
+**Base Atk** +10; **CMB** +15; **CMD** 29 (can’t be tripped)
+**Feats** [[[Ability Focus]]] (punitive duality), [[[Dodge]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Toughness]]]
+**Skills** [[[Intimidate]]] +18, [[[Knowledge]]] (local) +18, [[[Knowledge]]] (planes) +18, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Spellcraft]]] +13; **Racial Modifiers** extension of all
+**Languages** envisaging
+__Ecology__
+**Environment** Realms Beyond ([[[The Expanse]]])
+**Organization** pair
+**Treasure Value** none
+__Special Abilities__
+**Punitive Duality (Su; Cha)** The eye blast of a parabythos can split a mortal being who fails a Fortitude save into two forms. One is the primary form the character controls and the other is an immobile, crystalline form with a hardness of 8. Both possess one-half the creatures current hit poins.   This immobile form can be placed up to 30 ft. away from the mobile form. The crystalline form can be healed with a mending spell. Only break enchantment, meld with stone, remove curse, or stone to flesh can restore the two forms, and only if they are touching.
+
+There are certain planar phenomena that are offensive to the balance of the Multiverse, and as such become targets for the enigmatic caretaker race known as the aeons.  An ongoing, permanent planar aberration would prove a constant irritation to the aeon race. Even the concerted efforts of all the bythos in existence cannot oppose the firm will of the gods and their planar meddling, so they must relent. The bythos developed lesser proxies to raid the borders of these affronts to planar wholeness, and give pause to those taking advantage of the proximity of other planes to easily travel to. This lesser race are the parabythos, who work in pairs that firmly place themselves on either side of a planar overlap anomaly, to ‘discourage’ easy travel from one to the other. 
+
+   The apparently unique ability of the parabythos to separate the physical reality of mortals into opposing forms is daunting to most that are opposed by them, and the parabythos have no compunctions about attacking the crystal-forms thus created, if the trespassers do not withdraw. Parabythos are also sometimes sent to destroy demiplanes created by those who abuse this magic. 
+
+   Porphyrite borders are particularly infuriating to the aeon race of bythos, guardians of planar overlap and other such planar aberrations. To prevent war between the gods and the aeon species, there is a sort of ‘treaty’ among such outsiders that bythos aeons will avoid waging open war in those regions, but reserve the right to send proxies such as the twinned parabythos aeons to clean house occasionally.
