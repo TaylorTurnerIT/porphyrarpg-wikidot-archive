@@ -1,0 +1,34 @@
+title:A'peril
+**A’peril (CR 6)**
+Small [[[aberration]]]
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 11
+__Defense__
+**AC** 18, flat-footed 12
+(+1 Dex, +6 natural, +1 size)
+**HP** 76 (9d8+36)
+**Fort** +5, **Ref** +6, **Will** +7
+**DR** 5/slashing; **Defensive Abilities** transmit damage; **Immune** acid
+__Offense__
+**Speed** 10 ft.
+**Melee** 2 slams +10 (1d4+4 plus [[[adhesive]]] [R-DC 17])
+**Special Attacks** [[[constrict]]] (2d6+4), [[[strangle]]]
+**Spell-Like Abilities** (CL 9th; caster check +12)
+    At will—[[[detect thoughts]]] (W-DC 15)
+__Statistics__
+Str 17, Dex 12, Con 15, Int 13, Wis 13, Cha 16
+Base Atk +6; CMB +8; CMD 19
+Combat Maneuvers grapples automatically
+Feats Improved Initiative, Lightning Reflexes, Skill Focus (Deception, Stealth), Toughness
+Skills Athletics +15, Deception +18, Escape Artist +13, Knowledge (dungeoneering) +13, Stealth +20
+Language Common, Undercommon
+SQ mimic clothing
+Ecology
+Environment urban
+Organization solitary
+Treasure Value 2,000 gp
+Special Abilities
+Mimic Clothing (Ex) An a’peril can assume the general shape of any clothing item for a Small to Large creature. An a’peril’s body is soft and has a smooth texture, no matter what appearance it might present. An a’peril  gains a +20 racial bonus on Deception checks when imitating a clothing item. Deception is always a class skill for an a’peril.
+Transmit Damage (Ex) When an a’peril that has become adhered to a creature is damaged by an attack, the creature suffers an equal amount of damage.
+
+Manipulating creatures to create new and usually terrible species has been the playground of wizards for millennia. Such is the origin of the a’peril, a magically-manipulated derivation of the subterranean monster known as a cloaker. Which faction did such manipulation is lost to the knowledge of modern society, but their use was noted during the NewGods War, frequently by looters trying to scavenge a set of clothes found on the battlefield or in a plundered castle, only to be strangled and eaten by the same. A’perils are smart enough to wait until a target is alone and can systematically decimate an entire camp of greedy soldiers intent on keeping their finery to themselves. 
+   Though engendered from a subterranean species, a’perils prefer a life above ground, in the castles and homes of humanoid species. These creatures will always attempt to live in such locations, and will rarely be found in wilderness settings, where their preferred prey, humanoid life, is hard to find. If such are not available, they can go into a state of estivation which requires little activity or food. It seems apparent that the desire to kill humanoids is bred into their magical makeup, consuming blood and entrails very efficiently and cleanly. A victim of an a’peril can be easily stashed in preparation for the next meal. They do not scheme or have grand plans as cloakers do, and collect treasure only as a lure. They reproduce asexually as cloakers do, producing wallet-shaped ‘buds’ that grow into the adult form.
