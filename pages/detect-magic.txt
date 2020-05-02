@@ -28,7 +28,7 @@ Magical areas, multiple types of magic, or strong local magical emanations may d
 
 **Lingering Aura:** A magical aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a magic item). If detect magic is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:
 
-||~ Original Strength || Duration of Lingering Aura||
+||~ Original Strength ||~ Duration of Lingering Aura||
 ||Faint ||1d6 rounds||
 ||Moderate ||1d6 minutes||
 ||Strong ||1d6 × 10 minutes||
