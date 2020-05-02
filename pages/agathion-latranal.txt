@@ -1,0 +1,37 @@
+title:Agathion Latranal
+**Agathion, Latranal (CR 10)**
+Medium [[[outsider]]] ([[[agathion]]])
+**Init** 19; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 28
+**Aura** mischief aura (10 ft., W-DC 17) 
+__Defense__
+**AC** 27, flat-footed 21; 31 vs. AoO; **SR** 17
+(+5 Dex, +1 dodge, +11 natural)
+**HP** 115 (11d10+55); **regeneration** 5 (acid, fire)
+**Fort** +6, **Ref** +12, **Will** +7; +4 vs. poison
+**DR** 10/hellstone; **Immune** agathion immunities; **Resist** cold 10, sonic 10
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +17 (1d8+5 plus [[[grab]]]), 2 claws +16 (1d6+5)
+**Special Attacks** mournful howl, [[[pounce]]]
+**Spell-Like Abilities** (CL 11th; caster check +13)
+   At will—[[[alter self]]], [[[charm person]]] (W-DC 13), [[[cup of dust]]] (F-DC 15), [[[detect magic]]], [[[feast of ashes]]] (F-DC 14), [[[hold person]]] (W-DC 14) 
+   3/day—[[[charm monster]]] (W-DC 16), [[[confusion]]] (W-DC 16), [[[dimension door]]], [[[sonic scream]]] (R-DC 14) 
+   1/day—[[[arcane sight]]], [[[dream]]]
+__Statistics__
+**Str** 20, **Dex** 20, **Con** 17, **Int** 16, **Wis** 10, **Cha** 14
+**Base Atk** +11; **CMB** +16; **CMD** 30
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Spring Attack]]], [[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +19, [[[Deception]]] +16, [[[Intimidate]]] +16, [[[Knowledge]]] (planes) +17, [[[Knowledge]]] (religion) +17, [[[Perception]]] +18, [[[Sense Motive]]] +18, [[[Sleight of Hand]]] +19, [[[Stealth]]] +19
+**Languages** Celestial, Draconic, Infernal; truespeech (animal)
+**SQ** [[[lay on hands]]] (5d6, 5/day), rise up
+__Ecology__
+**Environment** Realms Beyond ([[[Wilderlands]]])
+**Organization** solitary, pair or pack (3-8)
+**Treasure Value** 5,450 gp 
+__Special Abilities__
+**Mournful Howl (Su; sonic; Cha)** Up to three times per day, a latranal can emit a mournful howl as a standard action.  All enemies within 60 ft. who fail a DC 19 Will save are shaken for the next 2d6 rounds.  
+**Rise Up (Su)** Unless a slain latranal is completely dissolved in acid or burned to ash, it will regenerate back to full health in 24 hours.
+
+Latranals are no noble warriors, but resort to trickery to best those who are more powerful, often enlisting mortals to help in tasks that they have bragged themselves into and cannot complete.  Though their powers are many, latranals dislike a stand-up fight, preferring hit and run tactics.
+
+   Many latranals serve Neria Dreamweaver, as spirit guides, or advisors to her faithful that undergoing missions against the powers of death.  They are also stationed as wandering “holy men” of dry wastelands in many regions of Porphyra.  Though faithful to Her orders and obedient to the letter of Her missions, coyote agathions delight in indulging their whims when off-duty, eating, drinking and chasing mortals for carnal pleasure.  Many agathion-blooded aasimars have the grinning smiles and bright yellow eyes of their erstwhile planar fathers.
