@@ -8,19 +8,3 @@ This site is a work-in-progress. Below are the number of changes each month and 
 Adding content is a slow process. 
 
 If you want you can contribute to my [https://www.patreon.com/porphyrarpgwiki patreon] so I can spend more time here working.
------
-[[html]]
-<iframe id="forum_embed"
-  src="javascript:void(0)"
-  scrolling="no"
-  frameborder="0"
-  width="900"
-  height="700">
-</iframe>
-<script type="text/javascript">
-  document.getElementById('forum_embed').src =
-     'https://groups.google.com/forum/embed/?place=forum/porphyra-roleplaying-game'
-     + '&showsearch=true&showpopout=true&showtabs=false'
-     + '&parenturl=' + encodeURIComponent(window.location.href);
-</script>
-[[/html]]
