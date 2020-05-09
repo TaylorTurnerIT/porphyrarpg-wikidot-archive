@@ -56,6 +56,7 @@ If a character with the fate’s favored faith trait takes levels in the Vexer c
 ||[[[Sunder]]]||Draw a weapon or retrieve an item on their person ||
 
 **Irksome Maneuvers (Ex):** Vexers are able to use combat maneuvers to devastating effect, inflicting his targets with debilitating conditions. At 1st level, and every odd level thereafter, a vexer can learn a new irksome maneuver by selecting one type of combat maneuver and one type of condition the maneuver gives to a target.
+
 The vexer’s combat maneuvers can give debilitating conditions anytime his target is denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the vexer flanks their target. Ranged combat maneuvers can count as irksome maneuvers only if the target is within 30 feet. These debilitating conditions last for 1 round, +1 additional round for every 5 the vexer’s combat maneuver check exceeds the target’s CMD. More than one condition cannot be applied to a single irksome maneuver. This ability cannot be used with the Dirty Trick combat maneuver. In the case of the Steal combat maneuver, only fear-based conditions can be applied.
 * At 1st and 3rd level, a irksome maneuver can inflict one of the following debilitating conditions: fatigued, shaken, or sickened.
 * At 5th level and 7th level, a irksome maneuver can inflict one of the following debilitating conditions: dazed or staggered.
