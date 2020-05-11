@@ -19,5 +19,8 @@ Followers of Bireti Stiel are open about their faith, wearing the Stielite trian
 **Spell Preparation Ritual**
 Clean and sharpen your weapon and armor, and those of your companions, with as little noise as possible. Through intense concentration, you can roll d% against your highest mental ability, a success meaning you can reduce a suit of armors ACP by 1 for the day, or grant a +1 to-hit equipment bonus to a weapon for the first strike of the day.  You must always memorize mending as a 0th level spell.
 
-> **Holy Symbol** A solid triangle of various grades of metal
-> **Avatar** A smoothly featureless metal humanoid (steel) with a golden triangle in its chest, holding a blacksmith’s hammer two-handed
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="bireti-stiel" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
