@@ -40,7 +40,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[The Nameless Hunger]]]||Kobolds, lizardfolk, and serpentfolk||[[[air-domain|Air]]], [[[night-domain|Night]]], [[[porphyran-domain|Porphyran]]], [[[scalykind-domain| Scalykind]]]||Battleaxe||	Negative||
 ||[[[Olha Pasom]]]||	Elves and half-elves||	[[[mind-domain|Mind]]], [[[newgod-domain|NewGod]]], [[[scalykind-domain|Scalykind]]], [[[war-domain|War]]]||Elven Curveblade||	Positive||
 ||[[[The Porphyrite Wyrm]]]||Magi dragons, spellcasters||[[[magic-domain|magic]]], [[[porphyran-domain|Porphyran]]], [[[Scalykind-domain|Scalykind]]], [[[trickery-domain|Trickery]]]||Spear||Negative||
-||[[[umhlaba]]]||Barbarian tribes||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]]||Greatclub||Either||
+||[[[Umhlaba]]]||Barbarian tribes||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]]||Greatclub||Either||
 -----
 ++ Elemental Lords
 ||~ Name||~ Worshippers||~ Domain||~ Weapon||~ Energy||
@@ -88,7 +88,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ||[[[Tulis]]]||Slaves, the oppressed, the poor||[[[glory-domain|Glory]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[strength-domain|Strength]]]||Longsword||Positive||
 ||[[[Toma Thule]]]||City officials, nobility, paladins||[[[chivalry-domain|Chivalry]]], [[[community-domain|Community]]], [[[glory-domain|Glory]]], [[[nobility-domain|Nobility]]]||Warhammer||Positive||
 ||[[[Ul’Ul]]]||Artists, dancers, farmers, madmen||[[[art-domain]]], [[[madness-domain|Madness]]], [[[porphyran-domain|Porphyran]]], [[[weather-domain|Weather]]]||Bladed Scarf||Either||
-||[[[Veiloaria]]]||Adventurers, innkeepers, travelers||[[[air-domain|Air]]], [[[deism-domain|Deism]]], [[[renewal-domain|Renewal]]], [[[travel-domain|Travel]]||Staff||Positive||
+||[[[Veiloaria]]]||Adventurers, innkeepers, travelers||[[[air-domain|Air]]], [[[deism-domain|Deism]]], [[[renewal-domain|Renewal]]], [[[travel-domain|Travel]]]||Staff||Positive||
 ||[[[Vortain]]]||Addicts, anarchists, drug merchants ||[[[disease-domain|Disease]]], [[[madness-domain|Madness]]], [[[undead-domain|Undead]]], [[[vermin-domain|Vermin]]]||Flail||Negative||
 ||[[[Yolana]]]||Freedom fighters, historians, spies||[[[knowledge-domain|Knowledge]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[time-domain|Time]]] ||Sai||Positive||
 -----
