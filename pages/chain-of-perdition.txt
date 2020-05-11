@@ -11,8 +11,7 @@ Evocation [force, The Chained Queen]
 **Spell Resistance** yes
 
 A floating chain of force with hooks at each end appears within an unoccupied space of your choosing within range. This chain is a Medium object that has a 10-foot reach. Physical attacks cannot hit or harm the chain of perdition. The chain’s AC against attacks is 10
-+ your spellcasting modifier. The chain can perform the [[[dirty trick]]] (blind or entangle),
-[[[drag]]], [[[reposition]]], and [[[trip]]] combat maneuvers, using your caster check in place of your Combat Maneuver Bonus. The chain does not provoke attacks of opportunity for making combat maneuvers. It suffers no penalty or miss chance due to darkness, invisibility, or other forms of concealment.
++ your spellcasting modifier. The chain can perform the [[[dirty trick]]] (blind or entangle), [[[drag]]], [[[reposition]]], and [[[trip]]] combat maneuvers, using your caster check in place of your Combat Maneuver Bonus. The chain does not provoke attacks of opportunity for making combat maneuvers. It suffers no penalty or miss chance due to darkness, invisibility, or other forms of concealment.
 
 As a move action, you can move the chain up to 30 feet. If the chain goes beyond the spell’s range or out of your sight, it returns to you.
 
