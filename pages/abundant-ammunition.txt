@@ -1,0 +1,12 @@
+title:Abundant Ammunition
+**Abundant Ammunition**
+Conjuration [Bireti Stiel]
+**Level** 1 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, F (a single piece of ammunition)
+**Target** one container touched
+**Duration** 1 minute/level
+**Saving Throw** none
+**Spell Resistance** no
+
+When cast on a container such as a quiver or a pouch that contains nonmagical ammunition or shuriken, at the start of each round this spell replaces any ammunition taken from the container the round before. The ammunition taken from the container the round before vanishes. If, after casting this spell, you cast a spell that enhances projectiles, such as align weapon or greater magic weapon, on the same container, all projectiles this spell conjures are affected by that spell.
