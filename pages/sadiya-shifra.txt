@@ -1,5 +1,5 @@
 title:Sadiya Shifra
-**Sadiya Shifra**[[f>image Sadiya-C.png size="medium" title="By Gary Dupuis"]]
+**Sadiya Shifra**[[f>image Sadiya-C.png size="small" title="By Gary Dupuis"]]
 Blood-Rose, The Lady of Blades, Sparkle
 **Worshipers** Dancers, duelists, high society
 **Home Plane:** [[[The Forge]]]
@@ -17,3 +17,8 @@ Shifrans adorn their bodies with powdered metals and pride themselves on their b
 
 **Spell Preparation Ritual**
 Shifrans prepare spells during a meditative dance to the tune of the desert zither, the qanun. Typically, this is played by a servant but adventuring clerics may have a wind-up playing gadget or be forced to hum the prescribed tunes themselves. Body glitter and other cosmetic affectations are also applied at this time.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="sadiya-shifra" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
