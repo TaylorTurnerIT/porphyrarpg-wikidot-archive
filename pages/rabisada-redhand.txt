@@ -1,5 +1,5 @@
 title:Rabisada Redhand
-**Rabisada Redhand**[[f>image Redhand-C.png size="medium" title="By Gary Dupuis"]]
+**Rabisada Redhand**[[f>image Redhand-C.png size="small" title="By Gary Dupuis"]]
 Entropy’s Champion, The Lord of Rust, Master of the Midden 
 **Worshipers** Apocalyptic prophets, hermits, scavengers
 **Domains** [[[destruction-domain|Destruction]]], [[[elementalist-domain|Elementalist]]], [[[madness-domain|Madness]]], [[[metal-domain|Metal]]]
@@ -17,5 +17,8 @@ Most “followers” of Rabisada hear the call of the Lord of Rust on an individ
 **Spell Preparation Ritual**
 Ideally, a Rabisadan preparing spells would have two metal objects in an advanced state of rust decay and rub them together whilst chanting divinatory koans, watching the red flakes fall in patterns that give hints to events in the entropic future. Rabisadans are not picky, though, and a couple of rocks, sticks, or leaves of bread will do, and the crumbs analysed.  
 
-> **Holy Symbol** red glove or hand effigy
-> **Avatar** A squat, vaguely humanoid form composed of rusty metal junk and broken metal items, with rusty mist rising up.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="rabisada-redhand" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
