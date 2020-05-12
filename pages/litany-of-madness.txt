@@ -1,0 +1,13 @@
+title:Litany Of Madness
+**Litany of Madness**
+Enchantment [litany, mind, Ul’Ul]
+**Level** 6 (exotic)
+**Casting Time** 1 swift action
+**Components** V, S, D (item of faith)
+**Range** close (10 ft./level)
+**Target** one creature
+**Duration** 1 or more rounds (see below)
+**Saving Throw** no, see below
+**Spell Resistance** yes
+
+This litany is a sermon of madness. The target is [[[confused]]]. At the start of each of its turns, it can make a Will saving throw against the confused effect. If the target fails the save, it continues to be confused. If it makes the save, the effect ends.
