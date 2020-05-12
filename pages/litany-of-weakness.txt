@@ -1,0 +1,13 @@
+title:Litany Of Weakness
+**Litany of Weakness**
+Necromancy [litany, Yog Muan]
+**Level** 1 (exotic)
+**Casting Time** 1 swift action
+**Components** V, S, F (item of faith)
+**Range** close (10 ft./level)
+**Target** one creature
+**Duration** 1 round
+**Saving Throw** no
+**Spell Resistance** yes
+
+Your litany proclaims your target weak, sapping its strength. The target is [[[fatigued]]] for 1 round.
