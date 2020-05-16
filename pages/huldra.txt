@@ -1,0 +1,38 @@
+title:Huldra
+**Huldra (CR 4)** [[footnote]] [[[Lands of the Linnorm Kings]]] [[/footnote]
+Medium [[[fey]]]
+**Init** 13; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 22
+__Defense__
+**AC** 17, flat-footed 13; +4 vs. AoO 
+(+3 Dex, +1 dodge, +3 natural)
+**HP** 66 (7d6+42); **regeneration** 3 (acid or fire)
+**Fort** +4, **Ref** +8, **Will** +7
+**Immune** mind; **Resist** cold 10
+__Offense__
+**Speed** 30 ft.
+**Melee** slam +11 (1d6+4), tail slap +11 (1d6+4 plus 1d4 Cha damage)
+**Special Attacks** lashing tail (F-DC 17), manipulate luck (W-DC 17)
+**Spell-Like Abilities** (CL 4th; caster check +8) 
+Constant—[[[detect snares and pits]]], [[[endure elements]]], [[[pass without trace]]]
+3/day—[[[charm person]]] (W-DC 15), [[[daze monster]]] (W-DC 16), [[[wood shape]]]
+1/day—[[[deep slumber]]] (W-DC 17)
+__Statistics__
+**Str** 19, **Dex** 17, **Con** 14, **Int** 12, **Wis** 14, **Cha** 19
+**Base Atk** +3; **CMB** +7; **CMD** 21
+**Feats** [[[Dodge]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]], [[[Use Magic Device]]])
+**Skills** [[[Deception]]] +17, [[[Escape Artist]]] +13, [[[Knowledge]]] (nature) +11, [[[Perception]]] +12, [[[Stealth]]] +13, [[[Use Magic Device]]] +17
+**Languages** Common, Giant, Saampi, Sylvan
+**SQ** grace, immortal
+__Ecology__
+**Environment** arctic, mountains
+**Organization** solitary, pair, or family (3–8)
+**Treasure Value** 1,150 gp
+__Special Abilities__ 
+**Lashing Tail (Su; Cha)** A huldra’s tail slap is a primary attack. In addition, each time a huldra damages a creature with her tail slap, she deals 1d4 points of Charisma damage, causing her target to grow progressively deformed and ugly with each strike. A Fortitude save negates the Charisma damage. 
+**Manipulate Luck (Su; curse; Cha)** Once per day, a huldra can manipulate another creature’s luck by spending a full-round action, during which the huldra must remain in physical contact with the target creature. When the huldra uses this ability, she must choose whether she is imparting good luck or bad luck. A creature granted good luck gains a +2 luck bonus on all saving throws, attack rolls, and skill checks, while a creature afflicted with bad luck takes a –4 penalty on all saving throws, attack rolls, and skill checks. A Will save negates the effect. Huldras cannot be the target of this ability. This effect lasts for 24 hours.
+
+Huldras are fey creatures that legend claims were originally created by troll witches to lure humans into their clutches. Huldras are aware of this tale and find it both insulting and unbelievable, yet the legend persists. There is no greater way to inf lame a huldra’s anger than to speak about this myth, and huldras’ hatred of all things trollish is well documented.
+
+A huldra appears to be a beautiful human woman when viewed from the front, yet two distinctive features mark the huldra as something supernatural: her long foxlike tail, and the fact that she has no back— merely a hole that reveals her body to be a hollow, bark-lined shell. Most huldras wear their hair long to mask their backs, and they prefer long gowns to hide their tails when interacting with humanoids. Though huldras are not ashamed of their status, they react extremely negatively to those who point out their tails. So long as humanoids are respectful, however, huldras tend to be curious about other races, and may aid those who pass through their territories by telling them the best places for hunting or fishing. In some cases, huldras may even become enamoured with the woodcutters and other outdoor adventurers they encounter, taking them to their beds, but these romances usually end in disappointment and misunderstanding shared by both sides.
+
+Despite their relatively lithe frames, huldras are deceptively strong—stories abound of them performing astonishing feats of strength, like straightening horseshoes, and their natural weapons are quite potent.
