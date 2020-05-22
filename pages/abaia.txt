@@ -23,7 +23,7 @@ __Statistics__
 **Str** 26, **Dex** 6, **Con** 18, **Int** 15, **Wis** 19, **Cha** 12
 **Base Atk** +18; **CMB** +28; **CMD** 36 (can’t be tripped)
 **Combat Manuevers** +4 awesome blow, bull rush, drag, grapple
-**Feats** [[[Awesome Blow]]], [[[Improved Drag]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Knowledge]]] [arcana]), [[[Swim-By Attack]]], [[[Vital Strike]]], [[[Weapon Focus]]] (bite, water blast)
+**Feats** [[[Awesome Blow]]], [[[Fast Swim]]], [[[Improved Drag]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Knowledge]]] [arcana]), [[[Vital Strike]]], [[[Weapon Focus]]] (bite, water blast)
 **Skills** [[[Athletics]]] +29, [[[Diplomacy]]] +19, [[[Knowledge]]] (arcana) +26, [[[Perception]]] +25
 **Languages** Aquan, Common, Zif
 **SQ** [[[camouflage]]]
