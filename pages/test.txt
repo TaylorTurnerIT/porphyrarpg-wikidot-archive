@@ -1,6 +1,5 @@
 title:Test
 [[html]]
-[[html]]
 <style>
     * {
     margin: 0;
@@ -41,5 +40,4 @@ title:Test
     randomResult = document.getElementById('randomResult');
     document.getElementById("button").addEventListener('click',randText,false);
 </script>
-[[/html]]
 [[/html]]
