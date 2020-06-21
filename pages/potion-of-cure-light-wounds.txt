@@ -1,0 +1,8 @@
+title:Potion Of Cure Light Wounds
+**Potion of Cure Light Wounds (DC 16)**
+Faint conjuration; **CL** 1st
+**Slot** none; **Price** 50 gp; **Weight** —
+__Description__
+The bright blue liquid in this vial tastes of strongly of peppermint and cures 1d8+1 points of damage.
+__Construction__
+[[[Brew Potion]]]; [[[cure light wounds]]]; Cost 25 gp, 5 craft
