@@ -1,0 +1,21 @@
+title:Chariot, Heavy
+**Chariot, Heavy**[[footnote]] [[[Ultimate Combat]]] [[/footnote]]
+Large land vehicle
+**Squares** 6 (10 ft. by 15 ft.; 5 feet high); **Cost** 200 gp
+__Defense__
+**AC** 8; **Hardness** 5
+**HP** 80 (44)
+**Base Save** +1
+__Offense__
+**Maximum Speed** twice the speed of the pulling creature(s); **Acceleration** half the speed of the pulling creature(s)
+**CMB** +2; **CMD** 12
+**Ramming Damage** 1d8
+__Description__
+This two-wheeled vehicle is sometimes used as a fighting platform or for transporting a light ballista onto the battlefield.
+**Propulsion** muscle (pulled; 6 Medium creatures or 2 Large creatures)
+**Driving Check** Handle Animal or Profession (driver) (in the case of creatures with animal intelligence pulling the vehicle), Diplomacy or Intimidate (in the case of intelligent creatures)
+**Forward Facing** toward the creatures pulling the vehicle
+**Driving Device** reins
+**Driving Space** the two most forward squares of the chariot
+**Decks** 1
+**Weapons** light ballista
