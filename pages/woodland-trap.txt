@@ -2,7 +2,7 @@ title:Woodland Trap
 **Woodland Traps**
 Some woodsman can create elaborate traps out of scraps, vines, and perhaps a little bit of specialized magic. Characters can learn how to set these traps by taking the [[[Learn Woodland Trap]]] feat.
 
-Setting a trap is a full-round action that provokes attacks of opportunity. A trap fills a single 5-foot square, and cannot be placed in the same area as another woodland trap or a magical trap such as a [[[glyph of warding]]]. You only a [[[trapmaking kit]]] to create the trap. The DCs for [[[Perception]]] checks to notice the trap, [[[Disable Device]]] checks to disable it, and for saving throws to avoid it are equal to 10 + 1/2 the character's level + the character's Wisdom bonus. All woodland traps are **Trigger:** location, and **Reset:** none.
+Setting a trap is a full-round action that provokes attacks of opportunity. A trap fills a single 5-foot square, and cannot be placed in the same area as another woodland trap or a trap spell. You only a [[[trapmaking kit]]] to create the trap. The DCs for [[[Perception]]] checks to notice the trap, [[[Disable Device]]] checks to disable it, and for saving throws to avoid it are equal to 10 + 1/2 the character's level + the character's Wisdom bonus. All woodland traps are **Trigger:** location, and **Reset:** none.
 
 Some of the traps listed below may be set as extraordinary traps or as magical (supernatural) traps; learning such a trap lets a ranger set it either way. A trap lasts 1 day per character level or until it is triggered, whichever comes first.
 -----
