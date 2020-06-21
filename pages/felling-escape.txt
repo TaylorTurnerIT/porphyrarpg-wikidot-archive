@@ -1,0 +1,7 @@
+title:Felling Escape
+**Felling Escape (Combat)**
+Through the use of fluid contortions and manipulations of leverage, you can throw your opponent to the ground after escaping a grapple.
+**Prerequisites:** [[[Combat Expertise]]], [[[Improved Trip]]]
+**Benefit:** When you break an opponent's grapple with a combat maneuver check or Escape Artist check, you can spend a swift action to make a trip attempt against that opponent.
+-----
+**(BAB +6, [[[Power Attack]]])** If you use the attack action to make a single melee attack at your highest base attack bonus while using Power Attack and you hit an opponent, you can spend a swift action to attempt a trip combat maneuver against that opponent.
