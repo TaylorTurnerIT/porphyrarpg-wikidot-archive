@@ -45,12 +45,12 @@ The following are class features of the brujo.
 
 **Cabals (Ex, Sp, Su):** Cabals among the extremely loose brotherhood of brujo give direction to the temperament of these fractious mages of the wild, a means to define themselves, and that which they wish to control, and that which they hate and wish to destroy. What may be the only inviolable rule in the collectivity of brujo is that one must never fight (directly, anyway) a fellow member of one’s cabal. Each cabal starts play with a specialty ability that increases in power at 9th and 18th levels. Using these powers is a swift action. The totem animal for each cabal can be spoken to by members of that cabal as if they had speak with animals (for that species only) and, at 4th level and higher can be assumed with the animal shape ability as a free action, instead of a standard one. The elemental weakness incurred by all cabals influences a direction for that cabal’s hatred, and causes them to suffer accordingly: 
 
-* Air ([[[vulnerability|vulnerable]]] to electricity, -2 to saving throws against spells with the air or electricity descriptors). 
-* Earth ([[[vulnerability|vulnerable]]] to acid, -2 to saving throws against spells with the acid or earth descriptors). 
-* Fire ([[[vulnerability|vulnerable]]] to fire, -2 to saving throws against spells with the fire descriptors). 
-* Metal ([[[vulnerability|vulnerable]]] to sonic, -2 to saving throws against spells with the metal or sonic descriptors).
-* Water ([[[vulnerability|vulnerable]]] to cold, -2 to saving throws against spells with the cold or water descriptors). 
-* Wood ([[[vulnerability|vulnerable]]] to radiant, -2 to saving throws against spells with the radiant or wood descriptors).
+* Air ([[[vulnerabilities|vulnerable]]] to electricity, -2 to saving throws against spells with the air or electricity descriptors). 
+* Earth ([[[vulnerabilities|vulnerable]]] to acid, -2 to saving throws against spells with the acid or earth descriptors). 
+* Fire ([[[vulnerabilities|vulnerable]]] to fire, -2 to saving throws against spells with the fire descriptors). 
+* Metal ([[[vulnerabilities|vulnerable]]] to sonic, -2 to saving throws against spells with the metal or sonic descriptors).
+* Water ([[[vulnerabilities|vulnerable]]] to cold, -2 to saving throws against spells with the cold or water descriptors). 
+* Wood ([[[vulnerabilities|vulnerable]]] to radiant, -2 to saving throws against spells with the radiant or wood descriptors).
 -----
 [[module ListPages category="*" order="title" perPage="250" tag="cabal" separate="no"]]
 * [[[%%name%%|%%title%%]]]
