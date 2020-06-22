@@ -1,0 +1,8 @@
+title:Potion Of Fire Breath
+**Potion of Fire Breath (DC 17)**
+Faint evocation; **CL 3rd**
+**Slot** none; **Price** 900 gp; **Weight** —
+__Description__
+This roiling red liquid tastes strongly of cinnamon. Upon consuming this potion, you can exhale a 15 ft. cone of fire as a standard action up to three times. Once dealing 4d6 fire, then 2d6 fire, and 1d6 fire. Those caught within the cone may make a Reflex save (DC 12) for half damage. 
+__Construction__
+[[[Brew potion]]]; [[[fire breath]]]; **Cost** 450 gp, 90 craft
