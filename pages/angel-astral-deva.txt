@@ -4,10 +4,10 @@ Medium [[[outsider]]] ([[[angel]]])
 **Init** 18; **Senses** [[[darkvision]]]; **Notice** 36
 **Aura** protective aura (daemons, demons)
 __Defense__
-**AC** 33, flat-footed 29; **SR** 23 
-(+4 deflection, +4 Dex, +15 natural)
+**AC** 29, flat-footed 25; **SR** 23 
+(+4 Dex, +15 natural)
 **HP** 187 (15d10+105)
-**Fort** +16, **Ref** +17, **Will** +19; +4 vs. poison
+**Fort** +12, **Ref** +13, **Will** +15; +4 vs. poison
 **DR** 10/[[[hellstone]]]; **Defensive Abilities** [[[uncanny dodge]]]; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
 __Offense__
 **Speed** 50 ft., fly 100 ft.
