@@ -19,16 +19,7 @@ At will—[[[continual flame]]], [[[detonate]]] (R-DC 21), [[[dispel magic]]], [
 3/day—[[[blade barrier]]] (R-DC 21), [[[flame strike]]] (R-DC 22), [[[power word stun]]], [[[waves of fatigue]]]
 1/day—[[[earthquake]]] (R-DC 25), [[[mass-spell|mass]]] [[[charm monster]]] (W-DC 25), [[[waves of exhaustion]]]
 **Spells Prepared** (CL 17th; caster check +27)
-9th—2 spells
-8th—3 spells
-7th—4 spells
-6th—6 spells
-5th—6 spells
-4th—6 spells
-3rd—7 spells
-2nd—7 spells
-1st—7 spells
-0th—4 spells
+9th—2 spells; 8th—3 spells; 7th—4 spells; 6th—6 spells; 5th—6 spells; 4th—6 spells; 3rd—7 spells; 2nd—7 spells; 1st—7 spells; 0th—4 spells
 __Statistics__
 **Str** 27, **Dex** 19, **Con** 24, **Int** 22, **Wis** 25, **Cha** 24
 **Base Atk** +17; **CMB** +26; **CMD** 40
@@ -42,6 +33,6 @@ __Ecology__
 **Organization** solitary or pair
 **Treasure Value ** +3 daemon/demonbane greatsword
 __Special Abilities__
-**Spells (Cha)** Planetars cast spells as 16th-level clerics. They do not gain access to domains or other cleric abilities. Their spell list includes all simple, positive energy, air domain, glory domain, chivalry domain, and war domain spells
+**Spells (Cha)** Planetars cast spells as 16th-level clerics. They do not gain access to domains or other cleric abilities nor do they require spell components or foci. Their spell list includes all simple, positive energy, air domain, glory domain, chivalry domain, and war domain spells
 
 Planetars are the generals of celestial armies. A typical planetar stands 9 feet tall and weighs 500 pounds. They focus on combat and the destruction of evil; though they understand diplomacy, a planetar would rather lead the charge against an army of fiends than negotiate peace.
