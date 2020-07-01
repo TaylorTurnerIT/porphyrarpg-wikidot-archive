@@ -1,0 +1,47 @@
+title:Angel, Planetar
+**Angel, Planetar (CR 16)**
+Large [[[outsider]]] ([[[angel]]])
+**Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]], [[[detect snares and pits]]], [[[true seeing]]]; **Notice** 37
+**Aura** protective aura (daemons, demons)
+__Defense__
+**AC** 36, flat-footed 32; **SR** 25
+(+4 deflection, +4 Dex, +19 natural, –1 size)
+**HP** 246 (17d10+153); [[[regeneration]]] 10 (hellstone)
+**Fort** +18, **Ref** +18, **Will** +25; +4 vs. poison
+**DR** 10/hellstone; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
+__Offense__
+**Speed** 30 ft., fly 90 ft.
+**Melee** +3 daemon/demonbane greatsword +27/+27/+22 (3d6+15/19–20) or 2 slams +24 (2d8+12)
+**Space** 10 ft.; **Reach** 10 ft.
+**Spell-Like Abilities** (CL 17th; caster check +24)
+Constant—[[[detect creature]]], [[[detect snares and pits]]], [[[discern lies]]] (W-DC 20), [[[true seeing]]]
+At will—[[[continual flame]]], [[[detonate]]] (R-DC 21), [[[dispel magic]]], [[[invisibility]]], [[[lesser restoration]]], [[[remove curse]]], [[[remove disease]]], [[[remove fear]]]
+3/day—[[[blade barrier]]] (R-DC 21), [[[flame strike]]] (R-DC 22), [[[power word stun]]], [[[waves of fatigue]]]
+1/day—[[[earthquake]]] (R-DC 25), [[[mass-spell|mass]]] [[[charm monster]]] (W-DC 25), [[[waves of exhaustion]]]
+**Spells Prepared** (CL 17th; caster check +27)
+9th—2 spells
+8th—3 spells
+7th—4 spells
+6th—6 spells
+5th—6 spells
+4th—6 spells
+3rd—7 spells
+2nd—7 spells
+1st—7 spells
+0th—4 spells
+__Statistics__
+**Str** 27, **Dex** 19, **Con** 24, **Int** 22, **Wis** 25, **Cha** 24
+**Base Atk** +17; **CMB** +26; **CMD** 40
+**Combat Maneuvers** +4 sunder
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +24, [[[Diplomacy]]] +27, [[[Heal]]] +27, [[[Intimidate]]] +27, [[[Knowledge]]] +26, [[[Knowledge]]] (planes) +26, [[[Knowledge]]] (religion) +26, [[[Perception]]] +27, [[[Profession]]] (soldier) +27, [[[Sense Motive]]] +27, [[[Scrutiny]]] +27, [[[Stealth]]] +20
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** [[[change shape]]] ([[[alter self]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Celestial Towers]]])
+**Organization** solitary or pair
+**Treasure Value ** +3 daemon/demonbane greatsword
+__Special Abilities__
+**Spells (Cha)** Planetars cast spells as 16th-level clerics. They do not gain access to domains or other cleric abilities. Their spell list includes all simple, positive energy, air domain, glory domain, chivalry domain, and war domain spells
+
+Planetars are the generals of celestial armies. A typical planetar stands 9 feet tall and weighs 500 pounds. They focus on combat and the destruction of evil; though they understand diplomacy, a planetar would rather lead the charge against an army of fiends than negotiate peace.
