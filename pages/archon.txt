@@ -4,8 +4,8 @@ title:Archon
 * **Aura of Menace (Su; Cha +2)** A righteous aura surrounds archons that fight or get angry. Any hostile creature within a 20-foot radius of an archon must succeed on a Will save to resist its effects. Those who fail take a –2 penalty on attacks, AC, and saves for 24 hours or until they successfully hit the archon that generated the aura. A creature that has resisted or broken the effect cannot be affected again by the same archon's aura for 24 hours.
 * **Immune:** electricity, petrification
 * **Saves:** +4 racial bonus vs. poison
-* **Spell-Like Abilities (Cha): ** at will—greater teleport
-* **Languages:** Celestial, Draconic, Infernal; truespeech
+* **Spell-Like Abilities (Cha):** at will—[[[greater teleport]]]
+* **Languages:** Celestial, Draconic, Infernal; [[[truespeech]]]
 -----
 **Archons of Porphyra**
 [[module ListPages category="*" order="title" perPage="250" tag="archon" separate="no"]]
