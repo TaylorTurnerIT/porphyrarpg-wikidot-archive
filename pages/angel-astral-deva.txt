@@ -1,0 +1,35 @@
+title:Angel Astral Deva
+**Angel, Astral Deva (CR 14)**
+Medium [[[outsider]]] ([[[angel]]])
+**Init** 18; **Senses** [[[darkvision]]]; Notice 36
+**Aura** protective aura (daemons, demons)
+__Defense__
+**AC** 33, flat-footed 29; **SR** 23 
+(+4 deflection, +4 Dex, +15 natural)
+**HP** 187 (15d10+105)
+**Fort** +16, **Ref** +17, **Will** +19; +4 vs. poison
+**DR** 10/[[[hellstone]]]; **Defensive Abilities** [[[uncanny dodge]]]; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
+__Offense__
+**Speed** 50 ft., fly 100 ft.
+**Melee** +2 [[[disruption]]] warhammer +26/+21 (1d8+14/×3 plus stun) or 2 slams +23 (1d8+12)
+**Spell-Like Abilities** (CL 13th; caster check +19)
+At will—[[[aid]]], [[[anticipate peril]]], [[[continual flame]]], [[[discern lies]]] (W-DC 20), [[[expel outsider]]] (W-DC 21), [[[detonate]]] (R-DC 20), [[[dispel magic]]], [[[invisibility]]], [[[plane shift]]] (W-DC 23), [[[remove curse]]], [[[remove disease]]], [[[remove fear]]]
+7/day—[[[cure light wounds]]], [[[see invisible]]]
+1/day—[[[blade barrier]]] (R-DC 22), [[[heal]]]
+__Statistics__
+**Str** 26, **Dex** 19, **Con** 21, **Int** 18, **Wis** 18, **Cha** 23
+**Base Atk** +15; **CMB** +23; **CMD** 37
+**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skilled]]] ([[[Perception]]]], [[[Sense Motive]]]), [[[Toughness]]], [[[Weapon Focus]]] (warhammer)
+**Skills** [[[Acrobatics]]] +22, [[[Diplomacy]]] +24, [[[Intimidate]]] +24, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (planes) +22, [[[Knowledge]]] (religion) +22, [[[Perception]]] +26, [[[Profession]]] (messenger) +22, [[[Sense Motive]]] +26, [[[Stealth]]] +22
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** change shape ([[[alter self]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Celestial Towers]]])
+**Organization** solitary, pair, or squad (3–6)
+**Treasure Value** +2 [[[disruption]]] warhammer
+__Special Abilities__
+**Stun (Su; Str)** If an astral deva strikes an opponent twice in one round with its warhammer, that creature must succeed on a DC 25 Fortitude save or be stunned for 1d6 rounds.
+
+Astral devas are messengers of the gods. They watch over planar travelers and sponsor powerful mortals, pushing them to take on good causes. A typical astral deva looks human except for its wings, though some look like other humanoid races and a rare few have even more unusual forms. An astral deva is 7-1/2 feet tall and weighs 250 pounds.
+
+Astral devas are usually created by deities from the souls of goodly mortals, though some souls spontaneously transform into astral devas without the intervention of a deity. Their skills and abilities make them excellent scouts and elite agents for celestial armies. They often carry long, flowing scrolls upon which are writ messages and judgments from the gods. An astral deva's scrolls frequently contain hints of prophecies and major events yet to come, and as such the devas are fiercely protective of the contents of these scrolls and let none, not even other astral devas, peruse them.
