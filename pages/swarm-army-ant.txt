@@ -1,0 +1,27 @@
+title:Swarm, Army Ant
+**Swarm, Army Ant (CR 5)**
+Fine [[[vermin]]] ([[[swarm]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 30 ft.; **Notice** 14
+__Defense__
+**AC** 20, flat-footed 18
+(+8 size, +2 Dex)
+**HP** 49 (11d8)
+**Fort** +7, **Ref** +5, **Will** +3
+**Defensive Abilities** swarm traits
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** swarm (3d6)
+**Space** 10 ft.; **Reach** 0 ft.
+**Special Attacks** cling, consume, distraction (F-DC 15)
+__Statistics__
+**Str** 1, **Dex** 15, **Con** 10, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +8; **CMB** —; **CMD** —
+__Ecology__
+**Environment** desert, jungle
+**Organization** solitary, pair, patrol (3–6 swarms), or legion (7–16 swarms)
+**Treasure** none
+__Special Abilities__
+**Cling (Ex; Dex)** If a creature leaves an army ant swarm's square, the swarm suffers 1d6 points of damage to reflect the loss of its numbers as several of the crawling pests continue to cling tenaciously to the victim. A creature with army ants clinging to him takes 3d6 points of damage at the end of his turn each round. As a full-round action, he can remove the ants with a DC 17 Reflex save. High wind or any amount of damage from an area effect destroys all clinging ants.
+**Consume (Ex)** An army ant swarm can rapidly consume any creature it swarms over. Against helpless or nauseated targets, an army ant swarm attack deals 6d6 points of damage.
+
+The notoriety of the army ant swarm is well earned. Constantly on the march, a hive of army ants is capable of eating anything that gets in the way of its unabating swath of destruction and ruin.
