@@ -1,0 +1,27 @@
+title:Ape, Gorilla
+**Ape, Gorilla (CR 2)**
+Large [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 20
+__Defense__
+**AC** 14, flat-footed 12
+(+2 Dex, +3 natural, –1 size)
+**HP** 19 (3d8+6)
+**Fort** +7, **Ref** +5, **Will** +2
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** 2 slams +3 (1d6+2)
+**Space** 10 ft.; **Reach** 10 ft.
+__Statistics__
+**Str** 15, **Dex** 15, **Con** 14, **Int** 2, **Wis** 12, **Cha** 7
+**Base Atk** +2; **CMB** +5; **CMD** 17
+**Feats** [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +8, [[[Perception]]] +10
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary, pair, or troop (3–12)
+**Treasure Value** none
+
+An adult male ape is 8 feet tall and can weigh as much as 400 pounds. While generally shy and peaceful creatures when left to their own business, gorillas are territorial and become highly aggressive when provoked. This stat block can generally be used for any of the larger types of primates, such as gorillas—for smaller apes like orangutans and chimpanzees, apply the young simple template. Even smaller primates should use the stats for monkeys.
+
+Gorillas typically make a large show of force before actually attacking, thumping their chests with their palms, stamping their feet, and roaring loudly. Any opponents who refuse to flee after this display are attacked. Troops of apes fight together in a frenzy, tearing opponents to pieces with their hands and teeth.
