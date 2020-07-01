@@ -1,7 +1,7 @@
 title:Angel, Planetar
 **Angel, Planetar (CR 16)**
 Large [[[outsider]]] ([[[angel]]])
-**Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]], [[[detect snares and pits]]], [[[true seeing]]]; **Notice** 37
+**Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]], [[[true seeing]]]; **Notice** 37
 **Aura** protective aura (daemons, demons)
 __Defense__
 **AC** 36, flat-footed 32; **SR** 25
@@ -14,7 +14,7 @@ __Offense__
 **Melee** +3 daemon/demonbane greatsword +27/+27/+22 (3d6+15/19–20) or 2 slams +24 (2d8+12)
 **Space** 10 ft.; **Reach** 10 ft.
 **Spell-Like Abilities** (CL 17th; caster check +24)
-Constant—[[[detect creature]]], [[[detect snares and pits]]], [[[discern lies]]] (W-DC 20), [[[true seeing]]]
+Constant—[[[detect creature]]], [[[discern lies]]] (W-DC 20), [[[true seeing]]]
 At will—[[[continual flame]]], [[[detonate]]] (R-DC 21), [[[dispel magic]]], [[[invisibility]]], [[[lesser restoration]]], [[[remove curse]]], [[[remove disease]]], [[[remove fear]]]
 3/day—[[[blade barrier]]] (R-DC 21), [[[flame strike]]] (R-DC 22), [[[power word stun]]], [[[waves of fatigue]]]
 1/day—[[[earthquake]]] (R-DC 25), [[[mass-spell|mass]]] [[[charm monster]]] (W-DC 25), [[[waves of exhaustion]]]
