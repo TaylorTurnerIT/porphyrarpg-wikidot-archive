@@ -4,10 +4,10 @@ Large [[[outsider]]] ([[[angel]]])
 **Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]], [[[true seeing]]]; **Notice** 37
 **Aura** protective aura (daemons, demons)
 __Defense__
-**AC** 36, flat-footed 32; **SR** 25
-(+4 deflection, +4 Dex, +19 natural, –1 size)
+**AC** 32, flat-footed 28; **SR** 25
+(+4 Dex, +19 natural, –1 size)
 **HP** 246 (17d10+153); [[[regeneration]]] 10 (hellstone)
-**Fort** +18, **Ref** +18, **Will** +25; +4 vs. poison
+**Fort** +14, **Ref** +14, **Will** +21; +4 vs. poison
 **DR** 10/hellstone; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
 __Offense__
 **Speed** 30 ft., fly 90 ft.
