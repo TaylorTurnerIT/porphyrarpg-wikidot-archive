@@ -1,0 +1,36 @@
+title:Archon Canidhai
+**Archon, Canidhai (CR 4)**
+Medium [[[outsider]]] ([[[archon]]])
+**Init** 14; **Senses** [[[darkvision]]], [[[detect creatures]]], [[[scent]]]; **Notice** 20
+**Aura** aura of menace (W-DC 16)
+__Defense__
+**AC** 19, flat-footed 19; **SR** 14 
+(+9 natural)
+**HP** 39 (6d10+6)
+**Fort** +3, **Ref** +5, **Will** +8; +4 vs. poison
+**DR** 10/[[[mawine]]]; **Immune** electricity, petrification
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +8 (1d8+3), slam +8 (1d4+1) or mwk greatsword +9/+4 (2d6+3)
+**Spell-Like Abilities** (CL 6th; caster check +7)
+Constant—[[[detect evil]]]
+At Will—[[[aid]]], [[[continual flame]]], [[[greater teleport]]], [[[message]]]
+__Statistics__
+**Str** 15, **Dex** 10, **Con** 13, **Int** 10, **Wis** 13, **Cha** 12
+**Base Atk** +6; **CMB** +8; **CMD** 18
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +9, [[[Intimidate]]] +10, [[[Perception]]] +10, [[[Sense Motive]]] +10, [[[Stealth]]] +9, [[[Survival]]] +10
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** [[[change shape]]] ([[[beast shape II]]])
+__Ecology__
+**Environment** Realms Beyond ([[[Seven Heavens]]])
+**Organization** solitary, pair, or squad (3–5)
+**Treasure** 800 (mwk greatsword)
+__Special Abilities__
+**Change Shape (Su)** A hound archon can assume any canine form of Small to Large size, as if using [[[beast shape II]]]. While in canine form, the hound archon loses its bite, slam, and greatsword attacks, but gains the bite attack of the form it chooses. For the purposes of this ability, canines include any dog-like or wolf-like creature of the animal type.
+
+Canidhai look like well-muscled humans with canine heads typically resembling those of noble-looking wolves or dogs. Well trained, they prefer to make use of their greatswords in battle, though they are equally adept with their natural weapons. Canidhai loathe killing mortals and prefer to disarm or incapacitate even evil individuals when they can. Against fiends and the irredeemably corrupt, though, they show no mercy.
+
+Canidhai are disciplined soldiers and sentinels. Occasionally deities send them to watch over specific places and individuals they take a particular interest in. Under the guise of unassuming but friendly strays, such secret defenders might follow their ward or guard their post subtly for years.
+
+In Heaven's armies, exceptional canidhai champions lead their fellows into combat, taking on roles as captains and knights. They lead incursions against fiendish holdings, whether that entails strikes against daemonic fortresses or liberating the captives of night hag soul collectors. Such missions make hound archons perhaps the most likely celestials one might encounter upon the Lower Planes, and packs of swift-moving wolves occasionally reveal themselves to be welcome saviors to those lost within such realms. Regardless of their orders, hound archons universally exhibit a particular hatred of canine fiends, abandoning all mercy and going out of their way to put an end to the evils of barghests, glabrezus, yeth hounds, and similar depraved outsiders.
