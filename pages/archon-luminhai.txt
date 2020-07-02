@@ -1,0 +1,36 @@
+title:Archon, Luminhai
+**Archon, Luminhai (CR 2)**
+Small [[[outsider]]] ([[[archon]]])
+**Init** 14; **Sense** [[[darkvision]]]; **Notice** 14
+**Aura** aura of menace (W-DC 13)
+__Defense__
+**AC** 15, flat-footed 15 
+(+4 natural, +1 size)
+**HP** 13 (2d10+2)
+**Fort** +1, **Ref** +3, **Will** +3; +4 vs. poison
+**DR** 5/[[[mawine]]]; **Immune** electricity, petrification
+__Offense__
+**Speed** fly 60 ft.
+**Ranged** 2 light rays +3 (1d6 radiant)
+**Spell-Like Abilities** (CL 3rd; caster check +3)
+At Will—[[[aid]]], [[[continual flame]]], [[[detect creature]]], [[[greater teleport]]]
+__STATISTICS__
+**Str** 1, **Dex** 11, **Con** 12, **Int** 6, **Wis** 11, **Cha** 10
+**Base Atk** +2; **CMB** –4; **CMD** 6
+**Feats** [[[Improved Initiative]]]
+**Skills** [[[Acrobatics]]] +5, [[[Diplomacy]]] +5, [[[Knowledge]]] (planes) +3, [[[Perception]]] +5
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** gestalt
+__Ecology__
+**Environment** Realms Beyond ([[[Seven Heavens]]])
+**Organization** solitary, pair, or squad (3–6)
+**Treasure** none
+__Special Abilities__
+**Gestalt (Su)** Nine luminhai can fuse together as a full-round action, becoming a single Large entity that is more powerful than the individual archons that make up its parts. Looking like a whirlwind of dancing firefly lights, the gestalt has all the powers and abilities of a Large air elemental plus the  archon subtype; archon traits (aura of menace W-DC 16); 2 light rays (2d6 radiant); DR 5/mawine and magic. The archons can remain in this form for 2d4 rounds. When the gestalt separates back into individual luminhai, its remaining hit points are divided evenly among them; if it had less than 9 hit points, some of the component archons die when the gestalt ends.
+**Light Ray (Ex)** A luminhai can fire beams of radiant energy to damage foes. These light rays have a maximum range of 30 feet.
+
+Friendly and curious beings, luminhai eagerly converse with and assist other creatures. Their bodies, however, are merely globes of spiritual purity and pale light, and though they might interact with their surroundings through pure force of will, such interaction proves too weak to help with most physical tasks. Their evasive natures make them exceptional at scouting—at least in areas where strange lights aren't unusual—relaying messages, and overwhelming enemies with surprise and group tactics. Although they appear fragile, their forms guard them against all but the most profane attacks.
+
+A luminhai always glows, usually as bright as a torch. They have total control over the color of light they shed, and take great pleasure in modulating their colors and brightness in time to music or to entertain other creatures. Most luminhai speak in airy, echoing voices, with tones that range from somber whispers to hurried chirping. Often, their light fluctuates along with their words or tones, punctuating their speech with sparks of light or gentle pulses. As a swift action, a luminhai can dampen its light to that of a candle for 1 round. Only death can extinguish this light. As luminhai never sleep or eat, they make excellent watchers and guardians. Luminhai light many settlements in the celestial realms in lieu of mundane or magical illumination, serving as disguised sentinels always watchful for approaching evil.
+
+Small but fast and zealous, luminhai make excellent support troops in celestial armies, swarming over weak opponents or teleporting en masse to flanking positions to cut off reinforcements or escape routes. These miniature archons work well together and know that there is great strength in numbers, uniting in times of need and desperation to form gestalts with greater control over their surroundings. Especially brave luminhai might eventually be promoted into a more powerful kind of archon, but most are content with their status.
