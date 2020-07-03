@@ -37,17 +37,13 @@ __Defense__
 **Fort** +9, **Ref** +21, **Will** +17
 **DR** 15/adamantine; **Defensive Abilities** evasion, immortal structure; **Immune** construct traits, vision-based, illusions,
 __Offense__
-
-
-Speed 60 ft.
-Melee 2 claws +38 (2d6+13 plus grab), slam +38 (2d8+13 plus grab)
-Space 15 ft.; Reach 15 ft.
-Special Attacks constrict (2d6+19), fast swallowB3, swallow
-whole (see below), trample (2d8+19, DC 36)
-Spell-Like Abilities (CL 15th; concentration +22)
-At will—dimensional anchor, freedom of movement,
-irresistible dance (DC 25)
-3/day—blink, dimension door, incendiary cloud (DC 25)
+**Speed** 60 ft.
+**Melee** 2 claws +38 (2d6+13 plus grab), slam +38 (2d8+13 plus grab)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[constrict]]] (2d6+19), [[[fast swallow]]], [[[swallow whole]]] (see below), [[[trample]]] (2d8+19, R-DC 36)
+**Spell-Like Abilities** (CL 27th; caster check +34)
+At will—[[[dimensional anchor]]], [[[freedom of movement]]], [[[roshal's irresistible dance]]] (W-DC 25)
+3/day—[[[blink]]], [[[dimension door]]], [[[incendiary cloud]]] (R-DC 25)
 STATISTICS
 Str 37, Dex 34, Con —, Int —, Wis 27, Cha 25
 Base Atk +27; CMB +42 (+46 grapple); CMD 64
