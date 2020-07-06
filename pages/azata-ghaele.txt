@@ -1,0 +1,41 @@
+title:Azata Ghaele
+**Azata, Ghaele (CR 13)**
+Medium [[[outsider]]] ([[[azata]]])
+**Init** 15; **Senses** [[[darkvision]]], [[[detect creature]]], [[[see invisible]]]; **Notice** 30
+**Aura** deflection aura (daemon, devil)
+__Defense__
+**AC** 28, flat-footed 26; +4 vs. AoO; **SR** 19/25 (daemon, devil) 
+(+4 deflection, +1 Dex, +1 dodge, +12 natural)
+**HP** 136 (13d10+65)
+**Fort** +9, **Ref** +11, **Will** +12
+**DR** 10/[[[cold iron]]] or [[[hellstone]]]; **Immune** electricity, petrification; **Resist** cold 10, fire 10
+__Offense__
+**Speed** 50 ft., fly 150 ft.
+**Melee** +2 dragonbane greatsword +22/+22/+17 (2d6+12)
+**Ranged** 2 light rays +14 ranged (2d12 radiant)
+**Special Attacks** gaze
+**Spell-Like Abilities** (CL 13th; caster check +20)
+Constant—[[[detect creature]]], [[[defensive aura]]] (F-DC 21), [[[see invisible]]]
+At will—[[[aid]]], [[[charm monster]]] (W-DC 17), [[[continual flame]]], [[[cure light wounds]]], [[[dancing lights]]], [[[detect thoughts]]] (W-DC 15), [[[disguise self]]], [[[dispel magic]]], [[[hold monster]]] (W-DC 18), [[[greater invisibility]]], [[[major image]]] (Wd-DC 16), [[[greater teleport]]]
+3/day—[[[globe of invulnerability]]]
+1/day—[[[chain lightning]]] (R-DC 19), [[[prismatic spray]]] (F/R/W-DC 20), [[[wall of force]]]
+Spells Prepared (CL 13th; caster check +20)
+7th—2; 6th—3; 5th—4; 4th—5; 3rd—6; 2nd—6; 1st—6; 0th (at will)—4 
+__Statistics__
+**Str** 25, **Dex** 12, **Con** 20, **Int** 16, **Wis** 19, **Cha** 17
+**Base Atk** +13; **CMB** +20; **CMD** 31
+**Combat Maneuvers** +4 disarm, +4 trip
+**Feats** [[[Combat Casting]]], [[[Combat Expertise]]], [[[Dodge]]], [[[Improved Disarm]]], [[[Improved Initiative]]], [[[Improved Trip]]], [[[Lightning Reflexes]]]
+**Skills** [[[Acrobatics]]] +17, [[[Diplomacy]]] +19, [[[Escape Artist]]] +17, [[[Handle Animal]]] +20, [[[Knowledge]]] (nature) +19, [[[Knowledge]]] (planes) +19, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +17
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** light form
+__Ecology__
+**Environment** Realms Beyond ([[[Isle of Fortune)
+**Organization** solitary, pair, or squad (3–6)
+**Treasure** 16,450 gp (+2 dragonbane greatsword)
+__Special Abilities__
+**Gaze (Su; fear; Cha)** In humanoid form, a ghaele's gaze attack slays evil creatures of 5 HD or less (range 60 feet, Will DC 18 negates, shaken for 2d10 rounds on a successful save). Nonevil creatures, and evil creatures with more than 5 HD, must succeed on a DC 18 Will save or be shaken for 2d10 rounds. A creature that saves against a ghaele's gaze is immune to that particular ghaele's gaze for 24 hours.
+**Light Form (Su)** A ghaele can shift between its solid body and one made of light as a standard action. In solid form, it cannot fly or use light rays. In light form, it can fly and gains the [[[incorporeal]]] quality—it can make light ray attacks or use spell-like abilities in this form, but can't make physical attacks or cast spells. This ability otherwise functions similarly to a [[[azata-bralani|bralani's]]] wind form ability.
+**Light Ray (Ex)** A ghaele's light rays have a range of 300 feet.
+
+Ghaeles are the most knightly of the azatas, hunting fiends, dragons, and undead with equal vigor. Most appear like idealized humans or elves and are quick to smile—and equally quick to strike against those they perceive as wicked.
