@@ -71,7 +71,7 @@ title:1st Level Spells
 [[/module]]
 [[/tab]]
 [[tab erkunae]]
-[[module ListPages category="*" order="title" perPage="250" tags="level1 +erkunae" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="level1 +erkunae -race-trait -faith" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
