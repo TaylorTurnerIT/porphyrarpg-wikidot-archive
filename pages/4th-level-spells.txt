@@ -66,7 +66,7 @@ title:4th Level Spells
 [[/module]]
 [[/tab]]
 [[tab erkunae]]
-[[module ListPages category="*" order="title" perPage="250" tags="level4" tags="erkunae" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="level4 +erkunae -race-trait -faith" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
