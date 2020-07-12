@@ -1,0 +1,23 @@
+title:Barghest, Greater
+**Barghest, Greater (CR 7)**
+Large [[[outsider]]]
+**Init** 16; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 26
+__Defense__
+**AC** 20, flat-footed 18 
+(+2 Dex, +9 natural, –1 size)
+**HP** 85 (9d10+36)
+**Fort** +9, **Ref** +10, **Will** +10
+**DR** 10/magic
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +14 (1d8+6), 2 claws +14 (1d6+6)
+**Spell-Like Abilities** (CL 9th; caster check +17)
+At will—[[[blink]]], [[[invisibility sphere]]], [[[levitate]]], [[[misdirection]]]
+1/day—[[[charm monster]]] (W-DC 18), [[[crushing despair]]] (W-DC 18), [[[dimension door]]], [[[mass-spell|mass]]] [[[bull's strength]]], [[[mass-spell|mass]]] [[[enlarge]]]
+__Statistics__
+**Str** 23, **Dex** 15, **Con** 19, **Int** 18, **Wis** 18, **Cha** 18
+**Base Atk** +9; **CMB** +16; **CMD** 28 (32 vs. trip)
+**Feats** [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Great Fortitude]]], [[[Lightning Reflexes]]]
+**Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +18, [[[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Intimidate]]] +16, [[[Knowledge]]] (planes) +16, [[[Peception]]] +16, [[[Sense Motive]]] +16, [[[Stealth]]] +10, [[[Survival]]] +16
+**Languages** Common, Goblin, Infernal
+**SQ** [[[change shape]]] ([[[goblin]]] or [[[wolf]]], [[[polymorph]]])
