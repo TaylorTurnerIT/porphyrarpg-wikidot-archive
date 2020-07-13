@@ -1,7 +1,7 @@
 title:Bat, Dire
 **Bat, Dire (CR 2)**
 Large [[[animal]]]
-**Init** 12; **Senses** [[[blindsense]]] 40 ft.; **Notice** 22
+**Init** 12; **Senses** [[[blindsense]]] 40 ft., [[[low-light vision]]]; **Notice** 22
 __Defense__
 **AC** 14, flat-footed 12 
 (+2 Dex, +3 natural, –1 size)
