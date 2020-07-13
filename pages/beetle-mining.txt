@@ -1,0 +1,21 @@
+title:Beetle, Mining
+**Beetle, Mining (CR 1/2)**
+Small [[[vermin]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[tremorsense]]] 30 ft.; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 14
+(+2 Dex, +3 natural, +1 size)
+**HP** 6 (1d8+2)
+**Fort** +4, **Ref** +2, **Will** +2
+**Immune** emotion, mind
+__Offense__
+**Speed** 30 ft., burrow 20 ft., fly 30 ft.
+**Melee** bite +3 (1d4+2)
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 14, **Int** —, **Wis** 14, **Cha** 11
+**Base Atk** +0; **CMB** +1; **CMD** 13 (21 vs. trip)
+**SQ** [[[luminous]]] (10 ft.)
+__Ecology__
+**Environment** any
+**Organization** solitary, cluster (2–6) or colony (7–12)
+**Treasure Value** none
