@@ -16,6 +16,7 @@ __Statistics__
 **Base Atk** +3; **CMB** +7; **CMD** 19
 **Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Skilled]]] ([[[Escape Artist]]], [[[Stealth]]])
 **Skills** [[[Escape Artist]]] +4, [[[Perception]]] +10, [[[Stealth]]] +9
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, jungle, plains, underground
 **Organization** solitary, pair, or colony (3–8)
