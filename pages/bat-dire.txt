@@ -1,0 +1,26 @@
+title:Bat, Dire
+**Bat, Dire (CR 2)**
+Large [[[animal]]]
+**Init** 12; **Senses** [[[blindsense]]] 40 ft.; **Notice** 22
+__Defense__
+**AC** 14, flat-footed 12 
+(+2 Dex, +3 natural, –1 size)
+**HP** 22 (4d8+4)
+**Fort** +5, **Ref** +6, **Will** +3
+__Offense__
+**Speed** 20 ft., fly 40 ft.
+**Melee** bite +5 (1d8+4)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 17, **Dex** 15, **Con** 13, **Int** 2, **Wis** 14, **Cha** 6
+**Base Atk** +3; **CMB** +7; **CMD** 19
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Skilled]]] ([[[Escape Artist]]], [[[Stealth]]])
+**Skills** [[[Escape Artist]]] +4, [[[Perception]]] +10, [[[Stealth]]] +9
+__Ecology__
+**Environment** forest, jungle, plains, underground
+**Organization** solitary, pair, or colony (3–8)
+**Treasure Value** 4d6 gp
+
+The dire bat is usually found lairing in desolate areas, resting in caves or other secluded areas during the day and taking to the skies in search of prey at night. This immense creature has an average wingspan of 15 feet and weighs roughly 200 pounds.
+
+The dire bat generally doesn't shelter in groups larger than eight, often living a solitary life. A dire bat prefers feeding on livestock and herd animals.
