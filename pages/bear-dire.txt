@@ -1,0 +1,28 @@
+title:Bear, Dire
+**Bear, Dire (CR 7)** 
+Large [[[animal]]]
+**Init** 15; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 30
+__Defense__
+**AC** 18, flat-footed 17 
+(+1 Dex, +8 natural, –1 size)
+**HP** 95 (10d8+50)
+**Fort** +12, **Ref** +8, **Will** +6
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +13 (1d6+7 plus [[[grab]]]), bite +13 (1d8+7)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 25, **Dex** 13, **Con** 21, **Int** 2, **Wis** 12, **Cha** 10
+**Base Atk** +7; **CMB** +15; **CMD** 26 (30 vs. trip)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Endurance]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skill** [[[[Athletics]]] +20, [[[Perception]]] +20
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** arctics, forest, hills, mountains
+**Organization** solitary or pair
+**Treasure Value** 10d6 gp
+
+Larger, more aggressive, and far more deadly than its lesser cousins, the dire bear (known to barbarian tribes variously as the cave bear or the short-faced bear) is a primeval menace indeed. This behemoth avoids more civilized reaches of the world, preferring to dwell in remote wilderness locations. A dire bear is a rare and terrifying sight—especially to those not used to normal bears.
+
+Unlike most bears, a dire bear is short-tempered and swift to anger when confronted with intruders in its territory. Like a grizzly, a dire bear attempts to subdue or kill with its claws. However, a dire bear is far more likely (and willing) to begin biting a grabbed foe.
