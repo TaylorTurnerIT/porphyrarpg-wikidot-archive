@@ -14,7 +14,7 @@ __Offense__
 __Statistics__
 **Str** 14, **Dex** 15, **Con** 14, **Int** —, **Wis** 14, **Cha** 11
 **Base Atk** +0; **CMB** +1; **CMD** 13 (21 vs. trip)
-**SQ** [[[luminous]]] (10 ft.)
+**SQ** [[[camouflage]]], [[[luminous]]] (10 ft.)
 __Ecology__
 **Environment** any
 **Organization** solitary, cluster (2–6) or colony (7–12)
