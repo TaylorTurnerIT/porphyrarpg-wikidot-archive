@@ -3,8 +3,8 @@ title:Beetle, Giant Bombardier
 Medium [[[vermin]]]
 **Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice**10
 __Defense__
-**AC** 17, flat-footed 17 
-(+8 natural)
+**AC** 16, flat-footed 16
+(+6 natural)
 **HP** 9 (2d8)
 **Fort** +3, **Ref** +1, **Will** +0
 **Immune** emotion, mind
