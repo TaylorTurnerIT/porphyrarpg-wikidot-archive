@@ -12,7 +12,7 @@ __Offense__
 **Speed** 40 ft., fly 30 ft.
 **Melee** bite +15 (4d6+8), 2 claws +15 (2d6+8)
 **Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** trample (3d6+12, R-DC 20)
+**Special Attacks** [[[trample]]] (3d6+12, R-DC 20)
 __Statistics__
 **Str** 27, **Dex** 8, **Con** 19, **Int** —, **Wis** 10, **Cha** 9
 **Base Atk** +9; **CMB** +19; **CMD** 28 (36 vs. trip)
