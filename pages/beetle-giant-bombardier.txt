@@ -16,6 +16,7 @@ __Offense__
 __Statistics__
 **Str** 11, **Dex** 12, **Con** 11, **Int** —, **Wis** 10, **Cha** 9
 **Base Atk** +1; **CMB** +1; **CMD** 12 (20 vs. trip)
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forests
 **Organization** solitary, pair, or cluster (3–6)
