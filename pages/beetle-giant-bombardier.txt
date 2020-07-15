@@ -1,0 +1,22 @@
+title:Beetle, Giant Bombardier
+**Beetle, Giant Bombardier (CR 2)**
+Medium [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice**10
+__Defense__
+**AC** 17, flat-footed 17 
+(+8 natural)
+**HP** 9 (2d8)
+**Fort** +3, **Ref** +1, **Will** +0
+**Immune** emotion, mind
+__Offense__
+**Speed** 20 ft., fly 20 ft.
+**Melee** bite +1 (2d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** acid spray (1/day; 10 ft cone; 1d4+2 acid; R-DC 11), trample (1d4, R-DC 11)
+__Statistics__
+**Str** 11, **Dex** 12, **Con** 11, **Int** —, **Wis** 10, **Cha** 9
+**Base Atk** +1; **CMB** +1; **CMD** 12 (20 vs. trip)
+__Ecology__
+**Environment** forests
+**Organization** solitary, pair, or cluster (3–6)
+**Treasure Value** none
