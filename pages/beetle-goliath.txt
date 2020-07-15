@@ -16,7 +16,8 @@ __Offense__
 __Statistics__
 **Str** 27, **Dex** 8, **Con** 19, **Int** —, **Wis** 10, **Cha** 9
 **Base Atk** +9; **CMB** +19; **CMD** 28 (36 vs. trip)
+**SQ** [[[camouflage]]]
 __Ecology__
-**Environment** forests
+**Environment** forest
 **Organization** solitary, pair, or cluster (3–6)
 **Treasure Value** none
