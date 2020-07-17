@@ -1,0 +1,27 @@
+title:Centipede, Giant
+**Centipede, Giant (CR ½)**
+Medium [[[vermin]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 14
+__Defense__
+**AC** 14, flat-footed 12 
+(+2 Dex, +2 natural)
+**HP** 5 (1d8+1)
+**Fort** +3, **Ref** +2, **Will** +0
+**Immune** emotion, mind
+__Offense__
+**Speed** 40 ft., climb 40 ft.
+**Melee** bite +2 (1d6–1 plus poison)
+**Special Attacks** poison
+__Statistics__
+**Str** 9, **Dex** 15, **Con** 12, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +0; **CMB** –1; **CMD** 11 (can't be tripped)
+**Feats** [[[Weapon Finesse]]]^^B^^
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, underground
+**Organization** solitary, pair, or colony (3–6)
+**Treasure Value** none
+__Special Abilities__
+**Poison (Ex; poison; Con +2)** Bite—injury; save F-DC 13 (3 poison damage); track Dexterity; effect W(1-6); cure 1 save. 
+
+Giant centipedes attack nearly any living creatures with their poisonous jaws. These creatures adapt to many environments and feed voraciously on the local fauna, including humanoids. The coloration of giant centipedes mirrors that of normal centipedes and spans the spectrum, ranging from dull hues to bright reds and fiery oranges.
