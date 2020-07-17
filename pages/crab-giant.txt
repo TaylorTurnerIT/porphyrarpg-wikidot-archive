@@ -1,0 +1,27 @@
+title:Crab Giant
+**Crab, Giant (CR 2)**
+Medium [[[vermin]]] ([[[aquatic]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 16, flat-footed 15 
+(+1 Dex, +5 natural)
+**HP** 19 (3d8+6)
+**Fort** +5, **Ref** +2, **Will** +1
+**Immune** emotion, mind
+__Offense__
+**Speed** 30 ft., swim 20 ft.
+**Melee** 2 claws +4 (1d4+2 plus [[[grab]]])
+**Special Attacks** [[[constrict]]] (1d4+2)
+__Statistics__
+**Str** 15, **Dex** 13, **Con** 14, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +2; **CMB** +4; **CMD** 15 (27 vs. trip)
+**Combat Maneuvers** +4 grapple
+**SQ** [[[camouflage]]], water dependency
+__Ecology__
+**Environment** marine
+**Organization** solitary or cast (2–12)
+**Treasure Value** none
+__Special Abilities__
+**Water Dependency (Ex)** Giant crabs can survive out of the water for 1 hour per point of Constitution. Beyond this limit, a giant crab runs the risk of suffocation, as if it were drowning.
+
+Giant crabs behave much like their smaller cousins, feeding on both plant material like algae and fungus and animal matter such as fish, seabirds, and even unwary humanoids. The coloration of a giant crab's hard exoskeleton varies widely depending on species, and over time even shifts in response to its diet.
