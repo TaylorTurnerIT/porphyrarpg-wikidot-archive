@@ -1,0 +1,26 @@
+title:Swarm, Centipede
+**Swarm, Centipede (CR 4)** 
+Diminutive [[[vermin]]] ([[[swarm]]])
+**Init** 14; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 14
+__Defense__
+**AC** 18, flat-footed 14 
+(+4 Dex, +4 size)
+**HP** 31 (9d8–9)
+**Fort** +5, **Ref** +7, **Will** +3
+**Defensive Abilities** swarm traits
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** swarm (2d6 plus poison)
+**Space** 10 ft.; **Reach** 0 ft.
+**Special Attacks** [[[distraction]]] (F-DC 13), poison
+__Statistics__
+**Str** 1, **Dex** 19, **Con** 8, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +6; **CMB** —; **CMD** —
+**Feats** [[[Weapon Finesse]]]^^B^^
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, underground
+**Organization** solitary, pair, or tangle (3–6 swarms)
+**Treasure Value** none
+__Special Abilities__
+**Poison (Ex; poison; Con +2)** Bite—injury; save F-DC 13 (3 poison damage); track Dexterity; effect W(1-6); cure 1 save.
