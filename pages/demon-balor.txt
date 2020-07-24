@@ -1,0 +1,46 @@
+title:Demon, Balor
+**Demon, Balor (CR 20)** 
+Large [[[outsider]]] ([[[demon]]])
+**Init** 21; **Senses** [[[darkvision]]], [[[true seeing]]]; **Notice**48
+**Aura** flaming body, [[[protective aura]]] ([[[angel]]], [[[archon]]])
+__Defense__
+**AC** 36, flat-footed 29; **SR** 28 
+(+4 deflection, +7 Dex, +16 natural, –1 size)
+**HP** 370 (20d10+260)
+**Fort** +23, **Ref** +25, **Will** +25
+**DR** 15/cold iron; **Immune** electricity, fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 40 ft., fly 90 ft.
+**Melee** +1 bane [angel, archon] longsword +33/+33/+28/+28 (2d6+13), +1 flaming burst whip +32/+32/+27/+27 (1d4+13 plus 1d6 fire and entangle) or 2 slams +31 (1d10+12)
+**Space** 10 ft.; **Reach** 10 ft. (20 ft. with whip)
+**Special Attacks** vorpal strike
+**Spell-Like Abilities** (CL 20th; caster check +28)
+Constant—[[[true seeing]]]
+At will—[[[dominate monster]]] (W-DC 27), [[[greater dispel magic]]], [[[greater teleport]]], [[[power word stun]]], [[[telekinesis]]] (W-DC 23)
+3/day—quickened [[[telekinesis]]] (DC 23)
+1/day—[[[blasphemy]]] (W-DC 25), [[[fire storm]]] (R-DC 26), [[[implosion]]] (R-DC 27), [[[summon]]] (level 9, any 1 CR 19 or lower demon 100%)
+__Statistics__
+**Str** 35, **Dex** 25, **Con** 36, **Int** 24, **Wis** 24, **Cha** 27
+**Base Atk** +20; **CMB** +33; **CMD** 54
+**Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Greater Two-Weapon Fighting]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Quicken Spell-Like Abilities]]] ([[[telekinesis]]]), [[[Two-Weapon Fightning]]], [[[Weapon Focus]]] (longsword)
+**Skills** [[[Acrobatics]]] +30, [[[Deception]]] +31, [[[Diplomacy]]] +31, [[[Intimidate]]] +31, [[[Knowledge]]] (history) +30, [[[Knowledge]]] (nobility) +30, [[[Knowledge]]] (planes) +30, [[[Knowledge]]] (religion) +30, [[[Perception]]] +30, [[[Scrutiny]]] +30, [[[Sense Motive]]] +30, [[[Stealth]]] +26, [[[Use Magic Device]]] +31
+**Languages** Abyssal, Celestial, Draconic; [[[telepathy]]]
+**SQ** death throes, vorpal strike, whip mastery
+__Ecology__
+**Environment** Realms Beyond (Abyss)
+**Organization** solitary or warband (1 balor and 2–5 glabrezus)
+**Treasure Value** 30,384 gp (+1 bane [angel, archon] longsword, +1 flaming burst whip)
+__Special Abilities__
+**Death Throes (Su; fire, divine; Con)** When killed, a balor explodes in a blinding flash of fire that deals 100 points of damage (half fire, half divine damage) to anything within 100 feet (Reflex DC 33 halves). 
+**Entangle (Ex)** If a balor strikes a Medium or smaller foe with its whip, the balor can immediately attempt a grapple check without provoking an attack of opportunity. If the balor wins the check, it draws the foe into an adjacent square. The foe gains the grappled condition, but the balor does not.
+**Flaming Body (Su; fire)** A balor's body is covered in dancing flames. Anyone striking a balor with a natural weapon or unarmed strike takes 1d6 points of fire damage. A creature that grapples a balor or is grappled by one takes 6d6 points of fire damage each round the grapple persists.
+**Vorpal Strike (Su)** Any slashing weapon a balor wields (including its standard longsword and whip) gains the vorpal weapon quality. Weapons retain this quality for one hour after the balor releases the weapon, but after this the weapon reverts to its standard magical qualities, if any.
+**Whip Mastery (Ex)** A balor treats a whip as a light weapon for the purposes of two-weapon fighting, and can inflict lethal damage on a foe regardless of the foe's armor.
+
+When folk whisper frightened tales of the demonic, what most envision is a towering figure of fire and flesh, a horned nightmare armed with flaming whip and sword flying through the night in search of its latest victim. The demon these folk fear is the balor, and that fear is justly placed, for few demons can match the mighty balor in strength or brutality.
+
+On the Abyss, most balors serve demon lords as generals or captains (those balors who don't are even more potent, and are known as balor lords—see below). A balor typically commands vast legions of demons, and while it often lets these slavering and eager minions fight its battles, the balor is far from a coward. If presented with an opportunity to join a fight, few balors choose to resist.
+
+In combat, a balor relies upon its spell-like abilities to fight foes wise enough to avoid melee range, favoring destructive powers like fire storm or implosion and saving dominate monster for use against the rare foe it would prefer to capture alive. A balor usually uses telekinesis to disarm ranged weapons or pull foes into melee—with the use of a quickened telekinesis, a balor can use the latter tactic and still inflict a full-round attack on a hapless foe. A balor reduced to fewer than 50 hit points almost always seeks to flee via teleportation, but if that and flight prove impossible it seeks to position itself such that, if it is slain, its death throes are as devastating as possible to the enemy host.
+
+A balor stands 14 feet in height and weighs 4,500 pounds. Only the cruelest mortal souls can fuel the creation of a balor—unlike in the cases of most other demons, it often takes multiple souls of powerful villains to trigger the birthing of a new balor.
