@@ -1,0 +1,39 @@
+title:Demon, Hezrou
+**Demon, Hezrou (CR 11)**
+Large [[[outsider]]] ([[[amphibious]]], [[[demon]]])
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 33
+**Aura** stench (F-DC 24, 10 rounds)
+__Defense__
+**AC** 25, flat-footed 25; **SR** 19
+(+16 natural, –1 size)
+**HP** 145 (10d10+90)
+**Fort** +12, **Ref** +7, **Will** +9
+**DR** 10/[[[cold iron]]]; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+__Offense__
+**Speed** 30 ft., swim 30 ft.
+**Melee** bite +17 (4d4+8 plus grab), 2 claws +17 (1d8+8 plus grab)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** nausea
+**Spell-Like Abilities** (CL 13th; caster check +17)
+At will—[[[aura of doom]]] (W-DC 18), [[[greater teleport]]], [[[Fleshworm Infestation]]] (F-DC 18)
+3/day—[[[gaseous form]]]
+1/day—[[[damnation]]] (W-DC 21), [[[summon]]] (level 4, 1 hezrou 35%)
+__Statistics__
+**Str** 27, **Dex** 11, **Con** 29, **Int** 14, **Wis** 14, **Cha** 18
+**Base Atk** +10; **CMB** +19; **CMD** 29
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +13, [[[Athletics]]] +21, [[[Escape Artist]]] +13, [[[Intimidate]]] +17, [[[Knowledge]]] (arcana) +15, [[[Perception]]] +15, [[[Spellcraft]]] +15, [[[Stealth]]] +9
+**Languages** Abyssal, Celestial, Draconic; [[[telepathy]]]
+__Ecology__
+**Environment** marsh, Realms Beyond ([[[Abyss]]])
+**Organization** solitary or gang (2–4)
+**Treasure Value** 7,000 gp
+__Special Abilities__
+**Nausea (Ex; disease; Con)** The noxious vapors and foul fluids that constantly weep and seethe from a hezrou's body are particularly heinous to those the creature grapples. Each round a creature is grappled by a hezrou, the grappled foe must make a DC 24 Fortitude save to avoid becoming nauseated. A creature nauseated in this manner remains nauseated until he succeeds on a DC 24 Fortitude save, or until a minute has passed during which he is not grappled by the hezrou, whichever condition comes first.
+
+The hezrou dwells in the vast Abyssal swamps, mires, and waterways, equally at home on land and in the water. The presence of a hezrou has an obvious effect on the nearby flora and water, causing plant life to twist and knurl and infusing water with a foul odor and brackish taste—signs much easier to spot on the Material Plane than the Abyss. Long exposure to this corruption can cause vile transformations and hideous deformities. Often, entire backwater communities of deformed mutants owe their twisted countenances not as much to incest and poor breeding as they do to a hezrou's proximity.
+
+Although quite intelligent, a hezrou can fairly be said to waste its intellect. They prefer the simple pleasures—slumber, the thrill of torture, the bliss of feasting on a living meal, or the joy of feeling something beautiful breaking and crumbling in a clenched fist. They do not often seek to build empires or lead cults—although few hezrous would turn away prospective minions who came to serve the demon on their own.
+
+These monstrous and bestial creatures form from the souls of evil mortals who poisoned themselves, their kin, or their surroundings, such as drug addicts, assassins, and alchemists who cared not how their experiments polluted the environment.
