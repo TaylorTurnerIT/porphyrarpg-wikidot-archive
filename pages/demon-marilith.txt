@@ -2,12 +2,12 @@ title:Demon, Marilith
 **Demon, Marilith (CR 17)**
 Large [[[outsider]]] ([[[demon]]])
 **Init** 14; **Senses** [[[darkvision]]], [[[true seeing]]]; **Notice** 33
-**Aura** [[[protective aura]]] (angels, agathions) 
+**Aura** [[[protective aura]]] ([[[angel]]], [[[agathion]]]) 
 __Defense__
 **AC** 32, flat-footed 28; **SR** 25
 (+4 deflection, +4 Dex, +15 natural, –1 size)
 **HP** 264 (16d10+176)
-**Fort** +25, **Ref** +18, **Will** +13
+**Fort** +20, **Ref** +18, **Will** +18
 **DR** 10/[[[cold iron]]]; **Immune** electricity and poison; **Resist** acid 10, cold 10, fire 10
 __Offense__
 **Speed** 40 ft.
