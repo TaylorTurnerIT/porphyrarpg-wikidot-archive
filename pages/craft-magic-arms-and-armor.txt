@@ -1,9 +1,7 @@
 title:Craft Magic Arms And Armor
 **Craft Magic Arms and Armor (Item Creation)**
-//You can create magic armor, shields, and weapons.//
+You can create magic armor, shields, and weapons.
 **Prerequisite:** Caster level 5th.
-**Benefit:** You gain 2,500 [[[craft points]]] and can create magic weapons, armor, or shields. The weapon, armor, or shield to be enhanced must be a masterwork item that you provide. Its cost is not included in the above cost.
-
-You spend your craft points to create magic arms or armor at a rate of 1 craft point per 10 gp of market value of the finished item (minimum 1).
-
-You can also mend a broken magic weapon, suit of armor, or shield if it is one that you could make. Doing so costs half the raw materials and half the original craft points.
+**Benefit:** You gain 2,500 craft points and can create magic weapons, armor, or shields. The weapon, armor, or shield to be enhanced must be a masterwork item that you provide. Its cost is not included in the above cost. You spend your craft points to create magic arms or armor at a rate of 1 craft point per 10 gp of market value of the finished item.
+-----
+**(CL 11th):** You gain an additional 5,500 craft points.
