@@ -1,7 +1,7 @@
 title:Craft Wondrous Item
 **Craft Wondrous Item (Item Creation)**
-//You can create wondrous items, a type of magic item.//
+You can create wondrous items, a type of magic item.
 **Prerequisite:** Caster level 3rd.
-**Benefit:** You gain 1,500 [[[craft points]]] and can create magic rods.   You spend your craft points to create rods at a rate of 1 craft point per 10 gp of market value of the finished item (minimum 1). 
-
-You can also mend a broken wondrous item if it is one that you could make. Doing so costs half the raw materials and half the craft points.
+**Benefit:** You gain 1,500 craft points and can create magic rods. You spend your craft points to create rods at a rate of 1 craft point per 10 gp of market value of the finished item.
+-----
+**(CL 9):** You gain an additional 4,500 craft points.
