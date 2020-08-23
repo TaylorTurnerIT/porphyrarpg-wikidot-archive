@@ -1,0 +1,17 @@
+title:Pneumatic Torrent
+**Pneumatic Torrent**
+Evocation [air]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 60 ft.
+**Area** 60-ft. line
+**Duration** instantaneous
+**Saving Throw** none
+**Spell Resistance** yes
+
+You call forth a powerful column of air that batters all creatures and obstacles in its path until it strikes something it cannot push past. Against creatures and moveable objects this column acts as a bull rush. Make a combat maneuver check and apply its results to each creature within the area. Your CMB for this bull rush is equal to your caster check. This bull rush does not provoke an attack of opportunity.
+
+   Against immovable objects this column instead allows you to make a [[[Sap]]] check to destroy the target.
+
+   Pneumatic torrent extinguishes any normal fires it encounters along its path. Magical fires are unaffected.
