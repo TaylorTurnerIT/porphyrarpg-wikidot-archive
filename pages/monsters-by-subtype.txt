@@ -68,10 +68,6 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Demon]]
 [[include demon]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="demon" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Demon Lord]]
 [[include demon-lord]]
