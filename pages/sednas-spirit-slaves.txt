@@ -5,8 +5,8 @@ Necromancy [Anguta]
 **Casting Time** 1 standard action
 **Components** V, S, M (blood of caster, 1 hit point) 
 **Range** personal
-**Duration** 1 minute per level/8 hours
-**Saving Throw** Will negates 
-**Spell Resistance** yes
+**Duration** 1 minute/level
+**Saving Throw** none
+**Spell Resistance** no
 
-This cruel spell evokes the power of the underworld demigoddess Sedna to toy with the souls of the departed for her own cruel amusement. When under its effects, whenever the caster slays a living creature with an Intelligence score, and they fail a Will saving throw, they gain 1 temporary hit point, which lasts until damage removes it (temporary hit points are removed first) or 8 hours pass. The caster can ‘hold’ 4 temporary hit points per caster level, to a maximum of 20, regardless of the number of spells cast. The spell keeps a sliver of the slain creature’s soul in bondage, and their tormented faces can be seen attached to the caster by those who can see invisible or undead forms. If the caster has more HD than a victim, the victim cannot be raised from the dead or resuscitated until that particular soul sliver is removed or expires.
+This cruel spell evokes the power of the underworld demigoddess Sedna to toy with the souls of the departed for her own cruel amusement. When under its effects, whenever the caster slays a living creature with an Intelligence score they gain 1 temporary hit point. The caster can gain up to 4 temporary hit points per caster level per casting, to a maximum of 20. The spell keeps a sliver of the slain creature’s soul in bondage, and their tormented faces can be seen attached to the caster by those who can [[[see invisible]]] or undead forms.
