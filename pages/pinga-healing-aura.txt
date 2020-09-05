@@ -6,6 +6,6 @@ Conjuration [cold, healing]
 **Components** V, S
 **Range** personal
 **Area** 20-foot radius emanation centered on you
-**Duration** 1 round/2 levels
+**Duration** 1 round/level
 
-You radiate a palpable aura of warmth that grants fast healing 1 to all allies within the aura’s area. You gain resist cold 1 for the duration of the spell.
+You radiate a palpable aura of warmth that grants fast healing 2 and resist cold 2 to all allies within the aura’s area.
