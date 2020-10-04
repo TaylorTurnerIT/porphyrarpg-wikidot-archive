@@ -1,0 +1,13 @@
+title:Apple Of Death
+**Apple of Death**
+Conjuration [acid, poison, wood]
+**Level** 4 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Targets** one primary target
+**Duration** instantaneous
+**Saving Throw** fortitude partial
+**Spell Resistance** no
+
+The caster causes a small green apple to appear and rush towards a target in range. A range touch attack is needed to strike the foe. Foes struck by the Apple of Death take 5d6 points of damage the first round, 3d6 points of damage the 2nd round and 1d6 points of damage on the 3rd round. Any creature hit by the apple of death must make a fortitude save each round or be nauseated. The DC for the save in round after the first is reduced by 2 each round.
