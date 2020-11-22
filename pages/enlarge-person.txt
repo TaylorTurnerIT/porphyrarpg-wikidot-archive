@@ -10,10 +10,10 @@ Transmutation
 **Saving Throw** Fortitude negates
 **Spell Resistance** yes
 
-This spell causes instant growth of a humanoid creature, doubling its natural height and multiplying its natural weight by 8. This increase changes the creature’s size category to the next larger one. The tar-get gains a +2 size bonus to Strength, a –2 size penalty to Dexterity (to a minimum of 1), and a –1 pen-alty on attack rolls and AC due to its increased size.
+This spell causes instant growth of a humanoid creature, doubling its natural height and multiplying its natural weight by 8. This increase changes the creature’s size category to the next larger one. The target gains a +2 size bonus to Strength, a –2 size penalty to Dexterity (to a minimum of 1), and a –1 penalty on attack rolls and AC due to its increased size.
 
- A humanoid creature whose size increases to Large has a space of 10 feet and a natural reach of 10 feet. 
+A humanoid creature whose size increases to Large has a space of 10 feet and a natural reach of 10 feet. 
 
-If insufficient room is available for the desired growth,  the creature attains the maximum possible size and may make a [[[Sap]]] check to burst any enclosures in the process. If it fails, it is constrained with-out harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
+If insufficient room is available for the desired growth,  the creature attains the maximum possible size and may make a [[[Sap]]] check to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
 
- All equipment worn or carried by a creature is similarly enlarged by the spell. Magical properties of enlarged items are not increased by this spell.
+All equipment worn or carried by a creature is similarly enlarged by the spell. Magical properties of enlarged items are not increased by this spell.
