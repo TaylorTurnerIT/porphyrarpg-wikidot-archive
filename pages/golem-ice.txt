@@ -11,8 +11,8 @@ __Defense__
 **Vulnerable** fire
 __Offense__
 **Speed** 30 ft.
-**Melee** 2 slams +9 (1d6+3 plus 1d6 cold)
-**Special Attacks** breath weapon (20-ft. cone, 3d6 cold damage, R-DC 13 half, usable once every 1d4 rounds), icy destruction
+**Melee** 2 slams +9 (1d6+3 plus chill)
+**Special Attacks** breath weapon (20-ft. cone, 3d6 cold damage, R-DC 13 half, usable once every 1d4 rounds), chill (1d6 cold), icy destruction
 __Statistics__
 **Str** 16, **Dex** 9, **Con** —, **Int** —, **Wis** 11, **Cha** 1
 **Base Atk** +6; **CMB** +9; **CMD** 18
