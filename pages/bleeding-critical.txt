@@ -1,7 +1,7 @@
 title:Bleeding Critical
-**Blinding Critical (Critical)**
-Your critical hits blind your opponents.
-**Prerequisites:** Base attack bonus +15.
-**Benefit:** Whenever you score a critical hit, your opponent is permanently blinded. A successful Fortitude save reduces this to dazzled for 1d4 rounds. This feat has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes.
+**Bleeding Critical (Critical)**
+Your critical hits cause opponents to bleed profusely.
+**Prerequisites:** Base attack bonus +11.
+**Benefit:** Whenever you score a critical hit with a slashing or piercing weapon, your opponent takes 2d6 points of bleed damage each round on your turn, in addition to the damage dealt by the critical hit. Bleed damage can be stopped by a DC 15 Heal skill check or through any magical healing. The effects of this feat stack.
 -----
-**(BAB +20):** You are able to blind creatures with multiple eyes and can negate a creature's blindsight or blindsense for 1d6 rounds if they fail their save.
+**(BAB +16):** The bleed damage increases to 4d6.
