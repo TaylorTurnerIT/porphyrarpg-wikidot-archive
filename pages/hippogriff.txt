@@ -15,7 +15,7 @@ __Offense__
 __Statistics__
 **Str** 15, **Dex** 15, **Con** 14, **Int** 2, **Wis** 12, **Cha** 9
 **Base Atk** +3; **CMB** +6; **CMD** 19
-**Feats** [[[Dodge]]], [[[Wingover]]]
+**Feats** [[[Dodge]]], [[[Flyby Attack]]]
 **Skills** [[[Acrobatics]]] +8, [[[Perception]]] +7
 **SQ** [[[camouflage]]]
 __Ecology__
