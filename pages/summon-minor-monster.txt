@@ -1,0 +1,13 @@
+title:Summon Minor Monster
+**Summon Minor Monster**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Conjuration [[[summon]]]
+**Level:** 1 simple
+**Casting Time:** 1 round
+**Components:** V, S, M (a tiny bag and a candle)
+**Range:** close (10 ft./level)
+**Effect:** 1d3 summoned creatures
+**Duration:** 1 round/level (D)
+**Saving Throw:** none
+**Spell Resistance:** no
+
+This spell functions as [[[summon monster I]]], except you can summon 1d3 Tiny or smaller animals, such as bats, lizards, monkeys, rats, ravens, toads, or weasels. The summoned animals must all be the same type of creature.
