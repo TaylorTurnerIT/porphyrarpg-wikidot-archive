@@ -1,0 +1,14 @@
+title:Bestow Grace of the Champion
+**Bestow Grace of the Champion**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Transmutation [archon-lord]
+**Level:** 7 (exotic)
+**Casting Time:** 1 standard action
+**Components:** V, S, F (article of faith)
+**Range:** touch
+**Target:** one follower of the archon lords
+**Duration:** 1 round/level (see text)
+**Saving Throw:** Will negates (harmless)
+**Spell Resistance:** yes (harmless)
+
+You channel the power of the archon lords into the target, temporarily giving it powers similar to those of a divine champion. The target  gains the ability to use [[[detect creature]]] at will as a spell-like ability, immunity to disease (suppressing any diseases currently
+affecting it), and immunity to fear (ending any fear effects currently affecting it); can cast [[[cure moderate wounds]]] (on itself only) once (CL = 1/2 follower's HD); and can smite evil once (+Cha modifier to hit, +1/2 follower's HD to damage). It adds its Charisma bonus to all its saving throws. It can use spell completion, spell trigger, or other magic items that require the ability to cast spells as a cleric. Any abilities not used by the time the spell expires are lost.
