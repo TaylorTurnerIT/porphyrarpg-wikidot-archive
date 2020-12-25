@@ -1,0 +1,13 @@
+title:Contagion, Greater
+**Contagion, Greater**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Necromancy [disease]
+**Level:** 5 (simple)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** close (10 ft./level)
+**Target:** one living creature
+**Duration:** instantaneous
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** no
+
+This spell functions as [[[contagion]]], except the victim cannot overcome the disease without magic—making the required number of saves does not cure it. The DC to remove the disease with magic is equal to the save DC + 5.
