@@ -1,0 +1,15 @@
+title:Call Construct
+**Call Construct**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Conjuration [teleportation]
+**Level:** 8 (simple)
+**Casting Time:** 1 round
+**Components:** V, S, M (a sapphire worth 1,000 or 5,000 gp; see text)
+**Range:** touch 
+**Target:** one construct touched
+**Duration:** permanent until discharged
+**Saving Throw:** none 
+**Spell Resistance:** no
+
+This spell functions as [[[instant summons]]], except it can only summon a construct you control. For constructs such as golems that are immune to magic, the value of the specially inscribed sapphire must be at least 5,000 gp. For other constructs, a 1,000 gp sapphire suffices.
+
+If the construct is no longer under your control or destroyed, the spell fails, but you know roughly where the construct or its remains are located.
