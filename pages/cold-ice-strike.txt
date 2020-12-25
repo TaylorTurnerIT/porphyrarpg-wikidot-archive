@@ -1,0 +1,13 @@
+title:Cold Ice Strike
+**Cold Ice Strike**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Evocation [cold]
+**Level:** 6 (simple)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** 30 ft. 
+**Target:** 30 ft. line
+**Duration:** instantaneous
+**Saving Throw:** Reflex half
+**Spell Resistance:** yes
+
+You create a shredding flurry of ice slivers, which blast from your hand in a line. The line deals 1d6 points of cold damage per caster level (maximum 15d6).
