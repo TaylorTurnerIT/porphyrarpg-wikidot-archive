@@ -76,7 +76,7 @@ If a bonded object is damaged, it is restored to full hit points the next time t
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-**Bonus Feats:** At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, he can choose a [[[Metamagic feat]]], an [[[Item Creation feat]]], [[[Exotic Spell]]], or [[[Spell Mastery]]]. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums. These bonus feats are in addition to the feats that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing those feats.
+**Bonus Feats:** At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, he can choose a [[[Metamagic feat]]], an [[[Item Creation feat]]], or [[[Spell Mastery]]]. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums. These bonus feats are in addition to the feats that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing those feats.
 -----
 **Archetypes**
 The following archetypes are available to wizard.
