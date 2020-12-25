@@ -1,0 +1,13 @@
+title:Curse of Magic Negation
+**Curse of Magic Negation**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Abjuration [curse]
+**Level:** 4 (simple)
+**Casting Time:** 1 round
+**Components:** V, S, M (powdered lead and platinum [250 gp])
+**Range:** medium (50 ft./level)
+**Target:** one creature
+**Duration:** 10 minute/level
+**Saving Throw:** Will negates
+**Spell Resistance:** no
+
+You disrupt the target creature’s ability to draw upon magical energies. For the duration of the spell, it gains the [[[negated]]] spellblight. Dispel checks to remove the spellblight take a –5 penalty due to this spell’s interference with magical energies.
