@@ -1,0 +1,13 @@
+title:Malfunction
+**Malfunction**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Transmutation [Ghost in the Machine]
+**Level:** 4 (exotic) 
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** close (10 ft./level)
+**Target:** one construct
+**Duration:** 1 round/level (D) 
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes
+
+This functions as [[[confusion]]], except it only affects constructs, and instead of babbling incoherently, the construct takes no actions on its turn (but may still make attacks of opportunity).
