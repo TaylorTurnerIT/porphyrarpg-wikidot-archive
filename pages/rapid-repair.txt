@@ -1,0 +1,11 @@
+title:Rapid Repair
+**Rapid Repair**[[footnote]] [[[Ultimate Magic]]] [[/footnote]]
+Transmutation
+**Level:** 5 (simple)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** touch 
+**Target:** one construct touched
+**Duration:** 1 round/level 
+
+The targeted construct gains [[[fast healing]]] 5. This does not stack with any fast healing the construct already has. Fast healing has no effect on a construct that has been brought to 0 hit points or destroyed.
