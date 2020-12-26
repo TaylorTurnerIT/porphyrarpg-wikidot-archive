@@ -71,3 +71,9 @@ By spending 1 point from your Ki pool as a swift action, you can make one additi
 You gain additional powers that consume points from your Ki pool as you gain levels.
 
 The Ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.
+
+**Ki Powers (Su):** At 4th level and every 2 levels thereafter, you can select one Ki power. These powers allow you to perform amazing feats of mystical power and acrobatic prowess by expending points from you Ki pool. Once a Ki power is selected, it cannot be changed. Some Ki powers require you to be of a specific level or higher before they can be chosen. Unless otherwise noted, you cannot select an individual Ki power more than once.
+
+[[module ListPages category="*" order="title" perPage="250" tag="ki-power" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
