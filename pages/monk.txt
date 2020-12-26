@@ -63,3 +63,11 @@ Unarmed combat acts as [[[Improved Unarmed Strike]]] for feat prerequisites.
 **Fast Movement (Ex):** At 3rd level, you gain an enhancement bonus to your land speed, as shown on the Table. You do not gain this benefit if wearing medium or heavy armor. 
 
 **Faithful (Ex):** At 3rd level, you commit yourself to a powerful being whose teachings you follow, this being grants you access to a Ki pool (see below) and helps to shape their moral and legal outlook. Each [[[faith]]] is represented by several domains and each domain has a code of conduct. At 3rd level you must select one of your faith’s codes of conduct to follow. If you fail to follow a code of conduct you earn disapproval. If your disapproval is greater than your class level, you will not be able to access your Ki pool until you have atoned. At 9th level, you must adopt a second code of conduct to follow and at 15th level you must adopt a third code of conduct to follow.
+
+**Ki Pool (Su; Wis):** At 3rd level, you gain a pool of Ki points, supernatural energy you can use to accomplish amazing feats. The number of points in a your Ki pool is equal to 1/2 your monk level + your Wisdom modifier. If you have at least 1 point in you Ki pool, you can make a Ki strike. At 3rd level, Ki strike allows your unarmed attacks to be treated as magic weapons for the purpose of overcoming damage reduction. At 7th level, your unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction. At 10th level, your unarmed attacks can bypass the DR of two outsider subtypes that are selected when you reach this level. At 16th level, your unarmed attacks are treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness.
+
+By spending 1 point from your Ki pool as a swift action, you can make one additional unarmed strike at your highest attack bonus when making a flurry of blows attack. 
+
+You gain additional powers that consume points from your Ki pool as you gain levels.
+
+The Ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.
