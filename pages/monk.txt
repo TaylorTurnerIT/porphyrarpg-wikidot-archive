@@ -36,7 +36,7 @@ Physical and mental perfection—that is the life goal of every monk. For these 
 **Class Features**
 The following are the class features of the monk.
  
-**Weapon and Armor Proficiency:** You are proficient with weapons (club, crossbow [lt./hvy.], dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, short sword, shortspear, shuriken, siangham, sling, spear, and any weapon with the monk special weapon quality), armor (none), and shields (none).
+**Weapon and Armor Proficiency:** You are proficient with weapons (club, crossbow [lt./hvy.], dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, short sword, shortspear, shuriken, siangham, sling, spear, unarmed, and any weapon with the monk special weapon quality), armor (none), and shields (none).
 
 **AC Bonus (Ex):** When unarmored and unencumbered, you add your Wisdom bonus to his AC and CMD. In addition, you gain a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four monk levels thereafter, up to a maximum of +5 at 20th level.
 
@@ -48,4 +48,14 @@ These bonuses to AC apply when you are flat-footed. You lose these bonuses when 
 
 At 11th level, you can make an additional attack at your highest base attack bonus whenever you make a flurry of blows.
 
-**Stunning Fist (Ex):** At 1st level, the monk gains [[[Stunning Fist]]] as a bonus feat. At 4th level, and every 4 levels thereafter, you gain the ability to apply a new condition to the target of your Stunning Fist. This condition replaces stunning the target for 1 round, and a successful saving throw still negates the effect. At 4th level, the monk can choose to make the target [[[fatigued]]]. At 8th level, he can make the target [[[sickened]]] for 1 minute. At 12th level, he can make the target [[[staggered]]] for 1d6+1 rounds. At 16th level, he can permanently [[[blind]]] or [[[deafen]]] the target. At 20th level, he can [[[paralyze]]] the target for 1d6+1 rounds. The monk must choose which condition will apply before the attack roll is made. These effects do not stack with themselves, but additional hits do increase the duration.
+**Stunning Strike (Ex; flurry; stun; Wis):** At 1st level, you can deliver a stunning strike once per day per monk level. You must declare that you are using a stunning strike before making your attack roll. If you hit and your opponent is damaged by your unarmed attack they must make a Fortitude fave or be stunned for 1 round. At 4th level, and every 4 levels thereafter, you gain the ability to apply a new condition to the target of your stunning strike. This condition replaces stunning the target for 1 round, and a successful saving throw still negates the effect. At 4th level, you can choose to make the target [[[fatigued]]]. At 8th level, you can make the target [[[sickened]]] for 1 minute. At 12th level, you can make the target [[[staggered]]] for 1d6+1 rounds. At 16th level, you can permanently [[[blind]]] or [[[deafen]]] the target. At 20th level, you can [[[paralyze]]] the target for 1d6+1 rounds. You must choose which condition will apply before the attack roll is made. These effects do not stack with themselves, but additional hits do increase the duration.
+
+**Unarmed Combat (Ex):** At 1st level, you are trained in unarmed combat. Your attacks can be with fists, elbows, knees, and feet. You can make unarmed strikes with your hands full. There is no such thing as an off-hand attack for your unarmed combat. You can apply your full Strength bonus on damage rolls for all your unarmed strikes. Your unarmed strikes deal lethal damage, although you can choose to deal nonlethal damage with no penalty on your attack roll. You can make this choice while grappling as well.
+
+Your unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons.
+
+The damage dealt by your unarmed strike is determined by the unarmed damage column on //Table: Monk//. Small and Medium monks use the same damage. 
+
+Unarmed combat acts as [[[Improved Unarmed Strike]]] for feat prerequisites.
+
+**Evasion (Ex):** At 2nd level, you can avoid damage from many area-effect attacks. If you succeed at a Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage. Evasion can be used only if you are wearing light armor or no armor. You do not gain the benefit of evasion if you are helpless.
