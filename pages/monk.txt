@@ -20,22 +20,28 @@ Physical and mental perfection—that is the life goal of every monk. For these 
 ||6th||	+6/+1||	+5	||+5	||+2||	Bonus feat, ki power	||1d8||	+1	||+20 ft.||
 ||7th	||+7/+2||	+5	||+5	||+2||	Ki strike (cold iron/silver)	||1d8	||+1	||+20 ft.||
 ||8th	||+8/+3||	+6	||+6	||+2	||Ki power||	1d10||	+2||	+20 ft.||
-9th	+9/+4	+6	+6	+3	Improved evasion, style strike	1d10	+2	+30 ft.||
-10th	+10/+5	+7	+7	+3	Bonus feat, ki power, ki strike (lawful)	1d10	+2	+30 ft.||
-11th	+11/+6/+1	+7	+7	+3	Flurry of blows (bonus attack)	1d10	+2	+30 ft.||
-12th	+12/+7/+2	+8	+8	+4	Ki power	2d6	+3	+40 ft.||
-13th	+13/+8/+3	+8	+8	+4	Style strike, tongue of the sun and moon	2d6	+3	+40 ft.||
-14th	+14/+9/+4	+9	+9	+4	Bonus feat, ki power	2d6	+3	+40 ft.||
-15th	+15/+10/+5	+9	+9	+5	Style strike (2/round)	2d6	+3	+50 ft.||
-16th	+16/+11/+6/+1	+10	+10	+5	Ki power, ki strike (adamantine)	2d8	+4	+50 ft.||
-17th	+17/+12/+7/+2	+10	+10	+5	Style strike, timeless body	2d8	+4	+50 ft.||
-18th	+18/+13/+8/+3	+11	+11	+6	Bonus feat, ki power	2d8	+4	+60 ft.||
-19th	+19/+14/+9/+4	+11	+11	+6	Flawless mind	2d8	+4	+60 ft.||
-20th	+20/+15/+10/+5	+12	+12	+6	Ki power, perfect self	2d10	+5	+60 ft.||
-
-
+||9th||	+9/+4||	+6||	+6||	+3	||Improved evasion, style strike	||1d10	||+2||	+30 ft.||
+||10th||	+10/+5	||+7||	+7||	+3	||Bonus feat, ki power, ki strike (lawful)||	1d10	||+2||	+30 ft.||
+||11th	||+11/+6/+1	||+7	||+7	||+3	||Flurry of blows (bonus attack)	||1d10||	+2	||+30 ft.||
+||12th	||+12/+7/+2	||+8	||+8	||+4	||Ki power	||2d6	||+3||	+40 ft.||
+||13th	||+13/+8/+3	||+8	||+8	||+4	||Style strike, tongue of the sun and moon	||2d6	||+3	||+40 ft.||
+||14th	||+14/+9/+4||	+9	||+9	||+4	||Bonus feat, ki power	||2d6||	+3||	+40 ft.||
+||15th	||+15/+10/+5	||+9	||+9||	+5||	Style strike (2/round)||	2d6||	+3||	+50 ft.||
+||16th	||+16/+11/+6/+1	||+10||	+10||	+5	||Ki power, ki strike (adamantine)||	2d8||	+4||	+50 ft.||
+||17th	||+17/+12/+7/+2	||+10||	+10||	+5	||Style strike, timeless body	||2d8||	+4||	+50 ft.||
+||18th	||+18/+13/+8/+3	||+11	||+11	||+6	||Bonus feat, ki power	||2d8	||+4	||+60 ft.||
+||19th	||+19/+14/+9/+4	||+11||	+11||	+6	||Flawless mind	||2d8	||+4	||+60 ft.||
+||20th	||+20/+15/+10/+5	||+12||	+12	||+6	||Ki power, perfect self||	2d10	+5||	+60 ft.||
 -----
 **Class Features**
-The following are the class features of the class.
+The following are the class features of the monk.
+ 
+**Weapon and Armor Proficiency:** You are proficient with weapons (club, crossbow [lt./hvy.], dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, short sword, shortspear, shuriken, siangham, sling, spear, and any weapon with the monk special weapon quality), armor (none), and shields (none).
 
-**Weapon and Armor Proficiency:**
+**AC Bonus (Ex):** When unarmored and unencumbered, you add your Wisdom bonus to his AC and CMD. In addition, you gain a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four monk levels thereafter, up to a maximum of +5 at 20th level.
+
+These bonuses to AC apply when you are flat-footed. You lose these bonuses when you are immobilized or helpless, when you wear any armor, when you carries a shield, or when he carries a medium or heavy load.
+
+**Bonus Feat:** At 1st level, 2nd level, and every 4 levels thereafter, a monk can select a bonus feat. These feats must be taken from the following list: [[[Catch Off-Guard]]], [[[Combat Reflexes]]], [[[Deflect Arrows]]], [[[Dodge]]], 
+
+Improved Grapple, Scorpion Style, and Throw Anything. At 6th level, the following feats are added to the list: Gorgon's Fist, Improved Bull Rush, Improved Disarm, Improved Feint, Improved Trip, and Mobility. At 10th level, the following feats are added to the list: Improved Critical, Medusa's Wrath, Snatch Arrows, and Spring Attack. A monk need not have any of the prerequisites normally required for these feats to select them.
