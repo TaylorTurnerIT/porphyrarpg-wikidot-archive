@@ -1,0 +1,9 @@
+title:Deafening Song Bolt
+**Deafening Song Bolt**
+Evocation [sonic]
+**Range:** 30 ft.
+**Target:** up to 3 creatures, no two of which can be more than 30 ft. apart 
+**Duration:** instantaneous
+**Saving Throw:** none
+
+Three notes you sing become tangible bolts of energy that shriek across the battlefield. Each bolt requires a ranged touch attack to hit and deals 3d10 points of sonic damage, deafening the target for 1d6 rounds. The bolts may be fired at the same or different targets, but all must be fired simultaneously.
