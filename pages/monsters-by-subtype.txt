@@ -255,10 +255,6 @@ title:Monsters By Subtype
 [[/tab]]
 [[tab Swarm]]
 [[include swarm]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="swarm" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Water]]
 [[include water]]
