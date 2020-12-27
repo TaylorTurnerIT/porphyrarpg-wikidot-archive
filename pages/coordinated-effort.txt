@@ -1,0 +1,13 @@
+title:Coordinated Effort
+**Coordinated Effort**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Divination
+**Level:** 3 (simple)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** close (10 ft./level)
+**Target:** you plus one willing creature per 3 levels, no two of which can be more than 30 ft. part
+**Duration:** 1 minute/level (D)
+**Saving Throw:** none 
+**Spell Resistance:** no
+
+Choose a single teamwork feat that you possess. You forge a link with your allies, allowing them to gain the benefits of the chosen feat even if they do not have it themselves. You must be a part of the group qualifying for a given bonus for your allies to gain the benefits. For example, two of your allies flanking an orc would gain no benefit from your Outflank feat, but an ally flanking the orc with you would. Your allies’ positioning and actions must still meet the prerequisites listed in the teamwork feat for either of you to receive the listed bonus.
