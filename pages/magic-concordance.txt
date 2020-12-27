@@ -1,0 +1,11 @@
+title:Magic Concordance
+**Magic Concordance**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Evocation
+**Level:** 3 (simple)
+**Casting Time:** 1 standard action
+**Components:** V, S, M (a spent potion or scroll)
+**Range:** personal 
+**Target:** you and 10-ft.-radius emanation centered on you
+**Duration:** 1 round/level (D)
+
+A shimmering, blue and gold radiance surrounds you, enhancing spells cast by your allies within its area. Any spell cast by a creature within the area gains a +1 enhancement bonus to the DC of any saving throws against the spell, and can be cast as if one of the following metamagic feats was applied to it (without increasing the spell level or casting time): [[[Enlarge Spell]]], [[[Extend Spell]]], [[[Silent Spell]]], or [[[Still Spell]]] (you choose the metamagic feat when you cast arcane concordance).
