@@ -19,6 +19,6 @@ On the Material Plane, Mal’Eket is most revered by the descendants of the Orde
 Chanting before a small flame before spitting on it to extinguish, then inhaling the smoke is a quick ritual of the Order of Smoke that has been observed. The Order has also been known to communicate via smoke signals, between their mountain holdfasts.
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="firelord-maleket" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" +tag="firelord-maleket firelord mal'eket" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
