@@ -1,0 +1,5 @@
+title:All Spells Alphabetical
+[[module ListPages category="*" order="title" perPage="250" tags="level0 level1 level2 level3 level4 level5 level6 level7 level8 level9
+" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
