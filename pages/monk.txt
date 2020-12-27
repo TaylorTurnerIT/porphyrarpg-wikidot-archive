@@ -93,3 +93,10 @@ At 15th level, he can designate up to two of his unarmed strikes each round as a
 [[module ListPages category="*" order="title" perPage="250" tag="style-strike" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+
+**Improved Evasion (Ex):** At 9th level, your evasion ability improves. You still takes no damage on successful Reflex saving throws against attacks, but henceforth you take only half damage on failed saves. A helpless monk does not gain the benefit of improved evasion.
+
+**Tongue of the Sun and Moon (Ex):** At 13th level, you can understand and speak with any living creature, as if under a permanent [[[tongues]]] effect.
+
+**Timeless Body (Ex):** At 17th level, you no longer take penalties to his ability scores for aging and cannot be magically aged. Any such penalties that you have already taken, however, remain in place. Age bonuses still accrue, and you still die of old age when your time is up.
