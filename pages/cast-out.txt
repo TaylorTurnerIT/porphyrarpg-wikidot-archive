@@ -1,0 +1,13 @@
+title:Cast Out
+**Cast Out**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Abjuration 
+**Level:** 3 (exotic)
+**Casting Time:** 1 standard action
+**Components:** V, S, F (article of faith)
+**Range:** touch 
+**Target:** one creature touched
+**Duration:** instantaneous
+**Saving Throw:** Will partial 
+**Spell Resistance:** yes
+
+With a melee caster check you blast a single creature and disrupt any magic controlling it. The target takes 2d8 points of damage + 1 point per caster level (maximum +15). In addition, you make a dispel check against any possession effect or mind spells on the target creature, starting with the highest level spells and proceeding to lower level spells. Treat this as a targeted dispel magic spell, except cast out can dispel one such spell for every four caster levels you possess. A successful Will save halves the damage and limits the dispelling to a single spell or effect.
