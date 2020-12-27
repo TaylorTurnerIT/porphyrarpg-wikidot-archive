@@ -2,10 +2,6 @@ title:Monsters By Subtype
 [[tabview]]
 [[tab Aberrant]]
 [[include aberrant]]
------
-[[module ListPages category="*" order="title" perPage="250" tags="aberrant" separate="no"]]
-# [[[%%name%%|%%title%%]]] 
-[[/module]]
 [[/tab]]
 [[tab Aeon]]
 [[include Aeon]]
