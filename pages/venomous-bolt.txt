@@ -1,0 +1,13 @@
+title:Venomous Bolt
+**Venomous Bolt**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Necromancy [animal, poison]
+**Level:** 5 (exotic)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** 0 ft.
+**Target:** one projectile
+**Duration:** instantaneous
+**Saving Throw:** Fortitude negates; see text
+**Spell Resistance:** yes
+
+You infuse a single projectile with natural venom as you fire it. In addition to its normal damage, anyone struck by this arrow or bolt is affected as if by the [[[poison]]] spell. If the arrow is not fired immediately, the spell ends with no effect.
