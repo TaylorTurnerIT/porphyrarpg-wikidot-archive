@@ -1,0 +1,9 @@
+title:Discordant Blast
+**Discordant Blast**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Evocation [sonic]
+**Range:** 10 ft. or 30 ft.
+**Area:** see text
+**Duration:** instantaneous
+**Saving Throw:** none
+
+You create a wave of thunder and force, either in a 10-foot radius burst centered on you or in 30-foot cone-shaped burst. Creatures in the area take 3d6 points of sonic damage and are pushed away as if bull rushed. Make a combat maneuver check and apply its results to each creature in the area. Your CMB for this bull rush is equal to your performer check. A discordant blast cannot penetrate a silence spell (or any similar magical silence effect).
