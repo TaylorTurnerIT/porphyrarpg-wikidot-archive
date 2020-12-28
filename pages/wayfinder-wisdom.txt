@@ -1,0 +1,13 @@
+title:Wayfinder Wisdom
+**Wayfinder Wisdom**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Evocation [emotion, Veiloaria]
+**Level:** 5 (exotic)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** 30 ft. 
+**Target:** 30 ft. cone-shaped burst
+**Duration:** instantaneous
+**Saving Throw:** Fortitude negates
+**Spell Resistance:** yes
+
+You whisper a word of wisdom from the Wayfinder that is anathema to your enemies and strengthens your allies. Enemies within the burst must make a Fortitude saving throw or become [[[sickened]]] for 1 round/level and suffer 2d8 points of damage. All allies within 30 ft.   gain a +2 sacred bonus on attack and damage rolls for 1 round.
