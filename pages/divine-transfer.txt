@@ -1,0 +1,11 @@
+title:Divine Transfer
+**Divine Transfer**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Necromancy [Yolanna]
+**Level:** 5
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** touch
+**Target:** one creature touched
+**Duration:** instantaneous + 1 round/level (D)
+
+With a single touch, you transfer some of your life essence to the subject, transferring your hit points and your resolve. When you touch the subject you can transfer up to a number of hit points equal to your Constitution score to the target. These hit points heal the subject, but cannot raise the subject’s hit points higher than its normal hit point total. In addition, the subject gains DR/[[[mawine]]] equal to your Charisma bonus (if any) for the duration of the spell.
