@@ -3,34 +3,31 @@ The belt category includes belts, scabbards and other items worn on or around th
 
 Anyone can use a belt slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
-[[tabview]]
-[[tab Lesser Minor Belt (0 gp - 3,999 gp]]
+**Lesser Minor Belt (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab Greater Minor Belt (4,000 gp - 8,999 gp]]
+-----
+**Greater Minor Belt (4,000 gp - 8,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +greater-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-
-[[tab Lesser Medium Belt (9,000 gp - 17,999 gp]]
+-----
+**Lesser Medium Belt (9,000 gp - 17,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab Greater Medium Belt (18,000 gp - 31,999 gp]]
+-----
+**Greater Medium Belt (18,000 gp - 31,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +greater-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-
-[[tab Lesser Major Belt (32,000 gp - 59,000 gp]]
+-----
+**Lesser Major Belt (32,000 gp - 59,000 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
+
 [[tab Greater Major Belt (60,000 gp and up]]
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
