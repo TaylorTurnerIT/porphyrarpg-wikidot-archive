@@ -1,0 +1,28 @@
+title:Lightning Elemental, Large
+**Large Lightning Elemental (CR 5)**
+Large [[[outsider]]] ([[[air]]], [[[elemental]]])
+**Init** 20; **Senses** [[[darkvision]]]; **Notice** 21
+__Defense__
+**AC** 18, flat-footed 11; +4 vs. AoO
+(+6 Dex, +1 dodge, +2 natural, –1 size)
+**HP** 60 (8d10+16)
+**Fort** +6, **Ref** +12, **Will** +6
+**DR** 5/—; **Immune** electricity, [[[elemental]]] traits
+__Offense__
+**Speed** fly 100 ft.
+**Melee** 2 slams +13 (1d8+3 plus [[[zap]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** metal mastery, spark leap, zap (1d6 electricity)
+__Statistics__
+**Str** 16, **Dex** 23, **Con** 14, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +8; **CMB** +12; **CMD** 29
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +17, [[[Escape Artist]]] +17, [[[Knowledge]]] (planes) +9, [[[Perception]]] +11
+**Languages** Auran
+__Ecology__
+**Environment** Realms Within ([[[Atmosphairia]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+__Special Abilities__
+**Metal Mastery (Ex)** A lightning elemental gains a +3 bonus on attack rolls if its opponent is wearing metal armor, is wielding a metal weapon, or is made of metal (such as an iron golem).
+**Spark Leap (Ex)** A lightning elemental gains a +10 bonus on bull rush, disarm, overrun, and trip attacks when it charges a creature against whom its metal mastery ability applies.
