@@ -23,7 +23,7 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Lesser Major Belt (32,000 gp - 59,000 gp)**
+**Lesser Major Belt (32,000 gp - 59,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
