@@ -51,6 +51,8 @@ The following are the class features of the bard.
    Once you gain the ability to produce chords at 6th level, you may combine three note slots to perform a chord, and at 13th level, you may combine three chord slots to perform a melody. You may also break up melody slots into chords, or chords into note slots. You may combine your music with other bards to create chords or melodies, when do so, you use the group’s highest bard level determine the music’s effect.
 
    Some music require a performer check which is equal to 1d20 + your bard level + your Charisma modifier to target opponents.  
+ 
+Music with the immediate descriptor can be used as an immediate action.
 
 **Bardic Knowledge and Skill (Ex):** You add half your class level (minimum 1) on all [[[Knowledge]]] and [[[Profession]]] skill checks.
 
