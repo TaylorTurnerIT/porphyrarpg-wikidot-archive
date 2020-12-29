@@ -1,0 +1,17 @@
+title:Touch of Gracelessness
+**Touch of Gracelessness**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Transmutation 
+**Level:** 1 (complex)
+**Casting Time:** 1 standard action
+**Components:** V, S
+**Range:** touch
+**Target:** one creature touched
+**Duration:** 1 round/level (D)
+**Saving Throw:** Fortitude partial 
+**Spell Resistance:** yes
+
+With a single touch, you reduce a creature to a fumbling clown. The target takes a penalty to its Dexterity equal to 1d6+1 per two caster levels (maximum 1d6+5). This penalty cannot drop the target’s Dexterity score below 1.
+
+In addition, if the subject moves more than half its speed, it falls prone. 
+
+A successful Fortitude save halves the penalty to Dexterity and negates the possibility of falling prone.
