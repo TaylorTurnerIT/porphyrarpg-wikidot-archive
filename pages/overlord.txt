@@ -25,101 +25,24 @@ But then there are those whose self-importance unlocks an instinctive sense of p
 ||9th||+9||+6||+3||+6||Importance 3/day||2||1||—||—||
 ||10th||+10||+7||+3||+7||Command||2||1||1||—||
 ||11th||+11||+7||+3||+7||Overlord feat||2||1||1||—||
-12th
-+12/+7/+2
-+8
-+4
-+8
-Command
-2
-2
-1
-—
-13th
-+13/+8/+3
-+8
-+4
-+8
-Importance 4/day
-3
-2
-1
-1
-14th
-+14/+9/+4
-+9
-+4
-+9
-Command
-3
-2
-1
-1
-15th
-+15/+10/+5
-+9
-+5
-+9
-Overlord feat
-3
-2
-2
-1
-16th
-+16/+11/+6/+1
-+10
-+5
-+10
-Command
-3
-3
-2
-1
-17th
-+17/+12/+7/+2
-+10
-+5
-+10
-Importance 5/day
-4
-3
-2
-1
-18th
-+18/+13/+8/+3
-+11
-+6
-+11
-Command
-4
-3
-2
-2
-19th
-+19/+14/+9/+4
-+11
-+6
-+11
-Overlord feat
-4
-3
-3
-2
-20th
-+20/+15/+10/+5
-+12
-+6
-+12
-Commander of Legions
-4
-4
-3
-
-
-
-
+||12th||+12||+8||+4||+8||Command||2||2||1||—||
+||13th||+13||+8||+4||+8||Importance 4/day||3||2||1||1||
+||14th||+14||+9||+4||+9||Command||3||2||1||1||
+||15th||+15||+9||+5||+9||Overlord feat||3||2||2||1||
+||16th||+16||+10||+5||+10||Command||3||3||2||1||
+||17th||+17||+10||+5||+10||Importance 5/day||4||3||2||1||
+||18th||+18||+11||+6||+11||Command||4||3||2||2||
+||19th||+19||+11||+6||+11||Overlord feat||4||3||3||2||
+||20th||+20||+12||+6||+12||Commander of Legions||4||4||3||2||
 -----
 **Class Features**
-The following are the class features of the class.
+The following are the class features of the overlord.
 
-**Weapon and Armor Proficiency:**
+**Weapon and Armor Proficiency:** You are proficient with all weapons (simple, martial), armor (light, medium, and heavy), and shield (all)
+
+**Importance (Su)** At 1st level, an overlord is capable of declaring their importance to the world itself. Once per day when partaking in a combat encounter with a higher challenge rating than their class level, the overlord may use a swift action to declare their importance. This gives them a morale bonus to weapon attack rolls and AC equal to the difference between the encounter’s challenge rating and their class level (to a maximum bonus of half their class level, (minimum +1).
+This bonus lasts until the end of the combat encounter. At 5th level, and again at 9th level, 13th level, and 17th level, the overlord can use this ability once more per day.
+
+**Commands (Su)** At 2nd level, an overlord learns their first command. A command is an ability that can be used as an immediate action a number of times per day equal to half their class level plus their Charisma modifier (minimum 1), and can only be used in response to a certain event specified in the command. They must have line of sight to the event. Unless otherwise stated, a command provides a morale bonus or penalty equal to the overlord’s Charisma modifier (to a maximum of their class level unless otherwise noted).
+
+At 4th level and every even level thereafter, the overlord learns an additional command. A list of commands is as follows:
