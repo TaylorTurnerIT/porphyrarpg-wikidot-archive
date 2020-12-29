@@ -94,3 +94,4 @@ If two or more characters cooperate to create an item, they must agree among the
 **Cost:** This is the cost in gold pieces to create the item. Generally this cost is equal to half the price of an item, but additional material components might increase this number. The cost to create includes the base cost plus the costs of the components.
 -----
 * [[[Magic Armor]]]
+* [[[Magic Belts]]]
