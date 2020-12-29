@@ -27,11 +27,8 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-
-[[tab Greater Major Belt (60,000 gp and up]]
+-----
+**Greater Major Belt (60,000 gp and up)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-
-[[/tabview]]
