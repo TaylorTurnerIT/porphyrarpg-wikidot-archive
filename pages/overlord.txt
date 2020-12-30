@@ -66,3 +66,7 @@ At 2nd level and every even level thereafter, you learn an additional command. A
 * **Tactical Diversion:** When an enemy makes a ranged attack on an ally, this command imposes a penalty on that enemy’s attack roll equal to your Charisma bonus.
 * **Turtle Up:** When an ally is attacked in melee, this command gives them a bonus to their AC against that attack equal to your Charisma modifier.
 * **Up and at ‘Em:** When an ally takes a move action, this command enables them to move 5 extra feet multiplied by one-half your Charisma bonus.
+
+**Toughness (feat):** At 3rd level, you gain [[[Toughness]]] as a bonus feat.
+
+**Unshakable (Ex)** Starting at 3rd level, you add your class level to the DC of any attempts to intimidate or demoralize him.
