@@ -23,3 +23,7 @@ Gnoll player characters are defined by class levels—they do not possess racial
 * **Stalker:** You are consummate hunter of the deep desert, and always have [[[Perception]]] and [[[Stealth]]] as class skills.
 * **Standard Languages:** You begin play speaking Common and Gnoll. With a high intelligence score you may choose from Auran, Ignan, Old Porphyran, Sphinx, and Terran.
 -----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +gnoll" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
