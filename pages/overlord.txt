@@ -62,7 +62,7 @@ At 2nd level and every even level thereafter, you learn an additional command. A
 * **Objective Weakness:** An enemy targeted with this command has its damage resistance reduced by the same amount as your Charisma modifier for 1 round. This overlord must be 8th level to select this command.
 * **Remember Your Training:** When an ally attempts to make a skill check during combat, this command increases that skill check by your Charisma modifier.
 * **Shock and Awe:** An enemy targeted with this command is shaken for a number of round equal to your Charisma modifier. The overlord must be 8th level to select this command.
-**Supernatural Show:** When an ally uses a supernatural or spell-like ability that requires a saving throw, this command increases the DC by an amount equal to half your Charisma modifier (minimum +0).
+* **Supernatural Show:** When an ally uses a supernatural or spell-like ability that requires a saving throw, this command increases the DC by an amount equal to half your Charisma modifier (minimum +0).
 * **Tactical Diversion:** When an enemy makes a ranged attack on an ally, this command imposes a penalty on that enemy’s attack roll equal to your Charisma bonus.
 * **Turtle Up:** When an ally is attacked in melee, this command gives them a bonus to their AC against that attack equal to your Charisma modifier.
 * **Up and at ‘Em:** When an ally takes a move action, this command enables them to move 5 extra feet multiplied by one-half your Charisma bonus.
