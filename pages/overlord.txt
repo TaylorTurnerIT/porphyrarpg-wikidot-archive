@@ -14,9 +14,9 @@ But then there are those whose self-importance unlocks an instinctive sense of p
 **Table: Overlord**
 ||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||~  Spells per Day||
 || || || || || || ||~ 1st||~ 2nd||~ 3rd||~ 4th||
-||1st||+1||+2||+0|| +2||Importance 1/day|| —||—||—||—||
+||1st||+1||+2||+0|| +2||Command, Importance 1/day|| —||—||—||—||
 ||2nd||+2||+3||+0||+3||Command||—||—||—||—||
-||3rd||+3||+3||+1||+3||Tough, unshakeable||—||—||—||—||
+||3rd||+3||+3||+1||+3||Toughness, unshakeable||—||—||—||—||
 ||4th||+4||+4||+1||+4||Command||1||—||—||—||
 ||5th||+5||+4||+1||+4||Importance 2/day||1||—||—||—||
 ||6th||+6||+5||+2||+5||Command||1||—||—||—||
@@ -43,10 +43,26 @@ The following are the class features of the overlord.
 **Importance (Su)** At 1st level, an overlord is capable of declaring their importance to the world itself. Once per day when partaking in a combat encounter with a higher challenge rating than their class level, the overlord may use a swift action to declare their importance. This gives them a morale bonus to weapon attack rolls and AC equal to the difference between the encounter’s challenge rating and their class level (to a maximum bonus of half their class level, (minimum +1).
 This bonus lasts until the end of the combat encounter. At 5th level, and again at 9th level, 13th level, and 17th level, the overlord can use this ability once more per day.
 
-**Commands (Su)** At 2nd level, an overlord learns their first command. Each command is an ability that can be used as an immediate action a number of times per day equal to 3 + your Charisma modifier, and can only be used in response to a certain event specified in the command. They must have line of sight to the event. Unless otherwise stated, a command provides a morale bonus or penalty equal to the overlord’s Charisma modifier (to a maximum of their class level unless otherwise noted).
+**Commands (Su)** At 1st level, you learn your first command. Each command is an ability that can be used as an immediate action a number of times per day equal to 3 + your Charisma modifier and can only be used in response to a certain event specified in the command. You must be within 60 ft. and have a clear line of sight to the trigger to use the command. Unless otherwise stated, a command provides a morale bonus or penalty equal to the overlord’s Charisma modifier (to a maximum of their class level unless otherwise noted). Some commands have prerequisites or require a minimum overlord level to master. 
 
-At 4th level and every even level thereafter, the overlord learns an additional command. A list of commands is as follows:
+At 2nd level and every even level thereafter, you learn an additional command. A list of commands is as follows:
 
-[[module ListPages category="*" order="title" perPage="40" tags="command" separate="no"]]
-* [[[%%name%%|%%title%%]]]
-[[/module]]
+* **Atomic Edge:** When an ally makes a weapon attack, this command increases the weapon damage dealt by twice your Charisma modifier (to a maximum of twice their level).
+* **Brainiac Beatdown:** When an enemy casts a spell defensively, this command increases the DC to cast defensively by your Charisma modifier.
+* **Buck Up:** When an ally is affected is [[[shakened]]] or [[[sickened]]], this command suppresses its effects for a number of rounds equal to your Charisma modifier.
+* **Deny Trauma:** When an ally is [[[dazed]]], [[[stunned]]] or [[[staggered]]] condition, this command suppresses its effects for a number of rounds equal to your Charisma modifier. You must be 6th level and have the buck up command to select this command.
+* **Destruction Defense:** When an ally is attacked, this command gives them DR/— against that attack equal to your Charisma modifier. You must be at least 6th level and have the Turtle Up command to select this command.
+* **Get Down Here:** This command causes a flying creature of equal or lower Hit Dice to fall to the ground as if by [[[feather fall]]] and lose the ability to fly for a number of rounds equal to the overlord’s Charisma modifier.
+* **Hair-Trigger Reflexes:** If the overlord is not surprised, when an ally (or allies) are required to make an initiative roll, this command adds your Charisma modifier to their initiative roll; the bonus can be designated to a single ally or split between as many allies as possible as long as the total benefit does not exceed class level (thus +4 can be +1 for 4 allies).
+* **Hit ‘em Hard:** When an ally makes an attack roll, this command gives them a bonus to the attack roll equal to your Charisma modifier.
+* **Into the Breach:** When an ally takes a move action, this command enables them to move 5 extra feet multiplied by your Charisma modifier. The overlord must be at least 8th level and have the Up and At'em command to select this command.
+* **Knuckle Under:** When an enemy attempts to make an attack of opportunity, this command prevents that enemy from doing so.
+* **Look at Me, Scum:** An enemy targeted with this command is [[[dazzled]]] by your awesomeness for a number of rounds equal to your Charisma modifier.
+* **Mage’s Bane:** When an ally makes a saving throw against a spell, this command gives them a bonus to their saving throw equal to your Charisma modifer.
+* **Objective Weakness:** An enemy targeted with this command has its damage resistance reduced by the same amount as your Charisma modifier for 1 round. This overlord must be 8th level to select this command.
+* **Remember Your Training:** When an ally attempts to make a skill check during combat, this command increases that skill check by your Charisma modifier.
+* **Shock and Awe:** An enemy targeted with this command is shaken for a number of round equal to your Charisma modifier. The overlord must be 8th level to select this command.
+**Supernatural Show:** When an ally uses a supernatural or spell-like ability that requires a saving throw, this command increases the DC by an amount equal to half your Charisma modifier (minimum +0).
+* **Tactical Diversion:** When an enemy makes a ranged attack on an ally, this command imposes a penalty on that enemy’s attack roll equal to your Charisma bonus.
+* **Turtle Up:** When an ally is attacked in melee, this command gives them a bonus to their AC against that attack equal to your Charisma modifier.
+* **Up and at ‘Em:** When an ally takes a move action, this command enables them to move 5 extra feet multiplied by one-half your Charisma bonus.
