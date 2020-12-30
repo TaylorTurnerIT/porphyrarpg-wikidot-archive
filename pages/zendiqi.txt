@@ -31,6 +31,11 @@ Zendiqi are defined by their class levels—they do not possess racial Hit Dice.
 * **The Old Way:** Zendiqi still cling to the veneration of the elemental lords, silent though they may be. When they come of age, zendiqi choose a bayit, or home element, and gain resistance 5 to that particular energy type: acid (earth-ard), cold (water- targ), electricity (air- gana), fire (fire- nar), light (wood- arg), or sonic (metal-tara).
 * **Xenophobic:** Zendiqi are xenophobic and begin play speaking only Old Porphyran and Common. Zendiqi with high intelligence can choose languages from the following list: Common, Gnoll, Sphinx, and one of the elemental tongues; Aquan, Auran, Ignan or Terran. They may also choose sign language as a starting language, as well as through the [[[Linguistics]]] skill.
 -----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +zendiqi" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
 **From //Heroes of the Siwathi Desert//**
 The zendiqi people are the last tribal remnant of the native Porphyran humans who cling to the indigenous elemental worship that was common pre-Calling. The term zendiqi means ‘orthodox’ in Old Porphyran, the term first applied to the tribal whole when humans returned to their ancestral home in the Desert of Siwath.
 
