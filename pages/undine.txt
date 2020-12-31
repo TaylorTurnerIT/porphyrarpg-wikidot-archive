@@ -8,7 +8,7 @@ Undines have a distinct appearance, commonly having blue skin and green hair, th
 **Racial Characteristics**
 Undine player characters are defined by class levels- they do not possess racial hit dice. As an undine, you possess the following racial characteristics.
 * **+2 Dexterity, +2 Wisdom, -2 Strength:** You are supple as a wave, and have seen much, but your strength is as water.
-* **Elemental-kin:** You are an [[[outsider]]] with the [[[native]]] subtype.
+* **Elemental-kin:** You are an [[[humanoid]]] with the [[[planar]]] subtype.
 * **Medium:** You are a Medium creature and have no bonuses or penalties based on size.
 * **Base Speed:** You have a base speed of 30 ft., and a swim speed of 30 ft.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
@@ -18,3 +18,15 @@ Undine player characters are defined by class levels- they do not possess racial
 * **Spell-Like Ability (Sp):** You can use [[[hydraulic push]]] 1/day as a spell-like ability (caster level equals your hit dice).
 * **Water Magic (Sp):** If you have a spell list, you have access to all spells with the water descriptor and cast them at +1 caster level.
 * **Languages:** You begin play speaking Old Porphyran and Aquan. If you have a high Intelligence score you can choose from the following: Arboreal, Auran, Common, Ignan, Koinkin, and Terran
+-----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +undine" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**From //Heroes of the Siwathi Desert//**
+As strange as it may seem that an aquatic race should hail from a area dominated by deep, harsh desert, undines are now, more than ever, movers and shakers in the Deserts of Siwath. The Siwath is bordered on two sides by the ocean; Hyena Bay to the northwest, and the vast Coast of Bones to the south. Each large oasis in the desert is also attended, traditionally, by a muhit pilgrim (muhit being the traditional name of undines in Old Porphyran) from an old, old pact from pre-Calling days. A visit from the muhit was a great honor in the old days of the elementalists, and they were an essential part of the War effort, coordinating with kinfolk in the Rainbow Isles, infiltrating pale-skin camps with their abilities, and providing sustenance for troops in the hot wadis of the desert battlefields. Only the attacks on their offshore cities brought undines from the the battlefields, to defend them, and so the elementalists fell to the twopronged attack by the invading deists.
+
+Muhit -Siwathi undines-still make their pilgrimages to Lake Targ on the borders of the Glass Sea, and to the designated oases in the deep desert. Some of martial mind and vengeful memory join zendiqi bands of raiders, usually in a support role- but some hailing from
+Hyena Bay are reviving the cult of The Poison Wave, or hiring themselves out to the anpur in navigating and plumbing the depths of the Oliti in the north. Undines also have been found proficient in navigating border raids into The Pyynian Coast, through the pestilent
+jungle and its many pools, streams and swamps. The children of the ancient and powerful marids always know that the seas will welcome them, even if the land is especially hostile to their kind.
