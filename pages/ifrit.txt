@@ -20,3 +20,9 @@ Ifrit player characters are defined by class levels- they do not possess racial 
 * **Memories of War (Ex):** You can choose one of [[[elf]]], [[[orc]]], or [[[human]]] subtypes. You gain a +4 dodge bonus against the chosen subtype.
 * **Spell-Like Ability (Sp):** You can use [[[dancing lights]]] 1/day as a spell-like ability (caster level equals your Hit Dice).
 * **Languages:** You begin play speaking Old Porphyran and Ignan. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Auran, Common, Koinkin and Terran.
+
+-----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +ifrit" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
