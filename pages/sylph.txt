@@ -9,7 +9,7 @@ Sylphs are less distinctive-looking than most elemental-kin, though generally th
 **Racial Characteristics**
 Sylph player characters are defined by class levels- they do not possess racial hit dice. As a sylph, you possess the following racial characteristics.
 * **+2 Dexterity, +2 Intelligence, and –2 Constitution:** You are as nimble as a breeze and take in knowledge quickly, but you are also quite delicate.
-* **Elemental-kin:** You are an [[[outsider]]] with the [[[native]]] subtype.
+* **Elemental-kin:** You are an [[[humanoid]]] with the [[[planar]]] subtype.
 * **Medium:** You are a Medium creature and have no bonuses or penalties based on size.
 * **Base Speed:** Sylphs have a base speed of 30 ft.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
@@ -20,3 +20,15 @@ Sylph player characters are defined by class levels- they do not possess racial 
 * **Spell-Like Ability (Sp):** You can use [[[alter winds]]] 1/day as a spell-like ability (caster level equals your hit dice).
 * **Storm-Blood (Su):** You gain fast healing 2 for 1 round anytime you take electricity damage. A sylph can heal up to 2 points per level per day with this ability, after which it ceases to function.
 * **Languages:** You begin play speaking Old Porphyran and Auran. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Common, Ignan, Koinkin and Terran.
+
+-----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +sylph" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**From //Heroes of the Siwathi Desert//**
+The race of djinn among the geniekind has always been difficult for their masters- the elemental lords- to tame, as much for their inherent benevolence as their chaotic nature. Those of the sylph race in the Siwathi, called ‘habu’ in the Old Porphyran tongue, were and are somewhat less difficult, as they are of this Material Plane, without the freedom of the ‘eternal falling’ of the Plane of Air. There is always wind in the Siwath, though, and electrical storms to thrill the blood of the mercurial sylphs. They possess a racial cynicism and sadness, some say, because of their ‘abandonment’ by their djinn progenitors. The Vale of Gana, a wide depression surrounding a large oasis south of the gnoll lands is their ancestral territory, though these days it is most often in the hands of one or another of the gnoll tribes, and, rarely, an anpur incursion. Siwathi habu have, in the past several centuries, established an enclave on the very cliffs of Typhoon Cove, due east of Gana- right under the gnolls’ noses.
+
+In the NewGod Wars, Siwathi sylphs continued their tradition of sacrificing the freedom of the few for the comfort of the many- sending those of rare martial intent or inherited debt to serve as scouts, spies and saboteurs for the Elementalist forces. The desert hawks
+served them then, as now, and they love the birds as members of their own families- to brag of slaying one is to invite the wrath of the storm, quick and final. Few habu survived their dangerous missions, and the lore of the Wars among the Siwathi sylphs is paltry and felt best forgotten. They did learn traditions of arcane wizarding power, both from theft of magic documents and items, and taking prisoners- and for that, the northern nations have long memories. Today in the Siwath, habu often set up shop as wizards-for-hire to the zendiqi, selling information, or guiding through the gnoll-infested lands south of the Oliti. They are fairly common in Buktu, and unafraid of venturing north into ‘infidel’ lands uncannily more so than other elemental-kin, for some reason.
