@@ -1,6 +1,7 @@
 title:Call Lightning Storm
+**Call Lightning Storm**
 Evocation [electricity, weather]
-Level 5 (exotic)
-Range long (100 ft./level)
+**Level** 5 (exotic)
+**Range** long (100 ft./level)
 
 This spell functions like [[[call lightning]]], except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
