@@ -7,3 +7,5 @@ title:Mass Spell
 * **Target** one creature/level, no two of which can be more than 30 ft. apart 
 
 A mass spell uses up a spell slot four levels higher than the spell’s actual level. Any restrictions on the type of creature targeted do not change.
+-----
+**(CL 17):** You may prepare or use Mass Spell once per day without using a higher spell slot.
