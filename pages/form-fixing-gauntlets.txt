@@ -1,0 +1,8 @@
+title:Form-Fixing Gauntlets
+**Form-Fixing Gauntlets (DC 30)**
+Strong abjuration; **CL** 15th
+**Slot** hands; **Price** 8,000 gp; **Weight** 1 lb.
+__Description__
+These leather gauntlets grant the wearer a +2 morale bonus on unarmed strikes, natural attacks, and combat maneuver checks versus creatures with the [[[change shape]]] special ability or similar abilities that allow it to change shape at will. While the wearer has such a creature grappled or pinned, it cannot use any shape-changing spells or abilities unless it succeeds at a caster check; the DC of this check is 4 + the DC of casting the spell while grappled. If the wearer has such a creature pinned, a successful grapple check allows him to force the target into a specific shape it can take naturally (without the use of a spell). this involuntary transformation only forces the creature into a shape it is normally capable of and does not cost the creature an action.
+__Construction__
+[[[Craft Wondrous Item]]], 8th level polymorph spell;  **Cost** 4,000 gp, 800 craft
