@@ -8,3 +8,8 @@ At the DM’s option, the player characters may make a Knowledge (planes) check 
 ||+10 ||Knows where the gate is located.||
 ||+15 ||Knows how the gate operates.||
 ||+20 ||Knows where the gate leads.||
+-----
+**Planar Gate Descriptions**
+[[module ListPages category="*" order="title" perPage="150" +tag="planar-gate" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
