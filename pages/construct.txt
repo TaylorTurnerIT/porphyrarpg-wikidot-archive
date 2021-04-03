@@ -5,7 +5,7 @@ A construct is an animated object or artificially created creature. A construct 
 * d10 Hit Die.
 * Base attack bonus equal to total Hit Dice (fast progression).
 * No good saving throws.
-* **Skill points** equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their Intelligence scores.
+* **Skill points** equal to 2 + Int modifier (minimum 2) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their Intelligence scores.
 -----
 **Traits:** A construct possesses the following traits (unless otherwise noted in a creature’s entry).
 
