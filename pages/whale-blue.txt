@@ -1,0 +1,30 @@
+title:Whale, Blue
+**Whale, Blue (CR 12)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
+Colossal [[[animal]]]
+**Init** 9; **Senses** [[[low-light vision]]]; **Notice** 30
+__Defense__
+**AC** 26, flat-footed 26 
+(-1 Dex, +25 natural, -8 size)
+**HP** 184 (16d8+112)
+**Fort** +17, **Ref** +9, **Will** +8
+__Offense__
+**Speed** swim 40 ft.
+**Melee** tail slap +21 (8d6+24 plus stun)
+**Space** 30 ft.; **Reach** 30 ft.
+**Special Attacks** capsize
+__Statistics__
+**Str** 42, **Dex** 8, **Con** 25, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +12; **CMB** +36; **CMD** 45 (can't be tripped)
+**Combat Maneuvers** +4 awesome blow, bull rush
+**Feats** [[[Awesome Blow]]], [[[Diehard]]], [[[Endurance]]], [[[Improved Bull Rush]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] (Perception), [[[Weapon Focus]]] (tail slap)
+**Skills** [[[Athletics]]] +35, [[[Perception]]] +20
+**SQ** [[[camouflage]]], [[[hold breath]]]] (x10 Con)
+__Ecology__ 
+**Environment** marine
+**Organization** solitary, pair, or pod (3-18)
+**Treasure Value** none
+__Special Abilities__
+**Stun (Ex; stun; Str)** A blue whale's fluke can deliver a powerful stunning blow. A creature struck by this attack must succeed at a DC 34 Fortitude save or be dazed for 1 round. If the strike is a critical hit and the target fails its save, it is also stunned for 1d4 rounds. 
+**Tail Slap (Ex)** A blue whale's tail slap is a primary attack and applies 1-1/2 times its Strength bonus on damage rolls.
+
+Despite their size, blue whales are docile unless threatened. They eat millions of tiny invertebrates known as krill, which they suck through their baleen in massive gulps. These enormous mammals can be found in oceans and seas. An adult blue whale is 100 feet long and weighs 200 tons.
