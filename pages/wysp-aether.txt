@@ -1,0 +1,28 @@
+title:Wysp Aether
+**Wysp, Aether (CR 2)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
+Tiny [[[outsider]]] ([[[aether]]], [[[elemental]]], [[[wysp]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 17
+**Aura** [[[wysp|resonance]]] (30 ft.)
+__Defense__
+**AC** 15, flat-footed 12 
+(+3 Dex, +2 size)
+**HP** 22 (3d10+6)
+**Fort** +3, **Ref** +6, **Will** +4
+**Immune** elemental traits
+__Offense__
+**Speed** fly 60 ft.
+**Melee** 2 tendrils +8 (1d3+2)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 10, **Dex** 17, **Con** 14, **Int** 10, **Wis** 13, **Cha** 13
+**Base Atk** +3; **CMB** +4; **CMD** 14 (can't be tripped)
+**Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +7, [[[Disable Device]]] +9, [[[Knowledge]]] (planes) +6, [[[Perception]]] +7, [[[Stealth]]] +15
+**Languages** Aquan, Auran, Ignan, Terran
+**SQ** lesser telekinesis, [[[wysp|living battery]]], [[[wysp|servitor]]]
+__Ecology__
+**Environment** Realms Between ([[[Ethereal Plane]]])
+**Organization** solitary, cloud (3-8), symphony (10-40 plus 1 wysp conductor), or retinue (1-6 plus a powerful elemental creature)
+**Treasure Value** none
+__Special Abilities__
+**Lesser Telekinesis (Su)** By extending its strands of aether, an aether wysp can move small objects at a distance, as per mage hand except that lesser telekinesis is a supernatural ability and can move magical or nonmagical objects weighing up to 10 pounds.
