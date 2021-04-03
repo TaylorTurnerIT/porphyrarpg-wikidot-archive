@@ -1,7 +1,7 @@
 title:Whale, Blue
 **Whale, Blue (CR 12)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
 Colossal [[[animal]]]
-**Init** 9; **Senses** [[[low-light vision]]]; **Notice** 30
+**Init** 9; **Senses** [[[blindsight]]] 120 ft., [[[low-light vision]]]; **Notice** 30
 __Defense__
 **AC** 26, flat-footed 26 
 (-1 Dex, +25 natural, -8 size)
