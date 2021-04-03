@@ -1,0 +1,32 @@
+title:Warmonger Wasp
+**Warmonger Wasp (CR 7)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
+Large [[[construct]]] ([[[planar]]])
+**Init** 20; **Senses** [[[darkvision]]], [[[low-light vision]]]; **Notice** 24
+__Defense__
+**AC** 21, flat-footed 15 
+(+6 Dex, +6 natural, -1 size)
+**HP** 115 (10d10+60); **fast healing** 5
+**Fort** +5, **Ref** +9, **Will** +4
+**Immune** electricity, construct traits
+__Offense__
+**Speed** 30 ft., fly 30 ft.
+**Melee** bite +15 (1d8+4), 2 claws +15 (1d6+4), sting +15 (1d6+4/19-20 plus poison)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** static discharge, poison
+__Statistics__
+**Str** 18, **Dex** 23, **Con** —, **Int** 3, **Wis** 13, **Cha** 1
+**Base Atk** +10; **CMB** +15; **CMD** 31 (35 vs. trip)
+**Feats** [[[Ability Focus]]] (poison), [[[Great Fortitude]]], [[[Improved Critical]]] (sting), [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +19, [[[Perception]]] +14
+**Languages** Abyssal (can't speak)
+__Ecology__
+**Environment** Realms Within (Abyss)
+**Organization** solitary, pair, or flight (3-12)
+**Treasure Value** none
+__Special Abilities__
+**Poison (Ex)** Sting—injury; save F-DC 17 (7 poison damage); track Dexterity; effect I(1-6)—H(1-4)—D(1-2)-death; cure 2 consecutive saves.
+**Static Discharge (Su; electricity; Con)** Once every 1d4 rounds as part of a move action that's taken to fly at least 10 feet, a warmonger wasp's wings can discharge a bolt of electricity to a range of up to 60 feet. The bolt explodes upon reaching its target, creating a 20-foot-radius burst that deals 6d6 points of electricity damage (Reflex DC 15 half). 
+
+Like the more powerful retriever, the warmonger wasp is a construct built from the protoplasmic flesh and chaotic fecundity of the Abyss itself. Partially organic and partially metallic, warmonger wasps serve demonic armies as air support in large battles. Their electricity-based explosions work well on battlefields where demons and mortals clash, as electrical attacks have no effect on demons. Warmonger wasps are grown rather than constructed, and while the procedure of crafting these constructs is beyond the ken of mortal crafters, spellcasters can conjure them to do their bidding. Warmonger wasps are only intelligent enough to understand simple commands, and even then they generally understand only commands universally associated with battlefield conditions.
+
+A warmonger wasp is about 10 feet long, has a 20-foot wingspan, and weighs 1,200 pounds.
