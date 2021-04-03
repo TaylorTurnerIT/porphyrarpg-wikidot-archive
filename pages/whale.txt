@@ -20,7 +20,7 @@ __Statistics__
 **Base Atk* +11; **CMB** +29; **CMD** 37 (can't be tripped)
 **Feats** [[[Diehard]]], [[[Endurance]]], [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] (Perception)
 **Skills** [[[Athletics]]] +32 (+40 swim), [[[Perception]]] +22; **Racial Modifiers** +4 [[[Perception]]]
-**SQ** hold breath
+**SQ** [[[hold breath]]]
 __Ecology__
 **Environment** marine
 **Organization** solitary, pair, or pod (3–16)
