@@ -1,0 +1,37 @@
+title:Witchcrow
+**Witchcrow (CR 3)** [[footnote]] [[[Bestiary 5]]] [[/footnote]]
+Small [[[magical beast]]]
+**Init** 13; **Senses** [[[darkvision]]], [[[detect magic]]]; **Notice** 19
+__Defense__
+**AC** 15, flat-footed 11; +4 vs. AoO
+(+3 Dex, +1 dodge, +1 size)
+**HP** 32 (5d10+5)
+**Fort** +5, **Ref** +7, **Will** +4
+**Resist** cold 5
+__Offense__
+**Speed** 20 ft., fly 60 ft.
+**Melee** 2 talons +7 (1d6+1)
+**Special Attacks** witchery ([[[cackle]]], [[[evil eye]]], [[[misfortune]]])
+**Spell-Like Abilities** (CL 5th; caster check +8; Int)
+Constant—[[[detect magic]]]
+3/day—[[[perceive cues]]], [[[vanish]]], [[[ventriloquism]]] (Wd-DC 14)
+1/day—[[[ill omen]]], [[[mirror image]]
+__Statistics__
+**Str** 12, **Dex** 17, **Con** 12, **Int** 17, **Wis** 16, **Cha** 13
+**Base Atk** +5; **CMB** +5; CMD 19
+**Combat Manuevers** +2 steal
+**Feats** [[[Combat Expertise]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Steal]]]
+**Skills** [[[Acrobatics]]] +11, [[[Deception]]] +6, [[[Knowledge]]] (arcana) +8, [[[Perception]]] +11, [[[Sleight of Hand]]] +8
+**Languages** Abyssal, Aklo, Auran, Common; animalspeech (birds only)
+**SQ** apportation
+__Ecology__
+**Environment** forest, hills, plains
+**Organization** solitary, pair, covey (3-12), or murder (13-30)
+**Treasure Value** 800 gp
+__Special Abilities__
+**Apportation (Su)** Once per day a murder of witchcrows can perform cooperative magic to open a glowing ring that leads to somewhere else. This entails a raucous aerial ritual centered on those that wish to make use of this ability. The ritual functions like a [[[teleportation circle]]] (CL 17th), except it requires 1 minute of uninterrupted casting time. The circle doesn't need to be placed on a horizontal surface, and is both visible and easily detected. The effect stays in place for 1 minute. Most witchcrows loathe using this power, but some offer it as a service, demanding a high price—usually something cherished, extremely valuable, and magical.
+**Witchery (Su; Int)** A witchcrow can use the hexes listed in its special attacks entry as a 5th-level witch. The save DC to resist a witchcrow's hex is 15.
+
+The dread witchcrow, renowned as a harbinger of ill deeds and misfortune, preys on the weak and spies on the unwary. Clever, manipulative, and avaricious in the extreme, these birds have no conscience and know no fear. Witchcrows strive to steal not only victims' most cherished possessions, but their hopes and dreams as well. They delight in bringing anguish and sowing doubt even as they offer falsely friendly advice designed to tear down alliances, dupe the gullible, and compromise the virtuous. Despite their deceptive nature, witchcrows can also hold valuable information—or come by such if paid to retrieve it.
+
+Witchcrows value arcane magic above all else, not simply as practitioners, but also as collectors. In exchange for their services or information, witchcrows trade for scrolls, potions, and other lesser magic items. Even if such items go unoffered, an intense covetous streak drives witchcrows to pilfer these things if they sense them among a bargainer's possessions. Often, they single out arcane casters as targets for thievery, closing on casters from a distance with their vanish ability and executing flyby attacks to snatch away any baubles they desire. They carry such loot back to their nests to preen and proudly share stories of their daring raids under the adulation of their peers. Regular, prolonged spellcasting (casting spells with a casting time greater than 1 round) often attracts witchcrows to the area. They stalk spellcasters in groups, watching for opportunities to steal from them.
