@@ -2,5 +2,5 @@ title:Races
 This page will hold information on all the playable races of Porphyra.
 
 [[module ListPages category="*" order="title" perPage="250" tag="race" separate="no"]]
-* [[[%%name%%|%%title%%]]]
+# [[[%%name%%|%%title%%]]]
 [[/module]]
