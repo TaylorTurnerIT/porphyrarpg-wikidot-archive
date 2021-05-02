@@ -1,13 +1,8 @@
 title:Ring Of Craft Magic
 **Ring of Craft Magic** 
 Faint transmutation; **CL** 3rd
-
-**Slot**  ring; **Weight** -— 
- *Price** 12,000 gp; Aura faint transmutation; CL 3rd; Weight —
-A ring of craft magic always bears some sort of tool-like design in its craftsmanship. The wearer of the ring sees spells as similar to crafts, and vice versa. The wearer may make a Craft check in place of a Spellcraft check to identify an item that could be created with that Craft skill. The wearer may also expend a spell slot or prepared spell to gain an enhancement bonus equal to the level of the expended spell on a single Craft or Profession check (regardless of the amount of time needed to make the check).
-
-CONSTRUCTION REQUIREMENTS
-
-Cost 6,000 gp
-
-Forge Ring, creator must have the obsession racial trait
+**Slot**  ring; **Weight** —; **Price** 12,000 gp
+__Description__
+A ring of craft magic always bears some sort of tool-like design in its craftsmanship. The wearer of the ring sees spells as similar to crafts, and vice versa. The wearer gains a reserve of 1,000 craft points each day. These points do not accumulate. Additionally, the cost in craft points for crafting an item is only 75% of its normal value.
+__Construction__
+**Requirements** [[[Forge Ring]]]; **Cost** 6,000 gp
