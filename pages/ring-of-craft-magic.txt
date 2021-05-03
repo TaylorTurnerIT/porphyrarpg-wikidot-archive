@@ -3,6 +3,6 @@ title:Ring Of Craft Magic
 Faint transmutation; **CL** 3rd
 **Slot**  ring; **Weight** —; **Price** 12,000 gp
 __Description__
-A ring of craft magic always bears some sort of tool-like design in its craftsmanship. The wearer of the ring sees spells as similar to crafts, and vice versa. The wearer gains a reserve of 500 craft points each day. These points do not accumulate. Additionally, the cost in craft points for crafting an item is only 75% of its normal value.
+A ring of craft magic always bears some sort of tool-like design in its craftsmanship. The wearer of the ring sees spells as similar to crafts, and vice versa. The wearer gains a reserve of 500 craft points each day. These points do not accumulate. Additionally, the cost in craft points for crafting an item is only 75% of its normal value. The ring must be worn for 24 hours before its use.
 __Construction__
 **Requirements** [[[Forge Ring]]], [[[arcane builder]]] discovery or [[[Master Craftsman]]]; **Cost** 6,000 gp
