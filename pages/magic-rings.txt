@@ -8,3 +8,33 @@ A character can only effectively wear two magic rings. A third magic ring doesn'
 **Activation:** A ring's ability is usually activated by a spoken command word (a standard action that does not provoke attacks of opportunity), or its effects may work continually. Some rings have unusual activations, as mentioned in the ring's specific description.
 
 **Special Qualities:** Roll d%. A result of 01 indicates the ring is intelligent, 02–31 indicates that something (a design, inscription, or the like) provides a clue to its function, and 32–100 indicates no special qualities. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes (core rulebook 532). rings with charges can never be intelligent.
+
+**Lesser Minor Ring (0 gp - 3,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+ring +lesser-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Minor Hands (4,000 gp - 7,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+ring +greater-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Lesser Medium Hands (8,000 gp - 17,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+ring +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Medium Hands (18,000 gp - 27,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+ring +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Lesser Major Hands (28,000 gp - 49,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+ring +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Major Hands (50,000 gp and up)**
+[[module ListPages category="*" order="title" perPage="250" tags="+hands +greater-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
