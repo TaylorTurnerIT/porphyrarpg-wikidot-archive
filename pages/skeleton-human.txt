@@ -1,7 +1,7 @@
 title:Skeleton, Human Skeleton
 **Skeleton, Human Skeleton (CR 1/3)**
 Medium [[[undead]]]
-**Init** 16; **Senses** [[[lifesense]]] 60 ft.; **Notice** 10
+**Init** 16; **Senses** [[[lifesense]]]; **Notice** 10
 __Defense__
 **AC** 16, flat-footed 14 
 (+2 armor, +2 Dex, +2 natural)
