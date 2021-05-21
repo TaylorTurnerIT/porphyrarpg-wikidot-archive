@@ -1,0 +1,30 @@
+title:Zombie, Fast Human Zombie
+**Fast Human Zombie (CR 1/2)**
+Medium [[[undead]]]
+**Init** 12; **Senses** [[[lifesense]]]; **Notice** 10
+__Defense__
+**AC** 14, flat-footed 12
+(+2 Dex, +2 natural)
+**HP** 13 (2d8+4)
+**Fort** +0, **Ref** +2, **Will** +3
+**Immune** undead traits
+__Offense__
+**Speed** 40 ft.
+**Melee** slam +4 (1d6+4)
+**Special Attacks** quick strikes
+__Statistics__
+**Str** 17, **Dex** 14, **Con** —, **Int** —, **Wis** 10, **Cha** 10
+**Base Atk** +1; **CMB** +4; **CMD** 16
+**Feats** [[[Toughness]]]^^B^^
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none
+__Special Attacks__
+**Quick Strikes (Ex)** Whenever a fast zombie takes a full-attack action, it can make one additional slam attack at its highest base attack bonus.
+
+Fast zombies are the animated corpses of dead creatures, forced into foul unlife via necromantic magic like animate dead. 
+
+Zombies are unthinking automatons, and can do little more than follow orders. When left unattended, fast zombies tend to sprint about in search of living creatures to slaughter and devour. Fast zombies attack until destroyed, having no regard for their own safety.
+
+Although capable of following orders, fast zombies are more often unleashed into an area with no command other than to kill living creatures. As a result, fast zombies are often encountered in packs, wandering around places the living frequent, looking for victims. Most fast zombies are created using [[[animate dead]]].
