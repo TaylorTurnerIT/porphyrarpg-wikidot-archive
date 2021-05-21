@@ -1,0 +1,24 @@
+title:Skeleton, Human Skeleton
+**Skeleton, Human Skeleton (CR 1/3)**
+Medium [[[undead]]]
+**Init** 16; **Senses** [[[lifesense]]] 60 ft.; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 14 
+(+2 armor, +2 Dex, +2 natural)
+**HP** 4 (1d8)
+**Fort** +0, **Ref** +2, **Will** +2
+**DR** 5/bludgeoning; **Immune** cold, undead traits
+__Offense__
+**Speed** 30 ft.
+**Melee** [[[broken]]] scimitar +0 (1d6), claw –3 (1d4+1) or 2 claws +2 (1d4+2)
+__Statistics__
+**Str** 15, **Dex** 14, **Con** —, **Int** —, **Wis** 10, **Cha** 10
+**Base Atk** +0; **CMB** +2; **CMD** 14
+**Feats** [[[Improved Initiative]]]^^B^^
+**Gear** [[[broken]]] [[[chain shirt]]], [[[broken]]] [[[scimitar]]]
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none
+
+Skeletons are the animated bones of the dead, brought to unlife through foul magic. While most skeletons are mindless automatons, they still possess an evil cunning imparted to them by their animating force—a cunning that allows them to wield weapons and wear armor.
