@@ -5,7 +5,8 @@ title:Lane
 -----
 
 **Fort** +4, **Ref** +0, **Will** +4
-
+__Offense__
+**Blessings** [[[death-blessing|Death]]], [[[war-blessing|War]]]
 -----
 **Str** 16, **Dex** 10, **Con** 14, **Int** 12, **Wis** 13, **Cha** 8
 **BAB** +0; **CMB** +0; **CMD** 10
