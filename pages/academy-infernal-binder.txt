@@ -1,0 +1,14 @@
+title:Academy Infernal Binder
+**Academy Infernal Binder**[[footnote]] [[[Hell's Vengeance Player's Guide]]] [[/footnote]]
+The Academy of the Magical Arts in the capital city teaches a full spectrum of magic, both specialized and universalist, but the college is best known for its Infernal Binding program in the school of conjuration. An infernal binder learns the Names of Hell, and can use those powers to summon and bind devils to do your bidding. If you make a single mistake in the binding, you opens herself to an eternity of torment. 
+
+**Associated School:** [[[conjuration-school|Conjuration]]].
+**Suggested Opposition Schools:** [[[divination-school|Divination]]], [[[illusion-school|illusion]]], or [[[transmutation-schoool|transmutation]]].
+
+**Requirements:** An infernal binder must choose a [[[familiar]]] as your magic bond at 1st level.
+
+**Replacement Powers:** The following school powers replace the acid dart and dimensional steps powers of the conjuration school.
+
+* **Planar Knowledge (Ex):** As an infernal binder, you gain a +3 bonus on [[[Knowledge]]] (planes) checks.
+* **Assume Control (Su):** At 1st level, as a swift action you can attempt to gain control over a summoned creature by disrupting the bond between it and the caster who summoned it. You must make a caster check equal to 10 + the summoning caster’s level. If you know the summoned creature’s name, you receive a +2 circumstance bonus on the check. If the check is successful, you can control the summoned creature as if you had summoned it for a number of rounds equal to 1/2 your wizard level. This does not increase the duration of the original summoning. The original summoning caster can attempt to regain control of the summoned creature as a standard action by making a caster level check against your caster level + 10. When your control ends, the creature reverts to the control of its summoner. At 9th level, you can use this ability to bargain with called creatures as if you were the caster who conjured them. You can use this ability a number of times per day equal to 3 + your Intelligence modifier.
+* **Imp Familiar (Ex):** At 7th level, you gain an [[[imp]]] as a [[[familiar]]]. The imp replaces your current familiar.
