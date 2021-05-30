@@ -1,0 +1,86 @@
+title:Warpriest
+**Warpriest**
+Capable of calling upon the power of the gods in the form of blessings and spells, warpriests blend divine magic with martial skill. They are unflinching bastions of their faith, shouting gospel as they pummel foes into submission, and never shy away from a challenge to their beliefs. While clerics might be subtle and use diplomacy to accomplish their aims, warpriests aren't above using violence whenever the situation warrants it. In many faiths, warpriests form the core of the church's martial forces—reclaiming lost relics, rescuing captured clergy, and defending the church's tenets against all challenges.
+
+**Role:** Warpriests can serve as capable healers or spellcasters, calling upon their divine powers from the center of the fight, where their armor and martial skills are put to the test.
+
+**Hit Die:** d8.
+**Starting Golf:** 175 gp
+
+**Class Skills**
+Your class skills are [[[Athletics]]] (Str), [[[Diplomacy]]] (Cha), [[[Handle Animal]]] (Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Cha), [[[Knowledge]]] (engineering) (Int), [[[Knowledge]]] (religion) (Int), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sap]]] (Str), [[[Scrutiny]]] (Int/Wis), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), and [[[Survival]]] (Wis).
+**Skill Ranks per Level:** 4 + Int modifier.
+
+**Class Features**
+The following are the class features of the warpriest.
+Weapon and Armor Prof iciencies: A warpriest is
+proficient with all simple and martial weapons, as well as
+the favored weapon of his deity, and with all armor (heavy,
+light, and medium) and shields (except tower shields). If
+the warpriest worships a deity with unarmed strike as its
+favored weapon, the warpriest gains Improved Unarmed
+Strike as a bonus feat.
+Spells: A warpriest casts divine spells drawn from the
+cleric spell list. His alignment, however, can restrict him
+from casting certain spells opposed to his moral or ethical
+beliefs; see the Chaotic, Evil, Good, and Lawful Spells
+section on page 62. A warpriest must choose and prepare
+his spells in advance.
+A warpriest’s highest level of spells is 6th. Cleric spells
+of 7th level and above are not on the warpriest class spell
+list, and a warpriest cannot use spell completion or spell
+trigger magic items (without making a successful Use
+Magic Device check) of cleric spells of 7th level or higher.
+To prepare or cast a spell, a warpriest must have a
+Wisdom score equal to at least 10 + the spell’s level. The
+saving throw DC against a warpriest’s spell is 10 + the
+spell’s level + the warpriest’s Wisdom modifier.
+Like other spellcasters, a warpriest can cast only a certain
+number of spells of each spell level per day. His base daily
+spell allotment is given on Table 1–14. In addition, he
+receives bonus spells per day if he had a high Wisdom score
+(see Table 1–3 on page 17 of the Core Rulebook).
+Warpriests meditate or pray for their spells. Each
+warpriest must choose a time when he must spend 1 hour
+each day in quiet contemplation or supplication to regain
+his daily allotment of spells. A warpriest can prepare and
+cast any spell on the cleric spell list, provided that he can
+cast spells of that level, but he must choose which spells
+to prepare during his daily meditation.
+Aura (Ex): A warpriest of a chaotic, evil, good, or
+lawful deity has a particularly powerful aura (as a cleric)
+corresponding to the deity’s alignment (see detect evil on
+page 266 of the Core Rulebook for details).
+Blessings (Su): A warpriest’s deity inf luences his
+alignment, what magic he can perform, his values, and
+how others see him. Each warpriest can select two blessings
+from among those granted by his deity (each deity grants
+the blessings tied to its domains). A warpriest can select
+an alignment blessing (Chaos, Evil, Good, or Law) only if
+his alignment matches that domain. If a warpriest isn’t
+devoted to a particular deity, he still selects two blessings
+to represent his spiritual inclinations and abilities, subject
+to GM approval. The restriction on alignment domains
+still applies.
+Each blessing grants a minor power at 1st level and
+a major power at 10th level. A warpriest can call upon
+the power of his blessings a number of times per day (in
+any combination) equal to 3 + 1/2 his warpriest level (to a
+maximum of 13 times per day at 20th level). Each time he
+calls upon any one of his blessings, it counts against his
+daily limit. The save DC for these blessings is equal to 10 +
+1/2 the warpriest’s level + the warpriest’s Wisdom modifier.
+If a warpriest also has levels in a class that grants cleric
+domains, the blessings chosen must match the domains
+selected by that class. Subject to GM discretion, the
+warpriest can change his former blessings or domains to
+make them conform.
+Focus Weapon: At 1st level, a warpriest receives Weapon
+Focus as a bonus feat (he can choose any weapon, not just
+his deity’s favored weapon).
+Orisons: Warpriests can prepare a number of orisons,
+or 0-level spells, each day as noted on Table 1–14. These
+spells are cast as any other spell, but aren’t expended when
+cast and can be used again.
+Sacred Weapon (Su): At 1st level, weapons wielded by
+a warpriest are charged with the power of his faith. In
