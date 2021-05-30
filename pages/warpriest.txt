@@ -38,7 +38,10 @@ Your class skills are [[[Athletics]]] (Str), [[[Diplomacy]]] (Cha), [[[Handle An
 -----
 **Class Features**
 The following are the class features of the warpriest.
+
 **Weapon and Armor Proficiencies:** You are proficient in weapons (simple, martial, favoured), shield (not tower), and armor (light, medium, heavy). 
+
+**Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
 
 **Spells (Wis):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells with either the positive energy descriptor or the negative energy descriptor (based on your faith), and all the spells that carry your faith's descriptor. You must choose and prepare your spells in advance.
 
@@ -50,20 +53,10 @@ Your spells are stored within your spellbook (often referred to as a prayerbook 
 
 You meditate or pray for their spells. You must choose a time when he must spend 1 hour each day in quiet contemplation or supplication to regain your daily allotment of spells.
 
-**Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
 
 
-Blessings (Su): A warpriest’s deity inf luences his
-alignment, what magic he can perform, his values, and
-how others see him. Each warpriest can select two blessings
-from among those granted by his deity (each deity grants
-the blessings tied to its domains). A warpriest can select
-an alignment blessing (Chaos, Evil, Good, or Law) only if
-his alignment matches that domain. If a warpriest isn’t
-devoted to a particular deity, he still selects two blessings
-to represent his spiritual inclinations and abilities, subject
-to GM approval. The restriction on alignment domains
-still applies.
+**Blessings (Su; Wis):** Your faith influences what magic you can perform, your values, and how others see you. You can select two blessings from among those granted by his deity (each deity grants the blessings tied to its domains). 
+
 Each blessing grants a minor power at 1st level and
 a major power at 10th level. A warpriest can call upon
 the power of his blessings a number of times per day (in
