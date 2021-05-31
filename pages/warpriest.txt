@@ -65,3 +65,5 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 Your spells are stored within your spellbook (often referred to as a prayerbook by the faithful) which must be on hand when your spells are being prepared.
 
 You meditate or pray for their spells. You must choose a time when he must spend 1 hour each day in quiet contemplation or supplication to regain your daily allotment of spells.
+
+**Spontaneous Casting:** If your faith channels positive energy, you may expend any prepared spell slot to cast any positive energy spell you know. If your faith channels negative energy, you may expend any prepared spell slot to cast any negative energy spell you know. Additionally, you may spontaneously cast any spell you know that carries your faith or pantheon descriptor.
