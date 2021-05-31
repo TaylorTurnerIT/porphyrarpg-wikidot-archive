@@ -41,16 +41,7 @@ The following are the class features of the warpriest.
 
 **Weapon and Armor Proficiencies:** You are proficient in weapons (simple, martial, favoured), shield (not tower), and armor (light, medium, heavy). 
 
-**Blessings (Su; Wis):** Your faith influences what magic you can perform, your values, and how others see you. You can select two blessings from among those granted by his deity (each deity grants the blessings tied to its domains). Each blessing grants a minor power at 1st level and a major power at 10th level. A warpriest can call upon the power of his blessings a number of times per day (in
-any combination) equal to 3 + 1/2 his warpriest level (to a maximum of 13 times per day at 20th level). Each time he calls upon any one of his blessings, it counts against his daily limit. 
-
 **Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
-
-**Focus Weapon:** At 1st level, you receive [[[Weapon Focus]]] as a bonus feat (you can choose any weapon, but most choose their faith's favoured weapon).
-
-**Orisons:** You can prepare a number of prisons, or 0-level spells, each day as noted on the warpriest table. These spells are cast as any other spell, but aren’t expended when cast and can be used again.
-
-
 
 **Spells (Wis):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells with either the positive energy descriptor or the negative energy descriptor (based on your faith), and all the spells that carry your faith's descriptor. You must choose and prepare your spells in advance.
 
@@ -61,57 +52,3 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 Your spells are stored within your spellbook (often referred to as a prayerbook by the faithful) which must be on hand when your spells are being prepared.
 
 You meditate or pray for their spells. You must choose a time when he must spend 1 hour each day in quiet contemplation or supplication to regain your daily allotment of spells.
-
-
-Sacred Weapon (Su): At 1st level, weapons wielded by a warpriest are charged with the power of his faith. In addition to the favored weapon of his deity, the warpriest can designate a weapon as a sacred weapon by selecting that weapon with the Weapon Focus feat; if he has multiple Weapon Focus feats, this ability applies to all of them. Whenever the warpriest hits with his sacred weapon, the weapon damage is based on his level and not the weapon type. The damage for Medium warpriests is given on the table above; see the table below for Small and Large warpriests. The warpriest can decide to use the weapon's base damage instead of the sacred weapon damage—this decision must be declared before the attack roll is made. (If the weapon's base damage exceeds the sacred weapon damage, its damage is unchanged.) This increase in damage does not affect any other aspect of the weapon, and doesn't apply to alchemical items, bombs, or other weapons that deal only energy damage.
-
-At 4th level, the warpriest gains the ability to enhance one of his sacred weapons with divine power as a swift action. This ability grants the weapon a +1 enhancement bonus. For every 4 levels beyond 4th, this bonus increases by 1 (to a maximum of +5 at 20th level). If the warpriest has more than one sacred weapon, he can enhance another on the following round by using another swift action. The warpriest can use this ability a number of rounds per day equal to his warpriest level, but these rounds don't need to be consecutive.
-
-These bonuses stack with any existing bonuses the weapon might have, to a maximum of +5. The warpriest can enhance a weapon to have any of the following special abilities: brilliant energy, defending, disruption, flaming, frost, keen, or shock. In addition, if the warpriest is chaotic, he can also add anarchic or vicious. If he is evil, he can also add mighty cleaving or unholy. If he is good, he can also add ghost touch or holy. If he is lawful, he can also add axiomatic or merciful. If he is neutral (with no other alignment components), he can also add spell storing or thundering. Adding any of these special abilities consumes an amount of enhancement bonus equal to the special ability's base price modifier (see Table 15–9 on page 469 of the Core Rulebook). Duplicate special abilities don't stack. The weapon must have at least a +1 enhancement bonus before any special abilities can be added.
-
-If multiple weapons are enhanced, each one consumes rounds of use individually. The enhancement bonus and special abilities are determined the first time the ability is used each day, and cannot be changed until the next day. These benefits do not apply if another creature is wielding the weapon, but they continue to be in effect if the weapon otherwise leaves the warpriest's possession (such as if the weapon is thrown). This ability can be ended as a free action at the start of the warpriest's turn (that round does not count against the total duration, unless the ability is resumed during the same round). If the warpriest uses this ability on a double weapon, the effects apply to only one end of the weapon.
-
-Small or Large Warpriest Sacred Weapon Damage
-Level	Damage (Small Warpriest)	Damage (Large Warpriest)
-1st–4th	1d4	1d8
-5th–9th	1d6	2d6
-10th–14th	1d8	2d8
-15th–19th	1d10	3d6
-20th	2d6	3d8
-Spontaneous Casting: A good warpriest (or a neutral warpriest of a good deity) can channel stored spell energy into healing spells that he did not prepare ahead of time. The warpriest can expend any prepared spell that isn't an orison to cast any cure spell of the same spell level or lower. A cure spell is any spell with "cure" in its name.
-
-An evil warpriest (or a neutral warpriest of an evil deity) can't convert prepared spells to cure spells, but can convert them to inflict spells. An inflict spell is any spell with "inflict" in its name.
-
-A warpriest who is neither good nor evil and whose deity is neither good nor evil chooses whether he can convert spells into either cure spells or inflict spells. Once this choice is made, it cannot be changed. This choice also determines whether the warpriest channels positive or negative energy (see Channel Energy).
-
-Chaotic, Evil, Good, and Lawful Spells: A warpriest cannot cast spells of an alignment opposed to his own or his deity's (if he has a deity). Spells associated with particular alignments are indicated by the chaotic, evil, good, and lawful descriptors in their spell descriptions.
-
-Bonus Languages: A warpriest's bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his race.
-
-Fervor (Su): At 2nd level, a warpriest can draw upon the power of his faith to heal wounds or harm foes. He can also use this ability to quickly cast spells that aid in his struggles. This ability can be used a number of times per day equal to 1/2 his warpriest level + his Wisdom modifier.
-
-By expending one use of fervor, a good warpriest (or one who worships a good deity) can touch a creature to heal it of 1d6 points of damage + an additional 1d6 points for every 3 warpriest levels he possesses beyond 2nd (to a maximum of 7d6 at 20th level). Using this ability is a standard action (unless the warpriest targets himself, in which case it's a swift action). Alternatively, the warpriest can use this ability to harm an undead creature, dealing the same amount of damage he would otherwise heal with a melee touch attack. Using fervor in this way is a standard action that provokes an attack of opportunity. Undead do not receive a saving throw against this damage. This use of fervor counts as positive energy.
-
-An evil warpriest (or one who worships an evil deity) can use this ability to instead deal damage to living creatures with a melee touch attack and heal undead creatures with a touch. This use of fervor counts as negative energy.
-
-A neutral warpriest who worships a neutral deity (or one who is not devoted to a particular deity) uses this ability as a good warpriest if he chose to spontaneously cast cure spells, or as an evil warpriest if he chose to spontaneously cast inflict spells.
-
-As a swift action, a warpriest can expend one use of fervor to cast any one warpriest spell he has prepared with a casting time of 1 round or shorter. When cast in this way, the spell can target only the warpriest, even if it could normally affect other or multiple targets. Spells cast in this way don't require somatic components and do not provoke attacks of opportunity.
-
-Bonus Feats: At 3rd level and every 3 levels thereafter, a warpriest gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those categorized as combat feats. The warpriest must meet the prerequisites for these feats, but he treats his warpriest level as his base attack bonus (in addition to base attack bonuses gained from other classes and racial Hit Dice) for the purpose of qualifying for these feats. Finally, for the purposes of these feats, the warpriest can select feats that have a minimum number of fighter levels as a prerequisite, treating his warpriest level as his fighter level.
-
-Channel Energy (Su): At 4th level, a warpriest can release a wave of energy by channeling the power of his faith through his holy (or unholy) symbol. This energy can be used for healing or to deal damage, depending on the type of energy channeled and the creatures targeted. Using this ability is a standard action that expends two uses of the warpriest's fervor and doesn't provoke an attack of opportunity. The warpriest must present a holy (or unholy) symbol to use this ability.
-
-A good warpriest (or one who worships a good deity) channels positive energy and can choose either to heal living creatures or to deal damage to undead creatures. An evil warpriest (or one who worships an evil deity) channels negative energy and can choose to either deal damage to living creatures or heal undead creatures. A neutral warpriest who worships a neutral deity (or one who is not devoted to a particular deity) channels positive energy if he chose to spontaneously cast cure spells or negative energy if he chose to spontaneously cast inflict spells.
-
-Channeling energy affects all creatures of the chosen type (either undead or living) in a 30-foot-radius burst centered on the warpriest. The amount of damage dealt or healed is equal to the amount listed in the fervor ability. A creature that takes damage from channeled energy can attempt a Will saving throw to halve the damage. The save DC is equal to 10 + 1/2 the warpriest's level + the warpriest's Wisdom modifier. A creature healed by channeled energy cannot exceed its maximum hit point total—all excess healing is lost. A warpriest can choose whether or not to include himself in this effect.
-
-Sacred Armor (Su): At 7th level, the warpriest gains the ability to enhance his armor (but not shields) with divine power as a swift action. This ability grants the armor a +1 enhancement bonus. For every 3 levels beyond 7th, this bonus increases by 1 (to a maximum of +5 at 19th level). The warpriest can use this ability for a number of minutes per day equal to his warpriest level. This duration does not need to be consecutive, but it must be spent in 1-minute increments.
-
-These bonuses stack with any existing bonuses the armor might have, to a maximum of +5. The warpriest can enhance armor with any of the following special abilities: energy resistance (normal, improved, and greater), fortification (heavy, light, or moderate), glamered, or spell resistance (13, 15, 17, or 19). Adding any of these special abilities consumes an amount of enhancement bonus equal to the special ability's base price modifier (see Table: Armor Special Abilities). For this purpose, glamered counts as a +1 bonus, energy resistance counts as +2, improved energy resistance counts as +4, and greater energy resistance counts as +5. Duplicate special abilities do not stack. The armor must have at least a +1 enhancement bonus before any special abilities can be added.
-
-The enhancement bonus and armor special abilities are determined the first time the ability is used each day and cannot be changed until the next day. These benefits apply only while the warpriest is wearing the armor, and end immediately if the armor is removed or leaves the warpriest's possession. This ability can be ended as a free action at the start of the warpriest's turn.
-
-When the warpriest uses this ability, he can also use his sacred weapon ability as a free action by expending one use of fervor.
-
-Aspect of War (Su): At 20th level, the warpriest can embody an aspect of war, growing in power and martial ability. Once per day as a swift action, a warpriest can treat his level as his base attack bonus, gains DR 10/—, and can move at his full speed regardless of the armor he is wearing or his encumbrance. In addition, the blessings he calls upon during this time don't count against his daily limit. This ability lasts for 1 minute.
