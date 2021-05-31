@@ -43,6 +43,9 @@ The following are the class features of the warpriest.
 
 **Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
 
+
+**Focus Weapon:** At 1st level, you receive [[[Weapon Focus]]] as a bonus feat (you can choose any weapon, though most select their faith's favored weapon).
+
 **Spells (Wis):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells with either the positive energy descriptor or the negative energy descriptor (based on your faith), and all the spells that carry your faith's descriptor. You must choose and prepare your spells in advance.
 
 To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a your spell is 10 + the spell level + your Wisdom modifier.
