@@ -1,6 +1,6 @@
 title:Lane
 [[[warpriest]]] ([[[champion of the faith]]]) 1
-**Allegiance** Archdevils ([[[Duke Mastema]]])
+**Allegiance** Archdevils ([[[Duke Melektus]]])
 **Init** +0; **Senses**
 -----
 
@@ -10,7 +10,7 @@ __Offense__
 **Spells Prepared** (CL 1st; caster check +4)
 1st - 2
 0th (at will) - 3
-**Blessings** (3/day; standard action) [[[death-blessing|Death]]], [[[war-blessing|War]]]
+**Blessings** (3/day; standard action) 
 -----
 **Str** 13, **Dex** 10, **Con** 14, **Int** 12, **Wis** 16, **Cha** 8
 **BAB** +0; **CMB** +0; **CMD** 10
