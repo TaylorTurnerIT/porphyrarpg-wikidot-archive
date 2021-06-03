@@ -1,5 +1,7 @@
 title:Lane
-[[[warpriest]]] ([[[champion of the faith]]]) 1
+**Name Goes Here**
+Male human ([[[skandari]]])[[[warpriest]]] ([[[champion of the faith]]]) 1
+Medium [[[humanoid]]] ([[[human]]]) 
 **Allegiance** Archdevils ([[[Duke Melektus]]])
 **Init** +0; **Senses**
 -----
@@ -12,7 +14,7 @@ __Offense__
 0th (at will) - 3
 **Blessings** (3/day; standard action) 
 -----
-**Str** 13, **Dex** 10, **Con** 14, **Int** 12, **Wis** 16, **Cha** 8
+**Str** 13, **Dex** 10, **Con** 14, **Int** 12, **Wis** 17, **Cha** 8
 **BAB** +0; **CMB** +0; **CMD** 10
 **Feats** [[[Weapon Focus]]] (trident)
 **Skills** [[[Sense Motive]]] +2
