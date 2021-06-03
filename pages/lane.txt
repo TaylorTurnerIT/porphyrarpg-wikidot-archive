@@ -9,6 +9,9 @@ Medium [[[humanoid]]] ([[[human]]])
 **HP** 10 (1d8+2)
 **Fort** +4, **Ref** +0, **Will** +5
 __Offense__
+**Speed** 30 ft. 
+
+**Special Attacks** [[[hatred]]] (giants, goblins, orcs; +1 to hit)
 **Spells Prepared** (CL 1st; caster check +4)
 1st - 2
 0th (at will) - 3
@@ -17,6 +20,9 @@ __Offense__
 **Str** 13, **Dex** 10, **Con** 14, **Int** 12, **Wis** 17, **Cha** 8
 **BAB** +0; **CMB** +0; **CMD** 10
 **Feats** [[[Weapon Focus]]] (trident)
-**Skills** [[[Sense Motive]]] +2
-**SQ** armor proficiency (light, medium, heavy), shield proficiency, weapon proficiency (simple, martial, favoured)
+**Skills** [[[Knowledge]]] (history) +2, [[[Knowledge]]] (religion) +2, [[[Sense Motive]]] +2
+**SQ** armor proficiency (light, medium, heavy), faith and duty, salary, shield proficiency (all), weapon proficiency (simple, martial, favoured)
 **Traits** [[[Amoral Mercenary]]]
+**Equipment** spellbook; **Coins** 100 gp
+**Languages** Common, Gnomish
+-----
