@@ -43,7 +43,6 @@ The following are the class features of the warpriest.
 
 **Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
 
-
 **Focus Weapon:** At 1st level, you receive [[[Weapon Focus]]] as a bonus feat (you can choose any weapon, though most select their faith's favored weapon).
 
 **Orisons (Wis):** You can prepare a number of orisons, or 0-level spells, each day as noted on the table above. These spells are cast as any other spell, but aren't expended when cast and can be used again.
@@ -66,11 +65,9 @@ Your spells are stored within your spellbook (often referred to as a prayerbook 
 
 **Bonus Languages:** Your bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his race.
 
-**Fervor (Su; channel; Wis):** At 2nd level, you can draw upon the power of your faith to heal wounds or harm foes. You can also use this ability to quickly cast spells that aid in your struggles. This ability can be used a number of times per day equal to 1/2 your warpriest level + your Wisdom modifier.
+**Fervor (Su; channel; standard, swift; Wis):** At 2nd level, you can draw upon the power of your faith to heal wounds or harm foes. You can also use this ability to quickly cast spells that aid in your struggles. This ability can be used a number of times per day equal to 1/2 your warpriest level + your Wisdom modifier.
 
------
-
-By expending one use of fervor, a good warpriest (or one who worships a good deity) can touch a creature to heal it of 1d6 points of damage + an additional 1d6 points for every 3 warpriest levels he possesses beyond 2nd (to a maximum of 7d6 at 20th level). Using this ability is a standard action (unless the warpriest targets himself, in which case it's a swift action). Alternatively, the warpriest can use this ability to harm an undead creature, dealing the same amount of damage he would otherwise heal with a melee touch attack. Using fervor in this way is a standard action that provokes an attack of opportunity. Undead do not receive a saving throw against this damage. This use of fervor counts as positive energy.
+By expending one use of fervor, you can touch a creature to heal it of 1d6 points of damage + an additional 1d6 points for every 3 warpriest levels you possess beyond 2nd (to a maximum of 7d6 at 20th level) if you channel positive energy. Using this ability is a standard action (unless you target yourself, in which case it's a swift action). Alternatively, you can use this ability to harm an undead creature, dealing the same amount of damage you would otherwise heal with a melee touch attack. Using fervor in this way is a standard action that provokes an attack of opportunity. Undead do not receive a saving throw against this damage. This use of fervor counts as positive energy.
 
 An evil warpriest (or one who worships an evil deity) can use this ability to instead deal damage to living creatures with a melee touch attack and heal undead creatures with a touch. This use of fervor counts as negative energy.
 
