@@ -14,7 +14,7 @@ Your class skills are [[[Athletics]]] (Str), [[[Diplomacy]]] (Cha), [[[Handle An
 **Table: Warpriest**
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Special||~ Sacred Weapon Damage||||||||||||||~ Spells per Day||
 |||||||||||||| ||~ 0||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
-||1st	||+0	||+2	||+0	||+2	||Blessings (minor), faith, focus weapon, orisons, sacred weapon||	1d6||	3	||1||	—||	—	||—	||—	||—||
+||1st	||+0	||+2	||+0	||+2	||Blessings (minor), faith, focus weapon, orisons, sacred weapon, spontaneous casting||	1d6||	3	||1||	—||	—	||—	||—	||—||
 ||2nd	||+1	||+3	||+0	||+3	||Fervor 1d6	||1d6||	4	||2||	—	||—	||—	||—	||—||
 ||3rd	||+2	||+3	||+1	||+3	||Bonus feat||	1d6	||4	||3	||—	||—	||—	||—	||—||
 ||4th	||+3	||+4	||+1||	+4||	Channel energy, sacred weapon +1	||1d6||	4	||3	||1	||—||	—||	—||	—||
@@ -69,6 +69,8 @@ Your spells are stored within your spellbook (often referred to as a prayerbook 
 
 **Bonus Languages:** Your bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his race.
 
+**Spontaneous Casting:** If your faith channels positive energy, you may expend any prepared spell slot to cast any positive energy spell you know. If your faith channels negative energy, you may expend any prepared spell slot to cast any negative energy spell you know. Additionally, you may spontaneously cast any spell you know that carries your faith or pantheon descriptor.
+
 **Fervor (Su; channel; standard, swift; Wis):** At 2nd level, you can draw upon the power of your faith to heal wounds or harm foes. You can also use this ability to quickly cast spells that aid in your struggles. This ability can be used a number of times per day equal to 1/2 your warpriest level + your Wisdom modifier.
 
 By expending one use of fervor, you can touch a creature to heal it of 1d6 points of damage + an additional 1d6 points for every 3 warpriest levels you possess beyond 2nd (to a maximum of 7d6 at 20th level) if you channel positive energy. Using this ability is a standard action (unless you target yourself, in which case it's a swift action). Alternatively, you can use this ability to harm an undead creature, dealing the same amount of damage you would otherwise heal with a caster check. Using fervor in this way is a standard action that provokes an attack of opportunity. Undead do not receive a saving throw against this damage. This use of fervor counts as positive energy.
@@ -94,5 +96,3 @@ When the warpriest uses this ability, he can also use his sacred weapon ability 
 Aspect of War (Su): At 20th level, the warpriest can embody an aspect of war, growing in power and martial ability. Once per day as a swift action, a warpriest can treat his level as his base attack bonus, gains DR 10/—, and can move at his full speed regardless of the armor he is wearing or his encumbrance. In addition, the blessings he calls upon during this time don't count against his daily limit. This ability lasts for 1 minute.
 
 You meditate or pray for their spells. You must choose a time when he must spend 1 hour each day in quiet contemplation or supplication to regain your daily allotment of spells.
-
-**Spontaneous Casting:** If your faith channels positive energy, you may expend any prepared spell slot to cast any positive energy spell you know. If your faith channels negative energy, you may expend any prepared spell slot to cast any negative energy spell you know. Additionally, you may spontaneously cast any spell you know that carries your faith or pantheon descriptor.
