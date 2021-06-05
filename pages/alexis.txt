@@ -1,5 +1,16 @@
 title:Alexis
 **Name Goes Here**
 Female [[[tiefling]]] ([[[hungerseed]]]) [[[monk]]] 1 ([[[Hamatulatsu master]]])
+Medium [[[humanoid]]] ([[[planar]]])
+**Init** +2; **Senses** [[[darkvision]]]
+__Defense__
+**Resist** cold 5, electricity 5, fire 5
+__Offense__
+**Speed** 30 ft. 
 
-**Str** 15, **Dex** 14, **Con** 13, **Int** 10, **Wis** 12, **Cha** 8
+**Spell-Like Abilities** (CL 1st; caster check -1)
+1/day-[[[alter self]]]
+__Statistics__
+**Str** 17, **Dex** 14, **Con** 13, **Int** 10, **Wis** 14, **Cha** 6
+**Skills** [[[Deception]]] +2, [[[Intimidate]]] +2
+**Languages** Common, Giant
