@@ -4,7 +4,8 @@ Female [[[tiefling]]] ([[[hungerseed]]]) [[[monk]]] 1 ([[[Hamatulatsu master]]])
 Medium [[[humanoid]]] ([[[planar]]])
 **Init** +2; **Senses** [[[darkvision]]]
 __Defense__
-
+**AC** 
+(+2 Dex, +2 Wis)
 **Fort** +3, **Ref** +4, **Will** +2
 **Resist** cold 5, electricity 5, fire 5
 __Offense__
@@ -14,6 +15,6 @@ __Offense__
 1/day-[[[alter self]]]
 __Statistics__
 **Str** 17, **Dex** 14, **Con** 13, **Int** 10, **Wis** 14, **Cha** 6
-**Base Atk** +1; **CMB** +4; **CMD** 16 
+**Base Atk** +1; **CMB** +4; **CMD** 18
 **Skills** [[[Deception]]] +2, [[[Intimidate]]] +2
 **Languages** Common, Giant
