@@ -11,12 +11,13 @@ __Defense__
 __Offense__
 **Speed** 30 ft. 
 **Melee** unarmed attack +4 (1d6+3) or flurry +4/+4
+**Special Attacks** scorpion strike (F-DC 12; 2r), stunning fist (1/day; F-DC 12; 1r)
 **Spell-Like Abilities** (CL 1st; caster check -1)
 1/day-[[[alter self]]]
 __Statistics__
 **Str** 17, **Dex** 14, **Con** 13, **Int** 10, **Wis** 14, **Cha** 6
 **Base Atk** +1; **CMB** +4; **CMD** 18
-**Feats** Bonus Feat, [[[Extra Ki]]]
+**Feats** [[[Scorpion Style]]], [[[Extra Ki]]]
 **Skills** [[[Deception]]] +2, [[[Intimidate]]] +2
 **SQ** weapon proficiency (monk)
 **Languages** Common, Giant
