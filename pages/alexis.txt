@@ -10,7 +10,7 @@ __Defense__
 **Resist** cold 5, electricity 5, fire 5
 __Offense__
 **Speed** 30 ft. 
-**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4
+**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4 (1d6+3)
 **Special Attacks** scorpion strike (F-DC 12; 2r), stunning fist (1/day; F-DC 12; 1r)
 **Spell-Like Abilities** (CL 1st; caster check -1)
 1/day-[[[alter self]]]
