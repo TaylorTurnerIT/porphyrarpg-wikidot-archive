@@ -1,0 +1,25 @@
+title:Dog, Riding
+**Riding Dog (CR 1)**
+N Medium [[[Animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+__Defense__
+**AC** 13, flat-footed 11 
+(+2 Dex, +1 natural)
+**HP** 13 (2d8+4)
+**Fort** +5, **Ref** +5, **Will** +1
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +3 (1d6+3 plus [[[trip]]])
+__Statistics__
+**Str** 15, **Dex** 15, **Con** 15, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +1; **CMB** +3; **CMD** 15
+**Combat Maneuvers** +4 trip
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +7, [[[Perception]]] +9
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** any
+**Organization** solitary, pair, or pack (3–12)
+**Treasure Value** none
+
+Larger dogs (known to Small races like halflings and gnomes as riding dogs) include hardier breeds such as huskies, mastiffs, and wolfhounds. A riding dog can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds on a DC 10 [[[Ride]]] check.
