@@ -1,0 +1,43 @@
+title:Armor
+Armor For most, armor is the simplest way to protect oneself in a world of rampant threats and dangers. Many characters can wear only the simplest of armors, and only some can use shields.
+
+**Armor Proficiency:** Characters can be proficient in light armor, medium armor, heavy armor, shields, and tower shields. Most characters have a selection of armors they are proficient in as listed in their class abilities. If you are proficient in an armor or shield you have been trained in its use and are comfortable using it in combat to defend yourself. If you **are not proficient** with a given armor or shields you suffer the following penalties based on your armor check penalty (ACP) in addition to normal ACP penalties (see below):
+
+* Melee and ranged attack rolls
+* Melee and ranged caster checks
+* Dodge bonuses to AC (minimum +0 dodge)
+* Reflex saves
+* Skill Checks ([[[Acrobatics]]], [[[Athletics]]], [[[Disable Device]]], [[[Escape Artist]]], [[[Ride]]], [[[Sap]]], [[[Sleight of Hand]]], [[[Stealth]]])
+
+**Gaining Proficiency:** You may spend 1 skill point to gain proficiency in a type of shield or light armor, 3 skill points for a type of medium armor, and 5 skill points for a type of heavy armor.
+-----
+Here is the format for armor entries (given as column headings on Table: Armor and Shields).
+
+**Cost:** The cost in gold pieces of the armor for Small or Medium humanoid creatures.
+**Bonus:** Each type of armor grants an armor bonus to AC, while shields grant a shield bonus to AC. 
+**Armor Check Penalty:** The type of armor you wear and how much loot you are hauling around the dungeon affects your ability to perform a number of tasks. Armor check penalty simulates this reduction of performance.
+
+In general:
+* ACP from armor and shields stack
+* ACP for encumbrance overlaps
+
+Armor check penalty if you **are proficient** with a type of armor or shield applies to any of the following actions:
+
+* Dodge bonuses to AC (minimum +0 dodge)
+* Reflex saves
+* Skill Checks ([[[Acrobatics]]], [[[Athletics]]], [[[Disable Device]]], [[[Escape Artist]]], [[[Sleight of Hand]]], [[[Stealth]]])
+
+**Weight:** This column gives the weight of the armor sized for a Medium wearer. Armor fitted for Small characters weighs half as much, and armor for Large characters weighs twice as much.
+-----
+**Other Armor Details**
+The following rules also apply to armor wearers.
+
+**Enhancement Bonus on Armor and Shields:** An enhancement bonus on armor or shield does not improve the effectiveness on armor spikes, shield spikes or a shield bash made with it, but the armor spikes, shield spikes or shield can be made into a magic weapon in its own right.
+
+**Shields as Weapons:** If you use a shield as a weapon, you lose its AC bonus until your next turn.
+
+**Sleeping in Armor:** A character who sleeps in [[[medium]]] or [[[heavy armor]]] is automatically fatigued the next day.
+
+**Speed:** Medium armor slows the wearer by 10 ft. Heavy armor slows the wearer by 15 ft. The speed of an armor wearer can never be reduced below 5 ft. You can only run at triple speed in heavy armor.
+-----
+**Types of Armor**
