@@ -1,0 +1,29 @@
+title:Spitespawn
+**Physical Description:** No two tieflings look alike; the fiendish blood running through their veins manifests inconsistently, granting them an array of fiendish traits. One tiefling might appear as a human with small horns, a barbed tail, and oddly colored eyes, while another might manifest a mouth of fangs, tiny wings, and claws, and yet another might possess the perpetual smell of blood, foul incenses, and brimstone. Typically, these qualities hearken back in some way to the manner of fiend that spawned the tiefling's bloodline, but even then the admixture of human and fiendish blood is rarely ruled by sane, mortal laws, and the vast flexibility it produces in tieflings is a thing of wonder, running the gamut from oddly beautiful to utterly terrible.
+-----
+**Tiefling Racial Characteristics (Spitespawn)**
+Spitespawn player characters are defined by class levels—they do not possess racial hit dice. As a spitespawn, you possess the following racial characteristics.
+
+* **+2 Dexterity, +2 Charisma, –2 Intelligence:** You are agile and charming, but have little use for formal education.
+* **Medium:** You are a Medium creature and receive no bonuses or penalties due to their size.
+* **Devilish Heritage:** You are a humanoid creature with the [[[planar]]] subtype.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Skilled:** You gain a +2 racial bonus on [[[Diplomacy]]] and [[[Linguistics]]] checks.
+* **Spell-Like Ability (Sp; Cha):** You can use [[[misdirection]]] once per day as a spell-like ability. The caster level for this ability equals the tiefling's class level.
+* **Fiendish Resistance:** You have cold resistance 5, electricity resistance 5, and fire resistance 5.
+* **Languages:** You begin play speaking Common and either Abyssal or Infernal. Tieflings with high intelligence scores can choose from the following: Abyssal, Draconic, Dwarven, Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
+-----
+The ultimate false friends, spitespawn never feel true pleasure or happiness. The closest they can manage is a certain measure of smug satisfaction when they drive others to frustration and despair.
+
+Spitespawn often have a noticeable abnormality relating to their skin and, in some rare cases, their tongues. Blotches, unusual skin pigmentation, and pelts of thick hair are all subtle signs of div ancestry, but the truly deformed can sport even more bizarre traits including mobile bulges that lurk beneath the skin like burrowing insects, or unusally dry flesh that constantly sheds layers of unsightly dust.
+
+Spitespawn are most often encountered in areas where both genies and divs are common. Regardless
+of where they are born and raised, almost all spitespawn must travel far away from their homelands at some point, as their scams and treacheries inevitably catch up to them and force them to move on to places where they can make a fresh start and find new victims.
+-----
+**Race Traits**
+The following are race traits of spitespawn; a player character can select one race trait.
+
+[[module ListPages category="*" order="title" perPage="250" tags="spitespawn +race-trait" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
