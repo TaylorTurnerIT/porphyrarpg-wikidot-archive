@@ -10,19 +10,17 @@ __Defense__
 **Resist** cold 5, electricity 5, fire 5
 __Offense__
 **Speed** 30 ft. 
-**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4 (1d6+3) or kama +4 (1d6+3)
-**Ranged** 
+**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4 (1d6+3) or kama +4 (1d6+3) or flurry +4/+4 (1d6+3)
+**Ranged** shuriken +3 (1d2+3) or flurry of shurikens +3/+3 (1d2+3)
 **Special Attacks** scorpion strike (F-DC 12; 2r), stunning fist (1/day; F-DC 12; 1r)
 **Spell-Like Abilities** (CL 1st; caster check -1)
 1/day-[[[alter self]]]
 __Statistics__
 **Str** 17, **Dex** 14, **Con** 13, **Int** 10, **Wis** 14, **Cha** 6
 **Base Atk** +1; **CMB** +4; **CMD** 18
-**Feats** [[[Scorpion Style]]], [[[Extra Ki]]]
+**Feats** [[[Deflect Arrows]]], [[[Scorpion Style]]]
 **Skills** [[[Acrobatics]]] +6, [[[Athletics]]] +6, [[[Autohypnosis]]] +6, [[[Deception]]] +0, [[[Intimidate]]] +5, [[[Stealth]]] +6
 **SQ** weapon proficiency (monk, unarmed)
 **Languages** Common, Giant
-**Gear** [[[backpack]]], [[[belt pouch]]], [[[blanket]]], [[[kama]]] (2), [[[rope]]], [[[soap]]], [[[trail rations]]] (5 days), [[[waterskin]]];  **Encumbrance** 16 lbs.
-
-
-23 gp
+**Combat Gear** [[[shuriken]]] (10), **Gear** [[[backpack]]], [[[belt pouch]]], [[[blanket]]], [[[kama]]] (2), [[[rope]]], [[[soap]]], [[[trail rations]]] (5 days), [[[waterskin]]];  **Encumbrance** 16 lbs.
+**Treasure** 20 gp
