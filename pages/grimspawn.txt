@@ -20,3 +20,11 @@ Like their daemon ancestors, grimspawn have a great fascination with sickness, d
 Grimspawn typically appear unhealthy and frail. Though in actuality they are no sicklier than the average person, grimspawn often display symptoms of various diseases, such as a hacking cough, feverish body temperature, or unnaturally pale complexion, and all are painfully thin and tend to look emaciated no matter how much they eat. 
 
 Grimspawn often arise in areas beset by disease, famine, civil unrest, or war. So desperate are the peoples of these lands to replenish their numbers and forget the horrors of the past that the parents of such sickly seeming children go to extraordinary lengths to keep them alive, ignorant of their daemonic taint. As their fiendish children reach adulthood, many parents come to regret their efforts.
+-----
+-----
+**Race Traits**
+The following are race traits of grimspawn; a player character can select one race trait.
+
+[[module ListPages category="*" order="title" perPage="250" tags="grimspawn +race-trait" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
