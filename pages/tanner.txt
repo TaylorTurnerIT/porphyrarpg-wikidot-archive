@@ -1,3 +1,19 @@
 title:Tanner
 **Name**
 Male [[[tiefling]]] ([[[beastbrood]]]) [[[rogue]]] ([[[poisoner]]]) 1
+Medium [[[humanoid]]] ([[[planar]]])
+**Init** +3; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 13, flat-footed 10
+(+3 Dex)
+**HP** 10 (1d8+2)
+__Offense__
+**Speed** 30 ft. 
+
+**Str** 8, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 12
+
+
+Skilled: You gain a +2 racial bonus on Deception and Sense Motive checks.
+Spell-Like Ability (Sp; Cha): You can use detect thoughts once per day as a spell-like ability. The caster level for this ability equals the tiefling's class level.
+Fiendish Resistance: You have cold resistance 5, electricity resistance 5, and fire resistance 5.
+Languages: You begin play speaking Common and either Abyssal or Infernal. Tieflings with high intelligence scores can choose from the following: Abyssal, Draconic, Dwarven, Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
