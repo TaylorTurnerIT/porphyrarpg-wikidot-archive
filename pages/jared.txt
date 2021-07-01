@@ -1,0 +1,37 @@
+title:Jared
+**Name Goes Here**
+[[[Tiefling]]] ([[[grimspawn]]]) [[[wizard]]] 1 ([[[academy infernal binder]]])
+Medium humanoid (planar)
+**Init** +3; **Senses** [[[darkvision]]]
+__Defense__
+**AC** 14, flat-footed 11
+(+1 armor, +3 Dex)
+**HP** 7 (1d6+1)
+**Fort** +0, **Ref** +0, **Will** +2
+**Resist** cold 5, electricity 5, fire 5
+__Offense__
+**Speed** 30 ft.
+**Melee** dagger -1 (1d4-1/x3)
+**Spells** (CL 1st; caster check +6)
+1st (DC 14)-5
+0th (DC 13)-3
+**Spell-Like Ability** (CL 1st; caster check +3)
+   1/day-[[[death knell]]] (W-DC 12)
+**School** [[[conjuration-school|conjuration]]]; **Opposition School** illusion
+__Statistics__
+**Str** 8, **Dex** 16, **Con** 13, **Int** 17, **Wis** 10, **Cha** 10
+**BAB** +0; **CMB** +0; **CMD** 10
+**Feats** [[[Combat Casting]]], [[[Scribe Scroll]]]
+**Skills** [[[Knowledge]]] (planes) +3
+**SQ** assume control, skilled (Disable Device, Sleight of Hand), summoner's charm (+1 round)
+**Languages** Abyssal, Common, Draconic, Infernal, Halfling
+**Traits** [[[apprentice devilbinder]]]
+-----
+**Equipment** canteen, rope (hemp), backpack, bandolier (2), dagger, haramaki armor, bedroll, parchment (sheet; 4), belt pouch, scroll case, spell component pouch, courtier outfit, bread (2), cheese, ale (x2), meat (x2), trail rations (x3), travelling spellbook; **Coins** 8 gp
+**Craft Points** 600
+-----
+**Primary Spellbook**
+1st - [[[force armor]]], [[[shock shield]]], [[[snowball]]], [[[summon monster I]]], [[[summon natures ally I]]], [[[unseen servant]]]
+0th - [[[acid splash]]], [[[bleed]]], [[[detect creature]]], [[[detect magic]]], [[[mending]]], [[[read magic]]]
+-----
+**Familiar** Greensting Scorpion
