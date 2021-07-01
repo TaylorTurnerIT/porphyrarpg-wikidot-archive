@@ -11,10 +11,12 @@ __Defense__
 **Resist** cold 5, electricity 5, fire 5
 __Offense__
 **Speed** 30 ft. 
-
-**Spell-Like Abilities** (CL 1st; caster check +3)
-1/day-[[[misdirection]]] (W-DC 15)
-
+**Melee**
+**Ranged**
+**Music Known** (PL 1st; performer check +4)
+* Chord (3/day; move; DC 14)-
+**Spell-Like Abilities** (CL 1st; caster check +4)
+* 1/day-[[[misdirection]]] (W-DC 15)
 __Statistics__
 **Str** 10, **Dex** 16, **Con** 13, **Int** 10, **Wis** 8, **Cha** 17
 **Base Atk** +0; **CMB** +0; **CMD** 13
