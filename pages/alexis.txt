@@ -4,13 +4,14 @@ Female [[[tiefling]]] ([[[hungerseed]]]) [[[monk]]] 1 ([[[Hamatulatsu master]]])
 Medium [[[humanoid]]] ([[[planar]]])
 **Init** +2; **Senses** [[[darkvision]]]
 __Defense__
-**AC** 
+**AC** 14, flat-footed 14
 (+2 Dex, +2 Wis)
 **Fort** +3, **Ref** +4, **Will** +2
 **Resist** cold 5, electricity 5, fire 5
 __Offense__
 **Speed** 30 ft. 
-**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4 (1d6+3)
+**Melee** unarmed attack +4 (1d6+3) or flurry +4/+4 (1d6+3) or kama +4 (1d6+3)
+**Ranged** 
 **Special Attacks** scorpion strike (F-DC 12; 2r), stunning fist (1/day; F-DC 12; 1r)
 **Spell-Like Abilities** (CL 1st; caster check -1)
 1/day-[[[alter self]]]
@@ -21,7 +22,7 @@ __Statistics__
 **Skills** [[[Acrobatics]]] +6, [[[Athletics]]] +6, [[[Autohypnosis]]] +6, [[[Deception]]] +0, [[[Intimidate]]] +5, [[[Stealth]]] +6
 **SQ** weapon proficiency (monk, unarmed)
 **Languages** Common, Giant
-**Gear** [[[backpack]]], [[[belt pouch]]], [[[blanket]]], [[[rope]]], [[[soap]]], [[[trail rations]]] (5 days), [[[waterskin]]];  **Encumbrance** 12 lbs.
+**Gear** [[[backpack]]], [[[belt pouch]]], [[[blanket]]], [[[kama]]] (2), [[[rope]]], [[[soap]]], [[[trail rations]]] (5 days), [[[waterskin]]];  **Encumbrance** 16 lbs.
 
 
-27 gp
+23 gp
