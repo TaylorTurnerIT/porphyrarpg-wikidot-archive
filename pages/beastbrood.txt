@@ -1,0 +1,28 @@
+title:Tiefling, Beastbrood
+**Physical Description:** No two tieflings look alike; the fiendish blood running through their veins manifests inconsistently, granting them an array of fiendish traits. One tiefling might appear as a human with small horns, a barbed tail, and oddly colored eyes, while another might manifest a mouth of fangs, tiny wings, and claws, and yet another might possess the perpetual smell of blood, foul incenses, and brimstone. Typically, these qualities hearken back in some way to the manner of fiend that spawned the tiefling's bloodline, but even then the admixture of human and fiendish blood is rarely ruled by sane, mortal laws, and the vast flexibility it produces in tieflings is a thing of wonder, running the gamut from oddly beautiful to utterly terrible.
+-----
+**Tiefling Racial Characteristics (Beastbrood)**
+Beastbrood player characters are defined by class levels—they do not possess racial hit dice. As a beastbrood, you possess the following racial characteristics.
+
+* **+2 Dexterity, +2 Charisma, –2 Wisdom:** You are agile and charming, but you are not always perceptive of the world around you. 
+* **Medium:** You are a Medium creature and receive no bonuses or penalties due to their size.
+* **Devilish Heritage:** You are a humanoid creature with the [[[planar]]] subtype.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Skilled:** You gain a +2 racial bonus on [[[Deception]]] and [[[Sense Motive]]] checks.
+* **Spell-Like Ability (Sp; Cha):** You can use [[[detect thoughts]]] once per day as a spell-like ability. The caster level for this ability equals the tiefling's class level.
+* **Fiendish Resistance:** You have cold resistance 5, electricity resistance 5, and fire resistance 5.
+* **Languages:** You begin play speaking Common and either Abyssal or Infernal. Tieflings with high intelligence scores can choose from the following: Abyssal, Draconic, Dwarven, Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
+-----
+Like their rakshasa ancestors, beastbrood have a taste for luxury and the finer things in life. Predisposed toward arrogance, beastbrood believe that they innately deserve affluence and find any station below that of royalty beneath them. Despite their haughty demeanor, beastbrood typically possess a natural charm that actually causes others to often grant them the deference they consider their birthright. Unless playing a role, beastbrood always act like aristocrats, and usually, they get treated as such.
+
+Beastbrood usually develop their distinctive traits after childhood, often sometime during adolescence. Such attributes usually hint at an animalistic nature, including slit pupils, fangs, or coats of fur. Unlike most tieflings, beastbrood rarely feel a sense of isolation. Even their bestial features, sleek and well groomed, usually grant them a feral glamor instead of leading to revulsion. 
+
+Beastbrood are most common where rakshasas are more prevalent, but many leave their homeland for better prospects abroad as soon as possible. Folklore has far too many stories about rakshasas to allow their half-blooded offspring to achieve the lavish lifestyle they seek, and most oust beastbrood as soon as they are discovered. In other lands, where they are regarded as merely novel instead of cultural bugaboos, beastbrood find it much easier to attain the opulence they crave.
+-----
+**Race Traits**
+The following are race traits of beastbrood; a player character can select one race trait.
+
+[[module ListPages category="*" order="title" perPage="250" tags="beastbrood +race-trait" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
