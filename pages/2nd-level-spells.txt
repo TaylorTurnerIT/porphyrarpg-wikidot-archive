@@ -155,7 +155,6 @@ title:2nd Level Spells
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
-[[/tab]]
 [[tab zendiqi]]
 [[module ListPages category="*" order="title" perPage="250" tags="level2 +zendiqi" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
