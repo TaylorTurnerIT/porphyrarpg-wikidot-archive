@@ -1,0 +1,10 @@
+title:Ring Of Greater Energy Resistance
+**Ring of Greater Energy Resistance (DC 26)**
+Moderate abjuration; **CL** 11th
+**Slot** ring; **Price** 44,000 gp; **Weight** —
+__Description__
+Rings of this type come in a wide variety of designs and colorations, typically related to the types of energy they defend against. These rings continually protect their wearers from damage from one type of energy—acid, cold, electricity, fire, radiant, or sonic (chosen by the creator of the item; determine randomly if found as part of a treasure hoard). Each time the wearer would normally take such damage, subtract the ring's resistance value from the damage dealt.
+
+A medium ring of energy resistance grants 30 points of resistance. 
+__Construction__
+[[[Forge Ring]]], 3rd level abjuration, 3rd level energy spell of the appropriate type; **Cost** 22,000 gp; **Craft** 4,400
