@@ -1,5 +1,5 @@
 title:Ring Of Elemental Command
-**Ring of Elemental Command** (DC 30)
+**Ring of Elemental Command (DC 30)**
 Strong conjuration; **CL** 15th
 **Slot** ring; **Price** 200,000 gp; **Weight** —
 __Description__
@@ -53,3 +53,34 @@ This ring appears to be a [[[ring of meld into stone]]] (allowing the wearer to 
 
 This ring appears to be a [[[ring of major energy resistance]]] (fire) until the established condition is met.
 -----
+**Ring of Elemental Command (Metal)**
+* [[[Lead Blades]]] (unlimited use)
+* [[[Effortless Armor]]] (unlimited use)
+* [[[Heat Metal]]] (2/day)
+* [[[Resist Energy]]] (unlimited use, self-only)
+* [[[Rusting Grasp]]] (1/day)
+* [[[Blade Barrier]]] (1/week)
+
+This ring appears to be a [[[ring of effortless armor]]] until the established condition is met.
+-----
+**Ring of Elemental Command (Water)**
+* [[[Create water]]] (unlimited use)
+* [[[Water breathing]]] (unlimited use)
+* [[[Water walk]]] (unlimited use)
+* [[[Wall of ice]]] (once per day)
+* [[[Ice storm]]] (twice per week)
+* [[[Control water]]] (twice per week)
+
+This ring appears to be a [[[ring of water walking]]] until the established condition is met.
+-----
+**Ring of Elemental Command (Wood)**
+* [[[Gravity Bow]]] (unlimited use)
+* [[[Warp Wood]]] (unlimited use)
+* [[[Protection from Arrows]]] (unlimited use; self only)
+* [[[Burst of Nettles]]] (2/day)
+* [[[Elemental Body I]]] (1/day; wood only)
+* [[[Fibrous Root Strike]]] (1/week)
+
+This ring appears to be a [[[ring of protection from arrows]]] until the established condition is met.
+__Construction__
+[[[Forge Ring]]], 1st, 2nd, 3rd, 4th, and 6th spell of the appropriate elemental type; **Cost** 100,000 gp; **Craft** 20,000
