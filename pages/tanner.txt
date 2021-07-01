@@ -9,8 +9,11 @@ __Defense__
 **HP** 10 (1d8+2)
 __Offense__
 **Speed** 30 ft. 
-
+**Spell-Like Abilities** (CL 1st; caster check +1)
+1/day-[[[detect thoughts]]] (W-DC)
+__Statistics__
 **Str** 8, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 12
+**Skills** [[[Deception]]] +3, [[[Sense Motive]]] +2
 
 
 Skilled: You gain a +2 racial bonus on Deception and Sense Motive checks.
