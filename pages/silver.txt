@@ -3,8 +3,4 @@ title:Silver
 A complex process involving metallurgy and alchemy can bond silver to a weapon made of steel so that it bypasses the damage reduction of creatures such as lycanthropes.
 
 **Hardness** 8; **Hit Points** 10 per inch
-
-||~ Type of Item||~ Item Price Modifier||
-||Ammunition||+2 gp per item||
-||Light weapon||+20 gp||
-||One-handed weapon, or one head of a double weapon||+90 gp||
+**Weapon Base Cost:** 20 gp
