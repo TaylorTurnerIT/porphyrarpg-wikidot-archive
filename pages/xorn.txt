@@ -1,7 +1,7 @@
 title:Xorn
 **Xorn (CR 6)**
 Medium [[[outsider]]] ([[[earth]]])
-**Init** 10; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 24
+**Init** 10; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 20
 __Defense__
 **AC** 21, flat-footed 21 
 (+11 natural)
@@ -16,14 +16,12 @@ __Statistics__
 **Base Atk** +7; **CMB** +10; **CMD** 20 (22 vs. trip)
 **Combat Maneuvers** +4 bull rush
 **Feats** [[[Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Toughness]]]
-**Skills** [[[Athletics]]] +13, [[[Intimidate]]] +10, [[[Knowledge]]] (dungeonering) +10, [[[Perception]]] +14, [[[Stealth]]] +10, [[[Survival]]] +10
+**Skills** [[[Athletics]]] +13, [[[Intimidate]]] +10, [[[Knowledge]]] (dungeonering) +10, [[[Perception]]] +10, [[[Stealth]]] +10, [[[Survival]]] +10
 **Languages** Common, Terran
 __Ecology__
 **Environment** Realms Within ([[[Lithanos]]])
 **Organization** solitary, pair, or cluster (3–6)
 **Treasure Value** 2,000 gp (precious metals, gems, and magic gems or jewelry only)
-__Special Abilities__
-**All-Around Vision (Ex)** A xorn sees in all directions at the same time, giving it a +4 racial bonus on Perception checks. A xorn cannot be flanked.
 
 Strange creatures as big around as they are tall, xorns have little interest in natives of [[[Porphyra]]]—except for the gems and precious metals they might be carrying. Lurking beneath the surface for what might seem long stretches of time to humans, a xorn might wait months, even years, for the right treat to come along, assaulting the being carrying its favorite meal, such as a certain gemstone or the right sort of silver. Adventurers who frequent regions inhabited by xorns often carry with them small chunks of raw ore or relatively inexpensive gemstones or crystals to use as bribes. While the price of a gemstone or piece of metal is often in direct proportion to the object's flavor and desirability as a meal, most xorns are quite gluttonous and prefer quantity over quality when it comes to food
 
