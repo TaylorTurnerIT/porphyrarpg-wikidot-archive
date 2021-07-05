@@ -12,7 +12,8 @@ __Offense__
 **Melee** bite +2 (1d6+1 plus trip)
 __Statistics__
 **Str** 13, **Dex** 15, **Con** 15, **Int** 2, **Wis** 12, **Cha** 6
-**Base Atk** +1; **CMB** +2 (+6 [[[trip]]]); **CMD** 14 (18 vs. trip)
+**Base Atk** +1; **CMB** +2; **CMD** 14
+**Combat Maneuvers** [[[+4 trip]]]
 **Feats** [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Perception]]] +9, [[[Stealth]]] +7, [[[Survival]]] +1
 **SQ** [[[camouflage]]]
