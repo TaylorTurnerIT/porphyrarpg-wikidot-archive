@@ -10,9 +10,9 @@ __Defense__
 **Immune** cold
 __Offense__
 **Speed** 40 ft., climb 30 ft.
-**Melee** 2 claws +9 (1d6+4 plus chill)
+**Melee** 2 claws +9 (1d6+4 plus [[[chill]]])
 **Space** 10 ft.; **Reach** 10 ft.
-**Special Attacks** [[[chill]]] (1d6 cold), frightful gaze, rend (2 claws, 1d6+6 plus chill)
+**Special Attacks** [[[chill]]] (1d6 cold), frightful gaze, rend (2 claws, 1d6+6 plus [[[chill]]])
 __Statistics__
 **Str** 19, **Dex** 12, **Con** 15, **Int** 9, **Wis** 12, **Cha** 10
 **Base Atk** +6; **CMB** +11; **CMD** 22
