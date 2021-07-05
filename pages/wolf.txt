@@ -1,10 +1,7 @@
 title:Wolf
-**Wolf**
-//This powerful canine watches its prey with piercing yellow eyes, darting its tongue across sharp white teeth.//
-
 **Wolf (CR 1)**
 Medium [[[animal]]]
-**Init** +2; **Senses** [[[low-light vision]]], [[[scent]]]; Notice 19
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; Notice 19
 __Defense__
 **AC** 14, flat-footed 12 
 (+2 Dex, +2 natural)
