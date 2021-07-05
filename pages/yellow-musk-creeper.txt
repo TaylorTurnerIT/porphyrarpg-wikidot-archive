@@ -16,6 +16,7 @@ __Offense__
 __Statistics__
 **Str** 17, **Dex** 15, **Con** 16, **Int** —, **Wis** 11, **Cha** 8
 **Base Atk** +2; **CMB** +5; **CMD** 17 (can't be tripped)
+**SQ** [[[camouflage]]]
 __Ecology__
 **Environment** forest, jungle, underground
 **Organization** patch (creeper plus 1–6 [[[yellow-musk-zombie|yellow musk zombies]]])
