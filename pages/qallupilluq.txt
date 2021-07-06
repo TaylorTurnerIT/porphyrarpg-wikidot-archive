@@ -22,7 +22,7 @@ __Statistics__
 **Str** 20, **Dex** 14, **Con** 19, **Int** 13, **Wis** 15, **Cha** 14
 **Base Atk** +8; **CMB** +13; **CMD** 25
 **Combat Maneuvers** +4 grapple
-**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Lightning Reflexes]]], [[[Stand Still]]]
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Lightning Reflexes]]], [[[Lunge]]]
 **Skills** [[[Athletics]]] +12, [[[Knowledge]]] (nature) +9, [[[Perception]]] +13, [[[Stealth]]] +13, [[[Survival]]] +13
 **Languages** Aklo, Aquan, Common, Giant
 __Ecology__
