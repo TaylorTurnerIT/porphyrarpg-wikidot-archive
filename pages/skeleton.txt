@@ -20,6 +20,8 @@ Skeletons are the animated bones of the dead, brought to unlife through foul mag
 
 **Type:** The creature's type changes to undead. It retains any subtype except subtypes that indicate kind. It does not gain the augmented subtype. It uses all the base creature's statistics and special abilities except as noted here.
 
+**Senses** The creature loses vision-based senses and gains [[[lifesense]]]. 
+
 **Armor Class:** Natural armor bonus changes as follows:
 
 ||~ Skeleton Size||~ Natural Armor Bonus||
