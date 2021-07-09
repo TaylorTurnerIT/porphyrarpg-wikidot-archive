@@ -1,0 +1,42 @@
+title:Non Player Characters
+**Non-Player Characters**
+Non-player characters serve many different roles in the game. Some are able companions who join heroes on their quests or seek their failure, and some are transitory characters designed to assist or hamper the PCs. When using non-player characters (NPCs) as a gamemaster there are essentially two different approaches based upon the needs of the campaign.
+-----
+**1) Able Companions**
+If an NPC is intended to be a longstanding able companion to the heroes or a significant opponent, they should be developed as heroic characters using the same rules that the player characters use with the following exceptions.
+
+• Able companions always use the default array for their statistics.
+• Able companions start with 1/3 the wealth as PCs for levels above 1st level.
+-----
+**2) Transitory Characters**
+If an NPC is intended to only support or interact with characters for a short period of time then you do not need to develop a full statistics block for the NPC. Instead we focus instead on the key role of the NPC and concentrate on those important aspects.
+The most important thing to consider is that transitory characters are not going to be around a long time so you don't need to invest a lot of time in their creation. Mostly, you just need a quick character guideline. Here are two models you could use:
+
+__Combat NPC__
+An NPC that is mostly going to be used in combat like a town guard, tribal warrior, or thug should be focused on combat. In general, we use these statistics based on the CR of the encounter:
+
+• Init 12
+• AC is based on the character’s gear
+• Saves = +1 per CR
+• HP = 7 x CR
+• They have two attack bonuses CR +2 , and CR +0 (for melee and ranged attacks in any order). Damage gets a bonus of + 1/2 CR
+• Spellcasters have a caster check of CR +2
+• CMB CR +2; CMD CR + 12
+• They gain 1 feat per two CR
+• Skills any skill at +CR bonus
+• Equipment as needed
+• Add appropriate self-contained class abilities like sneak attack or channel energy
+
+-----
+**Skilled NPC**
+An NPC that is going to mostly be used in skill-based scenarios such as a merchant, or a wizened sage should be focused on skills. In general, we use these statistics based on the average party level (APL):
+
+• Init 10
+• AC is based on the character’s gear.
+• HP = APL x 4
+• Saves = +1/2 per APL
+• They have one attack bonus if needed at APL / 2. They get no damage bonus
+• CMB APL/2; CMD (APL/2) + 10
+• They gain one Skill Focus feat or Item Creation feat per 2 APL
+• Skills: any skills you want at APL + 5
+• Equipment as needed
