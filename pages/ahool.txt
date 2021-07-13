@@ -15,44 +15,24 @@ __Offense__
 **Special Attacks** [[[rend]]] (2 claws, 2d6+10), snapping bite
 **Spell-Like Abilities** (CL 12th; caster check +12)
 3/day—[[[hide from animals]]] (W-DC 11), [[[vanish]]]
-Statistics
-Str 24, Dex 17, Con 18, Int 13,Wis 14, Cha 11
-Base Atk +12; CMB +20; CMD 33
-CombatManeuvers +4 grapple
-Feats Flyby Attack, Hover, Improved Critical (bite), IronWill, Power Attack, Skill
-Focus (Perception)
-Skills Acrobatics +18, Perception +23, Survival +17
-Languages Ahool, Common (can't speak)
-Ecology
-Environment forests, ruins
-Organization solitary or pair
-Treasure Value 4,250 gp
-Special Abilities
-Snapping Bite (Ex)When the ahool successfully grabs with its bite or deals damage
-with its bite attack to a creature it has grappled, the creature takes an additional
-1d4 points of Dexterity damage.This damage is precision damage.
-Ahools are an ancient, primitive species resembling a cross between giant bats and
-apes.These savage predators make their homes in jungle regions, typically near the
-sites of ancient ruins. Some believe these ruins once belonged to whatever society
-created ahools, while others hold that the flying beasts caused the collapses of
-those civilizations.Though an ahool cannot speak the dominant language of its
-region, it understands it. Ahools bully other indigenous intelligent creatures into
-placating them with offerings of food and treasure, particularly gems, which the
-creatures covet.
-Ahools prefer hunting at night, when they can take prey by surprise.They favor
-the flesh of intelligent creatures but will eat just about anything if food is scarce.
-Ahools' large, fanged mouths are their most dangerous weapons, allowing the
-beasts to quickly incapacitate victims by crushing their spines before carrying
-them off. Ahools also attack with their clawed hind legs and barbed tails, and pay
-little regards to their own wounds, leading many to believe that ahools do not feel
-pain the way normal creatures do.
-Ahools have very little in the way of organized society, and are mostly solitary
-hunters.They can live for centuries, but rarely breed. Fights are common between
-the fiercely territorial female ahools, particularly when it comes to attracting
-wandering males as mates, though such confrontations rarely result in the death of
-either participant.Mated pairs stay together for as long as a female ahool is
-pregnant. After the birth, young ahools are left to fend for themselves, and the
-mated pair immediately disbands.
-A typical adult ahool stands 12 feet tall with a 20-foot wingspan, and weighs 750
-pounds. Its barbed tail can reach up to 6 feet in length. Ahools' fur ranges from a
-deep black to gray, with a few rare cases of completely white or golden coloring.
+__Statistics__
+**Str** 24, **Dex** 17, **Con** 18, **Int** 13, **Wis** 14, **Cha** 11
+**Base Atk** +12; **CMB** +20; **CMD** 33
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Flyby Attack]]], [[[Hover]]], [[[Improved Critical]]] (bite), [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +18, [[[Perception]]] +23, [[[Survival]]] +17
+**Languages** Ahool, Common (can't speak)
+__Ecology__
+**Environment** forests, ruins
+**Organization** solitary or pair
+**Treasure Value** 4,250 gp
+__Special Abilities__
+**Snapping Bite (Ex; precision)** When the ahool successfully grabs with its bite or deals damage with its bite attack to a creature it has grappled, the creature takes an additional 1d4 points of Dexterity damage.
+
+Ahools are an ancient, primitive species resembling a cross between giant bats and apes.These savage predators make their homes in jungle regions, typically near the sites of ancient ruins. Some believe these ruins once belonged to whatever society created ahools, while others hold that the flying beasts caused the collapses of those civilizations.Though an ahool cannot speak the dominant  language of its region, it understands it. Ahools bully other indigenous intelligent creatures into placating them with offerings of food and treasure, particularly gems, which the creatures covet.
+
+Ahools prefer hunting at night, when they can take prey by surprise. They favor the flesh of intelligent creatures but will eat just about anything if food is scarce. Ahools' large, fanged mouths are their most dangerous weapons, allowing the beasts to quickly incapacitate victims by crushing their spines before carrying them off. Ahools also attack with their clawed hind legs and barbed tails,  and pay little regards to their own wounds, leading many to believe that ahools do not feel pain the way normal creatures do.
+
+Ahools have very little in the way of organized society, and are mostly solitary hunters.They can live for centuries, but rarely breed. Fights are common between the fiercely territorial female ahools, particularly when it comes to attracting wandering males as mates, though such confrontations rarely result in the death of either participant.Mated pairs stay together for as long as a female ahool is pregnant. After the birth, young ahools are left to fend for themselves, and the mated pair immediately disbands.
+
+A typical adult ahool stands 12 feet tall with a 20-foot wingspan, and weighs 750 pounds. Its barbed tail can reach up to 6 feet in length. Ahools' fur ranges from a deep black to gray, with a few rare cases of completely white or golden coloring.
