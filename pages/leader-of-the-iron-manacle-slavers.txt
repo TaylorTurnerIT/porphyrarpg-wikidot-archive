@@ -1,0 +1,23 @@
+title:Leader Of The Iron Manacle Slavers
+**Ikenver, Leader of the Iron Manacle Slavers**
+Male [[[half-human]]] [[[fighter]]] 2/[[[rogue]]] 1
+Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
+**Init** +5; **Senses** [[[darkvision]]]; **Notice** 12
+__Defense__
+**AC** 15, flat-footed 14; +2 AC in mountains
+(+4 armor, +1 Dex)
+**HP** 26 (2d10+1d8+6)
+**Fort** +6, **Ref** +3, **Will** +4; +1 vs. fear; **ACP** -1
+__Offense__
+**Speed** 30 ft.
+**Melee** +1 [[[heavy flail]]] +7 (1d10+1/19-20)
+**Ranged** [[[stenchpot]]] +3 (special)
+**Special Attacks** sneak attack +1d6, stamina (4)
+__Statistics__
+**Str** 17, **Dex** 13, **Con** 14, **Int** 12, **Wis** 10, **Cha** 8
+**Base Atk** +2; **CMB** +5; **CMD** 16 (17 vs. intimidation)
+**Feats** [[[Capture]]], [[[Combat Expertise]]], [[[Improved Initiative]]], [[[Weapon Focus]]] (Flails), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +6, [[[Athletics]]] +7, [[[Deception]]] +5, [[[Disable Device]]] +7, [[[Handle Animal]]] +5, [[[Intimidate]]] +10, [[[Perception]]] +4, [[[Sap]]] +8; **ACP** -1
+**SQ** bestial and intimidating, born to the land (mountains), chain fighter, martial training, sacred tattoo
+**Languages** Common, Giant, Orcish
+**Combat Gear** [[[potion of cure light wounds]]] (CL 3rd), [[[potion of enlarge person]]], [[[stenchpot|stenchpots]]] [4]; **Gear** +1 [[[heavy flail]]], headdress (bull’s horns), [[[monk’s outfit]]], [[[mwk]]] [[[chain shirt]]], symbol of [[[Myketa]]], key [c1-12]; **Coins** 26 gp; 3 flake
