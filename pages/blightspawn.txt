@@ -18,43 +18,23 @@ __Offense__
 Constant—[[[freedom of movement]]], [[[pass without trace]]]
 1/day—[[[bestow curse]]] (W-DC 16), [[[blur]]], [[[contagion]]] (F-DC 16), [[[diminish plants]]], [[[gust of wind]]], [[[hold monster]]] (W-DC 17)
 __Statistics__
-Str 23, Dex 18, Con 16, Int 7,Wis 16, Cha 15
-Base Atk +5; CMB +11; CMD 25 (33 vs. trip)
-CombatManuevers +4 grapple
-Feats Flyby Attack, Improved Initiative, Lightning Reflexes, Power Attack
-Skills Acrobatics +14, Athletics +16, Perception +13
-Languages Aklo (can't speak)
-SQ no breath
-Ecology
-Environment marsh
-Organization solitary
-Treasure Value 1,550 gp
-Special Abilities
-Poison (Su; Con) Sting—injury; save F-DC 16 (6 poison damage); effectW(1-4)—
-I(1-4) plus confused for 1 round; cure 2 saves.
-Stagnation Aura (Su; Con) A blightspawn's stagnation aura causes lethargy and
-torpor in those who approach it, sapping their energy and speed.When a creature
-comes within 20 feet of a blightspawn, it must succeed at a DC 16Will save or be
-affected as per the slow spell for as long as the creature remains within the
-blightspawn's aura and for an additional 1d3 rounds after leaving it. Once a
-creature successfully saves against the aura, it is immune to that particular
-blightspawn's aura for 24 hours; otherwise, reentering the aura forces a creature to
-save again. In addition, this aura fouls liquids of all types within the area. A
-creature that drinks anything in a blightspawn's aura (including potions and
-alchemical elixirs) must succeed at a DC 16 Fortitude save or be nauseated for 1d3
-rounds.
-Blightspawn must gestate in the body of a true believer until they're released at the
-host's death or during a ritual, and so are most often found in places where cults
-that worship parasitic demons or devils are strong. To the faithful, being host to an
-immature blightspawn is a great honor, for they believe that when the monster
-bursts from the host's body, the host's consciousness lives on in some way in the
-blightspawn's mind, almost as if the host had reincarnated into the monster.The
-fact that cultists who die giving hideous birth to a blightspawn can't be resurrected
-lends a bit of weight to this notion, even if the blightspawn themselves have
+**Str** 23, **Dex** 18, **Con** 16, **Int** 7, **Wis** 16, **Cha** 15
+**Base Atk** +5; **CMB** +11; **CMD** 25 (33 vs. trip)
+**Combat Manuevers** +4 grapple
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +16, [[[Perception]]] +13
+**Languages** Aklo (can't speak)
+**SQ** no breath
+__Ecology__
+**Environment** marsh
+**Organization** solitary
+**Treasure Value** 1,550 gp
+__Special Abilities__
+**Poison (Su; Con)** Sting—injury; save F-DC 16 (6 poison damage); effectW(1-4)—
+I(1-4) plus [[[confused]]] for 1 round; cure 2 saves.
+**Stagnation Aura (Su; Con)** A blightspawn's stagnation aura causes lethargy and torpor in those who approach it, sapping their energy and speed.When a creature comes within 20 feet of a blightspawn, it must succeed at a DC 16 Will save or be affected as per the slow spell for as long as the creature remains within the blightspawn's aura and for an additional 1d3 rounds after leaving it. Once a creature successfully saves against the aura, it is immune to that particular blightspawn's aura for 24 hours; otherwise, reentering the aura forces a creature to save again. In addition, this aura fouls liquids of all types within the area. A creature that drinks anything in a blightspawn's aura (including potions and alchemical elixirs) must succeed at a DC 16 Fortitude save or be nauseated for 1d3 rounds.
+
+Blightspawn must gestate in the body of a true believer until they're released at the host's death or during a ritual, and so are most often found in places where cults that worship parasitic demons or devils are strong. To the faithful, being host to an immature blightspawn is a great honor, for they believe that when the monster bursts from the host's body, the host's consciousness lives on in some way in the blightspawn's mind, almost as if the host had reincarnated into the monster.The fact that cultists who die giving hideous birth to a blightspawn can't be resurrected lends a bit of weight to this notion, even if the blightspawn themselves have
 nothing to say on the topic.
-A host carrying an immature blightspawn functions normally in all ways until
-the creature emerges—except that the host can pass on new blightspawn to his or
-her children. A blightspawn's gestation can last for decades, and a child separated
-from infected parents might live her entire life without knowing what awaits her
-upon death.When a blightspawn emerges from its host, it is fully grown, although
-its gore-soaked wings can't be used for flight for 1d4 rounds after emerging.
+
+A host carrying an immature blightspawn functions normally in all ways until the creature emerges—except that the host can pass on new blightspawn to his or her children. A blightspawn's gestation can last for decades, and a child separated from infected parents might live her entire life without knowing what awaits her upon death.When a blightspawn emerges from its host, it is fully grown, although its gore-soaked wings can't be used for flight for 1d4 rounds after emerging.
