@@ -55,3 +55,5 @@ Skill descriptions adhere to the following guidelines.
 [[module ListPages category="*" order="title" perPage="150" +tag="skill" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+* [[[Appraising Treasure]]]
