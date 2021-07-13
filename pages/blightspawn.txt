@@ -1,24 +1,23 @@
 title:Blightspawn
-Blightspawn (CR 5)
-Medium aberration
-Init 18; Senses darkvision, scent; Notice 23
-Aura stagnation (20 ft., F-DC 16)
-Defense
-AC 18, flat-footed 14
+**Blightspawn (CR 5)**[[footnote]] [[[Bestiary 5]]] [[/footnote]][[f>image blightspawn-low3.jpg size="medium" title="Art by Matt Morrow"]]
+Medium [[[aberration]]]
+**Init** 18; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 23
+**Aura** stagnation (20 ft., F-DC 16)
+__Defense__
+**AC** 18, flat-footed 14
 (+4 Dex, +4 natural)
-HP 52 (7d8+21); fast healing 3
-Fort +5, Ref +8,Will +8
-DR 5/magic; Immune acid, cold, poison
-Offense
-Speed 30 ft., climb 30 ft., fly 50 ft.
-Melee sting +11 (2d6+9/19-20 plus attach and poison)
-Space 5 ft.; Reach 10 ft.
-Special Attacks blood drain (1d2 Constitution)
-Spell-Like Abilities (CL 5th; caster check +7)
-Constant—freedom of movement, pass without trace
-1/day—bestow curse (W-DC 16), blur, contagion (F-DC 16), diminish plants,
-gust of wind, hold monster (W-DC 17)
-Statistics
+**HP** 52 (7d8+21); **fast healing** 3
+**Fort** +5, **Ref** +8, **Will** +8
+**DR** 5/magic; **Immune** acid, cold, poison
+__Offense__
+**Speed** 30 ft., climb 30 ft., fly 50 ft.
+**Melee** sting +11 (2d6+9/19-20 plus [[[attach]]] and [[[poison]]])
+**Space** 5 ft.; **Reach** 10 ft.
+**Special Attacks** blood drain (1d2 Constitution)
+**Spell-Like Abilities** (CL 5th; caster check +7)
+Constant—[[[freedom of movement]]], [[[pass without trace]]]
+1/day—[[[bestow curse]]] (W-DC 16), [[[blur]]], [[[contagion]]] (F-DC 16), [[[diminish plants]]], [[[gust of wind]]], [[[hold monster]]] (W-DC 17)
+__Statistics__
 Str 23, Dex 18, Con 16, Int 7,Wis 16, Cha 15
 Base Atk +5; CMB +11; CMD 25 (33 vs. trip)
 CombatManuevers +4 grapple
