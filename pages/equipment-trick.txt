@@ -6,6 +6,6 @@ You understand how to use equipment in combat.
 -----
 **(Base Atk +6/+11/+16)** Select an additional trick from your equipment’s list
 -----
-[[module ListPages category="*" order="title" perPage="250" tags="equipment trick" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="equipment-trick" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
