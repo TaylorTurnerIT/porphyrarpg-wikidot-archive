@@ -1,0 +1,22 @@
+title:Monk Of The Chain
+**Monk of the Chain**
+Male human ([[[zendiqi]]]-nar) [[[monk]]] 2
+Medium [[[humanoid]]] ([[[human]]])
+**Init** +2; **Notice** 12
+__Defense__
+**AC** 16, flat-footed 14; +2 vs. deists
+(+2 Dex, +2 natural, +2 Wis)
+**HP** 17 (2d10+6)
+**Fort** +4, **Ref** +5, **Will** +2; +2 vs. deists; evasion
+**Resist** fire 5
+__Offense__
+**Melee** unarmed +5 (1d6+3) or flurry +5/+5 (1d6+3) or [[[mwk]]] [[[quarterstaff]]] +5 (1d6+3) or [[[mwk]]] [[[quarterstaff]]] flurry +5/+5 (1d6+3)
+**Special Attacks** death to the divine architects +1 (elf, orc), smell the muhartik, stunning strike (2/day; F-DC 13; stunned 1 round)
+__Statistics__
+**Str** 15, **Dex** 14, **Con** 13, **Int** 8, **Wis** 14, **Cha** 10
+**Base Atk** +2; **CMD** +4; **CMD** 18
+**Feats** [[[Combat Reflexes]]], [[[Deflect Arrows]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +7, [[[Knowledge]]] (religion) +3, [[[Stealth]]] +7
+**SQ** desert runner, infidel destroyers, strength of the Kafir
+**Languages** Common, Old Porphyran
+**Combat Gear**[[[potion of barkskin]]], [[[potion of magic weapon]]]; **Gear** headdress (bull’s horns), [[[monk’s outfit]]], [[[mwk]]] [[[quarterstaff]]], symbol of [[[Kamus]]]; **Coins** 9 pp
