@@ -7,14 +7,14 @@ __Defense__
 (+3 Dex, +10 natural, -1 size)
 **HP** 114 (12d10+48)
 **Fort** +12, **Ref** +11, **Will** +8
-Defensive Abilities ferocity
-Offense
-Speed 20 ft., fly 60 ft.
-Melee bite +18 (2d6+7/19-20 plus grab), 2 claws +18 (1d6+7), tail +13 (1d8+3)
-Space 10 ft.; Reach 5 ft. (10 ft. with claws)
-Special Attacks rend (2 claws, 2d6+10), snapping bite
-Spell-Like Abilities (CL 12th; caster check +12)
-3/day—hide from animals (W-DC 11), vanish
+**Defensive Abilities** [[[ferocity]]]
+__Offense__
+**Speed** 20 ft., fly 60 ft.
+**Melee** bite +18 (2d6+7/19-20 plus grab), 2 claws +18 (1d6+7), tail +13 (1d8+3)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with claws)
+**Special Attacks** [[[rend]]] (2 claws, 2d6+10), snapping bite
+**Spell-Like Abilities** (CL 12th; caster check +12)
+3/day—[[[hide from animals]]] (W-DC 11), [[[vanish]]]
 Statistics
 Str 24, Dex 17, Con 18, Int 13,Wis 14, Cha 11
 Base Atk +12; CMB +20; CMD 33
