@@ -1,0 +1,28 @@
+title:Appraising Treasure
+**Appraising Treasure**
+The //Porphyra Roleplaying Game// doesn’t use the traditional appraise skill. Instead a variety of skills can be used to assess the value of found treasure. Appraising an item is a standard action, whereas determining the most valuable item in a room is a full-round action or more.
+
+* If your check fails by 1-4 points, your valuation will be 20% more or less than the actual value.
+* If your check fails by 5 or more points, your valuation will be wildly inaccurate and up to the whim of your sinister GM.
+
+||~ Appraise DC ||~ Reveals||
+||20 ||The value of a common item.||
+||25 ||Reveals that an item may be magical||
+||+5 ||Item is rare in the region||
+||+10|| Item is unique in the region||
+
+||~ Item ||~ Skill to Use[[footnote]] These are guidelines [[/footnote]]||
+||Animals|| [[[Handle Animal]]], [[[Knowledge]]] (nature)||
+||Armor|| [[[Profession]]] (armorer)||
+||Art ||[[[Profession]]] (artist), [[[Knowledge]]] (history)||
+||Books ||[[[Knowledge]]] (history, local)||
+||Equipment|| [[[Knowledge]]] (local)||
+||Gems ||[[[Profession]]] (gemcutter), [[[Knowledge]]] (dungeoneering)||
+||Magic Items|| [[[Knowledge]]] (arcana), [[[Spellcraft]]]||
+||Magical Knicknacks ||[[[Knowledge]]] (arcana)||
+||Maps ||[[[Knowledge]]] (geography)||
+||Planar Knicknacks|| [[[Knowledge]]] (planes)||
+||Psionic Knicknacks ||[[[Knowledge]]] (psionics)||
+||Religious Knicknacks ||[[[Knowledge]]] (religion)||
+||Special Materials|| [[[Knowledge]]] (dungeoneering), [[[Knowledge]]] (planes)||
+||Weapons ||[[[Profession]]] (weaponsmith)||
