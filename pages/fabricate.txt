@@ -1,0 +1,11 @@
+title:Fabricate
+**Fabricate**
+Transmutation [wood, metal, earth]
+**Type** exotic
+**Casting Time** 1 minute per cubic foot of material
+__Requirements__
+The original material, which costs the same amount as the raw materials required to craft the item to be created, must be present and able to be handled by the spellcaster.
+__Challenges__
+The effort to reshape matter is an act of much will.The caster must make an appropriate profession or knowledge check to effect the transformation. Regardless of whether the ritual is successful the caster takes 1d2 wisdom damage from the mental strain.
+__Practice__
+You convert material of one sort into a product that is of the same material. Creatures or magic items cannot be created or transmuted by the fabricate ritual. The quality of items made by this spell is commensurate with the quality of material used as the basis for the new fabrication. If you work with a mineral, the target is reduced to 1 cubic foot per level instead of 10 cubic feet.
