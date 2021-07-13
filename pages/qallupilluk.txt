@@ -23,36 +23,14 @@ __Statistics__
 **Base Atk** +8; **CMB** +13; **CMD** 25
 **CombatManeuvers** +4 grapple
 **Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Lightning Reflexes]]], [[[Lunge]]]
-Skills Athletics +12, Knowledge (nature) +9, Perception +13, Stealth +13, Survival
-+13
-Languages Aklo, Aquan, Common, Giant
-Ecology
-Environment marine
-Organization solitary, family (2–6 plus 1–4 aquatic monsters)
-Treasure Value 2,600 gp
-Special Abilities
-Cloying Scent (Su; scent) Qallupilluks exude a vaguely sweet and unexpectedly
-pleasant briny scent.This smell comforts and distracts humanoids and animals
-that come within 15 feet of the qallupilluk, causing such creatures to take a –2
-penalty on saves against mind effects.
-Curse of Scales (Su; curse, polymorph; Con) If a qallupilluk grapples aMedium or
-Small humanoid opponent, her target begins transforming into an aquatic
-monster. Starting on the third consecutive round of grappling, the grappled target
-must succeed at a DC 18 Fortitude save every round or fully transform into a
-grindylow, reefclaw, bunyip, merrow, or scrag. Once fully transformed, the creature
-is slavishly devoted to the qallupilluk that created it. If the qallupilluk is slain, the
-creature loses this devotion but remains transformed.The transformation ends
-after 1 hour or if the creature is slain. A qallupilluk can make this transformation
-permanent by performing a ritual that takes 10 minutes and deals 30 points of
-damage to the qallupilluk.
-A qallupilluk is a sinister and much-dreaded haglike denizen of cold seas. An
-ambush predator, she waits near gaps and weak points in the ice and listens for the
-footsteps of creatures above, sometimes humming or tapping on the ice like a
-trapped seal in the hope of drawing the curious within range of her alluring scent.
-When one grabs a victim, she either drowns her prey, saving the body to eat
-later, or transforms her prey into a monstrous servant that she treats as her own
-child—and eventually, as a mate. All qallupilluks are female, but they can
-reproduce with other aquatic monsters.Their offspring are always qallupilluks.
-Qallupilluks may craft hovels or lodges from stone or coral on the seabed. A few
-craft semipermanent homes in the submerged recesses of icebergs.They often
-know fragments of ancient and obscure natural secrets.
+**Skills** [[[Athletics]]] +12, [[[Knowledge]]] (nature) +9, [[[Perception]]] +13, [[[Stealth]]] +13, [[[Survival]]] +13
+**Languages** Aklo, Aquan, Common, Giant
+__Ecology__
+**Environment** marine
+**Organization** solitary, family (2–6 plus 1–4 aquatic monsters)
+**Treasure Value** 2,600 gp
+__Special Abilities__
+**Cloying Scent (Su; scent)** Qallupilluks exude a vaguely sweet and unexpectedly pleasant briny scent.This smell comforts and distracts humanoids and animals that come within 15 feet of the qallupilluk, causing such creatures to take a –2 penalty on saves against mind effects.
+**Curse of Scales (Su; curse, polymorph; Con)** If a qallupilluk grapples a Medium or Small humanoid opponent, her target begins transforming into an aquatic monster. Starting on the third consecutive round of grappling, the grappled target must succeed at a DC 18 Fortitude save every round or fully transform into a grindylow, reefclaw, bunyip, merrow, or scrag. Once fully transformed, the creature is slavishly devoted to the qallupilluk that created it. If the qallupilluk is slain, the creature loses this devotion but remains transformed.The transformation ends after 1 hour or if the creature is slain. A qallupilluk can make this transformation permanent by performing a ritual that takes 10 minutes and deals 30 points of damage to the qallupilluk.
+
+A qallupilluk is a sinister and much-dreaded haglike denizen of cold seas. An ambush predator, she waits near gaps and weak points in the ice and listens for the footsteps of creatures above, sometimes humming or tapping on the ice like a trapped seal in the hope of drawing the curious within range of her alluring scent. When one grabs a victim, she either drowns her prey, saving the body to eat later, or transforms her prey into a monstrous servant that she treats as her own child—and eventually, as a mate. All qallupilluks are female, but they can reproduce with other aquatic monsters.Their offspring are always qallupilluks. Qallupilluks may craft hovels or lodges from stone or coral on the seabed. A few craft semipermanent homes in the submerged recesses of icebergs. They often know fragments of ancient and obscure natural secrets.
