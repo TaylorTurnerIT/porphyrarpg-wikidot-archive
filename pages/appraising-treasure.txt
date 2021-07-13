@@ -4,13 +4,13 @@ The //Porphyra Roleplaying Game// doesn’t use the traditional appraise skill. 
 
 * If your check fails by 1-4 points, your valuation will be 20% more or less than the actual value.
 * If your check fails by 5 or more points, your valuation will be wildly inaccurate and up to the whim of your sinister GM.
-
+-----
 ||~ Appraise DC ||~ Reveals||
 ||20 ||The value of a common item.||
 ||25 ||Reveals that an item may be magical||
 ||+5 ||Item is rare in the region||
 ||+10|| Item is unique in the region||
-
+-----
 ||~ Item ||~ Skill to Use[[footnote]] These are guidelines [[/footnote]]||
 ||Animals|| [[[Handle Animal]]], [[[Knowledge]]] (nature)||
 ||Armor|| [[[Profession]]] (armorer)||
