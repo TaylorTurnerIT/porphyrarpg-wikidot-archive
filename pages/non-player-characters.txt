@@ -28,7 +28,7 @@ An NPC that is mostly going to be used in combat like a town guard, tribal warri
 • Add appropriate self-contained class abilities like sneak attack or channel energy
 
 **Sample Combat NPCs**
-
+* [[[Horned Monks of Tulis]]] (Slavers) [CR 1/2]
 -----
 **Skilled NPC**
 An NPC that is going to mostly be used in skill-based scenarios such as a merchant, or a wizened sage should be focused on skills. In general, we use these statistics based on the average party level (APL):
