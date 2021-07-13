@@ -59,3 +59,8 @@ Skeletons are the animated bones of the dead, brought to unlife through foul mag
 **Organization:** Any.
 
 **Treasure:** Generally none, although sometimes a skeleton's creator arms it with magical armor or weapons.
+-----
+**Sample Skeletons**
+[[module ListPages category="*" order="title" perPage="250" tags="skeleton" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
