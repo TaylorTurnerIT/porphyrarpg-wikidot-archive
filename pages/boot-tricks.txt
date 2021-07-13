@@ -1,0 +1,7 @@
+title:Boot Tricks
+**Boot Tricks**[[footnote]] Dirty Trick Toolkit [[/footnote]]
+You must have the Equipment Trick (boots) feat. A pair of boots refers to any set of footwear that has hard soles. These equipment tricks can be used with either magic or mundane boots.
+
+* Cleat Stomp: When you make a successful unarmed strike against an opponent while wearing a pair of boots with cleats, the target takes 1 point of bleed damage. The bleed damage can be stopped by a successful DC 15 [[[Heal]]] skill check or by magical healing. The effects of this trick stack with other sources of bleed damage but not with other bleed damage dealt by this trick.
+* Heel Crush: When you succeed at a successful dirty trick combat maneuver check against an opponent within melee range, you can crush the target’s foot or similar appendage with your boot heel. Instead of inflicting one of the conditions that can normally be imposed by a dirty trick, you reduce the target’s movement speed by half (to a minimum of 5 feet). You can’t use a dirty trick combat maneuver in this manner against an opponent that is using a movement type other than its land speed, and movement types other than land speeds aren’t affected by this equipment trick. As usual, a creature with a movement speed of 5 feet can’t take a 5-foot step.
+* Sharp Veer: Whenever you use the charge or run action, you can make one 90-degree turn during your movement. You must move at least 10 feet in a straight line after this turn if you are charging.
