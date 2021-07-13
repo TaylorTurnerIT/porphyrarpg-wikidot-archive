@@ -1,0 +1,25 @@
+title:Swarm, Hornet
+**Swarm, Hornet (CR 1)**
+Diminutive [[[vermin]]] ([[[swarm]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 14
+(+2 Dex, +4 size)
+**HP** 11 (2d8+2)
+**Fort** +4, **Ref** +2, **Will** +1
+**Defensive Abilities** swarm traits; **Immune** half damage from slashing and piercing weapons
+__Offense__
+**Speed** 5 ft., fly 40 ft.
+**Melee** swarm (1d6 plus poison)
+**Space** 10 ft. (four, 5-ft. squares shapeable); **Reach** 0 ft.
+**Special Attacks** distraction (F-DC 12), poison
+__Statistics__
+**Str** 1, **Dex** 15, **Con** 12, **Int** —, **Wis** 10, **Cha** 9
+**Base Atk** +5; **CMB** —; **CMD** —
+**SQ** swarm traits, vermin traits
+__Ecology__
+**Environment** forests
+**Organization** solitary, pair, fury (3–6 swarms), maelstrom (7–12 swarms)
+**Treasure Value** none
+__Special Abilities__
+**Poison (Ex; Con)** Swarm—injury; save F-DC 12 (2 poison damage); track Dexterity; effect W(1-4); cure 1 save.
