@@ -1,12 +1,12 @@
 title:Ahool
-**Ahool (CR 9)**[[footnote]] [[[Bestiary 5]]] [[/footnote]][[f>image ahool-low3.jpg size="medium"]][[footnote]] Art by Matt Morrow [[/footnote]]
+**Ahool (CR 9)**[[footnote]] [[[Bestiary 5]]] [[/footnote]][[f>image ahool-low3.jpg size="medium" caption="Art by Matt Morrow"]]
 Large [[[magical beast]]]
 **Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 23
 __Defense__
 **AC** 22, flat-footed 19
 (+3 Dex, +10 natural, -1 size)
-HP 114 (12d10+48)
-Fort +12, Ref +11,Will +8
+**HP** 114 (12d10+48)
+**Fort** +12, **Ref** +11, **Will** +8
 Defensive Abilities ferocity
 Offense
 Speed 20 ft., fly 60 ft.
