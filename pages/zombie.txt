@@ -70,3 +70,8 @@ Although capable of following orders, zombies are more often unleashed into an a
 
 **Special Qualities:** A zombie loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks. A zombie gains the following special quality.
 * **Staggered (Ex):** Zombies have poor reflexes and can only perform a single move actions.
+-----
+**Sample Zombies**
+[[module ListPages category="*" order="title" perPage="250" tags="zombie" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
