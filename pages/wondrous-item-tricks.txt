@@ -1,0 +1,7 @@
+title:Wondrous Item Tricks
+**Wondrous Item Tricks**
+You must have the [[[Equipment Trick]]] (wondrous items) feat to use a trick. You can use these tricks with any wondrous item that can be worn in a specific magic item slot, such as the body or wrists.
+
+* Aura Mastery: Once per day, you can choose a single school of magic represented by one of your wondrous items’ auras; you treat your caster level as 1 higher when casting a single spell of that school. You can make this choice at any time during the day, but you must choose the item (and school) before casting the spell.
+* Counter Dispelling: When a foe attempts a dispel check, such as via dispel magic, against either a wondrous item that you are currently wearing or wielding or a spell effect created by such an item, you can use your ranks in [[[Use Magic Device]]] as the item’s caster level instead of its actual caster level when calculating the dispel check DC. You must be aware of the spell that is being cast and identify it with a successful [[[Spellcraft]]] check in order to receive this benefit.
+* Favored Item: Once per day, you can spend 1 hour practicing with a wondrous item to designate it as your favored item for that day. If the favored item functions for a specific number of rounds or minutes per day greater than 1 round or 1 minute, you increase the maximum number of rounds or minutes it can function that day by an amount equal to half your ranks in [[[Use Magic Device]]] (minimum 1 round).
