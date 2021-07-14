@@ -4,7 +4,7 @@ You understand how to use equipment in combat.
 **Prerequisite:** Base attack bonus +1.
 **Benefit:** Choose a piece of equipment listed below. You know one equipment trick from the options listed under the equipment. 
 -----
-**(Base Atk +6/+11/+16)** Select an additional trick from your equipment’s list
+**(Base Atk +6/+11/+16)** Select an additional, available trick from your equipment’s list.
 -----
 [[module ListPages category="*" order="title" perPage="250" tags="equipment-trick" separate="no"]]
 # [[[%%name%%|%%title%%]]]
