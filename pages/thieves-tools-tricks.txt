@@ -1,0 +1,7 @@
+title:Thieves' Tools Tricks
+**Thieves’ Tools Tricks**[[footnote]] [[[Dirty Tricks Toolkit]]] [[/footnote]]
+You must have the [[[Equipment Trick]]] (thieves tools) feat to use a trick.
+
+* Dirty Pick: You don’t take any penalties for using a set of thieves’ tools as an improvised melee weapon. A set of thieves’ tools used as an improvised weapon deals 1d3 points of piercing damage. Additionally, when you attempt a dirty trick combat maneuver check to impose the blinded condition with a set of thieves’ tools, you don’t provoke an attack of opportunity. Masterwork thieves’ tools grant a +1 enhancement bonus on attack rolls and combat maneuver checks for these purposes.
+* Let Myself In: Whenever you succeed at a [[[Disable Device]]] check to unlock an object that requires a move action to open, such as a door, you can immediately open that object as a free action instead.
+* Ranged Chicanery: You can use [[[mage hand]] to attempt [[[Disable Device]]] and [[[Sleight of Hand]]] checks at range. Working at a distance increases the normal skill check DC by an amount equal to 5 + 1 for every 5 feet the range is greater than 25 feet. You can’t take 10 or 20 on this check. Any object manipulated must weigh 5 pounds or less. If you also possess the ranged legerdemain class feature, you no longer increase the skill check DC by 5 while using [[[Disable Device]]] and [[[Sleight of Hand]]] at range.
