@@ -7,7 +7,7 @@ Evocation [radiant, wood]
 **Range** (50 ft./level)
 **Area** all creatures within a 30-ft.- radius burst
 **Duration** instantaneous 
-**Saving Throw** Will partial (see text)
+**Saving Throw** Reflex partial (see text)
 **Spell Resistance** Yes 
 
 Perhaps no light shines with more power or is more intense than the light of the elemental planes itself. With this spell, the caster summons a portion of this otherworldly light to weaken and inflict damage upon undead and powerful outsiders. All undead creatures and two additional subtypes of outsiders suffer 1d3 points of radiant damage per caster level (maximum 25d3). Those creatures that have a particular vulnerability to sunlight takes half again as much (+50%) damage, based on the type of creature you’re affecting. The spell also inflicts a secondary effect based on the type of creature affected: 
