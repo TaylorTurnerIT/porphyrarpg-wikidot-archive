@@ -1,0 +1,15 @@
+title:Demodand
+**Demodand Subtype:** Demodands are outsiders who stalk the Hills of Heresy consuming or recruiting the souls of those who accumulated too much disapproval from their faith. Unless otherwise noted in a creature's entry, demodands possess the following traits.
+
+* **Immune:**  acid, poison
+* **Resist:** cold 10, fire 10
+* **Faith-Stealing Strike (Su; Cha):** When a demodand's natural attack or melee weapon damages a creature with the faith class ability, that creature must make a Will saving throw or be unable to cast any spells for 1 round. Once a creature makes this save, it is immune to further faith-stealing strikes from that particular demodand for 24 hours.
+* **Heretical Soul (Ex)** All demodands gain a +4 bonus on saving throws against spells cast by those with the faith class ability. In addition, any attempts by these casters to scry on a demodand. The caster can see the scryed area normally, but the demodand simply does not appear.
+* **Summon (Sp; Cha):** Demodands share the ability to summon others of their kind, typically another of their type or a small number of less powerful demodands.
+* **Attacks:** Demodand’s natural weapons, as well as any weapon it wields, are treated as a +4 enhancement bonus for the purpose of overcoming DR.
+* **Languages:** Abyssal, Celestial, Common
+-----
+**Demodands of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="demodand" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
