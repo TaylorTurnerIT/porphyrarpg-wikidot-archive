@@ -1,0 +1,7 @@
+title:Bull Rush Strike
+**Bull Rush Strike (Critical)**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+Your critical hits can push back your foes.
+**Prerequisites:** [[[Improved Bull Rush]]], base attack bonus +9.
+**Benefit:** Whenever you score a critical hit with a melee attack, you can push your opponent back, in addition to the normal damage dealt by the attack. If your attack roll or confirmation roll exceeds your opponent’s CMD, you may push your opponent back as if from the bull rush combat maneuver. You do not need to move with the target if successful. This does not provoke an attack of opportunity.
+-----
+**(BAB +12)** Upon scoring a critical hit, you may add your CMB bonus to bull rush to confirm your critical hit and push back your opponent.
