@@ -45,19 +45,6 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Amaelianesses]]]||Farmers, healers, artisans||[[[healing-domain|Healing]]], [[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[sun-domain|Sun]]]||Longspear||Positive||
-||[[[A’sevelix]]]||Dragons, executioners, iconoclasts||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[war-domain|War]]]||Scythe||Negative||
-||[[[Jassisifrax]]]||Writers, missionaries, orators||[[[art-domain|Art]]], [[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[sun-domain|Sun]]]||Bladed scarf||Either||
-||[[[Kekissendri]]]||Anarchists, assassin guilds, rebels	|| [[[community-domain|Community]]], [[[liberation-domain|Liberation]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Scimitar||Either||
-||[[[Ressiheksis]]]||Ascetics, scholars, seers||[[[fate-domain|Fate]]],  [[[knowledge-domain|Knowledge]]], [[[rune-domain|Rune]]], [[[void-domain|Void]]]||Quarterstaff||	Either||
-||[[[Sessenaileama]]]||Arsonists, martyrs, soldiers||[[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[fire-domain|fire]]], [[[night-domain|Night]]]	||Greatsword ||Negative||
-||[[[Solekniamendra]]]||Saboteurs, burrowing creatures, lepers|| [[[disease-Domain|Disease]]], [[[destruction-domain|Destruction]]], [[[earth-domain|Earth]]], [[[night-domain|Night]]]||Knucke axe||Negative||
-||[[[Vestrivissia]]]||Adventurers, gamblers, thieves||	[[[luck-domain|Luck]]], [[[glory-domain|Glory]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Rapier||Positive||
-||[[[Y’malikorim]]]||Alchemists, constructs, craftsmen||	[[[artifice-domain|Artifice]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]], [[[trickery-domain|Trickery]]]||Light hammer||Either||
-||[[[Y’Tinasni]]]||Artists, astrologers, madmen	||[[[art-domain|Art]]],  [[[Madness-domain|Madness]]], [[[water-domain|Water]]], [[[void-domain|Void]]]||	Morningstar	||Either||
-||[[[Zaelendris]]]||Ghosts, undertakers, necromancers||[[[death-domain|Death]]], [[[magic-domain|Magic]]], [[[repose-domain|Repose]]], [[[undead-domain|Undead]]]||Light pick||Either||
-||[[[Zelasindrillis]]]||Bards, flyers, illuminati, wanderers||[[[air-domain|Air]]], [[[magic-domain|Magic]]], [[[nobility-domain|Nobility]]], [[[travel-domain|Travel]]]||	Composite longbow||	Either||
 
 -----
 ++ Psychopomp Ushers
@@ -65,15 +52,6 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Anguta]]]||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
-||[[[Anubis]]]||Anpur, gnolls, zendiqi||	[[[death-domain|Death]]], [[[protection-domain|Protection]]], [[[repose-domain|Repose]]], [[[war-domain|War]]]||Flail||	Either||
-||[[[Black Crow]]]||Disaffected youth, oracles, victims of crime, tengu||	[[[art-domain|Art]]], [[[death-domain|Death]]],[[[Madness-domain|Madness]]], [[[night-domain|Night]]]||	Shortbow	||Either||
-||[[[Ereshkigal]]]||	Cultists, exiled drow, the elderly	||[[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[liberation-domain|Liberation]]], [[[time-domain|Time]]]||	Battleaxe	||Either||
-||[[[The Ghost in the Machine]]]||Artificers, boggles, tinker gnomes, technologists||	[[[artifice-domain|Artifice]]], [[[death-domain|Death]]], [[[knowledge-domain|Knowledge]]], [[[metal-domain|Metal]]]||Gnome pincher||	Either||
-||[[[The Guedia]]]||Non-zendiqi Porphyrans, brujo	||[[[charm-domain|Charm]]], [[[community-domain|Community]]], [[[death-domain|Death]]], [[[pleasure-domain|Pleasure]]]||	Monk’s spade	||Either||
-||[[[Hecate]]]||Iskandari, Jheriaks, witches||[[[death-domain|Death]]], [[[deism-domain|Deism]]], [[[magic-domain|magic]]], [[[plant-domain|Plant]]]||Dagger||	Either||
-||[[[Hermes]]]||Iskandari, Jheriaks, merchants||[[[death-domain|Death]]], [[[rune-domain|Rune]]], [[[travel-domain|Travel]]], [[[trickery-domain|Trickery]]]||Longsword||	Either||
 -----
 **Pantheon of the Snowy Lands**
 The gods of the snowy lands of Porphyra are a small pantheon worshipped by a relatively few beings, though they are scattered over a fairly wide area. They are nominally subservient to the Psychopomp Usher Anguta, who has considerable standing among the faiths of Porphyra, and as such, have made some small increases in followers in the south. Still, Sedna is ambitious enough to someday supplant Anguta as leader of the pantheon and become a greater god though possibly not a psychopomp, but a deity of all beings under the sea. 
@@ -92,10 +70,3 @@ As such, the pantheon of the snowy lands is:
 [[module ListPages category="*" order="title" perPage="250" tags="snowy-lands +faith" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
-
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Anguta]]]||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
-||[[[Anningan]]]||unmarried youths, adlet||[[[courage-domain|Courage]]], [[[fear-domain|Fear]]], [[[night-domain|Night]]], [[[renewal-domain|Renewal]]]||[[[Chakram]]]||negative||
-||[[[Malina]]]||married tribesfolk||[[[charm-domain|Charm]]], [[[community-domain|Community]]], [[[pleasure-domain|Pleasure]]], [[[sun-domain|Sun]]]||[[[torch]]]||positive||
-||[[[Sedna]]]||those who depend on the sea for food||[[[creation-domain|Creation]]], [[[elementalism-domain|Elementalism]]], [[[Repose-domain|Repose]]], [[[scalykind-domain|Scalykind]]]||[[[Unarmed Strike]]]||either||
-||[[[Tulok]]]||loners, the elderly||[[[cold-domain|Cold]]], [[[nobility-domain|Nobility]]], [[[retribution-domain|Retribution]]], [[[void-domain|Void]]]||[[[Net]]]||negative]]]||
