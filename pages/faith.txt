@@ -6,19 +6,16 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 ++ Archdevils
 
 [[module ListPages category="*" order="title" perPage="250" tags="archdevil +faith" separate="no"]]
-# [[[%%name%%|%%title%%]]]
+* [[[%%name%%|%%title%%]]]
 [[/module]]
 
-||~ Name	||~ Worshippers||~ 	Domains||~ 	Weapon||~ 	Energy||
-||[[[Duchess Hadriel]]]||Unmarried female aristocrats, social climbers, bureaucrats||	[[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[retribution-domain|Retribution]]], [[[trickery-domain|Trickery]]]||	Sickle||	Negative||
-||[[[Duke Ibolis]]]||	Hermits, misanthropes, schizophrenics	||[[[fear-domain|Fear]]], [[[night-domain|Night]]], [[[time-domain|Time]]], [[[void-domain|Void]]]||	any (selected at 1st level)	||Negative||
-||[[[Duke Mastema]]]||	Gladiators, mercenaries, privateers||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[strength-domain|Strength]]], [[[war-domain|War]]]||	Trident and net||	Negative||
-||[[[Duke Melektus]]]	||Architects, doctors, courtiers and sadists, necromancers||[[[healing-domain|Healing]]], [[[disease-domain|Disease]]], [[[dream-domain|Dream]]], [[[undead-domain|Undead]]]	||Lance	||Either||
-||[[[Lord Sathax]]]||All devil-worshippers, lawful evil rulers and aristocrats||[[[knowledge-domain|Knowledge]]], [[[mind-domain|Mind]]], [[[nobility-domain|Nobility]]], [[[strength-domain|Strength]]]||	Heavy flail	||Negative||
-||[[[Prince Kram-Hotep]]]||Bankers, builders, slavers||[[[artifice-domain|Artifice]]], [[[cold-domain|Cold]]], [[[glory-domain|Glory]]], [[[rune-domain|Rune]]]||Whip	||Negative||
-||[[[The Chained Queen]]]||Police, jailers, bounty hunters||	[[[community-domain|Community]]], [[[dream-domain|Dream]]], [[[chivalry-domain|Chivalry]]], [[[retribution-domain|Retribution]]] ||Garrote||Negative||
 -----
 ++ Demon Lords
+[[module ListPages category="*" order="title" perPage="250" tags="demon-lord +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Ayporos]]]||Addicts, administrators, embezzlers, smugglers||[[[disease-domain|Disease]]], [[[knowledge-domain|Knowledge]]], [[[plant-domain|Plant]]], [[[repose-domain|Repose]]]||	Spear||	Negative||
 ||[[[Balakor]]]||Living ghouls, necromancers, refugees of Bhaal-aak||[[[death-domain|Death]]], [[[Destruction-domain|Destruction]]], [[[Earth-domain|Earth]]], [[[undead-domain|Undead]]]||Light hammer||	Negative||
