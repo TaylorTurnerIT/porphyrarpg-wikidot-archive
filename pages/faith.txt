@@ -20,18 +20,13 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Dervayî]]]||Alien races, femanx||[[[knowledge-domain|Knowledge]]], [[[night-domain|Domain]]], [[[scalykind-domain|Scalykind]]], [[[void-domain|Void]]]||Rapier||Either||
-||[[[Douhaja Zmieja]]]||Merfolk, skum, undines||[[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||Harpoon||Negative||
-||[[[Id Shidiin]]]||City dwellers||[[[artifice-domain|Artifice]]], [[[luck-domain|Luck]]], [[[Madness-domain|Madness]]], [[[Scalykind-domain|Scalykind]]]||Dagger||	Either||
-||[[[Mangkon]]]||Chosen ones, selected followers||	[[[community-domain|Community]]], [[[healing-domain|Healing]]], [[[rune-domain|Rune]]], [[[Scalykind-domain|Scalykind]]]||Tonfa||	Positive||
-||[[[The Nameless Hunger]]]||Kobolds, lizardfolk, and serpentfolk||[[[air-domain|Air]]], [[[night-domain|Night]]], [[[porphyran-domain|Porphyran]]], [[[scalykind-domain| Scalykind]]]||Battleaxe||	Negative||
-||[[[Olha Pasom]]]||	Elves and half-elves||	[[[mind-domain|Mind]]], [[[newgod-domain|NewGod]]], [[[scalykind-domain|Scalykind]]], [[[war-domain|War]]]||Elven Curveblade||	Positive||
-||[[[The Porphyrite Wyrm]]]||Magi dragons, spellcasters||[[[magic-domain|magic]]], [[[porphyran-domain|Porphyran]]], [[[Scalykind-domain|Scalykind]]], [[[trickery-domain|Trickery]]]||Spear||Negative||
-||[[[Umhlaba]]]||Barbarian tribes||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]]||Greatclub||Either||
 -----
 ++ Elemental Lords
+[[module ListPages category="*" order="title" perPage="250" tags="elemental-lord +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
 ||~ Name||~ Worshippers||~ Domain||~ Weapon||~ Energy||
 ||[[[Apieca Merista]]]||Cultists, eco-terrorists||[[[disease-domain|Disease]]], [[[healing-domain|Healing]]], [[[repose-domain|Repose]]], [[[wood-domain|Wood]]]||Lance||Either||
 ||[[[Ashamar Shining]]]||Glassblowers, gemcutters||[[[artifice-domain|Artifice]]], [[[fire-domain|Fire]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]]||Blowgun||Either||
