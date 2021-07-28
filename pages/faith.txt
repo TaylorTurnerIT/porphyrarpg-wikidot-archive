@@ -39,23 +39,12 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Cthulhu]]]||Zif, artists, dreamers, visionaries||[[[art-domain|Art]]], [[[death-domain|Death]]], [[[dream-domain|Dream]]], [[[madness-domain|Madness]]]||dagger||Negative||
-||[[[Dagon]]]||Fishermen, sailors, deep ones||[[[community-domain|Community]]], [[[nobility-domain|Nobility]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||trident||positive||
-||[[[Hastur]]] || Actors, astronomers, patriarchs, poets|| [[[charm-domain|Charm]]], [[[madness-domain|Madness]]], [[[rune-domain|Rune]]], [[[trickery-domain|Trickery]]]||rapier||negative||
-||[[[Ithaqua]]]||cannibals, exiles, cold-themed monsters ([[[yeti]]], [[[wendigo]]])|| [[[air-domain|Air]]], [[[death-domain|Death]]], [[[travel-domain|Travel]]], [[[weather-domain|Weather]]]||[[[Hand axe]]]||negative||
-||[[[Nyarlathotep]]]|| Scientists, thinkers, community leaders||[[[artifice-domain|Artifice]]], [[[charm-domain|Charm]]], [[[knowledge-domain|Knowledge]]], [[[time-domain|Time]]]|| light mace||negative||
-||[[[Shub-Niggurath]]]||Rustics, druids, recluses|| [[[animal-domain|Animal]]], [[[disease-domain|Disease]]], [[[healing-domain|Healing]]], [[[plant-domain|Plant]]]|| scythe||positive||
-||[[[Tsathoggua|Tsathoggua (Bokrug)]]]|| Grippli, Sikayans, visionaries|| [[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[night-domain|Night]]], [[[renewal-domain|Renewal]]]|| unarmed strike|| positive||
-||[[[Yig]]]|| Serpentfolk, lizardfolk, warriors||[[[earth-domain| Earth]]], [[[mind-domain|Mind]]], [[[Scalykind-domain|Scalykind]]], [[[war-domain|War]]] ||hand crossbow||negative||
-||[[[Yog-Sothoth]]]|| Wizards, seekers, thieves||[[[fate-domain| Fate]]], [[[liberation-domain|Liberation]]], [[[magic-domain|Magic]]], [[[void-domain|Void]]]||chakram||positive||
-
-
-
-
 -----
 ++ Protean Lords
+[[module ListPages category="*" order="title" perPage="250" tags="protean-lord +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Amaelianesses]]]||Farmers, healers, artisans||[[[healing-domain|Healing]]], [[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[sun-domain|Sun]]]||Longspear||Positive||
 ||[[[A’sevelix]]]||Dragons, executioners, iconoclasts||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[war-domain|War]]]||Scythe||Negative||
