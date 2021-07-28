@@ -21,7 +21,7 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 [[/module]]
 
 -----
-++ Elemental Lords
+++ Elemental Lords (By Element)
 [[module ListPages category="*" order="title" perPage="250" tags="elemental-lord +faith" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
