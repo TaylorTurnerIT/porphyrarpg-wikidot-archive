@@ -27,6 +27,37 @@ Undine player characters are defined by class levels- they do not possess racial
 **From //Heroes of the Siwathi Desert//**
 As strange as it may seem that an aquatic race should hail from a area dominated by deep, harsh desert, undines are now, more than ever, movers and shakers in the Deserts of Siwath. The Siwath is bordered on two sides by the ocean; Hyena Bay to the northwest, and the vast Coast of Bones to the south. Each large oasis in the desert is also attended, traditionally, by a muhit pilgrim (muhit being the traditional name of undines in Old Porphyran) from an old, old pact from pre-Calling days. A visit from the muhit was a great honor in the old days of the elementalists, and they were an essential part of the War effort, coordinating with kinfolk in the Rainbow Isles, infiltrating pale-skin camps with their abilities, and providing sustenance for troops in the hot wadis of the desert battlefields. Only the attacks on their offshore cities brought undines from the the battlefields, to defend them, and so the elementalists fell to the twopronged attack by the invading deists.
 
-Muhit -Siwathi undines-still make their pilgrimages to Lake Targ on the borders of the Glass Sea, and to the designated oases in the deep desert. Some of martial mind and vengeful memory join zendiqi bands of raiders, usually in a support role- but some hailing from
-Hyena Bay are reviving the cult of The Poison Wave, or hiring themselves out to the anpur in navigating and plumbing the depths of the Oliti in the north. Undines also have been found proficient in navigating border raids into The Pyynian Coast, through the pestilent
-jungle and its many pools, streams and swamps. The children of the ancient and powerful marids always know that the seas will welcome them, even if the land is especially hostile to their kind.
+Muhit -Siwathi undines-still make their pilgrimages to Lake Targ on the borders of the Glass Sea, and to the designated oases in the deep desert. Some of martial mind and vengeful memory join zendiqi bands of raiders, usually in a support role- but some hailing from Hyena Bay are reviving the cult of The Poison Wave, or hiring themselves out to the anpur in navigating and plumbing the depths of the Oliti in the north. Undines also have been found proficient in navigating border raids into The Pyynian Coast, through the pestilent jungle and its many pools, streams and swamps. The children of the ancient and powerful marids always know that the seas will welcome them, even if the land is especially hostile to their kind.
+-----
+**Undine, Arctic (Bergmen)**[[footnote]] Into the Arctic [[/footnote]]
+Undines of the Sea of Ithreia and the northern reaches of the Lost Sea are known as Bergmen, as they live on large, carved floating icebergs. They occasionally come to land to trade, especially in the short northern summer, but always return to their iceberg homes, the largest of which are elaborately tunneled and chambered. The largest of these ice-colonies are ruled by ice giants and are of a decidedly predatory nature, using the skills of those megabeings and magic of undine mages and clerics to draw sailing traders to their doom, to be thereafter looted. Bergmen are noted for wearing the skins of ocean-fish, elaborately sewn together into bizarre costumes. Bergmen are consummate fishermen, and are especially skilled at retrieving goods from shipwrecks, either of days gone by or engineered by their leaders. They get along well with Sikayans, but Pasakoyani are terrified of them, accusing them of allegiance with the horrid qallupilluk. Bergmen and orcam dislike each other intensely, though there is an uneasy truce between their races.
+Bergmen are not particular about their religious leanings, with Sedna, Ice Tyrant, and Ithreia being equally popular amongst berg-clans.
+
+**Undine Racial Characteristics**
+Arctic undine are defined by their class levels— they do not possess racial Hit Dice. As an arctic undine, you have the following racial
+characteristics.
+* **+2 Dexterity, +2Wisdom, -2 Strength:** You are supple as a wave, and have seen much, but your strength is as water.
+* **Elemental-kin:** You are a humanoid with the [[[planar]]] subtype.
+* **Medium:** You are aMedium creature and have no bonuses or penalties based on size.
+* **Base Speed:** You have a base speed of 30 ft., and a swim speed of 30 ft.
+* **Darkvision:** You can see in areas of low-light and darkness without penalty.
+* **Elemental Resistance:** You gain resist cold 5.
+* **Hatred of Angels (Ex):** You gain +1 to attack rolls against non-elemental outsiders.
+* **Memories of the Violence (Ex):** You can choose one of the human, michê, or orcam subtypes. You gain a +2 racial bonus to
+damage against the chosen subtype. 
+* **Spell-Like Ability (Sp; Cha):** You can use [[[frostbite]]] 1/day as a spell-like ability.
+* **Cold Magic (Sp):** If you have a spell list, you have access to all spells with the cold descriptor and cast them at +1 caster level.
+* **Languages:** You begin play speaking Old Porphyran and Aquan. If you have a high Intelligence score you can choose from the
+following: Arboreal, Auran, Common, Ignan, Koinkin, and Terran 
+-----
+**Racial Names**
+Arctic undines long ago realized the reverence that northern humans had for the sea and water in general. To give them an edge in surviving in the midst of their conquered foes (Sikoyans) and those who conquered them (Deists) they traditionally take versions of the names of water-themed gods, beings, and folk-heroes. 
+
+> Angu (for Anguta), Athi, Duru, Ithrey, Labna, Sluu, Turso, Velmo, Vodya, Zaebna (for Sedna, goddess of the Dead)
+-----
+**Racial Traits**
+These traits are specifically for undine PCs, usable by other races only at the GM’s discretion.
+
+**Cold Sea Dweller:** Once, before they were needed for the War, undines lived in peaceful cities beneath the frigid waters of the Eastern Cold Sea. You gain a +2 bonus to save vs. the cold descriptor.
+
+**Whiteout:** When the air is full of water, your elemental blood allows you to blend with your surroundings and become one with the precipitation. In areas of nonmagical fog, rain, snow, or similar conditions (such as the spray of a waterfall), you gain the effects of concealment, but with a miss chance of 10%. If the precipitation would already grant you concealment, the miss chances stack.
