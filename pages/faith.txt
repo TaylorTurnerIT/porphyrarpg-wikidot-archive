@@ -33,35 +33,13 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-||[[[Aleria]]]||Gardeners, healers, lovers||[[[charm-domain|Charm]]], [[[healing-domain|Healing]]], [[[plant-domain|Plant]]], [[[pleasure-domain|Pleasure]]]||Starknife||Positive||
-||[[[Chiuta]]]||River and seaside dwellers||[[[animal-domain|Animal]]], [[[plant-domain|Plant]]], [[[repose-domain|Repose]]], [[[scalykind-domain|Scalykind]]]||Sickle||Either||
-||[[[Eshsalqua]]]||Entertainers, gangsters, lawyers ||[[[art-domain|Art]]], [[[newgod-domain|NewGod]]], [[[trickery-domain|Trickery]]], [[[void-domain|Void]]]||Switchblade||Negative||
-||[[[Fenris Kul]]]||Madmen, suicidal fanatics, terrorists||[[[destruction-domain|Destruction]]], [[[fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[trickery-domain|Trickery]]]||Battleaxe||Negative||
-||[[[Ferrakus]]]||Earthbound races, miners, stonecrafters||[[[fire-domain|Fire]]], [[[luck-domain|Luck]]], [[[newgod-domain|NewGod]]], [[[strength-domain|strength]]]||Heavy pick||Either||
-||[[[Gerana]]]||Honest citizens, knights, rulers||[[[deism-domain|Deism]]], [[[earth-domain|Earth]]], [[[glory-domain|Glory]]], [[[nobility-domain|Nobility]]]||Warhammer||Positive||
-||[[[Ithreia]]]|| Druids, fishermen, hunters||[[[air-domain|Air]]], [[[animal-domain|Animal]]], [[[water-domain|Water]]], [[[weather-domain|Weather]]]||Pilum||Either||
-||[[[Kamus]]]|| Merchants lords, slavers, xenophobes ||[[[artifice-domain|Artifice]]], [[[deism-domain|Deism]]], [[[sun-domain|Sun]]], [[[travel-domain|Travel]]]||Spiked chain||Negative||
-||[[[Linium]]]||Craftsmen, lawmakers, wizards||[[[artifice-domain|Artifice]]], [[[fire-domain|Fire]]], [[[mind-domain|Mind]]], [[[rune-domain|Rune]]]||Light hammer||Either||
-||[[[Lyvalia]]]|| Bureaucrats, opportunists, politicians||[[[charm-domain|Charm]]], [[[chivalry-domain|Chivalry]]], [[[retribution-domain|Retribution]]], [[[trickery-domain|Trickery]]]||Fighting fan||Negative||
-||[[[Mâl]]]||Apocalyptic cults, evil druids, mâlites||[[[destruction-domain|Destruction]]], [[[disease-domain|Disease]]], [[[newgod-domain|NewGod]]], [[[plant-domain|Plant]]]||Resin blade (scorpion whip)||Negative||
-||[[[Myketa]]]||Soldiers and their families||[[[community-domain|Community]]], [[[night-domain|Night]]], [[[time-domain|Time]]], [[[war-domain|War]]]||Longspear||Either||
-||[[[Nemyth Vaar]]]|| Fallen knights, mercenaries, outcasts ||[[[death-domain|Death]]], [[[earth-domain|Earth]]], [[[madness-domain|Madness]]], [[[porphyran-domain|Porphyran]]]||Bastard sword||Either||
-||[[[Neria]]]||Advisors, musicians, visionaries||[[[art-domain|Art]]], [[[dream-domain|Dream]]], [[[knowledge-domain|Knowledge]]], [[[luck-domain|Luck]]]||Sling staff||Positive||
-||[[[Nise]]]||Pirates, sailors, soldiers||[[[retribution-domain|Retribution]]], [[[war-domain|War]]], [[[water-domain|Water]]], [[[weather-domain|Weather]]]||Cutlass||Either||
-||[[[Paletius]]]||Bards, scholars, wizards||[[[knowledge-domain|Knowledge]]], [[[magic-domain|Magic]]], [[[rune-domain|Rune]]], [[[sun-domain|Sun]]]||Morningstar||Positive||
-||[[[Rajuk Amon-Gore]]]||Assassins, doomsayers, necromancers||[[[art-domain]]], [[[death-domain|Death]]], [[[disease-domain|Disease]]], [[[undead-domain|Undead]]]||Shortsword||Negative||
-||[[[Rolterra]]]||Rabble rousers, revolutionaries|| [[[liberation-domain|Liberation]]], [[[magic-domain|Magic]]], [[[time-domain|Time]]], [[[travel-domain|Travel]]]||Scythe||Negative||
-||[[[Saren]]]||Druids, foresters, sylvan creatures||[[[animal-domain|Animal]]], [[[charm-domain|Charm]]], [[[plant-domain|Plant]]], [[[renewal-domain|Renewal]]]||Greatclub||Positive||
-||[[[Shade]]]||Assassins, criminals, thieves||[[[death-domain|Death]]], [[[luck-domain|Luck]]], [[[night-domain|Night]]], [[[trickery-domain|Trickery]]]||Kukri||Negative||
-||[[[Shankhil]]]||Farmers, judges, morticians||[[[fate-domain|Fate]]], [[[night-domain|Night]]], [[[repose-domain|Repose]]], [[[sun-domain|Sun]]]||Scizore||Either||
-||[[[Tulis]]]||Slaves, the oppressed, the poor||[[[glory-domain|Glory]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[strength-domain|Strength]]]||Longsword||Positive||
-||[[[Toma Thule]]]||City officials, nobility, paladins||[[[chivalry-domain|Chivalry]]], [[[community-domain|Community]]], [[[glory-domain|Glory]]], [[[nobility-domain|Nobility]]]||Warhammer||Positive||
-||[[[Ul’Ul]]]||Artists, dancers, farmers, madmen||[[[art-domain]]], [[[madness-domain|Madness]]], [[[porphyran-domain|Porphyran]]], [[[weather-domain|Weather]]]||Bladed Scarf||Either||
-||[[[Veiloaria]]]||Adventurers, innkeepers, travelers||[[[air-domain|Air]]], [[[deism-domain|Deism]]], [[[renewal-domain|Renewal]]], [[[travel-domain|Travel]]]||Staff||Positive||
-||[[[Vortain]]]||Addicts, anarchists, drug merchants ||[[[disease-domain|Disease]]], [[[madness-domain|Madness]]], [[[undead-domain|Undead]]], [[[vermin-domain|Vermin]]]||Flail||Negative||
-||[[[Yolana]]]||Freedom fighters, historians, spies||[[[knowledge-domain|Knowledge]]], [[[liberation-domain|Liberation]]], [[[protection-domain|Protection]]], [[[time-domain|Time]]] ||Sai||Positive||
 -----
 ++ Great Old Ones
+[[module ListPages category="*" order="title" perPage="250" tags="great-old-one +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Cthulhu]]]||Zif, artists, dreamers, visionaries||[[[art-domain|Art]]], [[[death-domain|Death]]], [[[dream-domain|Dream]]], [[[madness-domain|Madness]]]||dagger||Negative||
 ||[[[Dagon]]]||Fishermen, sailors, deep ones||[[[community-domain|Community]]], [[[nobility-domain|Nobility]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||trident||positive||
@@ -94,6 +72,10 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 
 -----
 ++ Psychopomp Ushers
+[[module ListPages category="*" order="title" perPage="250" tags="psychopomp-usher +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Anguta]]]||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
 ||[[[Anubis]]]||Anpur, gnolls, zendiqi||	[[[death-domain|Death]]], [[[protection-domain|Protection]]], [[[repose-domain|Repose]]], [[[war-domain|War]]]||Flail||	Either||
@@ -117,6 +99,10 @@ As such, the pantheon of the snowy lands is:
 **[[[Ithaqua]]], the Wind Walker** is among these deities but not of them, a Great Old One partly bound and partly banished who shares the Material environment and many followers of the pantheon.The pantheon of the snowy lands recognize they owe their heritage to Ithaqua, who brought their kayanoi forbears to Porphyra.
 
 **Purple Duck Note:** Anguta’s enmity with the Great Old Ones is quite prominent. Those beings are known for torturing the dead's spirits and not protecting their sanctity. As Anguta awaits his worshipers' death with impassive neutrality, He is not a god that is loved so much as feared.
+
+[[module ListPages category="*" order="title" perPage="250" tags="snowy-lands +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Anguta]]]||Ith’n ya’roo, coastal barbarians, Sikoyans	||[[[animal-domain|Animal]]], [[[death-domain|Death]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||	Hooked axe||	Either||
