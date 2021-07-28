@@ -1,23 +1,13 @@
 title:Aura Of Respect
-Aura of Respect
+**Aura of Respect**
 Necromancy [emotion]
-Level 4 (complex)
-Casting Time 1 standard action
-Components V, S
-Range personal
-Area personal
-Duration 1 minute/level
-SavingThrowWill (special)
-Spell Resistance no
-26
-This spell wreathes the caster in a hard golden
-light that forces those using insidious attacks
-against them into reconsidering. Any attacker
-must make aWill saving throw must roll in order
-to use the following attacks or effects against the
-caster: intimidation attempts, judgment, sneak
-attacks, surgical attacks, pranks, and
-enchantment spells. Failing the saving throw
-means the attack is lost, though each iterative
-attack by the same attacker get their own saving
-throw.
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** personal
+**Area** personal
+**Duration** 1 minute/level
+**SavingThrow** Will (special)
+**Spell Resistance** no
+
+This spell wreathes the caster in a hard golden light that forces those using insidious attacks against them into reconsidering. Any attacker must make a Will saving throw must roll in order to use the following attacks or effects against the caster: intimidation attempts, judgment, sneak attacks, surgical attacks, pranks, and enchantment spells. Failing the saving throw means the attack is lost, though each iterative attack by the same attacker get their own saving throw.
