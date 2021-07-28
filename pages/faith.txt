@@ -4,7 +4,6 @@ All faiths are personified by at least four clerical domains. Some possess more 
 The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below is a table of some of these other worldly forces.
 
 ++ Archdevils
-
 [[module ListPages category="*" order="title" perPage="250" tags="archdevil +faith" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
@@ -15,25 +14,13 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-
-||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
-||[[[Ayporos]]]||Addicts, administrators, embezzlers, smugglers||[[[disease-domain|Disease]]], [[[knowledge-domain|Knowledge]]], [[[plant-domain|Plant]]], [[[repose-domain|Repose]]]||	Spear||	Negative||
-||[[[Balakor]]]||Living ghouls, necromancers, refugees of Bhaal-aak||[[[death-domain|Death]]], [[[Destruction-domain|Destruction]]], [[[Earth-domain|Earth]]], [[[undead-domain|Undead]]]||Light hammer||	Negative||
-||[[[Buer]]]||The dying, the maimed, poachers||[[[animal-domain|Animal]]], [[[healing-domain|Healing]]],[[[renewal-domain|Renewal]]], [[[wood-domain|Wood]]]||Starknife||Negative||
-||[[[The Dark Mistress]]]||Evening Shade assassins, fetchlings, skulks, residents of Shadowlight||	[[[charm-domain|Charm]]], [[[earth-domain|Earth]]], [[[glory-domain|Glory]]], [[[night-domain|Night]]]||Any light slashing weapon||Negative||
-||[[[Gomm-Thog]]]||Bugbears, cave giants, goblins, orcs, trolls||[[[destruction-domain|Destruction]]], [[[strength-domain|Strength]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]||Greatclub||Negative||
-||[[[Karzerothine]]]||	Drow, half-drow, driders, sentient vermin, and those who dwell below.||[[[animal-domain|Animal]]], [[[magic-domain|Magic]]], [[[night-domain|Night]]], [[[vermin-domain|Vermin]]]||Heavy flail	||Negative||
-||[[[Lord of Many Forms]]]||Dopplegangers, oozes, wizards of the transmutation school||[[[liberation-domain|Liberation]]], [[[luck-domain|Luck]]], [[[Madness-domain|Madness]]], [[[trickery-domain|Trickery]]]||Unarmed strike|| Negative||	
-||[[[Morcheox]]]||	Apocalyptics, astronomers, lycanthropes	||[[[fire-domain|fire]]], [[[night-domain|Night]]], [[[travel-domain|Travel]]], [[[void-domain|Void]]]||Bola||Negative||
-||[[[Naehemoth]]]||Berserkers, madmen, seekers of forbidden lore||[[[elementalist-domain|Elementalist]]], [[[Madness-domain|Madness]]], [[[Night-domain|Night]]], [[[Vermin-domain|Vermin]]]||	Machete	||Negative||
-||[[[Pasiphae]]]||	Evil wizards and bards, cheaters and philanderers, trapbuilders, dwarves||[[[artifice-domain|Artifice]]], [[[charm-domain|Charm]]], [[[magic-domain|magic]]], [[[pleasure-domain|Pleasure]]]||	Dwarven double waraxe||	Negative||
-||[[[Pazuzu]]]||Antipaladins, harpies, tengus	||[[[air-domain|Air]]], [[[animal-domain|Animal]]], [[[fear-domain|fear]]], [[[Trickery-domain|Trickery]]]||Longbow||	Negative||
-||[[[Tajam’muhur]]]||Slum dwellers, tribal humanoids, vandals||[[[community-domain|Community]]], [[[destruction-domain|Destruction]]], [[[liberation-domain|Liberation]]],  [[[sun-domain|Sun]]] ||Whip||Negative||
-||[[[Thurin’Waethil]]]||Berbalangs, chupacabras, giant bats, vrolikai, vargouilles||[[[metal-domain|Metal]]], [[[protection-domain|Protection]]], [[[retribution-domain|Retribution]]], [[[war-domain|War]]]||Longsword||Negative||
-||[[[Yog Muan]]] ||	Anti-theists, murderers, species supremacists||[[[death-domain|Death]]], [[[destruction-domain|Destruction]]], [[[newgod-domain|NewGod]]], [[[Scalykind-domain|Scalykind]]]||Any||Negative||
-||[[[Zaqqit]]]||	Antipaladins, fallen nobility, forlarren, giants, turncoats||[[[deism-domain|Deism]]], [[[liberation-domain|Liberation]]], [[[nobility-domain|Nobility]]],  [[[retribution-domain|Retribution]]]||Greatsword||	Negative||
 -----
 ++ Dragon Thanes
+[[module ListPages category="*" order="title" perPage="250" tags="dragon-thane +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
 ||~ Name||~	Worshippers||~	Domains||~	Weapon||~	Energy||
 ||[[[Dervayî]]]||Alien races, femanx||[[[knowledge-domain|Knowledge]]], [[[night-domain|Domain]]], [[[scalykind-domain|Scalykind]]], [[[void-domain|Void]]]||Rapier||Either||
 ||[[[Douhaja Zmieja]]]||Merfolk, skum, undines||[[[destruction-domain|Destruction]]], [[[Scalykind-domain|Scalykind]]], [[[strength-domain|Strength]]], [[[water-domain|Water]]]||Harpoon||Negative||
