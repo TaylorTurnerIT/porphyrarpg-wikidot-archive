@@ -64,3 +64,5 @@ As such, the pantheon of the snowy lands is:
 [[module ListPages category="*" order="title" perPage="250" tags="snowy-lands +faith" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+[[[Other Faiths of the Snowy Lands]]]
