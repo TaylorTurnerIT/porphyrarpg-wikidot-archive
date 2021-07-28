@@ -27,27 +27,12 @@ The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below
 [[/module]]
 
 
-||~ Name||~ Worshippers||~ Domain||~ Weapon||~ Energy||
-||[[[Apieca Merista]]]||Cultists, eco-terrorists||[[[disease-domain|Disease]]], [[[healing-domain|Healing]]], [[[repose-domain|Repose]]], [[[wood-domain|Wood]]]||Lance||Either||
-||[[[Ashamar Shining]]]||Glassblowers, gemcutters||[[[artifice-domain|Artifice]]], [[[fire-domain|Fire]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]]||Blowgun||Either||
-||[[[Banyan Vines]]]||Criminal networks, merchants||[[[community-domain|Community]]], [[[death-domain|Death]]], [[[time-domain|Time]]], [[[wood-domain|Wood]]]||Whip|| Negative||
-||[[[Bireti Stiel]]]||Engineers, miners, smiths||[[[artifice-domain|Artifice]]], [[[community-domain|Community]]], [[[magic-domain|Magic]]], [[[metal-domain|Metal]]]||Warhammer||Positive||
-||[[[Djinnlord Qarryn]]]||Gnolls, slavers, sphinx||[[[air-domain|Air]]], [[[animal-domain|Animal]]], [[[elementalist-domain|Elementalist]]], [[[mind-domain|Mind]]]||Staff||Either||
-||[[[Drothos]]]||Fire giants, pyromaniacs||[[[earth-domain|Earth]]], [[[fate-domain|Fate]]], [[[magic-domain|Magic]]], [[[porphyran-domain|Porphyran]]]||Flambard||Negative||
-||[[[Enor Ashlord]]]||Ash giants, druids, zendiqi||[[[disease-domain|Disease]]], [[[earth-domain|Earth]]], [[[elementalist-domain|Elementalist]]], [[[plant-domain|Plant]]]||Sickle||Either||
-||[[[Firelord Mal’eket]]]||Antipaladins, efreeti, warlords||[[[charm-domain|Charm]]], [[[fire-domain|Fire]]], [[[pleasure-domain|Pleasure]]], [[[porphyran-domain|Porphyran]]]||Falchion||Negative||
-||[[[Greenlord]]]||Renegade elves, kech||[[[glory-domain|Glory]]], [[[protection-domain|Protection]]], [[[rune-domain|Rune]]], [[[wood-domain|Wood]]]||Earthbreaker||Positive||
-||[[[Ice Tyrant]]]||Frost giants, ith’n ya’roo||[[[fear-domain|Fear]]], [[[strength-domain|Strength]]], [[[war-domain|War]]], [[[water-domain|Water]]]||Warhammer||Negative||
-||[[[Kurofu the Shadow]]]||Oni, samsaran, tengu||[[[air-domain|Air]]], [[[death-domain|Death]]], [[[night-domain|Night]]], [[[vermin-domain|Vermin]]]||Chakram||Negative||
-||[[[Lord Grunzol Firestorm]]]||Giants, lizardfolk, nomads||[[[elementalist-domain|Elementalist]]], [[[fire-domain|Fire]]], [[[renewal-domain|Renewal]]], [[[sun-domain|Sun]]]||Spiked armor||Negative||
-||[[[Najim]]]||Derro, sentient oozes||[[[artifice-domain|Artifice]]], [[[earth-domain|Earth]]], [[[knowledge-domain|Knowledge]]], [[[void-domain|Void]]]||Aklys||Either||
-||[[[Poison Wave]]]||Aquatic humanoids, explorers, pirates|| [[[retribution-domain|Retribution]]], [[[travel-domain|Travel]]], [[[water-domain|Water]]], [[[weather-domain|Weather]]]||Harpoon||Negative||
-||[[[Rabisada Redhand]]]||Mad prophets, hermits, scavengers||[[[destruction-domain|Destruction]]], [[[elementalist-domain|Elementalist]]], [[[madness-domain|Madness]]], [[[metal-domain|Metal]]]||Garotte||Either||
-||[[[ssluun|S’sluun]]], the Naga Empress||Naga, royalty, serpentfolk||[[[dream-domain|Dream]]], [[[nobility-domain|Nobility]]], [[[scalykind-domain|Scalykind]]], [[[water-domain|Water]]]||Sawtooth sabre||Either||
-||[[[Sadiya Shifra]]]||Duelists, dancers, high society||[[[art-domain|Art]]], [[[chivalry-domain|Chivalry]]], [[[metal-domain|Metal]]], [[[war-domain|War]]]||Two-bladed sword||Negative||
-||[[[Wind of Jewels]]]||Desert dwellers, nomads, treasure hunters||[[[air-domain|Air]]], [[[healing-domain|Healing]]], [[[luck-domain|Luck]]], [[[repose-domain|Repose]]]||Shuriken||Either||
 -----
 ++ Gods of Porphyra
+[[module ListPages category="*" order="title" perPage="250" tags="newgod +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 ||[[[Aleria]]]||Gardeners, healers, lovers||[[[charm-domain|Charm]]], [[[healing-domain|Healing]]], [[[plant-domain|Plant]]], [[[pleasure-domain|Pleasure]]]||Starknife||Positive||
 ||[[[Chiuta]]]||River and seaside dwellers||[[[animal-domain|Animal]]], [[[plant-domain|Plant]]], [[[repose-domain|Repose]]], [[[scalykind-domain|Scalykind]]]||Sickle||Either||
 ||[[[Eshsalqua]]]||Entertainers, gangsters, lawyers ||[[[art-domain|Art]]], [[[newgod-domain|NewGod]]], [[[trickery-domain|Trickery]]], [[[void-domain|Void]]]||Switchblade||Negative||
