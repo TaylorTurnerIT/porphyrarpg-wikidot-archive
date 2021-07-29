@@ -24,3 +24,14 @@ Ammunition fired from a magic projectile weapon is treated as a magic weapon for
 **Magic Weapons and Critical Hits:** Some weapon special abilities and some specific weapons have an extra effect on a critical hit. On a successful critical roll, apply the special effect, but do not multiply the weapon’s regular damage.
 
 **Special Qualities:** Roll d%. 0–45 indicates that something (a design, inscription, or the like) provides a clue to the weapon’s function, and 46–100 indicates no special qualities.
+-----
+[[tabview]]
+[[tab weapon Special Ability]]
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[tab Specific Magic Weapon]]
+[[module ListPages category="*" order="title" perPage="250" tags="magic-weapon +specific" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
