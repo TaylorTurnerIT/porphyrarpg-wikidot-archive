@@ -88,3 +88,7 @@ These penalties do not stack with themselves, but additional attacks that deal s
 [[module ListPages category="*" order="title" perPage="250" tag="advanced-rogue-talent" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+[[module ListPages category="*" order="title" perPage="250" tag="rogu-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
