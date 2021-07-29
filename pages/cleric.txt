@@ -76,3 +76,8 @@ A cleric who grossly violates the code of conduct required by her faith (or accu
 -----
 **Starting Equipment**
 Below is a starting equipment packs for the clerics based upon their faith.
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="250" tags="cleric-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
