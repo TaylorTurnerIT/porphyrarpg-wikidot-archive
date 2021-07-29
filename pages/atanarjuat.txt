@@ -11,8 +11,3 @@ The average polar hunter's life is harsh and predicated on survival and fear of 
 **Stance of the Mighty Elk (Ex):** At the 4th level, you gain [[[Nimble Moves]]] as a bonus feat. This replaces the bonus feat gained at the 4th level.
 
 **Skilled at the Punching Duel (Ex):** At the 5th level, you must take the Close weapon group when applying Weapon Training 1.
------
-**Archetypes**
-[[module ListPages category="*" order="title" perPage="250" tags="fighter-archetype" separate="no"]]
-* [[[%%name%%|%%title%%]]]
-[[/module]]
