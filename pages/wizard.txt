@@ -81,6 +81,6 @@ If a bonded object is damaged, it is restored to full hit points the next time t
 **Archetypes**
 The following archetypes are available to wizard.
 
-[[module ListPages category="*" order="title" perPage="250" tags="archetype +wizard" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="wizard-archetype" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
 [[/module]]
