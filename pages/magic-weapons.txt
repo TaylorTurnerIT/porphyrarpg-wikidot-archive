@@ -35,3 +35,4 @@ Ammunition fired from a magic projectile weapon is treated as a magic weapon for
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
+[[/tabview]]
