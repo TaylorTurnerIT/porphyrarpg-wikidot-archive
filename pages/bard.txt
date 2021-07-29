@@ -121,3 +121,8 @@ While singing, you can take any action other than music, activating magic items 
 [[/module]]
 [[/tab]]
 [[/tabview]]
+-----
++ Archetypes
+[[module ListPages category="*" order="title" perPage="250" tag="bard-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
