@@ -1,0 +1,9 @@
+title:Qulliq Of Shame
+**Qulliq of Shame (DC 18)**
+Faint necromancy; **CL** 3rd
+**Slot** none; **Price** 3,000 gp; **Weight** 2 lbs.
+__Description__
+An iconic item amongst worshipers of Anningan, a qulliq of shame provides light on command and gives all within 30 ft. the benefit of [[[endure environment]]]. It causes those near it to reflect on their shortcomings, inflicting a -1 penalty on Charisma-based skill checks. This effect can be amplified as a standard action, casting either [[[bane]]] or [[[doom]]] a total of three times per day at the
+direction of the owner. The saving throw for either effect is W-DC 11, but when the moon is out, the save increases to 14.
+__Construction__
+[[[Craft Wondrous Item]]], 1st level necromancy, 1st level abjuration, **Profession** (sculpter) 3 ranks; **Cost** 1,500; **Craft** 300
