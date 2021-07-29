@@ -69,3 +69,8 @@ These are all the class features of the eldritch knight.
 **Spell Diversity:** At 4th, 8th, 12th, 16th, and 20th levels the eldritch knight selects one of the non-racial, non-faith spell descriptors. They add all the spells with the selected descriptor to their spell list. You may still never select healing, positive energy, or negative energy descriptors.
  
 **Armored Spellcaster (Ex):** The eldritch knight no longer suffers any armor check penalty from armor to their caster checks.
+-----
++ Archetypes
+[[module ListPages category="*" order="title" perPage="250" tag="eldritch-knight-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
