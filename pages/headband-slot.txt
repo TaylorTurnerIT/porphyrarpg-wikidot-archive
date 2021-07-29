@@ -1,0 +1,34 @@
+title:Headband Slot
+The headband slot consists of bands, headbands, phylacteries, and other non-head-slot items that can be worn on the head.
+
+Anyone can use a head slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
+
+**Lesser Minor Headband (0 gp - 3,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +lesser-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Minor Headband (4,000 gp - 8,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +greater-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Lesser Medium Headband (9,000 gp - 17,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Medium Headband (18,000 gp - 31,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Lesser Major Headband (32,000 gp - 59,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Greater Major Headband (60,000 gp and up)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Headband +greater-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
