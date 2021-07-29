@@ -3,32 +3,32 @@ These wondrous items do not adhere to a specific slot, and are often carried by 
 
 Anyone can use slotless wondrous items unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
-**Lesser Minor None (0 gp - 3,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +lesser-minor" separate="no"]]
+**Lesser Minor Slotless (0 gp - 3,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Greater Minor None (4,000 gp - 8,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +greater-minor" separate="no"]]
+**Greater Minor Slotless (4,000 gp - 8,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +greater-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Lesser Medium None (9,000 gp - 17,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +lesser-medium" separate="no"]]
+**Lesser Medium Slotless (9,000 gp - 17,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +lesser-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Greater Medium None (18,000 gp - 31,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +greater-medium" separate="no"]]
+**Greater Medium Slotless (18,000 gp - 31,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +greater-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Lesser Major None (32,000 gp - 59,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +lesser-major" separate="no"]]
+**Lesser Major Slotless (32,000 gp - 59,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Greater Major None (60,000 gp and up)**
-[[module ListPages category="*" order="title" perPage="250" tags="+None +greater-major" separate="no"]]
+**Greater Major Slotless (60,000 gp and up)**
+[[module ListPages category="*" order="title" perPage="250" tags="+Slotless +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
