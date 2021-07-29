@@ -1,0 +1,25 @@
+title:Kumaglak (Camp Leader)
+**Kumaglak (Camp Leader) [Eldritch Knight Archetype]**
+Among the tribal bands, the concept of "chief " or "king" is held by the kumaglak, the camp leader whose primary concern is the band's survival and cohesion. A kumaglak is a warrior possessed of magical powers and wears the sacred walrus tooth badge of office, signifying leadership and authority. Only one kumaglak is present in each band, and the angakkuk or some other elder passes the necklace on to their successor. A kumaglak works closely with the tribe's angakkuk for the band's welfare, for if they quarrel, the
+survival of all is at stake.
+
+**Bonus Languages:** The bonus languages available to a kumaglak are Aquan, Common, and Ya'roo. 
+
+**To Serve the Tribe:** Within the north's culture, one must have more levels in kumaglak than in any other class level, though one can multiclass as kumaglak at 2nd level. You exchange [[[Scrutiny]]] as a class skill for [[[Survival]]] as a class skill.
+
+**Brave Leader (Ex):** You must be able to face terrible situations and threats and still act with bravery and wisdom. At the 4th level, you gain a +2 bonus to saves against the fear descriptor. This replaces the first spell diversity. 
+
+**Bearer of the Walrus Tooth (Su; Int):** You wear the walrus tooth necklace as a badge of office. It functions as the magic item listed in that section, with the following powers in possession of a 1st-4th level kumaglak:
+
+* Cast [[[command]]] as a spell-like ability once per day per level, using ½ level (round down).
+* Cast [[[lay of the land]]] 1/day 
+
+From 5th to 8th level:
+* Cast [[[air of authority]]] 1/day per 4 kumaglak levels
+* +1 to Charisma-based skill checks and [[[Survival]]] checks
+
+9th level and higher:
+* [[[dismissal]]] 1/day
+* [[[greater command]]] 1/day per 8 levels
+
+This replaces eldritch bond.
