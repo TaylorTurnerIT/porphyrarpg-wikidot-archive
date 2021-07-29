@@ -1,0 +1,19 @@
+title:Iglaak (Traveling Stranger)
+**Iglaak (Traveling Stranger) [Wizard archetype]**
+Feared and admired at once, the mysterious and hermetic iglaak wanders from camp to camp for support or acquires a small band of idiosyncratic fellows whose minds are also on the magical, eldritch and spiritual. An iglaak lives in another world, a world unseen by those struggling against the elements as they struggle to understand the mystical underpinnings of the universe. Creative and resourceful, they do not depend on the blast heavy tactics of southern wizards and have great contempt for those that come to the northlands intent on conquering with fireball and lightning bolt. It is said that the iglaak construct the isolated inuqsuq, the guiding stone that resembles men, and store their magical power within...
+
+**Bonus Languages:** You may substitute Celestial or Abyssal for one of the bonus languages available to the character because of their race. This replaces the regular bonus languages.
+
+**Taboo Against Destruction (Ex):** The caste of iglaak is forbidden to use evocation spells of any kind, as they are considered too destructive to the environment. You gain [[[Spell Focus]]] as a bonus feat regarding any other magical school at 1st level. This modifies magic school.
+
+**Yuit-ya Mask Ritual (Ex):** At the 3rd level, you may begin to craft mystical masks that give you strange powers. The mask costs 50 gp worth of materials per level and lasts for 1 day. If you possess the [[[Craft Wondrous Item]]] feat, you can spend 100 gp and 10 craft points per level and make the mask a permanent item. Each mask weighs 1 lb per level, has hardness 1, and hp equivalent to level. You may not use tattooed spells while wearing a yuit-ya mask.
+
+* **3rd level:** mask of ice; the iglaak gains resist cold 5 and vulnerability to fire.
+* **5th level:** mossberry mask; all allies within 60 ft. gain fast healing 1 for as many points of healing as the iglaak has levels, per day. If they are currently starving, each point replaces 1 day's worth of food. The wearer suffers a -1 penalty to hit and damage.
+* **7th level:** feather mask; gain DR 1/- for every three iglaak levels; suffer -1 CMB/CMD for every point of DR.
+* **9th level:** walrus -ivory mask; gain spell resistance 11 plus iglaak level plus intelligence modifier. -2 to Reflex saves. 
+* **11th level:** driftwood mask; immune to disease, cast [[[remove disease]]] 3/day, add 1 to number of summon nature's ally creatures summoned once per day per spell level; -6 penalty to Wisdom
+* **13th level:** bear-bone mask; cast [[[banishment]]] 3 times/day. -2 to Will saves.
+* **15th level:** "animal-people" mask; gain the [[[golem constructor]]] magic discovery. Add another type of golem at the 17th and 19th levels. The mask must be worn for the entire period of golem construction. The most iconic golem of the northern people is the tupilaq, and pasakoyani angakkuk can make larger tupilaqs of Medium and even Large size. This replaces magic discovery.
+
+**Northern-Magic Tattooed Spells (Ex):** You keep the formulae of your spells in tattoos on your body, especially your face, arms, and legs. Each cheek and the chin is a unique space for a spell, one for a 0th level spell, one for a 1st level spell, and one for a 2nd level spell (likely once you reach 3rd level). Spell formulae tattooed on your face can be cast as a move action. If the feat [[[Quicken Spell]]] is taken, these spells use up a slot only three levels higher instead of four. This replaces spellbook and Scribe Scroll.
