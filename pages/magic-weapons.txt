@@ -32,7 +32,7 @@ Ammunition fired from a magic projectile weapon is treated as a magic weapon for
 [[/module]]
 [[/tab]]
 [[tab Specific Magic Weapon]]
-[[module ListPages category="*" order="title" perPage="250" tags="magic-weapon +specific" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="magic-weapon" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
