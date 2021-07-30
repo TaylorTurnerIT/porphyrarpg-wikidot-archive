@@ -3,4 +3,4 @@ title:Rapid Reload
 You can reload such ranged weapons with ammunition  quickly.
 **Benefit:** The time required for you to reload a ranged weapon is reduced to by one time step (move actions become free actions and standard actions become move actions). Reloading a ranged weapon still provokes an attack of opportunity.
 -----
-**(BAB +6):** You may reload any range weapon as a free action and do not provoke attacks of opportunity when doing so.
+**(BAB +6):** You may reload any ranged weapon as a free action and do not provoke attacks of opportunity when doing so.
