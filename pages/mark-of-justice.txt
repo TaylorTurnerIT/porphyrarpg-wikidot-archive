@@ -1,0 +1,12 @@
+title:Mark Of Justice
+Mark of Justice
+Necromacy [camp, curse]
+**Level** 5 (exotic)
+**Components** V, S, F (item of faith)
+**Range** touch
+**Target** creature touched
+**Duration** permanent; see text
+**Saving Throw** none
+**Spell Resistance** yes
+
+You mark a subject and state some behavior on the part of the subject that will activate the mark. When activated, the mark curses the subject. Typically, you designate some sort of behavior undesirable to your faith that activates the mark, but you can pick any act you please. The effect of the mark is identical with the effect of [[[bestow curse]]].
