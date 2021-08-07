@@ -5,3 +5,6 @@ Figurines of wondrous power appear to be a miniature statuette of a creature an 
 If a figurine of wondrous power is broken or destroyed in its statuette form, it is forever ruined. All magic is lost, its power departed. If slain in animal form, the figurine simply reverts to a statuette that can be used again at a later time.
 -----
 **Sample Figurines of Wondrous Power**
+[[module ListPages category="*" order="title" perPage="250" tags="figurine-of-wondrous-power" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
