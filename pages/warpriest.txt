@@ -45,6 +45,10 @@ The following are the class features of the warpriest.
 
 Each blessing grants a minor power at 1st level and a major power at 10th level. You can call upon your blessings a number of times per day (in any combination) equal to 3 + 1/2 your warpriest level (to a maximum of 13 times per day at 20th level). Each time you call upon any one of your blessings, it counts against his daily limit. 
 
+[[module ListPages category="*" order="title" perPage="250" tags="blessing" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Bonus Languages:** Your bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his race.
 
 **Faith (Ex):** You select a powerful being to worship, this being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers, though only elemental lords and gods are listed in this book. Each faith grants access to a number of blessings (which defines your code of conduct), proficiency in a favored weapon, and access to either positive or negative energy for channeling (if both are listed for your faith, you must choose one form). 
