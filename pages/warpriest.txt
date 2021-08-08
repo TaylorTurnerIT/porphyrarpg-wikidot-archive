@@ -45,7 +45,7 @@ The following are the class features of the warpriest.
 
 Each blessing grants a minor power at 1st level and a major power at 10th level. You can call upon your blessings a number of times per day (in any combination) equal to 3 + 1/2 your warpriest level (to a maximum of 13 times per day at 20th level). Each time you call upon any one of your blessings, it counts against his daily limit. 
 
-[[module ListPages category="*" order="title" perPage="250" tags="blessing" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="warpriest-blessing" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
