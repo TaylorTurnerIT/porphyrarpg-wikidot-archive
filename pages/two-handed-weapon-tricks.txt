@@ -1,0 +1,8 @@
+title:Two Handed Weapon Tricks
+**Two-Handed Weapon Tricks**
+You can use these tricks while wielding any two-handed weapon.
+
+* **Cleaving Smash:** When you use [[[Cleave]]] and [[[Vital Strike]]], you can add the additional damage from Vital Strike to both your initial and your secondary attacks. 
+* **Crush Armor:** When you deal damage to a foe’s armor with a successful sunder combat maneuver check while using a two-handed weapon, the foe must succeed at a Fortitude save (DC = 10 + 1/2 your base attack bonus + your Strength modifier) or be fatigued for 1 round. If the armor has the broken condition after you damage it, the foe must continue making this save every round until he removes the armor or the armor loses the broken condition. If the armor is destroyed by your sunder attempt, the foe is automatically fatigued for 1 round. The foe cannot become exhausted this way.
+* **Two-Handed Menace:** Capitalizing on the fear inspired by massive weapons, you can take 10 on [[[Intimidate]]] checks even when distracted or in combat.
+* **Warding Weapon:** While you are using the total defense action, fighting defensively, or using [[[Combat Expertise]]], you gain a +1 shield bonus to AC.
