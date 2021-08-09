@@ -5,7 +5,7 @@ Choose one weapon trick option. You can perform weapon tricks in combat when arm
 **Benefit:** Choose weapon listed below. You know one weapon trick from the options listed under the equipment. If a technique mentions a feat by name, you must possess that feat to benefit from the trick.
 -----
 **(Base Atk +6/+11/+16)** Select an additional, available trick from your equipment’s list.
-
+-----
 **Weapon Trick Options**
 [[module ListPages category="*" order="title" perPage="250" tags="weapon-trick" separate="no"]]
 * [[[%%name%%|%%title%%]]]
