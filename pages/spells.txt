@@ -1,4 +1,5 @@
 title:Spells
+**By Spell Level**
 * [[[0th-Level Spells]]]
 * [[[1st-Level Spells]]]
 * [[[2nd-Level Spells]]]
@@ -9,6 +10,15 @@ title:Spells
 * [[[7th-Level Spells]]]
 * [[[8th-Level Spells]]]
 * [[[9th-Level Spells]]]
+-----
+**By Complexity**
+* [[[Simple Spells]]]
+* [[[Complex Spells]]]
+* [[[Exotic Spells]]]
+-----
+**By Descriptor**
+
+
 -----
 * [[[All Spells Alphabetical]]]
 > Progress Report: Pathfinder Roleplaying Game, APG, UC, UM
