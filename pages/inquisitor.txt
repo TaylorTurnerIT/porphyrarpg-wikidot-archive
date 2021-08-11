@@ -14,7 +14,7 @@ Your class skills are [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis), [[[Decept
 -----
 **Table: Inquisitor**
 ||~ Level||~ Base Attack Bonus||~ Fort Save||~ Ref Save||~ Will Save||~ Special||||||||||||||~ Spells per Day||
-||||||||||||~0 ||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+|||||||||||| ||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
 ||1st|| +0|| +2 ||+0|| +2|| Faith, inquisition, judgment 1/day, monster lore, orisons, stern gaze||4 ||1 ||—|| —|| —|| —|| —||
 ||2nd||+1 ||+3|| +0|| +3 ||Cunning initiative, detect creature, track||5|| 2|| —|| —|| —|| — ||—||
 ||3rd|| +2|| +3|| +1 ||+3|| Solo tactics, teamwork feat||6|| 3|| —|| —|| — ||— ||—||
