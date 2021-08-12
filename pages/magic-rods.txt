@@ -7,5 +7,33 @@ Rods are scepter-like devices that have unique magical powers and usually do not
 **Activation:** Details relating to rod use vary from item to item. Unless noted otherwise, you must be holding a rod to use its abilities. See the individual descriptions for specifics.
 
 **Special Qualities:** Roll d%. 01–31 indicates that something (a design, inscription, or the like) provides a clue to its function, and 32– 100 indicates no special qualities. 
+-----
+**Metamagic Rods**
+Metamagic rods hold the essence of a metamagic feat, allowing the user to apply metamagic effects to spells as they are cast. This does not change the spell slot of the altered spell. All the rods described here are use-activated. A caster may only use one metamagic rod on any given spell.
 
-**Metamagic Rods:** Rods in this special category hold the power to grant metamagic feats to a wielder's spells.
+Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day.
+
+**Lesser and Greater Metamagic Rods:** Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower.
+-----
+[[tabview]]
+[[tab Lesser Medium (0 gp - 11,999 gp]]
+[[module ListPages category="*" order="title" perPage="250" tags="rod +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Greater Medium (12,000 gp - 19,999 gp]]
+[[module ListPages category="*" order="title" perPage="250" tags="rod +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Lesser Major (20,000 gp - 49,999 gp]]
+[[module ListPages category="*" order="title" perPage="250" tags="rod +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Greater Major (50,000 gp+]]
+[[module ListPages category="*" order="title" perPage="250" tags="rod +greater-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
