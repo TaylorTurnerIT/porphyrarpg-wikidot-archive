@@ -77,15 +77,56 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 [[/module]]
 [[/tab]]
 [[tab Specific Magic Armor]]
-[[module ListPages category="*" order="title" perPage="250" tags="specific-armor" separate="no"]]
+**Lesser Minor (0 gp - 2,249 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Minor (2,250 gp - 4,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +greater-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Medium (5,000 gp - 9,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Medium (10,000 gp - 15,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Major (16,000 gp - 24,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Major (25,000 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
 [[tab Specific Magic Shield]]
-[[module ListPages category="*" order="title" perPage="250" tags="specific-shield" separate="no"]]
+**Lesser Minor (0 gp - 2,249 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
+**Greater Minor (2,250 gp - 4,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +greater-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Medium (5,000 gp - 9,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Medium (10,000 gp - 15,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Major (16,000 gp - 24,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Major (25,000 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +lesser-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]][[/tab]]
 [[/tabview]]
 
 **Activation:** You benefit from magic armor and shields by wearing them. If armor or a shield has a special ability that the user needs to activate, then the user usually needs to utter the command word.
