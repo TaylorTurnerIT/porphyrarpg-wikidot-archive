@@ -7,7 +7,8 @@ Transmuters use magic to change the world around them.
 * **Telekinetic Fist (Sp):** As a standard action you can strike with a telekinetic fist, targeting any foe within 30 feet as a caster check. The telekinetic fist deals 1d4 points of bludgeoning damage + 1 for every two wizard levels you possess. You can use this ability a number of times per day equal to 3 + your spellcasting modifier.
 
 * **Change Shape (Sp):** At 8th level, you can change your shape for a number of rounds per day equal to your wizard level. These rounds do not need to be consecutive. This ability otherwise functions like [[[beast shape II]]] or [[[elemental body I]]]. At 12th level, this ability functions like [[[beast shape III]]] or [[[elemental body II]]].
------[[tabview]]
+-----
+[[tabview]]
 [[tab 0th level]]
 [[module ListPages category="*" order="title" perPage="250" tags="level0 +transmutation" separate="no"]]
 # [[[%%name%%|%%title%%]]]
