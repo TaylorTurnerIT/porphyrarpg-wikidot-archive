@@ -7,3 +7,5 @@ Evokers revel in the raw power of magic, and can use it to create and destroy wi
 **Force Missile (Sp; force):** As a standard action you can unleash a force missile that automatically strikes a foe, as [[[magic missile]]]. The force missile deals 1d4 points of damage plus the damage from your intense spells evocation power. This is a force effect. You can use this ability a number of times per day equal to 3 + your spellcasting modifier.
 
 **Elemental Wall (Sp; acid, cold, electricity, fire, radiant, sonic):** At 8th level, you can create a wall of energy that lasts for a number of rounds per day equal to your wizard level. These rounds do not need to be consecutive. This wall deals acid, cold, electricity, fire, radiant or sonic damage, determined when you create it. The elemental wall otherwise functions like [[[wall of fire]]].
+-----
++divination
