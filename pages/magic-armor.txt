@@ -39,6 +39,11 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 [[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +5-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**+Price**
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +price" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
 [[/tab]]
 [[tab Shield Special Ability]]
 **+1 Bonus**
@@ -64,7 +69,13 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 **+5 Bonus**
 [[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +5-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
-[[/module]][[/tab]]
+[[/module]]
+-----
+**+Price**
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +price" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
 [[tab Specific Magic Armor]]
 [[module ListPages category="*" order="title" perPage="250" tags="+magic-armor -special-ability" separate="no"]]
 # [[[%%name%%|%%title%%]]]
