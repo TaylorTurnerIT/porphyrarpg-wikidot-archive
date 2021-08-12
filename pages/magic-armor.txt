@@ -104,7 +104,7 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 [[/tab]]
 [[tab Specific Magic Shield]]
 **Lesser Minor (0 gp - 2,249 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-minor" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="specific-shield +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 **Greater Minor (2,250 gp - 4,999 gp)**
