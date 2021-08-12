@@ -1,0 +1,9 @@
+title:Slick
+**Slick (DC 20/25/30) [Armor]**
+Faint/moderate/strong conjuration; **CL** 5th/10th/15th; **Price** +3,750 gp/+15,000 gp/+37,500 gp; 375 craft, 1,500 craft, 3,375 craft
+__Description__
+Slick armor seems coated at all times with a slightly greasy oil. It provides a +5 competence bonus on its wearer’s [[[Escape Artist]]] checks.
+* **(Improved):** As slick, except it grants a +10 competence bonus on [[[Escape Artist]]] checks.
+* **(Greater):** As slick, except it grants a +15 competence bonus on [[[Escape Artist]]] checks.
+__Construction__
+[[[Craft Magic Arms and Armor]]], crafter must have an equivalent number of ranks in [[[Escape Artist]]]
