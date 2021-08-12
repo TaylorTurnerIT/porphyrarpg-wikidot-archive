@@ -98,7 +98,7 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 **Greater Major (25,000 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +lesser-minor" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="specific-armor +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
