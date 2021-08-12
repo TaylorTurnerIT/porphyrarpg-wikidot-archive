@@ -1,4 +1,6 @@
 title:Dragon Spells
+Dragonbloods add dragon spells to their spell lists. Dragon spells are an old form of magic and only have verbal components.
+-----
 [[tabview]]
 [[tab 0th level]]
 [[module ListPages category="*" order="title" perPage="250" tags="level0 +dragon" separate="no"]]
