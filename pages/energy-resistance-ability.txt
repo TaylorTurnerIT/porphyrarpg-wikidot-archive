@@ -1,0 +1,9 @@
+title:Energy Resistance
+**Energy Resistance (DC 18/22/26) [Either]**
+Faint or moderate abjuration; **CL** 3rd/7th/11th; **Price** +18,000 gp/42,000 gp/66,000 gp; 1,800 craft/4,200 craft, 6,600 craft
+__Description__
+A suit of armor or a shield with this property protects against one type of energy and is designed with patterns depicting the element it protects against. The armor absorbs the first 10 points of energy damage per attack that the wearer would normally take.
+* **(Improved):** As energy resistance, except it absorbs the first 20 points of energy damage per attack.
+* **(Greater):** As energy resistance, except it absorbs the first 30 points of energy damage per attack.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 2nd level abjuration spell, 2nd level spell with an energy descriptor
