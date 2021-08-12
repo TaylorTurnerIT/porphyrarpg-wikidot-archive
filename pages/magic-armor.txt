@@ -16,36 +16,55 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 [[tabview]]
 [[tab Armor Special Ability]]
 **+1 Bonus**
-[[module ListPages category="*" order="title" perPage="250" tags="+armor-special-ability +1-bonus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +1-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **+2 Bonus**
-[[module ListPages category="*" order="title" perPage="250" tags="+armor-special-ability +2-bonus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +2-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **+3 Bonus**
-[[module ListPages category="*" order="title" perPage="250" tags="+armor-special-ability +3-bonus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +3-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **+4 Bonus**
-[[module ListPages category="*" order="title" perPage="250" tags="+armor-special-ability +4-bonus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +4-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **+5 Bonus**
-[[module ListPages category="*" order="title" perPage="250" tags="+armor-special-ability +5-bonus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="armor-special-ability +5-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-
 [[/tab]]
 [[tab Shield Special Ability]]
-[[module ListPages category="*" order="title" perPage="250" tags="+magic-shield +special-ability" separate="no"]]
+**+1 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +1-bonus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
+-----
+**+2 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +2-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+3 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +3-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+4 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +4-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+5 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="shield-special-ability +5-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]][[/tab]]
 [[tab Specific Magic Armor]]
 [[module ListPages category="*" order="title" perPage="250" tags="+magic-armor -special-ability" separate="no"]]
 # [[[%%name%%|%%title%%]]]
