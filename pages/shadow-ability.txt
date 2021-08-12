@@ -1,0 +1,9 @@
+title:Shadow
+**Shadow (DC 20) [Armor]**
+Faint/moderate/strong illusion; **CL** 5th/10th/15th; Price +3,750 gp/+15,000 gp/33,750 gp; 375 craft, 1,500 craft, 3,375 craft
+__Description__
+This armor blurs the wearer whenever they try to hide, while also dampening the sound around them, granting a +5 competence bonus on [[[Stealth]]] checks.
+* **(Improved):** As shadow, except it grants a +10 competence bonus on [[[Stealth]]] checks.
+* **(Greater):** As shadow, except it grants a +15 competence bonus on [[[Stealth]]] checks.
+__Construction__
+[[[Craft Magic Arms and Armor]]], crafter must have an equivalent number of ranks in [[[Stealth]]]
