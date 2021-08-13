@@ -1,0 +1,8 @@
+title:Shocking Burst
+**Shocking Burst (DC 27)**
+Moderate evocation; **CL** 12th; **Price** +2 bonus.
+__Description__
+A shocking burst weapon functions as a shock weapon that explodes with electricity upon striking a successful critical hit. In addition to the extra electricity damage from the shock ability, a shocking burst weapon deals an extra 2d10 points of electricity damage on a successful critical hit.
+Even if the shock ability is not active, the weapon still deals its extra electricity damage on a successful critical hit.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 2nd level electricity spell
