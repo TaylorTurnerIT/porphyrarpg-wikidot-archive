@@ -27,13 +27,59 @@ Ammunition fired from a magic projectile weapon is treated as a magic weapon for
 -----
 [[tabview]]
 [[tab Weapon Special Ability]]
-[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability" separate="no"]]
+**+1 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +1-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+2 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +2-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+3 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +3-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+4 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +4-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+5 Bonus**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +5-bonus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**+Price**
+[[module ListPages category="*" order="title" perPage="250" tags="weapon-special-ability +price" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
 [[tab Specific Magic Weapon]]
-[[module ListPages category="*" order="title" perPage="250" tags="magic-weapon" separate="no"]]
+**Lesser Minor (0 gp - 2,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
+**Greater Minor (3,000 gp - 5,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +greater-minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Medium (6,000 gp - 12,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Medium (13,000 gp - 22,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Lesser Major (23,000 gp - 34,999 gp)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+**Greater Major (35,000 gp+)**
+[[module ListPages category="*" order="title" perPage="250" tags="specific-weapon +greater-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]][[/tab]]
 [[/tabview]]
