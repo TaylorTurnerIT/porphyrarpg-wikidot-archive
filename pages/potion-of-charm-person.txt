@@ -1,0 +1,8 @@
+title:Potion Of Charm Person
+**Potion of Charm Person (DC 16)**
+Faint enchantment; **CL** 1st
+**Slot** none; **Price** 50 gp; **Weight** —
+__Description__
+This dull amber liquid has a sweet and subtle alcohol flavor. The drinker of this potion views the next person they see as a trusted friend, if they fail a Will save (DC 11). This feeling of friendship lasts for 1 hour.
+__Construction__
+[[[Brew Potion]]], [[[charm person]]]; **Cost** 25 gp; **Craft** 5
