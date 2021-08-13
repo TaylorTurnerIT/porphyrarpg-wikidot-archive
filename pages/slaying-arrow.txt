@@ -1,0 +1,9 @@
+title:Slaying Arrow
+**Slaying Arrow (DC 28)**
+Strong necromancy; **CL** 13th
+**Slot** none; **Price** 2,282 gp (slaying arrow) or 4,057 gp (greater slaying arrow); **Weight** 1/10 lb.
+__Description__
+This +1 arrow is keyed to a particular type or subtype of creature. If it strikes such a creature, the target must make a DC 18 Fortitude save or take 50 points of damage. When keyed to a living creature, this is a death effect.
+A greater slaying arrow functions just like a normal slaying arrow, but the DC to avoid the death effect is 23 and the arrow deals 100 points of damage if the saving throw is failed.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 6th level death spell (slaying arrow) or Heighten Spell and 6th level death spell (greater slaying arrow); **Cost** 1,145 gp or 2,032 gp; **Craft** 283 (slaying arrow) or 406 (greater slaying arrow)
