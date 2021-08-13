@@ -13,6 +13,8 @@ A suit of armor or a shield may be made of an unusual material. Roll d%: 01–95
 
 A shield cannot have an effective bonus (enhancement plus special ability bonus equivalents) higher than +10. A shield with a special ability must also have at least a +1 enhancement bonus.
 
+**Activation:** You benefit from magic armor and shields by wearing them. If armor or a shield has a special ability that the user needs to activate, then the user usually needs to utter the command word.
+
 [[tabview]]
 [[tab Armor Special Ability]]
 **+1 Bonus**
@@ -128,5 +130,3 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 # [[[%%name%%|%%title%%]]]
 [[/module]][[/tab]]
 [[/tabview]]
-
-**Activation:** You benefit from magic armor and shields by wearing them. If armor or a shield has a special ability that the user needs to activate, then the user usually needs to utter the command word.
