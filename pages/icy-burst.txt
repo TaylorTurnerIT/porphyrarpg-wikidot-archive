@@ -1,0 +1,8 @@
+title:Icy Burst
+**Icy Burst (DC 27)**
+Moderate evocation; **CL** 12th; **Price** +2 bonus.
+__Description__
+An icy burst weapon functions as a frost weapon that also explodes with frost upon striking a successful critical hit. In addition to the extra damage from the frost ability, an icy burst weapon deals an extra 2d10 points of cold damage on a successful critical hit.
+Even if the frost ability is not active, the weapon still deals its extra cold damage on a successful critical hit.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 2nd level cold spell
