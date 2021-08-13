@@ -1,0 +1,8 @@
+title:Potion Of Force Armor
+**Potion of Force Armor (DC 16)**
+Faint abjuration; **CL** 1st
+**Slot** none; **Price** 50 gp; **Weight** —
+__Description__
+This clear liquid is cool to drink but feels oily in your mouth. You gain a +4 bonus to your AC for 1 hour.
+__Construction__
+[[[Brew Potion]]], [[[force armor]]]; **Cost** 25 gp; **Craft** 5
