@@ -1,0 +1,8 @@
+title:Corrosive Burst
+**Corrosive Burst (DC 27)**
+Moderate evocation; **CL** 12th; **Price** +2 bonus.
+__Description__
+A corrosive burst weapon functions as a corrosive weapon that explodes with acid upon striking a successful critical hit. In addition to the extra acid damage from the corrosive ability, a corrosive burst weapon deals an extra 2d10 points of acid damage on a successful critical hit.
+Even if the corrosive ability is not active, the weapon still deals its extra acid damage on a successful critical hit.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 2nd level acid spell
