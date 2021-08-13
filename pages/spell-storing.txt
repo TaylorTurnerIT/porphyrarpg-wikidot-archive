@@ -1,0 +1,7 @@
+title:Spell Storing
+**Spell Storing (DC 27)**
+Strong evocation (plus aura of stored spell); **CL** 12th; **Price** +1 bonus.
+__Description__
+A spell storing weapon allows a spellcaster to store a single targeted spell of up to 3rd level in the weapon. Anytime the weapon strikes a creature and the creature takes damage from it, the weapon can immediately cast the spell on that creature as a free action if the wielder desires. Once the spell has been cast from the weapon, a spellcaster can cast any other targeted spell of up to 3rd level into it. The weapon magically imparts to the wielder the name of the spell currently stored within it.
+__Construction__
+[[[Craft Magic Arms and Armor]]], creator must be a caster of at least 12th level
