@@ -1,0 +1,8 @@
+title:Radiance Burst
+**Radiance Burst (DC 27)**
+Moderate evocation; **CL** 12th; **Price** +2 bonus
+__Description__
+A radiance burst weapon functions as a radiance weapon that explodes with radiant energy upon striking a successful critical hit. In addition to the extra radiant damage from the radiance ability, a radiance burst weapon deals an extra 2d10 points of radiant damage on a successful critical hit.
+Even if the radiance ability is not active, the weapon still deals its extra radiant damage on a successful critical hit.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 3rd level radiant spell
