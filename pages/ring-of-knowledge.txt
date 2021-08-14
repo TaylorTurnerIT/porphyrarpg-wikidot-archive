@@ -1,0 +1,15 @@
+title:Ring Of Knowledge
+**Ring of Knowledge**
+Faint transmutation; **CL** 5th
+**Slot** ring; **Price** 2,500 gp; **Weight** —
+__Description__
+This ring continually grants the wearer a +5 competence bonus on a designated [[[knowledge]]] checks.
+__Construction__
+[[[Forge Ring]]], creator must have 5 ranks in the [[[knowledge]]]; **Cost** 1,250 gp; **Craft** 250
+-----
+This is actually a collection of possible rings keyed to each single knowledge skill, such as:
+
+* ring of arcane knowledge - [[[Knowledge]]] (arcana)
+* ring of dungeon knowledge - [[[Knowledge]]] (dungeoneering)
+
+et cetera
