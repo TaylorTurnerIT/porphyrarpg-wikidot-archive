@@ -1,0 +1,8 @@
+title:Extend Metamagic Rod
+**Extend Metamagic Rod (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** none; **Price** 11,000 gp; **Weight** 5 lbs.
+__Description__
+The wielder can cast up to three spells per day that are extended as though using the [[[Extend Spell]]] feat.
+__Construction__
+[[[Craft Rod]]], [[[Enlarge Spell]]]; **Cost** 5,500 gp; **Craft** 1,100 craft
