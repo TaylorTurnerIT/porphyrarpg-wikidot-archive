@@ -1,0 +1,8 @@
+title:Maximize Metamagic Rod
+**Maximize Metamagic Rod (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** none; **Price** 54,000 gp; **Weight** 5 lbs.
+__Description__
+The wielder can cast up to three spells per day that are maximized as though using the [[[Maximize Spell]]] feat.
+__Construction__
+[[[Craft Rod]]], [[[Maximize Spell]]]; **Cost** 27,000 gp; **Craft** 5,400 craft
