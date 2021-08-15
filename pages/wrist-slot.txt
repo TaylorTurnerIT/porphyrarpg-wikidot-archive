@@ -4,31 +4,31 @@ The wrists slot consists of armbands, bracers, bracelets, gauntlets, manacles, s
 Anyone can use a wrists slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
 **Lesser Minor Wrist (0 gp - 3,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +lesser-minor" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Greater Minor Wrist (4,000 gp - 8,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +greater-minor" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +greater-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Lesser Medium Wrist (9,000 gp - 17,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +lesser-medium" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +lesser-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Greater Medium Wrist (18,000 gp - 31,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +greater-medium" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +greater-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Lesser Major Wrist (32,000 gp - 59,999 gp)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +lesser-major" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Greater Major Wrist (60,000 gp and up)**
-[[module ListPages category="*" order="title" perPage="250" tags="+Wrist +greater-major" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="+Wrists +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
