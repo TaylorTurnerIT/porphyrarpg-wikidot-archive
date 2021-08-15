@@ -1,0 +1,9 @@
+title:Rod Of Steadfast Resolve
+**Rod of Steadfast Resolve (DC 24)**
+Moderate abjuration; **CL** 9th
+**Slot** none; **Price** 38,305 gp; **Weight** 5 lbs.
+__Description__
+This rod functions as a +2 light mace. It takes the form of a light mace with a head in the shape of a clenched fist. While a character wields this rod, it grants all his allies within a 20-foot-radius burst a +2 morale bonus on saving throws against fear and emotion descriptors, or a +4 morale bonus on such saves if the ally is human.
+Once per day as an immediate action, the wielder can activate the rod to allow himself or a single ally within the rod's aura to reroll a failed saving throw against an effect with the fear or emotion descriptor.
+__Construction__
+[[[Craft Rod]]], 1st and 2nd level emotion spells; **Cost** 19,305 gp; **Craft** 3,800
