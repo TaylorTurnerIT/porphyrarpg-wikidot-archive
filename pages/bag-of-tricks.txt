@@ -1,0 +1,18 @@
+title:Bag Of Tricks
+**Bag of Tricks (DC 18/20/24)**
+Faint (gray or rust) or moderate (tan) conjuration; CL 3rd (gray), 5th (rust), 9th (tan)
+**Slot** none; **Price** 3,400 gp (gray); 8,500 gp (rust); 16,000 gp (tan)
+__Description__
+This small sack appears empty. Anyone reaching into the bag feels a small, fuzzy ball. If the ball is removed and tossed up to 20 feet away, it turns into an animal. The animal serves the character who drew it from the bag for 10 minutes (or until slain or ordered back into the bag), at which point it disappears. It can follow any of the commands described in the [[[[Handle Animal]]] skill. Each of the three kinds of bags of tricks produces a different set of animals. Use the following tables to determine what animals can be drawn out of each.
+
+||~ d%||~ Gray Bag||~ Rust Bag||~ Tan Bag||
+||01–30||Bat||Wolverine||Grizzly bear||
+||31–60||Rat||Wolf||Lion||
+||61–75||Cat||Boar||Heavy horse||
+||76–90||Weasel||Leopard||Tiger||
+||91–100||Riding dog||Gorilla||Rhinoceros||
+
+The heavy horse appears with harness and tack and accepts the character who drew it from the bag as a rider.
+Animals produced are always random, and only one may exist at a time. Up to 10 animals can be drawn from the bag each week, but no more than two per day.
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level summon spell (gray), 3rd level summon spell (rust), or 5th level summon spell (tan); **Cost** 1,700 gp/4,250 gp/8,000 gp; **Craft** 340/850 craft/1,600 craft
