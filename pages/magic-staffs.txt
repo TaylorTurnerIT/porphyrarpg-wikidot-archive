@@ -1,0 +1,42 @@
+title:Magic Staffs
+**Staves**
+A staff is a long shaft that stores several spells. Unlike wands, which can contain a wide variety of spells, each staff is of a certain kind and holds specific spells. A staff has 20 charges when created.
+
+**Physical Description:** A typical staff measures anywhere from 4 feet to 7 feet long and is 2 inches to 3 inches thick, weighing about 5 pounds. Most staves are wood, but an exotic few are bone, metal, or even glass. A staff often has a gem or some device at its tip or is shod in metal at one or both ends. Staves are often decorated with carvings or runes. A typical staff is like a walking stick, quarterstaff, or cudgel. It has AC 7, 10 hit points, hardness 5, and a [[[Sap]]] DC of 24.
+
+**Activation:** Staves use the spell trigger activation method. To activate a staff, a character must hold it forth in at least one hand.
+
+**Special Qualities:** Roll d%. A 01–30 result indicates that something (a design, inscription, or the like) provides some clue to the staff ‘s function, and 31–100 indicates no special qualities.
+
+**Using Staves:** Staves use your spellcasting modifier and relevant feats to set the DC for saves against their spells. Unlike with other sorts of magic items, you can use your caster level when activating the power of a staff if it’s higher than the caster level of the staff.
+
+Staves hold a maximum of 20 charges. Each spell cast from a staff consumes one or more charges. When a staff runs out of charges, it cannot be used until it is recharged. Each morning, when you prepare spells, you can also imbue one staff with a portion of your power so long as one or more of the spells cast by the staff is on your spell list and you are capable of casting at least one of the spells. Imbuing a staff with this power restores one charge to the staff, but the caster must forgo one prepared spell or spell slot of a level equal to the highest-level spell cast by the staff. A staff cannot gain more than one charge per day.
+
+A staff can hold a spell of any level. The minimum caster level of a staff is 8th.
+-----
+[[tabview]]
+[[tab Lesser Medium]]
+ (0 gp - 11,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="staff +lesser-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Greater Medium]]
+(12,000 gp - 19,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="staff +greater-medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Lesser Major]]
+(20,000 gp - 49,999 gp)
+[[module ListPages category="*" order="title" perPage="250" tags="staff +lesser-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Greater Major]]
+(50,000 gp+)
+[[module ListPages category="*" order="title" perPage="250" tags="staff +greater-major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
