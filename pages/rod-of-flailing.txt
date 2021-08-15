@@ -1,0 +1,10 @@
+title:Rod Of Flailing
+**Rod of Flailing (DC 24)**
+Moderate enchantment; **CL** 9th
+**Slot** none; **Price** 50,000 gp; **Weight** 5 lbs.
+__Description__
+Upon the command of its possessor, the rod activates, changing from a normal-seeming rod to a +3/+3 dire flail. The dire flail is a double weapon, which means that each of the weapon’s heads can be used to attack.
+Once per day, the wielder can use a free action to cause the rod to grant you a +4 deflection bonus to Armor Class and a +4 resistance bonus on saving throws for 10 minutes. The rod need not be in weapon form to grant this benefit.
+Transforming it into a weapon or back into a rod is a move action.
+__Construction__
+[[[Craft Rod]]], [[[Craft Magic Arms and Armor]]], 1st level emotion spell; **Cost** 25,000 gp; **Craft** 5,000
