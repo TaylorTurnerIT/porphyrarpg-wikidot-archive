@@ -1,0 +1,8 @@
+title:Rod Of Negation
+**Rod of Negation (DC 30)**
+Strong varied; **CL** 15th
+**Slot** none; **Price** 37,000 gp; **Weight** 5 lbs.
+__Description__
+This device negates the spell or spell-like function or functions of magic items. The wielder points the rod at the magic item, and a pale gray beam shoots forth to touch the target device, attacking as a ray (a caster check). The ray functions as a [[[greater dispel magic]]] spell, except it only affects magic items. To negate instantaneous effects from an item, the rod wielder needs to have a readied action. The dispel check uses the rod’s caster level (15th). The target item gets no saving throw, although the rod can’t negate artifacts. The rod can function three times per day.
+__Construction__
+[[[Craft Rod]]], 6rd level evocation spell; **Cost** 18,500 gp; **Crafr** 3,700
