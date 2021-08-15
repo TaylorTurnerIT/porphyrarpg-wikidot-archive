@@ -16,25 +16,25 @@ A staff can hold a spell of any level. The minimum caster level of a staff is 8t
 -----
 [[tabview]]
 [[tab Lesser Medium]]
- (0 gp - 11,999 gp)
+ (0 gp - 17,999 gp)
 [[module ListPages category="*" order="title" perPage="250" tags="staff +lesser-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
 [[tab Greater Medium]]
-(12,000 gp - 19,999 gp)
+(18,000 gp - 27,999 gp)
 [[module ListPages category="*" order="title" perPage="250" tags="staff +greater-medium" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
 [[tab Lesser Major]]
-(20,000 gp - 49,999 gp)
+(28,000 gp - 51,999 gp)
 [[module ListPages category="*" order="title" perPage="250" tags="staff +lesser-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
 [[tab Greater Major]]
-(50,000 gp+)
+(52,000 gp+)
 [[module ListPages category="*" order="title" perPage="250" tags="staff +greater-major" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
