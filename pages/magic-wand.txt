@@ -1,4 +1,4 @@
-title:Wand
+title:Magic Wands
 **Wands**
 Wands are a form of portable, renewable magic that can be used by spellcasters. Wands are empowered to cast a single spell up to fourth level that can be used up to 5 times per day. The price of a wand is based upon the caster level of the wand and the rarity of the spell. The cost of a wand is 1/2 the price in terms of gold and 1/10 the price in terms of craft points. Spells with expensive material components cannot be made into spells.
 
@@ -16,3 +16,22 @@ Wands are a form of portable, renewable magic that can be used by spellcasters. 
 **Physical Description:** A wand is 6 to 12 inches long, 1/4 inch thick, and weighs no more than 1 ounce. Most wands are wood, but some are bone, metal, or even crystal. A typical wand has AC 7, 5 hit points, hardness 5, and a Sap DC of 16.
 
 **Activation:** Wands use the spell trigger activation method. To activate a wand, a character must hold it in hand and point it in the general direction of the target or area. A wand may be used while grappling or while swallowed whole.
+-----
+**Common Wands**
+[[tabview]]
+[[tab Minor (0th - 1st)]]
+[[module ListPages category="*" order="title" perPage="250" tags="wand +minor" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Medium (2nd - 3rd)]]
+[[module ListPages category="*" order="title" perPage="250" tags="wand +medium" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Major (4th)]]
+[[module ListPages category="*" order="title" perPage="250" tags="wand +major" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
