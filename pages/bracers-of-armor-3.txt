@@ -1,0 +1,10 @@
+title:Bracers Of Armor +3
+**Bracers of Armor (DC 22)**
+Moderate conjuration; **CL** 7th
+**Slot** wrists; **Price** 9,000 gp; **Weight** 1 lb.
+__Description__
+These items appear to be wrist or arm guards. They surround the wearer with an invisible but tangible field of force, granting you an armor bonus of +3, just as though you were wearing armor. Both bracers must be worn for the magic to be effective.
+
+Alternatively, bracers of armor can be enchanted with armor special abilities. Special abilities usually count as additional bonuses for determining the market value of an item, but do not improve AC. Bracers of armor cannot have a modified bonus higher than +8. Bracers of armor must have at least a +1 armor bonus to grant an armor special ability.
+__Construction__
+[[[Craft Wondrous Item]]], 1st level force spell, creator’s caster level must be at least two times that of the bonus placed in the bracers, plus any requirements of the armor special abilities; **Cost** 4,500 gp; **Craft** 900 craft
