@@ -1,1 +1,8 @@
 title:Dust Of Sneezing And Chocking
+**Dust of Sneezing and Chocking (DC 22/32)**
+Moderate conjuration; **CL** 10th
+**Slot** none; **Weight** —
+__Description__
+This fine dust appears to be dust of appearance. If cast into the air, it causes those within a 20-foot spread to fall into fits of sneezing and coughing. Those failing a DC 15 Fortitude save take 3d6 points of Constitution damage immediately. Those who succeed on this saving throw are nonetheless disabled by choking (treat as stunned) for 5d4 rounds.
+__Creation__
+[[[dust of appearance]]], [[[dust of tracelessness]]]
