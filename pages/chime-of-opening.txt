@@ -1,0 +1,10 @@
+title:Chime Of Opening
+**Chime of Opening (DC 36)**
+Moderate transmutation; **CL** 11th
+**Slot** none; **Price** 3,000 gp; **Weight** 1 lb.
+__Description__
+A chime of opening is a hollow mithral tube about 1 foot long. When struck, it sends forth magical vibrations that cause locks, lids, doors, valves, and portals to open. The device functions against normal bars, shackles, chains, bolts, and so on. A chime of opening also automatically dispels a [[[hold portal]]] spell or even an [[[arcane lock]]] cast by a spellcaster of lower than 15th level.
+
+The chime must be pointed at the item or gate to be loosed or opened. The wielder can make a caster check against the lock or binding, using the chime’s caster level of 11th. The DC of this check is equal to the [[[Disable Device]]] DC to open the lock or binding. Each sounding only opens one form of locking. A silence spell negates the power of the device. A brand-new chime can be used a total of 15 times before it cracks and becomes useless.
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level dragon spell; **Cost** 1,500 gp; **Craft** 300 craft
