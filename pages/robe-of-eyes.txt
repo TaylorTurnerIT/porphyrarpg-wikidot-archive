@@ -3,12 +3,13 @@ title:Robe Of Eyes
 Moderate divination; **CL** 11th
 **Slot** body; **Price** 120,000 gp; **Weight** 1 lb.
 __Description__
-This valuable garment appears to be a normal robe until it is put on. Its wearer is able to see in all directions at the same moment due to scores of visible, magical eye-like patterns that adorn the robe. She also gains 120-foot [[[darkvision]]].
+This valuable garment appears to be a normal robe until it is put on. Its wearer is able to see in all directions at the same moment due to scores of visible, magical eye-like patterns that adorn the robe. 
 
-   The robe of eyes sees all forms of [[[invisible]]] or ethereal creatures or objects within 120 feet.
+You also gain [[[darkvision]]].
 
-   The wearer of a robe of eyes gains a +10 competence bonus on [[[Perception]]] checks. She retains her Dexterity bonus to AC even when flat-footed, and can’t be flanked. She is not able to avert or close her eyes when confronted by a creature with a gaze attack.
+The robe of eyes sees all forms of invisible or ethereal creatures or objects within 120 feet.
+The wearer of a robe of eyes gains a +10 competence bonus on [[[Perception]]] checks. You retain your Dexterity bonus to AC even when flat-footed, and can’t be flanked. You are not able to avert or close your eyes when confronted by a creature with a gaze attack.
 
-   A [[[light]]] or [[[continual flame]]] spell cast directly on a robe of eyes causes it to be blinded for 1d3 minutes. A [[[daylight]]] spell blinds it for 2d4 minutes.
+A [[[light]]] or [[[continual flame]]] spell cast directly on a robe of eyes causes it to be blinded for 1d3 minutes. A [[[daylight]]] spell blinds it for 2d4 minutes.
 __Construction__
-[[[Craft Wondrous Item]]], any 6th level divination; **Cost** 60,000 gp, 12,000 craft
+[[[Craft Wondrous Item]]], any 6th level divination; **Cost** 60,000 gp; **Craft** 12,000
