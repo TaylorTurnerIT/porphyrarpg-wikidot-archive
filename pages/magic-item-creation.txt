@@ -1,0 +1,75 @@
+title:Magic Item Creation
++ Magic Item Creation
+To create magic items, spellcasters use special feats which allow them to invest money and craft points in an item’s creation.
+
+Note that all items have prerequisites in their descriptions. These prerequisites must be met for the item to be created.
+
+While item creation costs are handled in detail below, note that normally the two primary factors are the caster level of the creator and the level of the spell or spells put into the item. A creator can create an item at a lower caster level than you own, but never lower than the minimum level needed to cast the needed spell.
+
+Magic supplies for items are always half of the base price in gp. For many items, the market price equals the base price. Armor, shields, weapons, and items with value independent of their magically enhanced properties add their item cost to the market price. The item cost does not influence the base price, but it does increase the final market price.
+
+Some items cast or replicate spells with costly material components. For these items, the market price equals the base price plus an extra price for the spell component costs. The cost to create these items is the magic supplies cost plus the costs for the components.
+-----
+++ Magic Item Gold Piece Values
+The easiest way to come up with a price is to compare the new item to an item that is already priced, using that price as a guide. Otherwise, use the guidelines summarized on Table: Estimating Magic Item Gold Piece Values.
+
+**Table: Estimating Magic Item Gold Piece Values**
+||~ Effect||~ Base Price||~ Example||
+||Ability bonus (enhancement)||Bonus squared × 1,000 gp||[[[Belt of incredible dexterity +2]]]||
+||Armor bonus (enhancement)||Bonus squared × 1,000 gp||+1 chainmail||
+||Bonus spell||Spell level squared × 1,000 gp||Pearl of power||
+||AC bonus (deflection)||Bonus squared × 2,000 gp||[[[Ring of protection +3]]]||
+||AC bonus (other)[[footnote]]Such as a luck, insight, sacred, or profane bonus.
+ [[/footnote]]||Bonus squared × 2,500 gp||[[[Ioun stone]]] (dusty rose prism)||
+||Natural armor bonus (enhancement)||Bonus squared × 2,000 gp||[[[Amulet of natural armor +1]]]||
+||Save bonus (resistance)||Bonus squared × 1,000 gp||[[[Cloak of resistance +5]]]||
+||Save bonus (other)[[footnote]]Such as a luck, insight, sacred, or profane bonus.
+ [[/footnote]]||Bonus squared × 2,000 gp||[[[Stone of good luck]]]||
+||Skill bonus (competence)||Bonus squared × 100 gp||[[[Cloak of elvenkind]]]||
+|| Spell resistance||10,000 gp per point over SR 12; SR 13 minimum||[[[Mantle of spell resistance]]]||
+||Weapon bonus (enhancement)||Bonus squared × 2,000 gp||+1 longsword||
+||~ Spell Effect||~ Base Price||~ Example||
+||Command word||Spell level × caster level × 1,800 gp||[[[Cape of the mountebank]]]||
+||Use-activated or continuous||Spell level × caster level × 2,000 gp[[footnote]]If a continuous item has an effect based on a spell with a duration measured in rounds, multiply the cost by 4. If the duration of the spell is 1 minute/level, multiply the cost by 2, and if the duration is 10 minutes/level, multiply the cost by 1.5. If the spell has a 24-hour duration or greater, divide the cost in half.[[/footnote]]||[[Lantern of revealing]]]||
+||~ Special||~ Base Price||~ Adjustment Example||
+||Charges per day||Divide by (5 divided by charges per day)||[[[Boots of teleportation]]]||
+||No space limitation[[footnote]]||An item that does not take up one of the spaces on a body costs double.[[/footnote]]||Multiply entire cost by 2||[[[Ioun stone]]]||
+||Multiple different abilities||Multiply lower item cost by 1.5||[[[Helm of brilliance]]]||
+||Charged (50 charges)||1/2 unlimited use base price||[[[Ring of the ram]]]||
+||~ Component||~ Extra Cost||~ Example||
+||Armor, shield, or weapon||Add cost of masterwork item||+1 composite longbow||
+||Spell has material component cost||Add directly into price of item per charge[[footnote]]If item is continuous or unlimited, not charged, determine cost as if it had 100 charges. If it has some daily limit, determine as if it had 50 charges.
+[[/footnote]]||Scroll of [[[stoneskin]]]||
+
+
+**Multiple Similar Abilities:** For items with multiple similar abilities that don’t take up space on a character’s body, use the following formula: Calculate the price of the single most costly ability, then add 75% of the value of the next most costly ability, plus 1/2 the value of any other abilities.
+
+**Multiple Different Abilities:** Abilities such as an attack roll bonus or saving throw bonus and a spell-like function are not similar, and their values are simply added together to determine the cost. For items that take up a space on a character’s body, each additional power not only has no discount but instead has a 50% increase in price.
+
+**0th-Level Spells:** 0th-level spells should be treated as 1/2 level.
+
+**Other Considerations: ** Once you have a cost figure, reduce that number if either of the following conditions applies:
+
+**Item Requires Skill to Use:** Some items require a specific skill to get them to function. This factor should reduce the cost about 10%.
+
+**Item Requires Specific Class to Use:** Even more restrictive than requiring a skill, this limitation cuts the price by 30%.
+
+Prices presented in the magic item descriptions are the market value, which is generally twice what it costs the creator to make the item.
+-----
+++ Creating Magic Armor
+Creating magic armor has a special prerequisite: The creator’s caster level must be at least three times the enhancement bonus of the armor. If an item has both an enhancement bonus and a special ability, the higher of the two caster level requirements must be met. Magic armor or a magic shield must have at least a +1 enhancement bonus to have any armor or shield special abilities.
+-----
+++ Creating Magic Weapons
+Creating a magic weapon has a special prerequisite: The creator’s caster level must be at least three times the enhancement bonus of the weapon. If an item has both an enhancement bonus and a special ability, the higher of the two caster level requirements must be met. A magic weapon must have at least a +1 enhancement bonus to have any melee or ranged special weapon abilities.
+
+Creating magic double-headed weapons is treated as creating two weapons when determining cost, time, and special abilities.
+-----
+++ Creating Staves
+The materials cost is subsumed in the cost of creation: 400 gp × the level of the highest-level spell × the level of the caster, plus 75% of the value of the next most costly ability (300 gp × the level of the spell × the level of the caster), plus 1/2 the value of any other abilities (200 gp × the level of the spell × the level of the caster). Staves are always fully charged (20 charges) when created.
+-----
+++ Adding New Abilities
+Sometimes, lack of funds or time make it impossible for a magic item crafter to create the desired item from scratch. Fortunately, it is possible to enhance or build upon an existing magic item.
+
+The cost to add additional abilities to an item is the same as if the item was not magical, less the value of the original item. Thus, a +1 longsword can be made into a +2 flaming longsword, with the cost to create it being equal to that of a +2 flaming sword minus the cost of a +1 longsword.
+
+If the item is one that occupies a specific place on a character’s body, the cost of adding any additional ability to that item increases by 50%. For example, if a character adds the power to confer invisibility to you ring of protection +2, the cost of adding this ability is the same as for creating a ring of invisibility multiplied by 1.5.
