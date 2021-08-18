@@ -1,0 +1,7 @@
+title:Adventuring Gear
+**Adventuring Gear**
+Some of the pieces of adventuring gear are described below, along with any special benefits they confer on the user.
+-----
+[[module ListPages category="*" order="title" perPage="250" tags="adventuring-gear" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
