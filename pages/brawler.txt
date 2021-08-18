@@ -1,0 +1,21 @@
+title:Brawler
+**Brawler**
+Deadly even with nothing in her hands, a brawler eschews the fighter's heavy armor and the monk's mysticism, focusing instead on perfecting many styles of brutal unarmed combat. Versatile, agile, and able to adapt to most enemy attacks, a brawler's body is a powerful weapon.
+
+**Role:** Brawlers are maneuverable and well suited for creating flanking situations or dealing with lightly armored enemies, as well as quickly adapting to a rapidly changing battlefield.
+
+**Hit Die:** d10.
+
+**Starting Wealth:**  3d6 × 10 gp (average 105 gp).
+
+||||||||||||||~ Brawler||
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Unarmed Damage||~ 	Special||
+||1st||	+1||	+2||	+2||	+0||	1d6||	Brawler's cunning, martial flexibility, martial training, unarmed strike||
+||2nd	||+2	||+3	||+3	||+0||	1d6||	Bonus combat feat, brawler's flurry ([[[Two-Weapon Fighting]]])||
+||3rd	||+3||	+3||	+3	||+1||	1d6||	Maneuver training 1||
+||4th	||+4	||+4	||+4||	+1||	1d8	||AC bonus +1, knockout 1/day||
+||5th||	+5||	+4||	+4||	+1||	1d8	||Bonus combat feat, brawler's strike (magic), close weapon mastery||
+||6th	||+6||	+5||	+5||	+2||	1d8||	Martial flexibility (swift action)||
+||7th	||+7||	+5	||+5	||+2	||1d8||	Maneuver training 2||
+||8th	||+8	||+6||	+6||	+2||	1d10||	Bonus combat feat||
+||9th	||+9||	+6||	+6	||+3	||1d10	||AC bonus +2, brawler's strike (cold iron and silver)||
