@@ -1,8 +1,8 @@
 title:Crown Of Major Blasting
-**Crown of Blasting, Minor (DC 21)**
-Moderate evocation; **CL** 6th
-**Slot** head; **Price** 6,480 gp; **Weight** 1 lb.
+**Crown of Blasting, Major (DC 32)**
+Strong evocation; **CL** 17th
+**Slot** head; **Price** 23,760 gp; **Weight** 1 lb.
 __Description__
-On command, this simple golden crown projects a blast of [[[searing light]]] (3d8 points of damage) once per day.
+On command, this elaborate golden crown projects a blast of [[[searing light]]] (5d8 maximized for 40 points of damage) once per day.
 __Construction__
-[[[Craft Wondrous Item]]], 3rd level positive energy spell; **Cost** 3,240 gp; **Craft** 648
+[[[Craft Wondrous Item]]], [[[Maximize Spell]]], 3rd level positive energy spell; **Cost** 11,880 gp; **Craft** 2,376
