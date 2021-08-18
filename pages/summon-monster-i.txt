@@ -13,3 +13,16 @@ Conjuration [air, earth, fire, metal, summon, water, wood]
 This spell summons one [[[animal]]] or [[[vermin]]] of CR ½ or less from the Realms Beyond. It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions. You choose which kind of creature to summon, and you can choose a different one each time you cast the spell.
 
    A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them. Creatures summoned using this spell cannot use spells or spell-like abilities that duplicate spells with expensive material components.
+-----
+[[tabview]]
+[[tab Animals]]
+[[module ListPages category="*" order="title" perPage="250" tags="cr1-8 cr1-4 cr1-2 +animal +monster" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Vermin]]
+[[module ListPages category="*" order="title" perPage="250" tags="cr1-8 cr1-4 cr1-2 +vermin +monster" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
