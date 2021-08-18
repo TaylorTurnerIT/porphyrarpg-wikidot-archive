@@ -1,2 +1,7 @@
 title:Aether
 **Aether Subtype:** This subtype is usually used for outsiders with a connection to aether, a "fifth element" formed from a blend between the substance of the Ethereal Plane and the energy of the Elemental Planes.
+-----
+**Creatures of the Aether**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +aether" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
