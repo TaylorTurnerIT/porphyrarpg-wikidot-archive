@@ -1,0 +1,5 @@
+title:Healer
+**Healer (APL 2; Skilled)**
+**Init** 10; **AC** 10, flatfooted 10; **HP** 8; **Saves** +1; **Melee** [[[staff]]] +1 (1d6); **CMB** +1; **CMD** 11; **Feats** [[[Skill Focus]]] (healing); **Skills** [[[Knowledge]]] (nature) +7, [[[Knowledge]]] (religion) +7, [[[Heal]]] +10; **Equipment** [[[alchemist kindness]]] [2], [[[smelling salts]]], [[[healing kit]]], [[[staff]]]
+
+Healers are often available in temples to treat serious injury, disease, or poison when the affliction does not require the intervention of magic.
