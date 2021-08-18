@@ -39,7 +39,7 @@ Enigmons are defined by character class levels and the following racial characte
 * **Defensive Training:** Enigmons gain a +4 dodge bonus to AC against humanoids of the human subtype.
 * **Desert Stride (Ex):** An enigmon moves through nonmagical difficult terrain in desert environments at normal speed. 
 * **Magical Linguist:** Enigmons study languages in both their mundane and supernatural manifestations. Enigmons with this racial trait add +1 to the DC of spells they cast with the language or rune descriptor. They gain a +2 racial bonus on saving throws against such spells. Enigmons with Charisma scores of 11 or higher also gain the following spell-like abilities: 1/day—[[[comprehend languages]]], [[[magic glyph]]], [[[message]]], [[[read magic]]]. The caster level for these effects is equal to the enigmon’s level. 
-* **Spell-Like Ability:** 1/day—[[[endure elements]]] (self only) (caster level equals the enigmon’s character level).
+* **Spell-Like Ability:** 1/day—[[[endure environment]]] (self only) (caster level equals the enigmon’s character level).
 * **Stalker:** [[[Perception]]] and [[[Stealth]]] are always class skills for enigmons.
 * **Weapon Familiarity:** Enigmons are proficient with falchions, longbows (including composite longbows), and shortbows (including composite shortbows).
 * **Languages:** Enigmons begin play speaking Common and Sphinx. Enigmons with high Intelligence scores can choose from the following: Aquan, Auran, Celestial, Giant, Ignan, Infernal, and Terran.
