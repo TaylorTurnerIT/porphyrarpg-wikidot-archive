@@ -3,6 +3,6 @@ title:Serpent Belt
 Faint transmutation; **CL** 5th
 **Slot** belt; **Price** 9,000 gp; **Weight** 1 lb.
 __Description__
-This belt's wearer gains a +4 bonus to all poisons and a +2 bonus on [[[Escape Artist]]] checks. In addition, once per day on command, the belt can be animated as a [[[venomous snake]]] or [[[constrictor snake]]] that obeys the animator's spoken commands for up to an hour. If the animated snake is slain or moves 100 feet away from the animator, the snake reverts into belt form.
+This belt's wearer gains a +4 bonus to all poisons and a +2 bonus on [[[Escape Artist]]] checks. In addition, once per day on command, the belt can be animated as a [[[snake-venomous|venomous snake]]] or [[[snake-constrictor|constrictor snake]]] that obeys the animator's spoken commands for up to an hour. If the animated snake is slain or moves 100 feet away from the animator, the snake reverts into belt form.
 __Construction__
 [[[Craft Wondrous Item]]], 2nd level healing spell, 2nd level summoning spell, 3rd level transmutation;  **Cost** 4,500 gp, 900 craft
