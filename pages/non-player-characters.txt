@@ -50,5 +50,5 @@ An NPC that is going to mostly be used in skill-based scenarios such as a mercha
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-++ XP for Defeating Combat NPCs
+**XP for Defeating Combat NPCs**
 NPCs created as transitory characters are only worth half their listed challenge rating.
