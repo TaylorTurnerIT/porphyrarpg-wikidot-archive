@@ -13,11 +13,11 @@ __Offense__
 **Melee** bite +14 (1d8+6), 2 claws +14 (1d6+6)
 **Spell-Like Abilities** (CL 9th; caster check +17)
 At will—[[[blink]]], [[[invisibility sphere]]], [[[levitate]]], [[[misdirection]]]
-1/day—[[[charm monster]]] (W-DC 18), [[[crushing despair]]] (W-DC 18), [[[dimension door]]], [[[mass-spell|mass]]] [[[bulls-strength|bull's strength]]], [[[mass-spell|mass]]] [[[enlarge person]]]
+1/day—[[[charm monster]]] (W-DC 18), [[[crushing despair]]] (W-DC 18), [[[dimension door]]], [[[mass-spell|mass]]] [[[bull's strength]]], [[[mass-spell|mass]]] [[[enlarge]]]
 __Statistics__
 **Str** 23, **Dex** 15, **Con** 19, **Int** 18, **Wis** 18, **Cha** 18
 **Base Atk** +9; **CMB** +16; **CMD** 28 (32 vs. trip)
 **Feats** [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Great Fortitude]]], [[[Lightning Reflexes]]]
-**Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +18, [[[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Intimidate]]] +16, [[[Knowledge]]] (planes) +16, [[[Peception]]] +16, [[[Sense Motive]]] +16, [[[Stealth]]] +10, [[[Survival]]] +16
+**Skills** [[[Acrobatics]]] +14, [[[Athletics]]] +18, [[[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Intimidate]]] +16, [[[Knowledge]]] (planes) +16, [[[Perception]]] +16, [[[Sense Motive]]] +16, [[[Stealth]]] +10, [[[Survival]]] +16
 **Languages** Common, Goblin, Infernal
 **SQ** [[[change shape]]] ([[[goblin]]] or [[[wolf]]], [[[polymorph]]])
