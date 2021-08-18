@@ -8,6 +8,11 @@ Deadly even with nothing in her hands, a brawler eschews the fighter's heavy arm
 
 **Starting Wealth:**  3d6 × 10 gp (average 105 gp).
 
+**Class Skills**
+The brawler's class skills are Acrobatics (Dex), Athletics (Str), Escape Artist (Dex), Handle Animal (Cha), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Sense Motive (Wis), and Swim (Str).
+**Skill Ranks per Level:** 4 + Int modifier.
+
+
 ||||||||||||||~ Brawler||
 ||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~ Unarmed Damage||~ 	Special||
 ||1st||	+1||	+2||	+2||	+0||	1d6||	Brawler's cunning, martial flexibility, martial training, unarmed strike||
@@ -19,3 +24,14 @@ Deadly even with nothing in her hands, a brawler eschews the fighter's heavy arm
 ||7th	||+7||	+5	||+5	||+2	||1d8||	Maneuver training 2||
 ||8th	||+8	||+6||	+6||	+2||	1d10||	Bonus combat feat||
 ||9th	||+9||	+6||	+6	||+3	||1d10	||AC bonus +2, brawler's strike (cold iron and silver)||
+||10th||	+10||	+7||	+7||	+3||	1d10	||Martial flexibility (free action), knockout 2/day||
+||11th	||+11	||+7||	+7||	+3||	1d10	||Bonus combat feat, maneuver training 3||
+||12th||	+12||	+8||	+8||	+4||	2d6||	Brawler's strike (dreamstone, mawine), martial flexibility (immediate action)||
+||13th	||+13	||+8||	+8||	+4||	2d6||	AC bonus +3||
+||14th||	+14||	+9||	+9	||+4||	2d6||	Bonus combat feat||
+||15th	||+15||+9||+9||	+5||2d6||Maneuver training 4||
+||16th	||+16||+10	||+10||	+5||	2d8||	Awesome blow, knockout 3/day||
+||17th	||+17||	+10||	+10||	+5||	2d8	||Bonus combat feat, brawler's strike (adamantine)||
+||18th	||+18||+11	||+11||	+6||	2d8||	AC bonus +4||
+||19th	||+19||	+11||	+11||	+6||	2d8	||Maneuver training 5||
+||20th	||+20||+12	||+12||	+6||	2d10	||Bonus combat feat, improved awesome blow, martial flexibility (any number)||
