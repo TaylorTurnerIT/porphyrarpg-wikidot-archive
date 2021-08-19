@@ -1,0 +1,7 @@
+title:Demon Lords
+Demon lords are a loose collection of powerful outsiders that are most concerned with the destruction of mortal works.
+-----
+**Demon Lords**
+[[module ListPages category="*" order="title" perPage="250" tags="demon-lord +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
