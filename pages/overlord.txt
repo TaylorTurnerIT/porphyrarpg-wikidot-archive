@@ -49,7 +49,7 @@ At 2nd level and every even level thereafter, you learn an additional command. A
 
 * **Atomic Edge:** When an ally makes a weapon attack, this command increases the weapon damage dealt by twice your Charisma modifier (to a maximum of twice their level).
 * **Brainiac Beatdown:** When an enemy casts a spell defensively, this command increases the DC to cast defensively by your Charisma modifier.
-* **Buck Up:** When an ally is affected is [[[shakened]]] or [[[sickened]]], this command suppresses its effects for a number of rounds equal to your Charisma modifier.
+* **Buck Up:** When an ally is affected is [[[shaken]]] or [[[sickened]]], this command suppresses its effects for a number of rounds equal to your Charisma modifier.
 * **Deny Trauma:** When an ally is [[[dazed]]], [[[stunned]]] or [[[staggered]]] condition, this command suppresses its effects for a number of rounds equal to your Charisma modifier. You must be 6th level and have the buck up command to select this command.
 * **Destruction Defense:** When an ally is attacked, this command gives them DR/— against that attack equal to your Charisma modifier. You must be at least 6th level and have the Turtle Up command to select this command.
 * **Get Down Here:** This command causes a flying creature of equal or lower Hit Dice to fall to the ground as if by [[[feather fall]]] and lose the ability to fly for a number of rounds equal to the overlord’s Charisma modifier.
