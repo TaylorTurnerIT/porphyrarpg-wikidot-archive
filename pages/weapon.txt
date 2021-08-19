@@ -106,6 +106,32 @@ Some weapons deal damage of multiple types. In a situation where the damage type
 
 [[include fragile]]
 
-Nonlethal: These weapons deal nonlethal damage (see Combat).
-Reach: You use a reach weapon to strike opponents 5 feet further than your normal reach, but you can’t use it against an adjacent foe.
-Trip: When you use this weapon, you get a +2 bonus on Combat Maneuver Checks to trip an enemy. If you are tripped during your own trip attempt, you can drop the weapon to avoid being tripped.
+**Nonlethal:** These weapons deal nonlethal damage (see Combat).
+
+**Reach:** You use a reach weapon to strike opponents 5 feet further than your normal reach, but you can’t use it against an adjacent foe.
+
+**Trip:** When you use this weapon, you get a +2 bonus on Combat Maneuver Checks to trip an enemy. If you are tripped during your own trip attempt, you can drop the weapon to avoid being tripped.
+-----
+**Types of Weapons**
+[[tabview]]
+[[tab Simple]]
+[[module ListPages category="*" order="title" perPage="250" tags="simple-weapon" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Martial]]
+[[module ListPages category="*" order="title" perPage="250" tags="martial-weapon" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Exotic]]
+[[module ListPages category="*" order="title" perPage="250" tags="exotic-weapon" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[tab Ammunition]]
+[[module ListPages category="*" order="title" perPage="250" tags="ammunition" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
+[[/tabview]]
