@@ -1,2 +1,7 @@
 title:Elemental Lords
 The Elemental Lords are a pantheon of powerful elemental forces that governed the natural order of Porphyra before the Calling.
+
+++ Elemental Lords (By Element)
+[[module ListPages category="*" order="title" perPage="250" tags="elemental-lord +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
