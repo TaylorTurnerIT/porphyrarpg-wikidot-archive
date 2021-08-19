@@ -25,84 +25,87 @@ The character can also choose to use a double weapon two-handed, attacking with 
 
 **Ammunition:** Projectile weapons use ammunition: arrows (for bows), bolts (for crossbows), darts (for blowguns), or sling bullets (for slings and sling staves). When using a bow, a character can draw ammunition as a free action; crossbows and slings require an action for reloading. Generally speaking, ammunition that hits or misses its target is destroyed or rendered useless.
 -----
-Light, One-Handed, and
-Two-Handed Melee Weapons
+**Light, One-Handed, and Two-Handed Melee Weapons**
 This designation is a measure of how much effort it takes to wield a weapon in combat. It indicates whether a melee weapon, when wielded by a character of the weapon’s size category, is considered a light weapon, a one-handed weapon, or a two-handed weapon.
-Light: A light weapon is used in one hand. It is easier to use in one’s off hand than a one-handed weapon is, and can be used while grappling (see Combat). Add the wielder’s Strength modifier to damage rolls for melee attacks with a light weapon if it’s used in the primary hand, or half the wielder’s Strength bonus if it’s used in the off hand. An unarmed strike is always considered a light weapon.
-One-Handed: A one-handed weapon can be used in either the primary hand or the off hand. Add the wielder’s Strength bonus to damage rolls for melee attacks with a one-handed weapon if it’s used in the primary hand, or 1/2 your Strength bonus if it’s used in the off hand. If a one-handed weapon is wielded with two hands during melee combat, add 1-1/2 times the character’s Strength bonus to damage rolls.
-Two-Handed: Two hands are required to use a two-handed melee weapon effectively. Apply 1-1/2 times the character’s Strength bonus to damage rolls for melee attacks with such a weapon.
-Weapon Size
+
+**Light:** A light weapon is used in one hand. It is easier to use in one’s off hand than a one-handed weapon is, and can be used while grappling (see Combat). Add the wielder’s Strength modifier to damage rolls for melee attacks with a light weapon if it’s used in the primary hand, or half the wielder’s Strength bonus if it’s used in the off hand. An unarmed strike is always considered a light weapon.
+
+**One-Handed:** A one-handed weapon can be used in either the primary hand or the off hand. Add the wielder’s Strength bonus to damage rolls for melee attacks with a one-handed weapon if it’s used in the primary hand, or 1/2 your Strength bonus if it’s used in the off hand. If a one-handed weapon is wielded with two hands during melee combat, add 1-1/2 times the character’s Strength bonus to damage rolls.
+
+**Two-Handed:** Two hands are required to use a two-handed melee weapon effectively. Apply 1-1/2 times the character’s Strength bonus to damage rolls for melee attacks with such a weapon.
+-----
+**Weapon Size**
 Every weapon has a size category. This designation indicates the size of the creature for which the weapon was designed. A weapon’s size category isn’t the same as its size as an object. Instead, a weapon’s size category is keyed to the size of the intended wielder.
-Inappropriately Sized Weapons: A creature can’t make optimum use of a weapon that isn’t properly sized for it. A cumulative –2 penalty applies on attack rolls for each size category of difference between the size of its intended wielder and the size of its actual wielder.
+
+**Inappropriately Sized Weapons:** A creature can’t make optimum use of a weapon that isn’t properly sized for it. A cumulative –2 penalty applies on attack rolls for each size category of difference between the size of its intended wielder and the size of its actual wielder.
+
 The measure of how much effort it takes to use a weapon (whether the weapon is designated as a light, one-handed, or two-handed weapon for a particular wielder) is altered by one step for each size category of difference between the wielder’s size and the size of the creature for which the weapon was designed.
-Improvised Weapons: Sometimes objects not crafted to be weapons nonetheless see use in combat. Because such objects are not designed for this use, any creature that uses an improvised weapon in combat is considered to be nonproficient with it. To determine the size category and appropriate damage for an improvised weapon, compare its relative size and damage potential to the weapon list to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals double damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.
-Weapon Qualities
+
+**Improvised Weapons:** Sometimes objects not crafted to be weapons nonetheless see use in combat. Because such objects are not designed for this use, any creature that uses an improvised weapon in combat is considered to be nonproficient with it. To determine the size category and appropriate damage for an improvised weapon, compare its relative size and damage potential to the weapon list to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals double damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.
+-----
+**Weapon Qualities**
 Here is the format for weapon entries (given as column headings on Table: Weapons).
-Cost: This value is the weapon’s cost in gold pieces (gp) or silver pieces (sp). The cost includes miscellaneous gear that goes with the weapon, such as a scabbard or quiver.
+
+**Cost:** This value is the weapon’s cost in gold pieces (gp) or silver pieces (sp). The cost includes miscellaneous gear that goes with the weapon, such as a scabbard or quiver.
+
 This cost is the same for a Small or Medium version of the weapon. A Large version costs twice the listed price.
-Dmg: These columns give the damage dealt by the weapon on a successful hit. The column labeled “Dmg (S)” is for Small weapons. The column labeled “Dmg (M)” is for Medium weapons. If two damage ranges are given, then the weapon is a double weapon. Use the second damage figure given for the double weapon’s extra attack. Table: Tiny and Large Weapon Damage gives weapon damage values for Tiny and Large weapons.
-Table: Tiny and Large Weapon Damage
-Medium Weapon Damage
-Tiny Weapon Damage
-Large Weapon Damage
-1d2
-—
-1d3
-1d3
-1
-1d4
-1d4
-1d2
-1d6
-1d6
-1d3
-1d8
-1d8
-1d4
-2d6
-1d10
-1d6
-2d8
-173
-1d12
-1d8
-3d6
-2d4
-1d4
-2d6
-2d6
-1d8
-3d6
-2d8
-1d10
-3d8
-2d10
-2d6
-4d8
-Critical: When your character scores a critical hit, roll the damage as indicated by its critical multiplier (using all applicable modifiers on each roll), and add all the results together.
+
+**Dmg:** These columns give the damage dealt by the weapon on a successful hit. The column labeled “Dmg (S)” is for Small weapons. The column labeled “Dmg (M)” is for Medium weapons. If two damage ranges are given, then the weapon is a double weapon. Use the second damage figure given for the double weapon’s extra attack. Table: Tiny and Large Weapon Damage gives weapon damage values for Tiny and Large weapons.
+
+**Table: Tiny and Large Weapon Damage**
+||~ Medium Weapon Damage||~ Tiny Weapon Damage||~ Large Weapon Damage||
+||1d2||—||1d3||
+||1d3||1||1d4||
+||1d4||1d2||1d6||
+||1d6||1d3||1d8||
+||1d8||1d4||2d6||
+||1d10||1d6||2d8||
+||1d12||1d8||3d6||
+||2d4||1d4||2d6||
+||2d6||1d8||3d6||
+||2d8||1d10||3d8||
+||2d10||2d6||4d8||
+
+**Critical:** When your character scores a critical hit, roll the damage as indicated by its critical multiplier (using all applicable modifiers on each roll), and add all the results together.
+
 Extra damage over and above a weapon’s normal damage is not multiplied when you score a critical hit.
+
 Precision damage is never multiplied on a critical hit.
-×2: The weapon deals double damage on a critical hit.
-×3: The weapon deals triple damage on a critical hit.
-×3/×4: One head of this double weapon deals triple damage on a critical hit. The other head deals quadruple damage on a critical hit.
-×4: The weapon deals quadruple damage on a critical hit.
+
+**×2:** The weapon deals double damage on a critical hit.
+**×3:** The weapon deals triple damage on a critical hit.
+**×3/×4:** One head of this double weapon deals triple damage on a critical hit. The other head deals quadruple damage on a critical hit.
+**×4:** The weapon deals quadruple damage on a critical hit.
+
 Some weapons have expanded threat ranges. A threat becomes a critical hit with a second successful confirmation roll.
-19–20/×2: The weapon scores a threat on a natural roll of 19.
-18–20/×2: The weapon scores a threat on a natural roll of 18 or 19.
-Range: Any attack at more than this distance is penalized for range. Beyond this range, the attack takes a cumulative –2 penalty for each full range increment (or fraction thereof) of distance to the target. For example, a dagger (with a range of 10 feet) thrown at a target that is 25 feet away would incur a –4 penalty.
-•
-A thrown weapon has a maximum range equal to 2 + your Strength modifier of range increments.
-•
-A projectile weapon can shoot to eight range increments.
-Weight: This column gives the weight of a Medium version of the weapon. Halve this number for Small weapons and double it for Large weapons.
-Type: Weapons are classified according to the type of damage they deal: B for bludgeoning, P for piercing, or S for slashing.
+
+**19–20/×2:** The weapon scores a threat on a natural roll of 19.
+**18–20/×2:** The weapon scores a threat on a natural roll of 18 or 19.
+
+**Range:** Any attack at more than this distance is penalized for range. Beyond this range, the attack takes a cumulative –2 penalty for each full range increment (or fraction thereof) of distance to the target. For example, a dagger (with a range of 10 feet) thrown at a target that is 25 feet away would incur a –4 penalty.
+
+• A thrown weapon has a maximum range equal to 2 + your Strength modifier of range increments.
+• A projectile weapon can shoot to eight range increments.
+
+**Weight:** This column gives the weight of a Medium version of the weapon. Halve this number for Small weapons and double it for Large weapons.
+
+**Type:** Weapons are classified according to the type of damage they deal: B for bludgeoning, P for piercing, or S for slashing.
 Some weapons deal damage of multiple types. In a situation where the damage type is significant, the wielder can choose which type of damage to deal with such a weapon.
-Special: Some weapons have special features in addition to those noted in their descriptions.
-Brace: If you use a readied action to set a brace weapon against a charge, you deal double damage on a successful hit against a charging character.
-Composite: All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use with proficiency). If your Strength bonus is less than the strength rating of the composite bow, you can’t effectively use it, so you take a –2 penalty on attacks with it. The default composite longbow requires a Strength modifier of +0 or higher to use with proficiency.
-Disarm: When you use this weapon, you get a +2 bonus on Combat Maneuver Checks to disarm an enemy.
-Distracting: You gain a +2 bonus on Deception skill checks to feint in combat while wielding this weapon.
-Double: You can use a double weapon to fight as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. You can choose to wield one end of a double weapon two-handed, but it cannot be used as a double weapon when wielded in this way—only one end of the weapon can be used in any given round.
+
+**Special:** Some weapons have special features in addition to those noted in their descriptions.
+
+**Brace:** If you use a readied action to set a brace weapon against a charge, you deal double damage on a successful hit against a charging character.
+
+**Composite:** All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use with proficiency). If your Strength bonus is less than the strength rating of the composite bow, you can’t effectively use it, so you take a –2 penalty on attacks with it. The default composite longbow requires a Strength modifier of +0 or higher to use with proficiency.
+
+**Disarm:** When you use this weapon, you get a +2 bonus on Combat Maneuver Checks to disarm an enemy.
+
+**Distracting:** You gain a +2 bonus on [[[Deception]]] skill checks to feint in combat while wielding this weapon.
+
+**Double:** You can use a double weapon to fight as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. You can choose to wield one end of a double weapon two-handed, but it cannot be used as a double weapon when wielded in this way—only one end of the weapon can be used in any given round.
+
+[[include fragile]]
+
 Nonlethal: These weapons deal nonlethal damage (see Combat).
 Reach: You use a reach weapon to strike opponents 5 feet further than your normal reach, but you can’t use it against an adjacent foe.
 Trip: When you use this weapon, you get a +2 bonus on Combat Maneuver Checks to trip an enemy. If you are tripped during your own trip attempt, you can drop the weapon to avoid being tripped.
