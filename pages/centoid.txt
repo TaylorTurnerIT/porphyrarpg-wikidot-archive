@@ -1,0 +1,7 @@
+title:Centoid
+**Centoid Subtype:** Centoids are four-legged humanoid creatures. They are Large, wield undersized weapons, and count as both humanoids and monstrous humanoids for feats and game effects. 
+-----
+**Sample Centoids**
+[[module ListPages category="*" order="title" perPage="250" tags="centoid" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
