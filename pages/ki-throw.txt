@@ -1,0 +1,7 @@
+title:Ki Throw
+**Ki Throw (Combat)**
+Your physical control and mastery of momentum allows you to throw enemies.
+**Prerequisites:** [[[Improved Trip]]], [[[Improved Unarmed Strike]]].
+**Benefit:** On a successful unarmed trip attack against a target your size or smaller, you may throw the target prone in any square you threaten rather than its own square. This movement does not provoke attacks of opportunity, and you cannot throw the creature into a space occupied by other creatures.
+-----
+**(Improved Bull Rush)** You may throw your target into any square you threaten that is occupied by another creature. Make a bull rush combat maneuver check with a –4 penalty against the secondary target. If this check succeeds, the thrown creature lands prone in the secondary target’s square, while the secondary target is pushed back and knocked prone in an adjacent square. If the check fails, the thrown creature lands prone in the nearest square you threaten adjacent to the secondary target.
