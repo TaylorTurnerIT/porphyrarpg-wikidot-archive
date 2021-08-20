@@ -78,7 +78,7 @@ As you gain levels, your eidolon gains specific evolutions based on its subtype.
 **Base Evolutions:** This describes the base evolutions possessed by all eidolons of this subtype. Following the entry is a list of evolutions gained as the summoner gains levels; these evolutions are gained automatically, and do not cost points from the eidolon's evolution pool. In some cases, eidolons of certain subtypes will gain abilities that are not evolutions. Unless otherwise noted, such abilities function as described in the Universal Monster Rules.
 
 [[module ListPages category="*" order="title" perPage="250" tags="eidolon-subtype" separate="no"]]
-# [[[%%name%%|%%title%%]]]
+* [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Evolutions**
