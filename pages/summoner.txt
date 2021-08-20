@@ -1,0 +1,15 @@
+title:Summoner
+**Summoner**
+There are those who take a different path when pursuing the arcane arts, reaching across the boundaries of the world to the far-flung planes to call forth all manner of creatures to do their bidding. Known as summoners, these arcane practitioners form close bonds with particular outsiders, known as eidolons, which increase in power along with their callers. In the end, summoners and their eidolons become linked, sharing shards of the same souls.
+
+**Hit Die:** d8.
+**Starting  Wealth:** 70 gp
+-----
+**Class Skills**
+The summoner's class skills are [[[Acrobatics]]] (Dex), [[[Handle Animal]]] (Wis/Cha), [[[Knowledge]]] (all) (Int), [[[Linguistics]]] (Int), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Scrutiny]]] (Int/Wis), [[[Spellcraft]]] (Int/Wis), and Use Magic Device (Cha).
+**Skill Ranks per Level:** 2 + Int modifier.
+-----
+**Summoner**
+|||||||||||||~  	Spells per Day||
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~  Special||~ 0th |~ 1st ||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+||1st||	+0||	+0||	+0||	+2||	Cantrips, eidolon, life link, summon monster I||3||1||—||—||—||	—	||—||
