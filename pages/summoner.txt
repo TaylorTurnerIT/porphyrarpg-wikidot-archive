@@ -18,3 +18,43 @@ The summoner's class skills are [[[Acrobatics]]] (Dex), [[[Handle Animal]]] (Wis
 ||4th||	+3||	+1||	+1||	+4	||Shield ally||3||	3||	1||	—||	—	||—||	—||
 ||5th	||+3	||+1	||+1	||+4	||Summon monster III	||3||4||	2||	—	||—||	—||	—||
 ||6th	||+4||	+2||	+2||	+5||	Maker's call	||3||4	||3	||—	||—	||—	||—||
+||7th||	+5||+2||+2||+5||Summon monster IV||3||4||3||1||—||—||—||
+||8th||	+6||+2||+2||+6||Transposition||3||4||4||2||—||—||—||
+||9th||+6||+3	||+3||+6||Summon monster V||3||5||4||3||—||—||—||
+||10th||+7||+3||+3||+7||Aspect||4||5||4||3||1||—||—||
+||11th||+8||+3||+3||+7||Summon monster VI||4||5	||4||4||2||—||—||
+||12th||+9||+4||+4||+8||Greater shield ally||4||5||5||4||3||—||—||
+||13th||+9||+4||+4||+8||Summon monster VII||4||5	||5||4||3||1||—||
+||14th||+10||+5||+4||+4||+9||Life bond||4||5||5||4||4||2||—||
+||15th||+11||+5||+5||+9||Summon monster VIII||4||5||5||5||4||3||—||
+||16th||+12||+5||+5||+10||Merge forms||4||5||5||5||4||3||1||
+||17th||+12||+5||+5||+10||Summon monster IX||4||5||5||5||4||4||	2||
+||18th||+13||+6||+6||+11||Greater aspect||4||5||5||5||5||4||3||
+||19th||+14||+6||+6||+11||Gate||4||5||5||5||5||5||4||
+||20th||+15||+6||+6||+12||Twin eidolon||5||5||5||5||5||5||5||
+-----
+**Class Features**
+The following are the class features of the summoner.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple) and armor (light). 
+
+**Spells  (Cha):** You may learn simple spells, conjuration spells, summon spells, transmutation spells, and troy spells. Your chosen eidolon may grant you access to additional spell descriptors. You may not learn spells of with the healing, positive energy, or negative energy descriptors.  This selection of possible spells make up the summoner’s spell list.
+
+To learn, prepare, or cast a spell, you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Charisma modifier.
+
+You can cast only a certain number of spells of each spell level each day. Your base daily spell allotment is given on the summoner class table. In addition, you gain bonus spells per day if you have a high 
+Charisma score.
+
+You may know any number of spells. You must choose and prepare your spells ahead of time by getting 8 hours of sleep and spending 1 hour studying your [[[spellbook]]]. While studying, you decide which spells to prepare.
+
+**Spellbook:** You begin play with a spellbook containing six 0th-level spells plus three 1st-level spells from your spell list. You also select a number of additional 1st-level spells equal to your Charisma modifier from your spell list to add to the spellbook. At each new summoner level, you gain two new spells of any spell level or levels that you can cast (based on your new summoner level) for your spellbook. At any time, you can also add spells found in other spellbooks to your own (see Magic). You can only add a spell to your spellbook if it is on your spell list.
+
+**Cantrips:** You prepare a number of cantrips, or 0-level spells, as noted above. These spells are cast like any other spell, but they do not consume any slots and may be used again. 
+
+**Eidolon:** You begin play with the ability to summon to your side a powerful outsider called an [[[eidolon]]]. The eidolon forms a link with you, who forever after summons an aspect of the same creature. Each eidolon has a subtype, chosen when the eidolon is first summoned, that determines its origin and many of its abilities. An eidolon is treated as a summoned creature, except it is not sent back to its home plane until reduced to a number of negative hit points equal to or greater than its Constitution score. In addition, due to its tie to you, an eidolon can touch and attack creatures warded by [[[protection from outsiders]]] and similar effects that prevent contact with summoned creatures.
+
+You can summon your eidolon in a ritual that takes 1 minute to perform. When summoned in this way, the eidolon's hit points are unchanged from the last time it was summoned. The only exception to this is if the eidolon was slain, in which case it returns with half its normal hit points. The eidolon does not heal naturally. The eidolon remains until dismissed by you (a standard action). If the eidolon is sent back to its home plane due to death, it cannot be summoned again until the following day. The eidolon cannot be sent back to its home plane by means of [[[dispel magic]]], but spells such as [[[dismissal]]] and [[[banishment]]] function normally. If you are unconscious, asleep, or killed, your eidolon is immediately banished.
+
+The eidolon takes a form shaped by your desires. The eidolon's Hit Dice, saving throws, skills, feats, and abilities are tied to the your summoner class level and increase as the you gain levels. In addition, each eidolon gains a pool of evolution points based on your summoner class level that can be used to give the eidolon different abilities and powers. Whenever you gain a level, you must decide how these points are spent, and they are set until you gain another level of summoner.
+
+The eidolon's physical appearance is up to you, but it always appears as some sort of fantastical creature appropriate to its subtype. This control is not fine enough to make the eidolon appear like a specific creature. The eidolon also bears a glowing rune that is identical to a rune that appears on your forehead while the eidolon is summoned. While this rune can be hidden through mundane means, it cannot be concealed through magic that changes appearance, such as [[[alter self]]] or [[[polymorph]]] (although [[[invisibility]]] does conceal it as long as the spell lasts).
