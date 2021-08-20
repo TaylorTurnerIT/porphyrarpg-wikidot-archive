@@ -6,7 +6,7 @@ __Defense__
 **AC** 21, flat-footed 15 
 (+6 Dex, +6 natural, -1 size)
 **HP** 115 (10d10+60); **fast healing** 5
-**Fort** +5, **Ref** +9, **Will** +4
+**Fort** +3, **Ref** +9, **Will** +4
 **Immune** electricity, construct traits
 __Offense__
 **Speed** 30 ft., fly 30 ft.
@@ -16,7 +16,7 @@ __Offense__
 __Statistics__
 **Str** 18, **Dex** 23, **Con** —, **Int** 3, **Wis** 13, **Cha** 1
 **Base Atk** +10; **CMB** +15; **CMD** 31 (35 vs. trip)
-**Feats** [[[Ability Focus]]] (poison), [[[Great Fortitude]]], [[[Improved Critical]]] (sting), [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Feats** [[[Ability Focus]]] (poison), [[[Improved Critical]]] (sting), [[[Improved Initiative]]], [[[Iron Will]]], [[[Weapon Finesse]]]
 **Skills** [[[Acrobatics]]] +23, [[[Perception]]] +17
 **Languages** Abyssal (can't speak)
 __Ecology__
