@@ -10,6 +10,6 @@ The summoner's class skills are [[[Acrobatics]]] (Dex), [[[Handle Animal]]] (Wis
 **Skill Ranks per Level:** 2 + Int modifier.
 -----
 **Summoner**
-|||||||||||| ||~  	Spells per Day||
-||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~  Special||~ 0th |~ 1st ||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+||||||||||||~ ||||||||||||||~  	Spells per Day||
+||~ Level||~ BAB||~ Fort||~ Ref||~ Will||~  Special||~ 0th ||~ 1st ||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
 ||1st||	+0||	+0||	+0||	+2||	Cantrips, eidolon, life link, summon monster I||3||1||—||—||—||	—	||—||
