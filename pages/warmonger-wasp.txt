@@ -17,7 +17,7 @@ __Statistics__
 **Str** 18, **Dex** 23, **Con** —, **Int** 3, **Wis** 13, **Cha** 1
 **Base Atk** +10; **CMB** +15; **CMD** 31 (35 vs. trip)
 **Feats** [[[Ability Focus]]] (poison), [[[Great Fortitude]]], [[[Improved Critical]]] (sting), [[[Improved Initiative]]], [[[Weapon Finesse]]]
-**Skills** [[[Acrobatics]]] +19, [[[Perception]]] +14
+**Skills** [[[Acrobatics]]] +23, [[[Perception]]] +17
 **Languages** Abyssal (can't speak)
 __Ecology__
 **Environment** Realms Within (Abyss)
