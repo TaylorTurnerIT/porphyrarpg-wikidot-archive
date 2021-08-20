@@ -1,0 +1,7 @@
+title:Disarming Strike
+**Disarming Strike (Combat)**
+Your critical hits can disarm your foes.
+**Prerequisites:** Int 13, [[[Combat Expertise]]], [[[Improved Disarm]]], base attack bonus +9.
+**Benefit:** Whenever you score a critical hit with a melee attack, you can disarm your opponent, in addition to the normal damage dealt by the attack. If your confirmation roll exceeds your opponent’s CMD, you may disarm your opponent as if from the disarm combat maneuver. This does not provoke an attack of opportunity.
+-----
+**(BAB +15)** When you disarm an opponent with this feat, their weapon lands 15 ft. away in a square of your choosing.
