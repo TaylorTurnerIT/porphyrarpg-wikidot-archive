@@ -1,5 +1,8 @@
 title:Armor Spikes
 **Spiked Armor**
-**Price** +50 gp, **Type** martial, **Weapon Group** close
-
 You can outfit your armor with spikes, which can deal damage in a grapple or as a separate attack. See the armor spikes entry on page 10 for details. Armor spikes can't be disarmed.
+
+**Proficiency** martial, **Weapon Group** close
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Spiked armor||special||+ 50 gp||1d4||1d6||×2||—||special||P||
