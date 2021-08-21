@@ -30,7 +30,7 @@ The easiest way to come up with a price is to compare the new item to an item th
 ||Weapon bonus (enhancement)||Bonus squared × 2,000 gp||+1 longsword||
 ||~ Spell Effect||~ Base Price||~ Example||
 ||Command word||Spell level × caster level × 1,800 gp||[[[Cape of the mountebank]]]||
-||Use-activated or continuous||Spell level × caster level × 2,000 gp[[footnote]]If a continuous item has an effect based on a spell with a duration measured in rounds, multiply the cost by 4. If the duration of the spell is 1 minute/level, multiply the cost by 2, and if the duration is 10 minutes/level, multiply the cost by 1.5. If the spell has a 24-hour duration or greater, divide the cost in half.[[/footnote]]||[[Lantern of revealing]]]||
+||Use-activated or continuous||Spell level × caster level × 2,000 gp[[footnote]]If a continuous item has an effect based on a spell with a duration measured in rounds, multiply the cost by 4. If the duration of the spell is 1 minute/level, multiply the cost by 2, and if the duration is 10 minutes/level, multiply the cost by 1.5. If the spell has a 24-hour duration or greater, divide the cost in half.[[/footnote]]||[[[Lantern of revealing]]]||
 ||~ Special||~ Base Price||~ Adjustment Example||
 ||Charges per day||Divide by (5 divided by charges per day)||[[[Boots of teleportation]]]||
 ||No space limitation[[footnote]]||An item that does not take up one of the spaces on a body costs double.[[/footnote]]||Multiply entire cost by 2||[[[Ioun stone]]]||
