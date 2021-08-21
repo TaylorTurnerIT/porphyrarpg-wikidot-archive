@@ -5,7 +5,7 @@ title:Eidolon Spells
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
-[[tab Vermin]]
+[[tab 1st]]
 [[module ListPages category="*" order="title" perPage="250" tags="level 1 +eidolon" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
