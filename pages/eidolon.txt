@@ -78,8 +78,23 @@ As you gain levels, your eidolon gains specific evolutions based on its subtype.
 **Base Evolutions:** This describes the base evolutions possessed by all eidolons of this subtype. Following the entry is a list of evolutions gained as the summoner gains levels; these evolutions are gained automatically, and do not cost points from the eidolon's evolution pool. In some cases, eidolons of certain subtypes will gain abilities that are not evolutions. Unless otherwise noted, such abilities function as described in the Universal Monster Rules.
 
 [[module ListPages category="*" order="title" perPage="250" tags="eidolon-subtype" separate="no"]]
-* [[[%%name%%|%%title%%]]]
+# [[[%%name%%|%%title%%]]]
 [[/module]]
+**Base Forms**
+Each eidolon has one of three base forms that determines its starting size, speed, AC, attacks, and ability scores. All natural attacks are made using the eidolon's full base attack bonus unless otherwise noted (such as in the case of secondary attacks). An eidolon's attacks add the eidolon's Strength modifier to the damage rolls, unless the eidolon has only one attack, in which case the attack adds 1-1/2 times the eidolon's Strength modifier.
+
+Alternatively, any one of these base forms can be used to make a Small eidolon. If the eidolon is Small, it gains a +2 bonus to Dexterity. It takes a –4 penalty to Strength and a –2 penalty to Constitution. It also has a +1 size bonus to AC and on attack rolls, a –1 penalty on combat maneuver checks and to CMD, a +2 bonus on Fly checks, and a +4 bonus on Stealth checks. Reduce the damage of all of its attacks by one step (for example, 1d6 becomes 1d4, and 1d4 becomes 1d3). If this choice is made, the eidolon can be made Medium whenever the summoner can change the eidolon's evolution pool (which causes it to lose these modifiers for being Small). Likewise, a Medium eidolon can be made Small whenever the summoner can change the eidolon's evolution pool.
+
+**Biped**
+**Starting Statistics: Size** Medium; **Speed** 30 ft.; **AC** +2 natural armor; **Saves** Fort (good), Ref (poor), Will (good); **Attack** 2 claws (1d4); **Ability Scores** Str 16, Dex 12, Con 13, Int 7, Wis 10, Cha 11.
+
+**Quadruped**
+**Starting Statistics: Size** Medium; **Speed** 40 ft.; **AC** +2 natural armor; **Saves** Fort (good), Ref (good), Will (poor); **Attack** bite (1d6); **Ability Scores** Str 14, Dex 14, Con 13, Int 7, Wis 10, Cha 11.
+
+**Serpentine**
+**Starting Statistics: Size** Medium; **Speed** 20 ft., climb 20 ft.; **AC** +2 natural armor; **Saves** Fort (poor), Ref (good), Will (good); **Attack** bite (1d6), tail slap (1d6); **Ability Scores** Str 12, Dex 16, Con 13, Int 7, Wis 10, Cha 11.
+
+
 -----
 **Evolutions**
 Each eidolon gains a number of evolution points that can be spent to give the eidolon new abilities, powers, and other upgrades. These abilities, called evolutions, can be changed whenever the summoner gains a new level, but they are otherwise set. Some evolutions require that the eidolon have a specific base form or the summoner be of a specific level before they can be chosen. A number of evolutions grant the eidolon additional natural attacks. Natural attacks listed as primary are made using the eidolon's full base attack bonus and add the eidolon's Strength modifier on damage rolls. Natural attacks listed as secondary are made using the eidolon's base attack bonus – 5 and add 1/2 the eidolon's Strength modifier on damage rolls (if positive). If the eidolon has only a single natural attack, the attack is made using its full base attack bonus, and it adds 1-1/2 times its Strength modifier on damage rolls made with that attack, regardless of the attack's type.
