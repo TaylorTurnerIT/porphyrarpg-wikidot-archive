@@ -1,11 +1,11 @@
 title:Eidolon Spells
 [[tabview]]
-[[tab 0th]]
+[[tab 0th level]]
 [[module ListPages category="*" order="title" perPage="250" tags="level0 +eidolon" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
-[[tab 1st]]
+[[tab 1st level]]
 [[module ListPages category="*" order="title" perPage="250" tags="level 1 +eidolon" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
