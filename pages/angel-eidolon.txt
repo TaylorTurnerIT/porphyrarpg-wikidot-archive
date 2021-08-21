@@ -1,0 +1,13 @@
+title:Angel
+**Angel**
+Hailing from the Celestial Towers, angel eidolons are creatures of exquisite beauty. They usually appear in idealized humanoid forms, with smooth skin, shining hair, and bright eyes. Angel eidolons are impeccably honorable, trustworthy, and diplomatic, but they do not shy away from confrontation when facing off against evil and its minions.
+
+**Base Form:** Biped (limbs [arms], limbs [legs], slam).
+
+**Base Evolutions:**
+* At 1st level, angel eidolons gain the [[[resistance-evolution|resistance (acid)]]] and [[[resistance-evolution|resistance (cold) evolutions]]]. They also gain a +4 bonus on saving throws against poison.
+* At 4th level, angel eidolons gain electricity resistance 10 and fire resistance 10.
+* At 8th level, angel eidolons grow large, feathery wings, gaining the [[[flight evolution]]].
+* At 12th level, angel eidolons gain DR 5/hellstone. They also gain immunity to petrification and the [[[truespeech]]] ability.
+* At 16th level, angel eidolons lose the resistance (acid) and resistance (cold) evolutions, and instead gain the [[[immunity-evolution|immunity (acid)]]] and [[[immunity-evolution|immunity (cold) evolutions]]].
+* At 20th level, angel eidolons gain the protective aura ability (see the [[[angel]]] subtype).
