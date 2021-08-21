@@ -1,0 +1,16 @@
+title:Windstorm
+**Windstorm:** While accompanied by little or no precipitation, windstorms can cause considerable damage simply through the force of their winds.
+
+**Table: Wind Effects**
+||~ Wind Force||~ Wind Speed||~ Ranged Attacks||~ Check^^1^^||~ Blown Away Size||
+||Light||0–10 mph||—||—||—||
+||Moderate||11–20 mph||—||—||—||
+||Strong||21–30 mph||–2||Tiny||—||
+||Severe||31–50 mph||–4||Small||Tiny||
+||Storm||51–74 mph||—^^3^^||Medium||Small||
+||Hurricane||75–174 mph||—^^3^^||Large||Medium||
+||Tornado||175–300 mph||—^^3^^||Huge||Large||
+
+^^1^^ Checked Size: Creatures of this size or smaller are unable to move forward against the force of the wind unless they succeed on a DC 10 Strength check (if on the ground).
+^^2^^ **Blown Away Size:** Creatures on the ground are knocked prone and rolled 1d4 × 10 feet, taking 1d4 points of nonlethal damage per 10 feet, unless they make a DC 15 Strength check. Flying creatures are blown back 2d6 × 10 feet and take 2d6 points of nonlethal damage due to battering and buffeting.
+^^3^^ It is impossible to make ranged attacks at this wind speed.
