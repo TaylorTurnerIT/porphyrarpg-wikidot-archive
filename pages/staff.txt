@@ -1,0 +1,7 @@
+title:Staff
+**Staff:** A staff is a simple piece of wood, about 6 feet to 9 feet in length.
+
+**Proficiency:** simple; **Weapon Group** Double, Monk
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special|
+||Staff||2-H||—||1d4/1d4||1d6/1d6||x2||—||4 lbs.||B||double||
