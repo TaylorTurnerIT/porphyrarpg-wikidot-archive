@@ -1,4 +1,8 @@
 title:Sickle
-**Price** 6 gp; **Type** simple; **Weapon Group** Light Blades
-
+**Sickle**
 Originating as a farming tool used for reaping grain, this one-handed weapon has a blade with a strong curve that can easily catch an opponent's limb or armor. Its blade can be either smooth or serrated, and some fighting sickles are sharpened on both sides near the point, making it easier to hook into an opponent's flesh.
+
+**Type** simple; **Weapon Group** Light Blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Sickle||Light||6 gp||1d4||1d6||×2||—||2 lbs.||S||trip||
