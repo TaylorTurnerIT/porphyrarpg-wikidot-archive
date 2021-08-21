@@ -1,2 +1,7 @@
 title:Greatsword
 **Greatsword:** This immense two-handed sword is about 5 feet in length.
+
+**Proficiency:** martial; **Weapon Group:** Heavy Blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Greatsword||2-H||50 gp||1d10||2d6||19–20/×2||—||8 lbs.||S||—||
