@@ -47,7 +47,7 @@ The following are the class features of the brawler.
 
 You can use this ability again before the duration expires to replace the previous combat feat with another choice.
 
-If a combat feat has a daily use limitation (such as with [[[Stunning Fist]]]), any uses of that combat feat while using this ability count toward that feat's daily limit.
+If a combat feat has a daily use limitation, any uses of that combat feat while using this ability count toward that feat's daily limit.
 
 > In all instances, each feat selected counts toward your daily uses of this ability, and can be used as a prerequisite for any of the other feats.
 
