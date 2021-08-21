@@ -38,7 +38,7 @@ The following are the class features of the summoner.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple) and armor (light). 
 
-**Spells  (Cha):** You may learn simple spells, conjuration spells, summon spells, transmutation spells, and troy spells. Your chosen eidolon may grant you access to additional spell descriptors. You may not learn spells of with the healing, positive energy, or negative energy descriptors.  This selection of possible spells make up the summoner’s spell list. Spells of 7th, 8th, and 9th level are not on your spell list.
+**Spells  (Cha):** You may learn [[[simple spells]]], [[[conjuration spells]]], [[[eidolon spells]]], [[[summon spells]]], and [[[transmutation spells]]]. Your chosen eidolon may grant you access to additional spell descriptors. You may not learn spells of with the healing, positive energy, or negative energy descriptors.  This selection of possible spells make up the summoner’s spell list. Spells of 7th, 8th, and 9th level are not on your spell list.
 
 To learn, prepare, or cast a spell, you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Charisma modifier.
 
