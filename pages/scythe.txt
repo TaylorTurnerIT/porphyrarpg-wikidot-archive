@@ -1,5 +1,8 @@
 title:Scythe
 **Scythe**
-**Price** 18 gp, **Type** martial, **Weapon Group** heavy blades
-
 This weapon consists of a long wooden shaft with protruding handles and a sharp curved blade set at a right angle. Derived from a farm tool used to mow down crops, a scythe requires two hands to use, and is unwieldy but capable of inflicting grievous wounds. Its connotations as a symbol of death due to its association with reaping also make the scythe a particularly intimidating weapon.
+
+**Proficiency** martial, **Weapon Group** heavy blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Scythe||2-H||18 gp||1d6||2d4||×4||—||10 lbs.||P/S||trip||
