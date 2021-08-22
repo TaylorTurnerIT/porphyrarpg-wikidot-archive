@@ -1,5 +1,8 @@
 title:Longsword
 **Longsword**
-**Price** 15 gp, **Type** martial, **Weapon Group** heavy blades
-
 This sword is about 3-1/2 feet in length.
+
+**Proficiency** martial, **Weapon Group** heavy blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Longsword||1-H||15 gp||1d6||1d8||19–20/×2||—||4 lbs.||S||—||
