@@ -1,0 +1,22 @@
+title:Zombie, Fast Goblin
+**Zombie, Fast Goblin (CR 1/2) **
+Small undead
+**Init** 16; **Senses** [[[lifesense]]]; **Notice** 10
+__Defense__
+**AC** 17, flat-footed 15 
+(+2 armor, +2 Dex, +1 natural, +1 shield, +1 size)
+**HP** 13 (2d8+4)
+**Fort** +0, **Ref** +2, **Will** +3
+__Offense__
+**Speed** 40 ft.
+**Melee** short sword +2 (1d4/19–20)
+**Ranged** short bow +4 (1d4/×3)
+**Special Attacks** quick strikes
+__Statistics__
+**Str** 13, **Dex** 15, **Con** -, **Int** -, **Wis** 10, **Cha** 10
+**Base Atk** +1; **CMB** +1; **CMD** 13
+**Feats** [[[Toughness]]]
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none
