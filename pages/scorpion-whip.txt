@@ -1,5 +1,8 @@
 title:Scorpion Whip
 **Scorpion Whip**
-**Price** 5 gp, **Type** exotic; **Weapon Groups** flails
-
 This whip has a series of razor-sharp blades and fangs inset along its tip. It deals lethal damage, even to creatures with armor bonuses. If you are proficient with whips, you can use a scorpion whip as a whip.
+
+**Proficiency** exotic; **Weapon Groups** flails
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Scorpion whip||Light||5 gp||1d3||1d4||x2||—||3 lbs.||S||—||
