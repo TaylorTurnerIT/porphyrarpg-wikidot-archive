@@ -1,12 +1,10 @@
 title:Hand Crossbow
 **Hand Crossbow**
-**Price** 100 gp; **Weight** 2 lbs; **Damage** 1d3 (S), 1d4 (M); **Critical** 19-20
-**Range:** 30 ft. 
-**Type** exotic; **Weapon Group** crossbows
-
-
-Hand crossbow	100 gp	1d3	1d4	19–20/×2	30 ft.	2 lbs.	P	—
-
 You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity. A hand crossbow fires standard crossbow bolts, like those used by light and heavy crossbows.
 
 You can shoot, but not load, a hand crossbow with one hand at no penalty. You can shoot a hand crossbow with each hand, but you take a penalty on attack rolls as if attacking with two light weapons.
+
+**Proficiency** exotic; **Weapon Group** crossbows
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Hand crossbow||Ranged (1)||100 gp||1d3||1d4||19–20/×2||30 ft.||2 lbs.||P||—||
