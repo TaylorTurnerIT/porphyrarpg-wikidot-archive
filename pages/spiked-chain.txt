@@ -1,5 +1,8 @@
 title:Spiked Chain
 **Spiked Chain**
-**Price** 25 gp, **Type** exotic, **Weapon Group** flails
-
 A spiked chain is about 4 feet in length and covered in wicked barbs. Some have metal hoops to use as handgrips. You can use the [[[Weapon Finesse]]] feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a spiked chain sized for you, even though it isn't a light weapon.
+
+**Type** exotic, **Weapon Group** flails
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Spiked chain||2-H||25 gp||1d6||2d4||×2||—||10 lbs.||P||disarm, trip||
