@@ -1,5 +1,8 @@
 title:Falchion
 **Falchion**
-**Price** 75 gp; **Type** martial; **Weapon Group** heavy blades
-
 This sword has one curved, sharp edge like a scimitar, with the back edge unsharpened and either flat or slightly curved. Its weight is greater toward the end, making it better for chopping rather than stabbing.
+
+**Type** martial; **Weapon Group** heavy blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Falchion||2-H||75 gp||1d6||2d4||18–20/×2||—||8 lbs.||S||—||
