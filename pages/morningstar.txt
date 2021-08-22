@@ -1,5 +1,8 @@
 title:Morningstar
 **Morningstar**
-**Price** 8 gp, **Type** simple, **Weapon Group** hammers
-
 A morningstar is a spiked metal ball affixed to a handle.
+
+**Proficiency** simple, **Weapon Group** hammers
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Morningstar||1-H||8 gp||1d6||1d8||×2||—||6 lbs.||B/P||—||
