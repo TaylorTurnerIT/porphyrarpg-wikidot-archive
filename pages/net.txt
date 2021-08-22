@@ -1,0 +1,11 @@
+title:Net
+**Net:** A net is used to entangle enemies. A net’s maximum range is 10 feet. If you hit, the target is entangled. If you control the trailing rope by succeeding on an opposed Strength check while holding it, the entangled creature can move only within the limits that the rope allows.
+
+An entangled creature can escape with a DC 20 Escape Artist check (a full-round action). The net has 5 hit points and can be burst with a DC 25 [[[Sap]]] check (also a full-round action). A net is useful only against creatures within one size category of you.
+
+A net must be folded to be thrown effectively. The first time you throw your net in a fight, you make a normal ranged attack roll. After the net is unfolded, you take a –4 penalty on attack rolls with it. It takes 2 rounds for a proficient user to fold a net and twice that long for a nonproficient one to do so.
+
+**Proficiency** exotic; **Thrown** Thrown
+
+||~ Name||~ Handed||~  Cost||~ Damage  (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Net||Ranged (2)||20 gp||—||—||—||10 ft.||6 lbs.||—||—||
