@@ -1,5 +1,8 @@
 title:Heavy Pick
 **Heavy Pick**
-**Price** 8 gp, **Type** martial, **Weapon Group** axes
-
 This variant of the light pick has a longer handle and can be used with one or two hands. It is a common, inexpensive weapon for mounted soldiers since it can be used effectively from horseback.
+
+**Proficiency** martial, **Weapon Group** axes
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Heavy pick||1-H||8 gp||1d4||1d6||×4||—||6 lbs.||P||—||
