@@ -10,7 +10,7 @@ __Defense__
 **Fort** +2, **Ref** +4, **Will** +1; **ACP** -1 
 __Offense__
 **Speed** 30 ft.
-**Melee** [[[mwk]]] [[[shortsword]]] +2 (1d6+1/19-20)
+**Melee** [[[mwk]]] [[[short sword]]] +2 (1d6+1/19-20)
 **Ranged** [[[shortbow]]] +4 (1d6/x3)
 **Special Attacks** [[[hatred]]] (goblinoids), sneak attack +1d6
 __Statistics__
