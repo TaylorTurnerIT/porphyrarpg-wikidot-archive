@@ -1,5 +1,8 @@
 title:Harpoon
 **Harpoon**
-**Price** 5 gp, **Type** exotic, **Weapon Group** spears
-
 A harpoon is a barbed spear with an attached rope 50 feet or less in length. Most harpoons have metal points, but some use ivory or are made entirely of wood. If you are proficient with the harpoon, it is a grappling weapon. A harpoon's weight includes 10 pounds for the weight of 50 feet of hemp rope. The weight can be reduced by using shorter or lighter rope. If you are not proficient with a harpoon, treat it like a spear.
+
+**Proficiency** exotic, **Weapon Group** spears
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Harpoon||2-H||5 gp||1d6||1d8||x3||10 ft.||16 lbs.||P||see text||
