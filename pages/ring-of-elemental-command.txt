@@ -41,7 +41,7 @@ This ring appears to be a [[[ring of feather falling]]] until a certain conditio
 * [[[Stoneskin]]] (once per week, wearer only)
 * [[[Passwall]]] (twice per week)
 
-This ring appears to be a [[[ring of meld into stone]]] (allowing the wearer to cast meld into stone at will) until the established condition is met.
+This ring appears to be a ring of [[[meld into stone]]] (allowing the wearer to cast meld into stone at will) until the established condition is met.
 -----
 **Ring of Elemental Command (Fire)**
 * [[[Resist energy]]] (fire) (as a major ring of energy resistance [fire])
@@ -61,7 +61,7 @@ This ring appears to be a [[[ring of major energy resistance]]] (fire) until the
 * [[[Rusting Grasp]]] (1/day)
 * [[[Blade Barrier]]] (1/week)
 
-This ring appears to be a [[[ring of effortless armor]]] until the established condition is met.
+This ring appears to be a ring of [[[effortless armor]]] until the established condition is met.
 -----
 **Ring of Elemental Command (Water)**
 * [[[Create water]]] (unlimited use)
@@ -81,6 +81,6 @@ This ring appears to be a [[[ring of water walking]]] until the established cond
 * [[[Elemental Body I]]] (1/day; wood only)
 * [[[Fibrous Root Strike]]] (1/week)
 
-This ring appears to be a [[[ring of protection from arrows]]] until the established condition is met.
+This ring appears to be a ring of [[[protection from arrows]]] until the established condition is met.
 __Construction__
 [[[Forge Ring]]], 1st, 2nd, 3rd, 4th, and 6th spell of the appropriate elemental type; **Cost** 100,000 gp; **Craft** 20,000
