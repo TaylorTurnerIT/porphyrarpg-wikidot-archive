@@ -1,0 +1,21 @@
+title:Skeleton, Wolf
+**Skeleton, Wolf (CR 1)**
+Medium [[[undead]]]
+**Init** 13; **Senses** [[[undead]]]; Notice 10
+__Defense__
+**AC** 17, flat-footed 14
+(+3 Dex, +4 natural)
+**HP** 9 (2d8)
+**Fort** +0, **Ref** +3, **Will** +3
+**DR** 5/blugeoning; **Immune** cold
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +2 (1d6+1)
+__Statistics__
+**Str** 13, **Dex** 17, **Con** -, **Int** -, **Wis** 10, **Cha** 10
+**Base Atk** +1; **CMB** +2; **CMD** 14
+**Feats** [[[Improved Initiative]]]
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none
