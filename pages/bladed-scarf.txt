@@ -1,7 +1,10 @@
 title:Bladed Scarf
 **Bladed Scarf**
-**Cost** 12 gp, **Type** exotic, **Weapon Group** flails
-
 The skill required in using bladed scarves effectively and not revealing their deadly nature makes them exotic weapons. If you are proficient with a bladed scarf, you deal 1d4 points of slashing damage to any creature that makes a successful grapple check against you while you wield the scarf.
 
-You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier on attack rolls with a bladed scarf sized for you, even though it isn’t a light weapon.
+You can use the [[[Weapon Finesse]]] feat to apply your Dexterity modifier instead of your Strength modifier on attack rolls with a bladed scarf sized for you, even though it isn’t a light weapon.
+
+**Type** exotic; **Weapon Group** Flails
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Bladed scarf||2-H||12 gp||1d4||1d6||x2||—||2 lbs.||S||disarm, finesse, trip||
