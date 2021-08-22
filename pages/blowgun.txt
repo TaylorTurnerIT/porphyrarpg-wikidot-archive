@@ -1,4 +1,8 @@
 title:Blowgun
-**Price** 2 gp; **Type** simple; **Weapon Group** thrown
-
+**Blowguns**
 Blowguns are generally used to deliver debilitating (but rarely fatal) poisons from a distance. They are nearly silent when fired.
+
+**Proficiency** simple; **Weapon Group** thrown
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Blowgun||Ranged (1)|| 2  gp||1||1d2||×2||20 ft.||1 lb.||P||—||
