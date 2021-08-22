@@ -1,0 +1,7 @@
+title:Torch
+**Torch:** A torch burns for 1 hour, shedding normal light in a 20-foot radius. If a torch is used in combat, treat it as a one-handed improvised weapon that deals bludgeoning damage equal to that of a gauntlet, plus 1 point of fire damage.
+
+**Proficiency** improvised; **Weapon Group** Close
+
+||~ Name||~ Handed||~  Cost||~ Damage  (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Torch||1-H||2 gp||1d2 plus 1 fire||1d3 plus 1 fire||×2||—||1 lb.||B plus Fire||—||
