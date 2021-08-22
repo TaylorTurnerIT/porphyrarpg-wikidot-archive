@@ -1,0 +1,22 @@
+title:Skeleton, Heavy Warhorse
+**Skeleton, Heavy Warhorse (CR 2)**
+Large [[[undead]]]
+**Init** 19; **Senses** [[[lifesense]]]; **Notice** 10
+__Defense__
+**AC** 19, flat-footed 13
+(+5 Dex, +4 natural, –1 size)
+**HP** 18 (4d8)
+**Fort** +1, **Ref** +6, **Will** +4
+**DR** 5/bludgeoning; **Immune** cold
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +7 (1d4+5), 2 hooves +7 (1d6+5)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 20, **Dex** 20, **Con** -, **Int** -, **Wis** 10, **Cha** 10
+**Base Atk** +3; **CMB** +9; **CMD** 23 (27 vs. trip)
+**Feats** [[[Improved Initiative]]]
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none
