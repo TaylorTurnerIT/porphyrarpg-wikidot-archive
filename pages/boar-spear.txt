@@ -1,6 +1,9 @@
 title:Boar Spear
 **Boar Spear** [[footnote]] [[[Ultimate Equipment]]] [[/footnote]]
-**Price** 5 gp; **Weight** 8 lbs.; **Damage** 1d6 (M), 1d8 (8); **Special** brace
-**Type** simple; **Weapon Group** Spears
-
 This spear has a metal crossbar to protect you against onrushing attackers. If you ready a boar spear against a charge and your attack hits, you gain a +2 shield bonus to your AC against that creature until your next turn.
+
+**Proficiency** simple; **Weapon Group** Spears
+
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+|| Boar spear||2-H||	5 gp||	1d6||	1d8||	×2||	—	||8 lbs.||	P	||Brace, see text||
