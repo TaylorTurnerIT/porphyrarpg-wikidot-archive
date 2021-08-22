@@ -1,5 +1,8 @@
 title:Shuriken
 **Shuriken (5)**
-**Price** 1 gp, **Type** exotic, **Weapon Group** thrown
-
 A shuriken is a small piece of metal with sharpened edges, designed for throwing. A shuriken can't be used as a melee weapon. Although they are thrown weapons, shuriken are treated as ammunition for the purposes of drawing them and crafting masterwork or otherwise special versions of them, and of what happens to them after they are thrown.
+
+**Proficiency** exotic, **Weapon Group** thrown
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Shuriken (5)||Ranged (1)||1 gp||1||1d2||×2||10 ft.||1/2 lb.||P||—||
