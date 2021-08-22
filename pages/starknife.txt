@@ -1,5 +1,8 @@
 title:Starknife
 **Starknife**
-**Price** 24 gp, **Type** martial, **Weapon Group** Thrown
-
 From a central metal ring, four tapering metal blades extend from this weapon like points on a compass rose. By gripping the crossbar that runs through the weapon's open middle, a wielder can strike with it as a deadly melee weapon. Alternatively, by gripping it by the outer rim, a starknife's light, aerodynamic design allows it to be thrown short distances in a manner similar to a chakram.
+
+**Type** martial, **Weapon Group** Thrown
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Starknife||Ranged (1)||24 gp||1d3||1d4||x3||20 ft.||P||—||
