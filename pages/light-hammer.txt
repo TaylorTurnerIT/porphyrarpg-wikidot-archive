@@ -1,5 +1,8 @@
 title:Light Hammer
 **Light Hammer**
-**Price** 1 gp, **Type** martial, **Weapon Group** hammers
-
 A lighter version of a warhammer, this weapon usually has a sleek metal head with one striking surface.
+
+**Proficiency** martial, **Weapon Group** hammers
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Light hammer||Light||1 gp||1d3||1d4||×2||20 ft.||2 lbs.||B||—||
