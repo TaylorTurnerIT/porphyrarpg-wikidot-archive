@@ -6,31 +6,18 @@ __Defense_
 **AC** 17, flat-footed 13 
 (+3 Dex, +1 dodge, +1 natural, +2 size)
 **HP** 16 (3d10); **fast healing** 2
-
-Fort +1, Ref +6, Will +4
-
-DR 5/good or silver; Immune fire, poison; Resist acid 10, cold 10
-
-OFFENSE
-
-Speed 20 ft., fly 50 ft. (perfect)
-
-Melee sting +8 (1d4 plus poison)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Spell-Like Abilities (CL 6th)
-
-Constant—detect good, detect magic
-
-At will—invisibility (self only)
-
-1/day—augury, suggestion (DC 15)
-
-1/week—commune (6 questions, CL 12th)
-
-STATISTICS
-
+**Fort** +1, **Ref** +6, **Will** +4
+**DR** 5/silver; **Immune** fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 20 ft., fly 50 ft.
+**Melee** sting +8 (1d4 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Spell-Like Abilities** (CL 6th; caster check +8)
+Constant—[[[detect creature]]], [[[detect magic]]]
+At will—[[[invisibility]]] (self only)
+1/day—[[[augury]]], [[[suggestion]]] (W-DC 15)
+1/week—[[[commune]]] (6 questions, CL 12th)
+__Statistics__
 Str 10, Dex 17, Con 10, Int 13, Wis 12, Cha 14
 
 Base Atk +3; CMB +1; CMD 15
