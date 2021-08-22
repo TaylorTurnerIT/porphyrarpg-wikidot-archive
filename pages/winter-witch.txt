@@ -6,7 +6,7 @@ A winter witch has the following class features.
 
 **Cantrips:** You add [[[ray of frost]]] to your spell list.
 
-**Patron:** You must choose your patron from one of the following patron themes: [[[ancestor patron]]], [[[deception patron]]], [[[enchantment patron]]], [[[endurance patron]]], [[[moon patron]]], [[[occult patron]]], [[[portents patron]]], [[[stars patron]]], [[[transformation patron]]], [[[trickery patron]]], [[[vengeance patron]]], [[[water patron]]], [[[winter patron]]], [[[wisdom patron]]]
+**Patron:** You must choose your patron from one of the following patron themes: ancestor patron, deception patron, enchantment patron, endurance patron, moon patron, occult patron, portents patron, stars patron, transformation patron, trickery patron, vengeance patron, water patron, winter patron, wisdom patron
 
 **Ice Magic:** When a winter witch casts a spell with the cold descriptor, the save DC of the spell increases by +1. A winter witch cannot learn or cast spells with the fire descriptor at all.
 
