@@ -1,5 +1,8 @@
 title:Battleaxe
 **Battleaxe**
-**Price** 10 gp; **Type** martial; **Weapon Group** Axes
-
 The handle of this axe is long enough that you can wield it one-handed or two-handed. The head may have one blade or two, with blade shapes ranging from half-moons to squared edges like narrower versions of woodcutting axes. The wooden haft may be protected and strengthened with metal bands called langets.
+
+**Proficiency** martial; **Weapon Group** Axes
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Battleaxe||1-H||10 gp||1d6||1d8||×3||—||6 lbs.||S||—||
