@@ -1,5 +1,8 @@
 title:Longspear
 **Longspear**
-**Price** 5 gp, **Type** simple, **Weapon Group** spears
-
 A longspear is about 8 feet in length.
+
+**Proficiency** simple, **Weapon Group** spears
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Longspear||2-H||5 gp||1d6||1d8||×3||—||9 lbs.||P||brace, reach||
