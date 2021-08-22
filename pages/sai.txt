@@ -1,5 +1,8 @@
 title:Sai
 **Sai**
-**Price** 1 gp, **Type** exotic, **Weapon Group** monk
-
 A sai is a metal spike flanked by a pair of prongs used to trap an enemy's weapon. When wielding a sai, you get a +2 bonus on combat maneuver checks to sunder an enemy's weapon. Though pointed, a sai is not usually used for stabbing. Instead, it is used primarily to bludgeon foes, punching with the hilt, or else to catch and disarm weapons between its tines. Sais are often wielded in pairs.
+
+**Proficiency** exotic, **Weapon Group** monk
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Sai||Light||1 gp||1d3||1d4||×2||—||1 lb.||B||disarm||
