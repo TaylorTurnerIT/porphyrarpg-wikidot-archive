@@ -13,8 +13,8 @@ __Offense__
 **Speed** 30 ft., fly 40 ft. 
 **Melee** bite +23 (3d8+11/18–20), 2 claws +23 (2d6+11)
 **Space** 15 ft.; **Reach** 15 ft.
-**Special Attacks** [[[unholy nimbus]]]
-**Spell-Like Abilities** (CL 12th; caster check)
+**Special Attacks** unholy nimbus
+**Spell-Like Abilities** (CL 12th; caster check +17)
 Constant—[[[true seeing]]]
 At will—[[[call lightning]]] (R-DC 18), [[[feeblemind]]] (W-DC 20), [[[greater dispel magic]]], [[[slow]]] (W-DC 18), [[[greater teleport]]]
 1/day—[[[summon]]] (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)
