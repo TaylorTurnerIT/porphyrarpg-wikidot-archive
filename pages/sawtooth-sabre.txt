@@ -1,5 +1,8 @@
 title:Sawtooth Sabre
 **Sawtooth Sabre**
-**Price** 35 gp, **Type** exotic, **Weapon Group** light blades
-
 The signature weapon of certain assassin cults, the sawtooth sabre is a cruelly efficient weapon. You may use a sawtooth sabre as a Martial Weapon (in which case it functions identically to a longsword). If you have the Exotic Weapon Proficiency (sawtooth sabre) feat, for the purpose of two-weapon fighting you can treat it as a light melee weapon; for all other purposes it is a one-handed melee weapon.
+
+**Proficiency** exotic, **Weapon Group** light blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Sawtooth sabre||1-H||35 gp||1d6||1d8||19-20/x2||—||2 lbs.||S||—||
