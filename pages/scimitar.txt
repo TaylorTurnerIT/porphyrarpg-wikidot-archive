@@ -1,5 +1,8 @@
 title:Scimitar
 **Scimitar**
-**Price** 15 gp, **Type** martial, **Weapon Group** heavy blades
-
 This curved sword is shorter than a longsword and longer than a shortsword. Only the outer edge is sharp, and the back is flat, giving the blade a triangular cross-section.
+
+**Proficiency** martial, **Weapon Group** heavy blades
+
+||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
+||Scimitar||1-H||15 gp||1d4||1d6||18–20/×2||—||4 lbs.||S||—||
