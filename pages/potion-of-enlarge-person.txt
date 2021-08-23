@@ -1,0 +1,16 @@
+title:Potion Of Enlarge Person
+**Potion of Enlarge Person (DC 16)**
+Faint transmutation; **CL** 1st
+**Slot** none; **Price** 50 gp; **Weight** —
+__Description__
+The dull grey liquid in this vial tastes of strongly of blood. Upon drinking this potion causes instant growth, doubling your natural height and multiplying your natural weight by 8. This increase changes your size category to the next larger one. You gain a +2 size bonus to Strength, a –2 size penalty to Dexterity (to a minimum of 1), and a –1 penalty on attack rolls and AC due to its increased size.
+
+If your size increases to Large you gain a space of 10 feet and a natural reach of 10 feet.
+
+If insufficient room is available for this growth, you attain the maximum possible size and may make a [[[Sap]]] check to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
+
+All equipment worn or carried by a creature is similarly enlarged by the spell. Magical properties of enlarged items are not increased by this spell.
+
+You remain enlarged for 1 minute.
+__Construction__
+[[[Brew Potion]]], [[[enlarge person]]]; **Cost** 25 gp; **Craft** 5
