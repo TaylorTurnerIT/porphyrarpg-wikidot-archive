@@ -1,0 +1,8 @@
+title:Potion Of Cure Serious Wounds
+**Potion of Cure Serious Wounds (DC 20)**
+Faint conjuration; **CL** 5th
+**Slot** none; **Price** 750 gp; **Weight** —
+__Description__
+The dark blue liquid in this vial tastes of strongly of peppermint and cures 3d8+5 points of damage.
+__Construction__
+[[[Brew Potion]]], [[[cure serious wounds]]]; **Cost** 375 gp; **Craft** 75
