@@ -6,7 +6,7 @@ __Defense__
 **AC** 19, flat-footed 19
 (+4 armor, –2 Dex, +8 natural, –1 size)
 **hp** 52 (8d8+16)
-**Fort** +2, **Ref** +0, **Will** +6
+**Fort** +2, **Ref** -3, **Will** +6; **ACP** -3
 __Offense__
 **Speed** 30 ft. (40 ft. base)
 **Melee** greatclub +11 (2d8+9) or 2 slams +11 (1d6+6 plus disease)
