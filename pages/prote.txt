@@ -1,0 +1,34 @@
+title:Prote
+**Prote (CR 4)**
+Medium [[[construct]]]
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 20, flat-footed 20 
+(+10 natural)
+**HP** 89 (9d10+40)
+**Fort** +3, **Ref** +3, **Will** +3
+**Immune** construct traits
+__Offense__
+**Speed** 30 ft.
+**Melee** slam +7 (1d6+3)
+__Statistics__
+**Str** 17, **Dex** 10, **Con** -, **Int** -, **Wis** 10, **Cha** 10
+**Base Atk** +4; **CMB** +7; **CMD** 17
+**SQ** hardy, stout 
+**Languages** Common; truespeech (understand only)
+__Ecology__
+**Environment** any
+**Organization** solitary or gang (2–4)
+**Treasure Value** none
+__Special Abilities__
+**Hive Mind (Su)** The prote are not truly telepathic, and as constructs they have no actual intelligence, but each is connected to one another so that what one prote does, another prote knows. When giving a particular prote an instruction, the others know it. If something prevents that prote from following through on the instructions, another will immediately set out to complete that task.
+**Immunity to Magic (Ex)** The prote are immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against them, as noted below:
+* A confusion spell temporarily disrupts the prote’s hive mind. For 1d4 rounds, the prote target of the spell cannot make use of its hive mind or teamwork special abilities. 
+* A mending spell repairs 1d8+ 1 per caster level hit points to the prote.
+**Stout (Ex)** A prote receives a +5 bonus to Strength for purposes of determining carrying/lifting capacity.
+**Teamwork (Su)** Because of their hive mind, whenever two or more prote work together, all of them receive a +2 bonus to all attack rolls, skill checks, saves or ability checks.
+
+The marketplace known as Albion’s Armitage’s Astounding Arsenal currently has about 20 prote – the completely identical, human-like shop drones that guide customers and carry merchandise until it has been purchased. They can understand all languages and speak the common tongue but only speak in response to Albion, Karrago, or Desdemona. It is unknown whether they communicate telepathically amongst themselves, but some have speculated they can. If asked, Albion will simply shrug and say, “They are prote. They serve me. That is all one need know about them.” They are slightly over five and a half feet tall, somewhat stocky, and wear long hooded coats, scarves over most of their faces, calf-length
+boots, and dark blue or purple tunics with grey breeches.
+
+It is known that Albion can speak through the prote, as he has been known to send one or two to purchase items for him and the voice that issues from the prote to the merchant doing the selling is always Albion’s. It is speculated that Albion can see what each prote sees as well.
