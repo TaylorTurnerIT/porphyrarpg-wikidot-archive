@@ -1,0 +1,22 @@
+title:Order Of The Cockatrice
+**Order of the Cockatrice**
+A cavalier who belongs to this order serves only himself, working to further his own aims and increase his own prestige. Cavaliers of this order tend to be selfish and concerned only with personal goals and objectives.
+
+**Edicts:** You must keep your own interests and aims above those of all others. You must always accept payment when it is due, rewards when earned, and an even (or greater) share of loot. You must take every opportunity to increase your own stature, prestige, and power.
+
+**Challenge:** Whenever you issue a challenge, you receive a +1 morale bonus on all melee damage rolls made against the target of your challenge. This bonus increases by +1 for every four cavalier levels you possess.
+
+**Skills:** As an order of the cockatrice cavalier, you add [[[Knowledge]]] (history) (Int) and [[[Profession]]] (orator) (Wis/Cha) to his list of class skills. In addition, you add your Charisma modifier to the CMD on another creature's attempt to demoralize him through [[[Intimidate]]].
+
+**Mount:** You gain a jousting ostrich as your order’s mount. It has the following capabilities.
+
+> **Starting  Statistics: Size** one size larger than rider; **Speed** 40 ft.; **AC** +2 natural armor; **Attack** claw (1d6); **Ability Scores** Str 10, Dex, 18, Con 10, Int 2, Wis 11, Cha 11.
+> At 7th level, your mount gains the ability to fly 20 ft. and ability increases (Con +4, Str +4)
+> At 13th level, your mount gains Improved Natural Attack (claw) and ability increases (Con +4, Str +4)
+> At 16th level, your mount gains Improved Natural Armor and ability increases (Con +4, Str +4)
+
+**Order Abilities:** A cavalier that belongs to the order of the cockatrice gains the following abilities as you increase in level.
+
+* **Braggart (Ex):** At 2nd level, you can spend a standard action to extol you own accomplishments and battle prowess. You receive [[[Dazzling Display]]] as a bonus feat. You doe not need a weapon in hand to use this ability. You receive a +2 morale bonus on melee attack rolls made against demoralized targets.
+* **Steal Glory (Ex):** At 8th level, you can steal the glory from another creature's successful strike. Whenever a creature other than you score a critical hit against a target that you are threatening, you can make an attack of opportunity against the same target.
+* **Moment of Triumph (Ex):** At 15th level, you can, as a free action, declare a moment of triumph. For 1 round, you receive a competence bonus equal to your Charisma modifier on all ability checks, attack rolls, damage rolls, saving throws, and skill checks. This bonus is also added to his AC. In addition, any critical threats you make are automatically confirmed. You can use this ability once per day.
