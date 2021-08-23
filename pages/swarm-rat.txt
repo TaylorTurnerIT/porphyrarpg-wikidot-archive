@@ -24,7 +24,7 @@ __Ecology__
 **Organization** solitary, pack (2–5 swarms), or infestation (6–12 swarms)
 **Treasure Value** none
 __Special Abilities__
-Disease (Ex) Filth fever: Swarm—injury; save Fort DC 12; onset 1d3 days; frequency 1/day; effect 1d3 Dex damage and 1d3 Con damage; cure 2 consecutive saves. The save DC is Constitution-based.
+**Disease (Ex; Con) Filth fever:** Swarm—injury; **save** Fort DC 12; **onset** 1d3 days; **track** physical; **frequency** 1/day; **cure** 2 consecutive saves.
 
 A rat swarm typically consists of a biting, roiling mass of hundreds of disease-ridden rats driven to uncharacteristic heights of aggression by fantastic and overwhelming hunger. In such numbers, they become voracious hunters, capable of killing a full-grown human with hundreds of bites. Rat swarms are often found in the sewers of large human settlements.
 
