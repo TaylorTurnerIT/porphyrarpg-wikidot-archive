@@ -1,0 +1,29 @@
+title:Plague Ogre Zombie
+**Plague Zombie, Ogre (CR 3)**
+Large [[[undead]]]
+**Init** 8; **Senses** [[[lifesense]]]; **Notice** 10
+__Defense__
+**AC** 19, flat-footed 19
+(+4 armor, –2 Dex, +8 natural, –1 size)
+**hp** 52 (8d8+16)
+**Fort** +2, **Ref** +0, **Will** +6
+__Offense__
+**Speed** 30 ft. (40 ft. base)
+**Melee** greatclub +11 (2d8+9) or 2 slams +11 (1d6+6 plus disease)
+**Ranged** javelin +3 (1d8+6)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** death burst, [[[zombie|lurch]]]
+__Statistics__
+**Str** 23, **Dex** 6, **Con** -, **Int** -, **Wis** 10, **Cha** 10
+**Base Atk** +6; **CMB** +12; **CMD** 20
+**Feats** [[[Toughness]]]
+**Languages** Giant
+__Ecology__
+**Environment** any
+**Organization** any
+**Treasure Value** none plus ([[[hide armor]]], [[[greatclub]]], 4 [[[javelin|javelins]]])
+__Special Abilities__
+**Death Burst (Ex)** When a plague zombie dies, it explodes in a burst of decay. All creatures adjacent to the plague zombie are exposed to its plague as if struck by a slam attack and must make a Fortitude save or contract zombie rot.
+**Disease (Su; Cha):** The slam attack of a plague zombie carries the zombie rot disease.
+
+//Zombie rot:// slam; **save** F-DC = 14; **onset** 1d4 days; **track** physical; **effect** Healthy—Latent/Carrier—Weakened—Impaired—Disabled—Bedridden—Comatose—Dead; **cure** 2 consecutive saves. Anyone who dies while infected rises as a plague zombie in 2d6 hours.
