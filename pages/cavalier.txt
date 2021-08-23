@@ -49,7 +49,7 @@ You can challenge an opponent a number of times per day equal to 3 + your cavali
 
 **Mount (Su):** You form a supernatural bons with a loyal and trusty mystical steed to carry him into battle. The form of your mount is determined by your selected order. Your mount is treated as a normal animal except in the following ways:
 
-* Banner (Su): You carry a banner given to you by your order. As a full-round action, your mount can be transported into the banner for safe-keeping. Sometimes this is done to protect an injured mount and other times it is used to help a cavalier carry his mount in a dungeon. As a full-round action, the mount may also be release from the banner.
+* **Banner (Su):** You carry a banner given to you by your order. As a full-round action, your mount can be transported into the banner for safe-keeping. Sometimes this is done to protect an injured mount and other times it is used to help a cavalier carry his mount in a dungeon. As a full-round action, the mount may also be release from the banner.
 * **Initiative:** When acting as a mount, it acts on the cavalier’s initiative. 
 * **AC:** The mount gains as bonus to its natural armor as listed in the cavalier class chart.
 * **HD/HP:** The mount is treated as having the same Hit Dice as the cavalier. It possesses half the hit points of the cavalier modified by its Constitution modifier. 
