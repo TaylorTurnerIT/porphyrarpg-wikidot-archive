@@ -1,0 +1,43 @@
+title:Ekatonkier
+**Ekatonkier (CR 18)**
+Huge [[[construct]]]
+**Init** 9; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 30, flat-footed 29 
+(-1 Dex, -2 size, +23 natural)
+**HP** 179 (18d10+80)
+**Fort** +6, **Ref** +5, **Will** +6
+**DR** 15/adamantine; **Immune** construct traits
+__Offense__
+**Speed** 20 ft.
+**Melee** 6 slams +28 (4d8+12)
+**Ranged** 2 rocks +15 (2d10+12)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** barrage
+**Spell-like Abilities (CL 18th; caster check +13)
+   At will—[[[transmute mud to rock]]]
+__Statistics__
+**Str** 35, **Dex** 8, **Con** -, **Int** -, **Wis** 10, **Cha** 1
+**Base Atk** +18; **CMB** +32; CMD 41
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value**  none
+__Special Abilities__
+**Barrage (Ex)** When provided with plenty of ready stones for ammunition, the ekatonkier can hurl six rocks per round in a devastating barrage. If ready ammunition is not available, the ekatonkier is limited to two ranged attacks per round as it must pull up handfuls of earth with the lower pair of arms, pass the earth to the hands of the middle pair, which transforms the soft soil into solid rock before passing the rocks to the upper arms for hurling.
+When barraging, the ekatonkier will focus entirely on digging, transmuting and throwing and has a 45% chance each round of completely ignoring melee combatants that are threatening it. The barrage can be maintained for up to 5 minutes before needing to change positions (having dug up all the earth within reach), and can be resumed 5 rounds later (or as soon as the ekatonkier can reach suitable ground).
+**Immunity to Magic (Ex)** The ekatonkier is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the ekatonkier, as noted below. 
+* A [[[transmute rock to mud]]] spell slows the ekatonkier (as the [[[slow]]] spell) for 2d4 rounds,
+with no saving throw, while [[[transmute mud to rock]]] restores all of its lost hit points.
+* A [[[soften earth]]] spell negates the ekatonkier’s damage reduction for 1 full round.
+
+The ekatonkier is a massive 20-foot tall construct designed as a weapon of phenomenal power. It is an original creation of Albion Armitage’s, and so far there is but one of them. It appears to be a gigantic stone golem with 6 arms, three on each side. The lowest pair of arms digs out chunks of earth, the middle pair transmutes the earth to stone, and the top pair of arms hurls the stone great distances at great speed. However, if there are ready munitions, including boulders, chunks of debris, or other heavy objects, the ekatonkier can throw with all six arms.
+
+The ekatonkier will obey only its designated master(s), and if they are killed, the ekatonkier will become inert, effectively becoming a large stone statue in place. As long as the designated master(s) is alive, large red glass-like bubbles glow brightly, visible even during the day. When rendered inert, the glowing bubbles are dull and gray. These bubbles cover clusters of reddish gemstones that are a source of power for the golem.
+
+The ekatonkier will follow simple commands, such as “march here”, “follow”, “halt”, and “attack” or “defend”. When set to defend, the ekatonkier will throw stones at anything besides its master that comes within 50 feet. For more precise instructions, the master of the ekatonkier must be wearing the command crown. The crown allows the user to take complete control of the ekatonkier, and each round, as a free action, may give the ekatonkier a command.
+
+**SiegeBreaker package:** With this package, the ekatonkier comes equipped with six mattocks of the
+titans, each effectively a +3 Gargantuan adamantine warhammer, doing 4d6+12 points of damage per strike. The ekatonkier is -4 to each attack, but can still do tremendous damage. Thus equipped, it can quickly smash through castle walls or through attacking armies. In addition, the SiegeBreaker package adds armor to the ekatonkier, giving it a +9 armor bonus and increasing damage reduction to DR 20/Adamantine. However, its effective speed is reduced by half and it cannot travel through marshy or swampy terrain without getting stuck.
+
+**Control Crown:** The control crown is a golden magical crown which allows the wearer to give precise commands to the ekatonkier, allowing the construct to target specific objects or enemies, or carry out more complicated orders to the best of its ability. While the crown is worn, the wearer has the same immunities to mind control as constructs. However, because much of the wearer’s attention must be dedicated to controlling the ekatonkier, they are considered distracted for all other tasks and have a -4 penalty to attacks, -2 penalty to AC, and are considered flat-footed.
