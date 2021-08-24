@@ -18,7 +18,8 @@ __Offense__
    At will—[[[transmute mud to rock]]]
 __Statistics__
 **Str** 35, **Dex** 8, **Con** -, **Int** -, **Wis** 10, **Cha** 1
-**Base Atk** +18; **CMB** +32; CMD 41
+**Base Atk** +18; **CMB** +32; **CMD** 41
+**SQ** hardy
 __Ecology__
 **Environment** any
 **Organization** solitary
