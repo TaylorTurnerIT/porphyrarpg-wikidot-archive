@@ -1,0 +1,7 @@
+title:Armor Focus
+**Armor Focus (Combat)**
+Your familiarity with a specific type of armor increases the amount of protection you receive from it.
+**Prerequisite:** Base attack bonus +1, proficiency with selected armor.
+**Benefit:** Select one type of armor. The AC bonus granted by the selected armor increases by 1 or reduce its armor check penalty by 1.
+------
+**(BAB +6)** You gain both benefits listed above.
