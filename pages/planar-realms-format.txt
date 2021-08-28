@@ -1,0 +1,41 @@
+title:Planar Realms Format
+We need to choose one of the following formats to use:
+-----
++++ Option 1 - Book of Planes
+
+**Plane Name**
+Description
+
+**Planar Traits**[[footnote]] These have descriptive or numeric values [[/footnote]]
+* Gravity
+* Time
+* Size
+* Morphic
+* Life
+* Weather
+* Water/Fire
+* Earth/Air
+* Wood/Metal
+* Quirks
+* Accessibility
+* Proximity
+
+**Travel To...**
+Descriptive
+
+**Survival On**
+Descriptive
+
+**Features and Properties**
+Description of unique planar things
+
+**Hazards**
+Description of unique planar hazards
+
+**Locations**
+
+**Denizens**
+
+**Adventure Seeds**
+-----
+++ Option 2 - Gamemastery Guide
