@@ -22,23 +22,12 @@ Dragonblood player characters are defined by class levels—they do not possess 
 
 * **+2 Constitution, +2 Charisma, -2 Wisdom:** You are a hardy being with strong personality. Your brazen natures often makes it difficult to pick up on subtle clues in others’ behaviors.
 * **Humanoid:** You are a [[[humanoid]]] with the [[[reptilian]]] subtype.
-
-
-•
-Medium: You are a Medium creature with no penalties or bonuses due to size.
-•
-Normal Speed: You have a base speed of 30 feet.
-•
-Dragon Magic: You gain a +2 racial bonus to caster checks. In addition, you add spells with the dragon descriptor to your spell list.
-•
-Gatecrasher: You gain a +2 racial bonus on Sap checks and a +2 racial bonus to the sunder combat maneuver.
-•
-Natural Armor: Your skin is toughened and occasionally shows patches of scales. You gain a +1 natural armor bonus.
-•
-Poison Resistance, Minor: You gain a racial bonus against the poison descriptor equal to your character level (minimum +1, maximum +5).
-•
-Dragon Guile: You gain a +1 racial bonus on Deception and Diplomacy checks.
-•
-Dragon Might: Once per day per level, you may reroll the damage on a single melee attack.
-•
-Standard Languages: You begin play speaking Common and Draconic. With a high intelligence score you can choose from the following: Auran, Dwarven, Elven, Gnome, Halfling, Ignan, and Sylvan.
+* **Medium:** You are a Medium creature with no penalties or bonuses due to size.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Dragon Magic:** You gain a +2 racial bonus to caster checks. In addition, you add spells with the dragon descriptor to your spell list.
+* **Gatecrasher:** You gain a +2 racial bonus on [[[Sap]]] checks and a +2 racial bonus to the sunder combat maneuver.
+* **Natural Armor:** Your skin is toughened and occasionally shows patches of scales. You gain a +1 natural armor bonus.
+* **Poison Resistance, Minor:** You gain a racial bonus against the poison descriptor equal to your character level (minimum +1, maximum +5).
+* **Dragon Guile:** You gain a +1 racial bonus on [[[Deception]]] and [[[Diplomacy]]] checks.
+* **Dragon Might:** Once per day per level, you may reroll the damage on a single melee attack.
+* **Standard Languages:** You begin play speaking Common and Draconic. With a high intelligence score you can choose from the following: Auran, Dwarven, Elven, Gnome, Halfling, Ignan, and Sylvan.
