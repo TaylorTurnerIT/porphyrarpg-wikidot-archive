@@ -27,7 +27,7 @@ Orcs are defined by their class levels—they do not possess racial Hit Dice. Al
 * **Normal Speed:** Orcs have a base speed of 30 feet.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
 * **Light Sensitivity:** Orcs are dazzled in as long as they remain in areas of bright light.
-* **Born to the Land:** Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (arctic, desert, forest, hills, jungle, marsh, mountains, planes, underground, urban). Once selected this cannot be changed.
+* **Born to the Land:** Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (arctic, desert, forest, hills, jungle, marsh, mountains, underground, urban). Once selected this cannot be changed.
 * **Fearless:** Orcs gain a +2 racial bonus on all saving throws against the fear descriptor.
 * **Ferocity:** Orcs can remain conscious and continue fighting even if their hit point totals fall below 0. Orcs are still staggered at 0 hit points or lower and lose 1 hit point each round as normal.
 * **Hatred:** Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
