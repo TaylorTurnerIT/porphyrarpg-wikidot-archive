@@ -3,13 +3,14 @@ title:Rule Conventions
 The Porphyra Roleplaying Game has several rule conventions that are used throughout the system. They are printed here to eliminate continual reprinting of text and as a quick reference.
 
 **Ability Modifiers:** Ability modifiers are listed in the description header of most powers by the 3-letter ability code, such as Poison (Ex; Con). 
-* Modifier = Ability Score/2 - 5
+
+* **Modifier** = Ability Score/2 - 5
 
 **Ability Penalties:** Ability penalties can never reduce a score below one.
 
 **Caster Checks (melee and ranged):** Some spells require a d20 roll to successfully hit their target. These are known as caster checks. Caster checks draw attacks of opportunity.
 
-* Caster Check = 1d20 + your caster level + your spellcasting modifier.
+* **Caster Check** = 1d20 + your caster level + your spellcasting modifier.
 
 Caster checks can be made for spells in melee combat and in ranged combat. If a spell asks for an attack or touch attack roll, they mean a caster check.
 
