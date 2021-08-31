@@ -1,6 +1,22 @@
 title:Races
-This page will hold information on all the playable races of Porphyra.
+**Race**
+After determining your abilities scores, you must select one of races that are listed of the following pages.
 
+**A Backgrounder on The Calling:** In the time before The Calling, the Elemental Lords ruled the Lands of Porphyra. They were served by the zendiqi and the giants, and assisted by the erkunae. Most other races were either oppressed or lived as slaves. That all changed when elves and orcs, traditionally enemies, combined forces and used ritual magic to draw New Gods to the Lands of Porphyra by opening up travel to the Realms Beyond (the outer planes). Traditionally, planar travel was limited to the Realms Within (the elemental planes) and the Realms Between (the transitional places).
+
+When the New Gods came to Porphyra they brought pieces of their home worlds and their followers with them. This fundamentally changed both the geography and demographics of Porphyra. This also led to the NewGod Wars that ended the rule of the Elemental Lords and established a new status quo for the planet.
+
+**Landed or Native:** A race that was a native inhabitant before The Calling is referred to as a native race. Any race brought to the Lands of Porphyra by the New Gods or discovered in the years after the NewGod Wars is considered landed. The designation of landed or native have no mechanical effect but may dictate how some races treat each other. New races are regularly discovered on Porphyra since The Calling.
+
+**Faction Affiliation:** The world of Porphyra as the player characters live and adventure in it is divided between two major factions. These factions are: The Deists, who follow the New Gods who came to Porphyra in the dimensional apocalypse known as The Calling, and The Elementalists, who worship elementals of the Realms Within and controlled Porphyra before The Calling. These two factions fought a two-hundred year war, eight centuries before the present day, and still struggle against one another today. The typical affiliation of the core races in the Porphyra Roleplaying Game are included in the race descriptions to follow.
+
+**Racial Descriptions:** In the process of choosing the race of your character, read the descriptions of that race’s physical and social habits, to see if they are interesting to you. You don’t have to follow any of the social behaviours that your race typically follows, but most NPCs, and even other players, will likely expect you to! Playing a character that differs from their racial norm can be fun, as can exploring that races’ culture, and being the best member of that race you can be!
+
+**Racial Characteristics:** At the end of every race section are the game statistics that define that race in the Porphyra Roleplaying Game. Your character will have to be made with these modifications in mind, adjusting the ability scores you have generated as listed, and gaining the abilities and descriptors therein. Other works published by Purple Duck Games give Alternative Racial Characteristics that can be swapped out for the ones listed, check with your GM to see if that is an option.
+
+**Character Backstory:** Your character’s race should help you create a backstory, a narrative that outlines what your character’s life has been like up until the point of their first starting adventure. Your GM may have a list of Campaign Traits for you to choose from that will help establish your character’s presence within the game world they have prepared for you. Otherwise, use your notes on personality to prepare a background, and perhaps the character’s goals in life, which they may or may not choose to share with their fellow adventurers.
+-----
+**Available Races**
 [[module ListPages category="*" order="title" perPage="250" tag="race" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
