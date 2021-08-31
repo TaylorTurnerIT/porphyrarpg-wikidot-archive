@@ -1,0 +1,46 @@
+title:Rule Conventions
+**Rule Conventions**
+The Porphyra Roleplaying Game has several rule conventions that are used throughout the system. They are printed here to eliminate continual reprinting of text and as a quick reference.
+
+**Ability Modifiers:** Ability modifiers are listed in the description header of most powers by the 3-letter ability code, such as Poison (Ex; Con). 
+* Modifier = Ability Score/2 - 5
+
+**Ability Penalties:** Ability penalties can never reduce a score below one.
+
+**Caster Checks (melee and ranged):** Some spells require a d20 roll to successfully hit their target. These are known as caster checks. Caster checks draw attacks of opportunity.
+
+* Caster Check = 1d20 + your caster level + your spellcasting modifier.
+
+Caster checks can be made for spells in melee combat and in ranged combat. If a spell asks for an attack or touch attack roll, they mean a caster check.
+
+**Class Level vs. Character Level:** Some abilities are based on the level you have attained in a specific class (Class Level) and others are based on your total Hit Dice (Character Level). Most class abilities are based on class level.
+
+**Descriptor:** A descriptor is a keyword that links together sets of abilities. This is often done to group attacks that may be resisted by a particular benefit. If an ability's name contains the name of a descriptor then it should be assumed to also carry that descriptor. Common descriptors included death, disease, fear, emotion, or poison.
+
+**Difficulty Class (DC):** A target number that a player or an NPC must roll against to be successful with a action or to avoid an effect.
+
+**Never:** An ability that contains the keyword never indicates a rule that cannot be broken, unless the rule specifically states it overides the never keyword.
+
+**Saving Throw (Ex/Su; Sp; Magic Item):** Some spell-like abilities, supernatural abilities, and magic items allow saving throws to resist their effects. The DC of these saving throws is calculated as the follows:
+
+* **Magic Item DC**[[footnote]] exceptions include scrolls and staffs [[/footnote]] = 10 + caster level/2
+* **Sp DC** = 10 + spell level + spellcasting modifier.
+* **Ex/Su DC** = 10 + 1/2 Hit Dice + ability modifier
+
+**Size Equivalents:** Some spells or abilities make reference to a size equivalent. You may double the number of creatures for each smaller size equivalent for determining the number of creatures affected.
+
+For instance, an ability that affects one Large equivalent creature could affect could also affect two Medium, or four Small, and so on.
+
+**Spellcasting Modifier:** Each spellcasting class has its own spellcasting modifier. This ability score modifier is used for any ability, feat, power, or effect that relies on a spellcasting modifier. It is listing in the Spells title like Spells (Int).
+
+* If you have two spellcasting modifiers from two different classes, you may use the highest spellcasting modifier for all effects
+* If you do not have a spellcasting modifier listed, it is assumed to be Charisma
+
+**Halving/Rounding:** Whenever we are asked to round or apply half a value, we round down to a minimum of 1 point.
+
+**Stacking:** Untyped modifiers and modifiers with different names will add together to provide an enhanced benefit (or stack). If you have two modifiers that affect the same check and they have the same name, use only the greater modifier.
+
+**Temporary Enhancement Bonus to Abilities Scores:** Spellcasters do not gain any additional bonus spells for the increased enhancement bonus on their Spellcasting ability score, but the save DCs for spells they cast while under this spell’s effect do increase.
+-----
+**Exceptions**
+There will be exceptions to the common rule conventions listed here, however they should always clearly indicate they are an exception to the rule conventions.
