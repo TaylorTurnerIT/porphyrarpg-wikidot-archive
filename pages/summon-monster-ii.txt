@@ -28,7 +28,7 @@ This spell functions like [[[summon monster I]]], except that you can summon one
 [[/module]]
 [[/tab]]
 [[tab One Vermin]]
-[[module ListPages category="*" order="title" perPage="250" tags="cr1 +vermin +monster" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="cr1 +vermin +monster -swarm" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
