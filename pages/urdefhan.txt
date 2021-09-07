@@ -1,18 +1,14 @@
 title:Urdefhan
 **Urdefhan (CR 3)**
-Medium [[[outsider]]] 
+Medium [[[outsider]]] ([[[native]]])
 **Init** 11; **Senses** darkvision; **Notice** 17
 __Defense__
 **AC** 16, flat-footed 15; **SR** 13 
 (+3 armor, +1 Dex, +2 natural)
 **HP** 25 (3d10+9)
-
-
-Fort +6, Ref +4, Will +4
-
-Defensive Abilities negative energy affinity; DR 5/good or silver; Immune death effects (see below), disease, fear, level drain; Resist acid 10; SR 14
-
-OFFENSE
+**Fort** +5, **Ref** +4, **Will** +4
+**DR** 5/silver; **Defensive Abilities** [[[negative energy affinity]]]; **Immune** death, disease, fear, level drain; **Resist** acid 10
+__Offense__
 
 Speed 30 ft.
 
