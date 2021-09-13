@@ -1,10 +1,7 @@
 title:Shadow
-**Shadow**
-//Barely seen out of the corner of the eye, this wisp of shadow is vaguely humanoid in outline and writhes with unholy life.//
-
 **Shadow (CR 3)**
 Medium [[[undead]]]
-**Init** +2; **Senses** [[[lifesense]]] 60 ft.; Notice 18
+**Init** 12; **Senses** [[[lifesense]]]; Notice 18
 __Defense__
 **AC** 15, flat-footed 12 
 (+2 deflection, +2 Dex, +1 dodge)
@@ -19,7 +16,7 @@ __Statistics__
 **Str** —, **Dex** 14, **Con** —, **Int** 6, **Wis** 12, **Cha** 15
 **Base Atk** +2; **CMB** +4; **CMD** 17
 **Feats** [[[Dodge]]], [[[Skill Focus]]] ([[[Perception]]])
-**Skills** Perception +8, Stealth +8 (+12 in dim light, +4 in bright light); Racial Modifiers +4 Stealth in dim light (–4 in bright light)
+**Skills** Perception +8, Stealth +8 (+12 in dim light, +4 in bright light); **Racial Modifiers** +4 Stealth in dim light (–4 in bright light)
 __Ecology__
 **Environment** any
 **Organization** solitary, pair, gang (3–6), or swarm (7–12)
