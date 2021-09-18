@@ -24,6 +24,8 @@ Composite blasts combine elements to form a new blast. When a kineticist gains a
 [[/module]]
 -----
 **Defense Wild Talents**
+A kineticist gains the defense wild talent from her primary element at 2nd level.
+
 [[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +defense" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
