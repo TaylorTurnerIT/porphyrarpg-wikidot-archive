@@ -5,6 +5,10 @@ Kineticists who focus on the element of air are called aerokineticists. Aerokine
 **Class Skills:** An aerokineticist adds [[[Acrobatics]]] and [[[Knowledge]]] (nature) to her list of class skills.
 -----
 **Simple Blasts**
+You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast. 
+
+> **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts. 
+> **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
 
 [[module ListPages category="*" order="title" perPage="250" tags="aerokinesis +simple-blast" separate="no"]]
 * [[[%%name%%|%%title%%]]]
