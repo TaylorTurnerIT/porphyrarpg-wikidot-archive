@@ -229,7 +229,12 @@ At 15th level, you can either select a new element or expand your understanding 
 [[/module]]
 [[/tab]]
 [[tab Earth]]
-[[include geokinesis]]
+**Earth**
+Kineticists who focus on the element of earth are called geokineticists. Geokineticists manipulate the earth itself, and they are masters of defensive techniques.
+
+**Class Skills:** A geokineticist adds [[[Athletics]]] and [[[Knowledge]]] (dungeoneering) to her list of class skills.
+
+**Wild Talents:** 1st—[[[basic geokinesis]]], [[[earth walk]]], [[[kinetic cover]]], [[[pushing infusion]]]†; 2nd—[[[bowling infusion]]]†, [[[earth climb]]], [[[entangling infusion]]]†; 3rd—[[[impale]]]†, [[[jagged flesh]]], [[[magnetic infusion]]]†, [[[rare-metal infusion]]]†, [[[tremorsense]]]; 4th—[[[enduring earth]]], [[[shift earth]]]; 5th—[[[earth glide]]], [[[stone sculptor]]], [[[greater-tremorsense|tremorsense]]] (greater); 6th—[[[deadly earth]]]†; 7th—[[[fragmentation]]]†, [[[shift earth]]] (greater); 9th—[[[seismic master]]].
 -----
 **Simple Blasts**
 [[module ListPages category="*" order="title" perPage="250" tags="geokinesis +simple-blast" separate="no"]]
