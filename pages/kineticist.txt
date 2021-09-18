@@ -96,7 +96,12 @@ At 15th level, you can either select a new element or expand your understanding 
 
 -----
 * [[[Aerokinesis]]]
-
+* [[[Geokinesis]]]
+* [[[Hydrokinesis]]]
+* [[[Pyrokinesis]]]
+* [[[Telekinesis]]]
+* [[[Unikinesis]]]
+@@
 [[tabview]]
 [[tab Earth]]
 **Earth**
@@ -632,4 +637,4 @@ Kineticists who focus on the element of earth are called geokineticists. Geokine
 [[/module]]
 [[/tab]]
 
-[[/tabview]]
+[[/tabview]]@@
