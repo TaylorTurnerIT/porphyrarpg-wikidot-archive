@@ -1,0 +1,138 @@
+title:Hydrokinesis
+**Water**
+Kineticists who focus on the element of water are called hydrokineticists. Hydrokineticists master the flow of water or the numbing chill of cold, and they are known for their versatility and flowing forms, like the ever-changing currents.
+
+**Class Skills:** You add [[[Athletics]]] and [[[Knowledge]]] (nature) to your list of class skills.
+
+**Simple Blasts**
+You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast. 
+> **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts. 
+> **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
+
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +simple-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Composite Blasts**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +composite-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Defense Wild Talents**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +defense" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Form Infusions**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +form-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Substance Infusion**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +substance-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Utility Wild Talents**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="hydrokinesis +utility9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
