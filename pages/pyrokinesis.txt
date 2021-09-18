@@ -16,6 +16,11 @@ You gain a simple blast from your primary element at 1st level—some elements o
 [[/module]]
 -----
 **Composite Blasts**
+Composite blasts combine elements to form a new blast. When a kineticist gains a new element through expanded element, she gains access to all composite blasts for which she qualifies. Most composite blasts are either physical or energy blasts, like simple blasts. 
+
+> Physical composite blasts deal an amount of damage equal to 2d6+2 + the kineticist's Constitution modifier, increasing by 2d6+2 for every 2 kineticist levels beyond 1st
+> Energy composite blasts deal an amount of damage equal to 2d6 + 1/2 the kineticist's Constitution modifier, increasing by 2d6 for every 2 kineticist levels beyond 1st.
+
 [[module ListPages category="*" order="title" perPage="250" tags="pyrokinesis +composite-blast" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
