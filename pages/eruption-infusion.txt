@@ -1,0 +1,8 @@
+title:Eruption Infusion
+**Eruption Infusion**
+**Element** fire; **Type** form infusion; **Level** 3; **Burn** 2
+**Prerequisite** [[[extended range]]]
+**Associated Blasts** [[[blue flame blast]]], [[[fire blast]]], [[[magma blast]]], [[[steam blast]]]
+**Saving Throw** Reflex half
+
+Your kinetic blast erupts from the ground in a pillar centered anywhere within 120 feet of you. The pillar affects all creatures and objects in a 10-foot-radius cylinder that extends 40 feet above the ground. An energy blast infused with eruption deals its normal damage to each target, while a physical blast deals half its normal amount of damage.
