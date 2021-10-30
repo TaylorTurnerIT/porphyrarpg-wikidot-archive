@@ -41,7 +41,7 @@ The following are class features of the champion.
 
 **Champion Ability:** All champions choose a cause to defend and uphold. The champion’s adopted cause dictates the abilities granted her in defending that cause at 1st level and every five levels thereafter. See the [[[Causes to Champion]]].
 
-**Call or Imbue Shield (Su):** A 2nd-level or higher champion can summon a shield appropriate to her size and emblazoned with a symbol related to her cause as a free action. No one can take this shield from her against her will (and she cannot be disarmed). The shield has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called in little as one minute intervals.
+**Call or Imbue Shield (Su):** A 2nd-level or higher champion can summon a shield appropriate to her size and emblazoned with a symbol related to her cause as a free action. No one can take this shield from her against her will (and she cannot be disarmed). The shield has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can called in one minute intervals.
 
    If the champion already holds a shield in her hand when she uses this ability, she increases the enhancement bonus of the shield by +1 (if no enhancement bonus, the bonus becomes +1) as she imbues it with power. The imbued shield takes on a symbol related to her cause. Unlike a summoned shield, there is no increase of this additional enhancement bonus based on level. 
 
@@ -49,7 +49,7 @@ The following are class features of the champion.
 
 **Call Upon the Power (Su):** The 4th-level and higher champion calls to her chosen cause or devotion, drawing power from its name: “I call upon the power of Gerana!” “By the might of Opal Throne!” or “In the name of the Last True King!” The champion gains a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws. The champion also gains 2 temporary hit points per Hit Die. These temporary hit points are lost first when a character takes damage, disappear when the duration ends. The champion can call upon the power for up to 1 round per class level. The champion can do this a number of times per day equal 3 + 1/2 his champion level. Calling on this power is a free action. 
 
-**Call or Imbue Weapon (Su):** A 7th-level and higher champion can summon a melee weapon she is proficient with, filled with the power of her chosen cause. No one can take the weapon from her against her will (and she cannot be disarmed). The weapon has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called once per day.
+**Call or Imbue Weapon (Su):** A 7th-level and higher champion can summon a melee weapon she is proficient with, filled with the power of her chosen cause. No one can take the weapon from her against her will (and she cannot be disarmed). The weapon has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called in one minute intervals.
 
    If the champion already holds a melee weapon in her hand when using this ability, she increases the weapon’s enhancement bonus of by +1 (if it has no enhancement bonus, it becomes +1) as she imbues it with power. Unlike a summoned weapon, there is no level-based increase of this additional enhancement bonus.
 
