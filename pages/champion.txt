@@ -15,12 +15,12 @@ The champion’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str),
 ||~ Level||~ 	BAB||~ Fort	||~ Ref||~ 	Will||~ 	Special||
 ||1st||	+1	||+2||	+0||	+2	||Champion ability, combat feat||
 ||2nd	||+2||	+3||	+1||	+3||	Call or imbue shield||
-||3rd	||+3	||+3||	+1	||+3||	Teamwork feat||
+||3rd	||+3	||+3||	+1	||+3||Many are called, Teamwork feat||
 ||4th||	+4||	+4	||+1||	+4||	Call upon power||
 ||5th	||+5	||+4	||+2	||+4	||Champion ability||
-||6th	||+6||	+5||	+2||	+5||	Combat feat||
+||6th	||+6||	+5||	+2||	+5||	Combat feat, few are chosen||
 ||7th	||+7||	+5||	+2||	+5||	Call or imbue weapon||
-||8th	||+8||	+6||	+3||	+5||	Teamwork feat||
+||8th	||+8||	+6||	+3||	+5||	Teamwork feat, zealotry||
 ||9th	||+9||	+6||	+3||	+6||	Heartening cry (1/day)||
 ||10th||	+10||	+7||	+3||	+7||	Forcused devotion, champion ability||
 ||11th||	+11||	+7||	+4||	+7||	Call or imbue shield (negate criticals)||
@@ -41,15 +41,19 @@ The following are class features of the champion.
 
 **Champion Ability:** All champions choose a cause to defend and uphold. The champion’s adopted cause dictates the abilities granted her in defending that cause at 1st level and every five levels thereafter. See the [[[Causes to Champion]]].
 
-**Call or Imbue Shield (Su):** A 2nd-level or higher champion can summon a shield appropriate to her size and emblazoned with a symbol related to her cause as a free action. No one can take this shield from her against her will (and she cannot be disarmed). The shield has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can called in one minute intervals.
+**Call or Imbue Shield (Su):** A 2nd-level or higher champion can summon a shield appropriate to her size and emblazoned with a symbol related to her cause as a free action. No one can take this shield from her against her will (and she cannot be disarmed). The shield has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called in little as one minute intervals.
 
    If the champion already holds a shield in her hand when she uses this ability, she increases the enhancement bonus of the shield by +1 (if no enhancement bonus, the bonus becomes +1) as she imbues it with power. The imbued shield takes on a symbol related to her cause. Unlike a summoned shield, there is no increase of this additional enhancement bonus based on level. 
 
    Starting at 11th level, the shield (summoned or imbued) negates 50 percent of the critical hits the champion might suffer. From 18th level on, this critical negation power extends to all the champion’s allies within 10 feet.
 
+**Many Are Called (Ex):** Once per day, as an immediate action, you can designate a number of allies equal to their Charisma modifer to receive one benefits of Teamwork Feat that they possess for a number of rounds equal to their class level.
+
 **Call Upon the Power (Su):** The 4th-level and higher champion calls to her chosen cause or devotion, drawing power from its name: “I call upon the power of Gerana!” “By the might of Opal Throne!” or “In the name of the Last True King!” The champion gains a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws. The champion also gains 2 temporary hit points per Hit Die. These temporary hit points are lost first when a character takes damage, disappear when the duration ends. The champion can call upon the power for up to 1 round per class level. The champion can do this a number of times per day equal 3 + 1/2 his champion level. Calling on this power is a free action. 
 
-**Call or Imbue Weapon (Su):** A 7th-level and higher champion can summon a melee weapon she is proficient with, filled with the power of her chosen cause. No one can take the weapon from her against her will (and she cannot be disarmed). The weapon has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called in one minute intervals.
+**Few Are Chosen (Su):** Once per day, as a swift action, you can add temporary hit points to equal to twice your champion level. These hit points are lost first, and disappear in an hour, in any case. 
+
+**Call or Imbue Weapon (Su):** A 7th-level and higher champion can summon a melee weapon she is proficient with, filled with the power of her chosen cause. No one can take the weapon from her against her will (and she cannot be disarmed). The weapon has a +1 enhancement bonus, with an additional +1 enhancement bonus per five champion levels. It lasts for one minute per champion level and can be called once per day.
 
    If the champion already holds a melee weapon in her hand when using this ability, she increases the weapon’s enhancement bonus of by +1 (if it has no enhancement bonus, it becomes +1) as she imbues it with power. Unlike a summoned weapon, there is no level-based increase of this additional enhancement bonus.
 
@@ -57,7 +61,9 @@ Starting at 13th level, the weapon (summoned or imbued) has the defending weapon
 
    As a free action, the wielder chooses how to allocate the weapon’s enhancement bonus at the start of her turn before using the weapon. The effect to AC lasts until her next turn. A weapon imbued with the defending ability that already has that ability gains an additional +1 enhancement bonus instead.
 
-**Heartening Cry (Su):** As a free action, a champion of at least 9th level gives a battle cry that rallies and inspires her allies. All allies within 30 feet of her gain a +2 morale bonus to attack rolls, saving throws, and caster checks for 1 round per champion level. Further, all allies within the area under the effects of an unwanted enchantment can make another saving throw against the effect (at the original DC) to throw it off. Effects without saving throws cannot be thrown off in this way. The champion can use this ability once per day at 9th, twice per day at 14th, and three times per day at 19th level. 
+**Zealotry (Ex):** At 8th level, the fervor of devotion can turn the tide against any odds. you can reroll any d20 roll they have made, before the result of the roll is revealed a number time per day equal to their Charisma modifer.
+
+**Heartening Cry (Su):** At 9th level, as a free action, a champion of at least 9th level gives a battle cry that rallies and inspires her allies. All allies within 30 feet of her gain a +2 morale bonus to attack rolls, saving throws, and caster checks for 1 round per champion level. Further, all allies within the area under the effects of an unwanted enchantment can make another saving throw against the effect (at the original DC) to throw it off. Effects without saving throws cannot be thrown off in this way. The champion can use this ability once per day at 9th, twice per day at 14th, and three times per day at 19th level. 
 
 **Focused Devotion:** At 10th level, if the champion desires, she can take on a focused devotion—in other words, become the champion of something far more specific than the general concept embodied by her cause. The player should choose either a race, a place, or a person to champion, and this new devotion must not contradict or oppose the principles of her previous cause. A champion can choose to focus her devotion at any time after this level as well.
 
