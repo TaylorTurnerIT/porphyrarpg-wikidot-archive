@@ -1,0 +1,28 @@
+title:Goblin Warchanter
+**Goblin Warchanter**
+Goblin [[[bard 1]]]
+Small [[[humanoid]]] ([[[goblinoid]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 15
+__Defense__
+**AC** 17, flat-footed 14
+(+3 armor, +3 Dex, +1 size)
+**HP** 11 (1d8+3)
+**Fort** +1, **Ref** +5, **Will** +3; +2 vs. illusion
+__Offense__
+Speed 30 ft.
+Melee dogslicer +0 (1d4-1/19-20) or whip +0 (1d2 non-lethal)
+Ranged shortbow +4 (1d4/x3) 
+Music Known (performer check +2)
+Notes (DC 12)—3/day
+__Statistics__
+**Str 8**, **Dex** 16, **Con** 12, **Int** 12, **Wis** 13, **Cha** 13
+**Base Atk** +0; **CMB** -2; **CMD** 11
+**Combat Maneuvers** +4 to trip
+**Feats** [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +6, [[[Linguistics]]] +5, [[[Knowledge]]] (local) +6, [[[Perception]]] +5, [[[Profession]]] (singer) +6, **Ride** +6, [[[Stealth]]] +10 **ACP** -1
+**SQ** bardic knowledge and skill +1, dedicated focus, everyday hero (1), illusion resistance, jumper, kneecapper, magic of music, master tinker, skill training (irrelevant), weapon familiarity (dogslicer, horsechopper, goblin)
+**Languages** Common, Draconic, Elven, Goblin
+**Combat Gear** arrows (20), [[[potion of cure light wounds]]]; **Gear** dogslicer, studded leather armor, songbook, shortbow, whip; **Coins** 25 gp
+-----
+**Songbook**
+//Notes//-[[[burst of speed]]], [[[gallant inspiration]]], [[[inspire courage]]], [[[minor healing]]], [[[songstrike]]]
