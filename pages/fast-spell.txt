@@ -1,0 +1,6 @@
+title:Fast Spell
+**Fast Spell (Metamagic)**
+You can cast your spells with a casting time of 1 round as a standard action.
+**Benefit:** A fast spell with a casting time of 1 round can be cast with a casting time of a standard action instead. Spells with a casting time other than 1 round are not affected. A fast spell uses up a spell slot one level higher than the spell’s actual level.
+-----
+**(CL 5):** You may prepare or use [[[Fast Spell]]] once per day without using a higher spell slot.
