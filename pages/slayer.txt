@@ -39,31 +39,33 @@ The following are the class features of the slayer.
 
 **Weapon and Armor Proficiency:** A slayer is proficient with all weapons (simple, martial) and armor (light, medium).
 
-**Studied Target (Ex):** You can study an opponent you can see as a move action or as an immediate action on an opponent that you have injured that is flat-footed to you or who you have flanked. You gain a +1 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and [[[Survival]]] checks attempted against that opponent, and a +1 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of your slayer class abilities against that opponent increase by 1. You can maintain these bonuses against only one opponent at a time; these bonuses remain in effect until either the opponent is dead or you study a new target.
+**Studied Target (Ex):** A slayer can study an opponent she can see as a move action. The slayer then gains a +1 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and Survival checks attempted against that opponent, and a +1 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of slayer class abilities against that opponent increase by 1. A slayer can maintain these bonuses against only one opponent at a time; these bonuses remain in effect until either the opponent is dead or the slayer studies a new target.
 
-   At 5th, 10th, 15th, and 20th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of your slayer abilities against a studied target increase by 1. In addition, at each such interval, you are able to maintain these bonuses against an additional studied target at the same time. You may discard this connection to a studied target as a free action, allowing her to study another target in its place.
+   If a slayer deals surgical attack damage to a target, she can study that target as an immediate action, allowing her to apply her studied target bonuses against that target (including to the normal weapon damage roll).
 
-   At 7th level, you can study an opponent as a swift action instead of a move action.
+   At 5th, 10th, 15th, and 20th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of slayer abilities against a studied target increase by 1. In addition, at each such interval, the slayer is able to maintain these bonuses against an additional studied target at the same time. The slayer may discard this connection to a studied target as a free action, allowing her to study another target in its place.
 
-**Tracker (Ex):** You add 1/2 your slayer level (minimum 1) to [[[Perception]]] to spot hidden opponents and [[[Survival]]] checks made to follow tracks.
+   At 7th level, a slayer can study an opponent as a move or swift action.
 
-**Slayer Talents:** As a slayer gains experience, you learn a number of talents that aid you and confound your foes. Starting at 2nd level and every 2 levels thereafter, you gain one slayer talent. Unless otherwise noted, you cannot select an individual talent more than once.
+**Tracker (Ex):** A slayer adds 1/2 his level (minimum 1) to [[[Perception]]] to spot hidden opponents and [[[Survival]]] checks made to follow tracks.
 
-   Talents marked with an asterisk (*) add effects to your surgical attack. Only one of these talents can be applied to an individual attack, and the decision of which talent to use must be made before the attack roll is made.
+**Slayer Talents:** As a slayer gains experience, she learns a number of talents that aid her and confound her foes. Starting at 2nd level and every 2 levels thereafter, a slayer gains one slayer talent. Unless otherwise noted, a slayer cannot select an individual talent more than once.
+
+   Talents marked with an asterisk (*) add effects to a slayer’s surgical attack. Only one of these talents can be applied to an individual attack, and the decision of which talent to use must be made before the attack roll is made.
 
 [[module ListPages category="*" order="title" perPage="250" tag="slayer-talent" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-**Surgical Attack (Ex, Int, precision):** At 3rd level, if a slayer catches an opponent unable to defend itself effectively from her attack, she can strike a vital spot dealing the listed ability damage. The slayer’s attack deals ability damage anytime her target would be denied a Dexterity bonus to AC, or when the slayer flanks her target. This additional damage is 1 point at 3rd level, and increases by 1 point every 3 levels thereafter. Creatures struck by this attack may make a Fortitude save for half damage (minimum 1 point).
+**Surgical Attack (Ex; precision; Int):** At 3rd level, if you catche an opponent unable to defend itself effectively from your attack, you can strike a vital spot dealing the listed ability damage. Your attack deals ability damage anytime your target would be denied a Dexterity bonus to AC, or when you flank your target. This additional damage is 1 point at 3rd level, and increases by 1 point every 3 levels thereafter. Creatures struck by this attack may make a Fortitude save for half damage (minimum 1 point).
 
-   Should the slayer score a critical hit with a surgical attack, this ability damage is not multiplied. Ranged attacks can count as surgical attacks only if the target is within 30 feet. The slayer can choose which ability to affect before she makes the attack. It is assumed unless stated otherwise that this attack is meant to kill and deals Con damage. If she wants to quickly disable spellcaster, she could try to cause a concussion by dealing Int or Wis damage, to weaken a strong combatant for capture she may hit nerve points and joints dealing Str or Dex damage, and to teach a foe a lesson about their station in the world leave scars or horrible wounds in the form of Cha damage.
+Ranged attacks can count as surgical attacks only if the target is within 30 feet. You can choose which ability to affect before you make the attack. It is assumed unless stated otherwise that this attack is meant to kill and deals Con damage. If you want to quickly disable spellcaster, you could try to cause a concussion by dealing Int or Wis damage, to weaken a strong combatant for capture you may hit nerve points and joints dealing Str or Dex damage, and to teach a foe a lesson about their station in the world leave scars or horrible wounds in the form of Cha damage.
 
-    The slayer must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A slayer cannot use surgical attack while striking a creature that has total concealment. 
+You must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. You cannot use surgical attack while striking a creature that has total concealment. 
 
-**Stalker (Ex):** At 7th level, a slayer gains his studied target bonus on [[[Intimidate]]] and [[[Stealth]]] checks against his studied opponent.
+**Stalker (Ex):** At 7th level, you gain your studied target bonus on [[[Intimidate]]] and [[[Stealth]]] checks against your studied opponent.
 
-**Advanced Talents:** At 10th level and every 2 levels thereafter, a slayer can select one of the following advanced talents in place of a slayer talent.
+**Advanced Talents:** At 10th level and every 2 levels thereafter, you can select one of the following advanced talents in place of a slayer talent.
 
 [[module ListPages category="*" order="title" perPage="250" tag="advanced-slayer-talent" separate="no"]]
 * [[[%%name%%|%%title%%]]]
