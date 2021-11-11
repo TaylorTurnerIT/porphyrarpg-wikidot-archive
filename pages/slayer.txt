@@ -39,19 +39,17 @@ The following are the class features of the slayer.
 
 **Weapon and Armor Proficiency:** A slayer is proficient with all weapons (simple, martial) and armor (light, medium).
 
-**Studied Target (Ex):** A slayer can study an opponent she can see as a move action. The slayer then gains a +1 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and Survival checks attempted against that opponent, and a +1 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of slayer class abilities against that opponent increase by 1. A slayer can maintain these bonuses against only one opponent at a time; these bonuses remain in effect until either the opponent is dead or the slayer studies a new target.
+**Studied Target (Ex):** You can study an opponent you can see as a move action or as an immediate action on an opponent that you have injured that is flat-footed to you or who you have flanked. You gain a +1 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and [[[Survival]]] checks attempted against that opponent, and a +1 bonus on weapon attack rolls and weapon damage rolls against it. The DCs of your slayer class abilities against that opponent increase by 1. You can maintain these bonuses against only one opponent at a time; these bonuses remain in effect until either the opponent is dead or you study a new target.
 
-   If a slayer deals surgical attack damage to a target, she can study that target as an immediate action, allowing her to apply her studied target bonuses against that target (including to the normal weapon damage roll).
+   At 5th, 10th, 15th, and 20th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of your slayer abilities against a studied target increase by 1. In addition, at each such interval, you are able to maintain these bonuses against an additional studied target at the same time. You may discard this connection to a studied target as a free action, allowing her to study another target in its place.
 
-   At 5th, 10th, 15th, and 20th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to the DCs of slayer abilities against a studied target increase by 1. In addition, at each such interval, the slayer is able to maintain these bonuses against an additional studied target at the same time. The slayer may discard this connection to a studied target as a free action, allowing her to study another target in its place.
+   At 7th level, you can study an opponent as a swift action instead of a move action.
 
-   At 7th level, a slayer can study an opponent as a move or swift action.
+**Tracker (Ex):** You add 1/2 your slayer level (minimum 1) to [[[Perception]]] to spot hidden opponents and [[[Survival]]] checks made to follow tracks.
 
-**Tracker (Ex):** A slayer adds 1/2 his level (minimum 1) to [[[Perception]]] to spot hidden opponents and [[[Survival]]] checks made to follow tracks.
+**Slayer Talents:** As a slayer gains experience, you learn a number of talents that aid you and confound your foes. Starting at 2nd level and every 2 levels thereafter, you gain one slayer talent. Unless otherwise noted, you cannot select an individual talent more than once.
 
-**Slayer Talents:** As a slayer gains experience, she learns a number of talents that aid her and confound her foes. Starting at 2nd level and every 2 levels thereafter, a slayer gains one slayer talent. Unless otherwise noted, a slayer cannot select an individual talent more than once.
-
-   Talents marked with an asterisk (*) add effects to a slayer’s surgical attack. Only one of these talents can be applied to an individual attack, and the decision of which talent to use must be made before the attack roll is made.
+   Talents marked with an asterisk (*) add effects to your surgical attack. Only one of these talents can be applied to an individual attack, and the decision of which talent to use must be made before the attack roll is made.
 
 [[module ListPages category="*" order="title" perPage="250" tag="slayer-talent" separate="no"]]
 * [[[%%name%%|%%title%%]]]
