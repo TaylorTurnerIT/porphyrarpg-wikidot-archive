@@ -10,4 +10,4 @@ Necromancy [curse, dragon]
 **Saving Throw** Will negates
 **Spell Resistance** yes
 
-This spell functions as [[[bestow curse]]], except the DC to remove the curse is equal to the save DC + 10. Alternatively, you may inflict someone with two [[[major-spellblight|major spellblights]]], rolling on the random table twice.  Regardless of the choice of curse, the victim is inflicted with vulnerability to fire.
+This spell functions as [[[bestow curse]]], except the DC to remove the curse is equal to the save DC + 10. Alternatively, you may inflict someone with two [[[spellblight|major spellblights]]], rolling on the random table twice.  Regardless of the choice of curse, the victim is inflicted with vulnerability to fire.
