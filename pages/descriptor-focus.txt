@@ -1,0 +1,8 @@
+title:Descriptor Focus
+**Descriptor Focus**
+Choose a spell descriptor. Any spells you cast with that descriptor are more difficult to resist.
+**Benefit:** Add +1 to the DC for all saving throws against spells with the selected descriptor. 
+-----
+**(CL 8th):** Add an additional +1 to the DC for all saving throws against spells with this descriptor.
+-----
+**Special:** You can gain this feat multiple times. Its effects do not stack nor does it stack with [[[Spell Focus]]]. Each time you take the feat, it applies to a new spell descriptor.
