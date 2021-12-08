@@ -43,7 +43,7 @@ The following are class features of you.
 
 **Faith:** You select a powerful being whose faith you will eternally defend. This being grants you the ability to cast spells and helps to shape your moral and legal outlook. The faiths of Porphyra include archdevils, demon lords, elemental lords, gods, great old ones, protean lords, and psychopomp ushers. As an inquisitor, you must follow one of the code of conduct requirements of your faith’s domains each day. You may add your faiths domain spells to your spell lists and your faith also determines if you can access positive energy spells or negative energy spells.
 
-**Spells (Wis):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all spells with either the positive energy descriptor or the negative energy descriptor (based on your faith), and all the spells that are listed within your faiths domains. You must choose and prepare your spells in advance.
+**Spells (Wis):** You cast spells which are drawn from your spell list. Your spell list consists of all simple spells, all rune spells, all spells with either the positive energy descriptor or the negative energy descriptor (based on your faith), and all the spells that are listed within your faiths domains. You must choose and prepare your spells in advance.
 To learn or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Wisdom modifier.
 
 You can cast only a certain number of spells of each spell level each day. Your base daily spell allotment is given on the class table. In addition, you receive bonus spells per day if you have a high Wisdom score.
