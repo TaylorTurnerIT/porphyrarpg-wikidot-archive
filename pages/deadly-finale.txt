@@ -1,0 +1,9 @@
+title:Deadly Finale
+**Deadly Finale**
+Evocation [sonic]
+**Range** close (10 ft./level)
+**Targets** 1 creature/3 levels no two of which can be more than 30 ft. apart
+**Duration** instantaneous
+**Saving Throw** Fortitude partial
+
+With a flourish, you immediately end your performance, dealing 2d8 points of sonic damage to each target. In addition, each target takes 3d6 points of bleed damage for 1d6 rounds. A save negates the bleed damage but not the sonic damage.
