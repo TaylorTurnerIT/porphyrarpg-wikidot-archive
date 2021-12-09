@@ -1,0 +1,13 @@
+title:Crafters Curse
+**Crafter’s Curse**
+Transmutation [curse]
+**Level** 1 (complex)
+**Casting Time** 1 standard action
+**Component** V, S, M (a broken tool)
+**Range** close (25 ft. + 5 ft./2 levels)
+**Target** one creature
+**Duration** 1 day/level 
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+While this spell is active, the target of crafter’s curse must pay double the craft point cost to craft an item.
