@@ -1,0 +1,12 @@
+title:Follow Creature
+**Follow Creature**
+Divination [justice]
+**Level** 2
+**Casting Time** 1 standard action
+**Components** V, S, F (item of faith)
+**Range** personal
+**Target** you
+**Duration** 10 minutes/level (D)
+
+Choose one creature type or subtype. You gain the ability to follow the trail of a strong or overwhelming aura of that creature (see [[[detect creature]]]). This is treated as tracking using the scent special quality, except you are following the traces of their aura upon the ground rather than their scent, and you receive no bonus on [[[Perception]]] checks. At 10th level, you can track the trail of creatures with a
+moderate aura as well.
