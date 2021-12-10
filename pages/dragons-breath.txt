@@ -1,0 +1,13 @@
+title:Dragon's Breath
+**Dragon’s Breath**
+Evocation [acid, cold, electricity, fire, sonic, radiant]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Component** V, S, M (a dragon scale)
+**Range** 30 ft. or 60 ft.
+**Area** cone-shaped burst or line
+**Duration** instantaneous
+**Saving Throw** Reflex half
+**Spell Resistance** yes
+
+You breathe out a blast of energy. Creatures in the affected area take 1d6 points of energy damage per caster level (maximum of 12d6). A successful Reflex save results in half damage. The spell’s effect (60 ft. line or 30 ft. cone) and energy type are decided on the casting.
