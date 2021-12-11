@@ -1,0 +1,11 @@
+title:Instant Enemy
+**Instant Enemy**
+Enchantment 
+**Level** 3 (complex)
+**Casting Time** 1 swift action
+**Components** V, S
+**Range** close (10 ft./level)
+**Target** one creature type
+**Duration** 1 minute/level
+
+With this spell you designate creature type as a favored enemy. You gain a +2 bonus to attack rolls and damage rolls against this creature type. Additionally, you gain a +2 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and [[[Survival]]] checks against creatures of the selected type. These bonuses increases by +2 at 10th, 15th, and 20th caster levels.
