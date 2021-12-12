@@ -1,0 +1,8 @@
+title:Purging Finale
+**Purging Finale**
+Conjuration [healing]
+**Range** 50 ft.
+**Target** one living creature
+**Duration** instantaneous
+
+With a flourish, you immediately end your chord, removing one of the following conditions on a creature within range: [[[cowering]]], [[[dazzled]]], [[[exhausted]]], [[[paralyzed]]], [[[shaken]]], or [[[stunned]]].
