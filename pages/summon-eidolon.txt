@@ -1,0 +1,11 @@
+title:Summon Eidolon
+**Summon Eidolon**
+Conjuration (eidolon, summon)
+**Level** 2 (exotic)
+**Casting** Time 1 round
+**Components** V, S, M (a silver coin)
+**Range** close (10 ft./level)
+**Target** one eidolon
+**Duration** 1 minute/level (D)
+
+You open a rift between dimensions that summons an eidolon (your eidolon if you are a summoner, or an eidolon treating your caster level as your summoner level). Treat this as if you had summoned your eidolon normally, except that it only remains with you for the duration of this spell. While summoned in this way, your eidolon cannot touch any creature warded by protection from evil or a similar effect and your eidolon can be sent back to its home plane by dispel magic. If you cast this spell while your eidolon is already on your plane, this spell has no effect. This spell allows you to summon your eidolon even if it has been returned to its home plane due to damage.
