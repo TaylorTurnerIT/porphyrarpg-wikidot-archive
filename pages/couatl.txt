@@ -1,5 +1,5 @@
 title:Couatl
-**Coualt (CR 11)**
+**Coualt (CR 11)**[[f>image Couatl-low.jpg title="Art by Matt Morrow" size="medium"]]
 Large [[[outsider]]] ([[[native]]])
 **Init** 17; **Senses** [[[darkvision]]], [[[detect creature]]]; **Notice** 35
 __Defense__
@@ -28,7 +28,7 @@ __Statistics__
 **Str** 20, **Dex** 16, **Con** 20, **Int** 17, **Wis** 19, **Cha** 17
 **Base Atk** +12; **CMB** +18; **CMD** 32 (can't be tripped)
 **Combat Maneuvers** +4 grapple
-**Feats** [[[Dodge]]], [[[Empower Spell]]], [[[Eschew Materials]]], [[[Improved Initiative]]], [[[Iron Willl]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
+**Feats** [[[Dodge]]], [[[Empower Spell]]], [[[Eschew Materials]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
 **Skills** [[[Acrobatics]]] +18, [[[Diplomacy]]] +18, [[[Knowledge]]] (arcana) +18, [[[Knowledge]]] (religion) +18, [[[Perception]]] +25, [[[Sense Motive]]] +19, [[[Spellcraft]]] +18, [[[Survival]]] +18, [[[Use Magic Device]]] +17
 **Languages** Celestial, Common, Draconic; [[[telepathy]]]
 __Ecology__
