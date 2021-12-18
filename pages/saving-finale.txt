@@ -1,13 +1,8 @@
 title:Saving Finale
-**Saving Finale**[[footnote]] [[[Advanced Player's Guide]]] [[/footnote]]
+**Saving Finale**
 Evocation [mind]
-**Level** 1 (exotic)
-**Casting Time** 1 immediate action
-**Components** V, S
 **Range** close (10 ft./level)
-**Targets** one living creature
+**Target** one living creature
 **Duration** instantaneous
-**Saving Throw** Will negates (harmless)
-**Spell Resistance** yes (harmless)
 
-You must have a bardic note, chord, or melody in effect to cast this spell. With a flourish, you can immediately end your bardic performance when a creature within range affected by your bardic performance fails a Saving Throw, allowing the subject to immediately reroll the failed Saving Throw.
+With a flourish, your not allows an ally within range that has failed a saving throw to immediately reroll the failed saving throw.
