@@ -9,7 +9,7 @@ __Defense__
 **Fort** +14, **Ref** +9, **Will** +6
 __Offense__
 **Speed** 20 ft., swim 50 ft.
-**Melee** bite +13 (2d8+12)
+**Melee** bite +13/+8 (2d8+12)
 **Space** 15 ft.; **Reach** 20 ft.
 __Statistics__
 **Str** 26, **Dex** 15, **Con** 20, **Int** 2, **Wis** 13, **Cha** 9
