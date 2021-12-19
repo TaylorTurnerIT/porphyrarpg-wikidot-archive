@@ -8,7 +8,7 @@ __Defense__
 (+1 Dex, +21 natural, -2 size)
 **HP** 168 (16d12+64)
 **Fort** +14, **Ref** +11, **Will** +14
-**DR** 10/magic; **Immune** acid
+**DR** 10/magic; **Immune** acid, paralysis, sleep
 __Offense__
 **Speed** 60 ft., fly 200 ft., swim 60 ft.
 **Melee** bite +21 (2d8+9/18-20 plus 2d6 acid), 2 claws +20 (2d6+6), 2 wings +20 (1d8+6), tail slap +20 (2d6+9)
