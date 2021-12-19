@@ -101,3 +101,8 @@ The invictus is a legendary type of dragon. It is said that there is only one in
 * Those involved in the dragon’s death are condemned to slay each other.
 
 There is no saving throw to resist the curse, but its terrible nature may be mitigated by performance of a quest or some similar character-driven action
+-----
+**True Dragons of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="true-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
