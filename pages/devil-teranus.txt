@@ -1,3 +1,42 @@
 title:Devil, Teranus (Pit Fiend)
 **Devil, Teranus (CR 20)**
 Large [[[outsider]]] ([[[devil]]])
+**Init** 23; **Senses** [[[see in blackness]]]; **Notice** 43
+**Aura** fear (20 ft., W-DC 23)
+__Defense__
+**AC** 38, flat-footed 29; **SR** 28
+(+9 Dex, +20 natural, –1 size)
+**HP** 390 (20d10+280); **regeneration** 5 (good weapons, good spells)
+**Fort** +20, **Ref** +21, **Will** +24
+**DR** 15/geranite; **Immune** fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 40 ft., fly 60 ft. 
+**Melee** 2 claws +32 (2d8+13), 2 wings +32 (2d6+13), bite +32 (4d6+13 plus poison and disease), tail slap +32 (2d8+13 plus grab)
+**Space** 10 ft., **Reach** 10 ft.
+**Special Attacks** [[[constrict]]] (2d8+19), devil shaping
+**Spell-Like Abilities** (CL 20th; caster check +28)
+At will—[[[damnation]]] (W-DC 15; non-devil), [[[create undead]]], [[[fireball]]] (R-DC 21), [[[greater dispel magic]]], [[[greater teleport]]], [[[greater scrying]]] (W-DC 25), [[[invisibility]]], [[[magic circle against outsiders]]], mass [[[hold monster]]] (W-DC 27), [[[persistent image]]] (Wd-DC 23), [[[power word stun]]], [[[scorching ray]]], [[[trap the soul]]] (W-DC 26), [[[wall of fire]]]
+3/day—quickened [[[fireball]]] (R-DC 21)
+1/day—[[[meteor swarm]]], summon (level 9, any 1 CR 19 or lower devil, 100%)
+1/year—[[[wish]]]
+__Statistics__
+**Str** 37, **Dex** 29, **Con** 35, **Int** 26, **Wis** 30, **Cha** 26
+**Base Atk** +20; **CMB** +34; **CMD** 53
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Mass Spell-Like Ability]]] ([[[hold person]]]), [[[Multiattack]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[fireball]]]), [[[Toughness]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +32, [[[Autohypnosis]]] +33, [[[Deception]]] +31, [[[Diplomacy]]] +31, [[[Intimidate]]] +36, [[[Knowledge]]] (arcana, planes, religion) +31, [[[Perception]]] +33, [[[Sense Motive]]] +33, [[[Spellcraft]]] +31, [[[Stealth]]] +28, [[[Survival]]] +33, [[[Use Magic Device]]] +31
+**Languages** Celestial, Common, Draconic, Infernal; [[[telepathy]]]
+__Ecology__
+**Environment** Realms Beyond (the [[[Seven Circles]]])
+**Organization** solitary, pair, or council (3–9)
+**Treasure Value** 134,000 gp
+__Special Abilities__
+**Devil Shaping (Su)** Three times per day, a pit fiend can spend a minute to transform nearby lemures into other lesser devils. A pit fiend can transform one lemure for every Hit Die the pit fiend possesses. It can then reshape these lemures into a number of Hit Dice's worth of lesser devils equal to the number of lemures affected. For example, a typical 20 Hit Dice pit fiend could transform 20 lemures into two bone devils (10 HD each), or three bearded devils (6 HD each, leaving two lemures unchanged), or any other combination of lesser devils. Lemures to be reshaped must be within 50 feet of the pit fiend, becoming stationary and unable to move once the shaping begins. After a minute passes, the lemures reform into the shape of a new lesser devil ready to follow the orders of the pit fiend. Although pit fiends can, technically, elevate a mass of 20 lemures into a new pit fiend, most are hesitant to do so since they have no special control over a devil created in this manner.
+**Disease (Su; disease; Con)** Devil Chills: Bite—injury; save F-DC 32; onset immediate; frequency 1/day; effect 1d4 Str damage; cure 3 consecutive saves. The save DC is Constitution-based.
+**Poison (Ex)** Bite—injury; save Fort DC 32; track physical; frequency 1/round for 10 rounds; cure 3 consecutive saves.
+
+Rulers of infernal realms, generals of Hell's armies, and advisors to the archfiends, pit fiends embody the awesome and terrible pinnacle of devilkind. Massive, physically indomitable, and possessed of ingenious evil intellects, these diabolical tyrants hold great autonomy whether in their service to the archfiends, in their rule of vast infernal fiefdoms, or in subjugation of mortal worlds. Thick muscles cling to their gigantic frames, armored over by dense, bladed scales capable of deflecting all but the most potent assaults. Fangs as thick as daggers fill their maws, bestial visages disguising some of the most insidious minds in Hell. Born within the depths of the Seven Circles, pit fiends are raised from the ranks of cornugons and gelugons by the archdevils and their dukes alone. While many travel to higher layers and far from the Seven Circles to command infernal legions, most remain in the seventh circle serving in the elite courts or in dark councils with unknowable purposes. Pit fiends always stand over 14 feet tall, with wingspans in excess of 20 feet and weights over 1,000 pounds.
+
+Pit fiends are masters of fire and prefer lands bathed in flame. Fanatics obsessed with diabolical superiority and ironclad obedience, pit fiends left to their own devices raise massive armies, scouring the Seven Circles for the most depraved lemures to transform into true fiends. When convinced they've formed the perfect legions, they turn their attentions to vulnerable demiplanes and mortal worlds, eyeing them for infernal domination and the glory of conquest. While obedient to the hierarchies of their kind, they are also strict in their enforcement, and should a pit fiend find itself subservient to a master unfit to rule, it holds itself duty bound to cast down such an incompetent lord. Thus, whether as masters or servants, pit fiends embody the will of Hell's merciless law and assure that only the strongest of devilkind flourish (or dare to).
+
+Only the most powerful of mortal spellcasters can or dare summon a pit fiend. These devils' reactions to summoning are deliberate and swift, usually typified by overwhelming rage that such insignificant beings would waste their immortal time. Those that cannot weather the devils' burning rage are slain—their souls typically racing the pit fiends back to the Seven Circles. Those who manage to keep control of the greater devils, though, intrigue them. A pit fiend might dutifully serve a mortal master for centuries, but its goal is always the same: to further corrupt the mortal soul, assure its absolute damnation, and when the mortal inevitably dies, claim its soul and begin the process of creating a perfectly corrupt lemure servant. Pit fiends know they are immortal and are intelligent enough to indulge in impossibly disciplined patience. As such, the eldest pit fiends see in their legions the faces of countless fools who once presumed themselves the devils' masters.
