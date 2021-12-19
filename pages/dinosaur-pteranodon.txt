@@ -1,0 +1,27 @@
+title:Dinosaur, Pteranodon
+**Dinosaur, Pteranodon (CR 3)**
+Large [[[animal]]]
+**Init** 18; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 23
+__Defense__
+**AC** 16, flat-footed 11 
+(+4 Dex, +1 dodge, +2 natural, –1 size)
+**HP** 32 (5d8+10)
+**Fort** +6, **Ref** +8, **Will** +3
+__Offense__
+**Speed** 10 ft., fly 50 ft.
+**Melee** bite +5 (2d6+4)
+**Space** 10 ft.; **Reach** 10 ft.
+__Statistics__
+**Str** 16, **Dex** 19, **Con** 15, **Int** 2, **Wis** 15, **Cha** 12
+**Base Atk** +3; **CMB** +7; **CMD** 21
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +12, [[[Perception]]] +13
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary, pair, or flock (3–12)
+**Treasure Value** none
+
+The pteranodon is not itself a dinosaur but rather a large flying reptile that is often found in areas dinosaurs are common. Its flight lacks grace, so it lands on the ground to fight foes it can't carry away.
+
+A pteranodon has a wingspan of 30 feet but only weighs 40 pounds.
