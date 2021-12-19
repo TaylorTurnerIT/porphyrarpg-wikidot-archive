@@ -75,9 +75,9 @@ The Dragon Attacks and Speeds table lists the attacks a dragon can employ and th
 ||~ Age||~ Fly Speed||~ Bite||~ 2 Claws||~ 2 Wings||~ Tail Slap||~ Crush||~ Tail Sweep||||~ Breath Weapon||
 || || || || || || || || ||~ Line||~ Cone||
 ||Wyrmling||150 ft.||1d6||1d4||—|| || || ||40 ft.|| 20 ft.||
-||Young|| 150 ft.||1d8||1d6||1d4||—||—||60 ft.||30 ft.||
+||Young|| 150 ft.||1d8||1d6||1d4||—||—||— ||60 ft.||30 ft.||
 ||Adult||200 ft.||2d6||1d8||1d6||1d8||—||—||80 ft.||40 ft.||
-||Old||200 ft.||2d8||2d6||1d8||2d6||2d8||100 ft.||50 ft.||
+||Old||200 ft.||2d8||2d6||1d8||2d6||2d8||—||100 ft.||50 ft.||
 ||Ancient||250 ft.||4d6||2d8||2d6||2d8||4d6||2d6||120 ft.||60 ft.||
 ||Great||250 ft.||4d8||4d6||2d8||4d6||4d8||2d8||140 ft.||70 ft.||
 ||Invictus||300 ft.||6d8||6d6||3d8||6d6||6d8||3d8||160 ft.||80 ft.||
