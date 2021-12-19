@@ -27,92 +27,32 @@ Many of a true dragon’s abilities, attacks, and other statistics improve as a 
 ||Great||Base + 16||Colossal||Base + 22||Base + 33||Base × 12||
 ||Invictus||Base +20||Titanic||Base + 26||Base +39||Base x 15||
 -----
-Combat
+**Combat**
 The Dragon Attacks and Speeds table lists the attacks a dragon can employ and the damage it deals (a dash indicates that a dragon of that size does not possess that natural attack). Other abilities described here are gained by dragons when they reach a specific age category.
-Fly Speed: A dragon’s fly speed increases as indicated, according to its size.
-Bite: This is a primary attack that deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus (even though it has more than one attack). A dragon’s bite attack has reach as if the creature were one size category larger.
-Claws: These primary attacks deal the indicated damage plus the dragon’s Strength bonus.
-Wings: The dragon can slam foes with its wings, even when flying. Wing attacks are secondary attacks that deal the indicated damage plus 1/2 the dragon’s
-— 71 —
-Dragon Ability Scores
-Age Category
-Str
-Dex
-Con
-Int
-Wis
-Cha
-Wyrmling
-Base
-Base
-Base
-Base
-Base
-Base
-Young
-Base + 4
-Base – 2
-Base + 2
-Base + 2
-Base + 2
-Base + 2
-Adult
-Base + 8
-Base – 2
-Base + 4
-Base + 2
-Base + 2
-Base + 2
-Old
-Base + 12
-Base – 4
-Base + 6
-Base + 4
-Base + 4
-Base + 4
-Ancient
-Base + 20
-Base – 6
-Base + 10
-Base + 8
-Base + 8
-Base + 8
-Great
-Base + 26
-Base – 8
-Base + 14
-Base + 12
-Base + 12
-Base + 12
-Invictus
-Base + 34
-Base - 10
-Base + 18
-Base + 14
-Base + 14
-Base + 14
-Dragon Attacks and Speeds
-Age
-Fly Speed
-Bite
-2 Claws
-2 Wings
-Tail Slap
-Crush
-Tail Sweep
-Breath Weapon
-Line
-Cone
-Wyrmling
-150 ft.
-1d6
-1d4
-—
-—
-—
-—
-40 ft.
-20 ft.
+
+**Fly Speed:** A dragon’s fly speed increases as indicated, according to its size.
+
+**Bite:** This is a primary attack that deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus (even though it has more than one attack). A dragon’s bite attack has reach as if the creature were one size category larger.
+
+**Claws:** These primary attacks deal the indicated damage plus the dragon’s Strength bonus.
+
+**Wings:** The dragon can slam foes with its wings, even when flying. Wing attacks are secondary attacks that deal the indicated damage plus 1/2 the dragon’s
+
+-----
+**Dragon Ability Scores**
+||~ Age Category||~ Str||~ Dex||~ Con||~ Int||~ Wis||~ Cha||
+||Wyrmling||Base||Base||Base||Base||Base||Base||
+||Young||Base + 4||Base – 2||Base + 2||Base + 2||Base + 2||Base + 2||
+||Adult||Base + 8||Base – 2||Base + 4||Base + 2||Base + 2||Base + 2||
+||Old||Base + 12||Base – 4||Base + 6||Base + 4||Base + 4||Base + 4||
+||Ancient||Base + 20||Base – 6||Base + 10||Base + 8||Base + 8||Base + 8||
+||Great||Base + 26||Base – 8||Base + 14||Base + 12||Base + 12||Base + 12||
+||Invictus||Base + 34||Base - 10||Base + 18||Base + 14||Base + 14||Base + 14||
+
+**Dragon Attacks and Speeds**
+||~ Age||~ Fly Speed||~ Bite||~ 2 Claws||~ 2 Wings||~ Tail Slap||~ Crush||~ Tail Sweep||||~ Breath Weapon||
+|| || || || || || ||~ Line||~ Cone||
+||Wyrmling||150 ft.||1d6||1d4||—|| || || ||40 ft.|| 20 ft.||
 Young
 150 ft.
 1d8
