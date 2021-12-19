@@ -1,7 +1,7 @@
 title:Devil, Gelugon (Ice)
 **Devil, Gelugon (CR 13)**
 Large [[[outsider]]] ([[[devil]]])
-**Init** 19; **Senses** [[[see in darkness]]]; **Notice** 39
+**Init** 19; **Senses** [[[see in blackness]]]; **Notice** 39
 **Aura** fear (10 ft., W-DC 22)
 __Defense__
 **AC** 32, flat-footed 27; **SR** 22 
@@ -11,7 +11,7 @@ __Defense__
 **DR** 10/silver; **Immune** fire, cold, poison; **Resist** acid 10
 __Offense__
 **Speed** 40 ft., fly 60 ft.
-**Melee** +1 [[[frost spear]]] +21/+21/+16 (2d6+10/×3 plus 1d6 cold plus slow), bite +14 (2d6+6), tail +14 (3d6+3 plus slow)
+**Melee** +1 [[[frost]]] [[[spear]]] +21/+21/+16 (2d6+10/×3 plus 1d6 cold plus slow), bite +14 (2d6+6), tail +14 (3d6+3 plus slow)
 **Space** 10 ft.; **Reach** 10 ft.
 **Spell-Like Abilities** (CL 14th; caster check +19)
 Constant—[[[fly]]]
