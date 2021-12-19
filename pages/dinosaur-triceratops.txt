@@ -1,0 +1,29 @@
+title:Dinosaur, Triceratops
+**Dinosaur, Triceratops (CR 8)**
+Huge [[[animal]]]
+**Init** 9; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 34
+__Defense__
+**AC** 21, flat-footed 21 
+(–1 Dex, +14 natural, –2 size)
+**HP** 119 (14d8+56)
+**Fort** +15, **Ref** +8, **Will** +5
+__Offense__
+**Speed** 30 ft.
+**Melee** gore +17/+12 (2d10+12/19-20)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[powerful charge]]] (gore, 4d10+16), [[[trample]]] (1d8+12, R-DC 25)
+__Statistics__
+**Str** 26, **Dex** 9, **Con** 19, **Int** 2, **Wis** 12, **Cha** 7
+**Base Atk** +10; **CMB** +20; **CMD** 29 (33 vs. trip)
+**Combat Maneuvers** +4 bull rush
+**Feats** [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (gore), [[[Power Attack]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (gore)
+**Skills** [[[Perception]]] +24, [[[Survival]]] +24
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** plains
+**Organization** solitary, pair, or herd (5–8)
+**Treasure Value** none
+
+The triceratops is a stubborn and short-tempered herbivore.
+
+A typical triceratops is 30 feet long and weighs 20,000 pounds.
