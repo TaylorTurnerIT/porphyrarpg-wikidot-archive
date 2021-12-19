@@ -7,7 +7,7 @@ __Defense__
 (+3 Dex, +3 natural, +1 size)
 **HP** 30 (4d12+4)
 **Fort** +5, **Ref** +7, **Will** +4
-**Immue** acid
+**Immue** acid, paralysis, sleep
 __Offense__
 **Speed** 60 ft., fly 150 ft., swim 60 ft.
 **Melee** bite +5 (1d6), 2 claws +5 (1d4)
