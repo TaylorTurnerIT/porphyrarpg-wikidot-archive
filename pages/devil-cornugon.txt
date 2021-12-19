@@ -1,0 +1,37 @@
+title:Devil, Cornugon (Horned)
+**Devil, Cornugon (CR 16)**
+Large [[[outsider]]] ([[[devil]]])
+**Init** 18; **Senses** [[[see in blackness]]]; **Notice** 34
+**Aura** fear aura (5 ft., W-DC 23)
+__Defense__
+**AC** 35, flat-footed 27; **SR** 23 
+(+8 Dex, +18 natural, –1 size)
+**HP** 217 (15d10+135); **regeneration** 5 (geranite weapons, archangel spells)
+**Fort** +16, **Ref** +18, **Will** +17
+**DR** 10/geranite; **Immune** fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 30 ft., fly 50 ft.
+**Melee** +1 [[[bane|angelbane]]] spiked chain +26/+26/+21 (2d6+11 plus stun), bite +19 (2d8+10), tail +19 (2d6+10 plus infernal wound) or 2 claws +24 (2d6+10), bite +24 (2d8+10), tail +24 (2d6+10 plus infernal wound)
+**Space** 10 ft.; **Reach** 10 ft.
+**Spell-Like Abilities** (CL 15th; caster check +21)
+At will—[[[dispel outsider]]], [[[magic circle against outsiders]]], [[[greater teleport]]], [[[persistent image]]] (Wd-DC 21)
+3/day—[[[fireball]]] (R-DC 19), [[[lightning bolt]]] (R-DC 19)
+1/day—summon (level 6, 3 [[[devil-barbed|barbed devils]]], 35%)
+__Statistics__
+**Str** 31, **Dex** 27, **Con** 28, **Int** 14, **Wis** 22, **Cha** 23
+**Base Atk** +15; **CMB** +26; **CMD** 44
+**Combat Maneuvers** +4 bull rush, sunder
+**Feats** [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Vital Strike]]], [[[Weapon Focus]]] (spiked chain)
+**Skills** [[[Acrobatics]]] +24, [[[Deception]]] +24, [[[Diplomacy]]] +24, [[[Intimidate]]] +28, [[[Knowledge]]] (planes) +20, [[[Perception]]] +24, [[[Sense Motive]]] +24, [[[Stealth]]] +20
+**Languages** Celestial, Common, Draconic, Infernal; [[[telepathy]]]
+__Ecology__
+**Environment** Realms Beyond (the [[[Seven Circles]]])
+**Organization** solitary, pair, or wing (3–10)
+**Treasure Value** 16,675 gp (+1 [[[bane|angelbane]]] spiked chain, other treasure)
+__Special Abilities__
+**Infernal Wound (Su)** The damage a horned devil deals with its tail causes persistent wounds that deal 2d6 points of bleed damage. Bleeding caused in this way is difficult to staunch—a DC 26 [[[Heal]]] check stops the damage, and any attempt to heal a creature suffering from an infernal wound must succeed on a DC 26 caster check or the spell does not function. Success indicates the healing works normally and stops all bleed effects.
+**Stun (Su; stun; Str)** Whenever a horned devil hits with a spiked chain attack, the opponent must succeed on a DC 27 Fortitude save or be stunned for 1d4 rounds. This ability is a function of the horned devil, not of the spiked chain.
+
+Among the deadliest of the archdevils' warriors and able commanders of lesser fiends, horned devils spread the rule of the Seven Circles wherever they tread. These greater devils are trained, forged, and reforged to be among the most lethal, merciless, and obedient warriors in the multiverse. While rank-and-file horned devils are called cornugons, the greatest of their kind are known as malebranche.
+
+A typical horned devil rises to a hulking 9 feet tall, bears 14-foot-wide wings, and weighs 700 pounds.
