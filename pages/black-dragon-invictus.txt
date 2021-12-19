@@ -1,0 +1,65 @@
+title:Black Dragon Invictus
+**Black Dragon, Invictus (CR 23)**
+Titanic [[[dragon]]]
+**Init** 12; **Senses** dragon senses; **Notice** 56
+**Aura** [[[frightful presence]]] (210 ft.; W-DC 31)
+__Defense__
+**AC** 38, flat-footed 38; **SR** 31
+(-2 Dex, +42 natural, -12 size)
+**HP** 495 (30d12+300)
+**Fort** +27, **Ref** +17, **Will** +26
+**DR** 20/epic; **Immune** acid, paralysis, sleep
+__Offense__
+**Speed** 60 ft., fly 280 ft., swim 60 ft.
+**Melee** bite +36 (6d8+25/18-20 plus 6d6 acid plus grab), 2 claws +35 (6d6+17/18-20), 2 wings +35 (3d8+17), tail slap +35 (6d6+25)
+**Special Attacks** acid pool (30d6; R-DC 35), breath weapon (160 ft. line; 30d6 acid; R-DC 35; 15/day), crush (6d8+25; R-DC 35), death throes (R-DC 42), fast swallow, summon storm of wrath (F-DC 42), swallow whole (6d8 plus 6d6 acid; AC 31; HP 49), tail sweep (2d8+25; R-DC 35)
+**Spell-Like Abilities** (CL 30th; caster check +40)
+Constant—[[[speak with animals]]] (reptiles only)
+At-will—[[[darkness]]], [[[insect plague]]], [[[plant growth]]]
+3/day—charm reptiles (W-DC 24)
+1/day—corrupt water (W-DC 31)
+**Spells Prepared** (CL 18th; caster check +28)
+9th (6/day)—4 spells
+8th (6/day)—4 spells
+7th (6/day)—4 spells
+6th(6/day)—4 spells
+5th (6/day)—4 spells
+4th (6/day)—4 spells
+3rd (6/day)—4 spells
+2nd (6/day)—4 spells
+1st (6/day)—4 spells
+0th (at will)—4 spells
+__Statistics__
+**Str** 45, **Dex** 6, **Con** 31, **Int** 22, **Wis** 24, **Cha** 22
+**Base Atk** +30; **CMB** +59; **CMD** 67
+**Combat Manuever** +4 grapple
+**Feats** [[[Blinding Critical]]], [[[Combat Casting]]], [[[Diehard]]], [[[Flyby Attack]]], [[[Improved Critical]]] (bite, claws), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Spell Focus]]] (conjuration, evocation), [[[Stealth]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +31, [[[Diplomacy]]] +39, [[[Escape Artist]]] +31, [[[Intimidate]]] +50, [[[Knowledge]]] (arcana) +39, [[[Knowledge]]] (local) +39, [[[Knowledge]]] (nature) +39, [[[Perception]]] +46, [[[Sense Motive]]] +40, [[[Spellcraft]]] +39, [[[Stealth]]] +25, [[[Use Magic Device]]] +39
+**SQ** command dragons (W-DC 31), [[[water breathing]]]
+**Languages** Common, Draconic
+__Ecology__
+**Environment** marsh
+**Organization** solitary
+**Treasure Value** 159,000 gp
+__Special Abilities__
+**Acid Pool (Su; acid; Con)** A black dragon can use its breath weapon to create an acid pool as a standard action. This acid pool has a radius of 60 feet. When an acid pool is created, anyone inside its area takes an amount of damage equal to the dragon's breath weapon (Reflex half). Any creature that starts its turn touching this pool takes damage, but can make a Reflex save for half. Each round, the total damage dice of the pool is halved until the result would be less than 1d6. The acid pool floats on water, and deals damage to anything on the surface.
+**Acidic Bite (Su)** At old age, a black dragon's bite deals an additional 2d6 points of acid damage. An ancient dragon's damage increases to 4d6, and a great dragon's to 6d6.
+**Charm Reptiles (Sp)** A great black dragon can use this ability three times per day. It works as a mass [[[charm monster]]]] spell that affects only reptilian animals. This ability is the equivalent of an 8th-level spell.
+**Command Dragons (Ex; mind; Cha)** Lesser dragons of the same species must make a Will save upon meeting the invictus or become willing servants of the invictus black dragon.
+**Corrupt Water (Sp; water; Cha)** Once per day a black dragon can stagnate 10 cubic feet of still water, making it foul and unable to support water-breathing life. The ability spoils liquids containing water. Liquid-based magic items (such as potions) and items in a creature's possession must succeed on a Will save (DC 31) or become ruined. This ability is the equivalent of a 1st-level spell. Its range is equal to that of the dragon's frightful presence.
+**Curse (Su; curse)** In round following its death throes, the invictus can pronounce a curse upon its slayers. The exact nature of the curse is left to the wicked ingenuity of the Game Master. Typical curses might include:
+
+* The dragon’s treasure will bring doom to its possessors.
+* The character will die at the hands of their first born child.
+*Those involved in the dragon’s death are condemned to slay each other.
+
+There is no saving throw to resist the curse, but its terrible nature may be mitigated by performance of a quest or some similar character-driven action
+
+**Death Throes (Ex; Str)** If slain, the black invictus convulses and thrashes around. All creatures within the dragon’s space or reach must make a Reflex save (halves) or suffer 14d6 points of crushing damage from the dragon’s flailing tail, writhing neck, and shuddering limbs and 6d6 acid from its spraying blood. 
+**Speak with Reptiles (Sp)** A black dragon gains the constant spell-like ability to speak with reptiles. This functions as speak with animals, but only with reptilian animals.
+**Summon Storm of Wrath (Su; Str)** Once per day, by roaring and beating its winds as a swift action, the black invictus can call up might gusts of wind in a 450 ft. radius circle centered on itself. The wind lasts for only one round per Hit Dice, and it forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for the duration. 
+**Swallow Whole and Fast Swallow (Ex)** When an invictus bites its prey it makes an immediate grapple check to swallow its prey. It is impossible to cut yourself free from the belly of an invictus, but if a creature deals enough damage to “escape”, the invictus vomits up the creature dealing an additional 4d10 points of damage to the creature and leaves them prone within the dragon’s reach.
+**Swamp Stride (Ex)** A black dragon can move through bogs and quicksand without penalty at its normal speed.
+**Water Breathing (Ex)** A black dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged.
+
+Lording over the darkest swamps and marshes, black dragons are the undisputed masters of their domain, ruling through cruelty and intimidation. Those who dwell within a black dragon's reach live in fear. Black dragons tend to make their lairs in remote parts of the swamp, preferably in caves at the bottom of dark and fetid pools. Inside, they pile up their filthy treasure and sleep amid the roots and muck. Black dragons prefer their food a bit rotten and will often allow a meal to sit in a pool for days before consuming it. Black dragons prefer treasures that do not rot or decay, making their hoard, full of coins, gemstones, jewelry, and other objects made from stone or metal.
