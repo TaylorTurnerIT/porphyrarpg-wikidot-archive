@@ -1,0 +1,26 @@
+title:Dinosaur Brachiosaurus
+**Dinosaur, Brachiosaurus (CR 10)**
+Gargantuan [[[animal]]]
+**Init** 10; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 38
+__Defense__
+**AC** 18, flat-footed 18 
+(+12 natural, –4 size)
+**HP** 207 (18d8+126)
+**Fort** +18, **Ref** +11, **Will** +9
+__Offense__
+**Speed** 30 ft.
+**Melee** tail +23/+23/+18 (4d6+19)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attack** trample (2d6+19, R-DC 32)
+__Statistics__
+**Str** 37, **Dex** 10, **Con** 21, **Int** 2, **Wis** 13, **Cha** 10
+**Base Atk** +13; **CMB** +30; **CMD** 40 (44 vs. trip)
+**Combat Manuevers** +4 bull rush, overrun
+**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Survival]]]), [[[Toughness]]], [[[Weapon Focus]]] (tail)
+**Skills** [[[Perception]]] +28, [[[Survival]]] +28
+__Ecology__
+**Environment** forests, plains
+**Organization** solitary, pair, or herd (3–12)
+**Treasure Value** none
+
+A brachiosaurus is 80 feet long and weighs 32 tons.
