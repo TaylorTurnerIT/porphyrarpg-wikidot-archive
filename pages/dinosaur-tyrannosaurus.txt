@@ -1,0 +1,29 @@
+title:Dinosaur Tyrannosaurus
+**Dinosaur, Tyrannosaurus (CR 9)**
+Gargantuan [[[animal]]]
+**Init** 15; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 39
+__Defense__
+**AC** 21, flat-footed 20 
+(+1 Dex, +14 natural, –4 size)
+**HP** 153 (18d8+72)
+**Fort** +15, **Ref** +12, **Will** +10
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +20/+20/+15 (4d6+22/18–20 plus [[[grab]]])
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[swallow whole]]] (2d8+11, AC 17, HP 15)
+__Statistics__
+**Str** 32, **Dex** 13, **Con** 19, **Int** 2, **Wis** 15, **Cha** 10
+**Base Atk** +13; **CMB** +28; **CMD** 39
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Bleeding Critical]]], [[[Critical Focus]]], [[[Diehard]]], [[[Endurance]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Perception]]] +29, [[[Survival]]] +29
+**SQ** [[[camouflage]]], powerful bite
+__Ecology__
+**Environment** forests, jungles, plains
+**Organization** solitary, pair, or pack (3–6)
+**Treasure Value** none
+__Special Abilities__
+**Powerful Bite (Ex)** A tyrannosaurus applies twice its Strength modifier to bite damage.
+
+The tyrannosaurus is an apex predator that measures 40 feet long and weighs 14,000 pounds.
