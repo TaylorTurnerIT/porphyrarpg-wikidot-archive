@@ -12,7 +12,7 @@ __Defense__
 __Offense__
 **Speed** 60 ft., fly 250 ft., swim 60 ft.
 **Melee** bite +27 (4d6+15/18-20 plus 4d6 acid), 2 claws +26 (2d8+10), 2 wings +26 (2d6+10), tail slap +26 (2d8+15)
-**Special Attacks** acid pool (18d6; R-DC 26), breath weapon (120 ft. line; 18d6 acid; R-DC 26; 10/day), crush (4d6+9; R-DC 30), tail sweep (2d6+15; R-DC 26)
+**Special Attacks** acid pool (18d6; R-DC 26), breath weapon (120 ft. line; 18d6 acid; R-DC 26; 10/day), crush (4d6+15; R-DC 26), tail sweep (2d6+15; R-DC 26)
 **Spell-Like Abilities** (CL 20th; caster check +23)
 Constant—[[[speak with animals]]] (reptiles only)
 At-will—[[[darkness]]], [[[insect plague]]], [[[plant growth]]]
