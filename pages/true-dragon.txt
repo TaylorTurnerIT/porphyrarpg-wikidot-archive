@@ -89,7 +89,7 @@ The invictus is a legendary type of dragon. It is said that there is only one in
 
 **Command Dragons (Ex; mind; Cha)** Lesser dragons of the same species must make a Will save upon meeting the invictus or become willing servants of the Invictus.
 
-**Summon Storm of Wrath (Su; Str)** Once per day, by roaring and beating its winds as a swift action, it can call up might gusts of wind in a 450 ft. radius circle centered on itself. The wind lasts for only one round but it forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for one round. Each dragon may list additional effects for the storm in their description.
+**Summon Storm of Wrath (Su; Str)** Once per day, by roaring and beating its winds as a swift action, it can call up might gusts of wind in a 450 ft. radius circle centered on itself. The wind lasts for rounds based on the invictus's Hit Dive, and forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for the duration. Each dragon may list additional effects for the storm in their description.
 
 **Swallow Whole and Fast Swallow (Ex)** When an invictus bites its prey it make an immediate grapple check to swallow its prey. It is impossible to cut yourself free from the belly of an invictus, but if a creature deals enough damage to “escape”, the invictus vomits up the creature dealing an additional 4d10 points of damage to the creature and leaves them prone within the dragon’s reach.
 
