@@ -3,7 +3,7 @@ title:Black Dragon, Young
 Medium [[[dragon]]]
 **Init** 12; **Senses** dragon senses; **Notice** 20
 __Defense__
-**AC** 18, flat-footed 16; **SR** 14
+**AC** 18, flat-footed 16; **SR** 13
 (+2 Dex, +6 natural)
 **HP** 51 (6d12+12)
 **Fort** +7, **Ref** +7, **Will** +6
