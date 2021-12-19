@@ -1,0 +1,25 @@
+title:Dinosaur Elasmosaurus
+**Dinosaur, Elasmosaurus (CR 7)**
+Huge [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 24
+__Defense__
+**AC** 20, flat-footed 17; +4 vs. AoO
+(+2 Dex, +1 dodge, +9 natural, –2 size)
+**HP** 115 (10d8+70)
+**Fort** +14, **Ref** +9, **Will** +6
+__Offense__
+**Speed** 20 ft., swim 50 ft.
+**Melee** bite +13 (2d8+12)
+**Space** 15 ft.; **Reach** 20 ft.
+__Statistics__
+**Str** 26, **Dex** 15, **Con** 20, **Int** 2, **Wis** 13, **Cha** 9
+**Base Atk** +7; CMB +17; CMD 30 (34 vs. trip)
+**Feats** [[[Dodge]]], [[[Great Fortitude]]], [[[Iron Will]]], [[[Swimby Attack]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +14, [[[Survival]]] +14
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary, pair, or school (3–6)
+**Treasure Value** none
+
+The sleek elasmosaurus is a long-necked, aquatic reptile. Although not technically a dinosaur, they and their kind are often found hunting in oceans and lakes in areas where dinosaurs are more common. You can create statistics for smaller, similar aquatic reptiles (such as the pleisosaurus) by applying the young simple template to the statistics presented above. An elasmosaurus is 45 feet long and weighs 4,000 pounds.
