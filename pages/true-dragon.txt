@@ -36,8 +36,29 @@ The Dragon Attacks and Speeds table lists the attacks a dragon can employ and th
 
 **Claws:** These primary attacks deal the indicated damage plus the dragon’s Strength bonus.
 
-**Wings:** The dragon can slam foes with its wings, even when flying. Wing attacks are secondary attacks that deal the indicated damage plus 1/2 the dragon’s
+**Wings:** The dragon can slam foes with its wings, even when flying. Wing attacks are secondary attacks that deal the indicated damage plus 1/2 the dragon’s Strength bonus.
 
+**Tail Slap:** The dragon can slap one foe each round with its tail. A tail slap is a secondary attack that deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus.
+
+**Crush (Ex; Con):** A flying or jumping Huge or larger dragon can land on foes as a standard action, using its whole body to crush them. Crush attacks are effective only against opponents three or more size categories smaller than the dragon. A crush attack affects as many creatures as fit in the dragon’s space. Creatures in the affected area must succeed on a Reflex save or be pinned, automatically taking bludgeoning damage during the next round unless the dragon moves off them. If the dragon chooses to maintain the pin, it must succeed at a combat maneuver check as normal. Pinned foes take damage from the crush each round if they don’t escape. A crush attack deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus.
+
+**Tail Sweep (Ex; Con):** This allows a Gargantuan or larger dragon to sweep with its tail as a standard action. The sweep affects a half-circle with a radius of 30 feet, extending from an intersection on the edge of the dragon’s space in any direction. Creatures within the swept area are affected if they are four or more size categories smaller than the dragon. A tail sweep automatically deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus. Affected creatures can attempt Reflex saves to take half damage.
+
+**Breath Weapon (Su; varies; Con):** Using a breath weapon is a standard action. A dragon can use its breath weapon a number of times per day equal to 1/2 their Hit Dice. A breath weapon always starts at an intersection adjacent to the dragon and extends in a direction of the dragon’s choice. Breath weapons come in two shapes, lines and cones, whose areas vary with the dragon’s size. If a breath weapon deals damage, those caught in the area can attempt Reflex saves to take half damage. A dragon can use its breath weapon when it is grappling or being grappled.
+-----
+**Additional Dragon Rules**
+**Dragon Senses (Ex):** Dragons have darkvision and blindsense 60 ft.
+
+**Frightful Presence (Ex; fear; Cha):** A dragon gains the frightful presence ability when they reach the Large size. A dragon’s frightful presence has a range equal to 30 feet per size, but otherwise functions as detailed in the Universal Monster Rules.
+**Spell Resistance (Cha):** True dragons possess spell resistance equal to 10 + 1/2 HD + Cha modifier.
+
+**Spells (Cha)** True dragons are innately magical. Each morning they select 4 spells for each spell level that they possess to represent their list of known spells for the day. True dragons possess spell levels at the same rate as the wizard class. They can cast any 6 spells from their known spells at each spell level (except 0th level spells which can be cast at will). All spells are on a true dragon’s spell list. All spells cast by true dragons only have a verbal component. Some dragons possess the psionic subtype and manifest powers instead of known spells using similar mechanics.
+
+**Spell-Like Abilities (Sp; Cha):** A dragon’s caster level for its spell-like abilities is equal to its total Hit Dice.
+
+**Damage Reduction:** Dragons gain damage reduction as they grow larger. Their natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
+
+**Immunities (Ex):** Every dragon is immune to sleep and paralysis. In addition, a dragon is immune to one or two additional forms of attack no matter what its age, as given in its description.
 -----
 **Dragon Ability Scores**
 ||~ Age Category||~ Str||~ Dex||~ Con||~ Int||~ Wis||~ Cha||
@@ -51,93 +72,32 @@ The Dragon Attacks and Speeds table lists the attacks a dragon can employ and th
 
 **Dragon Attacks and Speeds**
 ||~ Age||~ Fly Speed||~ Bite||~ 2 Claws||~ 2 Wings||~ Tail Slap||~ Crush||~ Tail Sweep||||~ Breath Weapon||
-|| || || || || || ||~ Line||~ Cone||
+|| || || || || || || || ||~ Line||~ Cone||
 ||Wyrmling||150 ft.||1d6||1d4||—|| || || ||40 ft.|| 20 ft.||
-Young
-150 ft.
-1d8
-1d6
-1d4
-—
-—
-—
-60 ft.
-30 ft.
-Adult
-200 ft.
-2d6
-1d8
-1d6
-1d8
-—
-—
-80 ft.
-40 ft.
-Old
-200 ft.
-2d8
-2d6
-1d8
-2d6
-2d8
-—
-100 ft.
-50 ft.
-Ancient
-250 ft.
-4d6
-2d8
-2d6
-2d8
-4d6
-2d6
-120 ft.
-60 ft.
-Great
-250 ft.
-4d8
-4d6
-2d8
-4d6
-4d8
-2d8
-140 ft.
-70 ft.
-Invictus
-300 ft.
-6d8
-6d6
-3d8
-6d6
-6d8
-3d8
-160 ft.
-80 ft.
-Strength bonus.
-Tail Slap: The dragon can slap one foe each round with its tail. A tail slap is a secondary attack that deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus.
-Crush (Ex; Con): A flying or jumping Huge or larger dragon can land on foes as a standard action, using its whole body to crush them. Crush attacks are effective only against opponents three or more size categories smaller than the dragon. A crush attack affects as many creatures as fit in the dragon’s space. Creatures in the affected area must succeed on a Reflex save or be pinned, automatically taking bludgeoning damage during the next round unless the dragon moves off them. If the dragon chooses to maintain the pin, it must succeed at a combat maneuver check as normal. Pinned foes take damage from the crush each round if they don’t escape. A crush attack deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus.
-Tail Sweep (Ex; Con): This allows a Gargantuan or larger dragon to sweep with its tail as a standard action. The sweep affects a half-circle with a radius of 30 feet, extending from an intersection on the edge of the dragon’s space in any direction. Creatures within the swept area are affected if they are four or more size categories smaller than the dragon. A tail sweep automatically deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus. Affected creatures can attempt Reflex saves to take half damage.
-Breath Weapon (Su; varies; Con): Using a breath weapon is a standard action. A dragon can use its breath weapon a number of times per day equalt to 1/2 their Hit Dice. A breath weapon always starts at an intersection adjacent to the dragon and extends in a direction of the dragon’s choice. Breath weapons come in two shapes, lines and cones, whose areas vary with the dragon’s size. If a breath weapon deals damage, those caught in the area can attempt Reflex saves to take half damage. A dragon can use its breath weapon when it is grappling or being grappled.
-Additional Dragon Rules
-Dragon Senses (Ex): Dragons have darkvision and blindsense 60 ft.
-Frightful Presence (Ex; fear; Cha): A dragon gains the frightful presence ability when they reach the Large size. A dragon’s frightful presence has a range equal to 30 feet per size, but otherwise functions as detailed in the Universal Monster Rules.
-Spell Resistance (Cha): True dragons possess spell resistance equal to 10 + 1/2 HD + Cha modifier.
-— 72 —
-Spells (Cha) True dragons are innately magical. Each morning they select 4 spells for each spell level that they possess to represent their list of known spells for the day. True dragons possess spell levels at the same rate as the wizard class. They can cast any 6 spells from their known spells at each spell level (except 0th level spells which can be cast at will). All spells are on a true dragon’s spell list. All spells cast by true dragons only have a verbal component. Some dragons possess the psionic subtype and manifest powers instead of known spells using similar mechanics.
-Spell-Like Abilities (Sp; Cha): A dragon’s caster level for its spell-like abilities is equal to its total Hit Dice.
-Damage Reduction: Dragons gain damage reduction as they grow larger. Their natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
-Immunities (Ex): Every dragon is immune to sleep and paralysis. In addition, a dragon is immune to one or two additional forms of attack no matter what its age, as given in its description.
-Invictus
+||Young|| 150 ft.||1d8||1d6||1d4||—||—||60 ft.||30 ft.||
+||Adult||200 ft.||2d6||1d8||1d6||1d8||—||—||80 ft.||40 ft.||
+||Old||200 ft.||2d8||2d6||1d8||2d6||2d8||100 ft.||50 ft.||
+||Ancient||250 ft.||4d6||2d8||2d6||2d8||4d6||2d6||120 ft.||60 ft.||
+||Great||250 ft.||4d8||4d6||2d8||4d6||4d8||2d8||140 ft.||70 ft.||
+||Invictus||300 ft.||6d8||6d6||3d8||6d6||6d8||3d8||160 ft.||80 ft.||
+
+
+-----
+**Invictus**
 The invictus is a legendary type of dragon. It is said that there is only one invictus dragon of each type in the world at any one time. Invictus dragons have a number of unique abilities as listed below.
-Command Dragons (Ex; mind; Cha) Lesser dragons of the same species must make a Will save upon meeting the invictus or become willing servants of the invictus.
-Summon Storm of Wrath (Su; Str) Once per day, by roaring and beating its winds as a swift action, it can call up might gusts of wind in a 450 ft. radius circle centred on itself. The wind lasts for only one round but it forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for one round. Each dragon may list additional effects for the storm in their description.
-Swallow Whole and Fast Swallow (Ex) When an invictus bites its prey it make an immediate grapple check to swallow its prey. It is impossible to cut yourself free from the belly of an invictus, but if a creature deals enough damage to “escape”, the invictus vomits up the creature dealing an additional 4d10 points of damage to the creature and leaves them prone within the dragon’s reach.
-Death Throes (Ex; Str) If slain, the invictus dragon convulses and thrashes around. Its blood is harmful as well as described in the individual dragon entry. All creatures within the dragon’s space or reach must make a Reflex save (halves) or suffer 14d6 points of crushing damage from the dragon’s flailing tail, writhing nek, and shuddering limbs. There may be additional saves needed as detailed in the dragon’s description.
-Curse (Su; curse) In round following its death throes, the invictus can pronounce a curse upon its slayers. The exact nature of the curse is left to the wicked ingenuity of the Game Master. Typical curses might include:
-•
-The dragon’s treasure will bring doom to its possessors.
-•
-The character will die at the hands of their first born child.
-•
-Those involved in the dragon’s death are condemned to slay each other.
-There is no saving throw to resist the curse, but its terrible nature may be mitigated by performance of a quest or some similar character driven actio
+
+**Command Dragons (Ex; mind; Cha)** Lesser dragons of the same species must make a Will save upon meeting the invictus or become willing servants of the Invictus.
+
+**Summon Storm of Wrath (Su; Str)** Once per day, by roaring and beating its winds as a swift action, it can call up might gusts of wind in a 450 ft. radius circle centered on itself. The wind lasts for only one round but it forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for one round. Each dragon may list additional effects for the storm in their description.
+
+**Swallow Whole and Fast Swallow (Ex)** When an invictus bites its prey it make an immediate grapple check to swallow its prey. It is impossible to cut yourself free from the belly of an invictus, but if a creature deals enough damage to “escape”, the invictus vomits up the creature dealing an additional 4d10 points of damage to the creature and leaves them prone within the dragon’s reach.
+
+**Death Throes (Ex; Str)** If slain, the invictus dragon convulses and thrashes around. Its blood is harmful as well as described in the individual dragon entry. All creatures within the dragon’s space or reach must make a Reflex save (halves) or suffer 14d6 points of crushing damage from the dragon’s flailing tail, writhing nek, and shuddering limbs. There may be additional saves needed as detailed in the dragon’s description.
+
+**Curse (Su; curse)** In round following its death throes, the invictus can pronounce a curse upon its slayers. The exact nature of the curse is left to the wicked ingenuity of the Game Master. Typical curses might include:
+
+* The dragon’s treasure will bring doom to its possessors.
+* The character will die at the hands of their first born child.
+* Those involved in the dragon’s death are condemned to slay each other.
+
+There is no saving throw to resist the curse, but its terrible nature may be mitigated by performance of a quest or some similar character-driven action
