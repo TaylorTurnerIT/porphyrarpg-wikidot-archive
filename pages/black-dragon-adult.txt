@@ -12,6 +12,7 @@ __Defense__
 __Offense__
 **Speed** 60 ft., fly 200 ft., swim 60 ft.
 **Melee** bite +16 (2d6+6), 2 claws +15 (1d8+4), 2 wings +15 (1d6+4), tail slap +15 (1d8+6)
+**Space** 10 ft.; **Reach** 10 ft. (15 ft. with bite)
 **Special Attacks** breath weapon (80 ft. line; 10d6 acid; R-DC 19; 6/day)
 **Spell-Like Abilities (CL 12th; caster check +12)**
 Constant—[[[speak with animals]]] (reptiles only)
