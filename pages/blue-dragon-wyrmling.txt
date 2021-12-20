@@ -10,7 +10,7 @@ __Defense__
 **Immune** electricity, paralysis, sleep
 __Offense__
 **Speed** 40 ft., burrow 20 ft., fly 150 ft.
-**Melee** bite +9 (1d8+1), 2 claws +8 (1d6+1)
+**Melee** bite +9 (1d6+1), 2 claws +8 (1d4+1)
 **Space** 5 ft.; **Reach** 5 ft.
 **Special Attacks** breath weapon (40 line; 2d8 electricity; R-DC 14)
 __Statistics__
