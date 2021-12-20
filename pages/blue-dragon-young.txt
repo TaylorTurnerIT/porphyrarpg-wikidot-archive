@@ -1,0 +1,35 @@
+title:Blue Dragon Young
+**Blue Dragon, Young (CR 7)**
+Medium dragon
+**Init** 15; **Senses** dragon senses; **Notice** 25
+__Defense__
+**AC** 19, flat-footed 18; **SR** 15
+(+1 Dex, +8 natural)
+**HP** 68 (8d12+16)
+**Fort** +8, **Ref** +7, **Will** +9
+**Immune** electricity, paralysis, sleep
+__Offense__
+**Speed** 40 ft., burrow 20 ft., fly 150 ft.
+**Melee** bite +12 (1d8+4), 2 claws +11 (1d6+3), 2 wings +6 (1d4+1)
+**Space** 5 ft.; **Reach** 5 ft. (10 ft. with bite)
+**Special Attacks** breath weapon (60 line; 4d8 electricity; R-DC 16)
+**Spells Prepared** (CL 1st; caster check +1)
+1st (6/day)—4 spells
+0th (at will)—4 spells
+**Spell-Like Abilities** (CL 8th; caster check +9)
+At-will—[[[ghost sound]]] (Wd-DC 11), [[[minor image]]] (Wd-DC 13)
+__Statistics__
+**Str** 17, **Dex** 12, **Con** 15, **Int** 12, **Wis** 13, **Cha** 12
+**Base Atk** +8; **CMB** +11; **CMD** 22
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Deception]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +12, [[[Deception]]] +12, [[[Knowledge]]] (geography) +12, [[[Perception]]] +15, [[[Scrutiny]]] +12, [[[Stealth]]] +12, [[[Survival]]] +12
+**Languages** Common, Draconic
+__Ecology__
+**Environment** desert
+**Organization** solitary
+**Treasure Value** 3,450 gp
+__Special Abilities__
+**Desert Thirst (Su; water; Cha)** A blue dragon can cast [[[create water]]] at will (CL equals its HD). Alternatively, it can destroy an equal amount of liquid in a 10-foot burst. Unattended liquids are instantly reduced to sand. Liquid-based magic items (such as potions) and items in a creature's possession must succeed on a Will save or be destroyed.
+**Sound Imitation (Ex)** A blue dragon can mimic any voice or sound it has heard by making a successful [[[Deception]]] check against a listener's [[[Sense Motive]]] check.
+
+Blue dragons are consummate schemers and obsessively orderly. In combat, blue dragons prefer to surprise foes if possible, and are not above retreating if the odds turn against them. They prefer to lair near those that they control, sometimes even within the confines of a city.
