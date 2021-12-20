@@ -12,6 +12,7 @@ __Defense__
 __Offense__
 **Speed** 60 ft., fly 280 ft., swim 60 ft.
 **Melee** bite +36 (6d8+25/18-20 plus 6d6 acid plus grab), 2 claws +35 (6d6+17/18-20), 2 wings +35 (3d8+17), tail slap +35 (6d6+25)
+**Space** 40 ft.; **Reach** 40 ft. (50 ft. with bite)
 **Special Attacks** acid pool (30d6; R-DC 35), breath weapon (160 ft. line; 30d6 acid; R-DC 35; 15/day), crush (6d8+25; R-DC 35), death throes (R-DC 42), fast swallow, summon storm of wrath (F-DC 42), swallow whole (6d8 plus 6d6 acid; AC 31; HP 49), tail sweep (2d8+25; R-DC 35)
 **Spell-Like Abilities** (CL 30th; caster check +40)
 Constant—[[[speak with animals]]] (reptiles only)
