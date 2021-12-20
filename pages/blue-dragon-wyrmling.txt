@@ -12,7 +12,7 @@ __Offense__
 **Speed** 40 ft., burrow 20 ft., fly 150 ft.
 **Melee** bite +9 (1d6+1), 2 claws +8 (1d4+1)
 **Space** 5 ft.; **Reach** 5 ft.
-**Special Attacks** breath weapon (40 line; 2d8 electricity; R-DC 14)
+**Special Attacks** breath weapon (40 line; 2d8 electricity; R-DC 14; 3/day)
 __Statistics__
 **Str** 13, **Dex** 14, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
 **Base Atk** +6; **CMB** +6; **CMD** 18
