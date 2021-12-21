@@ -11,7 +11,7 @@ __Defense__
 **DR** 10/magic; **Defensive Abilities** mirage; **Immune** electricity, paralysis, sleep
 __Offense__
 **Speed** 40 ft., burrow 20 ft., fly 200 ft.
-**Melee** bite +23 (2d6+10), 2 claws +23 (2d6+7), 2 wings +23 (1d8+7), tail slap +23 (2d6+10)
+**Melee** bite +24 (2d6+10), 2 claws +23 (2d6+7), 2 wings +23 (1d8+7), tail slap +23 (2d6+10)
 **Space** 15 ft.; **Reach** 15 ft. (20 ft. with bite)
 **Special Attacks** breath weapon (80 line; 14d8 electricity; R-DC 23; 7/day), crush (2d8+10; R-DC 23)
 **Spells Prepared** (CL 9th; caster check +11)
@@ -25,7 +25,7 @@ __Offense__
 At-will—[[[ghost sound]]] (Wd-DC 12), [[[hallucinatory terrain]]] (Wd-DC 16), [[[minor image]]] (Wd-DC 14), [[[ventriloquism]]] (Wd-DC 13)
 __Statistics__
 **Str** 25, **Dex** 10, **Con** 19, **Int** 14, **Wis** 15, **Cha** 14
-**Base Atk** +14; **CMB** +20; **CMD** 31
+**Base Atk** +18; **CMB** +27; **CMD** 37
 **Feats** [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Combat Casting]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]]), [[[Weapon Focus]]] (bite)
 **Skills** [[[Acrobatics]]] +21, [[[Deception]]] +29, [[[Intimidate]]] +23, [[[Knowledge]]] (geography) +23, [[[Perception]]] +23, [[[Scrutiny]]] +23, [[[Stealth]]] +15, [[[Survival]]] +23
 **Languages** Common, Draconic
