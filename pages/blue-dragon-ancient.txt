@@ -1,0 +1,45 @@
+title:Blue Dragon, Ancient
+**Blue Dragon, Ancient (CR 17)**
+Gargantuan dragon
+**Init** 13; **Senses** dragon senses; **Notice** 39
+**Aura** electricity (10 ft.; 2d6 electricity), frightful presence (150 ft.; W-DC 25)
+__Defense__
+**AC** 34, flat-footed 34; **SR** 25
+(-1 Dex, +29 natural, -4 size)
+**HP** 275 (22d12+132)
+**Fort** +19, **Ref** +12, **Will** +19
+**DR** 15/magic; **Defensive Abilities** mirage; **Immune** electricity, paralysis, sleep
+__Offense__
+**Speed** 40 ft., burrow 20 ft., fly 250 ft.
+**Melee** bite +30 (4d6+17), 2 claws +29 (2d8+11), 2 wings +29 (2d6+11), tail slap +29 (2d8+17)
+**Space** 20 ft.; **Reach** 20 ft. (25 ft. with bite)
+**Special Attacks** breath weapon (100 line; 18d8 electricity; R-DC 27; 11/day), crush (4d6+17; R-DC 27), tail sweep (2d6+17; R-DC 27)
+**Spells Prepared** (CL 13th; caster check +21)
+7th (6/day)—4 spells
+6th (6/day)—4 spells
+5th (6/day)—4 spells
+4th (6/day)—4 spells
+3rd (6/day)—4 spells
+2nd (6/day)—4 spells
+1st (6/day)—4 spells
+0th (at will)—4 spells
+**Spell-Like Abilities** (CL 22nd; caster check +30)
+At-will—[[[ghost sound]]] (Wd-DC 14), [[[hallucinatory terrain]]] (Wd-DC 12), [[[minor image]]] (Wd-DC 16), [[[veil]]] (W-DC 20), [[[ventriloquism]]] (Wd-DC 15)
+__Statistics__
+**Str** 33, **Dex** 8, **Con** 23, **Int** 18, **Wis** 19, **Cha** 18
+**Base Atk** +22; **CMB** +37; **CMD** 46
+**Feats** [[[Combat Casting]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Extend Spelll]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]], [[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +24, [[[Deception]]] +35, [[[Intimidate]]] +35, [[[Knowledge]]] (arcana, geography, history) +29, [[[Perception]]] +29, [[[Scrutiny]]] +29, [[[Stealth]]] +12, [[[Survival]]] +29
+**Languages** Common, Draconic
+__Ecology__
+**Environment** desert
+**Organization** solitary
+**Treasure Value** 312,000 gp
+__Special Abilities__
+**Desert Thirst (Su; water; Cha)** A blue dragon can cast [[[create water]]] at will (CL equals its HD). Alternatively, it can destroy an equal amount of liquid in a 10-foot burst. Unattended liquids are instantly reduced to sand. Liquid-based magic items (such as potions) and items in a creature's possession must succeed on a Will save or be destroyed.
+**Electricity Aura (Su; electricity)** An adult blue dragon is surrounded by an aura of electricity. Creatures within 5 feet take 1d6 points of electricity damage at the beginning of the dragon's turn. 
+**Mirage (Su)** A blue dragon can make itself appear to be in two places at once as a free action for a number of rounds per day equal to its Hit Dice. This ability functions as [[[project image]]] but the dragon can use its breath weapon through the mirage.
+**Sound Imitation (Ex)** A blue dragon can mimic any voice or sound it has heard by making a successful [[[Deception]]] check against a listener's [[[Sense Motive]]] check.
+**Storm Breath (Su; electricity; Con)** A blue dragon can use its breath weapon to create a storm of lightning. This functions as [[[call lightning storm]]], but the damage is equal to the dragon's breath weapon. The dragon can call down 1 bolt per round as a free action for 1d6 rounds. Additional uses of this ability extend the duration by an additional 1d6 rounds.
+
+Blue dragons are consummate schemers and obsessively orderly. In combat, blue dragons prefer to surprise foes if possible, and are not above retreating if the odds turn against them. They prefer to lair near those that they control, sometimes even within the confines of a city.
