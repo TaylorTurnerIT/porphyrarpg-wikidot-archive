@@ -21,7 +21,7 @@ __Statistics__
 **Str** 43, **Dex** 6, **Con** 26, **Int** 3, **Wis** 14, Cha 15
 **Base Atk** +25; **CMB** +49; **CMD** 57 
 **Combat Maneuvers** +4 awesome blow, bull rush, grapple, overrun, sunder
-**Feats** [[[Ability Focus]]] (trample), [[[Cleave]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite, gore), [[[Improved Overun]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Power Attack]]], [[[Snatch]]]
+**Feats** [[[Ability Focus]]] (trample), [[[Cleave]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite, gore), [[[Improved Overrun]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Power Attack]]], [[[Snatch]]]
 **Skills** [[[Perception]]] +30, [[[Survival]]] +30
 **Language** Aklo (cannot speak), Terran
 __Ecology__
