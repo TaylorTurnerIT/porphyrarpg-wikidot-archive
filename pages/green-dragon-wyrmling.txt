@@ -1,0 +1,29 @@
+title:Green Dragon, Wyrmling
+**Green Dragon, Wyrmling (CR 4)**
+Small dragon
+**Init** 12; **Senses** dragon senses**; **Notice** 21
+__Defense__
+**AC** 17, flat-footed 15; **SR** 12
+(+2 Dex, +4 natural, +1 size)
+**HP** 37 (5d12+5)
+**Fort** +5, **Ref** +6, **Will** +6
+**Immune** acid, paralysis, sleep
+__Offense__
+**Speed** 40 ft., swim 40 ft., fly 150 ft.
+**Melee** bite +7 (1d6+1), 2 claws +7 (1d4+1)
+**Space** 5 ft.; **Reach** 5 ft.
+**Special Attacks** breath weapon (20 ft. cone; 2d6 acid; R-DC 13; 2/day)
+__Statistics__
+**Str** 13, **Dex** 14, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
+**Base Atk** +5; **CMB** +5; **CMD** 17
+**Feats** [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +10, [[[Diplomacy]]] +8, [[[Knowledge]]] (nature) +8, [[[Perception]]] +11, [[[Spellcraft]]] +8, [[[Stealth]]] +14
+**SQ** waterbreathing
+__Ecology__
+**Environment** forests
+**Organization** solitary
+**Treasure Value** 3,450 gp
+__Special Abilities__
+**Water Breathing (Ex)** A green dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged.
+
+Green dragons dwell in the ancient forests of the world, prowling under towering canopies in search of prey. Of all the chromatic dragons, green dragons are perhaps the easiest to deal with diplomatically.
