@@ -1,0 +1,59 @@
+title:Blue Dragon, Invictus
+**Blue Dragon, Invictus (CR 25)**
+Titanic dragon
+**Init** 11; **Senses** dragon senses; **Notice** 52
+**Aura** electricity (15 ft.; 3d6 electricity), frightful presence (210 ft.; W-DC 33)
+__Defense__
+**AC** 39, flat-footed 39; **SR** 33
+(-3 Dex, +44 natural, -12 size)
+**HP** 528 (32d12+320)
+**Fort** +28, **Ref** +17, **Will** +27
+**DR** 20/epic; **Defensive Abilities** mirage; **Immune** electricity, paralysis, sleep
+__Offense__
+**Speed** 40 ft., burrow 20 ft., fly 280 ft.
+**Melee** bite +39 (6d8+27 plus grab), 2 claws +38 (6d6+18), 2 wings +38 (3d8+18), tail slap +38 (6d6+27)
+**Space** 40 ft.; **Reach** 40 ft. (50 ft. with bite)
+**Special Attacks** breath weapon (160 line; 30d8 electricity; R-DC 36; 16/day), crush (6d8+27; R-DC 36), death throes (R-DC 44), fast swallow, summon storm of wrath (F-DC 44), tail sweep (3d8+36; R-DC 36)
+**Spells Prepared** (CL 20th; caster check +31)
+9th (6/day)—4 spells
+8th (6/day)—4 spells
+7th (6/day)—4 spells
+6th (6/day)—4 spells
+5th (6/day)—4 spells
+4th (6/day)—4 spells
+3rd (6/day)—4 spells
+2nd (6/day)—4 spells
+1st (6/day)—4 spells
+0th (at will)—4 spells
+**Spell-Like Abilities** (CL 32th; caster check +43)
+At-will—[[[ghost sound]]] (Wd-DC 17), [[[hallucinatory terrain]]] (Wd-DC 21), [[[minor image]]] (Wd-DC 19), [[[mirage arcana]]] (Wd-DC 22), [[[veil]]] (W-DC 23), [[[ventriloquism]]] (Wd-DC 18)
+__Statistics__
+**Str** 47, **Dex** 4, **Con** 31, **Int** 24, **Wis** 25, **Cha** 24
+**Base Atk** +32; **CMB** +62; **CMD** 69
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Arcane Strike]]], [[[Bouncing Spell]]], [[[Combat Casting]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Extend Spelll]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lingering Spell]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]], [[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +32, [[[Deception]]] +48, [[[Intimidate]]] +48, [[[Knowledge]]] (arcana, geography, history, local, nature, religion) +42, [[[Perception]]] +42, [[[Spellcraft]]] +42, [[[Scrutiny]]] +42, [[[Stealth]]] +12, [[[Survival]]] +42
+**Languages** Common, Draconic
+**SQ** command dragons (W-DC 33), sandstorm
+__Ecology__
+**Environment** desert
+**Organization** solitary
+**Treasure Value** 555,000 gp
+__Special Abilities__
+**Command Dragons (Ex; mind; Cha)** Lesser blue dragons must make a Will save upon meeting the invictus or become willing servants of the Invictus.
+**Curse (Su; curse)** In round following its death throes, the invictus can pronounce a curse upon its slayers. The exact nature of the curse is left to the wicked ingenuity of the Game Master. Typical curses might include:
+* The dragon’s treasure will bring doom to its possessors.
+* The character will die at the hands of their first born child.
+* Those involved in the dragon’s death are condemned to slay each other.
+There is no saving throw to resist the curse, but its terrible nature may be mitigated by performance of a quest or some similar character-driven action
+**Death Throes (Ex; Str)** If slain, the invictus dragon convulses and thrashes around. Its blood is harmful as well as described in the individual dragon entry. All creatures within the dragon’s space or reach must make a Reflex save (halves) or suffer 14d6 points of crushing damage from the dragon’s flailing tail, writhing nek, and shuddering limbs. All those within the dragon’s space or reach must also save against its breath weapon. 
+**Desert Thirst (Su; water; Cha)** A blue dragon can cast [[[create water]]] at will (CL equals its HD). Alternatively, it can destroy an equal amount of liquid in a 10-foot burst. Unattended liquids are instantly reduced to sand. Liquid-based magic items (such as potions) and items in a creature's possession must succeed on a Will save or be destroyed.
+**Electricity Aura (Su; electricity)** A blue dragon is surrounded by an aura of electricity. Creatures take electricity damage at the beginning of the dragon's turn. 
+**Mirage (Su)** A blue dragon can make itself appear to be in two places at once as a free action for a number of rounds per day equal to its Hit Dice. This ability functions as [[[project image]]] but the dragon can use its breath weapon through the mirage.
+**Sound Imitation (Ex)** A blue dragon can mimic any voice or sound it has heard by making a successful [[[Deception]]] check against a listener's [[[Sense Motive]]] check.
+**Storm Breath (Su; electricity; Con)** A blue dragon can use its breath weapon to create a storm of lightning. This functions as [[[call lightning storm]]], but the damage is equal to the dragon's breath weapon. The dragon can call down 1 bolt per round as a free action for 1d6 rounds. Additional uses of this ability extend the duration by an additional 1d6 rounds.
+**Sandstorm (Su; earth, weather):**  As a standard action, a blue dragon can create a sandstorm centered on itself with a radius of 1,200 feet. Creatures other than the dragon inside the storm take 2d6 points of damage per round in addition to the normal sandstorm penalties. This sandstorm lasts for up to 1 hour, but can be dismissed by the dragon as a free action.
+**Summon Storm of Wrath (Su; Str)** Once per day, by roaring and beating its winds as a swift action, it can call up might gusts of wind in a 450 ft. radius circle centered on itself. The wind lasts for rounds based on the invictus's Hit Dice, and forces other creatures to make a Fortitude save or be forced to the ground if flying. Additionally, ranged attacks are impossible and the dragon gains total concealment for the duration. All creatures within this storm are subject to the Invictus blue dragon’s electricity aura.
+**Swallow Whole and Fast Swallow (Ex)** When an invictus bites its prey it make an immediate grapple check to swallow its prey. It is impossible to cut yourself free from the belly of an invictus, but if a creature deals enough damage to “escape”, the invictus vomits up the creature dealing an additional 4d10 points of damage to the creature and leaves them prone within the dragon’s reach.
+
+Blue dragons are consummate schemers and obsessively orderly. In combat, blue dragons prefer to surprise foes if possible, and are not above retreating if the odds turn against them. They prefer to lair near those that they control, sometimes even within the confines of a city.
