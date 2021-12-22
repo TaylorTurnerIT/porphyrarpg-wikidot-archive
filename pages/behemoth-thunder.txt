@@ -1,0 +1,38 @@
+title:Behemoth, Thunder
+**Behemoth, Thunder (CR 18)**
+Colossal [[[magical beast]]] ([[[behemoth]]], [[[earth]]])
+**Init** 8; **Senses** [[[blindsense]]] 60 ft., [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 37
+__Defense__
+**AC** 35, flat-footed 35; **SR** 37 
+(–2 Dex, +35 natural, –8 size)
+**HP** 337 (25d10+200); **regeneration** 20 (see [[[behemoth]]])
+**Fort** +22, **Ref** +14, **Will** +12
+**DR** 15/epic; **Defensive Abilities** [[[behemoth|unstoppable]]]; **Immune** acid, [[[behemoth]]] immunities
+**Vulnerable** wish
+__Offense__
+**Speed** 30 ft., burrow 30 ft.
+**Melee** bite +33 (4d6+16/18-20 plus [[[grab]]]), gore +33 (4d6+16/18-20), 2 stomps +28 (2d8+8 plus [[[trip]]])
+**Ranged** 4 rocks +15 (3d6+24 plus stun)
+**Space** 30 ft.; **Reach** 20 ft.
+**Spell-Like Abilities** (CL 20th; caster check +22)
+3/day—[[[earthquake]]]
+**Special Attacks** [[[fast swallow]]], mighty roar, rock spitting, [[[behemoth|ruinous]]], [[[swallow whole]]] (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 HP), [[[trample]]] (2d8+24, R-DC 42)
+__Statistics__
+**Str** 43, **Dex** 6, **Con** 26, **Int** 3, **Wis** 14, Cha 15
+**Base Atk** +25; **CMB** +49; **CMD** 57 
+**Combat Maneuvers** +4 awesome blow, bull rush, grapple, overrun, sunder
+**Feats** [[[Ability Focus]]] (trample), [[[Cleave]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite, gore), [[[Improved Overun]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Power Attack]]], [[[Snatch]]]
+**Skills** [[[Perception]]] +30, [[[Survival]]] +30
+**Language** Aklo (cannot speak)
+__Ecology__
+**Environment** any
+**Organization** solitary or pair
+**Treasure Value** none
+__Special Abilities__
+**Mighty Roar (Su; sonic; Con)** Every 1d4 rounds as a standard action, a thunder behemoth can issue a mighty roar in a 60-foot cone that duplicates the effect of an empowered [[[greater shout]]] (F-DC 30 for half damage). 
+**Rock Spitting (Ex; Str)** A thunder behemoth can spit rocks from the essentially inexhaustible store in its gizzard. It can spit up to four rocks as a standard action, with a range increment of 60 feet. A creature that is critically hit by one of these rocks must make a DC 38 Fortitude save to resist being stunned for 1 round. 
+**Swallow Whole (Ex)** A thunder behemoth has five stomachs and can shunt a swallowed victim into any one of them (usually choosing an empty stomach).
+
+Thunder behemoths walk the land as little more than roving appetites, driven by an all-consuming hunger to devour every animal, plant, and even building in sight. They indiscriminately gorge their five seemingly bottomless stomachs on forests and jungles, collapse mine and mountain alike in search of ore, and raze settlements and strongholds for the cowering morsels within.
+
+Thunder behemoths are sent out by the gods to destroy wicked cities, raze great temples or monuments that offend divine eyes, and otherwise act as instruments of divine wrath either on the surface of a world or just below it. The days before a thunder behemoth arrives are fraught with minor but unnerving earthquakes, mass exoduses of burrowing animals to the surface, and an unexplained increase in fallen trees and sinkholes.
