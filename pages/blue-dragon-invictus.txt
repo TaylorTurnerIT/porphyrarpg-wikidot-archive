@@ -31,7 +31,7 @@ __Statistics__
 **Str** 47, **Dex** 4, **Con** 31, **Int** 24, **Wis** 25, **Cha** 24
 **Base Atk** +32; **CMB** +62; **CMD** 69
 **Combat Maneuvers** +4 grapple
-**Feats** [[[Arcane Strike]]], [[[Bouncing Spell]]], [[[Combat Casting]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Extend Spelll]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lingering Spell]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]], [[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Feats** [[[Arcane Strike]]], [[[Bouncing Spell]]], [[[Combat Casting]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Extend Spell]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Lingering Spell]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]], [[[Intimidate]]]), [[[Weapon Focus]]] (bite)
 **Skills** [[[Acrobatics]]] +32, [[[Deception]]] +48, [[[Intimidate]]] +48, [[[Knowledge]]] (arcana, geography, history, local, nature, religion) +42, [[[Perception]]] +42, [[[Spellcraft]]] +42, [[[Scrutiny]]] +42, [[[Stealth]]] +12, [[[Survival]]] +42
 **Languages** Common, Draconic
 **SQ** command dragons (W-DC 33), sandstorm
