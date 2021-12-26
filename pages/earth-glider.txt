@@ -1,0 +1,6 @@
+title:Earth Glider
+**Earth Glider**
+**Element** earth; **Type** utility (Su); **Level** 5; **Burn** 0
+**Prerequisite** [[[earth climb]]]
+
+You can glide through earth, as an earth elemental's [[[earth glide]]] ability, with a burrow speed equal to your base land speed.
