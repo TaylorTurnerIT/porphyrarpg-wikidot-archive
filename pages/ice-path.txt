@@ -1,0 +1,6 @@
+title:Ice Path
+**Ice Path**
+**Element** water; **Type** utility (Su); **Level** 6; **Burn** 0
+**Prerequisite** [[[icewalker]]]
+
+You freeze water vapor in the air, allowing you to travel above the ground as air walk by walking along the ice, and leaving a path of ice behind you that lasts for 1 round before it melts.
