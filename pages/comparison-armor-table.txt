@@ -1,0 +1,65 @@
+title:Comparison Armor Table
+**Table: Armor and Shields**
+-----
+**Proficiency:** Light Armor
+||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
+||~ [[[Haramaki]]]||3 gp ||+1 ||0|||| 1 lb.||
+||~ [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
+||~ [[[Quilted cloth]]]|| 100 gp|| +1||0 || 15 lbs.||
+Silken ceremonial 30 gp +1 — 0 0% 30 ft. 20 ft. 4 lbs.
+Lamellar cuirass 15 gp +2 +4 0 5% 30 ft. 20 ft. 8 lbs.
+Leather 10 gp +2 +6 0 10% 30 ft. 20 ft. 15 lbs.
+Parade 25 gp +3 +5 –1 15% 30 ft. 20 ft. 20 lbs.
+Studded leather 25 gp +3 +5 –1 15% 30 ft. 20 ft. 20 lbs
+Wooden 20 gp +3 +3 –1 15% 30 ft. 20 ft. 25 lbs.
+Chain shirt 100 gp +4 +4 –2 20% 30 ft. 20 ft. 25 lbs.
+Lamellar (leather) 60 gp +4 +3 –2 20% 30 ft. 20 ft. 25 lbs.
+
+
+MEDIUM ARMOR
+Armored coat 50 gp +4 +3 –2 20% 20 ft. 15 ft. 20 lbs.
+Hide 15 gp +4 +4 –3 20% 20 ft. 15 ft. 25 lbs.
+Do-maru 200 gp +5 +4 –4 25% 20 ft. 15 ft. 30 lbs.
+Kikko 30 gp +5 +4 –3 20% 20 ft. 15 ft. 25 lbs.
+Lamellar (horn) 100 gp +5 +3 –4 25% 20 ft. 15 ft. 30 lbs.
+Scale mail 50 gp +5 +3 –4 25% 20 ft. 15 ft. 30 lbs.
+Agile breastplate 400 gp +6 +3 –4 25% 20 ft. 15 ft. 25 lbs.
+Breastplate 200 gp +6 +3 –4 25% 20 ft. 15 ft. 30 lbs.
+Chainmail 150 gp +6 +2 –5 30% 20 ft. 15 ft. 40 lbs.
+Four-mirror 45 gp +6 +2 –5 30% 20 ft. 15 ft. 45 lbs.
+Lamellar (steel) 150 gp +6 +3 –5 25% 20 ft. 15 ft. 35 lbs.
+Mountain pattern 250 gp +6 +3 –4 30% 20 ft. 15 ft. 40 lbs.
+HEAVY ARMOR
+Banded mail 250 gp +7 +1 –6 35% 20 ft.2 15 ft.2 35 lbs.
+Kusari gusoku 350 gp +7 +1 –7 35% 20 ft.2 15 ft.2 45 lbs.
+Lamellar (iron) 200 gp +7 +0 –7 40% 20 ft.2 15 ft.2 50 lbs.
+Splint mail 200 gp +7 +0 –7 40% 20 ft.2 15 ft.2 45 lbs.
+Tatami-do 1,000 gp +7 +3 –6 35% 20 ft.2 15 ft.2 45 lbs.
+Agile half-plate 850 gp +8 +0 –7 40% 20 ft.3 15 ft.3 55 lbs.
+Half-plate 600 gp +8 +0 –7 40% 20 ft.2 15 ft.2 50 lbs.
+Lamellar (stone) 500 gp +8 +0 –7 40% 20 ft.2 15 ft.2 45 lbs.
+O-yoroi 1,700 gp +8 +2 –6 35% 20 ft.2 15 ft.2 45 lbs.
+Full plate 1,500 gp +9 +1 –6 35% 20 ft.2 15 ft.2 50 lbs.
+Stoneplate 1,800 gp +9 +1 –6 35% 15 ft.2 10 ft.2 75 lbs.
+SHIELDS
+Buckler 5 gp +1 — –1 5% — — 5 lbs.
+Klar 12 gp +1 — –1 5% — — 6 lbs.
+Light steel quickdraw 59 gp +1 — –2 5% — — 7 lbs.
+Light steel 9 gp +1 — –1 5% — — 6 lbs.
+Light wooden quickdraw 53 gp +1 — –2 5% — — 6 lbs.
+Light wooden 3 gp +1 — –1 5% — — 5 lbs.
+Madu (leather) 40 gp +1 — –2 5% — — 5 lbs.
+Madu (steel) 50 gp +1 — –2 5% — — 6 lbs.
+Heavy steel 20 gp +2 — –2 15% — — 15 lbs.
+Heavy wooden 7 gp +2 — –2 15% — — 10 lbs.
+Tower 30 gp +44 +2 –10 50% — — 45 lbs.
+EXTRAS
+Armor spikes +50 gp — — — — — — +10 lbs.
+Locked gauntlet +8 gp — — Special N/A5 — — +5 lbs.
+Shield spikes +10 gp — — — — — — +5 lbs.
+1 Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor
+fitted for Large characters weighs twice as much.
+2 When running in heavy armor, you move only triple your speed, not quadruple.
+3 When running in agile half-plate, you can still move quadruple your speed, instead of the normal triple speed for heavy armor.
+4 A tower shield can instead grant you cover. See the description.
+5 Hand not free to cast spells.
