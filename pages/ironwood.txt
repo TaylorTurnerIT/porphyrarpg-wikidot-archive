@@ -1,13 +1,12 @@
 title:Ironwood
-Transmutation [plant]
-Level 6 (exotic)
-Casting Time 1 minute/lb. created
-Components V, S, F (wood to be transformed)
-Range 0 ft.
-Effect an ironwood object weighing up to 5 lbs./level
-Duration 1 day/level (D)
-Saving Throw none
-Spell Resistance no
+**Ironwood**
+Transmutation [wood]
+**Level** 6 (exotic)
+**Casting Time** 1 minute/lb. created
+**Components** V, S, F (wood to be transformed)
+**Range** 0 ft.
+**Effect** an ironwood object weighing up to 5 lbs./level
+**Duration** 1 day/level (D)
 
 Ironwood is a magical substance created by druids from normal wood. While remaining natural wood in almost every way, ironwood is as strong, heavy, and resistant to fire as steel. Spells that affect metal or iron do not function on ironwood. Spells that affect wood do affect ironwood, although ironwood does not burn. Using this spell with wood shape or a wood-related crafting, you can fashion wooden items that function as steel items. Thus, wooden plate armor  and wooden swords can be created that are as durable as their normal steel counterparts. These items are freely usable by druids. 
 
