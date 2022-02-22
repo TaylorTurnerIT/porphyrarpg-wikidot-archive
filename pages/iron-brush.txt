@@ -1,0 +1,6 @@
+title:Iron Brush
+**Iron Brush**
+This is an iron-handled version of a scholar’s brush with a sharpened handle. Though it does little damage, it is easily concealed (you gain a +2 bonus on [[[Sleight of Hand]]] checks made to conceal an iron brush on your body) and can be thrown short distances, or used to jab at key nerve clusters and acupuncture points to surprisingly devastating effect.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Iron brush]]]|| 2 gp|| 1d2 ||1d3 ||1d4||×2 ||10 ft.|| —|| P|| —||Close||
