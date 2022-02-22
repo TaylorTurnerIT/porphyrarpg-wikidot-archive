@@ -2,6 +2,5 @@ title:Light Pick
 **Light Pick**
 This weapon, adapted from the pickaxe tool, has a head with a slightly curved, armor-piercing spike and a hammer-like counterweight.
 
-||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon 
-Group||
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Light pick]]]|| 4 gp ||1d3 ||1d4||1d6|| ×4|| — ||3 lbs.|| P|| —||Axes||
