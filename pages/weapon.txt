@@ -135,3 +135,15 @@ Some weapons deal damage of multiple types. In a situation where the damage type
 [[/module]]
 [[/tab]]
 [[/tabview]]
+-----
+**Comparison Tables**
+
+**Melee**
+* [[[M-SWT|Simple Weapon Table]]]
+* [[[M-MWT|Martial Weapon Table]]]
+* [[[M-EWT|Exotic Weapon Table]]]
+
+**Ranged**
+* [[[R-SWT|Simple Weapon Table]]]
+* [[[R-MWT|Martial Weapon Table]]]
+* [[[R-EWT|Exotic Weapon Table]]]
