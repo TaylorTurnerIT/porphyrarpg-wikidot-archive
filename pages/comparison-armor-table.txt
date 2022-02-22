@@ -51,24 +51,27 @@ title:Comparison Armor Table
 ||[[[Stoneplate]]]|| 1,800 gp ||+9 || –6 ||75 lbs.||
 
 **1** Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
+-----
+**Proficiency:** Shields
+||~ Name||~ Price||~ Shield Bonus||~ ACP||~ Weight^^1^^||
+||[[[Buckler]]]|| 5 gp|| +1|| –1|| 5 lbs.||
+||[[[Klar]]]|| 12 gp ||+1 ||–1 || 6 lbs.||
+||[[[Light steel quickdraw]]]|| 59 gp ||+1 || –2|| 7 lbs.||
+||[[[Light steel]]]|| 9 gp|| +1|| –1|| 6 lbs.||
+||[[[Light wooden quickdraw]]]|| 53 gp|| +1|| –2|| 6 lbs.||
+||[[[Light wooden|| 3 gp|| +1|| –1|| 5 lbs.||
+||[[[Madu leather]]]||40 gp|| +1 || –2|| 5 lbs.||
+||[[[Madu steel]]]||50 gp|| +1 || –2|| 6 lbs.||
+||[[[Heavy steel]]]|| 20 gp ||+2|| –2|| 15 lbs.||
+||[[[Heavy wooden]]] ||7 gp|| +2 ||–2|| 10 lbs.||
+||[[[Tower]]] ||30 gp|| +4|| –10|| 45 lbs.||
+----
+**Armor Extras**
+These features may be added to armor or shields.
 
-SHIELDS
-Buckler 5 gp +1 — –1 5% — — 5 lbs.
-Klar 12 gp +1 — –1 5% — — 6 lbs.
-Light steel quickdraw 59 gp +1 — –2 5% — — 7 lbs.
-Light steel 9 gp +1 — –1 5% — — 6 lbs.
-Light wooden quickdraw 53 gp +1 — –2 5% — — 6 lbs.
-Light wooden 3 gp +1 — –1 5% — — 5 lbs.
-Madu (leather) 40 gp +1 — –2 5% — — 5 lbs.
-Madu (steel) 50 gp +1 — –2 5% — — 6 lbs.
-Heavy steel 20 gp +2 — –2 15% — — 15 lbs.
-Heavy wooden 7 gp +2 — –2 15% — — 10 lbs.
-Tower 30 gp +44 +2 –10 50% — — 45 lbs.
-EXTRAS
-Armor spikes +50 gp — — — — — — +10 lbs.
-Locked gauntlet +8 gp — — Special N/A5 — — +5 lbs.
-Shield spikes +10 gp — — — — — — +5 lbs.
+||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
+||[[[Armor spikes]]]|| +50 gp ||—||— || +10 lbs.||
+||[[[Locked gauntlet]]]^^2^^|| +8 gp ||  — ||— ||+5 lbs.||
+||[[[Shield spikes]]]|| +10 gp ||— ||— ||+5 lbs.||
 
-
-4 A tower shield can instead grant you cover. See the description.
-5 Hand not free to cast spells.
+**2** Hand not free to cast spells.
