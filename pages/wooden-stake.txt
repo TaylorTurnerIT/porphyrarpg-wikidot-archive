@@ -1,0 +1,6 @@
+title:Wooden Stake
+**Wooden Stake**
+This close combat weapon is just a sharpened piece of wood. Iron spikes that are used as weapons deal.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Wooden stake]]]|| — ||1d3 ||1d4||1d6|| ×2|| 10 ft.|| 1 lb.|| P|| —||Close||
