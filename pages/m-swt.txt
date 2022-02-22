@@ -20,14 +20,17 @@ title:Melee Simple Weapon Tables
 ||[[[Wooden stake]]]|| — ||1d3 ||1d4||1d6|| ×2|| 10 ft.|| 1 lb.|| P|| —||Close||
 
 
+**One-Handed**
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Club]]]|| — ||1d4 ||1d6||1d8|| ×2 ||10 ft.|| 3 lbs.|| B|| —||Hammers, thrown||
+||[[[Heavy mace]]]|| 12 gp ||1d6 ||1d8 ||2d6||×2 ||— ||8 lbs.|| B ||—||Hammers||
+||[[[Mere club]]]|| 2 gp|| 1d3|| 1d4|| 1d6||×2 ||— ||2 lbs. ||B or P ||Fragile||Close, hammers||
+||[[[Morningstar]]]|| 8 gp ||||1d6 ||1d8||2d6|| ×2 ||— ||6 lbs.|| B and P ||—||Flails||
+||[[[Shortspear]]]|| 1 gp|| 1d4|| 1d6||1d8|| ×2 ||20 ft.|| 3 lbs.|| P|| —||Spears, thrown||
 
-ONE-HANDED MELEE WEAPONS
-Club — 1d4 1d6 ×2 10 ft. 3 lbs. B —
-Heavy mace 12 gp 1d6 1d8 ×2 — 8 lbs. B —
-Mere club 2 gp 1d3 1d4 ×2 — 2 lbs. B or P Fragile
-Morningstar 8 gp 1d6 1d8 ×2 — 6 lbs. B and P —
-Shortspear 1 gp 1d4 1d6 ×2 20 ft. 3 lbs. P —
-TWO-HANDED MELEE WEAPONS
+**Two-Handed**
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 Bayonet 5 gp 1d4 1d6 ×2 — 1 lb. P —
 Boar spear 5 gp 1d6 1d8 ×2 — 8 lbs. P Brace, see text
 Longspear 5 gp 1d6 1d8 ×3 — 9 lbs. P Brace, reach
