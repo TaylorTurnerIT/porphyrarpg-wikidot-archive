@@ -31,8 +31,8 @@ title:Melee Simple Weapon Tables
 **Two-Handed**
 
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
-Bayonet 5 gp 1d4 1d6 ×2 — 1 lb. P —
-Boar spear 5 gp 1d6 1d8 ×2 — 8 lbs. P Brace, see text
-Longspear 5 gp 1d6 1d8 ×3 — 9 lbs. P Brace, reach
-Quarterstaff — 1d4/1d4 1d6/1d6 ×2 — 4 lbs. B Double, monk
-Spear 2 gp 1d6 1d8 ×3 20 ft. 6 lbs. P Brace
+||[[[Bayonet]]]|| 5 gp|| 1d4|| 1d6||1d8|| ×2 ||— ||1 lb.|| P ||—||Light blades, close||
+||[[[Boar spear]]]|| 5 gp|| 1d6|| 1d8||2d6|| ×2 ||— ||8 lbs.|| P ||Brace, see text||Spears||
+||[[[Longspear]]]|| 5 gp ||1d6 ||1d8||2d6|| ×3 ||— ||9 lbs. ||P ||Brace, reach||Spears||
+||[[[Staff]]]|| — ||1d4/1d4 ||1d6/1d6||1d9/1d8|| ×2|| — ||4 lbs. ||B ||Double, monk||Axes, monk||
+||[[[Spear]]]|| 2 gp ||1d6 ||1d8||2d6|| ×3 ||20 ft.|| 6 lbs.|| P|| Brace||Spears, thrown||
