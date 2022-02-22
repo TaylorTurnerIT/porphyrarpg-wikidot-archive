@@ -1,0 +1,6 @@
+title:Heavy Mace
+**Heavy Mace**
+A heavy mace has a larger head and a longer handle than a light mace.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Heavy mace]]]|| 12 gp ||1d6 ||1d8 ||2d6||×2 ||— ||8 lbs.|| B ||—||Hammers||
