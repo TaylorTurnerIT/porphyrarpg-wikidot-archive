@@ -1,0 +1,6 @@
+title:Mattock
+**Mattock**
+A mattock resembles a two-handed pick, but with a chisel-like blade instead of a point.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Mattock]]]|| 12 gp ||1d6|| 2d4||3d6|| ×4|| — ||12 lbs.|| P|| Fragile||Axes||
