@@ -1,6 +1,6 @@
 title:Martial Melee Weapons
 **Proficiency:** Martial
-
+-----
 **Light**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Butterfly sword]]] (2) ||20 gp|| 1d3|| 1d4||1d6|| 19–20/×2 ||— ||1 lb.|| S ||Monk||Light blades, monk||
@@ -11,19 +11,19 @@ title:Martial Melee Weapons
 ||[[[Jutte]]]|| 8 gp|| 1d4|| 1d6||1d8|| ×2 ||— ||1 lb. ||B ||Disarm, monk||Monk||
 ||[[[Kerambit]]]|| 2 gp|| 1d2 ||1d3||1d4|| ×3|| —|| —|| S ||—||Light blades||
 ||[[[Kukri]]]|| 8 gp|| 1d3|| 1d4||1d6|| 18–20/×2|| —|| 2 lbs.|| S|| —||Light blades||
-Light hammer 1 gp 1d3 1d4 ×2 20 ft. 2 lbs. B —
-Light pick 4 gp 1d3 1d4 ×4 — 3 lbs. P —
-Light shield 9 gp 1d2 1d3 ×2 — Special B —
-Lungchuan tamo 5 gp 1d3 1d4 ×2 10 ft. 1 lb. P or S Monk
-Sap 1 gp 1d4 1d6 ×2 — 2 lbs. B Nonlethal
-Shang gou 6 gp 1d3 1d4 ×2 — 1 lb. S Disarm or trip, monk
-Shortsword 10 gp 1d4 1d6 19–20/×2 — 2 lbs. P —
-Spiked armor +50 gp 1d4 1d6 ×2 — Special P —
-Spiked light shield +50 gp 1d3 1d4 ×2 — Special P —
-Starknife 24 gp 1d3 1d4 ×3 20 ft. 3 lbs. P —
-Throwing axe 8 gp 1d4 1d6 ×2 10 ft. 2 lbs. S —
-Tonfa 1 gp 1d4 1d6 ×2 — 1 lb. B Blocking, monk
-Wushu dart 2 sp 1d2 1d3 ×2 10 ft. — P Monk
+||[[[Light hammer]]]|| 1 gp|| 1d3|| 1d4||1d6|| ×2 ||20 ft.|| 2 lbs.|| B ||—||Hammers, thrown||
+||[[[Light pick]]]|| 4 gp ||1d3 ||1d4||1d6|| ×4|| — ||3 lbs.|| P|| —||Axes||
+||[[[Light shield Bash]]]||9 gp|| 1d2|| 1d3 ||1d4||×2 ||— ||Special|| B|| —||Close||
+||[[[Lungchuan tamo]]]|| 5 gp ||1d3 ||1d4||1d6|| ×2 ||10 ft.|| 1 ||lb. ||P or S|| Monk||Monk||
+||[[[Shang gou]]]|| 6 gp|| 1d3|| 1d4||1d6|| ×2|| —|| 1 lb.|| S ||Disarm or trip, monk||Monk||
+||[[[Short sword]]]|| 10 gp|| 1d4 ||1d6||1d8|| 19–20/×2|| —|| 2 lbs. ||P|| —||Light Blades||
+||[[[Spiked armor]]]|| +50 gp|| 1d4 ||1d6||1d8|| ×2 ||— ||Special ||P|| —||Close||
+||[[[Spiked light shield bash]]]|| +50 gp|| 1d3 ||1d4 ||1d6||×2 ||— ||Special|| P|| —||Close||
+||[[[Starknife]]]|| 24 gp ||1d3 ||1d4||1d6|| ×3 ||20 ft. ||3 lbs.|| P|| —||Light blades||
+||[[[Throwing axe]]]|| 8 gp ||1d4 ||1d6||1d8|| ×2 ||10 ft.|| 2 lbs.|| S|| —||Axes, thrown||
+||[[[Tonfa]]] ||1 gp ||1d4 ||1d6||1d8|| ×2 ||— ||1 lb. ||B|| Blocking, monk|Close, monk||
+||[[[Truncheon]]]|| 1 gp ||1d4 ||1d6 ||1d8||×2|| —|| 2 lbs.|| B|| Nonlethal||Close||
+||[[[Wushu dart]]]|| 2 sp ||1d2 ||1d3||1d4 ||×2 ||10 ft.|| — ||P|| Monk||Close, monk, thrown||
 
 -----
 **One-Handed**
