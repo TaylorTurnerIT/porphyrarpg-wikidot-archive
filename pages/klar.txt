@@ -4,3 +4,8 @@ The traditional form of this tribal weapon is a short blade bound to the skull o
 
 ||~ Name||~ Price||~ Shield Bonus||~ ACP||~ Weight^^1^^||
 ||[[[Klar]]]|| 12 gp ||+1 ||–1 || 6 lbs.||
+-----
+The traditional form of this tribal weapon is a short metal blade bound to the skull of a large horned lizard, but a skilled smith can craft one entirely out of metal. A traditional klar counts as a light wooden shield with armor spikes; a metal klar counts as a light steel shield with armor spikes. 
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Klar]]] ||12 gp ||1d4|| 1d6||1d8|| ×2 ||— ||6 lbs. ||S ||See text||Close||
