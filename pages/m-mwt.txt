@@ -50,3 +50,32 @@ title:Martial Melee Weapons
 -----
 **Two-Handed**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Bardiche]]]|| 13 gp ||1d8 ||1d10||2d8|| 19–20/×2 ||— ||14 lbs. ||S ||Brace, reach, see text||Axes, polearms||
+||[[[Bec de corbin]]]|| 15 gp|| 1d8|| 1d10||2d8|| ×3 ||— ||12 lbs. ||B or P|| Brace, reach, see text||Polearms||
+||[[[Bill]]]|| 11 gp ||1d6 ||1d8 ||2d6||×3 ||— ||11 lbs.|| S|| Brace, disarm, reach, see text||Polearms||
+||[[[Earth breaker]]]|| 40 gp|| 1d10 ||2d6||3d6||×3 ||— ||14 lbs.|| B|| —||Hammers||
+||[[[Falchion]]]|| 75 gp|| 1d6 ||2d4||2d6|| 18–20/×2 ||— ||8 lbs.|| S|| —||Heavy blades||
+||[[[Glaive]]]|| 8 gp ||1d8 ||1d10||2d8|| ×3 ||— ||10 lbs. ||S ||Reach||Polearms||
+||[[[Glaive-guisarme]]]|| 12 gp|| 1d8|| 1d10||2d8|| ×3|| — ||10 lbs. ||S ||Brace, reach, see text||Polearms||
+||[[[Greataxe]]]|| 20 gp ||1d10 ||1d12||3d6 ||×3 ||— ||12 lbs.|| S|| —||Axes||
+||[[[Greatclub]]]|| 5 gp|| 1d8 ||1d10||2d8|| ×2 ||— ||8 lbs. ||B|| —||Hammers||
+||[[[Greatsword]]]|| 50 gp|| 1d10 ||2d6||3d6|| 19–20/×2 ||— ||8 lbs.|| S|| —||Heavy blades||
+||[[[Guisarme]]]||9 gp ||1d6|| 2d4||3d6|| ×3 ||— ||12 lbs. ||S ||Reach, trip||Polearms||
+||[[[Halberd]]]|| 10 gp|| 1d8|| 1d10||2d8|| ×3|| —|| 12 lbs. ||P or S ||Brace, trip||Polearms||
+||[[[Heavy flail]]]|| 15 gp ||1d8 ||1d10||2d8|| 19–20/×2 ||— ||10 lbs.|| B|| Disarm, trip||Flails||
+||[[[Hooked lance]]]|| 3 gp ||1d6|| 1d8||2d6|| ×4 ||— ||10 lbs. ||P|| Reach, trip||Polearms||
+||[[[Horsechopper]]]|| 10 gp|| 1d8|| 1d10||2d8|| ×3|| — ||12 lbs.|| P or S ||Reach, trip||Polearms||
+||[[[Lance]]]|| 10 gp|| 1d6|| 1d8||2d6|| ×3 ||— ||10 lbs. ||P|| Reach||Polearms, spears||
+||[[[Lucerne hammer]]]|| 15 gp ||1d10|| 1d12||3d6|| ×2|| — ||12 lbs.|| B or P|| Brace, reach, see text||Polearms||
+||[[[Mattock]]]|| 12 gp ||1d6|| 2d4||3d6|| ×4|| — ||12 lbs.|| P|| Fragile||Axes||
+||[[[Monk’s spade]]]|| 20 gp ||1d4/1d4 ||1d6/1d6||1d8/1d8|| ×2|| — ||12 lbs.|| B or P or S ||Double, monk||Monk, polearms||
+||[[[Naginata]]]|| 35 gp|| 1d6 ||1d8||2d6|| ×4|| —|| 9 lbs.|| S ||Reach||Polearms||
+||[[[Nodachi]]]|| 60 gp ||1d8 ||1d10||3d6|| 18–20/×2 ||— ||8 lbs.|| S or P|| Brace||Heavy blades, polearms||
+||[[[Ogre hook]]]|| 24 gp ||1d8 ||1d10||3d6|| ×3|| —|| 10 lbs.|| P|| Trip||Polearms||
+||[[[Ranseur]]]|| 10 gp ||1d6 ||2d4 ||2d6||×3 ||— ||12 lbs. ||P ||Disarm, reach||Polearms||
+||[[[Rhomphaia]]]|| 15 gp ||1d6 ||2d4 ||2d6||×3|| —|| 10 lbs. ||P or S|| Brace, fragile, reach||Polearms||
+||[[[Sansetsukon]]]|| 8 gp ||1d8 ||1d10||3d6|| 19–20/×2 ||— ||3 lbs. ||B|| Blocking, disarm, monk||Flails, monk||
+||[[[Scythe]]]|| 18 gp|| 1d6|| 2d4||3d6|| ×4 ||— ||10 lbs.|| P or S ||Trip||Heavy blades||
+||[[Tepoztopilli]]] ||8 gp ||1d8|| 1d10||3d6|| 19–20/×2|| —|| 8 lbs.|| P or S ||Fragile, reach||Polearms||
+||[[[Tiger fork]]]|| 5 gp|| 1d6|| 1d8||2d6|| ×2 ||— ||8 lbs. ||P|| Brace, monk||Monk, polearms, spear||
+||[[[Tri-point double-edged sword]]]|| 12 gp ||1d8 ||1d10||3d6|| ×3|| — ||14 lbs.|| P|| Reach||
