@@ -8,18 +8,19 @@ title:Melee Simple Weapon Tables
 
 **Light Weapons**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Battle aspergillum]]]|| 5 gp|| 1d4 ||1d6 ||1d8||×2 ||— ||4 lbs.|| B|| See text||Hammers||
+||[[[Brass knuckles]]]|| 1 gp ||1d2|| 1d3||1d4|| ×2|| —|| 1 lb.|| B|| Monk, see text||Close, monk||
+||[[[Cestus]]]|| 5 gp|| 1d3|| 1d4||1d6|| 19–20/×2 ||— ||1 lb.|| B or P|| Monk, see text||Monk||
+||[[[Dagger]]]|| 2 gp ||1d3 ||1d4 ||1d6||19–20/×2 ||10 ft. ||1 lb.|| P or S ||—||Light blades, thrown||
+||[[[Gauntlet]]]|| 2 gp ||1d2 ||1d3 ||1d4||×2 ||— ||1 lb.|| B —||Close||
+||[[[Light mace]]]|| 5 gp ||1d4 ||1d6||1d8|| ×2 ||— ||4 lbs.|| B ||—||Hammers||
+||[[[Punching dagger]]]|| 2 gp ||1d3 ||1d4 ||1d6||×3 ||— ||1 lb.|| P|| —||Close||
+||[[[Sickle]]]|| 6 gp|| 1d4 ||1d6||1d8|| ×2|| —|| 2 lbs.|| S|| Trip||Light blades||
+||[[[Spiked gauntlet]]]|| 5 gp|| 1d3 ||1d4 ||1d6||×2 ||— ||1 lb.|| P|| —||Close||
+||[[[Wooden stake]]]|| — ||1d3 ||1d4||1d6|| ×2|| 10 ft.|| 1 lb.|| P|| —||Close||
 
-LIGHT MELEE WEAPONS
-Battle aspergillum 5 gp 1d4 1d6 ×2 — 4 lbs. B See text
-Brass knuckles 1 gp 1d2 1d3 ×2 — 1 lb. B Monk, see text
-Cestus 5 gp 1d3 1d4 19–20/×2 — 1 lb. B or P Monk, see text
-Dagger 2 gp 1d3 1d4 19–20/×2 10 ft. 1 lb. P or S —
-Gauntlet 2 gp 1d2 1d3 ×2 — 1 lb. B —
-Light mace 5 gp 1d4 1d6 ×2 — 4 lbs. B —
-Punching dagger 2 gp 1d3 1d4 ×3 — 1 lb. P —
-Sickle 6 gp 1d4 1d6 ×2 — 2 lbs. S Trip
-Spiked gauntlet 5 gp 1d3 1d4 ×2 — 1 lb. P —
-Wooden stake — 1d3 1d4 ×2 10 ft. 1 lb. P —
+
+
 ONE-HANDED MELEE WEAPONS
 Club — 1d4 1d6 ×2 10 ft. 3 lbs. B —
 Heavy mace 12 gp 1d6 1d8 ×2 — 8 lbs. B —
