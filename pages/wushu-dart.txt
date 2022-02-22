@@ -1,0 +1,6 @@
+title:Wushu Dart
+**Wushu Dart**
+This sharpened wooden spike can be used as a punching weapon, but it is also perfectly balanced for throwing.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Wushu dart]]]|| 2 sp ||1d2 ||1d3||1d4 ||×2 ||10 ft.|| — ||P|| Monk||Close, monk, thrown||
