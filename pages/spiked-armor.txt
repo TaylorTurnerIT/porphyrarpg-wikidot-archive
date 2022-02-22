@@ -1,0 +1,6 @@
+title:Spiked Armor
+**Spiked Armor**
+You can outfit your armor with spikes, which can deal damage in a grapple or as a separate attack. Armor spikes can’t be disarmed.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Spiked armor]]]|| +50 gp|| 1d4 ||1d6||1d8|| ×2 ||— ||Special ||P|| —||Close||
