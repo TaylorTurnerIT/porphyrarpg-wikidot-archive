@@ -1,0 +1,6 @@
+title:Lance
+**Lance**
+A lance deals double damage when used from the back of a charging mount. While mounted, you can wield a lance with one hand.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Lance]]]|| 10 gp|| 1d6|| 1d8||2d6|| ×3 ||— ||10 lbs. ||P|| Reach||Polearms, spears||
