@@ -1,0 +1,6 @@
+title:Spiked Light Shield Bash
+**Spiked Light Shield Bash**
+You can bash with a spiked light shield instead of using it for defense. A spiked light shield can’t be disarmed. 
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Spiked light shield bash]]]|| +50 gp|| 1d3 ||1d4 ||1d6||×2 ||— ||Special|| P|| —||Close||
