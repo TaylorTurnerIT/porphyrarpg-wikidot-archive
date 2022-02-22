@@ -1,0 +1,6 @@
+title:Gauntlet
+**Gauntlet**
+This metal glove lets you deal lethal damage rather than nonlethal damage with unarmed strikes. A strike with a gauntlet is otherwise considered an unarmed attack. The cost and weight given are for a single gauntlet. Medium and heavy armors (except breastplates) come with gauntlets. Your opponent cannot use a disarm action to disarm you of gauntlets.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Gauntlet]]]|| 2 gp ||1d2 ||1d3 ||1d4||×2 ||— ||1 lb.|| B —||Close||
