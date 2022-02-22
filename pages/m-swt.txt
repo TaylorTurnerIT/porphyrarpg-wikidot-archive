@@ -1,0 +1,32 @@
+title:Melee Simple Weapon Tables
+**Proficiency:** Unarmed
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+UNARMED ATTACKS PRICE DMG (S) DMG (M) CRITICAL RANGE WEIGHT TYPE SPECIAL
+Unarmed strike — 1d2 1d3 ×2 — — B Nonlethal
+
+**Proficiency:** Simple Weapons
+
+LIGHT MELEE WEAPONS
+Battle aspergillum 5 gp 1d4 1d6 ×2 — 4 lbs. B See text
+Brass knuckles 1 gp 1d2 1d3 ×2 — 1 lb. B Monk, see text
+Cestus 5 gp 1d3 1d4 19–20/×2 — 1 lb. B or P Monk, see text
+Dagger 2 gp 1d3 1d4 19–20/×2 10 ft. 1 lb. P or S —
+Gauntlet 2 gp 1d2 1d3 ×2 — 1 lb. B —
+Light mace 5 gp 1d4 1d6 ×2 — 4 lbs. B —
+Punching dagger 2 gp 1d3 1d4 ×3 — 1 lb. P —
+Sickle 6 gp 1d4 1d6 ×2 — 2 lbs. S Trip
+Spiked gauntlet 5 gp 1d3 1d4 ×2 — 1 lb. P —
+Wooden stake — 1d3 1d4 ×2 10 ft. 1 lb. P —
+ONE-HANDED MELEE WEAPONS
+Club — 1d4 1d6 ×2 10 ft. 3 lbs. B —
+Heavy mace 12 gp 1d6 1d8 ×2 — 8 lbs. B —
+Mere club 2 gp 1d3 1d4 ×2 — 2 lbs. B or P Fragile
+Morningstar 8 gp 1d6 1d8 ×2 — 6 lbs. B and P —
+Shortspear 1 gp 1d4 1d6 ×2 20 ft. 3 lbs. P —
+TWO-HANDED MELEE WEAPONS
+Bayonet 5 gp 1d4 1d6 ×2 — 1 lb. P —
+Boar spear 5 gp 1d6 1d8 ×2 — 8 lbs. P Brace, see text
+Longspear 5 gp 1d6 1d8 ×3 — 9 lbs. P Brace, reach
+Quarterstaff — 1d4/1d4 1d6/1d6 ×2 — 4 lbs. B Double, monk
+Spear 2 gp 1d6 1d8 ×3 20 ft. 6 lbs. P Brace
