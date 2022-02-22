@@ -56,15 +56,16 @@ title:Comparison Armor Table
 ||~ Name||~ Price||~ Shield Bonus||~ ACP||~ Weight^^1^^||
 ||[[[Buckler]]]|| 5 gp|| +1|| –1|| 5 lbs.||
 ||[[[Klar]]]|| 12 gp ||+1 ||–1 || 6 lbs.||
-||[[[Light steel quickdraw]]]|| 59 gp ||+1 || –2|| 7 lbs.||
-||[[[Light steel]]]|| 9 gp|| +1|| –1|| 6 lbs.||
-||[[[Light wooden quickdraw]]]|| 53 gp|| +1|| –2|| 6 lbs.||
-||[[[Light wooden|| 3 gp|| +1|| –1|| 5 lbs.||
+||[[[Light steel quickdraw shield]]]|| 59 gp ||+1 || –2|| 7 lbs.||
+||[[[Light steel shield]]]|| 9 gp|| +1|| –1|| 6 lbs.||
+||[[[Light wooden quickdraw shield]]]|| 53 gp|| +1|| –2|| 6 lbs.||
+||[[[Light wooden shield|| 3 gp|| +1|| –1|| 5 lbs.||
 ||[[[Madu leather]]]||40 gp|| +1 || –2|| 5 lbs.||
 ||[[[Madu steel]]]||50 gp|| +1 || –2|| 6 lbs.||
-||[[[Heavy steel]]]|| 20 gp ||+2|| –2|| 15 lbs.||
-||[[[Heavy wooden]]] ||7 gp|| +2 ||–2|| 10 lbs.||
-||[[[Tower]]] ||30 gp|| +4|| –10|| 45 lbs.||
+||[[[Talon Shield]]]||30 gp||+1||-1||5 lbs.||
+||[[[Heavy steel shield]]]|| 20 gp ||+2|| –2|| 15 lbs.||
+||[[[Heavy wooden shield]]] ||7 gp|| +2 ||–2|| 10 lbs.||
+||[[[Tower shield]]] ||30 gp|| +4|| –10|| 45 lbs.||
 ----
 **Armor Extras**
 These features may be added to armor or shields.
