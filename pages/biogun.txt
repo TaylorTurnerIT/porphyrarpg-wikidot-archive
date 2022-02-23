@@ -2,4 +2,4 @@ title:Biogun
 **Bio-Gun:** These ‘starter weapons’ are cheap to make and require no power source other than the wielder themselves. On a natural 1, the weapon fails to fire and inflicts 1d3 non-lethal damage on the wielder. Creatures immune to non-lethal damage cannot use bio-guns.
 
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
-||[[[Bio-Gun]]]|| —||1d6||1d8||2d6||x2||30 ft.||2 lbs.||P||1d3 non-lethal on a 1||Firearm||
+||[[[Biogun]]]|| —||1d6||1d8||2d6||x2||30 ft.||2 lbs.||P||1d3 non-lethal on a 1||Firearm||
