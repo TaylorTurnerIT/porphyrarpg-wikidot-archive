@@ -1,0 +1,6 @@
+title:Tube Arrow Shooter
+**Tube Arrow Shooter**
+This weapon consists of a small metal tube hidden within a sleeve; the tube holds a short, spring-loaded bamboo shaft. You gain a +2 bonus on [[[Sleight of Hand]]] checks made to conceal a tube arrow shooter on your body. Releasing the fastener allows the spring to force the arrow out. Once a shaft is fired, the tube must be reloaded before it can be used again. Reloading a tube is a full-round action, or a standard action if the wielder has the [[[Rapid Reload]]] feat.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Tube arrow shooter]]]|| 3 gp|| 1d3|| 1d4||1d6|| ×2 ||40 ft.|| 1/2 lb. ||P|| —||Crossbows||
