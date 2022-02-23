@@ -5,8 +5,9 @@ Mithral is a rare, silvery metal that is lighter than steel but just as hard. Wh
 **Armor:** Heavy and medium armor are treated as one category lighter. ACP is reduced by 3 (to a minimum of 0).
 **Weapons:** Are considered silver with regards to bypassing DR.
 **Special:** Always considered masterwork.
-**Hardness** 15; **Hit Points** 30 per inch
 
+**Hardness** 15; **Hit Points** 30 per inch
+-----
 **Armor Base Cost:** 1,000 gp
 **Shield Base Cost:** 500 gp
 **Weapon Base Cost:** 350 gp
