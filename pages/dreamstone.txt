@@ -12,9 +12,5 @@ Dreamstone is light—half as heavy as iron, yet just as strong. More importantl
 
 **Cost Modifier:** Magic items composed of dreamstone have a cost increase of 5,000 gp.
 
-||~ Type of Item ||~ Item Cost Modifier||
-||Light Armor||+4,000 gp||
-||Medium Armor||+8,000 gp||
-||Heavy Armor||+12,000 gp||
-||Shield||+2,000 gp||
-||Weapons||+500 gp||
+**Armor Base Cost:** 3,000 gp
+**Weapon Base Cost:** 400 gp
