@@ -1,0 +1,7 @@
+title:Repeating Light Crossbow
+**Repeating Light Crossbow**
+This weapon functions identically to a repeating heavy crossbow, except that its damage, critical, and range values are equivalent
+to those of a light crossbow instead of a heavy crossbow. Its significantly lighter construction and pull make it both more portable and more useful to those who rely on stealth or speed.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Repeating light crossbow]]]|| 250 gp ||1d6 ||1d8||2d6|| 19–20/×2 ||80 ft.|| 6 lbs. ||P ||—||
