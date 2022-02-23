@@ -4,7 +4,5 @@ The skill required in using bladed scarves effectively and not revealing their d
 
 You can use the [[[Weapon Finesse]]] feat to apply your Dexterity modifier instead of your Strength modifier on attack rolls with a bladed scarf sized for you, even though it isn’t a light weapon.
 
-**Type** exotic; **Weapon Group** Flails
-
-||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
-||Bladed scarf||2-H||12 gp||1d4||1d6||x2||—||2 lbs.||S||disarm, finesse, trip||
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||Bladed scarf||12 gp||1d4||1d6||1d8||x2||—||2 lbs.||S||disarm, finesse, trip||Flails||
