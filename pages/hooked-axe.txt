@@ -1,0 +1,6 @@
+title:Hooked Axe
+**Hooked Axe**
+The hooked end of this axe’s blade can be used to disarm foes or pull them off balance. A hooked axe can be used as a martial weapon (in which case it functions like a battleaxe).
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Hooked axe]]]|| 20 gp ||1d6 ||1d8||2d6|| ×3 ||— ||7 lbs.|| S|| Disarm, performance, trip||Axes||
