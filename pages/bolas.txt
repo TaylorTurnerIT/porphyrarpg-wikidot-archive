@@ -1,0 +1,6 @@
+title:Bolas
+**Bolas**
+A bolas is a pair of wooden, stone, or metal weights connected by a thin rope or cord. You can whirl and throw this weapon to make a ranged trip attack against an opponent. You can’t be tripped during your own trip attempt when using a bolas.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Bolas]]]|| 5 gp ||1d3 ||1d4 ||1d6||×2 ||10 ft. ||2 lbs. ||B ||Nonlethal, trip||Thrown||
