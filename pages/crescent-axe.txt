@@ -1,3 +1,6 @@
 title:Crescent Axe
 **Crescent Axe:** This axe has a crescent moon-shaped blade fixed to the end of a long shaft.
 **Type:** Martial, two-handed; **Cost** 38 gp; **Dmg** (S) 1d6, (M) 1d8; **Critical** x3; **Range Increment** —; **Weight** 12 lbs.; **Type** slashing; **Special** [[[deady]]], [[[trip]]]; **Weapon Group** Axes
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||Crescent Axe||38 gp||1d6||1d8||2d6||x3||—||12 lbs.||S||Deadly, trip||Axes||
