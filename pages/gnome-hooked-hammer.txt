@@ -1,0 +1,6 @@
+title:Gnome Hooked Hammer
+**Gnome Hooked Hammer**
+A gnome hooked hammer is a double weapon—an ingenious tool with a hammer head at one end of its haft and a long, curved pick at the other. The hammer’s blunt head is a bludgeoning weapon that deals 1d6 points of damage (critical multiplier ×3). Its hook is a piercing weapon that deals 1d4 points of damage (critical multiplier ×4). You can use either head as the primary weapon. Gnomes treat hooked hammers as martial weapons.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Gnome hooked hammer]]]|| 20 gp|| 1d6/1d4|| 1d8/1d6||2d6/1d8|| ×3/×4 ||— ||6 lbs. ||B or P|| Double, trip||Double||
