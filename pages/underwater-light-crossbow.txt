@@ -1,0 +1,6 @@
+title:Underwater Light Crossbow
+**Underwater Light Crossbow**
+An underwater light crossbow functions like its normal counterpart above water, and can be used underwater. When fired underwater, the crossbow has a range increment of 20 feet. Anyone proficient with a normal light crossbow can use an underwater light crossbow.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Underwater light crossbow]]]|| 70 gp ||1d6 ||1d8||2d6|| 19–20/×2|| 80 ft.|| 4 lbs.|| P|| —||Crossbows||
