@@ -38,7 +38,7 @@ title:Exotic Melee Weapons
 ||[[[Sawtooth sabre]]]|| 35 gp ||1d6 ||1d8||2d6|| 19–20/×2 ||— ||2 lbs.|| S|| —||Heavy blades||
 ||[[[Shotel]]]|| 30 gp ||1d6 ||1d8||2d6|| ×3 ||— ||3 lbs. ||P ||Performance||Heavy blades||
 ||[[[Taiaha]]]|| 10 gp ||1d8/1d4|| 1d10/1d6|| 3d6/1d8|| ×2/×3|| —|| 8 lbs.|| B or P ||Double||Hammers||
-||[[[Temple sword]]]|| 30 gp|| 1d6|| 1d8||2d6|| 19–20/×2 ||— ||3 lbs.|| S|| Monk, trip||Heavy blades||
+||[[[Temple sword]]]|| 30 gp|| 1d6|| 1d8||2d6|| 19–20/×2 ||— ||3 lbs.|| S|| Monk, trip||Heavy blades, monk||
 ||[[[Urumi]]]|| 30 gp|| 1d6|| 1d8||2d6|| 18–20/×2|| — ||6 lbs.|| S|| Distracting||Flails, monk||
 ||[[[Wahaika]]]|| 3 gp|| 1d4|| 1d6||1d8|| ×2 ||10 ft.|| 3 lbs.|| B|| Disarm||Hammers||
 ||[[[Whip]]]|| 1 gp ||1d2 ||1d3||1d4|| ×2 ||— ||2 lbs.|| S ||Disarm, nonlethal, reach, trip||Flails||
@@ -46,3 +46,22 @@ title:Exotic Melee Weapons
 -----
 **2-Handed**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Bo staff]]]|| 1 gp|| 1d4 ||1d6||1d8|| ×2|| — ||3 lbs. ||B ||Blocking, double, monk||Double, monk||
+||[[[Chain spear]]]|| 15 gp ||1d4/1d4 ||1d6/1d6||1d8/1d8|| ×2 ||— ||13 lbs.|| P and S|| Trip||Flails||
+||[[[Dire flail]]]|| 90 gp|| 1d6/1d6|| 1d8/1d8 ||2d6/2d6||×2 ||— ||10 lbs. ||B ||Disarm, double, trip||Double, flails||
+||[[[Double walking stick katana]]]|| 50 gp ||1d4/1d4 ||1d6/1d6||1d8/1d8|| ×3|| — ||6 lbs.|| B|| Double||Double, heavy blades||
+||[[[Double-chained kama]]]|| 8 gp|| 1d4/1d4 ||1d6/1d6||1d8/1d8|| ×2 ||— ||4 lbs. ||S ||Double, monk, reach, trip||Double||
+||[[[Dwarven urgrosh]]]||50 gp|| 1d6/1d4 ||1d8/1d6||2d6/1d8|| ×3 ||— ||12 lbs. ||P or S|| Brace, double||Double||
+||[[[Elven curve blade]]]|| 80 gp ||1d8 ||1d10||3d6|| 18–20/×2|| —|| 7 lbs.|| S ||—||Heavy blades||
+||[[[Flying blade]]]|| 40 gp|| 1d10|| 1d12||3d6|| ×3|| — ||12 lbs.|| S ||Performance, reach||Flails||
+||[[[Gnome hooked hammer]]]|| 20 gp|| 1d6/1d4|| 1d8/1d6||2d6/1d8|| ×3/×4 ||— ||6 lbs. ||B or P|| Double, trip||Double||
+||[[[Harpoon]]]|| 5 gp ||1d6 ||1d8||2d6|| ×3 ||10 ft.|| 16 lbs.|| P|| Grapple, see text||Spears, thrown||
+||[[[Kusarigama]]]|| 12 gp|| 1d2/1d4|| 1d3/1d6||1d4/1d8|| ×2|| — ||3 lbs. ||S or B ||Double, grapple, monk, reach, trip||Double, flails, monk||
+||[[[Kyoketsu shoge]]]|| 6 gp ||1d3|| 1d4||1d6|| ×2 ||20 ft. ||1 lb.|| S or P ||Disarm, grapple, monk, reach||Flails, monk||
+||[[[Mancatcher]]]|| 15 gp|| 1|| 1d2||1d3|| — ||— ||10 lbs. ||P ||Reach, see text||Polearms||
+||[[[Meteor hammer]]]|| 10 gp|| 1d6|| 1d8||2d6|| ×2 ||— ||10 lbs.|| B|| Reach, trip||Flails||
+||[[[Orc double axe]]]|| 60 gp ||1d6/1d6 ||1d8/1d8||2d6/2d6|| ×3 ||— ||15 lbs.|| S|| Double||Axes, double||
+||[[[Seven-branched sword]]]|| 50 gp|| 1d8|| 1d10||3d6|| ×3|| —|| 7 lbs.|| S|| Disarm, monk||Heavy blades, monk||
+||[[[Spiked chain]]]|| 25 gp|| 1d6|| 2d4||2d6|| ×2 ||— ||10 lbs.|| P|| Disarm, trip||Flails||
+||[[[Tetsubo]]]|| 20 gp|| 1d8|| 1d10||3d6|| ×4|| — ||10 lbs. ||B ||—||Hammers||
+||[[[Two-bladed sword]]]|| 100 gp|| 1d6/1d6 ||1d8/1d8||2d6/2d6|| 19–20/×2 ||— ||10 lbs. ||S ||Double||Double, heavy blades||
