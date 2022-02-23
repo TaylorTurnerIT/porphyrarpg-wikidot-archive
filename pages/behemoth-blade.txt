@@ -6,9 +6,7 @@ These are not merely oversized swords; they are designed with rather different p
 Merely carrying this sword gives a +2 circumstance bonus to [[[Intimidate]]] checks, and drawing/brandishing the weapon raises the bonus to +5. A behemoth blade cannot be used by any creature smaller than Medium; they are simply not made for Small or smaller creatures. There are no known examples of mithral or adamantine versions of this blade, most likely due to the amount of
 material needed and what the final cost would be.
 
-**Proficiency:** exotic; **Weapon Group:** Heavy Blades
-
-||~ Name||~ Handed||~  Cost||~ Damage  (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
-||Behemoth Blade||2-H||1200 gp||3d10||3d12|| x3|| –|| 80 lbs.|| S|| reach||
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Behemoth Blade]]]||1,200 gp||3d10||3d12||4d12|| x3|| –|| 80 lbs.|| S|| reach||Heavy Blades||
 
 > This weapon counts as one-size larger than its listed damage. Magic that increases the size the wielder does not affect this blade.
