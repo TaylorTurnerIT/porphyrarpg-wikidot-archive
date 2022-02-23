@@ -1,0 +1,6 @@
+title:Mancatcher
+**Mancatcher**
+This polearm consists of two curved metal bands that close around a target when you attack, allowing you to bind an opponent. A mancatcher is built to capture a creature of a particular size category (such as Small or Medium) and doesn’t work on creatures of the wrong size. Make a touch attack to hit an opponent and a combat maneuver check to grapple him (without the –4 penalty for not having two hands free); success means you and the target are grappled. Once the target is grappled, you can perform a move or damage grapple action against him. The mancatcher has hardness 10 and 5 hit points; breaking it requires a DC 26 [[[Sap]]] check. If you drop the mancatcher, the target can free himself as a standard action.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Mancatcher]]]|| 15 gp|| 1|| 1d2||1d3|| — ||— ||10 lbs. ||P ||Reach, see text||Polearms||
