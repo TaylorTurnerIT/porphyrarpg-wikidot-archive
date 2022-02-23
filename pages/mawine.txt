@@ -6,6 +6,5 @@ This metal’s structure allows it to pass through iron and steel without touchi
 * **Special:** Always considered broken.
 
 **Hardness** 7; **Hit Points** 15 per inch
-
-||~ Type of Item||~ Item Cost Modifier||
-||Weapon||+5,000 gp||
+-----
+**Weapon Base Cost:** 2,000 gp
