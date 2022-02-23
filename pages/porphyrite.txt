@@ -4,7 +4,9 @@ Porphyrite is a luminous purple stone that first appeared on Porphyra during the
 
 **Armor:** DR 1/— (light), DR 2/— (medium), DR 3/— (heavy) against the physical attacks of elementals.
 **Weapon:** +1 material bonus vs. elementals.
-**Hardness** 12; **Hit Points** 20 per inch
 
+**Hardness** 12; **Hit Points** 20 per inch
+-----
 **Cost Modifier:** Increase the cost of magic items by 500 gp initially.
-**Cost Multiplier:** x3
+**Armor Base Cost:** 2,000 gp
+**Weapon Base Cost:** 800 gp
