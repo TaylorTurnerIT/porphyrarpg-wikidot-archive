@@ -7,10 +7,6 @@ Dwarves stumbled across the secret of crafting fire-forged steel in an effort to
 * **Special:** If the wielder is wearing fire-forged armor and using a fire-forged weapon, this bonus damage increases to 1d6 points of fire damage and lasts for 4 rounds. * Always considered masterwork.
 
 **Hardness** 10; **Hit Points** 30 per inch
-
-||~ Type of Item||~ Item Price Modifier||
-||Ammunition||+15 gp per item||
-||Light armor||+1,000 gp||
-||Medium armor||+2,500 gp||
-||Heavy armor||+3,000 gp||
-||Weapon||+600 gp||
+-----
+**Armor Base Cost:** 1,000 gp
+**Weapon Base Cost:** 400 gp
