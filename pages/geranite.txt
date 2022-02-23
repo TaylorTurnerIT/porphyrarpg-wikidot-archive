@@ -6,12 +6,8 @@ This metal is seen as a bounty from the True Arbitress, Gerana, and those that f
 **Armor:** +1 material bonus to initiative (light armor), +2 material bonus to initiative (medium armor), +3 material bonus to initiative (heavy armor)
 **Weapon:** +1 material bonus on attack rolls.
 **Special:** Always considered masterwork.
------
-**Hardness** 15; **Hit Points** 30 per inch
 
-||~ Type of Item||~ Item Cost Modifier||
-||Ammunition||+120 gp per missile||
-||Light Armor||+10,000 gp||
-||Medium Armor||+30,000 gp||
-||Heavy Armor||+60,000 gp||
-||Weapon||+6,000 gp||
+**Hardness** 15; **Hit Points** 30 per inch
+-----
+**Armor Base Cost:** 6,000 gp
+**Weapon Base Cost:** 1,000 gp
