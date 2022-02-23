@@ -1,3 +1,6 @@
 title:Ternion Flail
-**Ternion Flail:** This flail consists of three spiked metal balls, connected to a long thick handle by three individual chains. A character can use a ternion flail two-handed as a martial weapon.
-**Type:** Exotic, one-handed; **Cost** 53 gp; **Dmg** (S) 1d8, (M) 1d10; Critical x3; **Range Increment** —; **Weight** 12 lbs.; **Type** bludgeoning and piercing; **Special** [[[disarm]]], [[[trip]]]; **Weapon Group** Flails
+**Ternion Flail** 
+This flail consists of three spiked metal balls, connected to a long thick handle by three individual chains. A character can use a ternion flail two-handed as a martial weapon.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Ternion Flail]]]||53 gp||1d8||1d10||3d6||x3||—||12 lbs.||B/P||Disarm, trip||Flails||
