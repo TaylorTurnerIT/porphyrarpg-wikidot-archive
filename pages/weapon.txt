@@ -9,7 +9,7 @@ Weapons are grouped into several interlocking sets of categories. These categori
 * You take a -4 penalty to attack rolls.
 * You draw attacks of opportunity when you attack.
 
-**Gaining Proficiency:** If you are not proficient in a weapon, you may spend 1 skill points to gain proficiency in an unarmed attack or single simple weapon of your choice, 2 points for a martial weapon, and 4 points for an exotic weapon.
+**Gaining Proficiency:** If you are not proficient in a weapon, you may spend 2 skill points to gain proficiency in an unarmed attack or single simple weapon of your choice, 4 points for a martial weapon, and 6 points for an exotic weapon.
 
 **Melee and Ranged Weapons:** Melee weapons are used for making melee attacks, though some of them can be thrown as well. Ranged weapons are thrown weapons or projectile weapons that are not effective in melee.
 
@@ -147,3 +147,6 @@ Some weapons deal damage of multiple types. In a situation where the damage type
 * [[[R-SWT|Simple Weapon Table]]]
 * [[[R-MWT|Martial Weapon Table]]]
 * [[[R-EWT|Exotic Weapon Table]]]
+
+**Ammunition**
+* [[[Ammunition]]]
