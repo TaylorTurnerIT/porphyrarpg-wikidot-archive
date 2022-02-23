@@ -1,0 +1,6 @@
+title:Repeating Hand Crossbow
+**Repeating Hand Crossbow**
+This weapon functions identically to a repeating heavy crossbow, except its damage, critical, and range values are equivalent to those of a hand crossbow instead.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Repeating hand crossbow]]]|| 800 gp ||1d3 ||1d4||1d6|| 19–20/×2 ||30 ft.|| 4 lbs.|| P|| —||Crossbows||
