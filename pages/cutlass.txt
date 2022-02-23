@@ -2,7 +2,5 @@ title:Cutlass
 **Cutlass**
 This short, curved sword is favored by seafarers for close-quarters combat. It is treated as a [[[scimitar]]] for any effects that apply to scimitars.
 
-**Proficiency** martial; **Weapon Group** heavy blades
-
-||~ Name||~ Handed||~  Cost||~ Damage (S)||~ Damage (M)||~ Critical||~  Range||~ Weight||~ Damage Type||~ Special||
-||Cutlass||1-H||15 gp||1d4||1d6||18-20/x2||—||4 lbs.||S||—||
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Cutlass]]]||15 gp||1d4||1d6||1d8||18-20/x2||—||4 lbs.||S||—||Heavy Blades||
