@@ -1,0 +1,6 @@
+title:Underwater Heavy Crossbow
+**Underwater Heavy Crossbow**
+Above water, this weapon is identical to a heavy crossbow. You may use it underwater, where it has a range increment of 20 feet. It counts as a heavy crossbow for the purposes of proficiencies and special abilities.
+
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Underwater heavy crossbow]]]|| 100 gp ||1d8 ||1d10||3d6|| 19–20/×2 ||120 ft.|| 8 lbs.|| P|| —||Crossbows||
