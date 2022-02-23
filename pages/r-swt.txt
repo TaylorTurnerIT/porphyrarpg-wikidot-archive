@@ -1,0 +1,12 @@
+title:Simple Ranged Weapons
+**Proficiency:** Simple Weapons
+-----
+||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Blowgun]]]|| 2 gp ||1 ||1d2||1d3|| ×2 ||20 ft. ||1 lb.|| P ||—||Thrown||
+||[[[Dart]]]|| 5 sp ||1d3 ||1d4||1d6|| ×2 ||20 ft. ||1/2 lb. ||P ||—||Thrown||
+Heavy crossbow 50 gp 1d8 1d10 19–20/×2 120 ft. 8 lbs. P —
+Javelin 1 gp 1d4 1d6 ×2 30 ft. 2 lbs. P —
+Light crossbow 35 gp 1d6 1d8 19–20/×2 80 ft. 4 lbs. P —
+Sling — 1d3 1d4 ×2 50 ft. — B —
+Underwater heavy crossbow 100 gp 1d8 1d10 19–20/×2 120 ft. 8 lbs. P —
+Underwater light crossbow 70 gp 1d6 1d8 19–20/×2 80 ft. 4 lbs. P —
