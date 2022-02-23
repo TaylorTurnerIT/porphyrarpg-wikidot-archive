@@ -23,12 +23,25 @@ title:Exotic Melee Weapons
 ||[[[Tekko-kagi]]]|| 2 gp ||1d2 ||1d3||1d4|| ×2 ||— ||— ||P ||Disarm, see text||Close||
 ||[[[Wakizashi]]]|| 35 gp ||1d4 ||1d6||1d8|| 18–20/×2 ||— ||2 lbs.|| P or S ||Deadly||Light Blades||
 
-
-
-
 -----
 **1-Handed**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
+||[[[Bastard sword]]]|| 35 gp|| 1d8|| 1d10||3d6|| 19–20/×2 ||— ||6 lbs.|| S|| —||Heavy blades||
+||[[[Dwarven waraxe]]]|| 30 gp ||1d8 ||1d10||3d6|| ×3 ||— ||8 lbs. ||S ||—||Axes||
+||[[[Falcata]]]|| 18 gp ||1d6 ||1d8||2d6|| 19–20/×3|| —|| 4 lbs. ||S ||—||Heavy blades||
+||[[[Great terbutje]]]|| 12 gp ||1d8|| 1d10||3d6|| 19–20/×2 ||— ||4 lbs.|| S|| Fragile||Heavy blades||
+||[[[Hooked axe]]]|| 20 gp ||1d6 ||1d8||2d6|| ×3 ||— ||7 lbs.|| S|| Disarm, performance, trip||Axes||
+||[[[Katana]]]|| 50 gp ||1d6 ||1d8||2d6|| 18–20/×2|| —|| 6 lbs.|| S|| Deadly||Heavy blades||
+||[[[Khopesh]]]|| 20 gp|| 1d6 ||1d8 ||2d6||19–20/×2 ||— ||8 lbs.|| S|| Trip||Heavy blades||
+||[[[Nine-section whip]]]|| 8 gp|| 1d6|| 1d8||2d6|| 19–20/×2 ||— ||3 lbs.|| B ||Blocking, distracting, monk, trip||Flails, monk||
+||[[[Rhoka sword]]]|| 25 gp ||1d6 ||1d8||2d6|| 18–20/×2 ||— ||6 lbs.|| S|| —||Heavy blades||
+||[[[Sawtooth sabre]]]|| 35 gp ||1d6 ||1d8||2d6|| 19–20/×2 ||— ||2 lbs.|| S|| —||Heavy blades||
+||[[[Shotel]]]|| 30 gp ||1d6 ||1d8||2d6|| ×3 ||— ||3 lbs. ||P ||Performance||Heavy blades||
+||[[[Taiaha]]]|| 10 gp ||1d8/1d4|| 1d10/1d6|| 3d6/1d8|| ×2/×3|| —|| 8 lbs.|| B or P ||Double||Hammers||
+||[[[Temple sword]]]|| 30 gp|| 1d6|| 1d8||2d6|| 19–20/×2 ||— ||3 lbs.|| S|| Monk, trip||Heavy blades||
+||[[[Urumi]]]|| 30 gp|| 1d6|| 1d8||2d6|| 18–20/×2|| — ||6 lbs.|| S|| Distracting||Flails, monk||
+||[[[Wahaika]]]|| 3 gp|| 1d4|| 1d6||1d8|| ×2 ||10 ft.|| 3 lbs.|| B|| Disarm||Hammers||
+||[[[Whip]]]|| 1 gp ||1d2 ||1d3||1d4|| ×2 ||— ||2 lbs.|| S ||Disarm, nonlethal, reach, trip||Flails||
 
 -----
 **2-Handed**
