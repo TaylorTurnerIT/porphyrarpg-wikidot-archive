@@ -81,9 +81,6 @@ Some of the pieces of adventuring gear are described below, along with any speci
 ||[[[Fishing net]]]|| 4 gp|| 5 lbs.||
 ||[[[Flask]]] ||3 cp ||1-1/2 lbs.||
 ||[[[Flint and steel]]]|| 1 gp|| —||
-[[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
-||~ Item||~ Price||~ Weight||
 ||[[[Folding chair]]]|| 2 gp ||10 lbs.^^1^^||
 ||[[[Folding ladder]]]|| 2 gp ||16 lbs.||
 ||[[[Folding pole]]]|| 2 sp ||10 lbs.||
@@ -127,52 +124,50 @@ Some of the pieces of adventuring gear are described below, along with any speci
 ||[[[Ladder]]]|| 2 sp|| 20 lbs.||
 ||[[[Lamp]]]|| 1 sp|| 1 lb.||
 [[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
+||~ Item||~ Price||~ Weight||
+||[[[Lock]]], simple ||20 gp|| 1 lb.||
+||[[[Lock]]], average ||40 gp ||1 lb.||
+||[[[Lock]]], good ||80 gp ||1 lb.||
+||[[[Lock]]], superior ||150 gp|| 1 lb.||
+||[[[Magnet]]]|| 5 sp|| 1/2 lb.||
+||[[[Magnifying glass]]]|| 100 gp|| —||
+||[[[Manacles]]], common|| 15 gp ||2 lbs.||
+||[[[Manacles]]], masterwork ||50 gp|| 2 lbs.||
+||[[[Manacles]]], mithral|| 1,000 gp|| 2 lbs.||
+||[[[Marbles]]]|| 1 sp ||2 lbs.||
+||[[[Mess kit]]]|| 2 sp|| 1 lb.||
+||[[[Miner’s pick]]]|| 3 gp ||10 lbs.||
+||[[[Mirror]]] ||10 gp ||1/2 lb.||
+||[[[Mock armor]]]||90 gp ||10 lbs.^^1^^||
+||[[[Mug]]]/tankard ||2 cp ||1 lb.||
+||[[[Oil]]]|| 1 sp ||1 lb.||
+||[[[Paper]]] (sheet) ||4 sp|| —||
+||[[[Parchment]]] (sheet) ||2 sp ||—||
+||[[[Pathfinder’s kit]]]|| 12 gp|| 22 lbs.||
+||[[[Perfume]]]/cologne ||5 gp|| —||
+||[[[Periscope]]]|| 20 gp|| 4 lbs.||
+||[[[Pitcher]]]|| 2 cp|| 5 lbs.||
+||[[[Piton]]]|| 1 sp|| 1/2 lb.||
+||[[[Poison pill ring]]]|| +20 gp ||—||
+||[[[Poisoning sheath]]]|| 50 gp ||1 lb.^^1^^||
+||[[[Pole]]]|| 5 cp ||8 lbs.||
+||[[[Portable bridge]]]|| 200 gp|| 60 lbs.||
+||[[[Portable ram]]]|| 10 gp|| 20 lbs.||
+||[[[Pot]]], common ||8 sp|| 4 lbs.||
+||[[[Pot]]], mithral|| 1,001 gp ||2 lbs.||
+||[[[Powder]]]|| 1 cp ||1/2 lb.||
+||[[[Powder horn]]]|| 3 gp ||1 lb.||
+||[[[Prosthetic]]] (arm) ||10 gp ||3 lbs.^^1^^||
+||[[[Prosthetic]]] (foot) ||1 gp ||2 lbs.^^1^^||
+||[[[Prosthetic]]] (hand) ||1 gp ||1 lb.^^1^^||
+||[[[Prosthetic]]] (leg) ||20 gp ||6 lbs.^^1^^||
+||[[[Pyrography kit]]]|| 1 gp|| 2 lbs.||
+
+[[/div]]
 
 
 
-Lock, simple 20 gp 1 lb.
-Lock, average 40 gp 1 lb.
-Lock, good 80 gp 1 lb.
-Lock, superior 150 gp 1 lb.
-Magnet 5 sp 1/2 lb.
-Magnifying glass 100 gp —
-Magus’s kit 22 gp 31 lbs.2
-Manacles, common 15 gp 2 lbs.
-Manacles, masterwork 50 gp 2 lbs.
-Manacles, mithral 1,000 gp 2 lbs.
-Marbles 1 sp 2 lbs.
-Mess kit 2 sp 1 lb.
-Miner’s pick 3 gp 10 lbs.
-Mirror 10 gp 1/2 lb.
-Mock armor 90 gp 10 lbs.1
-Monk’s kit 8 gp 22 lbs.2
-Mug/tankard 2 cp 1 lb.
-Oil 1 sp 1 lb.
-Oracle’s kit 9 gp 29 lbs.2
-Paladin’s kit 11 gp 30 lbs.2
-ITEM PRICE WEIGHT
-Paper (sheet) 4 sp —
-Parchment (sheet) 2 sp —
-Pathfinder’s kit 12 gp 22 lbs.
-Perfume/cologne 5 gp —
-Periscope 20 gp 4 lbs.
-Pitcher 2 cp 5 lbs.
-Piton 1 sp 1/2 lb.
-Poison pill ring +20 gp —
-Poisoning sheath 50 gp 1 lb.1
-Pole 5 cp 8 lbs.
-Portable bridge 200 gp 60 lbs.
-Portable ram 10 gp 20 lbs.
-Pot, common 8 sp 4 lbs.
-Pot, mithral 1,001 gp 2 lbs.
-Powder 1 cp 1/2 lb.
-Powder horn 3 gp 1 lb.
-Prosthetic (arm) 10 gp 3 lbs.1
-Prosthetic (foot) 1 gp 2 lbs.1
-Prosthetic (hand) 1 gp 1 lb.1
-Prosthetic (leg) 20 gp 6 lbs.1
-Pyrography kit 1 gp 2 lbs.
-Ranger’s kit 9 gp 28 lbs.2
 Rice paper (sheet) 5 cp —
 Riding kit, common 16 gp 54 lbs.
 Riding kit, exotic mount 36 gp 59 lbs.
