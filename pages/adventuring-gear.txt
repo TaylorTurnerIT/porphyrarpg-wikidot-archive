@@ -110,7 +110,7 @@ Some of the pieces of adventuring gear are described below, along with any speci
 ||[[[Ladder]]]|| 2 sp|| 20 lbs.||
 ||[[[Lamp]]]|| 1 sp|| 1 lb.||
 [[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+[[div style="float:left; width: 47%; padding: 0 2%"]]
 ||~ Item||~ Price||~ Weight||
 ||[[[Lock]]], simple ||20 gp|| 1 lb.||
 ||[[[Lock]]], average ||40 gp ||1 lb.||
@@ -208,4 +208,3 @@ Some of the pieces of adventuring gear are described below, along with any speci
 [[/div]]
 
 **1** These items weigh one-quarter this amount when made for Small characters. Containers for Small characters also carry one-quarter the normal amount.
-**2** These items weigh approximately three-quarters this amount when made for Small characters. Containers for Small characters also carry one-quarter the normal amount.
