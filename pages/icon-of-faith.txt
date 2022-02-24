@@ -1,6 +1,12 @@
 title:Icon Of Faith
-**Icon of Faith, Silver or Wooden:** An icon of faith is used by clerics, warpriests, and other spellcasters as a focus for many of their spells. Each faith has its own icon of faith.
-
-||~ Type||~ Price||~ Weight||
-||Icon of faith, wooden||1 gp||—||
-||Icon of faith, silver||25 gp||1 lb.||
+**Icon of Faith**
+An icon of faith focuses positive energy or negative energy and is used as a focus for many spells for those that have adopted a faith. Each faith has its own icon of faith. The material used to make the icon of faith has no effect on its powers, though a religion may place special significance on a particular material.
+-----
+**Compartment**
+Designed and approved by a member of the appropriate religion, this modification to an icon of faith creates a secret compartment large enough to hold a potion vial. Detecting the compartment requires a DC 20 [[[Perception]]] check. 
+-----
+**Flask**
+This version of a standard icon of faith is oversized and has a watertight compartment that can hold 1 pint (the same volume as a flask of holy water). Adventurers normally use the compartment to hold holy water or alcohol. A flask is not meant for you to throw at enemies and is not fragile like a flask or vial. Like using holy water on incorporeal opponent, you unstopper the flask and pour the contents onto an adjacent target. Detecting the compartment requires a successful DC 10 [[[Perception]]] check.
+-----
+**Tattoo**
+In some religions, you are allowed to tattoo or brand your deity’s icon of faith onto your skin (typically the palm, back of the hand, or forearm) in a special ceremony. Thereafter, it functions like an actual icon of faith, and you may use it as a focus for spellcasting, channeling energy, and so on. The tattoo must be fully visible to use it in this way (it cannot be covered with a glove, gauntlet, or any other material). The listed price includes the cost of a simple brand or non-fading black tattoo; add appropriate tattoo costs if you want something more elaborate. Specifically damaging or erasing the tattoo or brand negates its use as an actual holy symbol.
