@@ -1,4 +1,6 @@
 title:Class Bundles
+[[div style="float:left; width: 45%; padding: 0 2%"]]
+**Class Bundles**
 ||~ Item ||~ Cost||~ Weight||
 ||[[[Alchemist’s kit]]]|| 40 gp ||24 lbs.^^2^^||
 ||[[[Barbarian’s kit]]]|| 9 gp ||26 lbs.^^2^^||
@@ -16,3 +18,33 @@ title:Class Bundles
 ||[[[Ranger’s kit]]]|| 9 gp ||28 lbs.^^2^^||
 ||[[[Rogue’s kit]]]|| 50 gp ||37 lbs.^^2^^||
 ||[[[Sorcerer’s kit]]]|| 8 gp|| 19 lbs.^^2^^||
+||[[[Summoner’s kit]]]|| 8 gp ||19 lbs.^^2^^||
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
+**Gear Bundles**
+||~ Item ||~ Cost||~ Weight||
+||[[[Campsite kit]]]|| 12 gp|| 80 lbs.||
+||[[[Chirurgeon’s kit]]]|| 400 gp|| 4 lbs.||
+||[[[Chronicler’s kit]]]|| 40 gp|| 4-1/2 lbs.||
+||[[[Cooking kit]]]|| 3 gp ||16 lbs.||
+||[[[Dragonslayer’s kit]]]|| 485 gp|| 64 lbs.||
+||[[[Dungeoneering kit]]], common|| 15 gp|| 25 lbs.||
+||[[[Dungeoneering kit]]], deluxe ||130 gp|| 15 lbs.||
+||[[[Entertainer’s kit]]]|| 5 sp|| 3 lbs.||
+||[[[Fishing kit]]]|| 5 sp ||3 lbs.||
+||[[[Gambler’s kit]]], common ||75 gp ||5 lbs.||
+||[[[Gambler’s kit]]], cheating ||300 gp ||5 lbs.||
+||[[[Gear maintenance kit]]]|| 5 gp ||2 lbs.||
+||[[[Grooming kit]]]|| 1 gp|| 2 lbs.^^1^^||
+||[[[Gunsmith’s kit]]]|| 15 gp|| 2 lbs.||
+||[[[Pathfinder’s kit]]]|| 12 gp|| 22 lbs.||
+||[[[Pyrography kit]]]|| 1 gp|| 2 lbs.||
+||[[[Riding kit]]], common ||16 gp|| 54 lbs.||
+||[[[Riding kit]]], exotic mount|| 36 gp ||59 lbs.||
+||[[[Scrivener’s kit]]]|| 2 gp|| 1 lb.||
+||[[[Shaving kit]]]|| 15 sp ||1/2 lb.||
+||[[[Spelunking kit]]]|| 174 gp ||32 lbs.||
+||[[[Survival kit]]], common ||5 gp ||4 lbs.||
+||[[[Survival kit]]], masterwork ||50 gp ||5 lbs.||
+
+[[/div]]
