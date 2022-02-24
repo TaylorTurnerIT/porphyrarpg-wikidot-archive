@@ -16,6 +16,6 @@ Each of the special materials described below has a definite game effect. All ma
 
 -----
 **Sample Special Materials**
-[[module ListPages category="*" order="title" perPage="20" tags="special-material" separate="no"]]
+[[module ListPages category="*" order="title" perPage="40" tags="special-material" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
