@@ -56,9 +56,6 @@ Some of the pieces of adventuring gear are described below, along with any speci
 ||[[[Collapsible bathtub]]]|| 15 gp ||20 lbs.^^1^^||
 ||[[[Collapsible plank]]]|| 4 sp|| 10 lbs.||
 ||[[[Compass]]]|| 10 gp ||1/2 lb.||
-[[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
-||~ Item||~ Price||~ Weight||
 ||[[[Cooking kit]]]|| 3 gp ||16 lbs.||
 ||[[[Cot]]]|| 1 gp ||30 lbs.^^1^^||
 ||[[[Crowbar]]]|| 2 gp ||5 lbs.||
@@ -85,64 +82,54 @@ Some of the pieces of adventuring gear are described below, along with any speci
 ||[[[Flask]]] ||3 cp ||1-1/2 lbs.||
 ||[[[Flint and steel]]]|| 1 gp|| —||
 [[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
+||~ Item||~ Price||~ Weight||
+||[[[Folding chair]]]|| 2 gp ||10 lbs.^^1^^||
+||[[[Folding ladder]]]|| 2 gp ||16 lbs.||
+||[[[Folding pole]]]|| 2 sp ||10 lbs.||
+||[[[Folding table]]]|| 10 gp ||20 lbs.||
+||[[[Gambler’s kit]]], common ||75 gp ||5 lbs.||
+||[[[Gambler’s kit]]], cheating ||300 gp ||5 lbs.||
+||[[[Gear maintenance kit]]]|| 5 gp ||2 lbs.||
+||[[[Glass cutter]]]|| 5 gp|| —||
+||[[[Glue paper]]]|| 1 sp|| —||
+||[[[Grappling arrow]]]|| 1 gp|| 1/2 lb.||
+||[[[Grappling hook]]], common|| 1 gp|| 4 lbs.||
+||[[[Grappling hook]]], mithral|| 1,001 gp|| 2 lbs.||
+||[[[Grooming kit]]]|| 1 gp|| 2 lbs.^^1^^||
+||[[[Gunsmith’s kit]]]|| 15 gp|| 2 lbs.||
+||[[[Hammer]]]|| 5 sp|| 2 lbs.||
+||[[[Hammock]]]|| 1 sp ||3 lbs.^^1^^||
+||[[[Harrow deck]]]|| 100 gp|| —||
+||[[[Helmet candle]]]|| 2 gp|| 4 lbs||
+||[[[Heritage book]]]|| 50 gp ||2 lbs.||
+||[[[Hip flask]]]|| 1 gp|| 1/2 lb.1||
+||[[[Hollowed pommel]]]|| 5 gp|| —||
+||[[[Icon of faith]]], wooden ||1 gp|| —||
+||[[[Icon of faith]]], iron ||5 gp|| 1 lb.||
+||[[[Icon of faith]]], silver|| 25 gp|| 1 lb.||
+||[[[Icon of faith]]], gold ||100 gp|| 1 lb.||
+||[[[Icon of faith]]], platinum ||500 gp|| 1 lb.||
+||[[[Icon of faith]]], compartment|| +5 gp ||—||
+||[[[Icon of faith]]], flask ||+10 gp ||—||
+||[[[Icon of faith]]], tattoo ||100 gp|| —||
+||[[[Holy text]]]|| 1–100 gp ||1–20 lbs.||
+||[[[Hooded lantern]]]|| 7 gp|| 2 lbs.||
+||[[[Hourglass]]] (6 seconds)|| 10 gp|| —||
+||[[[Hourglass]]] (1 minute)|| 20 gp|| 1/2 lb.||
+||[[[Hourglass]]] (1 hour) ||25 gp ||1 lb.||
+||[[[Ink]]]|| 8 gp ||—||
+||[[[Inkpen]]]|| 1 sp ||—||
+||[[[Iron spike]]]|| 5 cp|| 1 lb.||
+||[[[Iron vial]]]|| 1 sp|| 1 lb.||
+||[[[Journal]]]|| 10 gp|| 1 lb.||
+||[[[Jug]]]|| 3 cp|| 9 lbs.||
+||[[[Ladder]]]|| 2 sp|| 20 lbs.||
+||[[[Lamp]]]|| 1 sp|| 1 lb.||
+[[/div]]
 
 
 
-Folding chair 2 gp 10 lbs.1
-Folding ladder 2 gp 16 lbs.
-Folding pole 2 sp 10 lbs.
-Folding table 10 gp 20 lbs.
-Gambler’s kit, common 75 gp 5 lbs.
-Gambler’s kit, cheating 300 gp 5 lbs.
-Gear maintenance kit 5 gp 2 lbs.
-Glass cutter 5 gp —
-Glue paper 1 sp —
-Grappling arrow 1 gp 1/2 lb.
-56
-paizo.com #2170277, Mark Gedak <gedakm@gmail.com>, Aug 6, 2012
-paizo.com #2170277, Mark Gedak <gedakm@gmail.com>, Aug 6, 2012
-2308222
-2308222
-2308222
-420991
-420991
-420991
-ITEM PRICE WEIGHT
-Grappling hook, common 1 gp 4 lbs.
-Grappling hook, mithral 1,001 gp 2 lbs.
-Grooming kit 1 gp 2 lbs.1
-Gunslinger’s kit 26 gp 31 lbs.
-Gunsmith’s kit 15 gp 2 lbs.
-Hammer 5 sp 2 lbs.
-Hammock 1 sp 3 lbs.1
-Harrow deck 100 gp —
-Helmet candle 2 gp 4 lbs
-Heritage book 50 gp 2 lbs.
-Hip flask 1 gp 1/2 lb.1
-Hollowed pommel 5 gp —
-Holy symbol, wooden 1 gp —
-Holy symbol, iron 5 gp 1 lb.
-Holy symbol, silver 25 gp 1 lb.
-Holy symbol, gold 100 gp 1 lb.
-Holy symbol, platinum 500 gp 1 lb.
-Holy symbol, +5 gp —
-compartment
-Holy symbol, flask +10 gp —
-Holy symbol, tattoo 100 gp —
-Holy text 1–100 gp 1–20 lbs.
-Hooded lantern 7 gp 2 lbs.
-Hourglass (6 seconds) 10 gp —
-Hourglass (1 minute) 20 gp 1/2 lb.
-Hourglass (1 hour) 25 gp 1 lb.
-Ink 8 gp —
-Inkpen 1 sp —
-Inquisitor’s kit 30 gp 34 lbs.2
-Iron spike 5 cp 1 lb.
-Iron vial 1 sp 1 lb.
-Journal 10 gp 1 lb.
-Jug 3 cp 9 lbs.
-Ladder 2 sp 20 lbs.
-Lamp 1 sp 1 lb.
 Lock, simple 20 gp 1 lb.
 Lock, average 40 gp 1 lb.
 Lock, good 80 gp 1 lb.
