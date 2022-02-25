@@ -1,0 +1,11 @@
+title:Farm
+**Farm**
+A Farm helps feed your kingdom.
+
+**Terrain:** Desert (requires canal, coastline, or river), hill,  or plain.
+
+**Effect:** Consumption decreases by 2 BP.
+
+**Cost:** 8 (desert), 4 (hills), 2 (plain)
+
+Farm cost represents the BP cost to cultivate a hex for farming. A Farm must be within or adjacent to a hex containing a river, lake, swamp, or Canal, or adjacent to at least 2 hexes that already contain Farms
