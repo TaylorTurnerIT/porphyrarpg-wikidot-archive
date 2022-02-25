@@ -14,3 +14,5 @@ Some terrain improvements affect a settlement’s Defense, which is used in the 
 ||[[[Aqueduct]]]|| Start must be adjacent to Hill or Mountain|| As road||Yes||
 ||[[[Bridge]]]||Any||Part of road building||Yes||
 ||[[[Canal]]]||Desert, Hill, Plain||Road x2||Yes||
+||[[[Farm]]]||Desert (special), Hill, Plains||8/4/2 (in order)||Yes||
+||[[[Fishery]]]||Coastline, Water, River, Marsh||4||Yes||
