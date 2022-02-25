@@ -1,4 +1,5 @@
 title:Animals And Mounts
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 ||~ Pets||~ Price||~ Weight||
 ||[[[Badger]]]|| 15 gp|| 20 lbs.||
 ||[[[Bat]]]||5 gp ||1 lb.||
@@ -36,3 +37,76 @@ title:Animals And Mounts
 ||[[[Toad]]]|| 2 cp|| 7 oz.||
 ||[[[Turtle]]]|| 3 gp|| 4 lbs.||
 ||[[[Weasel]]]|| 2 gp|| 8 oz.||
+
+**Guard and Hunting Animals**
+||~ Animal ||~ Price||~ Weight||
+||[[[Axe beak]]]|| 1,500 gp ||500 lbs.||
+||[[[Axe beak egg]]]|| 1,000 gp ||10 lbs.||
+||[[[Cat]]], Small ||100 gp ||100 lbs.||
+||[[[Dog]]], guard ||25 gp|| 25 lbs.||
+||[[[Falcon]]]|| 40 gp|| 2 lbs.||
+||[[[Hawk]]]|| 18 gp|| 2 lbs.||
+||[[[Owl]]] ||20 gp ||4 lbs.||
+||[[[Pseudodragon]]]|| 200 gp|| 7 lbs.||
+||[[[Stirge]]]|| 20 gp|| 1 lb.||
+
+**Farm and Work Animals**
+||~ Animal ||~ Price||~ Weight||
+||[[[Camel]]]|| 150 gp|| 1,000 lbs.||
+||[[[Cattle]]]|| 50 gp|| 1,500 lbs.||
+||[[[Chicken]]]|| 1 gp ||6 lbs.||
+||[[[Donkey]]] or mule|| 8 gp|| 600–800 lbs.||
+||[[[Duck]]]|| 2 gp|| 3 lbs.||
+||[[[Elephant]]]|| 1,000 gp|| 5 tons||
+||[[[Goat]]]|| 6 gp|| 50 lbs.||
+||[[[Pig]]]|| 20 gp|| 100–300 lbs.||
+||[[[Sheep]]]|| 20 gp ||150 lbs.||
+||[[[Yak]]]|| 24 gp ||1,000 lbs.||
+[[/div]]
+[[div style="float:left; width: 47%; padding: 0 2%"]]
+**Mounts**
+||~ Animal ||~ Price||~ Weight||
+||[[[Axe beak]]] (combat trained)|| 1,500 gp ||500 lbs.||
+||[[[Axe beak egg]]]|| 1,000 gp ||10 lbs.||
+||[[[Camel]]] ||150 gp ||1,500 lbs||
+||[[[Dire bat]]], riding ||300 gp|| 400 lbs.||
+||[[[Dire bat]]], riding (combat trained) ||450 gp ||450 lbs.||
+||[[[Dog]]], riding ||150 gp ||50 lbs.||
+||[[[Elephant]]]|| 1,000 gp|| 5 tons||
+||[[[Gecko]]], riding|| 300 gp ||1,200 lbs.||
+||[[[Gecko]]], riding (combat trained) ||400 gp|| 1,500 lbs.||
+||[[[Griffon]]] (combat trained) ||8,000 gp ||500 lbs.||
+||[[[Griffon egg]]]|| 3,500 gp ||10 lbs.||
+||[[[Hippogriff]]] (combat trained)|| 5,000 gp ||500 lbs.||
+||[[[Hippogriff egg]]]|| 200 gp ||10 lbs.||
+||[[[heavy-horse|Horse, heavy]]] ||200 gp ||2,000 lbs.||
+||[[[heavy-horse|Horse, heavy]]] (combat trained) ||300 gp|| 3,000 lbs.||
+||[[[light-horse|Horse, light]]]|| 75 gp|| 900 lbs.||
+||[[[light-horse|Horse, light]]] (combat trained) ||110 gp ||1,200 lbs.||
+||[[[Pony]]], horse ||30 gp|| 800 lbs.||
+||[[[Pony]]], horse (combat trained) ||45 gp|| 900 lbs.||
+||[[[Mastodon]]]|| 2,000 gp ||8 tons||
+
+**Animal-Related Gear**
+||~ Item||~ Price||~ Weight||
+||[[[Animal harness]]]|| 2 gp|| 2 lbs.||
+||[[[Barding]]], Medium|| ×2@@*@@ ||×1@@*@@||
+||[[[Barding]]], Large creature|| ×4@@*@@|| ×2@@*@@||
+||[[[Bit and bridle]]]|| 2 gp|| 1 lb.||
+||[[[Cage]]], Diminutive or Fine ||10 gp|| 2 lbs.||
+||[[[Cage]]], Tiny ||2 gp|| 5 lbs.||
+||[[[Cage]]], Small or Medium ||15 gp|| 60 lbs.||
+||[[[Cage]]], Large ||30 gp ||240 lbs.||
+||[[[Cage]]], Huge|| 60 gp ||960 lbs.||
+||[[[Falconry gauntlet]]]|| 10 gp ||1 lb.||
+||[[[Feed]]] (per day)|| 5 cp|| 10 lbs.||
+||[[[Saddle]]], Military ||20 gp ||30 lbs.||
+||[[[Saddle]]], Pack ||5 gp ||15 lbs.||
+||[[[Saddle]]], Riding ||10 gp ||25 lbs.||
+||[[[Exotic Saddle]]], Military ||60 gp|| 40 lbs.||
+||[[[Exotic Saddle]]], Pack ||15 gp ||20 lbs.||
+||[[[Exotic Saddle]]], Riding ||30 gp ||30 lbs.||
+||[[[Saddlebags]]] ||4 gp|| 8 lbs.||
+||[[[Stabling]]] (per day)|| 5 sp ||—||
+[[/div]]
+@@*@@ Relative to similar armor for a Medium humanoid.
