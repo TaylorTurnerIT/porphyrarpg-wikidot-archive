@@ -1,0 +1,14 @@
+title:Terrain Improvements
+**Terrain Improvements**
+Terrain improvements are changes to a hex that improve the land for your kingdom’s use, such as cultivating fields, digging mines, and clearing forests for lumber. The following list describes common improvements. 
+
+Some terrain improvements affect a settlement’s Defense, which is used in the mass combat rules. 
+
+**Terrain:** This indicates what kind of hex you can build this terrain improvement in.
+
+**Effect:** This line states the effect the terrain improvement has on that hex (or in some cases, your entire kingdom). If an improvement says you can upgrade it into another improvement, you can do so by paying the cost difference between the two improvements. When the upgrade is complete, you lose the benefit of the old improvement but gain the benefit of the new improvement. 
+
+**Cost:** This line gives the cost in BP to build the terrain improvement.
+-----
+||~ Type||~ Terrain||~  Cost||~ Shared Hex||
+||[[[Aqueduct]]]|| Start must be adjacent to Hill or Mountain|| As road||Yes||
