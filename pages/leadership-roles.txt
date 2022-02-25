@@ -18,10 +18,13 @@ If you are not the Ruler and are leaving one leadership role to take a different
 -----
 **Leader Statistics** 
 The statistics for the different roles are presented as follows.
+
 **Benefit:** This explains the benefit to your kingdom if you have a character in this role. If you have the Leadership feat, increase this benefit by 1. If this section gives you a choice of two ability scores, use whichever is highest. Most benefits are constant and last as long as there is a character in that role, but don’t stack with themselves. If a benefit mentions a particular phase in kingdom building, that benefit applies every turn during that phase. 
+
 **Vacancy Penalty:** This line explains the penalty to your kingdom if no character fills this role, or if the leader fails to spend the necessary time fulfilling his responsibilities. Some roles have no vacancy penalty. If a character in a role is killed or permanently incapacitated during a turn and not restored to health by the start of the next kingdom turn, that role counts as vacant for that next turn, after which a replacement can be appointed to the role.
 
 Like benefits, most vacancy penalties are constant, last as long as that role is vacant, and don’t stack with themselves. If a vacant role lists an increase to Unrest, however, that increase does not go away when the role is filled. For example, if the kingdom doesn’t have a ruler for a turn, Unrest increases by 4 and doesn’t automatically return to its previous level when you eventually fill the vacant Ruler role.
+
 **Checks:** What checks can be made by this role.
 -----
 **Roles in the Kingdom**
