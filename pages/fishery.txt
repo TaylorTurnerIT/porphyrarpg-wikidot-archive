@@ -1,0 +1,9 @@
+title:Fishery
+**Fishery**
+A Fishery is like a Farm, except it provides abundant fish rather than planted crops. 
+
+**Terrain:** Coastline, water, river, or marsh.
+
+**Effect:** Consumption decreases by 1 BP.
+
+**Cost:** 4 BP.
