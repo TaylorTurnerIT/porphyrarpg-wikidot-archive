@@ -17,3 +17,6 @@ Some terrain improvements affect a settlement’s Defense, which is used in the 
 ||[[[Farm]]]||Desert (special), Hill, Plains||8/4/2 (in order)||Yes||
 ||[[[Fishery]]]||Coastline, Water, River, Marsh||4||Yes||
 ||[[[Fort]]]||Any||24||Yes||
+||[[[Highway]]]||Any [[[Road]]]||Road x2||Yes||
+||[[[Mine]]]||Cavern, Desert, Hill, Mountain||6||No||
+||[[[Quarry]]]||Cavern, Hill, Mountain||6||No||
