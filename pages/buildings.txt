@@ -75,3 +75,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Magical Academy]]]||58||2||Yes||-||-||-||Yes||
 ||[[[Magical Streetlamps]]]||5||0||No||Settlement must have a [[[Cathedral]]], [[[Magic Shop]]], [[[Magical Academy]]], or [[[Temple]]]||-||-||No||
 ||[[[Mansion]]]||10||1||No||-||-||[[[Noble Villa]]]||No||
+||[[[Market]]]||48||2||Yes||Adjacent to 2 [[[House|Houses]]]||[[[Shop]]]||-||Yes||
+||[[[Menagerie]]]||16||4||No||-||-||-||No||
+||[[[Military Academy||36||2||Yes||1 per settlement||-||-||Yes||
