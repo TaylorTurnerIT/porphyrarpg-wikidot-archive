@@ -1,5 +1,11 @@
 title:Bridge
-**Bridge**
+**Bridge**[[footnote]] Terrain Modification [[/footnote]]
 A Bridge allows your Road hexes to cross rivers.
 
 **Cost:** When you build a Road in a hex that contains a river, the doubled coast of the Road includes the cost of bridges needed to cross the river. You don’t need to build a Bridge as a separate unit; it’s listed here for reference only.
+-----
+**Bridge (6 BP, 1 Lot)**[[footnote]] Building [[/footnote]]
+Allows travel across a river or Waterway, easing transportation.
+-----
+**Kingdom** Economy +1
+**Special** Shares the space with a river or Waterway lot
