@@ -1,0 +1,9 @@
+title:Trade Shop
+**Trade Shop (10 BP, 1 Lot)**
+A shop front for a tradesperson, such as a cobbler, rope maker, or wainwright.
+-----
+**Kingdom** Economy +1, Stability +1
+**Limit** Adjacent to 1 [[[House]]]
+**Upgrade To** [[[Guildhall]]]
+**Special** Base value +500 gp
+**Settlement** Productivity +1
