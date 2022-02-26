@@ -1,0 +1,8 @@
+title:Mill
+**Mill (6 BP, 1 Lot)**
+A building used to cut lumber or grind grain.
+-----
+**Kingdom** Economy +1, Stability +1
+**Limit** Adjacent to water district border
+**Special** With GM approval, you can construct a windmill at the same cost without the water district border requirement
+**Settlement** Productivity +1
