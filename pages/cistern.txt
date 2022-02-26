@@ -1,0 +1,7 @@
+title:Cistern
+**Cistern (6 BP, 1 Lot)**
+Contains a safe supply of fresh water for the settlement.
+-----
+**Kingdom** Stability +1
+**Limit** Cannot be adjacent to a Dump, Graveyard, Stable, Stockyard, or Tannery
+**Special** Can share lot with another building
