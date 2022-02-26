@@ -64,5 +64,5 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Granary]]]||12||1||No||-||-||-||No||
 ||[[[Graveyard]]]||4||1||No||-||-||-||No||
 ||[[[Guildhall]]]||34||2||Yes||-||[[[Trade Shop]]]||-||No||
-||[[Herbalist]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
+||[[[Herbalist]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
 ||[[[Hospital]]]||30||2||No||-||-||-||No||
