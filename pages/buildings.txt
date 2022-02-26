@@ -104,5 +104,5 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Theater]]]||24||2||Yes||-||[[[Arena]]]||-||No||
 ||[[[Town Hall]]]||22||2||Yes||-||-||-||No||
 ||[[[Trade Shop]]]||10||1||No||Adjacent to 1 [[[House]]]||-||[[[Guildhall]]]||No||
-||[[[University]]]]||78||4||Yes||-||[[[Academy]]]||-||Yes||
+||[[[University]]]||78||4||Yes||-||[[[Academy]]]||-||Yes||
 ||[[[Watchtower]]]||12||1||No||-||-||-||No||
