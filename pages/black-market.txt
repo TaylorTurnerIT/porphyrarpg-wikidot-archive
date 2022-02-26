@@ -1,0 +1,10 @@
+title:Black Market
+**Black Market**
+A number of shops with secret and usually illegal wares.
+-----
+**Kingdom** Economy +2, Stability +1, Unrest +1
+**Discount** [[[Brothel]]]
+**Limit** Adjacent to 2 Houses
+**Special Base** value +2,000 gp
+**Magic Items** 2 minor items, 1 medium item, 1 major item
+**Settlement** Corruption +2, Crime +2
