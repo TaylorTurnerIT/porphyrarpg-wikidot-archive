@@ -55,3 +55,5 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Cistern]]]||6||1||No||Cannot be adjacent to a [[[Dump]]], [[[Graveyard]]], [[[Stable]]], [[[Stockyard]]], or [[[Tannery]]]||-||-||No||
 ||[[[City Wall]]]||2||0||No||Land district border||-||-||No||
 ||[[[Dance Hall]]]||4||1||No||Adjacent to 1 [[[House]]]||-||-||No||
+||[[[Dump]]]||4||1||No||Cannot be adjacent to [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]||-||-||No||
+||[[[Everflowing Spring]]]||5||1||No||Settlement must have a building that can create medium magic items||-||-||No||
