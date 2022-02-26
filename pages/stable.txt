@@ -1,0 +1,7 @@
+title:Stable
+**Stable (10 BP, 1 Lot)**
+A structure for housing or selling horses and other mounts.
+-----
+**Kingdom** Economy +1, Loyalty +1
+**Limit** Adjacent to 1 [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]
+**Special** Base value +500 gp
