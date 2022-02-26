@@ -1,0 +1,9 @@
+title:Pier
+**Pier (16 BP, 1 Lot)**
+Warehouses and workshops for docking ships and handling cargo and passengers.
+-----
+**Kingdom** Economy +1, Stability +1
+**Limit** Adjacent to water district border
+**Upgrade To** [[[Waterfront]]]
+**Special** Base value +1,000 gp
+**Settlement** Crime +1
