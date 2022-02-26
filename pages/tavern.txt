@@ -1,0 +1,8 @@
+title:Tavern
+**Tavern (12 BP, 1 Lot)**
+An eating or drinking establishment.
+-----
+**Kingdom** Economy +1, Loyalty +1
+**Limit** Adjacent to 1 [[[House]]] or [[[Mansion]]]
+**Special** Base value +500 gp
+**Settlement** Corruption +1
