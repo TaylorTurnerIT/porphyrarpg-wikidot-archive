@@ -60,3 +60,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Exotic Artisan]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
 ||[[[Foreign Quarter]]]||30||4||No||-||-||-||No||
 ||[[[Foundry]]]||16||2||Yes||Adjacent to water district border||-||-||No||
+||[[[Garrison]]]||28||2||Yes||-||[[[Barracks]]]||-||No||
+||[[Granary]]]||12||1||No||-||-||No||
+||[[[Graveyard]]]||4||1||No||-||-||No||
