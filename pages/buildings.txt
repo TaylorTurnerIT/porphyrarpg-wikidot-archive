@@ -57,3 +57,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Dance Hall]]]||4||1||No||Adjacent to 1 [[[House]]]||-||-||No||
 ||[[[Dump]]]||4||1||No||Cannot be adjacent to [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]||-||-||No||
 ||[[[Everflowing Spring]]]||5||1||No||Settlement must have a building that can create medium magic items||-||-||No||
+||[[[Exotic Artisan]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
+||[[[Foreign Quarter]]]||30||4||No||-||-||-||No||
+||[[[Foundry]]]||16||2||Yes||Adjacent to water district border||-||-||No||
