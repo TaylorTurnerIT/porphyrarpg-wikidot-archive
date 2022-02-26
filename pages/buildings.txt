@@ -39,6 +39,6 @@ If you get overzealous in constructing a particular type of building in a settle
 
 -----
 ||~ Building||~ BP ||~ Lots||~  Discounts||~ Limit||~ Upgrade From||~ Upgrade To||~ Magic Items||
-||[[[Academy]]]||52||2||[[[Caster Tower]]], [[[Library]]], [[[Magic Shop]]]||-||[[[Library]]]||[[[University]]]||Yes||
-||[[[Alchemist Shop]]]||18||1||-||Adjacent to [[[House]]]||-||-||Yes||
-||[[[Arena]]]||40||4||[[[Brothel]]], [[[Garrison]]], [[[Inn]]], [[[Stable]]], [[[Theater]]]||1 per settlement||[[[Theater]]]||-||No||
+||[[[Academy]]]||52||2||Yes||-||[[[Library]]]||[[[University]]]||Yes||
+||[[[Alchemist Shop]]]||18||1||No||Adjacent to [[[House]]]||-||-||Yes||
+||[[[Arena]]]||40||4||Yes||1 per settlement||[[[Theater]]]||-||No||
