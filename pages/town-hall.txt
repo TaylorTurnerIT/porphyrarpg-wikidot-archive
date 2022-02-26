@@ -1,0 +1,7 @@
+title:Town Hall
+**Town Hall (22 BP, 2 Lots)**
+A public venue for town meetings, repository for town records, and offices for minor bureaucrats.
+-----
+**Kingdom** Economy +1, Loyalty +1, Stability +1
+**Discount** [[[Barracks]]], [[[Cistern]]], [[[Dump]]], [[[Jail]]], [[[Watchtower]]]
+**Settlement** Law +1
