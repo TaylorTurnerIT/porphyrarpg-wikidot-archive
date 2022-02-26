@@ -1,0 +1,9 @@
+title:Luxury Store
+**Luxury Store (28 BP, 1 Lot)**
+A shop that specializes in expensive comforts for the wealthy.
+-----
+**Kingdom** Economy +1
+**Limit** Adjacent to 1 [[[House]]]
+**Upgrade To** [[[Magic Shop]]]; **Upgrade From** [[[Shop]]]
+**Special Base** value +2,000 gp
+**Magic Items** 2 minor rings, wands, or wondrous items
