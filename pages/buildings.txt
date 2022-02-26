@@ -90,3 +90,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Palace]]]||108||4||Yes||-||-||-||No||
 ||[[[Park]]]||4||1||No||-||-||-||No||
 ||[[[Paved Streets]]]||24||0||No||-||-||-||No||
+||[[[Pier]]]||16||1||No||Adjacent to water district border||-||[[[Waterfront]]]||No||
+||[[[Sewer System]]]||24||0||Yes||-||-||-||No||
+||[[[Shop]]]||8||1||No||Adjacent to [[[House]]] or [[[Mansion]]]||-||[[[Luxury Store]]], [[[Market]]]||No||
