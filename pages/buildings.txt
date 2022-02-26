@@ -38,3 +38,5 @@ If you get overzealous in constructing a particular type of building in a settle
 **Settlement:** This lists settlement modifiers that affect specific skills within the settlement. These modifiers are ongoing from turn to turn, but apply only to skill checks within that settlement (not other settlements in the hex or anywhere else in your kingdom). 
 
 -----
+||~ Building||~ BP ||~ Lots||~  Discounts||~ Upgrade From||~ Upgrade To||~ Magic Items||
+||Academy||52||2||[[[Caster Tower]]], [[[Library]]], [[[Magic Shop]]]||[[[Library]]]||[[[University]]||Yes||
