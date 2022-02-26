@@ -1,0 +1,9 @@
+title:Magic Shop
+**Magic Shop (68, 1 Lot)**
+A shop that specializes in magic items and spells.
+-----
+**Kingdom** Economy +1
+**Limit** Adjacent to 2 Houses
+**Upgrade From** [[[Luxury Store]]]
+**Special** Base value +2,000 gp
+**Magic Items** 4 minor wondrous items, 2 medium wondrous items, 1 major wondrous item
