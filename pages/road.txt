@@ -1,0 +1,21 @@
+title:Road
+**Road**
+A Road speeds travel through your kingdom and promotes trade. You can upgrade a Road to a [[[Highway]]].
+
+**Terrain:** Any land.
+
+**Effect:** Economy +1 for every 4 hexes of Road, Stability +1 for every 8 hexes of Road; improves overland travel speed.
+
+**Cost:** See below.
+
+||~ Terrain||~ Cost||
+||Cavern^^1^^||4 BP||
+||Coastline^^2|| Special||
+||Desert||4 BP||
+||Forest||2 BP||
+||Hills||3 BP||
+||Jungle|| 4 BP||
+||Marsh || 4 BP||
+||Mountains||4 BP||
+||Plains || 1 BP||
+||Water|| —||
