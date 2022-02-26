@@ -95,4 +95,4 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Shop]]]||8||1||No||Adjacent to [[[House]]] or [[[Mansion]]]||-||[[[Luxury Store]]], [[[Market]]]||No||
 ||[[[Shrine]]]||8||1||No||-||-||[[[Temple]]]||Yes||
 ||[[[Smithy]]]||6||1||No||-||-||-||No||
-||[[[Stable]]]||10|| 1||No||Adjacent to 1 [[[House]]], [[[Mansion]], or [[[Noble Villa]]]||-||-||No||
+||[[[Stable]]]||10|| 1||No||Adjacent to 1 [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]||-||-||No||
