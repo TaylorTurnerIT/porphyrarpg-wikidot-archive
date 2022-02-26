@@ -78,3 +78,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Market]]]||48||2||Yes||Adjacent to 2 [[[House|Houses]]]||[[[Shop]]]||-||Yes||
 ||[[[Menagerie]]]||16||4||No||-||-||-||No||
 ||[[[Military Academy]]]||36||2||Yes||1 per settlement||-||-||Yes||
+||[[[Mill]]]||6||1||No||Adjacent to water district border||-||-||No||
+||[[[Mint]]]||30||1||No||-||-||-||No||
+||[[[Moat]]]||2||0||No||Land district border||-||-||No||
