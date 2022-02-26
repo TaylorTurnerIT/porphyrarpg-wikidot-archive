@@ -24,4 +24,17 @@ Buildings are described in the following format.
 **Limit:** This lists limitations on the number of buildings of this type, special requirements for adjacent buildings, or prohibitions against certain buildings being adjacent. For most buildings, you can construct as many of them as you want in a settlement, but some are limited in the number that can be built per settlement or district. 
 
 Some buildings require that you construct them adjacent to at least 1 or 2 of a specific kind of building or feature of the settlement. The required adjacent building can only count toward 1 building that requires it. 
+
+Some buildings cannot be adjacent to certain buildings. If you want to use a lot for this type of building, you must demolish all prohibited adjacent structures first.
+
+If you get overzealous in constructing a particular type of building in a settlement, the GM should feel free to add events to discourage this practice. 
+
+**Upgrade To/From:** Some buildings can be converted into a more advanced form of the existing building, such as converting a [[[Shrine]]] into a [[[Temple]]]. To upgrade a building, pay the BP cost difference between the current building and the new building. Remove the modifiers from the old building and apply the modifiers from the new building. Upgrading counts as constructing a building for the purpose of the maximum number of buildings you can construct on your turn. You can’t upgrade a building to a larger one if there isn’t space in the District Grid for the building’s new size. 
+
+**Special:** This lists any other effect the building has, such as increasing Defense, the settlement’s base value, or the output of a nearby [[[Mine]]].
+
+**Magic Items:** This lists any magic item slot the building creates, which may be filled in the Upkeep phase. If a building lists multiple options within a category (such as “1 minor potion or wondrous item”), it has an equal chance for each option. 
+
+**Settlement:** This lists settlement modifiers that affect specific skills within the settlement. These modifiers are ongoing from turn to turn, but apply only to skill checks within that settlement (not other settlements in the hex or anywhere else in your kingdom). 
+
 -----
