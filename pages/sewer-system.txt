@@ -1,0 +1,8 @@
+title:Sewer System
+**Sewer System (24 BP)**
+An underground sanitation system that keeps the settlement clean, though it may become home to criminals and monsters.
+-----
+**Kingdom** Loyalty +1, Stability +2
+**Discount** Cistern, Dump
+**Limit** 1 per district
+**Settlement** Crime +1, Productivity +1
