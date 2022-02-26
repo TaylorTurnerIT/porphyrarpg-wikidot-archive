@@ -1,0 +1,6 @@
+title:Granary
+**Granary (12 BP, 1 Lot)**
+A place to store grain and food.
+-----
+**Kingdom** Loyalty +1, Stability +1
+**Special** If [[[Farm|Farms]]] reduce Consumption below 0, store up to 5 BP of excess production for use on a later turn when Consumption exceeds the [[[Treasury]]]
