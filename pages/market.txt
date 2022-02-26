@@ -1,0 +1,10 @@
+title:Market
+**Market (48 BP, 2 Lots)**
+An open area for traveling merchants and bargain hunters.
+-----
+**Kingdom** Economy +2, Stability +2
+**Discount** [[[Black Market]]], [[[Inn]]], [[[Shop]]]
+**Limit** Adjacent to 2 [[[House|Houses]]]
+**Upgrade** From [[[Shop]]]
+**Special** Base value +2,000 gp
+**Magic Items** 2 minor wondrous items
