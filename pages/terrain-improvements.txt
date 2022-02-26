@@ -21,5 +21,5 @@ Some terrain improvements affect a settlement’s Defense, which is used in the 
 ||[[[Mine]]]||Cavern, Desert, Hill, Mountain||6||No||
 ||[[[Quarry]]]||Cavern, Hill, Mountain||6||No||
 ||[[[Road]]]||Any||Varies||Yes||
-||[[[Sawmill||Forest, Jungle||3||No||
-||[[[Watchtower||Any||12||Yes||
+||[[[Sawmill]]]||Forest, Jungle||3||No||
+||[[[Watchtower]]]||Any||12||Yes||
