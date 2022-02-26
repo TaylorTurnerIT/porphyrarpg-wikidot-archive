@@ -44,3 +44,5 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Arena]]]||40||4||Yes||1 per settlement||[[[Theater]]]||-||No||
 ||[[[Bank]]]||28||1||No||-||-||-||No||
 ||[[[Bardic College]]]||40||2||Yes||-||-||-||Yes||
+||[[[Barracks]]]||6||1||No||-||-||[[[Garrison]]]||No||
+||[[[Black Market]]]||50||1||Yes||Adjacent to 2 [[[Houses]]]||-||-||Yes||
