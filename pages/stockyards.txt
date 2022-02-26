@@ -1,0 +1,8 @@
+title:Stockyards
+**Stockyard (20 BP, 4 Lots)**
+Barns and pens that store herd animals and prepare them for nearby slaughterhouses.
+-----
+**Kingdom** Economy +1, Stability –1
+**Discount** [[[Stable]]], [[[Tannery]]]
+**Special** [[[Farm|Farms]]] in this hex or adjacent hexes reduce Consumption by 3 instead of 2
+**Settlement** Productivity +1
