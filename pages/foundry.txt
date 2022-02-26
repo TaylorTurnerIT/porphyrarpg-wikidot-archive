@@ -1,0 +1,9 @@
+title:Foundry
+**Foundry (16 BP, 2 Lots)**
+Processes ore and refines it into finished metal.
+-----
+**Kingdom** Economy +1, Stability +1, Unrest +1
+**Discount** [[[Smithy]]]
+**Limit** Adjacent to water district border
+**Special** Increase the Economy and BP earned per turn by 1 for 1 [[[Mine]]] connected to this settlement by a river or [[[Road]]]
+**Settlement** Productivity +1
