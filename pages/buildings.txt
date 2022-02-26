@@ -69,3 +69,6 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[House]]]||3||1||No||-||[[[Tenement]]]||-||-||No||
 ||[[[Inn]]]||10||1||No||Adjacent to [[[House]]]||-||-||No||
 ||[[[Jail]]]||14||1||No||-||-||-||No||
+||[[[Library]]]||6||1||No||-||[[[Academy]]]||-||No||
+||[[[Luxury Store]]]||28||1||No||[[[Shop]]]||[[[Magic Shop]]]||Yes||
+||[[[Magic Shop]]]||68||1||No||Adjacent to 2 [[[House|Houses]]]||[[[Luxury Shop]]]||-||Yes||
