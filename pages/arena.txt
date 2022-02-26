@@ -1,0 +1,9 @@
+title:Arena
+**Arena (4 BP, 4 Lots)**
+A large public structure for competitions and team sports.
+-----
+**Kingdom** Stability +4; Fame +1
+**Discount** [[[Brothel]]], [[[Garrison]]], [[[Inn]]], [[[Stable]]], [[[Theater]]]
+**Limit** 1 per settlement
+**Upgrade** From [[[Theater]]]
+**Settlement** Crime +1
