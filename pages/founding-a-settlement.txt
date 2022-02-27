@@ -1,0 +1,41 @@
+title:Founding A Settlement
+**Founding a Settlement**
+Before you can start your own kingdom, you first need a base of operations—a fort, village, or other settlement—where you can rest between adventures and where your citizens know they can find you if they need help or want to pay their taxes. Once you have a kingdom, you’ll want to create more settlements in order for the kingdom to grow and prosper. To found a settlement, you must perform the following steps. (These steps assume you’re building a new settlement from scratch; if you’re attempting to incorporate
+an existing settlement into your kingdom, see [[[Free City]]].)
+
+**Step 1—Acquire funds** 
+You’ll need money and resources in the form of build points.
+
+> **Build Points:** Build points (or BP for short) are the measure of your kingdom’s resources—equipment, labor, money, and so on. They’re used to acquire new hexes and develop additional buildings, settlements, and terrain improvements. Your kingdom also consumes BP to maintain itself.
+
+**Step 2—Explore and clear a hex**
+You’ll need to explore the hex where you want to put the settlement. 
+
+||~ Terrain||~ Exploration[[footnote]] Exploration time represents how many days a typical scouting party requires to explore a hex of this type. These times assume a party speed of 30 feet. [[/footnote]]||~ Preparation[[footnote]] Preparation time represents the months of labor (beginning with the current turn) required to prepare the hex for settlement. Construction of buildings can begin in the current month for settlements built on plains. [[/footnote]]||~ Preparation Cost[[footnote]] Preparation cost represents the BP cost to clear a hex of this type in preparation for founding a settlement. [[/footnote]]||
+||Cavern|| 3 days ||3 months|| 8 BP||
+||Coastline|| Special|| Special|| Special||
+||Desert ||2 days ||1 month ||4 BP||
+||Forest|| 2 days ||2 months ||4 BP||
+||Hills ||1 day ||1 month ||2 BP||
+||Jungle ||2 days ||4 months|| 12 BP||
+||Marsh ||3 days ||3 months ||8 BP||
+||Mountains|| 3 days|| 4 months|| 12 BP||
+||Plains ||1 day ||Immediate ||1 BP||
+||Water ||2 days|| — ||— ||
+
+Once you have explored the hex, clear it of monsters and dangerous hazards. The time needed to clear it depends on the nature
+of the threats; this step is usually handled by you completing adventures there to kill or drive out monsters.
+
+**Step 3—Claim the hex as yours**
+Once you have BP and have explored and cleared the hex, you can claim it. Spend 1 BP to do so; this represents setting up very basic infrastructure such as clearing paths, hiring patrols, setting up a tent city, and so on. This establishes the hex as part of your kingdom (or the beginning of your kingdom). 
+
+**Step 4—Prepare the site for construction.**
+To put a settlement on a claimed hex, you’ll need to prepare it. Depending on the site, this process may involve clearing trees, moving boulders, digging sanitation trenches, and so on. 
+
+If your settlement is in a hex containing a canal, lake, ocean, river, or similar large body of water, you must decide which of your settlement’s borders are water (riverbanks, lakeshores, or seashores) or land. Some types of buildings, such as Mills, Piers, and Waterfronts, must be adjacent to water.
+
+A new settlement consists of 1 district, represented by the District Grid map. Mark the four borders on the District Grid as land or water, as appropriate.
+
+**Step 5—Construct your first buildings.**
+Construct 1 building in your settlement and pay its BP cost. If this is your kingdom’s first settlement, you should start with an [[[Inn]]], [[[Shrine]]], [[[Monastery]]], or [[[Watchtower]]]. In addition, you may also purchase and construct one [[[House]]],
+[[[Mansion]]], [[[Noble Villa]]], or [[[Tenement]]]. If your first building is an [[[Inn]]], you must construct a [[[House]]] or [[[Tenement]]] next to it, as building an Inn requires an adjacent [[[House]]] or [[[Tenement]]]. When you complete these steps, you’ve founded your settlement! If this is your first settlement, it’s considered your kingdom’s capital city.
