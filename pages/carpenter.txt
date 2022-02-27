@@ -1,0 +1,7 @@
+title:Carpenter
+**Carpenter (30 BP, 2 Lots)**
+A building for the production of wooden objects and building materials.
+-----
+**Kingdom:** Economy +2
+**Limit:** Adjacent to a [[[Mill]]]; maximum 1 per city
+**Special:** Reduces the cost of all buildings by 1 BP
