@@ -52,6 +52,8 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Bridge]]]||6||1||No||-||-||-||No||
 ||[[[Brothel]]]||6||1||No||Adjacent to 1 [[[House]]]||-||-||No||
 ||[[[Bureau]]]||10||2||No||-||-||-||No||
+||[[[Butcher]]]||6||1||No||-||-||-||No||
+||[[[Carpenter]]]||30||2||No||Adjacent to [[[Mill]]], 1 per city||-||-||No||
 ||[[[Caster Tower]]]||30||1||No||-||-||-||Yes||
 ||[[[Castle]]]||54||4||Yes||1 per settlement||-||-||No||
 ||[[[Cathedral]]]||58||4||Yes||1 per settlement||-||-||Yes||
@@ -61,6 +63,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Dump]]]||4||1||No||Cannot be adjacent to [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]||-||-||No||
 ||[[[Everflowing Spring]]]||5||1||No||Settlement must have a building that can create medium magic items||-||-||No||
 ||[[[Exotic Artisan]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
+||[[[Fletcher]]]||6||1||No||-||-||-||No||
 ||[[[Foreign Quarter]]]||30||4||No||-||-||-||No||
 ||[[[Foundry]]]||16||2||Yes||Adjacent to water district border||-||-||No||
 ||[[[Garrison]]]||28||2||Yes||-||[[[Barracks]]]||-||No||
