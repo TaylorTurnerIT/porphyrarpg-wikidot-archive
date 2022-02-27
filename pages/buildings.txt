@@ -75,6 +75,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[House]]]||3||1||No||-||[[[Tenement]]]||-||No||
 ||[[[Inn]]]||10||1||No||Adjacent to [[[House]]]||-||-||No||
 ||[[[Jail]]]||14||1||No||-||-||-||No||
+||[[[Keep]]]||30||1||No||1 per settlement||-||-||-||No||
 ||[[[Library]]]||6||1||No||-||[[[Academy]]]||-||No||
 ||[[[Luxury Store]]]||28||1||No||-||[[[Shop]]]||[[[Magic Shop]]]||Yes||
 ||[[[Magic Shop]]]||68||1||No||Adjacent to 2 [[[House|Houses]]]||[[[Luxury Shop]]]||-||Yes||
@@ -92,6 +93,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Museum]]]||30||2||No||-||-||-||No||
 ||[[[Noble Villa]]]||24||2||Yes||-||[[[Mansion]]]||-||No||
 ||[[[Observatory]]]||12||1||No||-||-||-||No||
+||[[[Office of the City Guard]]]||8||1||No||-||-||-||No||
 ||[[[Orphanage]]]||6||1||No||-||-||-||No||
 ||[[[Palace]]]||108||4||Yes||-||-||-||No||
 ||[[[Park]]]||4||1||No||-||-||-||No||
@@ -108,6 +110,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Temple]]]||32||2||Yes||-||-||[[[Shrine]]]||Yes||
 ||[[[Tenement]]]||1||1||No||-||-||-||No||
 ||[[[Theater]]]||24||2||Yes||-||[[[Arena]]]||-||No||
+||[[[Town Commons]]]||4||1||No||-||-||-||No||
 ||[[[Town Hall]]]||22||2||Yes||-||-||-||No||
 ||[[[Trade Shop]]]||10||1||No||Adjacent to 1 [[[House]]]||-||[[[Guildhall]]]||No||
 ||[[[University]]]||78||4||Yes||-||[[[Academy]]]||-||Yes||
