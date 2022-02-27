@@ -31,9 +31,47 @@ If you fail by 4 or less, Unrest increases by 1; if you fail by 5 or more, Unres
 
 **Step 4—Modify Unrest:** Unrest increases by 1 for each kingdom attribute (Economy, Loyalty, or Stability) that is a negative number.
 
-The [[[Royal Enforcer]]] may attempt to reduce Unrest during this step (Loyalty Check).
+The [[[Royal Enforcer]]] may attempt to reduce Unrest during this step (Loyalty Check; if this check fails your Loyalty is decreased by 1).
 
 If the kingdom’s Unrest is 11 or higher, it loses 1 hex (the leaders choose which hex).
 
 If your kingdom’s Unrest ever reaches 20, the kingdom falls into anarchy. While in anarchy, your kingdom can take no action and treats all Economy, Loyalty, and Stability check results as 0. Restoring order once a kingdom falls into anarchy typically requires a number of quests and lengthy adventures by you and the other would-be leaders to restore the people’s faith in you.
+-----
+++ Edict Phase
+The Edict phase is when you make proclamations on expansion, improvements, taxation, holidays, and so on.
+
+**Step 1—Assign Leadership:** Assign PCs or NPCs to any vacant leadership roles or change the roles being filled by particular PCs or closely allied NPCs.
+
+**Step 2—Claim and Abandon Hexes:** For your kingdom to grow, you must claim additional hexes. You can only claim a hex that is adjacent to at least 1 other hex in your kingdom. Before you can claim it, the hex must first be explored, then cleared of monsters and dangerous hazards (see [[[Founding a Settlement]]]). Then, to claim the hex, spend 1 BP; this establishes the hex as part of your kingdom and increases your kingdom’s Size by 1. 
+
+||~ Kingdom Size||~ New Settlements[[footnote]] Instead of creating a new settlement, your kingdom may create a new army unit,
+expand or equip an existing army unit, or bring an existing army unit back to full strength. [[/footnote]]||~ New Buildings[[footnote]] 2 Upgrading a building (for example, from a Shrine to a Temple) or destroying a building counts toward this limit. The first [[[House]]], [[[Mansion]]], [[[Noble Villa]]], or [[[Tenement]]] your kingdom builds each turn does not count against this number. [[/footnote]]||~ Terrain Improvements||~ Hex Claims||
+||1-10||1||1||2||1||
+||11-25||1||2||3||2||
+||26-50||1||5||5||3||
+||51-100||2||10||7||4||
+||101-200||3||20||9||8||
+||200+||4||No limit||12||12||
+
+You may abandon any number of hexes to reduce your kingdom’s Size (which you may wish to do to manage Consumption). Doing so increases Unrest by 1 for each hex abandoned (or by 4 if the hex contained a settlement). This otherwise functions like losing a hex due to unrest (see Step 4 of the Upkeep phase).
+
+**Step 4—Build Terrain Improvements:** You may spend BP to build [[[terrain improvements]]] like [[[farm|Farms]]], [[[fort|Forts]]], [[[road|Roads]]], [[[Mine|Mines]]], and [[[quarry|Quarries]]]. You may also prepare a hex for constructing a settlement. Depending on the site, this may involve clearing trees, moving boulders, digging sanitation trenches, and so on.
+
+||~ Terrain||~ Exploration[[footnote]] Exploration time represents how many days a typical scouting party requires to explore a hex of this type. These times assume a party speed of 30 feet. [[/footnote]]||~ Preparation[[footnote]] Preparation time represents the months of labor (beginning with the current turn) required to prepare the hex for settlement. Construction of buildings can begin in the current month for settlements built on plains. [[/footnote]]||~ Preparation Cost[[footnote]] Preparation cost represents the BP cost to clear a hex of this type in preparation for founding a settlement. [[/footnote]]||
+||Cavern|| 3 days ||3 months|| 8 BP||
+||Coastline|| Special|| Special|| Special||
+||Desert ||2 days ||1 month ||4 BP||
+||Forest|| 2 days ||2 months ||4 BP||
+||Hills ||1 day ||1 month ||2 BP|| 
+||Jungle ||2 days ||4 months|| 12 BP||
+||Marsh ||3 days ||3 months ||8 BP||
+||Mountains|| 3 days|| 4 months|| 12 BP||
+||Plains ||1 day ||Immediate ||1 BP||
+||Water ||2 days|| — ||— ||
+
+**Step 5—Create and Improve Settlements:** You may create a settlement in a claimed hex (see [[[Founding a Settlement]]]). You may construct a [[[buildings|building]]] in any settlement in your kingdom. When a building is completed, apply its modifiers to your kingdom sheet. The first [[[House]]], [[[Mansion]]], [[[Noble Villa]]], or [[[Tenement]]] your kingdom builds each turn does not count against that limit.
+
+**Step 6—Create Army Units:** You may create, expand, equip, or repair army units (see [[[Mass Combat]]]).
+
+**Step 7—Issue Edicts:** Select or adjust your edict levels (see [[[Edicts]]]).
 -----
