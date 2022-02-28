@@ -42,6 +42,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Academy]]]||52||2||Yes||-||[[[Library]]]||[[[University]]]||Yes||
 ||[[[Alchemist Shop]]]||18||1||No||Adjacent to [[[House]]]||-||-||Yes||
 ||[[[Arena]]]||40||4||Yes||1 per settlement||[[[Theater]]]||-||No||
+||[[[Armory]]]||24||2||Yes||-||-||[[[Military Academy]]]||Yes||
 ||[[[Aviary]]]||6||1||No||-||-||-||No||
 ||[[[Baker]]]||6||1||No||-||-||-||No||
 ||[[[Bank]]]||28||1||No||-||-||-||No||
