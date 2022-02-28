@@ -1,0 +1,2 @@
+title:Improvement Demand
+**Improvement Demand (hex):** This event is identical to the [[[building demand]]] event, but the citizens want the construction or destruction of a terrain improvement in the hex.
