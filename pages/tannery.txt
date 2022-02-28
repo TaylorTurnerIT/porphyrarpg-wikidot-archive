@@ -4,4 +4,3 @@ A structure that prepares hides and leather.
 -----
 **Kingdom** Economy +1, Stability +1
 **Limit** Cannot be adjacent to [[[House]]], [[[Mansion]]], [[[Noble Villa]]], or [[[Tenement]]]
-**Settlement** Society –1
