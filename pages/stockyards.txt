@@ -5,4 +5,3 @@ Barns and pens that store herd animals and prepare them for nearby slaughterhous
 **Kingdom** Economy +1, Stability –1
 **Discount** [[[Stable]]], [[[Tannery]]]
 **Special** [[[Farm|Farms]]] in this hex or adjacent hexes reduce Consumption by 3 instead of 2
-**Settlement** Productivity +1
