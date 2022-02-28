@@ -1,0 +1,8 @@
+title:Inquisition
+**Inquisition (settlement, continuous):** Zealots mobilize public opinion against a particular race, religion, kingdom, behavior, or kingdom leader. Attempt a Loyalty check. 
+
+If you fail, the zealots run rampant; Loyalty and Stability are decreased by 2. Fame is reduced by 1.Your settlement suffers a -1 penalty to [[[Profession]]] checks, [[[Diplomacy]]] checks to gather information, and [[[Knowledge]]] checks when conducting research. 
+
+If you succeed, the zealots are somewhat suppressed; Loyalty and Stability decrease by 1. Your settlement suffers a -1 penalty to [[[Profession]]] checks, [[[Diplomacy]]] checks to gather information, and [[[Knowledge]]] checks when conducting research. 
+
+Two successful checks in a row end the event (if a check ends the event, no penalties from it occur that turn).
