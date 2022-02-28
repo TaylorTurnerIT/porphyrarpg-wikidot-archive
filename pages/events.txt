@@ -39,3 +39,47 @@ Some events impact the whole kingdom, while others are centered on a specific se
 ||76–85 ||[[[Natural blessing]]]||
 ||86–90 ||[[[New subjects]]]||
 ||91–100|| [[[Political calm]]]||
+
+||||~ **Dangerous Kingdom Events||
+||~ d%||~ Event||
+||01–05|| [[[Assassination attempt]]]||
+||06–18|| [[[Bandit activity]]]||
+||19–28|| [[[Feud]]]||
+||29–41|| [[[Food shortage]]]||
+||42–51 ||[[[Improvement demand]]]||
+||52–59 ||[[[Inquisition]]]||
+||60–64 ||[[[Large disaster]]]||
+||65–76|| [[[Monster attack]]]||
+||77–84 ||[[[Plague]]]||
+||85–92|| [[[Public scandal]]]||
+||93–100||[[[Smugglers]]]||
+
+
+||||~ **Beneficial Settlement Events**||
+||~ d% ||~ Event||
+||01–14|| [[[Boomtown]]]||
+||15–26|| [[[Discovery]]]||
+||27–40 ||[[[Justice prevails]]]||
+||41–46|| [[[Noblesse oblige]]]||
+||47–58|| [[[Outstanding success]]]||
+||59–66|| [[[Pilgrimage]]]||
+||67–72|| [[[Remarkable treasure]]]||
+||73–81|| [[[Unexpected find]]]||
+||82–93|| [[[Visiting celebrity]]]||
+||94–100|| [[[Wealthy immigrant]]]||
+
+||||~ **Dangerous Settlement Events**||
+||~ d%||~ Event||
+||01–10|| [[[Building demand]]]||
+||11–17|| [[[Crop failure]]]||
+||18–25|| [[[Cult activity]]]||
+||26–33|| [[[Drug den]]]||
+||34–41|| [[[Feud]]]||
+||42–49|| [[[Inquisition]]]||
+||50–54|| [[[Localized disaster]]]||
+||55–61|| [[[Monster attack]]]||
+||62–66|| [[[Plague]]]||
+||67–74|| [[[Sensational crime]]]||
+||75–80|| [[[Slavers]]]||
+||81–90|| [[[Squatters]]]||
+||91–100|| [[[Vandals]]]||
