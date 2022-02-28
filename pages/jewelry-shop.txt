@@ -1,0 +1,9 @@
+title:Jewelry Shop
+**Jewelry Shop (14 BP, 1 Lot)**
+A jewelry shop specializes in the creation of jewelry, timepieces, and the refinement of gemstones. 
+-----
+**Kingdom:** Economy +1
+**Limit:** Adjacent to 1 [[[House]]]
+**Upgrade to** [[[Luxury Shop]]]; **Upgrade from** [[[Shop]]]
+**Special:** value +1,000 gp
+**Magic Items:** 1 minor ring or wondrous item
