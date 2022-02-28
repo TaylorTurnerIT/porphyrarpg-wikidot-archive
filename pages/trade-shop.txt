@@ -6,4 +6,3 @@ A shop front for a tradesperson, such as a cobbler, rope maker, or wainwright.
 **Limit** Adjacent to 1 [[[House]]]
 **Upgrade To** [[[Guildhall]]]
 **Special** Base value +500 gp
-**Settlement** Productivity +1
