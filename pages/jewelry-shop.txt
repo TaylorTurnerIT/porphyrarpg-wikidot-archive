@@ -4,6 +4,6 @@ A jewelry shop specializes in the creation of jewelry, timepieces, and the refin
 -----
 **Kingdom:** Economy +1
 **Limit:** Adjacent to 1 [[[House]]]
-**Upgrade to** [[[Luxury Shop]]]; **Upgrade from** [[[Shop]]]
+**Upgrade to** [[[Luxury Store]]]; **Upgrade from** [[[Shop]]]
 **Special:** value +1,000 gp
 **Magic Items:** 1 minor ring or wondrous item
