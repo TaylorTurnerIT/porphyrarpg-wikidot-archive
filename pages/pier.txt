@@ -6,4 +6,3 @@ Warehouses and workshops for docking ships and handling cargo and passengers.
 **Limit** Adjacent to water district border
 **Upgrade To** [[[Waterfront]]]
 **Special** Base value +1,000 gp
-**Settlement** Crime +1
