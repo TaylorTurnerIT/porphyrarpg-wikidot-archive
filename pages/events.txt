@@ -10,7 +10,7 @@ Some events impact the whole kingdom, while others are centered on a specific se
 
 **Hiring Adventurers:** Once per Event phase, you can hire NPC adventurers to help deal with an event, gaining a bonus on one Economy, Loyalty, or Stability check made as part of that event. Adventurers of levels 1–2 grant a +2 bonus on the check and cost 4 BP; adventurers of levels 3–5 grant a +5 bonus on the check and cost 8 BP; adventurers of level 6+ (but never higher than your APL) grant a +10 bonus on the check and cost 16 BP. 
 
-||~ **Event Type and Danger Level**||
+||||~ **Event Type and Danger Level**||
 ||~ d%||~ Event||
 ||01–02|| [[[Natural blessing]]] and roll again^^1^^||
 ||03–04|| [[[Good weather]]] and roll again^^1^^||
@@ -26,7 +26,7 @@ Some events impact the whole kingdom, while others are centered on a specific se
 @@1@@ If the reroll indicates the same event, ignore the duplicate event and do not reroll again.
 @@2@@ If the reroll indicates the same event, the second event occurs elsewhere in the kingdom.
 
-||~ **Beneficial Kingdom Events**||
+||||~ **Beneficial Kingdom Events**||
 ||~ d%||~ Event||
 ||01–07 ||[[[Archaeological find]]]||
 ||08–12||[[[Diplomatic overture]]]||
