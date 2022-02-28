@@ -43,6 +43,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Alchemist Shop]]]||18||1||No||Adjacent to [[[House]]]||-||-||Yes||
 ||[[[Arena]]]||40||4||Yes||1 per settlement||[[[Theater]]]||-||No||
 ||[[[Armory]]]||24||2||Yes||-||-||[[[Military Academy]]]||Yes||
+||[[[Asylum]]]||15||2||No||-|-||[[[Hospital]]]||Yes||
 ||[[[Aviary]]]||6||1||No||-||-||-||No||
 ||[[[Baker]]]||6||1||No||-||-||-||No||
 ||[[[Bank]]]||28||1||No||-||-||-||No||
@@ -90,6 +91,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Mint]]]||30||1||No||-||-||-||No||
 ||[[[Moat]]]||2||0||No||Land district border||-||-||No||
 ||[[[Monastery]]]||16||2||No||-||-||-||No||
+||[[[Monster Pit]]]||20||4||Yes||-||-||[[[Arena]]]||No||
 ||[[[Monument]]]||6||1||No||-||-||-||No||
 ||[[[Museum]]]||30||2||No||-||-||-||No||
 ||[[[Noble Villa]]]||24||2||Yes||-||[[[Mansion]]]||-||No||
