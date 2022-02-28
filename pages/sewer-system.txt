@@ -5,4 +5,3 @@ An underground sanitation system that keeps the settlement clean, though it may 
 **Kingdom** Loyalty +1, Stability +2
 **Discount** Cistern, Dump
 **Limit** 1 per district
-**Settlement** Crime +1, Productivity +1
