@@ -1,0 +1,15 @@
+title:Smugglers
+**Smugglers (Continuous):** Unscrupulous merchants are subverting legitimate businesses. Attempt a Loyalty check and a Stability check, each with a penalty equal to the number of [[[pier|Piers]]], [[[waterfront|Waterfronts]]], and [[[trade-route|trade routes]]] in the kingdom. If you succeed at both checks, the smugglers are 
+stopped before your kingdom takes any penalties from the event. If you fail at one of the checks: 
+
+* Within the settlement individuals gain a 1d2 bonus to all [[[Deception]]] checks made against city officials and guards and to [[[Stealth]]] checks. 
+* While in the settlement individuals gain a +1 bonus to opposed [[Sense Motive]]] checks and a +1 bonus to [[[Sleight of Hand]]] checks.
+* The settlement gains a -3 penalty on [[[Profession]]] checks.
+* Treasury decreases by 1d3 BP, and the event is not continuous. 
+
+If you fail at both of the checks:
+
+* Within the settlement individuals gain a 1d4 bonus to all [[[Deception]]] checks made against city officials and guards and to [[[Stealth]]] checks. 
+* While in the settlement individuals gain a +1 bonus to opposed [[Sense Motive]]] checks and a +1 bonus to [[[Sleight of Hand]]] checks.
+* The settlement gains a -1d6 penalty on [[[Profession]]] checks.
+* Treasury decreases by 1d6 BP, and the event is continuous.
