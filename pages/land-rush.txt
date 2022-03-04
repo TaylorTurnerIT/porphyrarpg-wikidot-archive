@@ -1,0 +1,6 @@
+title:Land Rush
+**Land Rush:** Overeager settlers claim an unclaimed hex and construct a [[[Farm]]], [[[Mine]]], [[[Quarry]]], or [[[Sawmill]]] at their own expense, but are fighting over ownership. This hex is not part of your kingdom, so you gain no benefits from it. 
+
+Stability decreases by 1. The settlement gains a -1 penalty on [[[Profession]]] checks , [[[Deception]]] checks, and [[[Diplomacy]]] checks.
+
+Attempt a Loyalty check. If you succeed, Unrest increases by 1. If you fail, Unrest increases by 1d4. If you construct an identical improvement in an adjacent hex during your next Edict phase, remove this event’s changes to settlement skill checks.
