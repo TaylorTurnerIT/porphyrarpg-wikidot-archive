@@ -6,9 +6,9 @@ Alchemical weapons are designed to harm others, though they may have additional 
 
 **Proficiency:** Simple Weapons
 ||||||||||||||||~ Light Melee Weapons||
-||~ Name||~ Price||~ Dmg||~ Critical||~ Range||Weight||~ Type||~ Special||
+||~ Name||~ Price||~ Dmg||~ Critical||~ Range||~Weight||~ Type||~ Special||
 ||[[[Liquid blade]]]||40 gp|| 1d6 ||19–20/×2 ||— ||2 lbs.|| P ||[[[Fragile]]], see text||
 ||||||||||||||||~ One-handed Melee Weapons||
-||[[[[Flame fountain firework]]]|| 100 gp|| 1d8|| ×2 ||— ||— ||Fire|| See text||
+||[[[Flame fountain firework]]]|| 100 gp|| 1d8|| ×2 ||— ||— ||Fire|| See text||
 ||||||||||||||||~ Ranged Weapons||
 ||[[[Acid]]]|| 10 gp ||1d6 ||×2 ||10 ft.|| 1 lb.|| Acid|| Splash||
