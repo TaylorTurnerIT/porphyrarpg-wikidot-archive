@@ -2,33 +2,81 @@ title:Unikinesis
 **Universal**
 The following wild talents are available to all kineticists.
 -----
-**Simple Blasts**
-You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast.
-> **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts.
-> **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
-
-
-[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +simple-blast" separate="no"]]
+**Form Infusions**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +form-infusion9" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Composite Blasts**
-Composite blasts combine elements to form a new blast. When a kineticist gains a new element through expanded element, she gains access to all composite blasts for which she qualifies. Most composite blasts are either physical or energy blasts, like simple blasts.
-
-> **Physical composite blasts** deal an amount of damage equal to 2d6+2 + the kineticist's Constitution modifier, increasing by 2d6+2 for every 2 kineticist levels beyond 1st
-> **Energy composite blasts** deal an amount of damage equal to 2d6 + 1/2 the kineticist's Constitution modifier, increasing by 2d6 for every 2 kineticist levels beyond 1st.
-
-[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +composite-blast" separate="no"]]
+**Substance Infusion**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion1" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
------
-**Defense Wild Talents**
-A kineticist gains the defense wild talent from her primary element at 2nd level.
-
-[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +defense" separate="no"]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion2" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
-
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +substance-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 
 -----
 **Utility Wild Talents**
