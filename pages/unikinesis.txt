@@ -1,0 +1,42 @@
+title:Unikinesis
+**Universal**
+The following wild talents are available to all kineticists.
+
+-----
+**Utility Wild Talents**
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="unikinesis +utility9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
