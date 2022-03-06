@@ -1,0 +1,31 @@
+title:Lodging And Services
+**Lodging and Services**
+These prices are for lodging and services in a typical city or town.
+
+||~ Item||~ Price||
+||[[[Bath]]] (cold)|| 2 cp||
+||[[[Bath]]] (hot) ||6 cp||
+||[[[Bath]]] (public)|| 2 sp–1 gp||
+||[[[Companion]]] ||5 cp–10 gp||
+||[[[Doctor]]] ||1 gp||
+||[[[Footman]]] ||5 sp||
+||[[[Hireling]]] (untrained) ||1 sp per day||
+||[[[Hireling]]] (trained) ||3 sp per day||
+||[[[Inn stay]]] (poor) ||2 gp||
+||[[[Inn stay]]] (common)|| 5 sp||
+||[[[Inn stay]]] (good) ||2 gp||
+||[[[Inn suite]]] (small)|| 4 gp||
+||[[[Inn suite]]] (average)|| 16 gp||
+||[[[Inn suite]]] (luxurious) ||32 gp+||
+||[[[Laundry]]]|| 1 sp||
+||[[[Laundry]]] (magic)|| 1 gp||
+||[[[Lawyer]]] (novice)|| 5 sp||
+||[[[Lawyer]]] (competent)|| 3 gp||
+||[[[Lawyer]]] (experienced)|| 10 gp||
+||[[[Messenger]]]|| 2 cp per mile||
+||[[[Nurse]]]|| 7 sp||
+||[[[road-toll|Road]]] or gate toll|| 1 cp||
+||[[[Scribe]]] (text) ||1 gp||
+||[[[Scribe]]] (map) ||10 gp||
+||[[[Spellcasting-Service|Spellcasting]]|| caster level × spell level × 10 gp||
+||[[[Valet]]] ||1 gp||
