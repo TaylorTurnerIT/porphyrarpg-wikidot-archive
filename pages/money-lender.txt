@@ -1,0 +1,5 @@
+title:Money Lender
+**Moneylender (6 BP, 1 Lot)**
+A loan shark who will sign contracts to lend cash to the desperate. Defaulting or accumulating an unreasonable amount will result in repossession of goods or grim thugs paying the lendee a visit.
+**Kingdom**  Econ +1, Loyalty -1, Stability -1, Base Value + 1,000 
+**Special** private loans up to 1,000 per character level, payable at 1d10+10% return per game-time unit
