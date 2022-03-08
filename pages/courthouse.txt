@@ -1,0 +1,8 @@
+title:Courthouse
+**Courthouse (30 BP, 2 Lots)**
+An imposing building promoting law and order, where regulations are debated and enforced according to the law of the kingdom.
+-----
+**Kingdom** Fame +1, Loyalty +2, Unrest -2
+**Limit** 1 per settlement, must be adjacent to Jail or Monster Pit 
+**Upgrade from** [[[Barrister]]]
+**Special** Ruler may reroll one kingdom check per cycle.
