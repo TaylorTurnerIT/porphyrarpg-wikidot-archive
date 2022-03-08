@@ -1,0 +1,7 @@
+title:Labor Recruiter
+**Labor Recruiter (8 BP, 1 Lot)**
+An office run by those who recruit immigrants and those looking for work to come to the kingdom and fill positions. 
+-----
+**Kingdom** Economy +1, Unrest +1, Base Value +1,000 gp
+**Limit** must be adjacent to a [[[House]]]
+**Special** reduce the BP cost of hiring adventurers during the Event phase by 1 per recruiter station
