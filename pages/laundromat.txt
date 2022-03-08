@@ -1,0 +1,7 @@
+title:Laundromat
+**Laundromat (4 BP, 1 Lot)**
+A shop run by industrious launderers that rapidly and efficient clean clothes for citizens of the kingdom. 
+-----
+**Kingdom** Stability +1
+**Limit** adjacent to a house or Bathhouse
+**Special** adds to Stability check bonus during plague
