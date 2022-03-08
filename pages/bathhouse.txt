@@ -1,0 +1,7 @@
+title:Bathhouse
+**Bathhouse (10 BP, 1 Lot)**
+A facility that keeps pools of hot water for citizens to relax and bathe in.
+-----
+**Kingdom** Economy +1, Loyalty +1
+ **Limit** must be next to a water district or [[[Cistern]]]
+**Special** reduce Stability by 1 during plague event
