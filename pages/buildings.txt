@@ -56,11 +56,14 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Bureau]]]||10||2||No||-||-||-||No||
 ||[[[Butcher]]]||6||1||No||-||-||-||No||
 ||[[[Carpenter]]]||30||2||No||Adjacent to [[[Mill]]], 1 per city||-||-||No||
+||[[[Cartographer]]]||8||1||No||-||-||-||No||
 ||[[[Caster Tower]]]||30||1||No||-||-||-||Yes||
 ||[[[Castle]]]||54||4||Yes||1 per settlement||-||-||No||
 ||[[[Cathedral]]]||58||4||Yes||1 per settlement||-||-||Yes||
 ||[[[Cistern]]]||6||1||No||Cannot be adjacent to a [[[Dump]]], [[[Graveyard]]], [[[Stable]]], [[[Stockyards]]], or [[[Tannery]]]||-||-||No||
 ||[[[City Wall]]]||2||0||No||Land district border||-||-||No||
+||[[[Clinic]]]||10||1||No||-||-||[[[Hospital]]]||Yes||
+||[[[Coffee House]]]||6||No||-||-||-||No||
 ||[[[Crypt]]]||16||1||No||Adjacent to 1 [[[Graveyard]]]||-||-||Yes||
 ||[[[Dance Hall]]]||4||1||No||Adjacent to 1 [[[House]]]||-||-||No||
 ||[[[Dump]]]||4||1||No||Cannot be adjacent to [[[House]]], [[[Mansion]]], or [[[Noble Villa]]]||-||-||No||
