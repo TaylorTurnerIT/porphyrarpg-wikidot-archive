@@ -3,5 +3,5 @@ title:Printer
 An artisan possessing a primitive printing press that can make flyers, chapbooks, or larger works given time and supplies. 
 -----
 **Kingdom** Economy +1, Fame +1
-**Limit** adjacent to a house
+**Limit** adjacent to a [[[House]]]
 **Magic Items** 1 minor scroll
