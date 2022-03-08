@@ -76,6 +76,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Garrison]]]||28||2||Yes||-||[[[Barracks]]]||-||No||
 ||[[[Granary]]]||12||1||No||-||-||-||No||
 ||[[[Graveyard]]]||4||1||No||-||-||-||No||
+||[[[Garden of Dreams]]]||10||1||No||Not adjacent to [[[House]]], [[[Inn]]], or [[[Tavern]]]||-||-||Yes||
 ||[[[Guildhall]]]||34||2||Yes||-||[[[Trade Shop]]]||-||No||
 ||[[[Gunsmith]]]||14||1||No||-||-||-||No||
 ||[[[Herbalist]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
@@ -113,6 +114,7 @@ If you get overzealous in constructing a particular type of building in a settle
 ||[[[Park]]]||4||1||No||-||-||-||No||
 ||[[[Paved Streets]]]||24||0||No||-||-||-||No||
 ||[[[Pier]]]||16||1||No||Adjacent to water district border||-||[[[Waterfront]]]||No||
+||[[[Printer]]]||10||1||No||Adjacent to [[[House]]]||-||-||Yes||
 ||[[[Riddle Door]]]||6||0||No||Adjacent to 1 [[[City Wall]]]||-||-||No||
 ||[[[Sewer System]]]||24||0||Yes||1 per district||-||-||No||
 ||[[[Shop]]]||8||1||No||Adjacent to [[[House]]] or [[[Mansion]]]||-||[[[Luxury Store]]], [[[Market]]]||No||
