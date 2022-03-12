@@ -7,6 +7,8 @@ This site is a work-in-progress. Below are the number of changes each month and 
 
 Adding content is a slow process. 
 -----
+[[iframe http://porphyrarpg.wikidot.com/code-blocks/1 align="middle" frameborder="0" scrolling="no" width="360px" height="40px"]]
+
 [[code type="HTML"]]
 <HTML>
 <form action="http://www.google.com/cse" id="cse-search-box">
