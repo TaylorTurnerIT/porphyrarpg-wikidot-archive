@@ -9,8 +9,11 @@ Adding content is a slow process.
 -----
 
 [[code type="JavaScript"]]
+<body>
 <script async src="https://cse.google.com/cse.js?cx=682b32e4861a5c138"></script>
 <div class="gcse-search"></div>
+</body>
+
 [[/code]]
 
 -----
