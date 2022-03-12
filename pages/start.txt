@@ -21,7 +21,7 @@ Adding content is a slow process.
 <input type="submit" value="Google Search" /></td></tr>
 <tr><td align="center" style="font-size:75%">
 <input type="checkbox"  name="sitesearch"
- value="porphyrarpg.wikidot.com" checked /> Search Only wikidot.com<br />
+ value="porphyrarpg.wikidot.com" checked /> Search Only Porphyrarpg.wikidot.com<br />
 </td></tr></table>
 </div>
 
