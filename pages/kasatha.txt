@@ -1,0 +1,25 @@
+title:Kasatha
+**Kasatha Characters**[[footnote]] [[[People of the Stars]]] [[/footnote]]
+Kasathas are defined by their class levels—they do not possess racial Hit Dice. As a Kasatha, you have the following racial characteristics.
+
+* **+2 Dexterity, +2 Wisdom:** You are nimble and perceptive.
+* **Medium:** You are a Medium creature  and have no bonuses or penalties due to their size.
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Extraterrestrial:** You are a humanoid creature with the [[[extraterrestrial]]] subtype.
+* **Defensive Training (Ex):** You have a +2 dodge bonus to Armor Class.
+* **Desert Runner (Ex):** You have a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments.
+* **Desert Stride (Ex):** You move through nonmagical difficult terrain in desert environments at normal speed. 
+* **Jumper (Ex):** You are always considered to have a running start when attempting [[[Acrobatics]]] checks to jump.
+* **Multi-Armed (Ex):** You have four arms. One hand is considered its primary hand; all others are considered off hands. You can use any of your hands for other purposes that require free hands.
+* **Stalker (Ex):** [[[Perception]]] and [[[Stealth]]] are class skills for you.
+* **Languages:** You speak Common and Kasatha. A kasatha with a high Intelligence score can choose from the following: Dwarven, Draconic, Gnoll, Orc, and Sphinx.
+-----
+**Kasatha Archetypes**
+[[module ListPages category="*" order="title" perPage="150" tags="archetype +kasatha" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +kasatha" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
