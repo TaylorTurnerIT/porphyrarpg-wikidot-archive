@@ -14,12 +14,17 @@ Kasathas are defined by their class levels—they do not possess racial Hit Dice
 * **Stalker (Ex):** [[[Perception]]] and [[[Stealth]]] are class skills for you.
 * **Languages:** You speak Common and Kasatha. A kasatha with a high Intelligence score can choose from the following: Dwarven, Draconic, Gnoll, Orc, and Sphinx.
 -----
-**Kasatha Archetypes**
+**Archetypes**
 [[module ListPages category="*" order="title" perPage="150" tags="archetype +kasatha" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Race Traits**
 [[module ListPages category="*" order="title" perPage="150" tags="race-trait +kasatha" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Weapons**
+[[module ListPages category="*" order="title" perPage="150" tags="weapon +kasatha" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
