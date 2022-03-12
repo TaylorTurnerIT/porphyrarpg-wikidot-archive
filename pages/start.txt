@@ -7,9 +7,6 @@ This site is a work-in-progress. Below are the number of changes each month and 
 
 Adding content is a slow process. 
 -----
-[[code]]
-[!--
-
 [[code type="html"]]
 <html>
   <body>
@@ -33,7 +30,5 @@ Adding content is a slow process.
   </body>
 </html>
 [[/code]]
-
---]
 -----
 **Notation Change:** Spells that allowed saving throws or spell resistance but are considered harmless will no longer have saving throw or spell resistances listed. It is a was of space to include them.
