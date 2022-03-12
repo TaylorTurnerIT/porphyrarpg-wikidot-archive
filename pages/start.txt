@@ -6,12 +6,12 @@ This site is a work-in-progress. Below are the number of changes each month and 
 [[/module]]
 
 Adding content is a slow process. 
------
+[!--
 [[code type="html"]]
 <html>
   <body>
 
-<form method="get" action="http://www.google.com/search" target="google_window">
+<form method="get" action="http://www.google.com/search">
 
 <div style="border:1px solid #468259;padding:4px;width:20em;">
 <table border="0" cellpadding="0">
@@ -30,6 +30,7 @@ Adding content is a slow process.
   </body>
 </html>
 [[/code]]
+--]
 [[iframe http://porphyrarpg.wikidot.com/start/code/1 frameborder="0" scrolling="no" width="350px" height="75px"]]
 
 -----
