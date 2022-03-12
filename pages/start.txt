@@ -10,8 +10,7 @@ Adding content is a slow process.
 [[code type="HTML"]]
 <HTML>
 <script async src="https://cse.google.com/cse.js?cx=0231930789411b6e4"></script>
-<div class="gcse-search"></div>
-</HTML>
+<div class="gcse-search"></div></HTML>
 [[/code]]
 -----
 **Notation Change:** Spells that allowed saving throws or spell resistance but are considered harmless will no longer have saving throw or spell resistances listed. It is a was of space to include them.
