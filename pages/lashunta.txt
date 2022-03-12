@@ -16,3 +16,18 @@ Lashunta are defined by their class levels—they do not have racial Hit Dice. A
 * **Limited Telepathy (Su):** You are able to mentally communicate with any creature within 30 feet with whom she shares a language. This is otherwise identical  to [[[telepathy]]].
 * **Knowledgeable:** You gain a +2 racial bonus to any three [[[Knowledge]]] skills.
 * **Languages:** You begin play speaking Elven and Lashunta. Lashunta with high Intelligence scores can choose any languages (except secret languages, such as Druidic).
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="150" tags="archetype +lashunta" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Feats**
+[[module ListPages category="*" order="title" perPage="150" tags="feat +lashunta" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +lashunta" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
