@@ -2,8 +2,7 @@ title:Android
 **Android Characters**
 Androids are defined by their class levels—they do not have racial Hit Dice. As an android, you have the following racial characteristics. 
 
-* **+2 Dexterity, +2 Intelligence, –2 Charisma:** You have swift reflexes and are very intelligent, but
-they have difficulty relating to others. 
+* **+2 Dexterity, +2 Intelligence, –2 Charisma:** You have swift reflexes and are very intelligent, but they have difficulty relating to others. 
 * **Constructed (Ex):** For the purposes of effects targeting creatures by type, you count as both a humanoid and a construct. You gain a +4 racial bonus on all saving throws against mind, paralysis, poison, and stun effects; are not subject to fatigue or exhaustion; and are immune to disease and sleep effects. You can never gain morale bonuses, and are immune to fear effects and all emotion effects.
 * **Medium:** You are a Medium creature with no bonuses or penalties due to your size.
 * **Normal Speed:** You have a base speed of 30 feet.
@@ -11,3 +10,13 @@ they have difficulty relating to others.
 * **Emotionless (Ex):** You have problems processing emotions properly, and thus take a –4 penalty on [[[Sense Motive]]] checks.
 * **Nanite Surge (Ex):** Your body is infused with nanites. Once per day as an immediate action, you can cause his nanites to surge, granting you a bonus equal to 3 + the android’s character level on any one d20 roll; this ability must be activated before the roll is made. When you use this power, your circuitry-tattoos glow with light equivalent to that of a torch for 1 round.
 * **Languages:** You begin play speaking Common. Androids with high Intelligence scores can choose any languages (except secret languages, such as Druidic).
+-----
+**Race Feats**
+[[module ListPages category="*" order="title" perPage="150" tags="general +android" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Race Traits**
+[[module ListPages category="*" order="title" perPage="150" tags="race-trait +android" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
