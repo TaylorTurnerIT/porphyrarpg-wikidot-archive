@@ -9,6 +9,7 @@ Adding content is a slow process.
 -----
 [[code type="HTML"]]
 <HTML>
+<form action="http://www.google.com/cse" id="cse-search-box">
 <script async src="https://cse.google.com/cse.js?cx=0231930789411b6e4"></script>
 <div class="gcse-search"></div>
 </HTML>
