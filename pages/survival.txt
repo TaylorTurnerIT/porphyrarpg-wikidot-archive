@@ -10,7 +10,7 @@ You are skilled at surviving in the wild and at navigating in the wilderness. Yo
 ||15||	Keep from getting lost or avoid natural hazards, such as quicksand.||
 ||15	||Predict the weather up to 24 hours in advance. For every 5 points by which your Survival check result exceeds 15, you can predict the weather for one additional day in advance.||
 
-**Follow Tracks:** To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow. If you are not trained in this skill, you can make untrained checks to find tracks, but you can follow them only if the DC for the task is 10 or lower. Alternatively, you can use the Perception skill to find a footprint or similar sign of a creature’s passage using the same DCs, but you can’t use Perception to follow tracks, even if someone else has already found them.
+**Follow Tracks:** To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow. Alternatively, you can use the [[[Perception]]] skill to find a footprint or similar sign of a creature’s passage using the same DCs, but you can’t use [[[Perception]]] to follow tracks, even if someone else has already found them.
 
 You move at half your normal speed while following tracks (or at your normal speed with a –5 penalty on the check, or at up to twice your normal speed with a –20 penalty on the check). The DC depends on the surface and the prevailing conditions, as given on the table.
 
