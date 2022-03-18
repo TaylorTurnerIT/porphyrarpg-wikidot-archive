@@ -26,7 +26,7 @@ All of the following are class features of the ranger.
 
 **Favored Enemy (Ex):** At 1st level, each day you may select a creature type to act as a favored enemy. You gain a +2 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and [[[Survival]]] checks against your favored enemy. Likewise, you get a +2 bonus on weapon attack and damage rolls against them. You may change your selected creature type each morning as you prepare for the day of adventure.
 
-At 5th level and every five levels thereafter (10th, 15th, and 20th level), you may select an additional favored enemy each morning to a maximum of four favoured enemies at 20th level. In addition, at each such interval, the bonus against any one of the favored enemy increases by +2.
+At 5th level and every five levels thereafter (10th, 15th, and 20th level), you may select an additional favored enemy each morning to a maximum of four favoured enemies at 20th level. In addition, at each such interval, the bonus against bonus against a favoured enemy increases by +2. At 10th level the first enemy will have a +4 bonus and the second chosen enemy will have a +2 bonus. At 15th level the bonuses are +6/+4/+2 respectively and at 20th level they are +8/+6/+4/+2.
 
 If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype.
 
