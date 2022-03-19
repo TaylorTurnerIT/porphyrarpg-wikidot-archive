@@ -19,13 +19,17 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||3rd||	+3||	+3||	+3||	+1||	1st favored terrain, bonus feat, scuffle (+2d4)	||—||	—||	—||	—||
 ||4th||	+4||	+4||	+4||	+1||	Hunter tactic, scuffle (+2 AC)||	0||	—	||—	||—||
 ||5th	||+5	||+4||	+4||	+1||	Favoured enemy (+4/+2), scuffle (+3d4)||	1||	—	||—	||—||
-||6th	||+6||	+5||	+5||	+2||	Combat style feat, shift quickly||1	||—	||—	||—||
+||6th	||+6||	+5||	+5||	+2||	Combat style feat, shift quickly (10 ft.)||1	||—	||—	||—||
 ||7th	||+7||	+5||	+5||	+2||	Scuffle (+4d4), terrain stride	||1	||0	||—	||—||
 ||8th	||+8||+6||+6||+2||2nd favored terrain, scuffle (+3 AC), swift tracker, ||1||1||	—||	—||
 ||9th||	+9||+6||+6||+3||Bonus feat, evasion, scuffle (+5d4)||2||1||—||—||
 ||10th||+10||+7||+7||+3||Combat style feat, favoured enemy (+6/+4/+2)||2||1||0||—||
-||11th||+11||	+7||	+7||	+3||	Quarry, scuffle (+6d4)||	2||1||1||—||
-
+||11th||+11||	+7||	+7||	+3||	Quarry, scuffle (+6d4), shift quickly (15 ft.)||	2||1||1||—||
+||12th||+12||+8||+8||	+4||Camouflage, scuffle (+4 AC)||2||2||1||—||
+||13th||+13||+8||+8||+4||3rd favored terrain, scuffle (+7d4)||3||2||1||0||
+||14th||+14||+9||+9||+4||Combat style feat||3||2||1||1||
+||15th||+15||+9||+9||+5||Bonus feat, favored enemy	 (+8/+6/+4/+2), scuffle (+8d4)||3||2||2||1||
+||16th||+16||+10||+10||+5||Improved evasion, scuffle (+4 AC), shift quickly (20 ft.)||3||3||2||1||
 
 **Class Features**
 All of the following are class features of the ranger.
@@ -87,6 +91,8 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
 
 **Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
+
+**Shift Quickly (Ex):** At 6th level, you can now move 10 ft. as a "5 ft. step". Additionally, when you are in your favoured terrain your 5 ft. step is not hampered by darkness or difficult terrain. The length of your 5 ft. step increases by 5 ft. at levels 11 and 16. 
 
 **Evasion (Ex):** At 9th level, you can avoid even magical and unusual attacks with great agility. If you makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead takes no damage. Evasion can be used only if you are wearing light armor, medium armor, or no armor. If you are helpless, you do not gain the benefit of evasion.
 
