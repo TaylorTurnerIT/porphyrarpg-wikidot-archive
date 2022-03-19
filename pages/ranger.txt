@@ -16,12 +16,12 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||||||||||||~ ||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st||	+1||	+2||	+2||	+0||1st favored enemy +2, scuffle (+1d4, +1 AC), track||—||—||—||—||
 ||2nd||	+2||	+3||	+3||	+0	||Combat style feat||	—	||—	||—	||—||
-||3rd||	+3||	+3||	+3||	+1||	Bonus feat, 1st favored terrain	||—||	—||	—||	—||
-||4th||	+4||	+4||	+4||	+1||	Hunter Tactic||	0||	—	||—	||—||
-||5th	||+5	||+4||	+4||	+1||	Favoured enemy (+4/+2)||	1||	—	||—	||—||
+||3rd||	+3||	+3||	+3||	+1||	1st favored terrain, bonus feat, scuffle (+2d4)	||—||	—||	—||	—||
+||4th||	+4||	+4||	+4||	+1||	Hunter tactic, scuffle (+2 AC)||	0||	—	||—	||—||
+||5th	||+5	||+4||	+4||	+1||	Favoured enemy (+4/+2), scuffle (+3d4)||	1||	—	||—	||—||
 ||6th	||+6||	+5||	+5||	+2||	Combat style feat, shift quickly||1	||—	||—	||—||
-||7th	||+7||	+5||	+5||	+2||	Terrain stride	||1	||0	||—	||—||
-||8th	||+8||+6||+6||+2||Swift tracker, 2nd favored terrain||1||1||	—||	—||
+||7th	||+7||	+5||	+5||	+2||	Scuffle (+4d4), terrain stride	||1	||0	||—	||—||
+||8th	||+8||+6||+6||+2||2nd favored terrain, scuffle (+3 AC), swift tracker, ||1||1||	—||	—||
 
 
 **Class Features**
