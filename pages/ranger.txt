@@ -42,10 +42,11 @@ If the ranger chooses humanoids or outsiders as a favored enemy, he must also ch
 **Combat Style Feat (Ex):** At 2nd level, you must select one combat styles to pursue. Your expertise manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. You can choose feats from your selected combat style, even if you do not have the normal prerequisites.
 
 [[module ListPages category="*" order="title" perPage="250" tags="combat-style" separate="no"]]
-* [[[%%name%%|%%title%%]]]
+# [[[%%name%%|%%title%%]]]
 [[/module]]
 
 The benefits of the your chosen style feats apply only when you wear light, medium, or no armor. Once you select a combat style, it cannot be changed.
+
 
 **Bonus Feat:** At 3rd level, you gain a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat or General feats.
 
