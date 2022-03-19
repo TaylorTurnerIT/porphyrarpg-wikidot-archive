@@ -84,19 +84,12 @@ To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + 
 
 Like other spellcasters, you can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on your class table. In addition, you receive bonus spells per day if you have a high Wisdom score. When the class table indicates that you get 0 spells per day of a given spell level, you gain only the bonus spells you would be entitled to based on your Wisdom score for that spell level.
 
-
-
-
-**Shift Quickly (Ex):** At 6th level, you may move up to 10 ft. during a “5 ft. step”. This altered 5-ft. step still does not draw attacks of opportunity. You are not hampered by darkness or difficult terrain while taking this 5 ft. step if you are in your favoured terrain. 
-
-
-**Terrain Stride (Ex):** Starting at 7th level, you may move through any sort of natural hazard at your normal speed and without taking damage or suffering any other impairment when in your favoured terrain.
-
-Hazards that are enchanted or magically manipulated to impede movement still affect you. 
-
-**Swift Tracker (Ex):** Beginning at 8th level, you can move at your normal speed while using [[[Survival]]] to follow tracks without taking the normal –5 penalty. He takes only a –10 penalty (instead of the normal –20) when moving at up to twice normal speed while tracking.
-
-
 You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
 
 **Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
+
+**Evasion (Ex):** At 9th level, you can avoid even magical and unusual attacks with great agility. If you makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead takes no damage. Evasion can be used only if you are wearing light armor, medium armor, or no armor. If you are helpless, you do not gain the benefit of evasion.
+
+**Quarry (Ex):** At 11th level, you can, as a standard action, denote one target within your line of sight as your quarry. Whenever you are following the tracks of your quarry, you can take 10 on your [[[Survival]]] skill checks while moving at normal speed, without penalty. In addition, you receive a +2 insight bonus on attack rolls made against your quarry, and all critical threats are automatically confirmed. You can have no more than one quarry at a time and the creature's type must correspond to one of your favored enemy types. You can dismiss this effect at any time as a free action, but you cannot select a new quarry for 24 hours. If you sees proof that your quarry is dead or captured, you can select a new quarry after waiting 1 hour.
+
+**Camouflage (Ex):** At 12th level, you can use the [[[Stealth]]] skill to hide in any of your favoured terrains, even if the terrain doesn't grant cover or concealment.
