@@ -67,3 +67,21 @@ If a specific terrain falls into more than one category of favored terrain, the 
 [[module ListPages category="*" order="title" perPage="250" tags="ranger-tactic" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Spells (Wis):** You have learned that knowing a little bit of magic can be a huge benefit went hunting your foes. Upon reaching 4th level, you gain the ability to cast a small number of spells as indicated on your class table. Your spell list is made up of all simple and complex spells drawn from four spell descriptors based on one of the following spellcasting traditions. You must select one of the following traditions to study. Evocation spells, exotic spells, and any spell of 5th level or higher are never on your spell list. 
+
+||~ Spellcasting Tradition||~ Access to the following descriptors||
+||Black||Acid, Earth, Healing, Vermin||
+||Red||Animal, Fire, Healing, Summon ||
+||Green||Disease, Healing, Water, Wood||
+||White||Air, Fear, Healing, Mind||
+
+To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Wisdom modifier.
+
+> Your caster check is equal to: d20 + (ranger level – 3) + Wisdom modifier.
+
+Like other spellcasters, you can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on your class table. In addition, you receive bonus spells per day if you have a high Wisdom score. When the class table indicates that you get 0 spells per day of a given spell level, you gain only the bonus spells you would be entitled to based on your Wisdom score for that spell level.
+
+You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
+
+**Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
