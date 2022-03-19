@@ -21,7 +21,10 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||5th	||+5	||+4||	+4||	+1||	Favoured enemy (+4/+2), scuffle (+3d4)||	1||	—	||—	||—||
 ||6th	||+6||	+5||	+5||	+2||	Combat style feat, shift quickly||1	||—	||—	||—||
 ||7th	||+7||	+5||	+5||	+2||	Scuffle (+4d4), terrain stride	||1	||0	||—	||—||
-||8th	||+8||+6||+6||+2||2nd favored terrain, scuffle (+3 AC), swift tracker ||1||1||	—||	—||
+||8th	||+8||+6||+6||+2||2nd favored terrain, scuffle (+3 AC), swift tracker, ||1||1||	—||	—||
+||9th||	+9||+6||+6||+3||Bonus feat, evasion, scuffle (+5d4)||2||1||—||—||
+||10th||+10||+7||+7||+3||Combat style feat, favoured enemy (+6/+4/+2)||2||1||0||—||
+||11th||+11||	+7||	+7||	+3||	Quarry, scuffle (+6d4)||	2||1||1||—||
 
 
 **Class Features**
@@ -47,8 +50,7 @@ If the ranger chooses humanoids or outsiders as a favored enemy, he must also ch
 
 The benefits of the your chosen style feats apply only when you wear light, medium, or no armor. Once you select a combat style, it cannot be changed.
 
-
-**Bonus Feat:** At 3rd level, you gain a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat or General feats.
+**Bonus Feat:** At 3rd level, you gain a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat or General feats. You may select another bonus feat at 9th level and 15th level.
 
 **Favoured Terrain (Ex):** At 3rd level, you may select a type of terrain from the Favoured Terrains table. You gain a +2 bonus on initiative checks and [[[Heal]]], [[[Knowledge]]] (geography), [[[Perception]]], [[[Stealth]]], and [[[Survival]]] skill checks when he is in this terrain. You can make heal checks in your favoured terrain without using a [[[healing kit]]]. When you are traveling through your favored terrain you normally leave no trail and cannot be tracked (though he may leave a trail if you so choose).
 
@@ -85,11 +87,3 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
 
 **Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
-
-**Shift Quickly (Ex):** At 6th level, you may move up to 10 ft. during a “5 ft. step”. This altered 5-ft. step still does not draw attacks of opportunity. You are not hampered by darkness or difficult terrain while taking this 5 ft. step if you are in your favoured terrain. 
-
-**Terrain Stride (Ex):** Starting at 7th level, you may move through any sort of natural hazard at your normal speed and without taking damage or suffering any other impairment when in your favoured terrain.
-
-Hazards that are enchanted or magically manipulated to impede movement still affect you. 
-
-**Swift Tracker (Ex):** Beginning at 8th level, you can move at your normal speed while using [[[Survival]]] to follow tracks without taking the normal –5 penalty. He takes only a –10 penalty (instead of the normal –20) when moving at up to twice normal speed while tracking.
