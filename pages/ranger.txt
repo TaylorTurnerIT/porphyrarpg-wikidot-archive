@@ -30,6 +30,10 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||14th||+14||+9||+9||+4||Combat style feat||3||2||1||1||
 ||15th||+15||+9||+9||+5||Bonus feat, favored enemy	 (+8/+6/+4/+2), scuffle (+8d4)||3||2||2||1||
 ||16th||+16||+10||+10||+5||Improved evasion, scuffle (+4 AC), shift quickly (20 ft.)||3||3||2||1||
+||17th||+17||+10||+10||+5||Hide in plain sight, scuffle (+9d4)||4||3||2||1||
+||18th||+18||+11||+11||+6||	4th favored terrain, combat style feat||4||3||2||2||
+||19th||+19||+11||+11||+6||Improved quarry, scuffle (+10d4)||4||3||3||2||
+||20th||+20||+12||+12||+6||Favoured enemy (+10/+8/+6/+4/+2), master hunter, scuffle (+5 AC)||4||4||3||3||
 
 **Class Features**
 All of the following are class features of the ranger.
@@ -99,3 +103,5 @@ You must spend 1 hour per day in quiet meditation to regain your daily allotment
 **Quarry (Ex):** At 11th level, you can, as a standard action, denote one target within your line of sight as your quarry. Whenever you are following the tracks of your quarry, you can take 10 on your [[[Survival]]] skill checks while moving at normal speed, without penalty. In addition, you receive a +2 insight bonus on attack rolls made against your quarry, and all critical threats are automatically confirmed. You can have no more than one quarry at a time and the creature's type must correspond to one of your favored enemy types. You can dismiss this effect at any time as a free action, but you cannot select a new quarry for 24 hours. If you sees proof that your quarry is dead or captured, you can select a new quarry after waiting 1 hour.
 
 **Camouflage (Ex):** At 12th level, you can use the [[[Stealth]]] skill to hide in any of your favoured terrains, even if the terrain doesn't grant cover or concealment.
+
+**Improved Evasion (Ex):** At 16th level, your evasion improves. This ability works like evasion, except that while you still takes no damage on a successful Reflex saving throw against attacks, you only half damage on a failed save. You do not gain the benefit of improved evasion when helpless.
