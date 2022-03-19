@@ -33,3 +33,11 @@ If the ranger chooses humanoids or outsiders as a favored enemy, he must also ch
 **Scuffle (Ex):** You rely on moving around in combat to confuse and surprise opponents. You deal an extra 1d4 points of damage on all attacks when you move 10 ft or more from your starting position in a round. This damage increases by 1d4 every other ranger level.   Additionally, when you are moving more than 10 ft. in a round you can a +1 circumstance bonus to your AC during your movement. This bonus increases by one at levels 4, 8, 12, 16, and 20. 
 
 **Track (Ex):** You add half your level (minimum 1) to [[[Survival]]] skill checks made to follow tracks and to [[[Perception]]] checks to avoid hazards and traps while following tracks.
+
+**Combat Style Feat (Ex):** At 2nd level, you must select one combat styles to pursue. Your expertise manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. You can choose feats from your selected combat style, even if you do not have the normal prerequisites.
+
+[[module ListPages category="*" order="title" perPage="250" tags="combat-style" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+The benefits of the your chosen style feats apply only when you wear light, medium, or no armor. Once you select a combat style, it cannot be changed.
