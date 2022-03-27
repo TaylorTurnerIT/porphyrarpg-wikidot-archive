@@ -17,7 +17,7 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||1st||	+1||	+2||	+2||	+0||1st favored enemy +2, scuffle (+1d4, +1 AC), track||—||—||—||—||
 ||2nd||	+2||	+3||	+3||	+0	||Combat style feat||	—	||—	||—	||—||
 ||3rd||	+3||	+3||	+3||	+1||	1st favored terrain, bonus feat, scuffle (+2d4)	||—||	—||	—||	—||
-||4th||	+4||	+4||	+4||	+1||	Hunter tactic, scuffle (+2 AC)||	0||	—	||—	||—||
+||4th||	+4||	+4||	+4||	+1||	Ranger tactic, scuffle (+2 AC)||	0||	—	||—	||—||
 ||5th	||+5	||+4||	+4||	+1||	Favoured enemy (+4/+2), scuffle (+3d4)||	1||	—	||—	||—||
 ||6th	||+6||	+5||	+5||	+2||	Combat style feat, shift quickly (10 ft.)||1	||—	||—	||—||
 ||7th	||+7||	+5||	+5||	+2||	Scuffle (+4d4), terrain stride	||1	||0	||—	||—||
@@ -72,7 +72,7 @@ If a specific terrain falls into more than one category of favored terrain, the 
 ||Mountains||Plains||Planes (pick 2)||Ruins||
 ||Underground||Urban||Void||
 
-**Ranger Tactic (Ex):** At 4th level, you develop a specialized fighting style known as your ranger tactic.  There are many different forms of hunter tactics. Once a form has been chosen it cannot be changed.
+**Ranger Tactic (Ex):** At 4th level, you develop a specialized fighting style known as your ranger tactic.  There are many different forms of ranger tactics. Once a form has been chosen it cannot be changed.
 
 [[module ListPages category="*" order="title" perPage="250" tags="ranger-tactic" separate="no"]]
 * [[[%%name%%|%%title%%]]]
