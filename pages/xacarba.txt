@@ -1,4 +1,5 @@
 title:Xacarba
+[[f>image Xacarba-C.png size="medium" title="Art by Gary Dupuis"]]
 **Xacarba (CR 15)**[[footnote]] [[[Bestiary 2]]] [[/footnote]]
 Gargantuan [[[outsider]]]
 **Init** 19; **Senses** [[[arcane sight]]], [[[darkvision]]], [[[detect creature]]], [[[scent]]], [[[true seeing]]]; **Notice** 39
@@ -25,7 +26,7 @@ __Statistics__
 **Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Power Attack]]], [[[Spring Attack]]], [[[Vital Strike]]]
 **Skills** [[[Acrobatics]]] +28, [[[Deception]]] +30, [[[Diplomacy]]] +30, [[[Intimidate]]] +32, [[[Knowledge]]] (arcana) +31, [[[Knowledge]]] (history) +31, [[[Knowledge]]] (planes) +31, [[[Linguistics]]] +31, [[[Sense Motive]]] +29, [[[Spellcraft]]] +31, [[[Use Magic Device]]] +30
 **Languages** Abyssal, Common, Draconic plus 20 others; [[[telepathy]]]
-**SQ **change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to [[[Deception]]] checks; [[[alter self]]])
+**SQ** change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to [[[Deception]]] checks; [[[alter self]]])
 __Ecology__
 **Environment** [[[Realms Beyond]]] ([[Abyss]]])
 **Organization** solitary
