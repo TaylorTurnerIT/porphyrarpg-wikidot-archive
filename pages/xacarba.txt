@@ -15,7 +15,7 @@ __Offense__
 **Space** 20 ft.; **Reach** 15 ft.
 **Special Attacks** [[[constrict]]] (2d6+9), redirect spell
 **Spell-Like Abilities** (CL 20th; caster check +27)
-Constant—[[[arcane sight]]], [[[detect creatures]]], [[[true seeing]]]
+Constant—[[[arcane sight]]], [[[detect creature]]], [[[true seeing]]]
 At will—[[[detect thoughts]]] (W-DC 19), [[[greater teleport]]], [[[invisibility]]], [[[suggestion]]] (W-DC 20)
 3/day—[[[charm monster]]] (W-DC 21), [[[scrying]]] (W-DC 21), [[[symbol of pain]]] (F-DC 22), [[[touch of idiocy]]], [[[vision]]]
 1/day—[[[summon]]] (level 5, 1 [[[hezrou]]] or 1d4 [[[succubi]]], 50%)
@@ -28,7 +28,7 @@ __Statistics__
 **Languages** Abyssal, Common, Draconic plus 20 others; [[[telepathy]]]
 **SQ** change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to [[[Deception]]] checks; [[[alter self]]])
 __Ecology__
-**Environment** [[[Realms Beyond]]] ([[Abyss]]])
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
 **Organization** solitary
 **Treasure Value** 19,500 gp
 __Special Abilities__
