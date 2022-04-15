@@ -1,0 +1,40 @@
+title:Xacarba
+**Xacarba (CR 15)**[[footnote]] [[[Bestiary 2]]] [[/footnote]]
+Gargantuan [[[outsider]]]
+**Init** 19; **Senses** [[[arcane sight]]], [[[darkvision]]], [[[detect creature]]], [[[scent]]], [[[true seeing]]]; **Notice** 39
+__Defense__
+**AC** 31, flat-footed 25; +4 vs. AoO; **SR** 27 
+(+5 Dex, +1 dodge, +19 natural, –4 size)
+**HP** 210 (20d10+100)
+**Fort** +13, **Ref** +19, **Will** +20
+**DR** 10/[[[geranite]]]; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+__Offense__
+**Speed** 40 ft., climb 20 ft.
+**Melee** bite +25 (3d8+9 plus poison), 3 tail slaps +25 (2d8+9 plus [[[grab]]])
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** [[[constrict]]] (2d6+9), redirect spell
+**Spell-Like Abilities** (CL 20th; caster check +27)
+Constant—[[[arcane sight]]], [[[detect creatures]]], [[[true seeing]]]
+At will—[[[detect thoughts]]] (W-DC 19), [[[greater teleport]]], [[[invisibility]]], [[[suggestion]]] (W-DC 20)
+3/day—[[[charm monster]]] (W-DC 21), [[[scrying]]] (W-DC 21), [[[symbol of pain]]] (F-DC 22), [[[touch of idiocy]]], [[[vision]]]
+1/day—[[[summon]]] (level 5, 1 [[[hezrou]]] or 1d4 [[[succubi]]], 50%)
+__Statistics__
+**Str** 29, **Dex** 21, **Con** 21, **Int** 26, **Wis** 22, **Cha** 24
+**Base Atk** +20; **CMB** +33; **CMD** 49 (can't be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Power Attack]]], [[[Spring Attack]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +28, [[[Deception]]] +30, [[[Diplomacy]]] +30, [[[Intimidate]]] +32, [[[Knowledge]]] (arcana) +31, [[[Knowledge]]] (history) +31, [[[Knowledge]]] (planes) +31, [[[Linguistics]]] +31, [[[Sense Motive]]] +29, [[[Spellcraft]]] +31, [[[Use Magic Device]]] +30
+**Languages** Abyssal, Common, Draconic plus 20 others; [[[telepathy]]]
+**SQ **change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to [[[Deception]]] checks; [[[alter self]]])
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[Abyss]]])
+**Organization** solitary
+**Treasure Value** 19,500 gp
+__Special Abilities__
+**Poison (Su; Con)** Bite—injury; //save// F-DC 25 (15 poison damage); //effect// one chosen by the xacarba from three options; //cure// 2 consecutive saves. 
+* //Fiendish Bile:// effect 1d4 Str damage.
+* //Mysterious Blood:// effect 1d4 Dex and 1d4 Wis damage plus confusion for 1 round.
+* //Vile Disjunction:// effect targeted [[[greater dispel magic]]] (CL 18th) on the creature.
+**Redirect Spell (Su)** Any creature that attempts to cast a spell within 30 feet of a xacarba must cast the spell defensively. If the caster fails the concentration check to do so (or if the caster opts to not cast defensively), the xacarba can choose the target of the spell as a immediate action. The new target must be a legal target—if there's no legal alternative target to choose from, this ability cannot be used.
+
+Fiends hailing from the darkest reaches of the Abyss, xacarbas are manipulation and destruction intertwined. With their infamous ability to redirect spells, these serpentine goliaths wreak havoc on the mind as well as the body, turning allies against one another and reveling in the destruction doing so produces.
