@@ -16,3 +16,10 @@ Geralies player characters are defined by class levels—they do not possess rac
 * **Flame of Heaven (Sp; Cha):** You can use [[[continual flame]]] once per day as a spell-like ability (caster level equal to the geralite’s class level)
 * **Lawbringer:** You have a +2 racial bonus on [[[Intimidate]]] and [[[Sense Motive]]] checks.
 * **Languages:** You begin play speaking Common. Geralites with high intelligence can choose from the following languages: Celestial, Catfolk, Draconic, Dwarven, Elven, Halfling and Sylvan.
+-----
+**Racial Traits**
+The following are race traits specifically for geralites.
+
+* **Good Influence:** You possess an innate ability to motivate and inspire others to do the right thing. You gain a +1 bonus on [[[Diplomacy]]] checks when attempting to persuade creatures act in a way that benefits others or that is in line with the laws of the region. 
+* **Lantern Spirit:** Your celestial ancestor was a lantern archon for centuries before ascending to a higher rank. You feel a strange sense of nostalgia whenever you use your [[[continual flame]]] spell-like ability, and can use it as a move action instead of a standard action.
+* **Keeper of the Holy Flame:** The Law of Heaven bids me light the eternal flame, and no earthly power may quench it. You gain a +1 bonus to all saving throws in the round after you use your [[[continual flame]]] spell-like ability.
