@@ -16,6 +16,14 @@ Qit’ar player characters are defined by class levels—they do not possess rac
 * **The Tools of War:** You gain proficiency with a single type of weapon of your choice.
 * **Languages:** You begin play speaking Common. They are also telepathic among their own race, to a range of 100 feet. Qit’ar with high intelligence can choose any languages that are not prohibited, such as Druidic.
 -----
+**Racial Traits**
+The following are race traits specifically for qit’ar player characters, who may take one race trait. [[[Silent Ones]]] may only take Surrender to Savagery from this list.
+
+* **Feared Forest Fiend:** Growl, growl, ‘puny humans’! Believe the stories that Wendy will come and eat you! Any fear spell or effect you use against humans adds +1 to its save DC, and you gain +1 to [[[Intimidate]]] humans.
+* **Powerful Mind:** As a kit I could overwhelm my litter-mates, with the growl of my mind… You gain a bonus psionic power point at 1st level.
+* **Surrender to Savagery:** The tiger-mute fought in silence, rending the intruding orc limb from limb. You gain a +1 bonus
+to damage with your savage attack racial characteristic.
+-----
 **See Also**
 [[module ListPages category="*" order="title" perPage="150" +tag="qitar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
