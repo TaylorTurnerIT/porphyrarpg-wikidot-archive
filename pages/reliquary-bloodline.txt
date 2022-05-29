@@ -1,0 +1,19 @@
+title:Reliquary Bloodline
+**Reliquary Bloodline (Sorcerer Bloodline)**
+Your family, at some point in the past, made a solemn vow to guard, protect and learn about a very powerful magic item, relic or artifact. This bonded your blood to it, and its great power has changed you so as to make you more fit for the job. Though it may be long forgotten what object you are destined to protect, its call sings in your blood and draws you to it, though many lesser items be used and discarded along the way. You will become the reliquary which will house and protect that object of power.
+
+**Class Skill:** [[[Knowledge]]] (history)
+
+**Bonus Spells:** [[[magic aura]]] (3rd), [[[arcane lock]]] (5th), [[[nondetection]]] (7th), [[[detect scrying]]] (9th), [[[secret chest]]] (11th), [[[legend lore]]] (13th), [[[teleport object]]] (15th), [[[discern location]]] (17th), [[[mage’s disjunction]]] (19th)
+
+**Bonus Feats:** [[[Craft Wondrous Item]]], [[[Craft Magic Arms and Armor]]], [[[Cursed Item Detection]]], [[[Forge Ring]]], [[[Iron Will]]], [[[Spell Focus]]] (divination), [[[Selective Spell]]], [[[Skill Focus]]] ([[[Spellcraft]]]), [[[Skilled]]]
+
+**Bloodline Arcana:** Whenever you cast a spell from a magic item, increase the DC to save from that spell by +1.
+
+**Bloodline Powers:** Your bond to relics and items of power is such that you can coax more magical energy from all receptacles of magic, in your quest to guard and manipulate the ultimate artifact.
+
+* **Empower Item (Sp):** Starting at 1st level, once per day you can infuse a magic item with added power. Thus, a wand or staff will have an additional charge, a metamagic rod will perform an additional time per day, a potion will perform at +1 caster level, and any item will increase its skill bonus by +1. This additional power fades after 1 day, and, if charge-based, must be the first charge used by the magic item. An item with full charges can accept an additional one with this power.
+* **Resist Magic (Su):** At 3rd level, you gain spell resistance to the effects of magic items equal to 6 plus your caster level, plus your Charisma modifier. At 7th level, and every 4 levels thereafter, you gain +1 to all saving throws vs. magic items’ effects. You can suppress your spell resistance ability to receive beneficial effects as a swift action, and restore it the same way.
+* **Meta-item (Su):** At 9th level, you can apply metamagic feats to the abilities of wondrous magic items, applying each metamagic feat only once per item per day. This increases the time to use such items to 1 full round, the same as with metamagic feats applied to spells. 
+* **Bonded Relic (Su):** At 15th level, you can bond with one magic item at a time to have complete knowledge of all of its attribute, quirks and drawbacks, and know exactly where it is, across the dimensions of time and space. You can always assume you have rolled a 20 with a caster check with the item so bonded, and it will never cause a mishap to take place, if it is possible. That item gains hardness 10 (or adds 10 to its hardness, if it has such), and cannot be moved from its location unless you wish it (or you are dead, asleep or unconscious).
+* **Keeper of Artifacts (Sp):** At 20th level, you become the ultimate guardian for the unique, powerful fragments of the universe known as artifacts. You detect magic constantly, and can automatically  differentiate minor and major artifacts within 30 ft., gaining the knowledge of their method of destruction with a DC 30 [[[Knowledge]]] (history) check. Magic items within 10 ft. of you, including those on your person, gain a spell resistance of 40, and your own base spell resistance increases to 11 + your caster level.
