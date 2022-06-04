@@ -1,0 +1,11 @@
+title:Librum Sanctus
+**Librum Sanctus (Book of Saints)**
+Divination
+**Level** 1 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, F (a church warrant)
+**Range** personal
+**Target** you
+**Duration** 1 minute
+
+This spell, quite simply, mimics the [[[Use Magic Device]]] skill, giving the caster a +10 bonus to an attempt to use a scroll. A ‘1’ on the [[[Use Magic Device]]] attempt always results in a mishap (2d6 damage) and destroys the warrant.
