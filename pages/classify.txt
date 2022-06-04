@@ -1,0 +1,13 @@
+title:Classify
+**Classify**
+Divination
+**Level** 1 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (a bit of hair or dung)
+**Range** close (10 ft./level)
+**Target** 1 creature/round
+**Duration** 1 round/level
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+This spell is a magical manifestation of an monster lore skill check, giving information to the caster as if he obtained a result of 20 + his caster level on his check; a successful Will save denies the information to the caster, though he can make the attempt as many times as the duration of the spell, or target other creatures.
