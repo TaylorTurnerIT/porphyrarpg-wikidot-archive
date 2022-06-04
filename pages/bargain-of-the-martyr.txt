@@ -1,0 +1,16 @@
+title:Bargain Of The Martyr
+**Bargain of the Martyr**
+Transmutation [Myketa]
+**Level** 2 (exotic)
+**Casting Time** 1 immediate action
+**Components** V
+**Range** personal
+**Target** you
+**Duration** 1 round/level
+
+You cast this spell as an immediate action when you are subject to a spell or spell-like ability that deals hit point damage, after attack rolls and saving throws have been rolled but before the damage itself is determined. The damage dealt by the spell and any related effects are then delayed for you (and you only) for a number of rounds equal to your caster level.
+
+At the end of that time (or immediately if the spell is dispelled), the delayed damage takes effect on you
+as it would have at the time it was cast, but is maximized as if affected by the [[[Maximize Spell]]] metamagic feat.
+
+Spells and spell-like abilities that were already maximized gain no additional benefit from this spell. Nothing can prevent this delayed damage from affecting you. You can be affected by only one bargain of the martyr spell at a time.
