@@ -1,0 +1,37 @@
+title:Altamaha
+**Altamaha (CR 5)**
+Large [[[animal]]]
+**Init** 15; **Senses** [[[low-light vision]]]; **Notice** 21
+__Defense__
+**AC** 18, flat-footed 17; +4 AC vs. AoO
+(+1 Dex, +1 dodge, +7 natural, -1 size)
+**HP** 45 (7d8+14)
+**Fort** +7, **Ref** +8, **Will** +3
+__Offense__
+**Speed** 20 ft., swim 40 ft.; [[[sprint]]]
+**Melee** bite +10 (1d8+7 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[constrict]]] (1d8+7 plus poison)
+__Statistics__
+**Str** 20, **Dex** 12, **Con** 14, **Int** 2, **Wis** 12, **Cha** 9
+**Base Atk** +5; **CMB** +11; CMD 22 (26 vs. trip)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +11
+**SQ** camouflage
+__Ecology__
+**Environment** marine, marsh
+**Organization** solitary, pair or nest (2-5)
+**Treasure Value** none
+__Special Abilities__
+**Poison (Ex)** spine – injury; save DC 15 (5 poison damage); effect 1d3 Con; cure 2 saves 
+**Sprint (Ex)** Once per minute, the altamaha can triple its land or swim speed for 1 round.
+
+Twenty feet long, the marsh dwelling altamaha can be a dangerous foe when cornered, but is otherwise harmless, as it usually ignores creatures it does not see as food. It has a long, thickly muscled serpentine body, a spade shaped tail, a wide, flat head filled with sharp conical teeth, and short, almost vestigial legs ending in webbed feet tipped in sharp claws. Along its backbone, starting on top of its head and ending between its hind legs, is a ridge of sharp spines. These spines are poisonous, although they are
+fixed and only a danger when they pierce the skin. 
+
+The altamaha is a solitary creature, seldom coming together with others of its own kind except to mate. Female altamaha lay their fertilized eggs in a nest which they conceal very thoroughly and watch from a close vantage point. As the young begin to emerge about 75 days later, the female helps them to the water and then leaves them to fend for themselves.
+
+Altamaha are opportunistic feeders that will eat whatever prey animals they are able to catch. They move quickly for their size and bulk, and in the water are almost lightning fast. Small prey such as fish and small mammals are usually swallowed whole while larger prey (creatures of Small and Medium size) is killed by constriction. The constricting motion compacts the larger creatures into a more easily swallowed size. Constriction sometimes brings the altamaha’s spines into contact with its prey, but the altamaha is immune to its own toxin.
+
+Faced with a creature capable of resisting, or if cornered and threatened, the altamaha is a fierce fighter. The same constriction that is so effective at rendering its food into easily swallowed packages is quite dangerous to adventurers as well. The altamaha’s spines inject a powerful venom that clots blood into a thick gel. Altamaha poison sells for 500 gp per dose, but is very rare because of the danger in harvesting it. In the water, the already fast altamaha is capable of moving with blinding speed or of lying in wait motionless and hidden, its patchy, scaled hide mimicking the leaf litter of the swamp’s floor. The altamaha is capable of holding its breath for up to thirty minutes at a time, and if floating near the surface with its nostrils exposed, can remain undetected until it chooses to move.
