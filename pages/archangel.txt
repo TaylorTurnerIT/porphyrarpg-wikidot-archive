@@ -1,1 +1,37 @@
 title:Archangel
+**Archangel**
+A deity will occasionally select an angel or archon to take a position of leadership among his brethren. The archangel – or metatron, as they are sometimes called – may be in command over all angels of its type, or more commonly in charge of a squadron set to a certain task. More often than not, the archangel acts as a mediator between its deity and mortals or other angels or archons. A number of mortals mistakenly believe the archangel speaking to them is the voice of their god, when ultimately all the metatron is doing is delivering a message.
+
+An archangel looks no different than other angels of its type, though it may wear a precious metal circlet or ornate sash, or receive an improved version of its regular weapon, to visually denote its rank. Along with the title, the deity bestows its new archangel with additional powers. 
+
+Once an angel or archon is elevated to the level of archangel, the promotion is permanent unless the archangel falls from grace. This occurrence is exceedingly rare, happening even less often than normal angels falling from grace, and usually happens due to the direct influence of an arch demon or arch devil. A fallen archangel then becomes a very powerful devil or demon, such as a balor or pit fiend, serving under the archprince of evil who caused them to fall.
+
+**Creating an Archangel**
+“Archangel” is an acquired template that can be added to any angel or archon with 6 or more HD (hereafter referred to as the base creature). An archangel uses the base creature’s stats except as noted here: 
+
+**Challenge Rating:** Same as the base creature +2.
+
+**Armor Class:** Natural armor improves by +6.
+
+**Speed:** If the base creature did not have wings and/or a fly speed, it gains large white feathered wings and a fly speed of 60 feet.
+
+**Defensive Abilities:** The archangel gains acid, cold and electricity immunity. An archangel also gains fast healing 10.
+
+**Aura:** If the base creature was an [[[archon]]], it gains protective aura from the angel subtype; if the base creature was an [[[angel]]] it gains aura of menace from the archon subtype.
+
+**Special Attacks:** Archangels gain the voice of power special attack. 
+
+* **Voice of Power (Su; Cha)** Archangels are often tasked with delivering important messages and speeches for the god they serve. Whenever the archangel speaks, a number of HD of creatures equal to twice the archangel’s HD (or at least one creature, regardless of HD) must make a Will save or be fascinated for the duration of the speech plus 4 rounds. 
+
+**Special Qualities:** If the base creature was an angel, it gains the teleport special ability. 
+
+* **Teleport (Su)** Archangels can use [[[greater teleport]]] at will, as the spell (caster level 14th).
+
+**Spell-like Abilities:** At Will – [[[destruction]]] 
+**Abilities:** Str +6, Dex +4, Con +4, Int +6, Wis +6, Cha +6.
+
+**Skills:** An archangel gains a +8 racial bonus to all Charisma-based skill checks. If the base creature did not have wings and/or a fly speed, [[[Acrobatics]]] becomes a class skill.
+
+**Feats:** An archangel gains the [[[Skill Focus]]] ([[[Diplomacy]]], [[[Intimidate]]]) and [[[Toughness]]] feats.
+
+**Equipment:** Any weapon the base creature is described as possessing becomes magical, if not already, with a +2 bonus, or +2 to the existing bonus if already magical.
