@@ -2,6 +2,6 @@ title:Warning Shot
 **Warning Shot (Combat)** 
 An intentional near-miss demonstrates your frightening skill at range. 
 **Prerequisites:** [[[Precise Shot]]]
-**Benefit:** As a standard action, you can make a ranged attack against an opponents flat-footed AC. If successful, instead of dealing damage or applying any other effects of the attack, you may attempt an Intimidate check to demoralize the target as a free action. The target doesn’t need to be within 30 feet, nor does it need to be able to see or hear you.
+**Benefit:** As a standard action, you can make a ranged attack against an opponent with a +4 bonus. If successful, instead of dealing damage or applying any other effects of the attack, you may use your attack role to attempt an demoralize the target as if you had attempted an [[[Intimidate]]] check. 
 
-**(BAB 6+):** The target is frightened for 1d3 rounds if the Intimidate check is successful and all of his allies within 30 ft. are shaken for 1 round.
+**(BAB 6+):** The target is frightened for 1d3 rounds if the check is successful and all of his allies within 30 ft. are shaken for 1 round.
