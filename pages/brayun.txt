@@ -1,0 +1,26 @@
+title:Brayun
+**Brayun (CR 3)**
+Large [[[animal]]]
+**Init** +1; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 18
+__Defense__
+**AC** 15, touch 10, flat-footed 14 (+1 Dex, +5 natural, -1 size)
+**HP** 34 (4d8+16)
+**Fort** +8, **Ref** +5, **Will** +2
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +6 (1d6+4), 2 claws +1 (1d4+2)
+__Statistics__
+**Str** 18, **Dex** 13, **Con** 19, **Int** 2, **Wis** 12, **Cha** 9
+**Base Atk** +3; **CMB** +8; **CMD** 19
+**Feats** [[[Endurance]]], [[[Run]]]
+**Skills** [[[Acrobatics]]] +8, [[[Perception]]] +8
+**SQ** [[[docile]]]
+__Ecology__
+**Environment** forests, plains
+**Organization** solitary, pair, or pack (3-12)
+**Treasure Value** none
+
+The brayun is a large lizard that has been domesticated and trained for riding or packing. They are most common in areas where horses or camels are rare. For giant lizards, brayuns are fairly docile creatures. They are technically omnivores that can eat just about anything, but they prefer overripe fruits and
+berries. Brayuns lay eggs, generally twice a year, producing 2 to 3 eggs each time. The brayun’s name comes from the braying noise they make when excited, a sound that is similar to the noises produced by mules and donkeys, though with a distinct hissing sound accompanying it. 
+
+A brayun can be specifically trained for combat by using the [[[Handle Animal]]] skill. Some breeders have begun to breed especially powerful variations of the brayun, capable of carrying heavy loads. Such creatures are generally referred to as draft brayuns or heavy brayuns. You can create such brayuns by applying the advanced creature simple template. Other breeders have begun creating smaller but fiercer versions to act as guard creatures, calling them “hissers”, as they do not seem capable of making the braying sound of their larger cousins. You can create a guard brayun by applying the young creature simple template and by making both the bite and 2 claws primary attacks and removing the docile special ability.
