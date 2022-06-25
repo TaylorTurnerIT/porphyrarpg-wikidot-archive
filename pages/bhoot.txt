@@ -17,7 +17,7 @@ __Offense__
 __Statistics__
 **Str** 21, **Dex** 20, **Con** @@--@@, **Int** 11, **Wis 17**, **Cha** 16
 **Base Atk** +16; **CMB** +21; **CMD** 36
-**Feats** [[[Bleeding Criticall]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Dodge]]], [[[Fleet]]], [[[Improved Critical]]] (weapon of vengeance), [[[Run]]], [[[Spring Attack]]], [[[Staggering Critical]]], [[[Step Up]]], [[[Tiring Critical]]]
+**Feats** [[[Bleeding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Dodge]]], [[[Fleet]]], [[[Improved Critical]]] (weapon of vengeance), [[[Run]]], [[[Spring Attack]]], [[[Staggering Critical]]], [[[Step Up]]], [[[Tiring Critical]]]
 **Skills** [[[Athletics]]] +30, [[[Deception]]] +28, [[[Perception]]] + 28, [[[Stealth]]] +30
 **Languages** Common, Necril, plus special
 __Ecology__
