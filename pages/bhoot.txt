@@ -1,0 +1,44 @@
+title:Bhoot
+**Bhoot (CR 15)**
+Medium [[[undead]]]
+**Init** 15; **Senses** [[[blindsight]]] 60 ft., [[[lifesense]]]; **Notice** 28
+**Aura** fear (15-ft.; W-DC 24)
+__Defense__
+**AC** 26, flat-footed 21; +4 vs. AoO; **SR** 24 
+(+5 Dex, +1 dodge, +10 natural)
+**HP** 165 (22d8+66); **fast healing** 10
+**Fort** +10, **Ref** +12, **Will** +16
+**DR** 10/magic; **Defensive Abilities** channel resistance, rejuvenation
+**Vulnerable** holy water
+__Offense__
+**Speed** 50 ft.
+**Melee** weapon of vengeance +23/+23/+18/+18 (2d6+7/18-20)
+**Special Attacks** death visage (W-DC 24), vengeful smite
+__Statistics__
+**Str** 21, **Dex** 20, **Con** @@--@@, **Int** 11, **Wis 17**, **Cha** 16
+**Base Atk** +16; **CMB** +21; **CMD** 36
+**Feats** [[[Bleeding Criticall]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Dodge]]], [[[Fleet]]], [[[Improved Critical]]] (weapon of vengeance), [[[Run]]], [[[Spring Attack]]], [[[Staggering Critical]]], [[[Step Up]]], [[[Tiring Critical]]]
+**Skills** [[[Athletics]]] +30, [[[Deception]]] +28, [[[Perception]]] + 28, [[[Stealth]]] +30
+**Languages** Common, Necril, plus special
+__Ecology__
+**Environment** any
+**Organization** Solitary
+**Treasure Value** none (mask, weapon of vengeance)
+__Special Abilities__
+**Aura of Fear (Su; fear; Cha)** A bhoot radiates an aura of fear in a 15-foot radius. Any creature within the area of effect must make a DC 24 Will save or be shaken for 1d4 rounds. Creatures that succeed on the save cannot be affected again for 24 hours. 
+**Death Visage (Su; fear, stun; Cha)** When a bhoot faces the one responsible for its death, it removes its mask. The bhoot’s face is exactly as it appeared moments before it died. The one responsible must make a DC 24 Will save or be stunned for 1 round, then shaken for 2d6 rounds (this is in addition to the aura of fear). Succeeding on the saving throw leaves the creature shaken for 2 rounds. 
+**Rejuvenation (Su)** A bhoot can only be truly destroyed if its mask is destroyed (DC 30 [[[Knowledge]]] (religion)). The mask has a hardness of 25, 50 hp, and a [[[Sap]]] DC of 40. Only attacks specifically made on the mask can damage it. As long as the mask is intact, the bhoot will rise again in 2d4 hours after reaching 0 hit points.
+**Vengeful Smite (Su)** When attacking the one responsible for its death, the bhoot can attack with the power of its vengeance. The bhoot may add the sum of its HD and Charisma bonus (+25) to its damage rolls against the specified target for every blow it lands. Note in some cases, more than one person can be responsible for a bhoot’s death, and therefore the vengeful smite applies to all.
+**Weapon of Vengeance (Ex)** A bhoot’s weapon of vengeance is the type of weapon or item that was used to kill it in life. The weapon of vengeance is usually a noose (used as a whip), executioner’s axe or sword, dagger or a firebrand/poker, though the GM can include other types of weapons on this list. Regardless of the type of weapon or item, the weapon of vengeance acts as a //+2 weapon// dealing 2d6 damage, plus Strength bonus. It is considered magical for purposes of DR.
+
+A bhoot was a person who, in life, was wrongfully executed, or driven to commit suicide when they would not have otherwise done so. Because of this wrong, the individual has become a self-aware undead creature, rising from the grave a year after their death. Bhoots are massively transformed through their undeath and as such have consistent attributes and abilities, not ones determined by their mortal life.
+
+Bhoots typically wear tattered, dark clothes, with hands and feet uncovered. Their skin generally appears pale blue or purple and is covered with pearly luminescent markings that look similar to henna tattoos. A successful DC 25 [[[Knowledge]]] (religion) check or DC 20 [[[Linguistics]]] interprets the markings as a calling for vengeance in some obscure, forgotten language. The most immediate feature of a bhoot, however, is the death mask – bhoots wear a smooth featureless ceramic mask over their face, painted with false eyes and markings similar to those on their flesh. They only remove the death mask to reveal themselves to the individual or individuals responsible for their death, before exacting revenge.
+
+A bhoot wears a noose around its neck, or carries an executioner’s axe or sword, a dagger, or a firebrand, depending on the manner of its demise. Whatever it has, it acts as a +2 magical weapon and regardless of type, does 2d6+2 plus Strength bonus damage per attack. Bhoots will only attack those that caused their death, or those that attempt to impede them in exacting revenge.
+
+Bhoots may enlist the help of people they encounter in achieving their revenge, but most bhoot act alone. Their memories of their living existence are largely faded and consist primarily of the circumstances of their death. Bhoots speak the Common tongue, whatever language they spoke in life, plus the primary language of the person or people responsible for their death. Bhoots are instinctively guided to their quarry, regardless of whether they knew the identity of their killer or killers in life. Once a bhoot has achieved revenge, they vanish, their spirit having moved on, leaving only their mask behind. Some necromancers are reported to pay good prices for the intact mask of a bhoot.
+
+Bhoots have a fear of water and will not enter open bodies of water such as lakes, rivers or seas. Normal water does not harm them, but they are exceptionally vulnerable to holy water, which is the origin of their fear of all types of water.
+
+Bhoots harbor no ill will towards those who played no part in their death, they will attack any and all who get in their way or attempt to protect the guilty party or parties that caused their death. Any such attacks against those the bhoot does not seek vengeance against are preceded by a warning, but only one such opportunity to avoid unnecessary bloodshed is given. If the chance presents itself, the bhoot will fight to disable rather than kill such foes, but if given no choice, the bhoot will slay all who gets in its way.
