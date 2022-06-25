@@ -1,0 +1,34 @@
+title:Apparition
+**Apparition (CR 2)**
+Medium [[[undead]]] ([[[incorporeal]]])
+**Init** 13; **Senses** [[[lifesense]]]; **Notice** 18
+**Aura** fear (30 ft.; W-DC 14)
+__Defense__
+**AC** 15, flat-footed 12 
+(+1 deflection, +3 Dex, +1 dodge)
+**HP** 16 (3d8+3)
+**Fort** +2, **Ref** +6, **Will** +5
+**Defensive Abilities** incorporeal; **Immune** command/turn undead, undead traits
+**Weaknesses** sunlight powerlessness
+__Offense__
+**Speed** fly 30 ft.
+**Special Attacks** cause fear
+__Statistics__
+**Str** –, **Dex** 16, **Con** –, **Int** 8, **Wis** 15, **Cha** 13
+**Base Atk** +2; **CMB** +5; **CMD** 15
+**Feats** [[[Ability Focus]]] (aura of fear), [[[Dodge]]]
+**Skills** [[[Acrobatics]]] +6, [[[Intimidate]]] +7, [[[Perception]]] +8, [[[Sense Motive]]] +8
+**Languages** Common
+__Ecology__
+**Environment** any
+**Organization** solitary or gang (2-7)
+**Treasure Value** 3d6 gp
+__Special Abilities__
+**Aura of Fear (Su; fear; Cha)** An apparition constantly radiates an aura of fear in a 30-foot radius
+around it. Anyone within the aura must make a DC 14 Will save or become panicked. Panicked creatures that cannot flee cower. Creatures that succeed on the Will save are shaken for 1 round.
+
+An apparition is a ghostly visage of someone who died while in the midst of crippling fear. Often confused for ghosts or spectres, apparitions are far less powerful, but still terrifying to behold. Apparitions often arise from those who were tortured and executed, from those who were chased before being slain, from women who were raped before being murdered or from soldiers who turned cowardly on the battlefield. An apparition is strongly tied to the area where it first arose and cannot leave that area – usually an area no larger than about 200 square feet. For this reason, apparitions are immune to attempts to command or turn them (though they are still harmed by channeled positive energy).
+
+Apparitions have no physical means of attacking others, and unlike ghosts, spectres and other incorporeal undead, even the ghostly touch of an apparition does no harm. However, the appearance of an apparition is so ghastly and horrid, many who see one are left trembling with fear if they don’t immediately flee in panic. Hardy creatures that are resistant to an apparition’s aura of fear will often wait in the area an apparition haunts, and then pounce on those who are left cowering or running in panic.
+
+Apparitions commonly come into existence in areas inhabited by much more powerful undead, such as vampires and liches, and those powerful undead utilize the apparitions as a sort of early warning alarm system for when potential foes approach their lairs.
