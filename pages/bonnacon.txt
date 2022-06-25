@@ -1,0 +1,30 @@
+title:Bonnacon
+**Bonnacon (CR 2)**
+Large [[[animal]]]
+**Init** 13; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 16
+__Defense__
+**AC** 14, flat-footed 11 
+(+3 Dex, +2 natural, -1 size)
+**HP** 25 (3d8+12)
+**Fort** +7, **Ref** +6, **Will** +2
+__Offense__
+**Speed** 50 ft.
+**Melee** 2 hooves +6 (1d6+4), head butt +1 (1d4+2)
+**Special Attacks** powerful charge (head butt, 2d4+6)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 19, **Dex** 16, **Con** 19, **Int** 2, **Wis** 13, **Cha** 7
+**Base Atk** +2; **CMB** +6; **CMD** 20 (25 vs. trip)
+**Feats** [[[Endurance]]], [[[Run]]]
+**Skills** [[[Perception]]] +7, [[[Survival]]] +7
+**SQ** tempermental
+__Ecology__
+**Environment** hills, plains
+**Organization** solitary, pair, or herd (3-30)
+**Treasure Value** none
+__Special Abilities__
+**Temperamental (Ex)** Unlike horses, bonnacon are very temperamental and territorial. Any creature that comes within 10 feet of a bonnacon will likely be charged immediately. A DC 13 [[[Handle Animal]]] check calms the bonnacon long enough to move beyond its claimed space.
+
+A bonnacon stands 5-1/2 to 6-1/2 feet tall at the shoulders and weighs between 1,500 and 2,500 pounds. They appear as any other large horse, with the exception of the large, curved, ram-like horns on either side of the animal’s head. Whereas a horse usually attacks with hooves and a bite, the bonnacon attacks with a head butt followed by hooves. An enraged bonnacon will charge with head lowered, an attack that can drive off most predators. Like horses, bonnacons live in herds led by a dominant stallion.
+
+As with a horse, a bonnacon can be specifically trained for riding and/or combat with the Handle Animal skill. They are commonly broken for riding and often trained for combat by the nomadic people who inhabit the same wide open grasslands as the bonnacons. They are not commonly used by more civilized riders yet, but a few mercenary groups have recognized the value of these temperamental beasts in combat.
