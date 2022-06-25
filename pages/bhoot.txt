@@ -1,7 +1,7 @@
 title:Bhoot
 **Bhoot (CR 15)**
 Medium [[[undead]]]
-**Init** 15; **Senses** [[[blindsight]]] 60 ft., [[[lifesense]]]; **Notice** 28
+**Init** 15; **Senses** [[[blindsight]]] 60 ft., [[[lifesense]]]; **Notice** 38
 **Aura** fear (15-ft.; W-DC 24)
 __Defense__
 **AC** 26, flat-footed 21; +4 vs. AoO; **SR** 24 
@@ -18,7 +18,7 @@ __Statistics__
 **Str** 21, **Dex** 20, **Con** @@--@@, **Int** 11, **Wis 17**, **Cha** 16
 **Base Atk** +16; **CMB** +21; **CMD** 36
 **Feats** [[[Bleeding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Dodge]]], [[[Fleet]]], [[[Improved Critical]]] (weapon of vengeance), [[[Run]]], [[[Spring Attack]]], [[[Staggering Critical]]], [[[Step Up]]], [[[Tiring Critical]]]
-**Skills** [[[Athletics]]] +30, [[[Deception]]] +28, [[[Perception]]] + 28, [[[Stealth]]] +30
+**Skills** [[[Athletics]]] +30, [[[Deception]]] +28, [[[Perception]]] +28, [[[Stealth]]] +30
 **Languages** Common, Necril, plus special
 __Ecology__
 **Environment** any
