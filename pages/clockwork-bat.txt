@@ -1,0 +1,22 @@
+title:Clockwork Bat
+**Clockwork Bat (CR 1/2)**
+Tiny [[[construct]]]
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 15, flat-footed 13 
+(+2 Dex, +1 natural,+2 size)
+**HP** 5 (1d10); **Hardness** 5
+**Fort** +0, **Ref** +2, **Will** -4
+__Offense__
+**Speed** 10 ft., fly 30 ft.
+**Melee** bite +2 (1d3-1)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 8, **Dex** 14, **Con** –, **Int** 2, **Wis** 2, **Cha** 2
+**Base Atk** +1; **CMB** +1; **CMD** 11
+**Feats** [[[Skill Focus]]] ([[[Perception]]]) 
+**Skills** [[[Acrobatics]]] +3, [[[Perception]]] +4
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
