@@ -1,0 +1,22 @@
+title:Clockwork Owl
+**Clockwork Owl (CR 1/2)**
+Tiny construct
+**Init** +2; **Senses** [[[darkvision]]]; **Notice** 8
+__Defense__
+**AC** 15, flat-footed 12 
+(+2 Dex, +1 natural,+2 size)
+**HP** 5 (1d10); **Hardness** 5
+**Fort** +0, **Ref** +2, **Will** -3
+__Offense__
+**Speed** 10 ft., fly 30 ft.
+**Melee** talons +2 (1d2-1)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 8, **Dex** 14, **Con** –, **Int** 2, **Wis** 4, **Cha** 2
+**Base Atk** +1; **CMB** +0; **CMD** 12
+**Feats** [[[Skill Focus]]] ([[[Acrobatics]]])
+**Skills** [[[Acrobatics]]] +6, [[[Perception]]] -2
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
