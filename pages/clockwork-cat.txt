@@ -15,7 +15,7 @@ __Statistics__
 **Str** 8, **Dex** 16, **Con** –, **Int** 2, **Wis** 2, **Cha** 2
 **Base Atk** +1; **CMB** +2; **CMD** 12 (16 vs. trip)
 **Feats** [[[Weapon Finesse]]]
-**Skills** Perception -4, Stealth +12
+**Skills** Perception -3, Stealth +12
 __Ecology__
 **Environment** any
 **Organization** solitary
