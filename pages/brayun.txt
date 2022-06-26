@@ -14,7 +14,7 @@ __Statistics__
 **Base Atk** +3; **CMB** +8; **CMD** 19
 **Feats** [[[Endurance]]], [[[Run]]]
 **Skills** [[[Acrobatics]]] +8, [[[Perception]]] +8
-**SQ** [[[docile]]]
+**SQ** [[[camouflage]]], [[[docile]]]
 __Ecology__
 **Environment** forests, plains
 **Organization** solitary, pair, or pack (3-12)
