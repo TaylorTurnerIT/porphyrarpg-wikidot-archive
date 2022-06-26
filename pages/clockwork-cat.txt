@@ -1,0 +1,22 @@
+title:Clockwork Cat
+**Clockwork Cat (CR 1/2)**
+Tiny construct
+**Init** +3; **Senses** [[[darkvision]]]; **Notice** 6
+__Defense__
+**AC** 16, flat-footed 13 
+(+3 Dex, +1 natural,+2 size)
+**HP** 5 (1d10); **Hardness** 5
+**Fort** +0, **Ref** +3, **Will** -4
+__Offense__
+**Speed** 40 ft., climb 10 ft.
+**Melee** claw +6 (1d2-1)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 8, **Dex** 16, **Con** –, **Int** 2, **Wis** 2, **Cha** 2
+**Base Atk** +1; **CMB** +2; **CMD** 12 (16 vs. trip)
+**Feats** [[[Weapon Finesse]]]
+**Skills** Perception -4, Stealth +12
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
