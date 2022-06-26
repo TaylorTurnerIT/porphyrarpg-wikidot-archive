@@ -17,6 +17,11 @@ Undead are once-living creatures animated by spiritual or supernatural forces. A
 -----
 **Undead**
 [[tabview]]
+[[tab Alphabetical]]
+[[module ListPages category="*" order="title" perPage="250" tags="undead" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+[[/tab]]
 [[tab CR 1/2]]
 [[module ListPages category="*" order="title" perPage="250" tags="cr1-2 +undead" separate="no"]]
 # [[[%%name%%|%%title%%]]]
