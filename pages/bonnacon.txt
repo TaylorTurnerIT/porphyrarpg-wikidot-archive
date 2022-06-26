@@ -17,7 +17,7 @@ __Statistics__
 **Base Atk** +2; **CMB** +6; **CMD** 20 (25 vs. trip)
 **Feats** [[[Endurance]]], [[[Run]]]
 **Skills** [[[Perception]]] +7, [[[Survival]]] +7
-**SQ** tempermental
+**SQ** [[[camouflage]]], tempermental
 __Ecology__
 **Environment** hills, plains
 **Organization** solitary, pair, or herd (3-30)
