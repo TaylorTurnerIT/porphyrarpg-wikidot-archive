@@ -1,0 +1,29 @@
+title:Cactus Cat
+**Cactus Cat (CR 2)**
+Medium [[[animal]]]
+**Init** 14; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 11
+__Defense__
+**AC** 15, flat-footed 11 
+(+4 Dex, +1 natural)
+**HP** 19 (3d8+6)
+**Fort** +5, **Ref** +7, **Will** +2
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +6 (1d6+3 plus [[[grab]]]), 2 claws +6 (1d3+3), tail slap +1 (1d6+1)
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +6, 1d3+3), spines
+__Statistics__
+**Str** 16, **Dex** 19, **Con** 15, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +2; **CMB** +5; **CMD** 19 (23 vs. trip)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +10, [[[Stealth]]] +13
+__Ecology__
+**Environment** desert
+**Organization** solitary or pair
+**Treasure Value** none
+__Special Abilities__
+**Spines (Ex)** Contrary to the legends about the cactus cat, it cannot “throw” its spines. However, whenever it hits with its tail slap, or whenever it is attacked with natural weapons (including grapple attempts), 1d3+1 spines pull away and remain in the wound. The spines are not poisonous, but unless they are removed within 1 hour (DC 14 [[[Heal]]]) they begin to work their way into the victim’s skin, pulled in by tiny barbs and the victim’s own muscle movement. Every hour the spines remain in the victim, the victim suffers a -1 penalty to Constitution and Dexterity, and the [[[Heal]]] DC to remove the spines increases by +1. If Constitution or Dexterity reaches 0, the victim lapses into unconsciousness.
+
+From a distance, a cactus cat resembles a large lynx, with tufts of fur on its cheeks, prominent, tufted ears, and hind legs longer than the forelegs. Unlike a lynx, a cactus cat has a long tail ending in a spiny tip. The tail is easily as long as the rest of the cat and it can use its tail quite effectively in combat. A cactus cat’s fur is also spiny or spiky, like that of a porcupine. Anyone touching a cactus cat will likely come away with a number of spines stuck to their flesh.
+
+A cactus cat is about 3-1/2 feet long, with a tail of about the same length, and weighs around 80 pounds. Cactus cats are carnivores, preferring rabbits and hares, birds and squirrels. Occasionally, a cactus cat will strike a larger animal – such as a sheep or deer – with its tail, then follow the prey for several hours until the embedded spines render it immobile. Clever and resourceful, cactus cats will beat on large cacti with their tail to open up the plants and expose the moisture laden pulp. They gain most of their necessary water from this pulp. Cactus cats mate for life and produce 2 or 3 offspring every other year. The young leave the den to make their own territory and find a mate by their second year.
