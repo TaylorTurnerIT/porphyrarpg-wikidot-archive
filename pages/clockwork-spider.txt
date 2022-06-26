@@ -1,0 +1,24 @@
+title:Clockwork Spider
+**Clockwork Spider (CR 1/2)**
+Tiny [[[construct]]]
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 7
+__Defense__
+**AC** 17, flat-footed 13 
+(+4 Dex, +1 natural,+2 size)
+**HP** 5 (1d10); **Hardness** 5
+**Fort** +0, **Ref** +4, **Will** -4
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** bite +7 (1d3-2 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 6, **Dex** 18, **Con** –, **Int** 2, **Wis** 2, **Cha** 2
+**Base Atk** +1; **CMB** +3; **CMD** 13 (25 vs. trip)
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +5, [[[Perception]]] -3
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
+__**Special Abilities__
+**Poison (Ex)** Clockwork spiders have a poison reservoir located in the body, with tubes leading to the hollow fangs. The clockwork spider cannot produce poison on its own, and the reservoir must be filled with poison. The reservoir is large enough to hold up to 5 doses of poison.
