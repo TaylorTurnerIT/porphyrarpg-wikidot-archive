@@ -1,0 +1,35 @@
+title:Chindi
+**Chindi (CR 6)**
+Medium [[[undead]]]
+**Init** +3; **Senses** [[[lifesense]]]; **Notice** 24
+**Aura** dread (30 ft.; W-DC 18)
+__Defense__
+**AC** 15, flat-footed 12 
+(+1 deflection, +3 Dex, +1 dodge)
+**HP** 76 (9d8+36); **fast healing** 5
+**Fort** +5, **Ref** +6, **Will** +8
+**Defensive Abilities** incorporeal; **Immune** undead traits
+**Vulnerable** positive energy
+__Offense__
+**Speed** fly 40 ft.
+**Melee** 2 slams +10 (1d6 negative energy plus 1d6 Wis drain)
+**Special Attacks** create spawn, nightmares
+__Statistics__
+**Str** –, **Dex** 16, **Con** –, **Int** 13, **Wis** 15, **Cha** 15
+**Base Atk** +6; **CMB** +9; **CMD** 19 (cannot be tripped)
+**Feats** [[[Ability Focus]]] (aura of dread), [[[Dodge]]], [[[Improved Natural Attack]]] (slam), [[[Toughness]]], [[[Weapon Focus]]] (slam)
+**Skills** [[[Acrobatics]]] +12, [[[Intimidate]]] +14, [[[Knowledge]]] (arcana) +13, [[[Knowledge]]] (religion) +13, [[[Perception]]] +14
+**Languages** Common, Necril plus 1 other
+**SQ** incorporeal
+__Ecology__
+**Environment** ruins, underground
+**Organization** solitary
+**Treasure Value** 9d6 gp
+__**Special Abilities__
+**Aura of Dread (Su; fear; Cha)** A chindi can exude an aura of dread in a 30-foot radius. Anyone within the area of effect must make a Will save or be filled with dread, causing the creature to suffer a -2 penalty to attacks, damage, ability checks and skill checks. The penalty goes away if the creature leaves the area of effect, but re-entering the area requires a new saving throw. The chindi can suppress this ability as a free action and reactivate it as a standard action. 
+**Create Spawn (Su)** A humanoid of 4 HD or more that is slain by a chindi becomes a chindi in 1d3 days. They do not possess any of the abilities they had in life.
+**Nightmares (Su; fear; Cha)** Anyone who attempts to sleep within 30 feet of a chindi finds their dreams plagued with nightmares. Each character so affected must make a DC 16 Will save or suffer nightmares all night long. These nightmares leave spellcasters unable to prepare new spells or recover used spell slots, and everyone who suffers the nightmares regains only half as many hit points from rest as they normally would. In addition, anyone who is plagued by nightmares begins the new day fatigued.
+
+There are two ways to encounter a chindi. The most common way is to step into an area in which one lurks. A weak chindi may manifest only as a bad feeling while one which has fed more recently will appear to be shadows that light cannot dispel. The other way, particularly for a chindi that has not fed, is to carry around an item to which the chindi is attached. Chindi are protective of their mortal remains and the common dungeon practice of picking up that which another no longer needs is enough to make one a target for a chindi. When a chindi is strong enough to form a semi-solid body and attack, it is more like the undead creatures most adventurers have heard of, often being mistaken for a wraith. When the chindi makes a physical attack, it can solidify its forearms temporarily, allowing it to make two slam attacks per round. Chindi are especially susceptible to the positive energy of a cleric of a good deity, and are sometimes deliberately sought out by clerics of evil deities to guard temples or other places where intruders are discouraged.
+
+Chindi cannot speak, but they understand the Common tongue plus the primary racial or regional language of the person they were in life. A powerful humanoid that is slain by a chindi will rise as one in 1d3 days unless the slain individual is resurrected, reincarnated, or the remains are buried in a blessed grave sprinkled with holy water.
