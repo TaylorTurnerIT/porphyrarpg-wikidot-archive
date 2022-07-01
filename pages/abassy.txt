@@ -1,0 +1,40 @@
+title:Demon, Abassy
+**Demon, Abassy (CR 4)**
+Medium [[[outsider]]] ([[[demon]]], [[[native]]])
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 19
+__Defense__
+**AC** 18, flatfooted 15; **SR** 11 
+(+3 Dex, +5 natural)
+**HP** 42 (5d10+15)
+**Fort** +3, **Ref** +7, **Will** +5
+**DR** 5/cold iron or good; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 claws +8 (1d4+3), bite +8 (1d8+5 plus grab) or shortspear +8 (1d6+3), bite +8 (1d8+5 plus grab)
+**Ranged** shortspear +8 (1d6+3)
+**Special Attacks** rend armor
+**Spell-Like Abilities** (CL 5th; caster check +4)
+At will –[[[darkness]]], [[[greater teleport]]]
+1/day –summon (level 3, 1 abassy 25% or 1d6 [[[dretch]]] 25%)
+__Statistics__
+**Str** 16, **Dex** 16, **Con** 14, **Int** 10, **Wis** 12, **Cha** 8
+**Base Atk** +5; **CMB** +8 (+12 grapple); **CMD** 21
+**Feats** [[[Improved Natural Attack]]] (bite), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +11, [[[Deception]]] +7, [[[Knowledge]]] (planes) +8, [[[Profession]]] (weaponsmith) +9, [[[Perception]]] +9
+**Languages** Abyssal, Celestial, Draconic; [[[telepathy]]]
+**SQ** pack fighter
+__Ecology__
+**Environment** Realms Beyond (Abyss)
+**Organization** pack (7-10)
+**Treasure Value** 1,150 gp
+__**Special Abilities__
+**Pack Fighter (Ex)** Abassy demons are so attuned to the pack that each gains strength and determination from its packmates. However, when an abassy demon is separated from the pack or a pack is reduced to just one individual, that lone demon suffers a -2 penalty to all rolls (including damage) and special ability DCs, -4 penalty to **AC** and **CMD**, and it loses 10 **HP**. If the abassy currently has less than 10 **HP**, it loses half its current total, but cannot go below 1 **HP** because of this penalty. The CR of a lone abassy should be reduced by 1 as well.
+**Rend Armor (Ex)** An abassy demon’s iron teeth are so powerful they can bite through and rend armor. As a full round action, an abassy can make a single bite attack against an armored foe. If the attack hits, the demon can begin a grapple as a free action. If the abassy maintains the grapple on the next round it rips off a large chunk of the armor, delivering bite damage to the armor; the target also takes half normal bite damage when this happens.
+
+After each chunk is ripped out, the abassy must begin and maintain a new grapple before doing it again. Minor demons, at first glance not dissimilar from tieflings, abassy demons are far more savage. They rarely wear more than a loincloth, and can be identified by their dark lips and glistening chisel-like iron teeth. The bite of an abassy demon is strong enough to damage armor. All abassy are male.
+
+Abassy demons tend to roam in packs of seven to ten, as they are weaker when separated. Each member of a small pack feels incomplete and they are physically weaker than a member of a whole pack. Abassy are little more than demonic foot soldiers even at full strength, and are often acting under the orders of either more powerful demons or whoever summoned them. When not under orders, abassy are essentially rampaging barbarians with goals only of looting, pillaging, and mayhem.
+
+Abassy demons are of average intelligence but generally do not think beyond self-satisfaction or immediate needs. Because they are able to bite through metal locks and metal fencing, they are occasionally used for breaking into somewhat difficult locations. In cities, they often use sewers and catacombs to move about unnoticed. They are primarily active at night but can function during the day.
+
+Abassy demons consider humanoid creatures to be food, and will usually consume their victims. However, when a pack is reduced to less than seven, abassy demons will take and carry off female prisoners. The reason for prisoners also explains the resemblance to tieflings – abassy will attempt to increase their numbers using the prisoners, with 50% of the resultant offspring being abassy demons; otherwise, the offspring are tieflings. Tiefling offspring are typically abandoned, being considered by the pack to be inferior and weak. While abassy can summon others to complete their pack, breeding abassy native to a plane is part of their instinctive drive. Thus, some packs encountered on Porphyra can include abassy that have the extraplanar subtype while others possess the native subtype. Abassy bred in this manner age to maturity in a manner of days; tiefling offspring, should they survive, age as normal for one of their kind.
