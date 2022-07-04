@@ -1,0 +1,36 @@
+title:Drekavac
+**Drekavac (CR 5)**
+Small [[[undead]]]
+**Init** 13; **Senses** [[[lifesense]]]; **Notice** 22
+__Defense__
+**AC** 18, flat-footed 15 
+(+3 Dex, +4 natural, +1 size)
+**HP** 45 (7d8+14)
+**Fort** +4, **Ref** +5, **Will** +7
+**Defensive Abilities** [[[channel resistance]]] +2, [[[nondetection]]]; **Immune** undead traits
+__Offense__
+**Speed** 40 ft., climb 20 ft.
+**Melee** bite +9 (1d6+1 plus disease), 2 claws +9 (1d6+1 plus disease)
+**Special Attack hypnotizing cry (W-DC 15)
+__Statistics__
+**Str** 12, **Dex** 16, **Con** —, **Int** 14, **Wis** 15, **Cha** 15
+**Base Atk** +5; **CMB** +6; **CMD** 19
+**Feats** [[[Improved Natural Attack]]] (bite), [[[Improved Natural Attack]]] (claws), [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +10, [[[Deception]]] +12, [[[Escape Artist]]] +10, [[[[Intimidate]]] +12, [[[Perception]]] +12, [[[Stealth]]] +13
+**Languages** Common plus two others
+__Ecology__
+**Environment** any
+**Organization** solitary or gang (2-4)
+**Treasure Value** 1,550 gp
+__**Special Abilities__
+**Disease (Su; disease; Cha)** Black Death: Bite or Claw—injury; //save// Fort DC 16; //onset// 1 hour; //effect// 1d3 Cha and 1d3 Con damage; //cure// 2 consecutive saves. 
+**Hypnotizing Cry (Su; mind; Cha)** In order to draw its prey close, a drekavac can emit a hypnotizing cry that can be heard by all within 200 feet of the creature. Up to 2d4 HD of creatures within range of the cry are affected, though a DC 15 Will save allows a victim to shake off the effect. Those affected are compelled to seek out the source of the pitiful crying. The hypnotizing effect lasts for as long as the drekavac continues to cry. Anyone who successfully saves against the effects of the hypnotizing cry cannot be affected by the same drekavac for 24 hours.
+**Paralyzing Scream (Su; paralysis; Cha)** When one or more potential victims are within 15 feet of the drekavac, it emits a terrifying scream. Everyone within range must make a DC 15 Will save or be  paralyzed with fear for 1d4+1 rounds. Anyone who successfully saves against the fear effect cannot be affected by the same drekavac for 24 hours. 
+
+The drekavac (often called simply “the screamer”) is an undead creatures risen from a child that died of violence or neglect before its fifth birthday. It earned its common name from the crying sound it makes to draw in its prey. Usually terrifying, always pitiful, the cry of a drekavac is not easily dismissed from the thoughts of those who have encountered one and survived to tell the tale.
+
+From a distance, the drekavac appears to be a lost child. Upon closer inspection, the flesh-eating undead is terrifying to behold. It has pupil-less eyes that gleam red-orange in the light, and reflect light back. It also possesses a mouth full of needle-like teeth and unusually long fingers tipped with sharp, ragged nails. The scratch and bite of a drekavac carry the strong possibility of infection so even the victim who escapes one of these horrid creatures still may not live long afterward. The drekavac would appear to be at a disadvantage against its preferred prey of adult intelligent beings (it will not feed on children, though it will kill them). It is small, but this small stature conceals its cunning and dangerous nature. When it senses its prey is nearby, the drekavac covers its face and emits a weeping sound very much like that of the small child it appears to be. This almost rhythmic crying has a hypnotizing effect on the weak-minded, causing victims to seek out the drekavac. 
+
+When a hypnotized or otherwise well-meaning individual approaches the drekavac to offer comfort or help, the drekavac screams, paralyzing the victim with fear, allowing the drekavac to feed without resistance. The drekavac can, by virtue of its undead nature, be hundreds of years old despite its child’s body. This experience makes them extremely intelligent and cunning, and there are reports in some areas they have banded together and quite literally terrorized entire villages. These areas have unsually been touched by war, or other acts of violence have left large numbers of children dead. Although rumored to cooperate with each other, there is no proof drekavac have any sort of culture or organization beyond the most basic level.
+
+A drekavac is constantly cloaked by an innate nondetection. Individuals attempting to locate the drekavac through divination spells or abilities must make a DC 16 caster level check.
