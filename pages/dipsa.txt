@@ -1,0 +1,32 @@
+title:Dipsa
+**Dipsa (CR 2)**
+Tiny [[[animal]]]
+**Init** 13; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 18
+__Defense__
+**AC** 15, flat-footed 12 
+(+3 Dex, +2 size)
+**HP** 31 (3d8+18)
+**Fort** +9, **Ref** +6, **Will** +3
+**Immune** poison
+__Offense__
+**Speed** 15 ft.
+**Melee** bite +1 (1d2-1 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 2, **Dex** 17, **Con** 22, **Int** 2, **Wis** 14, **Cha** 10
+**Base Atk** +2; **CMB** +3; **CMD** 13 (can’t be tripped)
+**Feats** [[[Ability Focus]]] (poison), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +9, [[[Perception]]] +8 
+**SQ** camouflage
+__Ecology__
+**Environment** hills, jungle, marsh, plains
+**Organization** solitary, pair or brood (3-12)
+**Treasure Value** 3d6 gp
+__**Special Abilities__
+**Dipsa Venom (Ex; poison; Con)** Bite—injury; //save// Fort DC 20 (10 poison damage); //Onset// 1d6 rounds;   //effect// 1d3 Con and 1d3 Dex; //cure// 2 consecutive saves. 
+
+A tiny poisonous snake capable of fitting completely in the palm of one’s hand, the dipsa is usually vividly colored in bands of red or yellow and black. Despite being tiny, their bite is extremely deadly, with the toxin causing paralysis that eventually spreads to the lungs and heart, causing death. Making it worse, the small teeth of a dipsa often cause such a small bite that there is little to no pain. A bite victim that does not see the dipsa attack and takes no physical damage from the bite must make a DC 15 Perception check to even realize she has been bitten. Due to the paralytic venom’s nerve-deadening nature and the dipsa’s tiny teeth, there may be no immediate symptoms of poisoning, allowing the venom to spread through a victim’s system.
+
+Dipsa are nocturnal and live in hot tropical climates, though in those climes they can be found from jungles to plains to hills, with the brightness of their multi-colored bands varying depending on the terrain. They are most dangerous to those wandering about a jungle or in cane fields at night with little or no foot protection. Dipsa generally feed on insects and tiny rodents. They are not aggressive, and generally only bite when stepped on or otherwise threatened. Those brave enough to handle the highly poisonous dipsas claim the miniscule snakes can even be quite affectionate.
+
+Some nobles and moneylenders place one or two dipsa in their money bags or vaults to take care of would-be thieves, and thus keeping their vaults vermin free as a bonus. Some merchants have been known to build up a tolerance or immunity to dipsa venom, and then actually carry one around in their coin pouch as a nasty surprise for roaming rogues who lift or stick their hand into their purse.
