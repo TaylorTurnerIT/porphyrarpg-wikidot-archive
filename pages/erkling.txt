@@ -1,0 +1,38 @@
+title:Erkling
+**Erkling (CR 5)**
+Medium fey
+**Init** 15; **Senses** [[[low-light vision]]]; **Notice** 21
+__Defense__
+**AC** 18, flat-footed 13
+(+2 armor, +5 Dex, +1 natural)
+**HP** 68 (8d6+40)
+**Fort** +3, **Ref** +12, **Will** +6
+**DR** 5/cold iron
+__Offense__
+**Speed** 35 ft.
+**Melee** mwk rapier +13 (1d6+1)
+**Spell-Like Abilities** (CL 8th; caster check +12)
+At will–[[[daze]]] (W-DC 14), [[[lullaby]]] (F-DC 14), [[[ventriloquism]]] (Wd-DC 15)
+3/day–[[[alter self]]], [[[charm person]]] (W-DC 15), [[[daze monster]]] (W-DC 16), [[[hold person]]] (W-DC 16)
+1/day–[[[charm monster]]] (W-DC 17), [[[expeditious retreat]]], [[[glibness]]]
+__Statistics__
+**Str** 13, **Dex** 20, **Con** 12, **Int** 12, **Wis** 11, **Cha** 19
+**Base Atk** +4; **CMB** +5; **CMD** 20
+**Feats** [[[Skill Focus]]] ([[[Deception, Diplomacy]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +16, [[[Deception]]] +18, [[[Diplomacy]]] +18, [[[Knowledge]]] (geography) +12, [[[Knowledge]]] (local) +12, [[[Perception]]] +11, [[[Sense Motive]]] +11
+**Languages** Aklo, Common, Elven
+**SQ** silver tongue
+__Ecology__
+**Environment** forest, hills, marsh, plains
+**Organization** individual or pair
+**Treasure Value** 970 gp (mwk leather armor, mwk rapier)
+__**Special Abilities__
+**Silver Tongue (Su; mind; Cha)** An erlking is an exceptionally smooth talker. Their silver tongue grants them a +5 racial bonus to all [[[Deception]]] and [[[Diplomacy]]] checks. Two times each day, an erlking can, simply by conversing in pleasing tones and honey words, fascinate up to three creatures. Each creature to be fascinated must be within 30 feet of the erlking and paying attention to him. Any combat or other distraction nearby prevents an erlking from fascinating the targets. Each target to be fascinated receives a DC 18 Will save to resist the effects. A target that successfully resists being fascinated cannot be affected again for 24 hours.
+
+Creatures that fail their Will save will sit quietly and listen to all the erlking has to say, for as long as he keeps speaking. Any hostile movement on the part of the erlking breaks the fascination, including attacking and using spell-like abilities. The exception is the erlking’s [[[charm person]]] or [[[charm monster]]] spell-like abilities. Affected creatures suffer a -4 penalty to any skill checks made as reactions (such as a [[[Perception]]] check) and a -4 penalty to Will saves.
+
+The erlking is an evil male fey that carries off mortal females for their own pleasure. Physically, they are about the size of the average male elf, standing just under six feet tall. However, they are a thinner than elves (though not emaciated) and their ears are much, much longer than an elf’s usually are. Their facial features are sharp and a bit angular, and there is usually a mixture of amusement and cruelty showing in their expression. All erlkings dress in the absolute finest garb they can acquire, and they carry a rapier for physical defense. When they suspect danger, an erlking wears a suit of very supple leather armor. This armor is masterwork quality, and so light and supple it can be worn beneath normal clothing.
+
+Erlkings are always male. Any female humanoid or fey an erlking impregnates will bear an erlking if the child is male or a child of the mother’s own race if the child is female – there are no “half-erlkings”. While most erlkings are born to nymphs, dryads and female pixies the erlkings manage to sweet talk into a roll in the hay, more than a few are born to mortal women – usually elven, halfling, or human – the erlking charms and kidnaps.
+
+When an erlking kidnaps a mortal female, he usually keeps her until she bears him a son, then abandons her as he takes the child and disappears to places unknown. If an erlking takes a woman who proves barren and unable to bear a child he will usually kill her, though if she comes from a wealthy family he may try to ransom her. Occasionally, an erlking takes a mortal female more for pleasure than the desire for a son. In these cases the erlking usually keeps the woman until she becomes pregnant, then either kills her or simply abandons her as he moves on to new distractions.
