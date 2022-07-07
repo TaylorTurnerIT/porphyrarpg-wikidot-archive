@@ -5,6 +5,8 @@ title:Demon Subtype
 * **Resistance:** acid 10, cold 10, and fire 10.
 * **Summon (Sp; Cha):** Demons share the ability to summon others of their kind, typically another of their type or a small number of less powerful demons.
 * **Languages:** Abyssal, Celestial, Draconic; telepathy.
+
+> Demons often **DR** X/cold iron
 -----
 **Demon of Porphyra**
 [[module ListPages category="*" order="title" perPage="250" tag="demon" separate="no"]]
