@@ -105,3 +105,9 @@ You must spend 1 hour per day in quiet meditation to regain your daily allotment
 **Camouflage (Ex):** At 12th level, you can use the [[[Stealth]]] skill to hide in any of your favoured terrains, even if the terrain doesn't grant cover or concealment.
 
 **Improved Evasion (Ex):** At 16th level, your evasion improves. This ability works like evasion, except that while you still takes no damage on a successful Reflex saving throw against attacks, you only half damage on a failed save. You do not gain the benefit of improved evasion when helpless.
+
+**Hide in Plain Sight (Ex):** While in any of your favored terrains, at 17th ranger level or higher you can use the [[[Stealth]]] skill even while being observed.
+
+**Improved Quarry (Ex):** At 19th level, your ability to hunt your quarry improves. You can now select a quarry as a free action, and can now take 20 while using [[[Survival]]] to track your quarry, while moving at normal speed without penalty. Your insight bonus to attack your quarry increases to +4. If your quarry is killed or dismissed, you can select a new one after 10 minutes have passed.
+
+**Master Hunter (Ex; death; Wis):** At 20th level, you become a master hunter. You can always move at full speed while using [[[Survival]]] to follow tracks without penalty. You can, as a standard action, make a single attack against a favored enemy at your full attack bonus. If the attack hits, the target takes damage normally and must make a Fortitude save or die. You can choose instead to deal an amount of nonlethal damage equal to the creature's current hit points. A successful save negates this damage. You can use this ability once per day against each favored enemy type you possesses, but not against the same creature more than once in a 24-hour period.
