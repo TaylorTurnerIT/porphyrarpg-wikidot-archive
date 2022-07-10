@@ -1,0 +1,8 @@
+title:Rod Of The Viper
+**Rod of the Viper (DC 25)**
+Moderate necromancy; **CL** 10th
+**Slot** rod; **Price** 19,000 gp; **Weight** 5 lbs.
+__Description__
+This rod strikes as a +2 heavy mace. Once per day, upon the wielder's command, the head of the rod becomes that of an actual serpent for 10 minutes. During this period, any successful strike with the rod deals its usual damage and also poisons the creature hit. This poison deals 1d3 points of Constitution damage per round for 6 rounds. Poisoned creatures can make a DC 15 Fortitude save each round to negate the damage and end the affliction. Multiple hits extend the duration by 3 rounds and increase the DC by 2 for each hit. 
+__Construction__
+[[[Craft Rod]]], 4th level poison spell; **Cost** 9,500 gp; **Craft** 1,900
