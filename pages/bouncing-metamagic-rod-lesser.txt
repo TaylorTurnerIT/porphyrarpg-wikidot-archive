@@ -1,0 +1,8 @@
+title:Bouncing Metamagic Rod, Lesser
+**Bouncing Metamagic Rod, Lesser (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** rod; **Price** 3,000 gp; **Weight** 5 lbs.
+__Description__
+The wielder can cast up to three spells per day that bounce as though using the Bouncing Spell feat .
+__Construction__
+[[[Craft Rod]]], [[[Bouncing Spell]]]; **Cost** 1,500 gp; **Craft** 300
