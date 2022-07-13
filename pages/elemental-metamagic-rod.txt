@@ -1,0 +1,8 @@
+title:Elemental Metamagic Rod
+**Elemental Metamagic Rod (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** rod; **Price** 11,000 gp; **Weight** 5 lbs.
+__Description__
+Each elemental metamagic rod is built with the power to control and transform a specific energy type (acid, cold, electricity, fire, radiant, or sonic). The wielder can cast up to three spells per day that deal damage of the rod's energy type instead of the spell's normal damage type, as though using the [[[Elemental Spell]]] feat. For example, an elemental metamagic rod (cold) always makes spells deal cold damage.
+__Construction__
+[[[Craft Rod]]], [[[Elemental Spell]]]; **Cost** 5,500 gp; **Craft** 1,100
