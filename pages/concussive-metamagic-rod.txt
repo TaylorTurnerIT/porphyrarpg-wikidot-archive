@@ -1,0 +1,8 @@
+title:Concussive Metamagic Rod
+**Concussive Metamagic Rod (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** rod; **Price** 32,500 gp; **Weight** 5 lbs.
+__Description__
+Up to three times per day the wielder can cast a spell with the sonic descriptor that causes those who take damage from that spell to take a –2 penalty on attack rolls, saving throws, skill checks, and ability checks for a number of rounds equal to the actual spell level of the spell cast as though using the [[[Concussive Spell]]] feat.
+__Construction__
+[[[Craft Rod]]], [[[Concussive Spell]]]; **Cost** 16,250 gp; **Craft** 3,250
