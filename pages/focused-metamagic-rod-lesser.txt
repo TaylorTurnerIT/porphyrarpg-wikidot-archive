@@ -1,0 +1,8 @@
+title:Focused Metamagic Rod, Lesser
+**Focused Metamagic Rod, Lesser (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** rod; **Price** 3,000 gp; **Weight** 5 lbs.
+__Description__
+The wielder can cast up to three spells per day that are focused as though using the [[[Focused]]] Spell feat.
+__Construction__
+[[[Craft Rod]]], [[[Focused Spell]]]; **Cost** 1,500 gp; **Craft** 300
