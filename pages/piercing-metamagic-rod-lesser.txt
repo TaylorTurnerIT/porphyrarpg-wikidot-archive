@@ -1,0 +1,8 @@
+title:Piercing Metamagic Rod, Lesser
+**Piercing Metamagic Rod, Lesser (DC 32)**
+Strong (no school); **CL** 17th
+**Slot** rod; **Price** 3,000 gp; **Weight** 5 lbs.
+__Description__
+The wielder can cast up to three spells per day that overcome the spell resistance of a target as though use the [[[Piercing Spell]]] feat.
+__Construction__
+[[[Craft Rod]]], [[[Piercing Spell]]]; **Cost** 1,500 gp; **Craft** 300
