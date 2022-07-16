@@ -1,1 +1,14 @@
 title:Staff Of Belittling
+**Staff of Belittling (DC 23)**
+Moderate conjuration; **CL** 8th
+**Slot** staff; **Price** 20,000 gp; **Weight** 5 lbs. 
+__Description__
+Someone who carries this blue-and-white staff need never feel small nor weak, as the staff brings everybody and everything down to size. This staff allows the use of the following spells:
+
+* [[[Reduce person]]] (1 charge)
+* [[[Reduce animal]]] (2 charges)
+* [[[Shrink item]]] (2 charges)
+* [[[Mass reduce person]]] (4 charges)
+
+__Construction__
+[[[Craft Staff]]], stored spells; **Cost** 10,000 gp; **Craft** 2,000
