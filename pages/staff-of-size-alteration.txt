@@ -1,0 +1,15 @@
+title:Staff Of Size Alteration
+**Staff of Size Alteration (DC 23)**
+Moderate transmutation; **CL** 8th
+**Slot** staff; **Price** 26,000 gp; **Weight** 5 lbs
+__Description__
+This staff of dark wood is stouter and sturdier than most magical staves, with a gnarled and twisted knot of wood at the top end. It allows use of the following spells:
+
+* [[[Enlarge person]]] (1 charge)
+* [[[Reduce person]]] (1 charge)
+* [[[Shrink item]]] (2 charges)
+* [[[mass-spell|Mass]]] [[[enlarge person]]] (3 charges)
+* [[[mass-spell|Mass]]] [[[reduce person]]] (3 charges)
+
+__Constuction__
+[[[Craft Staff]]], stored spells; **Cost** gp; **Craft**
