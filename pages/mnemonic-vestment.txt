@@ -1,0 +1,8 @@
+title:Mnemonic Vestment
+**Mnemonic Vestment (DC 32)**
+Strong transmutation; **CL** 17th 
+**Slot** body; **Price** 5,000 gp; **Weight** 1 lb.
+__Description__
+The surface of this delicate-looking blue silk robe is adorned with tiny embossed runes across its entire surface. If the wearer is a spontaneous caster, once per day they may use a spell slot to cast a spell from a written source (such as a scroll or spellbook) as if they knew that spell. The spell must be on their spell list, the same spell level or lower than the expended spell slot, and the same spell slot expended. The caster must also understand the written source (such as using [[[Spellcraft]]] or [[[read magic]]]) and be carrying it. Activating the robe is not an action, but casting the spell otherwise works as normal, including casting time, providing components or foci, and so on. Using a mnemonic vestment's properties does not consume the written source.
+__Construction__
+[[[Craft Wondrous Item]]], 4th level transmutation spell; **Cost** 2,500 gp; **Craft** 500
