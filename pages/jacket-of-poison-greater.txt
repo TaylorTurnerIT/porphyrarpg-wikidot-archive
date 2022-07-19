@@ -1,1 +1,8 @@
-title:Jacket Of Poison Greater
+title:Jacket Of Poison, Greater
+**Jacket of Poison, Greater (DC 30)**
+Strong conjuration and necromancy; **CL** 15th
+**Slot** chest; **Price** 58,000 gp; **Weight**4 lbs.
+__Description__
+This jacket has the abilities of a lesser poisoner's jacket, and once per day the wearer can create a vial that reproduces the effect of any poison that costs 4,000 gp or less. The jacket's poison always looks like a murky lime fluid. This poison becomes inert after 1 hour.
+__Construction__
+[[[Craft Wondrous Item]]], 4th level poison spell, 5th level conjuration spell; **Cost** 28,000 gp; **Craft** 5,800
