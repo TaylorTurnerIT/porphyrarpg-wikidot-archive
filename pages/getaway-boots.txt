@@ -1,0 +1,8 @@
+title:Getaway Boots
+**Getaway Boots (DC 26)**
+Moderate conjuration; **CL** 11th
+**Slot** feet; **Price** 30,000 gp; **Weight** 1 lb.
+__Description__
+These rather nondescript boots can, once per day, be attuned to a location their wearer is standing upon. Once the boots are attuned to a location, once per day as a full-round action, the wearer, along with anything she is wearing or carrying, teleports back to the attuned location as the [[[getaway]]] spell, except that no allies are teleported when the boots are activated even if they were in the area when the boots were attuned to their location. Once the boots are attuned to a location, they continue to be attuned to the same location until they are attuned to a new location.
+__Construction__
+[[[Craft Wondrous Item]]], 6th level teleportation spell; **Cost** 15,000 gp; **Craft** 3,000
