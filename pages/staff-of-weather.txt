@@ -1,7 +1,7 @@
 title:Staff Of Weather
 **Staff of Weather (DC 28)**
 Strong varies; **CL** 13th
-**Slot** staff; **Price** 84,000 gp; **Weight** 5 lbs
+**Slot** staff; **Price** 82,000 gp; **Weight** 5 lbs
 __Description__
 The carved surface of this solid oaken beam always depicts a scene with the opposite qualities of the current weather (rainy on dry days, dry on rainy days, and so on). It allows use of the following spells:
 
@@ -13,4 +13,4 @@ The carved surface of this solid oaken beam always depicts a scene with the oppo
 * [[[Control weather]]] (3 charges)
 
 __Constuction__
-[[[Craft Staff]]], stored spells; **Cost** 42,000 gp; **Craft** 8,400
+[[[Craft Staff]]], stored spells; **Cost** 41,000 gp; **Craft** 8,200
