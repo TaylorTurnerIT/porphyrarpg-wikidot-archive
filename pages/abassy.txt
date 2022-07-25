@@ -7,7 +7,7 @@ __Defense__
 (+3 Dex, +5 natural)
 **HP** 42 (5d10+15)
 **Fort** +3, **Ref** +7, **Will** +5
-**DR** 5/cold iron or good; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+**DR** 5/cold iron; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
 __Offense__
 **Speed** 30 ft.
 **Melee** 2 claws +8 (1d4+3), bite +8 (1d8+5 plus grab) or shortspear +8 (1d6+3), bite +8 (1d8+5 plus grab)
@@ -27,7 +27,7 @@ __Ecology__
 **Environment** Realms Beyond (Abyss)
 **Organization** pack (7-10)
 **Treasure Value** 1,150 gp
-__**Special Abilities__
+__Special Abilities__
 **Pack Fighter (Ex)** Abassy demons are so attuned to the pack that each gains strength and determination from its packmates. However, when an abassy demon is separated from the pack or a pack is reduced to just one individual, that lone demon suffers a -2 penalty to all rolls (including damage) and special ability DCs, -4 penalty to **AC** and **CMD**, and it loses 10 **HP**. If the abassy currently has less than 10 **HP**, it loses half its current total, but cannot go below 1 **HP** because of this penalty. The CR of a lone abassy should be reduced by 1 as well.
 **Rend Armor (Ex)** An abassy demon’s iron teeth are so powerful they can bite through and rend armor. As a full round action, an abassy can make a single bite attack against an armored foe. If the attack hits, the demon can begin a grapple as a free action. If the abassy maintains the grapple on the next round it rips off a large chunk of the armor, delivering bite damage to the armor; the target also takes half normal bite damage when this happens.
 
