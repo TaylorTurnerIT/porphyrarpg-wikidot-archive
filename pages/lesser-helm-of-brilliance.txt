@@ -1,0 +1,10 @@
+title:Helm Of Brilliance, Lesser
+**Lesser Helm of Brilliance (DC 20)**
+Moderate (varies); **CL** 5th 
+**Slot** head; **Price** 36,000 gp; **Weight** 3 lbs.
+__Description__
+This helm functions like a [[[helm of brilliance]]] but is lower-powered. Instead of the standard helm's allotment of gems, the lesser helm has 10 diamonds ([[[fireball]]], 10d6 damage, R-DC 20 half), 20 corals ([[[flaming sphere]]]), 30 garnets ([[[scorching ray]]]), and 40 agates ([[[light]]]). It still glows near and harms undead, has the [[[flaming]]] weapon special ability, and provides fire resistance (though only 20 instead of 30).
+
+Just like the standard helm, the wearer risks detonation if damaged by magical fire; diamonds become [[[fireball]]]s centered on the wearer, corals become [[[flaming sphere]]]s in and adjacent to the wearer's space, garnets become [[[scorching ray]]]s that fire randomly at creatures in range, and the agates and the helm itself are destroyed.
+__Construction__
+[[[Craft Wondrous Item]]], 1st level divination, 2nd level fire spell, 3rd level abjuration spell, 3rd level fire spell; **Cost** 18,000 gp; **Craft** 3,600
