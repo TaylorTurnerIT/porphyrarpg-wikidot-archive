@@ -1,4 +1,5 @@
 title:Chest Slot
+parent:magic-items
 The chest slot consists of jackets, mantles, shirts, vests, and other items that can be worn around the torso or chest.
 
 Anyone can use a chest slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
