@@ -1,0 +1,11 @@
+title:Anchor Token
+**Anchor Token (DC 27)**
+Strong conjuration; **CL** 12th
+**Slot** slotless; **Price** 50 gp; **Weight** —
+__Description__
+[[include feather-token]]
+
+//Anchor:// A token that creates an anchor that moors a craft in water so as to render it immobile for up to 1 day.
+
+__Construction__
+[[[Craft Wondrous Item]]], 5th level conjuration spell; **Cost** 25 gp; **Craft** 5
