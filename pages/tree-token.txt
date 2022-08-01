@@ -1,0 +1,11 @@
+title:Tree Token
+**Tree Token(DC 27)**
+Strong conjuration; **CL** 12th
+**Slot** slotless; **Price** 400 gp; **Weight** —
+__Description__
+[[include feather-token]]
+
+//Tree:// A token that causes a great oak to spring into being (5-foot-diameter trunk, 60-foot height, 40-foot top diameter). This is an instantaneous effect.
+
+__Construction__
+[[[Craft Wondrous Item]]], 5th level conjuration spell; **Cost** 200 gp; **Craft** 40
