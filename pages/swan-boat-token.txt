@@ -1,0 +1,11 @@
+title:Swan Boat Token
+**Swan Boat Token (DC 27)**
+Strong conjuration; **CL** 12th
+**Slot** slotless; **Price** 450 gp; **Weight** —
+__Description__
+[[include feather-token]]
+
+//Swan Boat:// A token that forms a swan-like boat capable of moving on water at a speed of 60 feet. It can carry eight horses and gear, 32 Medium characters, or any equivalent combination. The boat lasts for 1 day.
+
+__Construction__
+[[[Craft Wondrous Item]]], 5th level conjuration spell; **Cost** 225 gp; **Craft** 45
