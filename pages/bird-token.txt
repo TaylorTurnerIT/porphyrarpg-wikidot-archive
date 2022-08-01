@@ -1,0 +1,11 @@
+title:Bird Token
+**Bird Token (DC 27)**
+Strong conjuration; **CL** 12th
+**Slot** slotless; **Price** 300 gp; **Weight** —
+__Description__
+[[include feather-token]]
+
+//Bird:// A token that creates a small bird that can be used to deliver a small written message unerringly to a designated target. The token lasts as long as it takes to carry the message.
+
+__Construction__
+[[[Craft Wondrous Item]]], 5th level conjuration spell; **Cost** 150 gp; **Craft** 30
