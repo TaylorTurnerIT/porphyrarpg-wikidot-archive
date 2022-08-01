@@ -1,0 +1,8 @@
+title:Greater Book Of Extended Summoning
+**Greater Book of Extended Summoning (DC 32)**
+Strong conjuration; **CL** 17th 
+**Slot** slotless; **Price** 6,000 gp; **Weight** 1 lb.
+__Description__
+This leather-bound book is inscribed with runes relating to outsiders and conjuration magic. It enhances spells that summon monsters. The user may apply the [[[Extend Spell]]] feat to these spells as they are cast. This does not change the spell slot of the altered spell. The book counts as a metamagic rod for the purpose of combining multiple metamagic effects on a spell. A greater book of extended summoning can be used with spells of 9th level or lower. Once the book is used, it crumbles into cold ash and is destroyed.
+__Construction__
+[[[Craft Wondrous Item]]], [[[Extend Spell]]], 1st level summon spell; **Cost** 3,000 gp; **Craft** 900
