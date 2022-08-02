@@ -1,0 +1,9 @@
+title:Flesh Golem Manual
+**Flesh Golem Manual (DC 23)**
+Moderate enchantment, necromancy, and transmutation; **CL** 8th
+**Slot** slotless; **Price** 8,000 gp; **Weight** 5 lbs.
+__Description__
+[[include golem-manual]]
+The book contains [[[animate dead]]], [[[bulls-strength|bull's strength]]], [[[geas]]], and [[[limited wish]]]. The reader may treat her caster level as one level higher than normal for the purpose of crafting a flesh golem. You must be 8th level to craft a flesh golem. 
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 4,000 gp; **Craft** 800
