@@ -1,0 +1,10 @@
+title:Stone Golem Guardian Manual
+**Stone Golem Guardian Manual (DC 29)**
+Strong abjuration and enchantment; **CL** 14th
+**Slot** slotless; **Price** 44,000 gp; **Weight** 5 lbs.
+__Description__
+[[include golem-manual]]
+
+The book contains [[[antimagic field]]], [[[discern location]]], [[[geas]]], [[[limited wish]]], [[[shield other]]], and [[[symbol of stunning]]]. The reader may treat her caster level as three levels higher than normal for the purpose of crafting a stone golem guardian. You must be 14th level to craft a stone golem guardian. 
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 22,000 gp; **Craft** 4,400
