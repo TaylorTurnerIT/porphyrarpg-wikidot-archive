@@ -1,0 +1,10 @@
+title:Iron Golem Manual
+**Iron Golem Manual (DC 31)**
+Strong conjuration, enchantment, and transmutation; **CL** 16th
+**Slot** slotless; **Price** 35,000 gp; **Weight** 5 lbs.
+__Description__
+[[include golem-manual]]
+
+The book contains [[[cloudkill]]], [[[geas]]], [[[limited wish]]], and [[[polymorph any object]]]. The reader may treat her caster level as four levels higher than normal for the purpose of crafting an iron golem. You must be 16th level to craft an iron golem. 
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 17,500 gp; **Craft** 3,400
