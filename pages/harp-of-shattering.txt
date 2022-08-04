@@ -1,0 +1,13 @@
+title:Harp Of Shattering
+**Harp of Shattering (DC 18)**
+Faint evocation; **CL** 3rd 
+**Slot** slotless; **Price** 8,000 gp; **Weight** 5 lbs.
+__Description__
+This finely crafted masterwork harp fits comfortably in one hand, but it requires two hands to play. The harp has 10 charges. By making a DC 10 performer check, the bearer can produce the following effects:
+
+* [[[break]]] (1 charge)
+* [[[shatter]]] (2 charges)
+
+When the last charge is expended, the harp loses all of its magic but still functions as a masterwork harp.
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 4,000 gp; **Craft** 800
