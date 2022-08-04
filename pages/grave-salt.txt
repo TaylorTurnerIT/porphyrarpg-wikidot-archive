@@ -1,0 +1,10 @@
+title:Grave Salt
+**Grave Salt (DC 20)**
+Faint evocation; **CL** 5th 
+**Slot** slotless; **Price** 1,000 gp; **Weight** 5 lbs.
+__Description__
+When poured on ground in a circle, this pure white salt sanctifies the enclosed area as the spell [[[consecrate]]]. Applying the salt takes 1 round per dose. A single dose is sufficient to form a 5-foot radius circle, with each additional dose increasing the circle's radius by 5 feet. The area within the circle remains consecrated for 1 hour per dose, though any corporeal creature can spend a standard action to break the circle and end the effect prematurely. A newly created pouch of grave salt holds 5 doses.
+
+Grave salt can also be used directly against restless spirits. A single dose can be hurled up to 15 feet as a ranged attack. An incorporeal undead creature struck by the salt must make a DC 12 Will save or take 1d4 points of Charisma damage. 
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level positive energy spell; **Cost** 500 gp; **Craft** 100
