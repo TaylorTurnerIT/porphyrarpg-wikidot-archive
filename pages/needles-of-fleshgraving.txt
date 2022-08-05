@@ -1,0 +1,8 @@
+title:Needles Of Fleshgraving
+**Needles of Fleshgraving (DC 20)**
+Faint transmutation; **CL** 5th 
+**Slot** slotless; **Price** 8,000 gp; **Weight** 1 lb.
+__Description__
+These tattooing needles can grant a +5 competence bonus on [[[Profession]]] (tattoo artist) checks. Once per day they can be used to transform an object into a tattoo on a willing creature. This takes 10 minutes. The object may resist with a DC 13 Fortitude saving throw. The transformed object radiates faint transmutation magic and looks like a miniature depiction of itself. The bearer of the tattoo may peel it off as a standard action, transforming it back into its object form. The tattoo automatically reverts back to its object form after 7 days, if dispelled (using the caster level of the needles), or upon the death of the tattooed creature.
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level transmutation spell, creator must have 5 ranks in [[[Profession]]] (tattoo artist); **Cost** 4,000 gp; **Craft** 800
