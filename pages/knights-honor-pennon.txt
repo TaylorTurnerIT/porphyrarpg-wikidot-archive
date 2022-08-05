@@ -1,0 +1,9 @@
+title:Knight's Honor Pennon
+**Knight’s Honor Pennon (DC 21)**
+Moderate abjuration; **CL** 6th 
+**Slot** slotless; **Price** 2,000 gp; **Weight** 1 lb.
+__Description__
+[[include knights-pennon]]
+The gold knight's pennon of honor bestows [[[protection from outsiders]]] upon the bearer once per day.
+__Construction__
+[[[Craft Wondrous Item]]], 1st level abjuration spell; **Cost** 1,000 gp; **Craft** 100
