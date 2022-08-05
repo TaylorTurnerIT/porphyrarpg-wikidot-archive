@@ -1,0 +1,9 @@
+title:Knight's Parley Pennon
+**Knight’s Parley Pennon (DC 21)**
+Moderate transmutation; **CL** 6th 
+**Slot** slotless; **Price** 4,500 gp; **Weight** 1 lb.
+__Description__
+[[include knights-pennon]]
+The white knight's pennon of parley, when displayed approaching a negotiation, grants the bearer a +4 enhancement bonus on [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]], and [[[Sense Motive]]] checks for 1 hour, so long as the bearer does not initiate any hostile action.
+__Construction__
+[[[Craft Wondrous Item]]], 2st level enchantment spell; **Cost** 2,250 gp; **Craft** 100
