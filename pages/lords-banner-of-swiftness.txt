@@ -1,0 +1,10 @@
+title:Lords Banner Of Swiftness
+**Lord’s Banner of Swiftness (DC 25)**
+Moderate abjuration; **CL** 10th 
+**Slot** slotless; **Price** 10,000 gp; **Weight** 3 lbs.
+__Description__
+[[include lords-banner]]
+
+A group or army that are traveling under a lord's banner of swiftness can make a forced march without needing Constitution checks or suffering any nonlethal damage from doing so, allowing them to cover great distances while still arriving ready to do battle. This ability affects all allied creatures within 1 mile as long as they are able to see the banner at least once a day.
+__Construction__
+[[[Craft Wondrous Item]]], 4th level abjuration spell; **Cost** 5,000 gp; **Craft** 1,000
