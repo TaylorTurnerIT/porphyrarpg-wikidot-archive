@@ -1,0 +1,10 @@
+title:Lord's Banner Of Victory
+**Lord’s Banner of Victory (DC 25)**
+Moderate evocation; **CL** 10th 
+**Slot** slotless; **Price** 75,000 gp; **Weight** 3 lbs.
+__Description__
+[[include lords-banner]]
+
+Allies of the owner of a lord's banner of victory gain a +2 morale bonus on attack rolls, saves, and skill checks for as long as they can see the banner.
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level emotion spell; **Cost** 37,500 gp; **Craft** 7,500
