@@ -7,7 +7,8 @@ This metal cube is small, but when activated by speaking a command word it grows
 
 The adamantine walls of an instant fortress have 100 hit points and hardness 20.
 
-The fortress springs up in just 1 round, with the door facing the device’s owner. The door opens and closes instantly at your command. People and creatures nearby must be careful not to be caught by the fortress’s sudden growth. Anyone so caught takes 10d10 points of damage (Reflex DC 19 half).
+The fortress springs up in just 1 round, with the door facing the device’s owner. The door opens and closes instantly at your command. People and creatures nearby must be careful not to be caught by the fortress’s sudden growth. Anyone so caught takes 10d10 points of damage (Reflex DC 16 half).
+
 The fortress is deactivated by speaking a command word. It cannot be deactivated unless it is empty.
 __Construction__
 [[[Craft Wondrous Item]]], 7th level erkunae spell; **Cost** 27,500 gp; **Craft** 5,500
