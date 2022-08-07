@@ -1,0 +1,10 @@
+title:Traveler's Any-Tool
+*Traveler's Any-Tool (DC 24)**
+Moderate transmutation; **CL** 9th 
+**Slot** slotless; **Price** 250 gp; **Weight** 2 lbs.
+__Description__
+This implement at first seems to be nothing but a 12-inch iron bar lined with small plates and spikes. It can be folded, twisted, hinged, and bent, to form almost any known tool. Hammers, shovels, even a block and tackle (without rope) are possible. It can duplicate any tool the wielder can clearly visualize that contains only limited moving parts, such as a pair of scissors, but not a handloom. It cannot be used to replace missing or broken parts of machines or vehicles unless a mundane tool would have done the job just as well.
+
+The any-tool counts as a set of masterwork artisan's tools for most [[[Profession]]] skills (although very specialist crafts such as alchemy still require their own unique toolset). It is an ineffective weapon, always counting as an improvised weapon and never granting any masterwork bonus on attack rolls.
+__Construction__
+[[[Craft Wondrous Item]]], 5th level conjuration; **Cost** 125 gp; **Craft** 25
