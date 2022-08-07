@@ -1,0 +1,15 @@
+title:Greater Strand Of Prayer Beads
+**Greater Strand of Prayer Beads (DC 20)
+Moderate conjuration and enchantment; **CL** 9th 
+**Slot** slotless; **Price** 46,000 gp; **Weight** 1/2 lb.
+__Description__
+[[include strand-of-prayer-beads]]
+
+A greater strand of prayer beads has a bead of healing, a bead of karma, and a bead of smiting.
+
+||~ Special Bead Type||~ Special Bead Ability||
+||Bead of healing (CL 5th)||Wearer can cast his choice of [[[cure serious wounds]]], [[[return sense]]], or [[[remove disease]]].||
+||Bead of karma (CL 9th)||Wearer casts his spells at +4 caster level. Effect lasts 10 minutes.||
+||Bead of smiting (CL 7th)||Wearer can cast [[[flame strike]]] (R-DC 14 partial).
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 23,000 gp; **Craft** 4,600
