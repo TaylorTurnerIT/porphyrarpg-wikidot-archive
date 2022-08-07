@@ -1,0 +1,10 @@
+title:Stone Courser
+**Stone Courser (DC 29)**
+Strong transmutation; **CL** 14th 
+**Slot** slotless; **Price** 10,000 gp; **Weight** 6,000 lbs.
+__Description__
+[[include stone-horse]]
+
+This item has the statistics of a [[[horse]]] with hardness 10.
+__Construction__
+[[[Craft Wondrous Item]]], 6th level erkunae spell, 6th level earth spell; **Cost** 5,000 gp; **Craft** 1,000
