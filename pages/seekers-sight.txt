@@ -1,1 +1,8 @@
-title:Seekers Sight
+title:Seeker's Sight
+**Seeker’s Sight (DC 23)**
+Moderate divination; **CL** 8th 
+**Slot** slotless; **Price** 12,000 gp; **Weight** 1 lb.
+__Description__
+This sight can be attached to a single two-handed firearm. When this is done, the sight becomes part of the weapon, but can be removed from that weapon with a full-round action. A firearm wielder using a firearm that has this sight can choose to spend a full-round action to either locate an invisible creature within line of sight or make a single shot that ignores the invisibility of a creature that she knows is in the area.
+__Construction__
+[[[Craft Wondrous Item]]], 6th level divination spell; **Cost** 6,000 gp; **Craft** 1,200
