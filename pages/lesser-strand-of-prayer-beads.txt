@@ -1,0 +1,15 @@
+title:Lesser Strand Of Prayer Beads
+**Lesser Strand of Prayer Beads (DC 20)
+Faint conjuration and enchantment; **CL** 5th 
+**Slot** slotless; **Price** 9,500 gp; **Weight** 1/2 lb.
+__Description__
+[[include strand-of-prayer-beads]]
+
+A lesser strand of prayer beads has a bead of blessing and a bead of healing. 
+
+||~ Special Bead Type||~ Special Bead Ability||
+||Bead of blessing (CL 1st)||Wearer can cast [[[rally]]]||
+||Bead of healing (CL 5th)||Wearer can cast his choice of [[[cure serious wounds]]], [[[return sense]]], or [[[remove disease]]].||
+
+__Construction__
+[[[Craft Wondrous Item]]], stored spells; **Cost** 4,250 gp; **Craft** 950
