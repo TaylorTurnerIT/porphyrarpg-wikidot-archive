@@ -1,0 +1,8 @@
+title:Reliable
+**Reliable (DC 23)**
+Moderate transmutation; **CL** 8th 
+**Price** +1 bonus; **Weight** —
+__Description__
+This special ability can only be placed on firearms. A reliable firearm is enchanted so that it is less likely to jam than other firearms. This enchantment reduces the misfire value of the affected firearm by 1 (minimum 0). This reduction occurs after any increases are calculated for firing with the broken condition, or for any other effect that might increase the misfire value of a firearm.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 1st level transmutation spell
