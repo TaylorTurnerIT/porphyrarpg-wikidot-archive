@@ -1,0 +1,8 @@
+title:Negating
+**Negating (DC 20)**
+Moderate abjuration; **CL** 5th 
+**Price** +2 bonus; **Weight** —
+__Description__
+A negating weapon briefly nullifies some forms of damage reduction when it damages a creature. Whenever a negating weapon damages a foe with DR, it reduces the value of that damage reduction by 5 points for 1 round. The effects of multiple negating weapons (or multiple hits from the same weapon) do not stack. This ability can only be placed on melee weapons.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 5th level abjuration spell
