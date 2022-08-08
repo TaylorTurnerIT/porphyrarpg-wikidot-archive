@@ -1,0 +1,8 @@
+title:Dispelling
+**Dispelling (DC 25)**
+Strong abjuration; **CL** 10th 
+**Price** +1 bonus; **Weight** —
+__Description__
+A dispelling weapon functions like a [[[spell storing]]] weapon, but it may only store [[[dispel magic]]]; however, the caster level check to dispel gains an additional bonus equal to the weapon's enhancement bonus. This bonus also applies to a magus's dispelling strike arcana or a barbarian's spell sunder or sunder enchantment combat maneuver check.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 3rd level abjuration spell, creator must be a caster of at least 10th level
