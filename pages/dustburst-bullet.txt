@@ -1,0 +1,7 @@
+title:Dustburst Bullet
+**Dustburst Bullet (DC 20)
+**Slot** weapon; **Price** 200 gp; **Weight** 1/2 lb.
+__Description__
+This gritty and irregular +1 sling bullet explodes into a cloud of choking dust when it successfully strikes its target. This cloud fills a 5-foot cube and follows the target for 1d6 rounds before dispersing. Any creature ending its turn in the cloud must make a successful DC 12 Fortitude save or be [[[sickened]]] and [[[blinded]]] for 1 round.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 2nd level poison cloud; **Cost** 100 gp; **Craft** 20
