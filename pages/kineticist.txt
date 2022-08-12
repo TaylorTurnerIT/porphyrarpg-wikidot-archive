@@ -101,3 +101,11 @@ At 15th level, you can either select a new element or expand your understanding 
 * [[[Hydrokinesis]]]
 * [[[Pyrokinesis]]]
 * [[[Unikinesis]]]
+
+-----
+**Archetypes**
+The following archetypes are available to kineticist.
+
+[[module ListPages category="*" order="title" perPage="250" tags="kineticist-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
