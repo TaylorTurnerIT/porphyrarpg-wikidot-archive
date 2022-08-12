@@ -1,0 +1,151 @@
+title:Photokinesis
+**Light**
+One of the newer manifestations of power seen from kineticists, some see photokineticists as heavenly messengers, carrying the light of their god from on high. This of course isn’t always the case, as photokineticists are more often than not tricksters, their powers focusing on deception and other such tricks. Able to bend light to their whims, they more often than not end up tricking their opponents with an array of various illusions and such, making for very frustrating opponents on the field of battle.
+Photokineticists tend to be more secretive than others, revealing as little as possible about themselves. To a photokineticist, the chance to create a new illusion even more convincing than their last is often motivation enough to continue adventuring, enjoying the challenge of honing their abilities.
+
+**Class Skills:** A photokineticist adds [[[Scrutiny]]] and [[[Knowledge]]] (nature) to their list of class skills.
+-----
+**Simple Blasts**
+You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast.
+
+> **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts.
+> **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
+
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +simple-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Composite Blasts**
+Composite blasts combine elements to form a new blast. When a kineticist gains a new element through expanded element, she gains access to all composite blasts for which she qualifies. Most composite blasts are either physical or energy blasts, like simple blasts.
+
+> **Physical composite blasts** deal an amount of damage equal to 2d6+2 + the kineticist's Constitution modifier, increasing by 2d6+2 for every 2 kineticist levels beyond 1st
+> **Energy composite blasts** deal an amount of damage equal to 2d6 + 1/2 the kineticist's Constitution modifier, increasing by 2d6 for every 2 kineticist levels beyond 1st.
+
+
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +composite-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Defense Wild Talents**
+A kineticist gains the defense wild talent from her primary element at 2nd level.
+
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +defense" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Form Infusions**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +form-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Substance Infusion**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +substance-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Utility Wild Talents**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="photokinesis +utility9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
