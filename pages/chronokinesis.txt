@@ -1,0 +1,153 @@
+title:Chronokinesis
+**Time**
+The least understood of the newer kineticist manifestations, chronokineticists are an enigmatic group that would rather listen than speak if given the chance. Seekers of knowledge, it’s not uncommon to find one patiently listening to a story without saying a single word, simply happy to be learning something new. At times it feels as though a chronokineticist doesn’t understand their powers, simply accepting their gifts with a taciturn grace about them, and are the most likely to be assumed not to even be a kineticist at all.
+
+Knowledge is the ultimate reason for a chronokineticist to travel, more aware of the flow of time than others and how it impacts the world around them. What a chronokineticist does with that knowledge is their decision, knowing that the future is theirs to alter as they see fit.
+
+**Class Skills:** A chronokineticist adds [[[Knowledge]]] (local) and [[[Knowledge]]] (history) to their list of class skills.
+
+-----
+**Simple Blasts**
+You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast.
+
+> **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts.
+> **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
+
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +simple-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Composite Blasts**
+Composite blasts combine elements to form a new blast. When a kineticist gains a new element through expanded element, she gains access to all composite blasts for which she qualifies. Most composite blasts are either physical or energy blasts, like simple blasts.
+
+> **Physical composite blasts** deal an amount of damage equal to 2d6+2 + the kineticist's Constitution modifier, increasing by 2d6+2 for every 2 kineticist levels beyond 1st
+> **Energy composite blasts** deal an amount of damage equal to 2d6 + 1/2 the kineticist's Constitution modifier, increasing by 2d6 for every 2 kineticist levels beyond 1st.
+
+
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +composite-blast" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Defense Wild Talents**
+A kineticist gains the defense wild talent from her primary element at 2nd level.
+
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +defense" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Form Infusions**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +form-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Substance Infusion**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +substance-infusion9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Utility Wild Talents**
+
+**Level 1**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility1" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 2**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 3**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility3" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 4**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility4" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 5**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility5" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 6**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 7**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility7" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 8**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility8" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+**Level 9**
+[[module ListPages category="*" order="title" perPage="250" tags="chronokinesis +utility9" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
