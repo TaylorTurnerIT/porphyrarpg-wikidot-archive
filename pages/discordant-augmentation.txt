@@ -1,0 +1,7 @@
+title:Discordant Augmentation
+**Discordant Augmentation**
+**Element(s)** sound; **Type** composite blast (Sp); **Level** —; **Burn** 2
+**Prerequisite(s)** [[[vibration blast]]], any other physical simple blast
+**Blast Type** physical; **Damage** see text
+
+You infuse a simple physical blast with intense vibrations, increasing its damage dice from d4s to d6s, or from d6s to d8s; it otherwise deals damage as per the simple blast. At 15th level, you can also infuse a composite blast with vibrations, though to do so you must accept 1 additional point of burn.
