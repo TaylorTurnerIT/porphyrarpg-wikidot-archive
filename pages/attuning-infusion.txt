@@ -1,0 +1,6 @@
+title:Attuning Infusion
+**Attuning Infusion**
+**Element(s)** sound; **Type** substance infusion; **Level** 1; **Burn** 1
+**Saving Throw** none
+
+You can attune enemies to your particular soundwaves. Whenever an infused blast hits a foe, that foe is attuned for 1 minute. An attuned creature’s square can be used as the point of origin for your ranged kinetic blast and composite blast that include sound components if they are within 30 feet of you. You must have a line of effect to the attuned creature to use this effect. You can reduce this blast’s damage to 0 to double the duration of this effect.
