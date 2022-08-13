@@ -1,0 +1,6 @@
+title:Low Gravity Infusion
+**Low Gravity Infusion**
+**Element(s)** void; **Type** substance infusion; **Level** 3; **Burn** 2
+**Saving Throw** Reflex negates
+
+Your blast can loosen the power of gravity’s control on another. Whenever an infused blast hits a foe and deals damage to them, that foe begins to float 10 feet up into the air as though under the effects of a [[[levitate]]] spell for 1 round per 3 kineticist levels you possess. At the beginning of the foe’s round, they float an additional 10 feet into the air. While affected by this infusion, they are unable to reduce their height, but are otherwise free to control their movement. When this effect ends, the foe takes falling damage according to their height. Airborne foes are unaffected by this infusion.
