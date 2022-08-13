@@ -1,0 +1,6 @@
+title:Leech Infusion
+**Leech Infusion**
+**Element(s)** void; **Type** substance infusion; **Level** 6; **Burn** 4
+**Saving Throw** none
+
+You feed off of those who suffer your blast. Whenever an infused blast hits a living foe and deals damage, you gain 1 temporary hit point for every 2 Hit Dice the foe possesses. Temporary hit points gained from multiple uses of this ability do not stack, but they do stack with temporary hit points gained from other wild talents.
