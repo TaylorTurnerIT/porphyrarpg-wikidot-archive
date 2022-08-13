@@ -1,0 +1,6 @@
+title:Arboreal Infusion
+**Arboreal Infusion**
+**Element(s)** wood; **Type** substance infusion; **Level** 7; **Burn** 4
+**Saving Throw** Fortitude negates (see text)
+
+Your blast contain seeds that feed off of others. Whenever an infused blast hits a living foe and deals damage to them, a seed is embedded inside of them, drawing on their life force for 1 round per 2 kineticist levels you possess. At the beginning of the foe’s round, they must make a fortitude save or take 1 Constitution damage. A successful save negates this damage, and making two successful saving throws in a row ends this effect. If this damage reduces the foe’s Constitution score to 0, their body is consumed, and a large sized tree of your choice appears in their square, rooted into the ground. Multiple uses of this effect stack, although only 1 tree is produced upon a foe Constitution score being reduced to 0.
