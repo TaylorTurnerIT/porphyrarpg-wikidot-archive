@@ -11,6 +11,6 @@ You unleash a gout of flickering fire to burn a single foe.
 [[/module]]
 -----
 **Associated Substance Infusions**
-[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +pyrtokinesis" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +pyrokinesis" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
