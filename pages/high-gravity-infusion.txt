@@ -1,0 +1,8 @@
+title:High Gravity Infusion
+**High Gravity Infusion**
+**Element(s)** void; **Type** substance infusion; **Level** 4; **Burn** 3
+**Saving Throw** Fortitude negates
+
+Your blast can intensify the power of gravity’s control on another. Whenever an infused blast hits a foe and deals damage to them, that foe is knocked prone and is unable to stand for 1 round per 4 kineticist levels you possess. A foe may make an additional save at the beginning of their round to end this effect. If you hit an airborne foe, that foe’s altitude immediately decrease by 30 feet. If this would cause them to fall to the ground, they take appropriate falling damage and are knocked prone, unable to stand as per this effect.
+
+If not, an airborne foe drops an additional 30 feet at the end of each of its rounds for the duration of this effect, and is unable to increase their altitude. A flying creature may make an additional save at the beginning of their round to end this effect and increase their altitude.
