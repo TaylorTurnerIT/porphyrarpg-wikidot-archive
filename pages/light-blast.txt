@@ -3,4 +3,14 @@ title:Light Blast
 **Element(s)** light; **Type** simple blast (Sp); **Level** —; **Burn** 0
 **Blast Type** physical; **Damage** bludgeoning, piercing, slashing
 
-You slam into a single foe with a blast of solid light
+You slam into a single foe with a blast of solid light.
+-----
+**Associated Form Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +photokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Associated Substance Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +photokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
