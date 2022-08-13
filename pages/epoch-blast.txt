@@ -1,0 +1,7 @@
+title:Epoch Blast
+**Epoch Blast**
+**Element(s)** time; **Type** composite blast (Sp); **Level** —; **Burn** 2
+**Prerequisite(s)** primary element (time), expanded element (time)
+**Blast Type** energy; **Damage** untyped
+
+Your blast is capable of altering the target’s future even further. The damage dealt by this blast is 1 step lower than normal (2d4 instead of 2d6), and treat half of the damage from this composite blast as non lethal damage.
