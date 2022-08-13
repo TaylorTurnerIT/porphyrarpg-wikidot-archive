@@ -4,3 +4,13 @@ title:Chrono Blast
 **Blast Type** energy; **Damage** untyped
 
 You are capable of firing a blast of raw chronological energy to decay a target. The damage dealt by this blast is 1 step lower than normal (1d4 instead of 1d6.)
+-----
+**Associated Form Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +chronokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Associated Substance Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +chronokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
