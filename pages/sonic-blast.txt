@@ -1,0 +1,6 @@
+title:Sonic Blast
+**Sonic Blast**
+**Element(s)** sound; **Type** simple blast (Sp); **Level** —; **Burn** 0
+**Blast Type** energy; **Damage** sonic
+
+You assault a foe with a wave of sound. The damage dealt by this blast is 1 step lower than normal (1d4 instead of 1d6.)
