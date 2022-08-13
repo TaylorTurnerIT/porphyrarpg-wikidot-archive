@@ -1,0 +1,6 @@
+title:Smoke Infusion
+**Smoke Infusion**
+**Element(s)** fire; **Type** substance infusion; **Level** 2; **Burn** 2
+**Saving Throw** Reflex negates
+
+Your blast causes the target to be engulfed in smoke. Whenever an infused blast hits a foe and penetrates its spell resistance, that foe is engulfed in smoke, regardless of whether it takes damage. This smoke extends to all adjacent squares and obscures vision as a [[[smokestick]]], lasting for 1 round per 2 kineticist levels you possess. You can increase the burn cost by 1 to double the duration of this smoke.
