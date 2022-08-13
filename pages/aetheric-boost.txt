@@ -5,3 +5,13 @@ title:Aetheric Boost
 **Blast Type** special; **Damage** see text
 
 You infuse a simple blast you know with aether, causing it to deal 1 additional point of damage of the same type for each of its damage dice; it otherwise acts as the simple blast. At 15th level, you can also infuse a composite blast with aether. To infuse a composite blast in this way, you must accept 1 additional point of burn.
+-----
+**Associated Form Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +aethokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Associated Substance Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +aethokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
