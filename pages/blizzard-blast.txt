@@ -18,3 +18,6 @@ You unleash a directed blizzard at a single target.
 [[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +aethokinesis" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 -aethokinesis +hydrokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
