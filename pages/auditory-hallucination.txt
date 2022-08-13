@@ -1,0 +1,10 @@
+title:Auditory Hallucination
+**Auditory Hallucination**
+**Element(s)** sound; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Saving Throw** Will negates; **Spell Resistance** no
+
+You alter the sounds others are capable of perceiving. You can select 1 creature within 60 feet, altering what they hear. You can choose to make them effectively deaf, hear words that aren’t being spoken, or other auditory stimuli, as well as negating sound based senses such as echolocation.
+
+Each round on your turn you must take a move action to continue this effect, or the target regains control of their senses. By accepting 1 point of burn, you can increase the duration of this ability to persist for 1 round per kineticist level without requiring additional actions.
+
+If you possess the visual hallucination wild talent, you can activate both that wild talent and this one with the same standard action. You can maintain concentration on both with the same action, and if you accept burn to increase the duration of 1 of these wild talents, it also applies to the other.
