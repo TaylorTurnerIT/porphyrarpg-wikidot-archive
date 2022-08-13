@@ -1,6 +1,6 @@
 title:Eruption Infusion
 **Eruption Infusion**
-**Element** fire; **Type** form infusion; **Level** 3; **Burn** 2
+**Element** fire, light; **Type** form infusion; **Level** 3; **Burn** 2
 **Prerequisite** [[[extended range]]]
 **Associated Blasts** [[[blue flame blast]]], [[[fire blast]]], [[[magma blast]]], [[[steam blast]]]
 **Saving Throw** Reflex half
