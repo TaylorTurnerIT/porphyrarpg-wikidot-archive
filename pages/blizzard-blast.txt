@@ -5,3 +5,16 @@ title:Blizzard Blast
 **Blast Type** physical; **Damage** half piercing, half cold
 
 You unleash a directed blizzard at a single target.
+-----
+**Associated Form Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +aerokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+[[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +hydrokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Associated Substance Infusions**
+[[module ListPages category="*" order="title" perPage="250" tags="substance-infusion1 substance-infusion2 substance-infusion3 substance-infusion4 substance-infusion5 substance-infusion6 substance-infusion7 substance-infusion8 substance-infusion9 +aethokinesis" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
