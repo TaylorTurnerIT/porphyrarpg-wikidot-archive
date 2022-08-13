@@ -1,0 +1,6 @@
+title:Ringing Infusion
+**Ringing Infusion**
+**Element(s)** sound; **Type** substance infusion; **Level** 1; **Burn** 1
+**Saving Throw** Fortitude negates
+
+Your blasts can damage the hearing of your foes. Whenever an infused blast deals damage to a foe, that foe suffers a -5 penalty to all hearing-based [[[Perception]]] checks for 1 minute per 2 kineticist level you possess. You can increase the burn cost by 1 to double this penalty.
