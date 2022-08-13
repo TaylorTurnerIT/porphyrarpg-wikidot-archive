@@ -1,0 +1,7 @@
+title:Alteration Amplification
+**Alteration Amplification**
+**Element(s)** time; **Type** composite blast; (Sp); **Level** —; **Burn** 2
+**Prerequisite(s)** [[[chrono blast]]], expanded element (any)
+**Blast Type** special; **Damage** see text
+
+You are capable of altering the probability of any blast to increase its damage die from d4s to d6s, or from d6s to d8s; it otherwise deals damage as per the simple blast. At 15th level, you can also infuse a composite blast with time. To infuse a composite blast in this way, you must accept 1 additional point of burn.
