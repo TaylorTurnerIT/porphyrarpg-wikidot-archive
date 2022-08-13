@@ -5,6 +5,7 @@ title:Mud Blast
 **Blast Type** physical; **Damage** bludgeoning
 
 You infuse your water into the earth to create a powerful ball of mud and slam a single foe.
+-----
 **Associated Form Infusions**
 [[module ListPages category="*" order="title" perPage="250" tags="form-infusion1 form-infusion2 form-infusion3 form-infusion4 form-infusion5 form-infusion6 form-infusion7 form-infusion8 form-infusion9 +geokinesis" separate="no"]]
 * [[[%%name%%|%%title%%]]]
