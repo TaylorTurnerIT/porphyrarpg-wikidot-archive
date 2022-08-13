@@ -1,0 +1,6 @@
+title:Overload Infusion
+**Overload Infusion**
+**Element(s)** air, fire, light, water, sound, time, or void; **Type** substance infusion; **Level** 7; **Burn** 4
+**Saving Throw** Fortitude negates
+
+Your blast is capable of filling foes to the breaking point with raw power. Whenever an infused blast hits a foe and deals damage, that foe is flooded with elemental energy for 1 round per 5 kineticist levels you possess. Whenever that foe takes a standard action, they must make a fortitude save or take 1 point of damage per damage die your blast deals, taking half damage on a successful save. If the target instead takes a full round action, this damage is doubled. You can increase the burn cost by 1 to increase the duration of this effect by 1 round. A creature may only be affected by one overload infusion at a time.
