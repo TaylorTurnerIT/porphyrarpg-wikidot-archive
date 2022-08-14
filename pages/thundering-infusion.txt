@@ -1,6 +1,6 @@
 title:Thundering Infusion
 **Thundering Infusion** 
-**Element** air; **Type** substance infusion; **Level** 1; **Burn** 1
+**Element** air, sound; **Type** substance infusion; **Level** 1; **Burn** 1
 **Associated Blasts** [[[electric blast]]], [[[thunderstorm blast]]]
 **Saving Throw** Fortitude negates
 
