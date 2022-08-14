@@ -1,0 +1,7 @@
+title:Greater Time Thief
+**Time Thief, Greater**
+**Element(s)** time; **Type** utility (Sp); **Level** 7; **Burn** 0
+**Prerequisite(s)** [[[time thief]]]
+**Saving Throw** Will negates; **Spell Resistance** yes
+
+You now remove the foe’s ability to use a move action, although the duration is reduced to 1 level per 3 kineticist levels you possess. You can accept 1 point of burn to gain an additional move action for as long as this effect last.
