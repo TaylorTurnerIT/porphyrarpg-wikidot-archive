@@ -1,0 +1,8 @@
+title:Sound Chamber
+**Sound Chamber**
+**Element(s)** sound; **Type** utility (Sp); **Level** 9; **Burn** 0
+**Saving Throw** Will negates; **Spell Resistance** no
+
+You can control all sound within a limited radius. You can manipulate all sound within 120 feet of yourself as per the auditory hallucination wild talent. Every creature inside of the area must make a will save at the beginning of their round against this effect, with a successful save allowing them to ignore it for 1 round. As a standard action, you may alter the sounds all creatures within this area perceives, and as a swift action you may alter the sounds 1 creature within the area perceives specifically.
+
+Each round on your turn you must take a move action to continue this effect, or all creatures within this area regain control of their senses. By accepting 1 point of burn, you can increase the duration of this ability to persist for 1 round per kineticist level without requiring additional actions.
