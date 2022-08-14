@@ -1,0 +1,7 @@
+title:Explosive Illusion, Greater
+**Explosive Illusion, Greater**
+**Element(s)** light; **Type** utility (Sp); **Level** 6; **Burn** 0
+**Prerequisite(s)** [[[explosive illusion]]]
+**Saving Throw** Reflex negates; **Spell Resistance** no
+
+You can also create explosive illusions with your [[[intelligent illusion]]] utility wild talent, and all squares adjacent to the illusion also take bludgeoning damage whenever it is destroyed.
