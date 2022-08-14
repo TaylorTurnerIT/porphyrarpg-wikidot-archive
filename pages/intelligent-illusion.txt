@@ -1,0 +1,7 @@
+title:Intelligent Illusion
+**Intelligent Illusion**
+**Element(s)** light; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite(s)** [[[phantom illusion]]]
+**Saving Throw** Will disbelief; **Spell Resistance** no
+
+You can now create a more complex illusion. Treat this as [[[persistent image]]], except the image lacks auditory (unless you have sound as a primary or expanded element), olfactory, or thermal (unless you have fire as a primary or expanded element) components.
