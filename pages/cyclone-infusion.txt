@@ -1,6 +1,6 @@
 title:Cyclone Infusion
 **Cyclone Infusion**
-**Element** air; **Type** form infusion; **Level** 4; **Burn** 3
+**Element** air, sound; **Type** form infusion; **Level** 4; **Burn** 3
 **Associated Blasts** [[[air blast]]], [[[blizzard blast]]], [[[sandstorm blast]]], [[[thunderstorm blast]]]
 **Saving Throw** Reflex half
 
