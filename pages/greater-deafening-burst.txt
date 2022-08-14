@@ -1,0 +1,7 @@
+title:Greater Deafening Burst
+**Deafening Burst, Greater**
+**Element(s)** sound; **Type** utility (Sp); **Level** 4; **Burn** 0
+**Prerequisite(s)** [[[deafening burst]]]
+**Saving Throw** Fortitude negates; **Spell Resistance** yes
+
+Increase the area of the burst to 20 feet and the duration of the deafness to 10 minutes per kineticist level. You can accept 1 point of burn to make this deafness permanent.
