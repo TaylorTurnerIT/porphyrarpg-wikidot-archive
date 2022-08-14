@@ -1,0 +1,6 @@
+title:Slumbering Serenade
+**Slumbering Serenade**
+**Element(s)** sound; **Type** utility (Sp); **Level** 3; **Burn** 0
+**Saving Throw** Will negates; **Spell Resistance** yes
+
+You are capable of lulling others off to sleep. You can use calming sounds to put a creature within 60 feet to sleep at the end of its next round for 1 round per 2 kineticist levels you possess. A creature may be woken up as per the methods listed in the [[[sleep]]] spell. The target may use a standard action to delay this effect for 1 round at the beginning of their round.
