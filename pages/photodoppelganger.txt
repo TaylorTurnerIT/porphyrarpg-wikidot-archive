@@ -1,0 +1,7 @@
+title:Photodoppelganger
+**Photo Doppelganger**
+**Element(s)** light; **Type** utility (Sp); **Level** 9; **Burn** 0
+
+Mastering light itself, you can create a hard light clone of yourself in any square within 300 ft. of yourself. This clone lacks all of your gear and has ¼ of your total hit points, but appears identical to you in every way, lasting for 10 minute per kineticist level you possess. You may choose to use its square as the point of origin for any light blast or composite blast that include light, and can control it as though it was a silent image as a swift action. If you do not directly control your clone, it will mimic your actions. If you have the light speed travel wild talent, you may use it to swap places with your clone as a swift action.
+
+When you and your clone are ever further than 60 feet apart or its hit points are reduced to 0, it is destroyed and you take 1 point of burn. You may choose to dismiss your clone as a standard action without taking burn. If you have the greater explosive illusion wild talent, you may apply it to your clone. You can accept 1 point of burn to either increase the distance you and your clone may be apart to 1 mile or double its hit points. If your clone is destroyed due to your [[[explosive illusion]]] talent, you are not forced to take burn.
