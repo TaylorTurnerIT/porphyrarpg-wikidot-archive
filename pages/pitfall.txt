@@ -1,0 +1,7 @@
+title:Pitfall
+**Pitfall**
+**Element(s)** earth; **Type** utility (Sp); **Level** 3; **Burn** 0
+**Prerequisite(s)** shift earth
+**Saving Throw** Reflex negates; **Spell Resistance** no
+
+You can create traps underneath your foes. Treat this as [[[create pit]]], although you can only use it on surfaces of dirt or unworked stone, and it does not create an extradimensional space. You may end this effect at any time, refilling the pit as it was before this effect. At 9th level you may instead treat this as [[[spiked pit]]], and at 12th level you may treat this as [[[hungry pit]]]. You may only have 1 pitfall active at a time; using it again while another pitfall is still active will cause the previous one to refill.
