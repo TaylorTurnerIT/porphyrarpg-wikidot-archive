@@ -1,0 +1,6 @@
+title:Deafening Burst
+**Deafening Burst**
+**Element(s)** sound; **Type** utility (Sp); **Level** 2; **Burn** 0
+**Saving Throw** Fortitude negates; **Spell Resistance** yes
+
+You can create a 10 foot burst centered on yourself, deafening all creatures inside of the burst for 1 round per kineticist level you possess. You can accept 1 point of burn to increase the duration of this effect to 1 minute per kineticist level you possess.
