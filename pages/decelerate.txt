@@ -1,0 +1,5 @@
+title:Decelerate
+**Decelerate**
+**Element(s)** time; **Type** utility (Sp); **Level** 3; **Burn** 0
+**Saving Throw** Fortitude negates; **Spell Resistance** yes
+You slow the passage of time around your foes, hindering their ability to respond. This works as [[[slow]]] except it last 1 round. You can accept 1 burn to increase the duration to 1 round per kineticist level you possess.
