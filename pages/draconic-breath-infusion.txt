@@ -5,6 +5,8 @@ title:Draconic Breath Infusion
 
 Your kinetic blast erupts from your mouth in a 15 foot cone, damaging all creatures inside of it. This infusion deals half your normal amount of blast damage (or full damage for energy blast). The saving throw DC is Dexterity-based.
 -----
+or
+-----
 **Draconic Breath (Line)**
 **Element(s)** universal; **Type** form infusion; **Level** 1; **Burn** 1
 **Saving Throw** Reflex half
