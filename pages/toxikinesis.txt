@@ -11,6 +11,8 @@ All poison wild talents are poison effects unless otherwise stated.
 **Simple Blasts**
 You gain a simple blast from your primary element at 1st level—some elements offer more than one option. When you gain a new element via the expanded element class feature, you gain a simple blast from that element as well. Each simple blast is either a physical blast or an energy blast.
 
+A toxikineticist gains acid blast as a simple blast wild talent. They can use all infusions listed below with acid blast and its composites. A toxikineticist can use burning infusion with acid blast and its composites, although it deals acid damage and provides a +2 bonus to any poison kinetic blast, being able to be ended as though the target was on fire.
+
 > **Physical blasts** are ranged manifester checks that deal an amount of damage equal to 1d6+1 + the kineticist's Constitution modifier, increasing by 1d6+1 for every 2 kineticist levels beyond 1st. Spell resistance doesn't apply against physical blasts.
 > **Energy blasts** are ranged manifester checks that deal an amount of damage equal to 1d6 + 1/2 the kineticist's Constitution modifier, increasing by 1d6 for every 2 kineticist levels beyond 1st.
 
