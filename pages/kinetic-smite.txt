@@ -1,0 +1,7 @@
+title:Kinetic Smite
+**Kinetic Smite**
+**Element(s)** universal; **Type** utility (Sp); **Level** 1; **Burn** 1
+
+As a swift action, you choose one creature within 60 ft to be the target of your smite. You add ½ your Constitution bonus to your attack roll against that creature and half your kineticist level to damage against that creature. You smite always bypasses the damage reduction of the creature you are fighting.  While the smite effect is active, you gain a deflection bonus to your AC equal to ½ your Constitution modifier against that creature’s attacks. 
+
+The smite effect remains in effect until the target of the smite is dead, the kineticist rests, or until a new kinetic smite target is selected.
