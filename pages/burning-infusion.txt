@@ -1,6 +1,6 @@
 title:Burning Infusion
 **Burning Infusion**
-**Element** fire; **Type** substance infusion; **Level** 1; **Burn** 1
+**Element** fire, poison; **Type** substance infusion; **Level** 1; **Burn** 1
 **Associated Blasts** [[[blue flame blast]]], [[[fire blast]]], [[[magma blast]]], [[[plasma blast]]]
 **Saving Throw** Reflex negates
 
