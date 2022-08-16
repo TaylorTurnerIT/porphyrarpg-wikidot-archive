@@ -1,0 +1,7 @@
+title:Attunement Burst
+**Attunement Burst**
+**Element(s)** sound; **Type** form infusion; **Level** 9; **Burn** 4
+**Prerequisite(s)** [[[attuning infusion]]], [[[extended range]]]
+**Saving Throw** Fortitude half
+
+You cause sonic energy to explode from anything within 120 ft. of you that resonates with the tones you exude. Select a number of creatures up to your Constitution modifier that have been affected by your attuning blast. Each such creature becomes the center of a 15 ft. radius sphere that damages all creatures within it for half your kinetic blast’s damage, and can attempt a fortitude save to reduce that amount to ¼ damage. If a creature is within the area of multiple spheres, the damage from each sphere stacks, and each creature takes a -1 penalty to their Fortitude save to reduce this damage for each sphere they are included in beyond the first.
