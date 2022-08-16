@@ -1,0 +1,6 @@
+title:Shivering Infusion
+**Shivering Infusion**
+**Element(s)** viscera or water; **Type** substance infusion; **Level** 1; **Burn** 1
+**Saving Throw** Fortitude negates
+
+Your blast causes opponents to convulse involuntarily. Whenever a foe takes damage from this infusion, they begin to shiver violently for 1 round per 2 kineticist levels you possess, bestowing a -1 penalty on all attack rolls and forcing a caster check equal to the infusion’s DC for all spells with somatic components.
