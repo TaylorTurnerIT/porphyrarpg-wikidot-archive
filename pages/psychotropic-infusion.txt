@@ -1,0 +1,6 @@
+title:Psychotropic Infusion
+**Psychotropic Infusion**
+**Element(s)** poison; **Type** substance infusion; **Level** 5; **Burn** 3
+**Saving Throw** Will negates
+
+Your blasts cause lasting damage to the minds of others. Whenever an infused blast deals damage to a foe, they take 2 Wisdom damage and are unable to separate friend from foe for 1 round per 3 kineticist levels you possess. Whenever an ally provokes an attack of opportunity within that foe’s reach, they must make a will save or attack their ally. In addition, they must make a saving throw against all spells that affect them, even if they would normally be harmless. This is a mind and poison effect.
