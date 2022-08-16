@@ -1,6 +1,6 @@
 title:Sickening Infusion
 **Sickening Infusion**
-**Element(s)** sound, or void; **Type** substance infusion; **Level** 2; **Burn** 2
+**Element(s)** poison, sound, void; **Type** substance infusion; **Level** 2; **Burn** 2
 **Saving Throw** Fortitude negates
 
 Your blast can disrupt another creature’s well being. Whenever an infused blast hits a foe, that foe is [[[sickened]]] for 1 round per 3 kineticist levels you possess.
