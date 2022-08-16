@@ -1,0 +1,7 @@
+title:Zone Of Decay
+**Zone of Decay**
+**Element(s)** void; **Type** utility (Sp); **Level** 3; **Burn** 0
+**Prerequisite(s)** [[[atrophy field]]]
+**Saving Throw** no; **Spell Resistance** no
+
+While your atrophy field is active, all creatures within 60 feet of you cannot benefit from fast healing or regeneration. Casting a healing spells require a caster check (15+ twice the spell’s level) or else the spell fails.
