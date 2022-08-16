@@ -1,0 +1,7 @@
+title:Atrophy Field
+**Atrophy Field**
+**Element(s)** void; **Type** utility (Sp); **Level** 1; **Burn** 0
+**Saving Throw** no; **Spell Resistance** no
+
+Death follows you wherever you go. You radiate a necrotic field for 1 minute per kineticist level you possess, reducing the caster level of all healing effects used within 60 feet of you by 1. For every 2 levels you have past 2nd level, you may reduce the caster level by an additional 1. If a spell’s effective caster level is reduced to 0, the spell fails. You can dismiss this ability as an immediate action.
+You can modify this wild talent with 1 wild talent that requires atrophy field as a prerequisite (such as plains of weeping wounds or zone of decay). You can accept 1 burn to modify it with a second utility wild talent at the same time as the first until you recover burn.
