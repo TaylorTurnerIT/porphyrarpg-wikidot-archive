@@ -1,0 +1,15 @@
+title:Elemental Eater
+**Elemental Eater**
+**Element(s)** aether, air, fire, poison, sound, void, or water; **Type** utility (Sp); **Level** 7; **Burn** 1
+
+Whenever you would receive acid, cold, electricity, fire, force, negative, or sonic damage, as an immediate action you can instead choose to absorb the element(s), negating the damage from it and gaining a number of temporary hit points equal to half the damage you would have taken (if the effect allowed for a saving throw, you are treated as having failed it for the purpose of how much damage you absorb) that last until you recover burn or until depleted. You must select 1 element for this, and the element you are capable of absorbing depend on which elemental focus or expanded element class features you possess:
+
+* Aether: force
+* Air: electric
+* Fire: fire
+* Poison: acid
+* Sound: sonic
+* Void: negative
+* Water: cold
+
+As a swift action, you can reduce the temporary hit points gained from this ability by 15 to reduce the burn cost of an infusion by 1. Temporary hit points gained from this ability stack with those gained from other wild talents, but temporary hit points gained from other wild talents cannot be used to lower the cost of an infusion.
