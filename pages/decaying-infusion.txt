@@ -1,6 +1,6 @@
 title:Decaying Infusion
 **Decaying Infusion**
-**Element(s)** poison, time, void; **Type** substance infusion; **Level** 6; **Burn** 4
+**Element(s)** poison, time, viscera, void; **Type** substance infusion; **Level** 6; **Burn** 4
 **Saving Throw** Fortitude negates
 
 You know how to ravage living matter with your blast. Foes that take damage from your infused blast also take 2 Constitution damage.
