@@ -1,0 +1,6 @@
+title:Venom Vector
+**Venom Vector**
+**Element(s)** poison; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite(s)** [[[poison immunity]]]
+
+You may consume any poison, storing it inside of yourself indefinitely. As a touch attack or as part of a natural attack, you can discharge this stored poison to expose another creature to it. If you take slashing or piercing damage, as an immediate action you may choose to discharge this poison onto an adjacent creature. If you possess the poison amplification utility wild talent, you can use it with any poison stored inside of yourself when you discharge it.
