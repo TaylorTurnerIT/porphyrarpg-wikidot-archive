@@ -1,0 +1,7 @@
+title:Reactive Skin
+**Reactive Skin**
+**Element(s)** viscera; **Type** defensive (Su); **Level** —; **Burn** 0
+
+Your skin is capable of changing to match the situation. You gain resist 1 to one element of your choice (acid, cold, electric, fire, sonic, negative energy), and you can accept 1 burn to change your resistance as a full round action. This resistance increases by 1 for every 2 kineticist levels you possess past 2nd. By accepting 1 point of burn, you can increase this resistance by 1 until the next time your burn is removed, to a maximum resistance equal to your level. Whenever you accept burn while using a viscera wild talent, your skin begins to grow more durable, causing your resistance to apply to acid, cold, electric, fire, sonic, and negative energy damage for 1 round.
+
+You can dismiss and restore this effect as an immediate action.
