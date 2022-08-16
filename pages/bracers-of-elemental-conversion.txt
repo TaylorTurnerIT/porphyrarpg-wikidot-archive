@@ -1,0 +1,8 @@
+title:Bracers Of Elemental Conversion
+**Bracers of Elemental Conversion (DC 25)**
+Moderate transmutation; **CL** 10th
+**Slot** wrists; **Price** 12,000 gp; **Weight** 2 lbs
+__Description__
+These bracers appear to be tarnished silver until activated, each one glowing a different color once activated mirroring the converted elements. If the wearer has both the burn and kinetic blast class feature, they can accept 1 point of burn to convert any simple energy blast they possess into another energy type (acid, cold, electric, fire, negative, or sonic) for 10 minutes, although the damage of the converted blast is reduced by 1 step (2 steps if they choose sonic). While converted, the wearer cannot apply non-universal substance infusions to their blast. The wearer can still use any composite blast they possess, although the damage from it will match their new energy type (if the wearer possessed the fire blast and converted it into cold energy, their magma blast would deal half cold, half bludgeoning). The wearer can suppress this effect as a free action, although time that the bracers are suppressed still counts against their duration.
+__Construction__
+[[[Craft Wondrous Item]]], creator must be a 10th level kineticist; **Cost** 6,000 gp; **Craft** 1,200
