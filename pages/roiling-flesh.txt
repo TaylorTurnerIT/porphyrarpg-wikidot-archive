@@ -1,0 +1,13 @@
+title:Roiling Flesh
+**Roiling Flesh**
+**Element(s)** viscera; **Type** utility (Sp); **Level** 7; **Burn** 0
+**Saving Throw** Fortitude negates; **Spell Resistance** yes
+
+Able to shift skin and bone as you wish, you are also able to unravel it, altering the form of a corporeal creature within 60 feet as though under the effects of the corporeal instability curse as the chaos beast’s ability for 1 minute (see below). You can accept 1 burn to instead make this effect permanent. You can
+only have 1 non-permanent use of this ability in effect at 1 time; attempting to use it again while another creature is affected will cause the previous effect to end. This ability does not affect incorporeal undead or constructs.
+
+//Corporeal Instability (Su)// A creature cursed with an amorphous body becomes a spongy, shapeless mass. Unless the victim manages to control the effect (see below), its shape constantly melts, flows, writhes, and boils. An affected creature is unable to hold or use any item. Clothing, armor, helmets, and rings become useless. Large items worn or carried—armor, backpacks, even shirts—hamper more than help, reducing the victim’s Dexterity score by 4. Speed is reduced to 10 feet or one-quarter normal, whichever is less. The victim gains the amorphous quality, but cannot cast spells or use magic items, and it attacks blindly, unable to distinguish friend from foe (–4 penalty on attack rolls and a 50% miss chance, regardless of the attack roll).
+
+A victim can temporarily regain its own shape by taking a standard action to attempt a DC 15 Will save (this check DC does not vary for a chaos beast with different Hit Dice or ability scores). A success reestablishes the creature’s normal form for 1 minute. Spells that change the victim’s shape (such as alter self, beast shape, elemental body, and polymorph) do not remove the curse, but hold the creature in a stable form (which might not be its own form, depending on the spell) and prevent additional Wisdom drain for the duration of the spell; shapechange and stoneskin have a similar effect. The victim takes 1 point of Wisdom drain from mental shock every round that it ends its turn in an amorphous shape—upon being drained to 1 Wisdom, further Wisdom drain ceases and the amorphous body effect is permanent until removed via magic (no further number of saving throws can cure the condition at this time).
+
+This is a polymorph and curse effect.
