@@ -1,0 +1,7 @@
+title:Vampiric Grasp
+**Vampiric Grasp**
+**Element(s)** void; **Type** utility (Sp); **Level** 4; **Burn** 1
+**Prerequisite(s)** [[[atrophy field]]]
+**Saving Throw** no; **Spell Resistance** no
+
+While your atrophy field is active, whenever a healing effect is used within 60 feet of you, you can make an opposed caster level check as an immediate action against the caster of the spell. If you succeed, you become the new target of the spell regardless of if you are within the spell’s normal range, ignoring atrophy field’s reduction to its caster level.
