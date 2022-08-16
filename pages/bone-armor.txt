@@ -1,0 +1,5 @@
+title:Bone Armor
+**Bone Armor**
+**Element(s)** viscera; **Type** utility (Sp); **Level** 3; **Burn** 1
+
+You create a temporary armor of bones, granting you DR 5/bludgeoning. Once this armor has prevented a total of 5 damage per kineticist level you possess, it is destroyed. If you possess the bone spikes utility wild talent as well, you can activate both of these talents with the same standard action, reducing the burn cost of bone spikes by 1. If you do, your bone spikes are destroyed when your bone armor is.
