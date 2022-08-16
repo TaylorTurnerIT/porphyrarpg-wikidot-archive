@@ -1,0 +1,6 @@
+title:Neutralizing Infusion
+**Neutralizing Infusion**
+**Element(s)** poison; **Type** substance infusion; **Level** 3; **Burn** 2
+**Saving Throw** Fortitude negates
+
+Your blast can strip the resistances from others. Whenever an infused blast hits a foe and penetrates their spell resistance, any resistance or immunity to poison they may possess is negated for 1 minute per kineticist level you possess. Creatures without a Constitution score (such as constructs and undead) are immune to this effect.
