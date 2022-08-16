@@ -1,0 +1,7 @@
+title:Aura Of Ash
+**Aura of Ash**
+**Element(s)** void; **Type** utility (Sp); **Level** 6; **Burn** 0
+**Prerequisite(s)** [[[atrophy field]]]
+**Saving Throw** no; **Spell Resistance** no
+
+While your atrophy field is active, any foe that dies within 60 feet of you decays instantly, leaving only a skeleton. You can accept 1 burn as an immediate action to raise a dead foe as a zombie under your control instead of decaying them or reduce them to ash instantly as though targeted by a [[[disintegrate]]] spell. You can control up to 2 hit dice of undead for each kineticist level you possess.
