@@ -1,0 +1,6 @@
+title:Laced Infusion
+**Laced Infusion**
+**Element(s)** poison; **Type** substance infusion; **Level** 1; **Burn** 1
+**Saving Throw** see text
+
+You can lace your blast with your own poisons. When you use this blast, you may consume 1 dose of any touch poison you possess in a non-extra-dimensional space, adding it to the blast. Whenever an infused blast deals damage to a foe, they are exposed to the poison, the DC of this poison being treated as the DC of this infusion. For each creature beyond the first that is damaged by this blast, lower the DC of the poison by 1. At 7th level, this infusion can be used with injury poisons. This infusion cannot be used with poisons that have been converted from other poison types. This is a poison effect.
