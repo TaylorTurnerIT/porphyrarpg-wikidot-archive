@@ -1,0 +1,5 @@
+title:Thorn Wall
+**Thorn Wall**
+**Element(s)** wood; **Type** utility (Sp); **Level** 5; **Burn** 0
+
+You create a [[[wall of thorns]]] as per the spell. If you have [[[nightshade blast]]], creatures who take damage from your thorn wall are also sickened for 1 minute. You can only have 1 use of the ability active at a time. If you attempt to use it again while another use of this ability is active, the first thorn wall will wither and die.
