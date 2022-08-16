@@ -1,0 +1,5 @@
+title:Poison Amplification
+**Poison Amplification**
+**Element(s)** poison; **Type** utility (Sp); **Level** 3; **Burn** 0
+
+Select one injury or contact poison that you possess; you can treat the DC of that poison as 10 + ½ your kineticist level + your Constitution modifier for 10 minutes per level. Poison that has been amplified cannot be combined with another dose of the same poison for increased DC and duration. You can amplify a number of doses of poison equal to your Constitution modifier. Attempting to amplify another dose of poison while you are at your current limit of amplification will cause the oldest amplified poison to revert to normal.
