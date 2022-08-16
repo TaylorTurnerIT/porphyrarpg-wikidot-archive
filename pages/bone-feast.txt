@@ -1,0 +1,7 @@
+title:Bone Feast
+**Bone Feast**
+**Element(s)** viscera; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite(s)** [[[bone blades]]]
+**Saving Throw** Fortitude half; **Spell Resistance** no
+
+As a full round action, you can make an attack with one of your bone blades. If this attack hits, the target must make a fortitude save or take half of your bone blast’s damage and 2 Constitution drain, granting you temporary hit points equal to twice the target’s hit dice that last until you recover burn or until depleted. Temporary hit points gained from multiple uses of this ability don’t stack. You can accept 1 point of burn to instead make an attack with each of your claw attack granted from the bone blades utility wild talent, both dealing Constitution drain. Temporary hit points gained from both attacks are considered to be from one source for the purposes of stacking. This ability does not affect undead or constructs. Temporary hit points gained from this ability stack with those gained from other wild talents.
