@@ -1,0 +1,9 @@
+title:Malignant Cyst
+**Malignant Cyst**
+**Element(s)** viscera; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite(s)** [[[benign cyst]]]
+**Saving Throw** Fortitude negates; **Spell Resistance** no
+
+With a thought, you can grow a cyst onto any creature within 60 feet, bonding you to them until you recover burn. Creatures with a cyst take a -1 penalty on attack rolls against you and their armor class against your attacks for every 4 kineticist levels you possess (minimum -1). When you target a creature affected by your malignant cyst with your bone blast, you can instead deal half the normal amount of damage without an attack roll, allowing a Fortitude save to reduce that amount to ¼ normal damage. Damage dealt this way is untyped and ignores damage resistance.
+
+You can end the effects of a malignant cyst early, forcing the creature to make a Fortitude save or have the cyst drain into them, taking control of their body’s movements as per dominate monster for 1 round per 2 kineticist levels you possess. This ability does not affect incorporeal undead or constructs.
