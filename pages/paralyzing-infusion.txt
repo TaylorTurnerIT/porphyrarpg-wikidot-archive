@@ -1,0 +1,6 @@
+title:Paralyzing Infusion
+**Paralyzing Infusion**
+**Element(s)** poison; **Type** substance infusion; **Level** 8; **Burn** 4
+**Saving Throw** Fortitude negates
+
+Your blast can lock up a creature’s entire body. Whenever a foe takes damage from this infusion, they are paralyzed for 1 round per 5 kineticist levels you possess. At the end of their round, they may make an additional saving throw to end this effect. This is a poison effect.
