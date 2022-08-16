@@ -1,0 +1,7 @@
+title:Plains Of Weeping Wounds
+**Plains of Weeping Wounds**
+**Element(s)** void; **Type** utility (Sp); **Level** 2; **Burn** 0
+**Prerequisite(s)** atrophy field
+**Saving Throw** no; **Spell Resistance** no
+
+While your atrophy field is active, all creatures suffering bleed damage take 1 additional bleed damage for every 3 kineticist levels you possess and require magical healing to end the bleed. This effect only applies to hit point damage caused by bleed.
