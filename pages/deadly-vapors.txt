@@ -1,0 +1,6 @@
+title:Deadly Vapors
+**Deadly Vapors**
+**Element(s)** poison; **Type** utility (Sp); **Level** 6; **Burn** 0
+**Saving Throw** Fortitude negates; **Spell Resistance** no
+
+You can make a poisonous cloud as per [[[cloudkill]]]. The cloud will not move on its own, but you can direct it to move it as a move action up to 30 ft per round. You may only have one cloud active at a time; using it again while another cloud is active will cause the previous cloud to disperse.
