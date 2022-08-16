@@ -1,0 +1,6 @@
+title:Venom Vector, Greater
+**Venom Vector, Greater**
+**Element(s)** poison; **Type** utility (Sp); **Level** 7; **Burn** 1
+**Prerequisite(s)** [[[venom vector]]]
+
+You can now release your stored poison as a fine mist surrounding your space for 1 round per 2 kineticist levels you possess, treating it as both a contact and inhaled poison. Creatures within 5 feet of you are automatically exposed to the poison, and must save as per usual. You can choose a number of allies up to your Constitution modifier to be immune to this mist.
