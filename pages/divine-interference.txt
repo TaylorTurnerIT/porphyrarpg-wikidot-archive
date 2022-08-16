@@ -1,0 +1,7 @@
+title:Divine Interference
+**Divine Interference**
+**Element(s)** void; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite(s)** [[[atrophy field]]]
+**Saving Throw** no; **Spell Resistance** no
+
+While your [[[atrophy field]]] is active, all casters and non-native outsiders within 60 feet of you must make a caster check (15 + twice the spell’s level) to cast spells or use spell-like abilities or else lose their spell.
