@@ -1,0 +1,7 @@
+title:Resonant Detonation
+**Resonant Detonation**
+**Element(s)** sound; **Type** form infusion; **Level** 8; **Burn** 4
+**Prerequisite(s)** [[[attuning infusion]]], [[[extended range]]]
+**Saving Throw** Fortitude half
+
+You cause sonic energy to explode from anything that resonates with the tones you exude. Select a number of creatures up to your Constitution modifier that have been affected by your attuning blast; each creature takes half the normal damage of your kinetic blast, and can attempt a Fortitude save to reduce that amount to ¼ damage. For each creature affected by this form infusion, this blast does an additional die of damage (two dice for sonic boom blast.)
