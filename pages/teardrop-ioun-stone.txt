@@ -1,0 +1,28 @@
+title:Ioun Stone, Teardrop
+**Teardrop Ioun Stone (DC 27)**
+Strong evocation; **CL** 12th
+**Slot** none; **Cost** 300 gp (cracked), 7,500 gp (flawed), 10,500 gp (normal); **Weight** —
+__Description__
+This stone is capable of increasing the damage dealt by a kineticist’s kinetic blast wild talents, with the enhanced element depending upon the color as noted below. The normal variant treats the kineticist as two levels higher for the purpose of using kinetic blasts of the stone’s associated element, stacking with other effects that would increase effective kineticist levels for this purpose.
+
+//Flawed// variants act like normal variants, but also double the burn cost to use the kinetic blast, including the cost of infusions and metakinesis, or increase it to 1 when using a kinetic blast that normally would cost 0 burn.
+//Cracked// variants instead increase the damage dealt by kinetic blasts associated with them by +1 so long as the blast would normally receive a bonus from the elemental overflow class feature. Composite blasts associated with more than one element can only benefit from one teardrop ioun stone at a time.
+The colors of teardrop ioun stones associated with each element are as follows:
+
+||~ Element||~ Color||
+||Aether||Clear||
+||Air||White||
+||Earth||Green||
+||Fire||Red||
+||Light||Gold||
+||Poison||Purple||
+||Sound||Iridescent||
+||Time||Silver||
+||Water||Blue||
+||Wood||Brown||
+||Viscera||Pink||
+||Void||Black||
+__Resonance__
++1 circumstance bonus to DC for wild talents of the associated element
+__Construction__
+[[[Craft Wwondrous item]]], kinetic blast; **Cost** 150 gp (cracked), 3,750 gp (flawed), 5,250 gp (normal); **Craft** 30 (cracked), 750 (flawed), 1,050 (normal)
