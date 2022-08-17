@@ -1,0 +1,12 @@
+title:Crystal Of Elemental Knowledge 9th
+**Crystal of Elemental Knowledge – 9th (DC 30)**
+**Aura** strong transmutation; **CL** 15th
+**Slot** none; **Price** 81,000 gp; **Weight** —
+__Description__
+This small crystal is the size of a child’s fist covered in eldritch runes, glowing in different shades depending on the element held within. Each crystal of elemental knowledge contains knowledge of one spell-like utility wild talent (such as [[[wings of air]]] or [[[quenching infusion]]]) which can be determined by examining the crystal for 1 minute with a successful DC 15 [[[Spellcraft]]] check. If a creature with the utility wild talent class feature spends 24 hours attuning themselves to a crystal, they can use the contained utility wild talent as long as they would normally be able to select it.
+
+A creature cannot use a utility wild talent gained from a crystal as a prerequisite to take another utility wild talent and can only be attuned to 1 crystal at a time. If a creature has the expanded element class feature, they can attune themselves to an additional crystal for each time they have gained that class feature.
+
+A crystal of elemental knowledge is priced based on the level of the utility wild talent it contains.
+__Construction__
+[[[Craft Wondrous Item]]], creator must be a kineticist with the contained wild talent; **Cost** 40,500 gp; **Craft** 8,100
