@@ -1,0 +1,7 @@
+title:Improved Soul Burning Infusion
+**Soul Burning Infusion, Improved**
+**Element(s)** universal; **Type** substance infusion; **Level** 8; **Burn** 4
+**Prerequisite(s)** [[[soul burning infusion]]]
+**Saving Throw** Will partial
+
+This infusion is treated as soul burning infusion, except that the burn is always treated as lethal damage and cannot be removed through natural means, requiring [[[greater restoration]]] or stronger magic to recover from it.
