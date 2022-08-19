@@ -1,0 +1,7 @@
+title:Burning Infusion, Greater
+**Burning Infusion, Greater**
+**Element(s)** fire or poison; **Type** substance infusion; **Level** 5; **Burn** 3
+**Prerequisite(s)** [[[improved burning infusion]]]
+**Saving Throw** Reflex negates
+
+This infusion functions as improved burning infusion except that all creatures adjacent to a creature affected by your greater burning infusion must make a Reflex save or be affected by this infusion as well.
