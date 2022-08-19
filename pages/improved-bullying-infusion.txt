@@ -1,0 +1,7 @@
+title:Improved Bullying Infusion
+**Burning Infusion, Improved**
+**Element(s)** fire or poison; **Type** substance infusion; **Level** 3; **Burn** 2
+**Prerequisite(s)** [[[burning infusion]]]
+**Saving Throw** Reflex negates
+
+This infusion functions as burning infusion except targets that catch fire or are covered in acid are dealt 1d6 additional damage per round. The save to end this effect is increased to the DC of this infusion.
