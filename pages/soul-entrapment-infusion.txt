@@ -1,0 +1,9 @@
+title:Soul Entrapment Infusion
+**Soul Entrapment Infusion**
+**Element(s)** universal; **Type** form infusion; **Level** 8; **Burn** 4
+**Prerequisite(s)** [[[soul burning infusion]]]
+**Saving Throw** Will negates; **Spell Resistance** yes
+
+Your blasts don’t simply scar souls, they steal them. If a foe’s hit points are reduced to 0 or lower by this blast, its body transforms into a soulstone (a soulstone is created even if the target is incorporeal) which immediately flies into your hand unless something obstructs its path. You can target a soulstone you’ve created with damning drain as if it was an intelligent, non-willing creature (using the trapped creature’s Will save), and the soulstone shatters once it receives 1 burn per 6 hit dice of the creature used to create it. This form infusion has no effect against objects, creatures with less than 3 Intelligence, or creatures with less than half your dread soul levels in HD. If you attempt to create another soulstone while you already have one in existence, the previous soulstone immediately shatters. Soulstones have no monetary value, hardness 10, and hit points equal to three times the HD of the creature used to create them, but otherwise act like soul gems created through the soul bind spell.
+
+In addition, a dread soul’s kinetic blasts receive a +1 bonus to attack and damage rolls against agathion, angels, and archons, and all wild talents used against good targets receive a +1 bonus to their effective caster level and DCs (these bonuses are doubled against metallic dragons, positive energy fueled undead).
