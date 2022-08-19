@@ -1,0 +1,7 @@
+title:Improved Smoke Infusion
+**Smoke Infusion, Improved**
+**Element(s)** fire; **Type** substance infusion; **Level** 4; **Burn** 3
+**Prerequisite(s)** [[[smoke infusion]]]
+**Saving Throw** Reflex negates
+
+This infusion functions as [[[smoke infusion]]], and the smoke clings to the target for the duration of this effect, lasting for 1 round per kineticist level you possess.
