@@ -1,0 +1,7 @@
+title:Pyroclastic Infusion
+**Pyroclastic Infusion**
+**Element(s)** fire; **Type** substance infusion; **Level** 6; **Burn** 4
+**Prerequisite(s)** [[[burning infusion]]], [[[extended range]]]
+**Saving Throw** Reflex half
+
+You can incinerate those foolish enough to be burned by your blast. Select a number of creatures up to your Constitution modifier within 120 ft of you that are currently on fire. Each such creature becomes the center of a 5 ft. radius explosion that damages all creatures within it for half your kinetic blast’s damage; all creatures affected by the explosions can attempt a Reflex save to reduce that amount to ¼ damage. If a creature is within the area of multiple explosions, the damage from each sphere stacks.
