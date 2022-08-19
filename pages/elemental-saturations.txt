@@ -1,0 +1,64 @@
+title:Elemental Saturations
+**Elemental Saturations**
+The lands of Porphyra contain quite a few natural wonders within them, imbued with an unnatural amount of elemental energy. Each of these locations serves as a leyline of incredible power, especially to kineticists. For those who are able to tap into the raw power contained within, incredible powers can be acquired beyond that which was thought possible. Locations such as these can be treasures in and of themselves, sought after by kineticists and others to the exclusion of all else.
+-----
+**Light-The Shadeless Citadel**
+Photokineticists, above everyone else understand the value of not trusting one’s eyes, knowing just how easily sight can be tricked. The ability to manipulate light is a power not taken lightly, but others struggle to reach a higher understanding of the art, desperate to find further power in their gift. Those with enough dedication are drawn to an old, unassuming cathedral, a place where the sun never seems to stop shining. Inside lies an altar with a large silver tome sitting atop it. The memory of this place’s location never seems to stay in one’s mind…
+
+Those who wish to gain power from this location must step into the citadel, an illusion of themselves appearing in front of them before walking into them. Those who are embraced by their illusion must make a DC 20 Fortitude save or have the illusion dull their senses, receiving a -5 to all [[[Perception]]] checks (this penalty also affects touch, [[[blindsense]]], [[[blindsight]]], and other senses), suffering a -2 to [[[Perception]]] checks on a successful save.
+
+After 5 rounds, those who wish to gain power from this location must step up to the altar and make a DC 15 [[[Perception]]] check to read the text of the tome and become one with their illusions (creatures who cannot see can simply ‘feel’ the words). Those who fail dispel their illusion, but lose part of their senses, suffering 4 Wisdom drain. Those who manage to read the tome gain a +2 to all sight-based [[[Perception]]] checks and dispel the illusion safely.
+
+Kineticists who possess the light element again access to the following utility wild talent:
+
+**Illusion Alteration**
+**Element(s)** light; **Type** utility (Sp); **Level** 3; **Burn** 0
+
+You know how to alter illusions to your purpose. Whenever you disbelieve an illusion, you can touch that illusion to alter it however you want for 1 round per kineticist level you possess. You can accept 1 burn to change the illusion for as long as it would normally last or until you recover burn, whichever comes first.
+-----
+**Poison-The Valley of Venom**
+All things that contain poison do so to protect themselves, or so it is assumed by most. There is a place among the wilds of the world that houses the most dangerous of these creatures, a haven of the vilest toxins created by nature. In this den of venom lies the secret to enhancing one’s own poisons, granting them a virility of such potent nature to be thought of as merely a legend. Whether a jungle or desert setting, is unknown, though both are common enough on Porphyra.
+
+Within the valley, all immunity to poison is suppressed. Upon finding the valley, those who wish to draw power from it must find 5 different venomous creatures, making no aggressive action towards them. As long as they are approached peacefully, they will not strike unless a creature offers its hand (or other limb) to it. Once offered, the creature will bite its victim, forcing them to make a DC 22 Fortitude save or take 3 Con damage. Ability damage sustained in the valley of venom will not heal naturally.
+
+A creature must succeed at 5 different saves while in the valley of venom, drawing in the power of the valley’s virulent venom. If a creature leaves the valley before having succeeded against this trial must start over again, and those who die are eventually reborn as new venomous creatures. Those who succeed gain a +4 on saves against poisons. Kineticists who possess the poison element also gain access to the following utility wild talent:
+
+**Poison Expert**
+**Element(s)** poison; **Level** 2; **Type** utility (Su); **Burn** —
+
+All poisons created by you (including those made with biological toxin) have their save DC increased by 1.
+-----
+**Sound-The Field of Blue Echoes**
+To a vibrokineticist, each and every sound is different and unique, telling a story of its origin as well as its departure from the world. In a rare few places, there exists a flower that captures all of these sounds, drawing them from the earth and into its petals, creating a symphony of unique sounds never heard before. It is in this place where the power of sound is at its strongest, a place vibrokineticists search for without fail to master the secrets of mimicking such tones. Such fields have been reported on Pale Island in the Green Sea, the Bogglewood of Blix, and eastern Hesteria, near the Wall of Sleep.
+
+Upon finding a field of Blue Echoes, those who wish to gain their power must sit among the flowers for one hour, spending this time speaking their name over and over again. This gives the flowers enough time to absorb this sound, drawing it into themselves and robbing the person of their name until it can be recovered. A single flower will draw in the name of each person involved among the hundreds that make up the field.
+
+After their name has been lost, those involved must make five successful DC 20 Perception checks among the flowers within the next 2 minutes or have their name lost forever, suffering 4 points of Charisma drain as well as losing any memory of what their name was, and cannot recover it by without a wish or miracle spell. Those who manage to find the flower with their name gain a +4 competence bonus to all sound-based Perception checks. Kineticists who possess the sound element also gain access to the following utility wild talent:
+
+**Sound Mimicry**
+**Element(s)** sound; **Level** 2; **Type** utility (Sp); **Burn** 0
+
+You can recreate any sound you have heard, including the voices of others, granting you a +10 circumstance bonus on sound-related [[[Deception]]] checks.
+-----
+**Time-The Chamber of Compressed Time**
+Time is an ever-flowing element that has no set form or shape, and yet controls all around it. There are certain places in the world where time manages to gather in a dense collection of memories and thoughts, a waypoint for both the future and the past which can alter one’s perception, causing them to perceive time differently. One such place is carved deep into a seemingly empty rock face in the northern Calinsur Mountains, where only the dull drip of water signifies anything beyond the mountain’s face.
+
+The inside of this chamber is a dead magic zone, cut off from the rest of the world. Each minute spent inside of the chamber feels as though 10 years have passed for both body and mind. After spending 1 minute inside of the chamber, those inside of it must make a DC 10 Fortitude and Will save, staving off both the decay of their body and the ennui of their mind, suffering 1 Constitution or Wisdom damage on a failed save respectively. For each additional minute spent inside of this chamber, increase this DC by 3.
+Those wishing to gain the power of this location must spend 5 minutes inside of the chamber, and may fail up to 5 saves before being unable to draw the power out of this location. Once you leave the chamber, the effects of it end, although any ability damage taken remains. Those who manage to do so gain a +2 circumstance to initiative checks due to their ability to perceive time. Kineticists who possess the time element gain access to the following wild talent:
+
+**Seize the Initiative**
+**Element(s)** time; **Type** utility (Su); **Level** 2; **Burn** —
+
+Whenever you are able to act in the surprise round, you can take both a move and standard action.
+-----
+**Viscera-The Genus Loci**
+Tales of the land made of flesh are common among the researchers of the Hightower College in the Pinnacle Lands of Sharira, and rumors abound that samples from a mysterious location were collected to create the first corpokineticist. Known to others as ‘The Fanged Land’, the Genus Loci is often hidden away among rubble connected to the graveyards of dragons and other such solitary creatures, devouring the rotting flesh in the ground as an offering. Large fang-like pillars are often seen surrounding the area, lined with an acidic saliva that eats at the ground underneath.
+
+Once a Genus Loci has been found, those who wish to gain its power must make their way to the center of it with no weapons drawn, showing their peaceful intent. As long as no actions are made against the land, it will swallow those who stand upon it, slowly beginning to devour them. Each round for 10 rounds, all those inside of the Genus Loci must make a DC 15 Fortitude save or take 4d6 acid damage, taking half on a successful save. You may heal yourself during this time, but any aggressive action made against the Genus Loci will be interpreted as a threat, and it will attempt to swallow you without bestowing any power upon you.
+
+After 10 rounds, the Genus Loci will assume that those inside of it are inedible, spitting them back out onto its surface. Those who survive gain a +1 to their natural armor bonus. Kineticists with the viscera element gain access to the following bonus utility wild talent:
+
+**Endure Pain**
+**Element(s)** viscera; **Level** 2; **Type** utility (Sp); **Burn** 0
+
+You can convert 1 point of lethal damage per kineticist level you possess into non-lethal damage. You cannot use this utility wild talent while suffering from non-lethal damage from a source other than burn.
