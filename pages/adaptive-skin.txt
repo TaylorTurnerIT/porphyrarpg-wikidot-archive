@@ -1,0 +1,6 @@
+title:Adaptive Skin
+**Adaptive Skin**
+**Element(s)** viscera; **Level** 3; **Type** utility (Su); **Burn** —
+**Prerequisite(s)** [[[reactive skin]]]
+
+Whenever you would receive damage from an energy type that you are not currently resisting, you may cause your skin to adapt to this new stimulus, changing the type of damage your reactive skin guards against. This wild talent activates after the damage has been dealt, providing no protection against the triggering attack.
