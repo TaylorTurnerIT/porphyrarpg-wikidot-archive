@@ -1,0 +1,6 @@
+title:Supernova Blast
+**Supernova Blast**
+**Element(s)** fire, light, and void; **Type** composite blast (Sp); **Level** —; **Burn** 3
+**Blast Type** energy; **Damage** fire and bludgeoning
+
+You channel the heat and pressure of a dying star into your blast. This blast’s hit die is increased by one step and is treated as an energy blast regardless of damage type. Creatures reduced to 0 hit points or lower by this composite blast are disintegrated as per the disintegrate spell.
