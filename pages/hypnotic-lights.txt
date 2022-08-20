@@ -1,0 +1,6 @@
+title:Hypnotic Lights
+**Hypnotic Lights**
+**Element(s)** light; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** strobe lights
+
+Any creature fascinated by your strobe lights may also be given one command as a swift action as per the [[[command]]] spell. This command lasts for 1 round per kineticist level you possess.
