@@ -1,0 +1,7 @@
+title:Frigid Terrain
+**Frigid Terrain**
+**Element(s)** water; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[cold adaptation]]]
+**Saving Throw** none; **Spell Resistance** no
+
+With but a thought, you can manipulate your environment into a chilly wasteland. As a move action, you radiate an aura of cold for 1 minute per 2 kineticist levels you possess. While your aura is active, all squares within 10 ft. of you are treated as icy terrain. You are not hindered by this wild talent, instead increasing your base land speed in areas of icy terrain by 10 ft.
