@@ -1,0 +1,6 @@
+title:Magnetic Pull, Improved
+**Magnetic Pull, Improved**
+**Element(s)** air or earth; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[magnetic pull]]]
+
+When you create a magnetic field, you can choose to increase the area of it by 10 ft. Also as an immediate action, you can redirect any spell or spell-like ability with the electricity descriptor to target yourself, taking a -2 on any saving throw the spell may grant.
