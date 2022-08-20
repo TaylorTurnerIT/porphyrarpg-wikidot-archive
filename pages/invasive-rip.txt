@@ -1,0 +1,7 @@
+title:Invasive Rip
+**Invasive Rip**
+**Element(s)** aether, time, or void; **Level** 2; **Type** utility (Sp); **Burn** 0
+**Requirement(s)** [[[dimensional rip]]] or dimensional rip class feature
+**Saving Throw** Reflex negates; **Spell Resistance** no
+
+Whenever you create a dimensional tear, you can attempt to create it in a square occupied by a creature, forcing them through it and out of a tear of your choice. If the target succeeds at this saving throw, the tear is instead created in an adjacent square to the target of your choice. If you have the mobile tear class feature, you can attempt to move a tear into a creature’s square, although a successful saving throw stops the tear’s movement.
