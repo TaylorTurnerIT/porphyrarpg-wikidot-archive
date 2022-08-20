@@ -1,0 +1,5 @@
+title:Cloud Cover
+**Cloud Cover**
+**Element(s)** air; **Level** 2; **Type** utility (Sp); **Burn** 0
+
+You can collect air vapor to create a 20 ft. cloud in the air that lasts for 1 minute per kineticist level you possess, obscuring vision as though it was a fog cloud. This cloud must be at least 30 ft. above solid ground and can have a maximum altitude of 10 ft. per kineticist level you possess. The light condition directly below the cloud is reduced by 1 step. You can summon an additional cloud at 5th level, and every 5 levels thereafter (up to 5 at 20th level). If you attempt to summon a cloud beyond this limit, the oldest cloud you had summoned dissipates.
