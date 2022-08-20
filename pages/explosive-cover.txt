@@ -1,0 +1,7 @@
+title:Explosive Cover
+**Explosive Cover**
+**Element(s)** light; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[explosive illusions]]], [[[kinetic cover]]]
+**Saving Throw** Reflex half; **Spell Resistance** yes
+
+Whenever you choose to make a barrier of hard light with your kinetic cover, you can choose to make it out of unstable light. When your unstable light barrier is broken, all creatures within 5 ft. of it take bludgeoning damage equal to your kineticist level. If you have the improved kinetic cover wild talent, you can choose to expand the radius of the explosion to 10 ft. If you possess the [[[sharding cover]]] wild talent, you can apply it to explosive cover.
