@@ -1,1 +1,6 @@
 title:Complex Negative Admixture
+**Complex Negative Admixture**
+**Element(s)** void; **Type** composite (Sp); **Level** —; **Burn** 3
+**Blast Type** energy; **Damage** see text
+
+Choose a composite energy blast you know other than negative admixture with a burn cost of 2 or less. Complex negative admixture deals that blast’s normal damage plus 1d6 negative energy damage per 2 damage dice of the chosen blast. Creatures that would be healed by negative energy are not healed by the negative energy of this blast.
