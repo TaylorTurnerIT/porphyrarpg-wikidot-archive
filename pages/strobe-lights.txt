@@ -1,0 +1,6 @@
+title:Strobe Lights
+**Strobe Lights**
+**Element(s)** light; **Level** 1; **Type** utility (Sp); **Burn** 0
+**Saving Throw** Will negates; **Spell Resistance** no
+
+You can create a field of strobing lights for 1 round per two kineticist levels you possess. Any creature within 10 ft. of you becomes [[[fascinated]]] as long as they are within the effect of your strobing lights.
