@@ -1,0 +1,7 @@
+title:Flurry Of Blasts, Improved
+**Flurry of Blasts, Improved**
+**Element(s)** universal; **Type** form infusion; **Level** 5; **Burn** 4
+**Prerequisite(s)** [[[flurry of blasts]]]
+**Saving Throw** none
+
+This infusion functions as [[[flurry of blasts]]], except it doubles the number of attacks you make with that infusion and targets don’t take a penalty against substance infusions for being hit multiple times by this blast. For every three times you hit the same creature with this blast, they must attempt an additional save against any substance infusion applied to it or suffer its effects again.
