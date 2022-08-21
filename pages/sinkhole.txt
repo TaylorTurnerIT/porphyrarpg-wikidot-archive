@@ -1,0 +1,6 @@
+title:Sinkhole
+**Sinkhole**
+**Element(s)** earth; **Level** 4; **Type** utility (Sp); **Burn** 0
+**Saving Throw** Reflex negates; **Spell Resistance** no
+
+You create a 10 foot area of quicksand within 60 ft. of yourself, causing all creatures within it to sink into the sand. Those who fail their Reflex save have their land movement speed reduced to 0 ft. and take bludgeoning damage equal to 1/4th of your earth blast. Each round those inside of the sinkhole must make a Reflex save to exit the sinkhole, moving to the closest possible spot outside of it. If no safe spot exists (such as if it is created inside of a hole), creatures instead do not take damage for that round, and may attempt to climb along any available walls. If a creature fails 2 or more saves in a row, they are also treated as though drowning, and must hold their breath as appropriate. You can only have 1 sinkhole active at a time; using it again while another sinkhole is still active will cause the previous one to refill, expelling anyone inside of it. If you possess the pitfall utility wild talent, you can accept 1 burn to create a sinkhole at the bottom of your pitfall.
