@@ -1,0 +1,7 @@
+title:Choking Vacuum
+**Choking Vacuum**
+**Element(s)** air and void; **Level** 6; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[basic aerokinesis]]], [[[no breath]]], and [[[suffocate]]]
+**Saving Throw** Fortitude partial; **Spell Resistance** yes
+
+This functions as [[[suffocate]]], except it affects all creatures within 30 feet of you instead, and you automatically expel the air from the lungs of all creatures affected.
