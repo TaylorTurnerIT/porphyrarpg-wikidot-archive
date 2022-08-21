@@ -1,0 +1,6 @@
+title:Osteotomy
+**Osteotomy**
+**Element(s)** viscera; **Type** form infusion; **Level** 2; **Burn** 1
+**Saving Throw** Fortitude negates
+
+You rip slivers of an enemy’s bones out of its body. The infused blast automatically hits unless the target succeeds its Fort save, appearing instantly at the target’s location, and deals half its normal damage. In addition, the removed bone shards drop into a random square adjacent to the target, being treated as caltrops for a number of rounds equal to your kineticist level. The infused blast can affect a corporeal undead, but the target must have an internal skeleton to be affected.
