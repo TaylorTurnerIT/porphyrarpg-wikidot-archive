@@ -1,0 +1,9 @@
+title:Kinetic Spear
+* [[[Kinetic Spear]]]
+
+**Kinetic Spear**
+**Element(s)** universal; **Type** form infusion; **Level** 3; **Burn** 2
+**Prerequisite(s)** [[[kinetic blade]]]
+**Saving Throw** none
+
+You form a dense spear of raw energy. This form infusion functions as [[[kinetic whip]]] except its critical threat range is increased by 1 (this stacks with Improved Critical and keen but is applied last). If you make an attack inside of your natural reach with this infusion, you cannot score a critical hit with this infusion and its damage die is reduced by 1 step. If you also possess the [[[vital blade form infusion]]], you can use this infusion with it as though it was the kinetic whip form infusion.
