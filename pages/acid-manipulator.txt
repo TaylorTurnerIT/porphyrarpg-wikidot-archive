@@ -1,0 +1,6 @@
+title:Acid Manipulator
+**Acid Manipulator**
+**Element(s)** poison and water; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[basic toxikinesis]]], [[[water manipulator]]]
+
+This functions as the [[[water manipulator]]] wild talent, except it affects liquid acid rather than water. In addition, if you have the [[[basic hydrokinesis]]] wild talent, you may use it to putrefy water as the putrefy food and water spell at will and may accept 1 burn to turn a flask of any kind of water into acid or a flask of acid into clean water as a move action.
