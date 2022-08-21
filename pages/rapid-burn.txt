@@ -1,0 +1,6 @@
+title:Rapid Burn
+**Rapid Burn**
+**Element(s)** fire or poison and time; **Level** 3; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[improved burning infusion]]] and [[[time’s echo]]]
+
+When you would set a creature on fire or cover it in acid with [[[burning infusion]]], [[[improved burning infusion]]], or [[[greater burning infusion]]], you can choose as an immediate action to instead have it continue to roll Fort saves (using the substance infusion’s DC) up to your Con modifier or until one succeeds, whichever comes first. The creature takes an additional 1d6 fire and/or acid damage (depending on the blast used) for each save it fails this way.
