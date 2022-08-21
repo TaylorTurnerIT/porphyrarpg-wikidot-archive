@@ -1,0 +1,7 @@
+title:Reconstruction Infusion
+**Reconstruction Infusion**
+**Element(s)** void; **Type** substance infusion; **Level** 5; **Burn** 3
+**Prerequisite(s)** [[[negative blast]]], [[[void healer]]]
+**Saving Throw** none
+
+If a creature hit by this blast could be healed by negative energy, it is healed by 1 hit point for each damage die from the infused blast which would deal negative damage. All other damage is dealt as normal.
