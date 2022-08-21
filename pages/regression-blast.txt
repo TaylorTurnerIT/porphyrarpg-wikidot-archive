@@ -1,0 +1,6 @@
+title:Regression Blast
+**Regression Blast**
+**Element(s)** aether and time; **Type** composite blast (Sp); **Level** —; **Burn** 0
+**Blast Type** energy; **Damage** force
+
+You can halt the energy being built up in your force blast early, weakening it enough that it no longer strains you to use it. Reduce this blast’s damage die size by 1 step, otherwise treating this as force blast.
