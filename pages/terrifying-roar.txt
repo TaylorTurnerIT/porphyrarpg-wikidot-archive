@@ -1,0 +1,6 @@
+title:Terrifying Roar
+**Terrifying Roar**
+**Element(s)** sound; Level 3; **Type** utility (Sp); **Burn** 0
+**Saving Throw** Will partial; **Spell Resistance** no
+
+You let out a loud roar that frightens all foes within 20 ft. of yourself for 1 round per 2 kineticist levels you possess. Those who save against this effect are instead [[[shaken]]] for 1 round. This effect cannot stack with itself.
