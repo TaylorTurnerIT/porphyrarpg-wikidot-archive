@@ -1,2 +1,7 @@
 title:Improved Bloody Infusion
-Bloody Infusion, Improved
+**Bloody Infusion, Improved**
+**Element(s)** aether, air, earth, water, viscera, or wood; **Type** substance infusion; **Level** 5; **Burn** 4
+**Prerequisite(s)** bloody infusion
+**Saving Throw** Reflex negates
+
+This infusion functions as bloody infusion except that bleed damage from multiple uses of this infusion stacks with itself (although it can only be applied once per round), as well as with bleed caused by bloody infusion and bleeding infusion. The [[[Heal]]] DC needed to end this bleeding effect increases by the amount of bleed damage from which the target is suffering. It can only be used with water blast by a blood kineticist.
