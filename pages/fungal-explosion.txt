@@ -1,0 +1,7 @@
+title:Fungal Explosion
+**Fungal Explosion**
+**Element(s)** poison; **Type** form infusion; **Level** 6; **Burn** 3
+**Prerequisite(s)** [[[fungal infestation]]]
+**Saving Throw** Reflex halves/negates (see text)
+
+You empower the mushrooms created through your [[[fungal infestation]]] wild talent, causing them to shoot out gouts of acidic spores. Each creature adjacent to a mushroom or in a mushroom’s square takes your blast’s damage for energy blasts or half your blast’s damage for physical blasts. Creatures within the mushrooms’ squares take half this damage on a successful Reflex save; all others negate damage instead.
