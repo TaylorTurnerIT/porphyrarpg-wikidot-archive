@@ -1,0 +1,7 @@
+title:Corporeal Tear
+**Corporeal Tear**
+**Element(s)** aether, time, or void and viscera; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[basic corpokinesis]]] and [[[dimensional rip]]] or the dimensional tear class feature
+**Saving Throw** Fortitude negates or half (see text); **Spell Resistance** no
+
+You can create a dimensional tear inside of a corporeal creature (except for constructs), using it as though it was a dimensional tear of the creature’s size. The creature is allowed a Fortitude save to negate being treated as a tear, and if you choose to have a kinetic blast exit through a corporeal tear, the creature is made into the target and is the only creature affected by it, regardless of any infusion applied to the blast. If a creature chooses to exit through a corporeal tear, they can decide to deal damage equal to twice the kineticist’s level to the creature (Fortitude for half), although a creature forced to exit through a tear always deals damage.
