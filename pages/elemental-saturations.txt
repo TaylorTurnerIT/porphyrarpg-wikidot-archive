@@ -64,3 +64,26 @@ After 10 rounds, the Genus Loci will assume that those inside of it are inedible
 **Element(s)** viscera; **Level** 2; **Type** utility (Sp); **Burn** 0
 
 You can convert 1 point of lethal damage per kineticist level you possess into non-lethal damage. You cannot use this utility wild talent while suffering from non-lethal damage from a source other than burn.
+-----
+**Void-The Eternal Night**
+Lost among the sky of the world is a patch of darkness which never relents, an area that despite hanging in the sky above all is constantly mired by darkness, so much so that even the stars themselves fail to show. The power of this location is lost on most, although a skilled chaokineticist knows that only through intense personal improvement can one unlock the true mysteries of this forsaken sky.
+Upon reaching the eternal night, a chaokineticist must willingly let themselves fall asleep beneath the darkness, letting their mind wander to the sky above. Once there, each round those who wish to gain power from this location are within the eternal night, they must make a DC 15 Fortitude save as well as a DC 15 [[[Perception]]] check to both handle the crushing darkness of the eternal night as well as begin to locate the stars lost within. Failing this Fortitude save deals damage equal to that character’s level as well as increasing the DC of the [[[Perception]]] check by 5. Each round, the DC of the Fortitude save increases by 1 while the DC of the [[[Perception]]] check increases by 2.
+
+A creature must make 4 successful [[[Perception]]] checks while within the eternal night, finding the stars necessary to guide their mind out of the darkness and back into the light. If a creature is reduced to 0 or fewer hit points by the endless night, they are killed and reborn as an undead creature. Those who succeed gain darkvision. if they already possessed darkvision or gain it from a wild talent. Kineticists who possess the void element gain access to the following utility wild talent:
+
+**Night Sense**
+**Element(s)** void; **Level** 3; **Type** utility (Sp); **Burn** 0
+
+While you are in dim light or worse light conditions, you can detect the location of all creatures who are also in dim lighting or worse as though you had blindsense 30 ft. for a number of rounds equal to your kineticist level. You can accept 1 burn to instead treat this as blindsight 30 ft.
+-----
+**Wood-The Soul Oak Grove**
+Many strange forests exist in the world, each with its own kind of magic and mystery, but for phytokineticists, the tales of the soul oak grove call to them with a singular determination. Stories of the trees born of humans are rampant there, but the fruit of the soul oak and its power is enough to lead many a kineticist to this location to attempt its challenge.
+
+The soul oak grove itself holds no danger, yet the fruits that grow inside very much do. Those wishing to gain power from this location must eat one of the grove’s fruits, and then each round afterwards, they must make a DC 14 Fortitude save or take 1 Constitution damage as the fruit attempts to eat them from the inside out, and must continue to make saves until they have made 3 successful saves or been reduced to 0 Constitution.
+
+Upon making 3 successful saving throws, those who have eaten the fruit overcome its ravenous nature, absorbing its strength into themselves and gaining the Toughness feat (this feat cannot be exchanged or retrained). Those who are reduced to 0 Constitution by this ability damage die and become soul oaks themselves. Kineticists who possess the wood element gain access to the following utility wild talent:
+
+**Wood in the Blood**
+**Element(s)** wood; **Level** 2; **Type** utility (Su); **Burn** —
+
+You recover twice as many hit points while resting as well as recovering from ability damage two times as fast. If you benefit from full bed rest, you can reduce any ability drain from which you are suffering by 1.
