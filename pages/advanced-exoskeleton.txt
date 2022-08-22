@@ -1,0 +1,6 @@
+title:Advanced Exoskeleton
+**Advanced Exoskeleton**
+**Element(s)** viscera; **Level** 5; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[bone armor]]]
+
+This acts as the [[[bone armor]]] utility wild talent, except it provides DR 10/bludgeoning and adamantine, and double the amount of damage it can receive before breaking. If you possess the bone spike utility wild talent, that wild talent’s damage doubles.
