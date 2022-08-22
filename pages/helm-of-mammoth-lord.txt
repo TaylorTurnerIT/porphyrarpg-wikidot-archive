@@ -7,6 +7,6 @@ This hide helm is set with plates of ivory carved with primitive runes, with a p
 
 The helm of the mammoth lord also protects the wearer from cold environments as the [[[endure environment]]] spell. Furthermore, it provides a +5 competence bonus to [[[Handle Animal]]], [[[Ride]]], and [[[Diplomacy]]] checks and Charisma checks to influence the behaviour of elephants, mammoths, mastodons, and other similar elephant-like creatures.
 
-On command, the wearer may use [[[detect creatures]]] (animals or plants only), but can only detect elephant-like creatures. On command, the wearer may use [[[speak with animals]]], but only to communicate with elephant-like creatures.
+On command, the wearer may use [[[detect creature]]] (animals, plants only), but can only detect elephant-like creatures. On command, the wearer may use [[[speak with animals]]], but only to communicate with elephant-like creatures.
 __Construction__
 [[[Craft Wondrous Item]]], 1st level animal spell, 1st level divination spell, 1st level mind spell, 3rd level polymorph spell, creator must have 5 ranks in [[[Handle Animal]]] and [[[Ride]]]; **Cost** 4,250 gp; **Craft** 850
