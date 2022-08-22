@@ -1,0 +1,7 @@
+title:Complete Circuit
+**Complete Circuit**
+**Element(s)** air; **Level** 6; **Type** utility (Su); **Burn** —
+**Prerequisite(s)** [[[chain infusion]]]
+**Saving Throw** Reflex half; **Spell Resistance** no
+
+You can select the initial target of a blast with the chain infusion a second time. To do so you must have hit at least two other targets with the same blast, and you cannot select any additional targets after selecting the initial target a second time, regardless of whether it hits or how many damage dice the blast currently has. If this attack hits, the energy from the completed circuit surges inward, dealing your blast’s current minimum damage (accounting for damage die reduction) to any creatures within the area that the blast’s targets encircle (Reflex save for half); you can accept 1 point of burn to increase this to your blast’s current damage.
