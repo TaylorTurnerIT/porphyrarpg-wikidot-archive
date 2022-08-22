@@ -1,0 +1,7 @@
+title:Negative Admixture
+**Negative Admixture**
+**Element** void; **Type** composite blast (Sp); **Level** —; **Burn** 2
+**Prerequisites** negative blast, any other energy simple blast
+**Blast Type** energy; **Damage** see text
+
+Choose another simple energy blast you know. Negative admixture’s damage is half negative energy, and half the chosen blast’s type.
