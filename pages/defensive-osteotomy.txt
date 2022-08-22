@@ -1,0 +1,6 @@
+title:Defensive Osteotomy
+**Defensive Osteotomy**
+**Element(s)** viscera; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[osteotomy]]]
+
+When using a blast infused with osteotomy, instead of having the bone shards land, you can choose to surround yourself with them as a free action, providing you with a deflection bonus to AC equal to +1 per 4 damage dice dealt by the blast until your next turn. You can accept 1 point of burn to increase the duration of this effect to 1 round per 3 kineticist levels.
