@@ -1,0 +1,6 @@
+title:Greater Gravity Control
+**Gravity Control, Greater**
+**Element** void; **Type** utility (Sp); **Level** 5; **Burn** 0
+**Prerequisite** [[[gravity control]]]
+
+You have greater control over gravity, as per [[[greater flame jet]]].
