@@ -2,4 +2,4 @@ title:Void Healer
 **Void Healer**
 **Element** void; **Type** utility (Sp); **Level** 1; **Burn** 1
 
-This functions as [[[kinetic healer]]]], except it heals undead (and others healed by negative energy).
+This functions as [[[kinetic healer]]], except it heals undead (and others healed by negative energy).
