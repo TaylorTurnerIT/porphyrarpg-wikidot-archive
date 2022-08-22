@@ -1,0 +1,6 @@
+title:Imbue Kinesis
+**Imbue Kinesis**
+**Element(s)** aether, air, fire, poison, sound, time, void, or water; **Level** 1; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** any energy blast
+
+As a standard action, you can charge a single manufactured weapon with the power of an energy kinetic blast you possess with a touch. For 1 round, the affected weapon deals an additional 1d6 damage of the blast’s type; this damage does not stack with weapon properties that deal additional energy damage of the same type (such as electric blast on a shock weapon). If you select an energy blast that deals two types of damage, the weapon instead deals an additional 1d3 of each type, and if the blast deals three types of damage, the weapon instead deals an additional 1d2 of each type. Force, sonic, and untyped damage is reduced by one step in all cases (to 1d4, 1d2, or 1, respectively), and untyped damage is always nonlethal. You can accept 1 additional point of burn to have this effect last 1 round plus 1 for every 3 kineticist levels you possess (minimum 2 rounds, up to 7 rounds at 18th level). Blasts that deal more than three types of damage cannot be selected in this way.
