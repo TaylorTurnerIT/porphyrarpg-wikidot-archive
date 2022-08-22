@@ -6,7 +6,7 @@ title:Advanced Kinesis
 You can achieve a variety of fantastical feats through the use of your kinetic powers, emulating magic. You can use a bonus spell associated with a domain (as the cleric class feature) as a spell-like ability, based on which basic utility wild talent(s) you possess:
 
 • Aerokinesis – [[[air-domain|Air]]]
-• Chaokinesis – [[[darkness-domain|Darkness]]]
+• Chaokinesis – [[[void-domain|Void]]]
 • Chronokinesis – [[[time-domain|Time]]]
 • Corpokinesis – [[[strength-domain|Strength]]]
 • Geokinesis – [[[earth-domain|Earth]]]
@@ -16,6 +16,6 @@ You can achieve a variety of fantastical feats through the use of your kinetic p
 • Pyrokinesis – [[[fire-domain|Fire]]]
 • Telekinesis – [[[protection-domain|Protection]]]
 • Toxikinesis – [[[death-domain|Death]]]
-• Vibrokinesis – [[[song-domain|Song]]]
+• Vibrokinesis – [[[art-domain|Art]]]
 
 Activating this wild talent is a full-round action (or the emulated spell’s normal casting time if longer) that provokes attacks of opportunity and costs an amount of burn equal to 1 + ⅓ the level of spell you  wish to use, and you can only use spells of a level no more than ½ your kineticist level in this way. Any variables dependent upon a mental ability score instead use your Constitution.
