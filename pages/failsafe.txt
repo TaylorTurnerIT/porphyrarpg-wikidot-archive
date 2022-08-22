@@ -1,0 +1,5 @@
+title:Failsafe
+**Failsafe**
+**Element(s)** time; **Level** 6; **Type** utility (Sp); **Burn** 0
+
+This functions as the [[[contingency]]] spell, except you use it with another utility wild talent of a level no higher than ⅓ your kineticist level. By accepting 1 additional point of burn, this becomes a standard action, regardless of the companion wild talent’s normal casting time.
