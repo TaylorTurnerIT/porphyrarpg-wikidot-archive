@@ -1,0 +1,6 @@
+title:Gravity Blast
+**Gravity Blast**
+**Element** void; **Type** simple blast (Sp); **Level** —; **Burn** 0
+**Blast Type** physical; **Damage** bludgeoning
+
+You manipulate gravity to distort and buffet your foe’s body.
