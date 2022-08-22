@@ -144,6 +144,6 @@ A kineticist gains the defense wild talent from her primary element at 2nd level
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 **Level 9**
-[[module ListPages category="*" order="title" perPage="250" tags="pyrokinesis +utility9" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="chaokinesis +utility9" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
