@@ -1,0 +1,7 @@
+title:Quivering Defense
+**Quivering Defense**
+**Element(s)** sound; **Level** 3; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[victorious aria]]]
+**Saving Throw** Fort negates; **Spell Resistance** yes
+
+Until the next time you recover burn, as long as your [[[victorious aria]]] is active, any shield you use is treated as if it had the clangorous armor quality, using this wild talent’s DC instead.
