@@ -13,10 +13,10 @@ __Offense__
 **Speed** 60 ft., fly 180 ft.
 **Melee** +3 holy mithral glaive +32/+32/+27/+27 (1d10+11/x3) or slam +28/+28/+23/+23 (1d6+8)
 **Spell-Like Abilities** (CL 20th; caster check +27)
-Constant—[[[detect outsider]]], [[[discern lies]]] (W-DC 21), [[[true seeing]]]
+Constant—[[[detect creature]]], [[[discern lies]]] (W-DC 21), [[[true seeing]]]
 At Will – [[[aid]]], [[[animate objects]]], [[[commune]]], [[[continual flame]]], [[[dimensional anchor]]], [[[distant sense]]], [[[greater dispel magic]]], [[[greater invisibility]]], [[[detonate]]] (R-DC 21), [[[lesser
 restoration]]], [[[remove curse]]], [[[remove disease]]], [[[remove fear]]], [[[resist energy]]], [[[waves of fatigue]]]
-3/day – [[blade barrier]]] (R-DC 23), [[[heal]], mass [[[charm monster]]] (W-DC 25), [[[resurrection]]], [[[summon monster VI]]], [[[waves of exhaustion]]]
+3/day – [[[blade barrier]]] (R-DC 23), [[[heal]]], mass [[[charm monster]]] (W-DC 25), [[[resurrection]]], [[[summon monster VI]]], [[[waves of exhaustion]]]
 1/day – [[[greater restoration]]], [[[power word blind]]], [[[power word kill]]], [[[power word stun]]], [[[prismatic spray]]] (F/R/W-DC 24)
 **Spells Prepared** (CL 18th; caster check +25)
 9th – 3 spells
