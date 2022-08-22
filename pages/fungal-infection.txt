@@ -1,0 +1,7 @@
+title:Fungal Infection
+**Fungal Infection**
+**Element(s)** poison, wood, and viscera; **Level** 7; **Type** utility (Sp); **Burn** —
+**Prerequisite(s)** [[[fungal infestation]]], [[[malignant cyst]]]
+**Saving Throw** Fort negates; **Spell Resistance** no
+
+When using fungal infestation, you can cause your mushrooms to grow on a creature. Whenever damage is dealt to mushrooms manifested on a creature this way, ¼ of that damage is transferred to the affected creature instead; damage transferred this way ignores hardness, DR, and resistance, but not immunity. This talent can affect constructs and corporeal undead.
