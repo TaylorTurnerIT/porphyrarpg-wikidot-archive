@@ -1,0 +1,6 @@
+title:Implant Blast
+**Implant Blast**
+**Element(s)** universal; **Level** 4; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[suspended impact]]] or [[[Delay Blast]]] feat, [[[kinetic bomb]]]
+
+You implant a simple kinetic blast into a creature as if using the [[[Implant Bomb]]] feat. You can apply any one substance infusion to the implanted blast by paying its burn cost as part of using this wild talent, and the blast is always treated as if the kinetic bomb infusion has been applied to it. No scars are left behind by the procedure, but the afflicted takes on a mundane symptom thematic to the blast’s element (such as a fever for fire blast or excessive sweating for water blast). By accepting 1 additional point of burn, you eschew a time limit, replacing it with a password that triggers the blast when spoken by the afflicted. No [[[Heal]]] check is needed to implant or remove an implanted blast, but it still requires either dispel magic or a [[[Disable Device]]] check (DC = 11 + kineticist level) to disable.
