@@ -1,0 +1,7 @@
+title:Divisive Osteotomy
+**Divisive Osteotomy**
+**Element(s)** viscera; **Level** 8; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[osteotomy]]]
+**Saving Throw** Fortitude partial; **Spell Resistance** yes
+
+As a full-round action, you can separate a living corporeal creature’s skeleton from its body. This deals 2d6 + 6 Constitution damage and 1d3 Constitution bleed to the target and rips the skeleton out of their flesh, placing it in their space or a space adjacent to them. Creatures that survive the process have all move speeds reduced to 5 ft. and cannot take any other actions except to move toward their skeleton or attempt to put it back inside themselves as an action that requires 2 full rounds, ending their Constitution bleed. The skeleton can be reanimated as the base creature with the bloody skeleton template applied. If a creature targeted by this ability succeeds its Fort save, it instead only suffers 1d6 Constitution damage and is staggered for 1 round. A creature must have an internal skeleton to be affected by this wild talent.
