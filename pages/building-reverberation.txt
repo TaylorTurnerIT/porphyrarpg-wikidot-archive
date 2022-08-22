@@ -1,0 +1,6 @@
+title:Building Reverberation
+**Building Reverberation**
+**Element(s)** sound; **Level** 3; **Type** utility (Sp); **Burn** 0
+**Prerequisite(s)** [[[sonic reverberation]]]
+
+While holding a sonic blast charge from sonic reverberation you can stack another sonic blast as a separate standard action. You can stack up additional sonic blasts equal to 1/5 your kineticist level; this still counts as a single charge that deals the damage of all blasts you have stacked. In addition, you do not automatically discharge the sonic blast charge if you touch or are touched by something unless you choose to do so.
