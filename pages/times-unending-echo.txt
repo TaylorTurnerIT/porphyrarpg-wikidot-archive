@@ -1,0 +1,6 @@
+title:Time's Unending Echo
+**Time’s Unending Echo**
+**Element(s)** time; **Level** 7; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[time’s echo]]]
+
+You empower a blast affected by your [[[time’s echo]]], causing it to repeatedly loop. When a creature fails a save against your time’s echo, you can activate this ability as a free action to deal damage to them equal to your kinetic blast’s minimum damage. The target must then continue to make saving throws against this damage until they succeed at one or die.
