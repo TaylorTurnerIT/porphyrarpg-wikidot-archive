@@ -1,0 +1,9 @@
+title:Craft Construct
+**Craft Construct (Item Creation)**
+You can create construct creatures like golems.
+**Prerequisites:** Caster level 5th, [[[Craft Magic Arms and Armor]]], [[[Craft Wondrous Item]]]
+**Benefit:** You gain 2,500 craft points and can create any construct whose prerequisites you meet. You spend your craft points to create wands at a rate of 1 craft point per 10 gp of market value of the finished item. 
+
+To create a construct, you must use up raw materials costing half of its base price, plus the full cost of the basic body created for the construct. A newly created construct has average hit points for its Hit Dice.
+-----
+**(CL 11):** You gain an additional 5,500 craft points.
