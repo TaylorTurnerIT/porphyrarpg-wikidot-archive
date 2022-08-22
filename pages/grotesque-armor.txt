@@ -1,0 +1,6 @@
+title:Grotesque Armor
+**Grotesque Armor**
+**Element(s)** viscera and water; **Level** 8; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[roiling flesh]]], [[[shroud of water]]]
+
+For one round per kineticist level you possess, you shape an adjacent creature affected by your roiling flesh into a part of the armor or shield created by your shroud of water. As long as that creature is not in a stable shape and your shroud of water is active, damage that directly targets you is instead split evenly between you and the affected creature before accounting for damage reduction, hardness, energy resistance, or immunity, and the creature cannot take any action except attempting Will saves to stabilize its shape. If the creature’s shape becomes stable or you deactivate shroud of water, this effect ends and the creature appears in a space adjacent to you of its choice.
