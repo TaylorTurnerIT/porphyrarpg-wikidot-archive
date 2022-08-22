@@ -1,0 +1,6 @@
+title:Glorious Bastion
+**Glorious Bastion**
+**Element(s)** light and water; **Level** 8; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** [[[illusory duplicates]]], [[[shroud of water]]]
+
+Your body is protected from harm by thin layers of prismatic light until you recover from burn. While both your illusory duplicates and shroud of water wild talents are active and you haven’t accepted any burn since using this wild talent, you are protected from any effect a prismatic wall would block. In addition, creatures that touch you trigger the effect of the outermost layer as if touching a prismatic wall, dispelling that layer in the process (this does not affect gear you are wearing or creatures or objects you touch purposefully). The layers of protection can be removed in the same manner as those of a [[[prismatic wall]]], with each layer regenerating when you recover burn. If you ever accept burn or use a kinetic blast, you lose the outermost layer until the next time you would recover burn, even if that burn is removed in some other way beforehand.
