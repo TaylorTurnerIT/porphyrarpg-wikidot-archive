@@ -1,0 +1,6 @@
+title:Offensive Osteotomy
+**Offensive Osteotomy**
+**Element(s)** viscera; **Level** 3; **Type** utility (Sp); **Burn** 1
+**Prerequisite(s)** osteotomy
+
+When using a blast with the osteotomy infusion, instead of having the shards of bone land on the ground, you can use them offensively as an immediate action. Treat this as if you had used bone blast, except the point of origin is the target of the original blast, the new blast deals half its normal damage and deals piercing instead of bludgeoning and/or slashing, and it cannot have a form infusion applied to it (if you apply a substance infusion you must still pay its burn cost as normal for using a kinetic blast). If you possess a composite blast with which osteotomy is associated, you can pay its burn cost to treat this as that composite blast instead of bone blast.
