@@ -1,7 +1,7 @@
 title:Explosive Illusion
 **Explosive Illusion**
 **Element(s)** light; **Type** utility (Sp); **Level** 3; **Burn** 0
-**Prerequisite(s)** [[[phantom illusion]]]
-Saving Throw Reflex half; Spell Resistance no
+**Prerequisite(s)** [[[phantom image]]]
+**Saving Throw** Reflex half; **Spell Resistance** no
 
 Your illusions are more dangerous than they appear. Whenever you create an illusion with your [[[phantom image]]] wild talent, you can choose to generate it with unstable light, creating an explosive illusion. Whenever a creature touches an explosive illusion, the illusion is destroyed and the creature that destroyed it takes bludgeoning damage equal to your kineticist level.
