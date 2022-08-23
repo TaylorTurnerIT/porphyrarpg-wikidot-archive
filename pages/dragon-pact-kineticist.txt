@@ -49,7 +49,7 @@ This ability replaces elemental defense.
 **Draconic Aspect II (Su):** At 7th level, a dragon pact kineticist gains the following abilities based on which aspect of the dragon was selected in addition to an infusion or utility wild talent:
 
 **Breath of the Dragon**
-A dragon pact kineticist can increase the burn cost of [[[draconic breath]]] (cone) or [[[draconic breath]]] (line) form infusions by 2 to increase their area of effect by either 15 feet for [[[draconic breath]]] (cone) or 30 feet for [[[draconic breath]]] (line). They also gain the following composite blast (if the dragon pact kineticist does not have a physical blast, they gain this composite blast if they later gain one):
+A dragon pact kineticist can increase the burn cost of [[[draconic-breath-infusion|draconic breath]]] (cone) or [[[draconic-breath-infusion|draconic breath]]] (line) form infusions by 2 to increase their area of effect by either 15 feet for [[[draconic-breath-infusion|draconic breath]]] (cone) or 30 feet for [[[draconic-breath-infusion|draconic breath]]] (line). They also gain the following composite blast (if the dragon pact kineticist does not have a physical blast, they gain this composite blast if they later gain one):
 
 * [[[Brutal Breath]]]
 
@@ -89,7 +89,6 @@ A dragon pact kineticist can also select the elemental eater utility wild talent
 
 This ability replaces the 15th-level expanded element.
 
-**Pact Unbound (Su):** At 20th level, a dragon pact kineticist has mastered the power bestowed upon them, and is no longer bound by the terms of their pact. They gain the benefits of Draconic Aspect I, II, and III for whichever aspect they did not select as well as gaining immunity to the energy type of their dragon pact.
-Dragons rarely like to let a dragon pact reach this level of power, and will often engineer the dragon pact kineticist’s downfall before they can reach such a point.
+**Pact Unbound (Su):** At 20th level, a dragon pact kineticist has mastered the power bestowed upon them, and is no longer bound by the terms of their pact. They gain the benefits of Draconic Aspect I, II, and III for whichever aspect they did not select as well as gaining immunity to the energy type of their dragon pact. Dragons rarely like to let a dragon pact reach this level of power, and will often engineer the dragon pact kineticist’s downfall before they can reach such a point.
 
 This ability replaces omnikinesis.
