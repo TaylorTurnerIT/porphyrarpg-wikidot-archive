@@ -1,0 +1,27 @@
+title:Air Elemental, Greater
+**Greater Air Elemental (CR 9)**
+Huge [[[outsider]]] ([[[air]]], [[[elemental]]])
+**Init** 24; **Senses** [[[darkvision]]]; **Notice** 26
+__Defense__
+**AC** 25, flat-footed 14 
+(+10 Dex, +1 dodge, +6 natural, –2 size)
+**HP** 123 (13d10+52)
+**Fort** +12, **Ref** +18, **Will** +6
+**DR** 10/—; **Defensive Abilities** air mastery; **Immune** elemental traits
+__Offense__
+**Speed** fly 100 ft.
+**Melee** 2 slams +18 (2d8+7)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** whirlwind (R-DC 23)
+__Statistics__
+**Str** 24, **Dex** 31, **Con** 18, **Int** 8, **Wis** 11, **Cha** 11
+**Base Atk** +13; **CMB** +22; **CMD** 42
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +26, [[[Escape Artist]]] +26, [[[Knowledge]]] (planes) +15, [[[Perception]]] +16, [[[Stealth]]] +15
+**Languages** Auran
+__Ecology__
+**Environment** Realms Within ([[[Atmosphaira]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+__Special Abilities__
+**Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
