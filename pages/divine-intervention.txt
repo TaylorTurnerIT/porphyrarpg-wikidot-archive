@@ -1,0 +1,13 @@
+title:Divine Intervention
+**Divine Intervention**
+Abjuration [NewGod]
+**Level** 7 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, F ([[[icon of faith]]])
+**Range** close (10 ft./level)
+**Target** one creature
+**Duration** 10 minutes/level
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+You create a web of deist energy around a selected individual, saturating his aura with the power of your god. The target gains spell resistance equal to 10 + your level against faith-based casters of gods other than your own; the target cannot voluntarily lower or forgo this spell resistance. If the target is a faith-based spellcaster devoted to a rival god, he cannot access his domain spells (if any) and has a 50% chance of spell failure on every spell due to the interference. All spells aimed at the target by a faith-based spellcaster who follows your own god, however, perform as if the caster were 2 levels higher.
