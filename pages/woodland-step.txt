@@ -1,0 +1,5 @@
+title:Woodland Step
+**Woodland Step**
+**Element** wood; **Type** utility (Su); **Level** 1; **Burn** 0
+
+You gain [[[environment stride]]] (forest, jungle). Due to your ability to manipulate plants, you can attempt a caster level check (DC = 11 + the spell’s caster level) as a standard action to also ignore magically manipulated plants (but not creatures of the plant type).
