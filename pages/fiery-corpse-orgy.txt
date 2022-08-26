@@ -10,9 +10,9 @@ AC 27, flat-footed 27
 **DR** 10/slashing or piercing and 5/-; **Resist** fire 20
 __Offense__
 **Speed** 30 ft.
-**Melee** 4 slams +20 (2d6+8 plus [[[grab]]] plus [[[burn]]])
+**Melee** 4 slams +20 (2d6+8 plus [[[grab]]] plus [[[heat]]])
 **Space** 10 ft.; **Reach** 10 ft.
-**Special Attacks** absorb body, [[[burn]]] (3d6 fire), pain shriek
+**Special Attacks** absorb body, [[[heat]]] (3d6 fire), pain shriek
 __Statistics__
 **Str** 26, **Dex** 10, **Con** 24, **Int** 14, **Wis** 14, **Cha** 16
 **Base Atk** +12; **CMB** +21; **CMD** 31
