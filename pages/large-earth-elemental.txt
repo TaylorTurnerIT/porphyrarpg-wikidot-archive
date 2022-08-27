@@ -7,7 +7,7 @@ __Defense__
 (–1 Dex, +10 natural, –1 size)
 **HP** 68 (8d10+24)
 **Fort** +5, **Ref** +5, **Will** +6
-**DR** 5/porphyrite; **Immune** elemental traits
+**DR** 5/porphyrite; **Immune** acid, elemental traits
 __Offense__
 **Speed** 20 ft., burrow 20 ft., [[[earth glide]]]
 **Melee** 2 slams +14 (2d6+7)
