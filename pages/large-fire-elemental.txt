@@ -1,0 +1,28 @@
+title:Large Fire Elemental
+**Fire Elemental, Large (CR 5)** 
+Large [[[outsider]]] ([[[elemental]]], [[[fire]]])
+**Init** 19; **Senses** [[[darkvision]]]; **Notice** 21
+__Defense__
+**AC** 19, flat-footed 13; +4 vs. AoO
+(+5 Dex, +1 dodge, +4 natural, –1 size)
+**HP** 60 (8d10+16)
+**Fort** +4, **Ref** +11, **Will** +6
+**DR** 5/porphyrite; **Immune** elemental traits, fire
+**Vulnerable** cold
+__Offense__
+**Speed** 50 ft.
+**Melee** 2 slams +12 (1d8+2 plus [[[burn]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** burn (1d8, R-DC 16)
+__Statistics__
+**Str** 14, **Dex** 21, **Con** 14, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +8; **CMB** +11; **CMD** 27
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Spring Attack]]], [[[Weapon Finesse]]]
+**Skills** 
+
+Skills Acrobatics +14, Climb +9, Escape Artist +12, Intimidate +9, Knowledge (planes) +5, Perception +11
+**Languages** Ignan
+__Ecology__
+**Environment** Realms Within ([[[Ignatius]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value:** none
