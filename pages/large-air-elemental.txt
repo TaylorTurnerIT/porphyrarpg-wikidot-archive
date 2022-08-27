@@ -1,0 +1,27 @@
+title:Large Air Elemental
+**Air Elemental, Large (CR 5)**
+Large [[[outsider]]] ([[[air]]], [[[elemental]]])
+**Init** 21; **Senses** [[[darkvision]]]; **Notice** 21
+__Defense__
+**AC** 21, flat-footed 13; +4 vs. AoO
+(+7 Dex, +1 dodge, +4 natural, –1 size)
+**HP** 68 (8d10+24)
+**Fort** +5, Ref +13, Will +6
+**DR 5/porphyrite; **Defensive Abilities** air mastery; **Immune** elemental traits
+__Offense__
+**Speed** fly 100 ft.
+**Melee** 2 slams +14 (1d8+4)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** whirlwind (F-DC 18)
+__Statistics__
+**Str** 18, **Dex** 25, **Con** 16, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +8, **CMB** +13; **CMD** 31
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +18, [[[Knowledge]]] (planes) +9, [[[Perception]]] +11, [[[Stealth]]] +14
+**Languages** Auran
+__Ecology__
+**Environment** Realms Within ([[[Atmosphaira]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+__Special Abilities__
+**Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
