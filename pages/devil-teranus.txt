@@ -23,7 +23,7 @@ __Statistics__
 **Str** 37, **Dex** 29, **Con** 35, **Int** 26, **Wis** 30, **Cha** 26
 **Base Atk** +20; **CMB** +34; **CMD** 53
 **Combat Maneuvers** +4 grapple
-**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Mass Spell-Like Ability]]] ([[[hold person]]]), [[[Multiattack]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[fireball]]]), [[[Toughness]]], [[[Vital Strike]]]
+**Feats** [[[Bleeding Critical]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[fireball]]]), [[[Toughness]]], [[[Vital Strike]]]
 **Skills** [[[Acrobatics]]] +32, [[[Autohypnosis]]] +33, [[[Deception]]] +31, [[[Diplomacy]]] +31, [[[Intimidate]]] +36, [[[Knowledge]]] (arcana, planes, religion) +31, [[[Perception]]] +33, [[[Sense Motive]]] +33, [[[Spellcraft]]] +31, [[[Stealth]]] +28, [[[Survival]]] +33, [[[Use Magic Device]]] +31
 **Languages** Celestial, Common, Draconic, Infernal; [[[telepathy]]]
 __Ecology__
