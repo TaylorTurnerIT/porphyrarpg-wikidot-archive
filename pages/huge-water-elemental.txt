@@ -1,0 +1,32 @@
+title:Water Elemental, Huge
+**Water Elemental, Huge (CR 7)**
+Huge [[[outsider]]] ([[[elemental]]], [[[water]]])
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 23
+__Defense__
+**AC** 21, flat-footed 16 
+(+4 Dex, +1 dodge, +8 natural, –2 size)
+**HP** 95 (10d10+40)
+**Fort** +9, **Ref** +11, **Will** +7
+**DR** 5/porphyrite; **Immune** cold, elemental traits
+__Offense__
+**Speed** 20 ft., swim 90 ft.
+**Melee** 2 slams +15 (2d6+7)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[drench]]], [[[vortex]]] (R-DC 22), [[[water mastery]]]
+__Statistics__
+**Str** 24, **Dex** 18, **Con** 19, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +10; **CMB** +19; **CMD** 34
+**Feats** [[[Cleave]]], [[[Dodge]]], [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +20, [[[Knowledge]]] (planes) +11, [[[Perception]]] +13, [[[Stealth]]] +9
+**Languages** Aquan
+__Ecology__
+**Environment** Realms Within ([[[Oceanus]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure** none
+__Special Abilities__
+**Drench (Ex)** The elemental's touch puts out nonmagical flames of Large size or smaller. The creature can dispel magical fire it touches as [[[dispel magic]]] (caster level equals elemental's HD).
+**Vortex (Su)** A water elemental can create a whirlpool as a standard action, at will. This ability functions identically to the [[[whirlwind-umr|whirlwind]]] special attack, but can only form underwater and cannot leave the water.
+**Water Mastery (Ex)** A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground, the elemental takes a –4 penalty on attack and damage rolls. These modifiers apply to bull rush and overrun maneuvers, whether the elemental is initiating or resisting these kinds of attacks.
+
+||~ Elemental||~ Height||~ Weight||~ Vortex Save DC||~ Vortex Height||
+||Huge|| 32 ft.|| 18,000 lbs.|| 22|| 10–50 ft.||
