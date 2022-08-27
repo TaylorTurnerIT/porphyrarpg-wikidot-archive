@@ -18,9 +18,7 @@ __Statistics__
 **Str** 14, **Dex** 21, **Con** 14, **Int** 6, **Wis** 11, **Cha** 11
 **Base Atk** +8; **CMB** +11; **CMD** 27
 **Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Spring Attack]]], [[[Weapon Finesse]]]
-**Skills** 
-
-Skills Acrobatics +14, Climb +9, Escape Artist +12, Intimidate +9, Knowledge (planes) +5, Perception +11
+**Skills** [[[Acrobatics]]] +16, [[[Intimidate]]] +11, [[[Knowledge]]] (planes) +9, [[[Perception]]] +11
 **Languages** Ignan
 __Ecology__
 **Environment** Realms Within ([[[Ignatius]]])
