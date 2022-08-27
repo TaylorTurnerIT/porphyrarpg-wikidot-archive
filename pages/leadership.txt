@@ -32,8 +32,8 @@ Followers have different priorities from cohorts. When you try to attract a foll
 //Leadership Score:// Your base Leadership score equals your level plus your Charisma modifier. In order to take into account negative Charisma modifiers, this table allows for very low Leadership scores, but you must still be 7th level or higher in order to gain the Leadership feat. Outside factors can affect your Leadership score, as detailed above.
 
 **Table: Leadership**
-||Leadership Score	||Cohort Level||||||||||||~ 	Number of Followers by Level||
-|| || ||~ 1st||~ 	2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+||~ Leadership Score	||~ Cohort Level||||||||||||~ 	Number of Followers by Level||
+||~  ||~  ||~ 1st||~ 	2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
 ||10	||7th||	5||	—	||—	||—	||—	||—||
 ||11	||7th	||6	||—	||—	||—	||—	||—||
 12	8th	8	—	—	—	—	—||
