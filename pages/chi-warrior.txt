@@ -100,3 +100,16 @@ Special move come in three basic types, tsuki, kata, and uke. You cannot use the
 **Signature Weapon (Ex):** At 2nd level, you gain [[[Weapon Focus]]] with unarmed strikes and with all the weapons of your primary fighting style as bonus feats. Additionallly, you can gain additional signature weapons; any weapon you have the [[[Weapon Focus]]] feat for is considered a signature weapon. A signature weapon always adds the your full Strength bonus to damage.
 
 Whenever you hit with a signature weapon, the weapon deals damage equal to the weapon’s base damage or your unarmed base damage. This increase in damage does not affect any other aspect of the weapon, and doesn’t apply to alchemical items, bombs, or other weapons that only deal energy damage.
+
+**Style Feats (Ex):** You receive style feats as bonus feats at level 2 and every 3 levels thereafter.
+The first 3 bonus feats gained at level 2, 5, and 8 depend on your primary fighting style. You ignore all prerequisites of these feats. If you already know one of these feats, you can select a combat feat that you qualify for as a replacement. Remaining bonus style feats can be selected freely, but you must fulfill prerequisites (as modified below) for these feats.
+
+When fulfilling the prerequisites of style feats, your level count as monk levels, and any Wisdom requirement is replaced by Charisma. Style feats can always be used with any signature weapon, even if they can normally only be used unarmed or with a limited set of weapons. Any style feat that uses Wisdom instead relies on Charisma when used by you. [[[Elemental Fist]]] is considered a style feat when used by you, all special rules apply to them.
+
+**AC Bonus (Ex):** At 4th level, you gain a +1 dodge bonus to AC and CMD. This bonus increases as shown on the Chi Warrior class table.
+
+You lose these bonuses when you lose your Dexterity bonus to Armor Class, when you are immobilized or helpless, when you wear heavy armor, or when you carry a medium or heavy load.
+
+**Uncanny Dodge (Ex):** Starting at 5th level, you can react to danger before your senses would normally allow you to do so. You cannot be caught flat-footed, nor do you lose your Dex bonus to AC if the attacker is invisible. You still lose your Dexterity bonus to AC if immobilized. You can still lose your Dexterity bonus to AC if an opponent successfully uses the feint action against you.
+
+If you already have uncanny dodge from a different class, you automatically gain improved uncanny dodge (see below) instead.
