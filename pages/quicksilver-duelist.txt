@@ -41,3 +41,20 @@ For those who care to stand toe to toe with opponents, challenging them in honor
 * At 10th level, you may also use this against ranged magical attacks, such as rays.
 * At 16th level, you can make an attack of opportunity against the attacker after a successful perfect parry, as long as the attacker is in your reach.
 -----
+**Quicksilver Tongue (Kata, Ex/Sp):** As a move or swift action, you receive a bonus on either [[[Deception]]], [[[Diplomacy]]], or [[[Sense Motive]]] equal to your Dexterity modifier (minimum +1) for one round. Out of combat, you can maintain this power indefinitely.
+
+* At 4th level, you may choose two skills to receive the bonus with.
+* At 10th level, you instead receives the bonus on all three skills.
+* At 16th level, you can speak to any creature, as [[[tongues]]]. This is a spell-like effect.
+-----
+**Razor Riposte (Uke, Ex):** As an immediate action when you are targeted by a melee attack, you may make an opposed attack roll against the attack being made against you. If your attack roll is higher than the triggering attack, the triggering attack is deflected harmlessly.
+
+* At 4th level, the target of a successful razor riposte takes damage as though you hit them with the attack whose attack bonus you used for the razor riposte.
+* At 10th level, after a successful razor riposte, instead of inflicting damage, you may attempt a combat maneuver against the target without provoking an attack of opportunity. If the combat maneuver allows movement, you can move up to 5 ft.
+* At 16th level, you can both inflict damage and make a combat maneuver.
+-----
+**Strike Challenge (Tsuki, Ex):** As a standard action, you may challenge one adjacent target to a duel of strikes, making two opposed melee attack rolls against the target. Both you and the target uses their full base attack bonus for these strikes, choosing any melee attack they can use. For each successful opposed attack roll you make, the target takes damage as though you had landed a successful attack. For each successful opposed attack roll the target makes, you take damage equal to the target’s strength bonus (minimum 1). Neither wins on a tied roll.
+
+* At 4th level, you win all tied opposed rolls.
+* At 10th level, you may force 3 opposed attack rolls instead of two.
+* At 16th level, you may force 5 opposed attack rolls instead of three.
