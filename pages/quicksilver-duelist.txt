@@ -1,0 +1,43 @@
+title:Quicksilver Duelist
+**Quicksilver Duelist**
+For those who care to stand toe to toe with opponents, challenging them in honorable combat with unmatched skill and grace. Quicksilver duelist are known for their incredible speed and skill of their attacks, answering blows with deadly uke attacks.
+
+**Signature Weapons:** Bladed scarf, shortsword, unarmed strike, rapier, scimitar, katana.
+**Style Feats:** [[[Snake Style]]]
+
+**Special Abilities**
+
+* At 6th level you receive a +2 class to CMD.
+* At 10th level you may make both a move action as well as a standard action in any surprise round that you can act in.
+* At 18th level you may make attacks of opportunity against all targets who draw weapons in your threatened range.
+-----
+**Charmed Luck (Kata, Ex):** As a move or swift action, you allow yourself to make a reroll on any one saving throw in the next 5 minutes. Once this reroll is made, this special move ends.
+
+* At 4th level, if you fail a saving throw after re-rolling, this special move does not end, allowing you to reroll another saving throw before this special move ends.
+* At 10th level, when this special move ends, you can restart it as an immediate action.
+* At 16th level, you may reroll twice, taking the better result.
+-----
+**Duelist’s Challenge (Tsuki; mind; Ex):** As a standard action, you may force one creature within 60 ft. to make a Will save. If they fail, the target suffers a penalty on attack and damage rolls equal to your Cha modifier. Also, the save DC of all the creature’s abilities is reduced by the same amount. These penalties do not apply against you. If you are defeated (moves more than 100 ft. away, becomes helpless, or surrenders) this special move ends. This effect and lasts for five minutes.
+
+* At 4th level, the target suffers concealment against all creatures aside from you.
+* At 10th level, you ignore any concealment or cover the target may have. You cannot ignore total cover or total concealment.
+* At 16th level, you ignore any DR and resistances the target may have.
+-----
+**Impeccable Tempo (Tsuki; Ex):** As a standard action, you may make two melee attacks at a -5 attack penalty.
+
+* At 4th level, you only take a -2 penalty when attacking with impeccable tempo.
+* At 10th level, you suffer no attack penalty.
+* At 16th level, you can make three attacks.
+-----
+**Insightful Leverage (Kata, Ex):** As a move or swift action, you gain a bonus on CMB against one opponent within 30 ft. for five minutes. The modifier depends on the targets size; Large +1, Huge +2, Gargantuan +4, Colossal +8.
+
+* At 4th level, the bonus also applies as a dodge bonus to AC on any attack of opportunity the target makes against you.
+* At 10th level, you may initiate a combat maneuver against the opponent, regardless of their size.
+* At 16th level, insightful leverage is a normal kata and not specifically against one opponent. It still counts as the one kata special move you can maintain when it is active.
+-----
+**Perfect Parry (Uke, Ex):** As an immediate action when you are targeted by a melee attack, you may make an opposed attack roll against one melee attack being made against them. If your attack roll is higher than the triggering attack, the triggering attack is deflected harmlessly.
+
+* At 4th level, you may also use this against physical ranged attacks.
+* At 10th level, you may also use this against ranged magical attacks, such as rays.
+* At 16th level, you can make an attack of opportunity against the attacker after a successful perfect parry, as long as the attacker is in your reach.
+-----
