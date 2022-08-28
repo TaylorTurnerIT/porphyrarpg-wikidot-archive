@@ -20,10 +20,10 @@ Role: A chi warrior’s role is never clear to anyone but themselves, often taki
 ||2nd||+2||+3||+3||+3||Signature weapon, style feat||1d6||+0||+0 ft.||
 ||3rd||+3||+3||+3||+3||Special moves||1d6||+0||+10 ft.||
 ||4th||+4||+4||+4||+4||Style ability||1d8||+1||+10 ft.||
-||5th||+5||+4||+4||+4||Style feat, uncanny dodge||1d8||+1||+10 ft.||
+||5th||+5||+4||+4||+4||Style feat (2nd level unlock), uncanny dodge||1d8||+1||+10 ft.||
 ||6th||+6||+5||+5||+5||Special moves||1d8||+1||+20 ft.||
 ||7th||+7||+5||+5||+5||Buff specialist, chi feats||1d8||+1||+20 ft.||
-||8th||+8||+6||+6||+6||Style feat||1d10||+2||+20 ft.||
+||8th||+8||+6||+6||+6||Style feat (3rd level unlock)||1d10||+2||+20 ft.||
 ||9th||+9||+6||+6||+6||Chi waves, evasion||1d10||+2||+30 ft.||
 ||10th||+10||+7||+7||+7||Style ability||1d10||+2||+30 ft.||
 ||11th||+11||+7||+7||+7||Stance fusion, style feat||1d10||+2||+30 ft.||
@@ -73,7 +73,7 @@ You also deal more damage with her unarmed strikes than a normal person would, a
 * At first level, you gain proficiency with the weapons of your primary fighting style.
 * At 4th level, 10th level, and 18th level, you gain a special ability from their fighting style.
 
-You select special moves from your primary and secondary styles, see special moves, below. Your fighting style also decides which style feats you learn at level 2, 5, and 8. After that, you can pick any style feat. See style feats, below.
+You select special moves from your primary and secondary styles, see special moves, below. Your fighting style also decides which style feats you learn at level 2. That styles enhancements unlock at level 5 and level 8 instead of relying on its listed advancements. After that, you can pick any style feat. See style feats, below.
 
 [[module ListPages category="*" order="title" perPage="150" +tag="chi-style" separate="no"]]
 * [[[%%name%%|%%title%%]]]
