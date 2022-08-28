@@ -1,0 +1,7 @@
+title:Pressuring, Improved
+**Pressuring, Improved (DC 21)**
+Moderate necromancy; **CL** 6th; **Price** +2 bonus
+__Description__
+A pressuring shield drains the energies fueling a creature’s mystical abilities. If the user is hit by a hostile extraordinary, spell-like, or supernatural ability which consumes a resource (such as ki, grit, rounds of rage, or burn) or has a certain number of uses per day (such as Stunning Fist or the alchemist’s bomb class feature), the attacker is forced to spend or accept 1 additional point of that resource or 1 additional use per day of that ability unless they succeed a Will save (DC = 15 + shield’s enhancement bonus). If this would reduce a resource or the uses per day of an ability below 0, it instead reduces it to 0. This functions even if an ability’s resource cost is 0 so long as the cost is defined, and the increase in cost from the pressuring quality occurs after adjustments from abilities which reduce a hostile ability’s cost. 
+__Construction__
+[[[Craft Magic Arms and Armor]]], 3rd level negative-energy spell
