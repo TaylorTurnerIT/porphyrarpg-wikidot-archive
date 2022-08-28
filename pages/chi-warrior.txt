@@ -75,6 +75,10 @@ You also deal more damage with her unarmed strikes than a normal person would, a
 
 You select special moves from your primary and secondary styles, see special moves, below. Your fighting style also decides which style feats you learn at level 2, 5, and 8. After that, you can pick any style feat. See style feats, below.
 
+[[module ListPages category="*" order="title" perPage="150" +tag="chi-style" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Special Moves (Ex; Cha):** Unlike other martial characters, you bring a whole new flair to combat, your fighting style uniquely tailored to whatever battle they’re in, able to change special moves at a moment’s notice. At 1st level, 3rd level, 6th level, and every six levels thereafter, you learn two special moves.
 
 Whenever you select special moves at a new level, you may pick any number of special moves from your primary fighting style, but your selection from other paths is limited. You must select half or more of your special moves from your primary fighting style, no more half from your secondary fighting styles together, and none from a forbidden fighting style.
@@ -113,3 +117,23 @@ You lose these bonuses when you lose your Dexterity bonus to Armor Class, when y
 **Uncanny Dodge (Ex):** Starting at 5th level, you can react to danger before your senses would normally allow you to do so. You cannot be caught flat-footed, nor do you lose your Dex bonus to AC if the attacker is invisible. You still lose your Dexterity bonus to AC if immobilized. You can still lose your Dexterity bonus to AC if an opponent successfully uses the feint action against you.
 
 If you already have uncanny dodge from a different class, you automatically gain improved uncanny dodge (see below) instead.
+
+**Kata Specialist (Ex):** At 7th level, the you may activate both a kata special move and a style feat stance at once as a swift or move action.
+
+**Chi Feats (Ex):** At 7th level, you learn how to use chi with combat feats. You can substitute Charisma for any combat feat prerequisite that uses Intelligence or Wisdom.
+
+**Chi Waves (Ex):** At 9th level, you connect to the everlasting flow of chi. You can use any combat feat, you possess, with a limited number of uses per day any number of times per day, but may not use any individual feat that normally has limited uses more than once per round or two rounds in a row. 
+
+**Evasion (Ex):** At 9th level or higher, you can avoid damage from many area-effect attacks. If you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage. Evasion cannot be used if you are wearing heavy armor or when helpless.
+
+**Stance Fusion (Ex):** At 11th level, you learn how to fuse multiple stances. You can have two style feat stances active at once. Starting a stance provided by a style feat is still a swift action, but when the you switch to another style feat, you can choose one style whose stance is already active to persist. You may have no more than two style feat stances active at any time.
+
+**Improved Uncanny Dodge (Ex):** At 13th level, you can no longer be flanked. This defense negates the ability to sneak attack the character by flanking her, unless the attacker has at least four more levels in classes that grant sneak attack than the target has levels in classes that grant uncanny dodge.
+
+If you already have uncanny dodge (see above) from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum rogue level required to flank the character.
+
+**Improved Evasion (Ex):** At 15th level, you take no damage on a successful Reflex saving throw against attacks, she henceforth takes only half damage on a failed save. You do not gain this benefit when helpless.
+
+**Lightning Kata (Ex):** At 19th level, you have become entirely synced with their way of fighting. You may activate one special move kata or style feat stance per round as a free action. You do not gain the ability to maintain multiple kata special moves simultaneously.
+
+**Chi Avatar (Ex):** At 20th level, you become a magical creature. You are forevermore treated as a fey rather than a humanoid for the purpose of spells and magical effects. Additionally, you gain damage reduction 10/cold iron. You are restored to your starting age and ceases to age—some would say you never grew up at all. Finally, you gain resistance 5 against every type of energy damage: acid, cold, electricity, fire, radiant, and sonic.
