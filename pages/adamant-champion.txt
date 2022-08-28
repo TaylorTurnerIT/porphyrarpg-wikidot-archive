@@ -1,0 +1,44 @@
+title:Adamant Champion
+**Adamant Champion**
+Leaders among others, the heroes and villains who define bard’s tales and stand alone on the field of battle in shining glory or disdain. Adamant champions are capable of taking impossible punishment while leading their fellows to victory, the sight of them often turning the tide of battle.
+
+**Signature Weapons:** Battleaxe, longsword, morningstar, shortsword, warhammer.
+**Style Feat:** [[[Snapping Turtle Style]]]
+
+**Special Abilities**
+* At 4th level, you may draw their weapon as a free action in response to an initiative check.
+* At 10th level, you may make an [[[Intimidate]]] check against one opponent within 30 ft. as a free action in response to an initiative check.
+* At 18th level, you may make an [[[Intimidate]]] check against each opponent within 30 ft. as free action in response to an initiative check.
+-----
+**Absorbing Armor (Uke, Ex):** As an immediate action whenever you take physical damage, you receive DR/— equal to one-fourth the damage you took from the triggering effect. This DR last until the end of her next round.
+
+* At 4th level, you may apply the DR from this special move to the triggering effect.
+* At 10th level, you instead receive DR/- equal to half of the triggering effect.
+* At 16th level, the DR lasts for five minutes.
+-----
+**Champion’s Rally (Uke, Ex):** As an immediate action when you are within 30 ft. of an ally who is about to make a Fortitude or Will saving throw, you may also make a saving throw of the same type and difficulty. If either saving throw is successful, the ally succeeds at the saving throw. If both saving throws fail, you and your ally both suffer the effects of the failed saving throw. If the effect also affects you directly, you do not suffer both effects, you only take the worst of the results you would have taken, that from this ability or the effect you suffer directly.
+
+* At 4th level, you can apply this to Reflex saving throws. The ally also gains the benefits of your evasion ability, regardless of armor or encumbrance.
+* At 10th level, you can use this to help all allies within 30 ft. who are affected by the effect saved against.
+* At 16th level, you can use this ability on yourself, gaining two saving throws and using the best result.
+-----
+Devastating Assault (Tsuki, Ex): As a standard action, you may make a melee attack roll against one target. If this attack roll is successful, the target takes twice as much damage as normal (additional damage, like that from a flaming weapon or sneak attack, is not multiplied).
+
+* At 4th level, in addition to damage, the target must make a Fortitude save or be [[[dazed]]] for 1 round.
+* At 10th level, the target may instead be [[[stunned]]].
+* At 16th level, the target may instead be [[[dazed]]] for a number of rounds equal to the your Cha modifier. The target receives a new saving throw to break the effect on the chi warrior’s turn each round.
+-----
+**Inspiring Blow (Tsuki, Cha; Ex/Sp):** As a standard action, you may make a melee attack roll against one target. If it is successful, you may select one ally within 30 ft. to receive a number of temporary hit points equal to the your class level + the your Cha modifier. These temporary hit points last for 5 minutes and do not stack with other temporary hit points.
+
+* At 4th level, any ally who has temporary hit points from this special move receives a +1 to attack and damage rolls.
+* At 10th level, the number of temporary hit points given doubles.
+* At 16th level, the chi warrior may instead choose to heal their ally by an equal amount. The chi warrior may only choose to use this special move this way a number of times per day equal to her Cha modifier. 
+
+This is a spell-like effect.
+-----
+**Invigorating Spirit (Kata, Ex/Sp):** As a move or swift action, the you may give yourself a number of temporary hit points equal to twice your hit dice. These temporary hit points do not stack with any others, and last 5 minutes. Once the duration is up or you have lost all of these temporary hit points, this special move ends and cannot be reactivated until the original 5 minute duration has passed.
+
+* At 4th level, you may instead bestow these hit points onto an adjacent ally. If you do, you may not use this special move again until the duration has expired. 
+* At 10th level, invigorating spirit can be used again right after it ends.
+* At 16th level, instead of granting temporary hit points you can heal an equal amount of hit point damage. You may only use this special move this way a number of times per day equal to your Cha modifier (minimum 1.) This is a spell-like effect.
+-----
