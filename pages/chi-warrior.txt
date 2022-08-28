@@ -1,0 +1,102 @@
+title:Chi Warrior
+**Chi Warrior**[[footnote]] [[[Chi-Warrior-OGL|Chi Warrior]]] [[/footnote]]
+//“I don’t know even know how you call what you do ‘fighting’, it’s so slow and boring. Now me, when I fight, I make it a dance, I make it interesting so my opponent at least can die entertained. But seriously, why am I explaining this to you when I could just show you?”.// —Rosa Espada, of the Black Roses
+
+The focus of stories and fables alike, all history remembers the acts of a true hero. Adventurers at heart, a chi warrior is rarely found idle, instead going out to leave their mark on the world in whatever way they can. There are those who love challenging the impossible, slaying dragons and demons alike while bringing back exotic trophies of their slaughtered foes. Others work to overthrow oppression, rarely abiding a tyrant in their lands.
+
+Most chi warriors feel right at home with barbarians and rogues, finding a great deal in common through their travels. A bard and a chi warrior can have a friendship that is as legendary as their accomplishments, each complimenting the other. Chi warriors are often at odds with monks and lawful divine characters, their rigid codes rub the more free spirited chi warrior the wrong way.
+
+Chi warriors generally pay little attention to the gods, seeing them more as inspiring idols than objects of veneration. Terrestrial affairs concern them far more, chi warriors sometimes keep a journal to chronicle honorable opponents and glory won in battle.
+
+Vain and prideful, chi warriors can be reckless in battle, proving a touch too wild for allies. But rarely will they go as far as to put their comrades in danger, preferring to face the most dangerous challenges themselves. Drawn to trouble like moths to a flame, chi warriors are rarely wanting for combat, finding the experience invigorating as they use their opponent as a canvas for their artistic expression. As long as chi warriors can walk, they can fight, often pushing the body to the breaking point and beyond.
+Role: A chi warrior’s role is never clear to anyone but themselves, often taking a variety of combat roles even in a single battle. From summoning up immense spiritual energy to destroying foes with impossibly powerful strikes, a chi warrior often finds her way around the battlefield in the blink of an eye, managing to put down foes before they have a chance to trouble her allies. Attacking in unorthodox ways, a chi warrior’s greatest asset in combat is her unpredictable nature.
+
+**Hit Die:** d10.
+**Starting Wealth:** 140 gp
+
+**Table: Chi Warrior**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||~ Unarmed Damage||~ AC Bonus||~ Fast Movement||
+||1st||+1||+2||+2||+2||Discipline path, special moves, way of life||1d6||+0||+0 ft.||
+||2nd||+2||+3||+3||+3||Signature weapon, style feat||1d6||+0||+0 ft.||
+||3rd||+3||+3||+3||+3||Special moves||1d6||+0||+10 ft.||
+||4th||+4||+4||+4||+4||Style ability||1d8||+1||+10 ft.||
+||5th||+5||+4||+4||+4||Style feat, uncanny dodge||1d8||+1||+10 ft.||
+||6th||+6||+5||+5||+5||Special moves||1d8||+1||+20 ft.||
+||7th||+7||+5||+5||+5||Buff specialist, chi feats||1d8||+1||+20 ft.||
+||8th||+8||+6||+6||+6||Style feat||1d10||+2||+20 ft.||
+||9th||+9||+6||+6||+6||Chi waves, evasion||1d10||+2||+30 ft.||
+||10th||+10||+7||+7||+7||Style ability||1d10||+2||+30 ft.||
+||11th||+11||+7||+7||+7||Stance fusion, style feat||1d10||+2||+30 ft.||
+||12th||+12||+8||+8||+8||Special moves||2d6||+3||+40 ft.||
+||13th||+13||+8||+8||+8||Improved uncanny dodge||2d6||+3||+40 ft.||
+||14th||+14||+9||+9||+9||Style feat||2d6||+3||+40 ft.||
+||15th||+15||+9||+9||+9||Improved evasion||2d6||+3||+50 ft.||
+||16th||+16||+10||+10||+10||Special moves||2d8||+4||+50 ft.||
+||17th||+17||+10||+10||+10||Style feat||2d8||+4||+50 ft.||
+||18th||+18||+11||+11||+11||Style ability||2d8||+4||+60 ft.||
+||19th||+19||+11||+11||+11||Lightning buff||2d8||+4||+60 ft.||
+||20th||+20||+12||+12||+12||Chi avatar, style feat||2d10||+5||+60 ft.||
+
+> **Chi Versus Ki**
+> Chi and ki are both manifestations of spiritual energy, but expressed differently. While ki is based on discipline and Wisdom, chi is based on joy of life and Charisma. Ki is explosive but finite, chi is rhythmic and everlasting. Ki is collected in a pool and released in bursts, chi streams constantly and is useable as long as the character can remain in tune with it’s ebb and flow.
+
+**Class Skills**
+Your class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis), [[[Diplomacy]]] (Cha), [[[Escape Artist]]] (Dex), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (local) (Int), [[[Knowledge]]] (geography) (Int), [[[Perception]]] (Cha), [[[Profession]]] (Cha), [[[Ride]]] (Dex), [[[Sense Motive]]] (Cha), [[[Sleight of Hand]]] (Dex), [[[Stealth]]] (Dex), and [[[Use Magic Device]]] (Cha).
+**Skill Ranks per Level:** 4 + Int modifier.
+
+**Class Features**
+These are all the class features of the chi warrior.
+
+**Weapon and Armor Proficiencies:** You are proficient with weapons (simple, unarmed) and armor (light, medium). all simple weapons as well as unarmed strikes. You gain additional weapon proficiencies depending on their choice of fighting style. 
+
+**Unarmed Strike:** At 1st level, you gain [[[Improved Unarmed Strike]]] as a bonus feat. Your attacks may be with fist, elbows, knees, and feet. This means that you may make unarmed strikes with your hands full. There is no such thing as an off-hand attack for striking unarmed. You may apply your full Strength bonus on damage rolls for all your unarmed strikes.
+
+Usually your unarmed strikes deal lethal damage, but you can choose to deal nonlethal damage instead with no penalty on your attack roll. You has the same choice to deal lethal or nonlethal damage while grappling.
+
+Your unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons.
+
+You also deal more damage with her unarmed strikes than a normal person would, as shown above on //Table: Chi Warrior.// The unarmed damage values listed on //Table: Chi Warrior/// is for Medium characters. A Small character deals less damage than the amount given there with her unarmed attacks, while a Large chi warrior deals more damage; see //Table: Small or Large Chi Warrior Unarmed Damage//.
+
+**Small or Large Chi Warrior Unarmed Damage**
+||~ Level||~ Damage (Small)||~ Damage (Large)||
+||1st–3rd||1d4||1d8||
+||4th–7th||1d6||2d6||
+||8th–11th||1d8||2d8||
+||12th–15th||1d10||3d6||
+||16th–19th||2d6||3d8||
+||20th||2d8||4d8||
+
+**Way of Life Armor Bonus (Ex; Cha):** When unarmored and unencumbered, you add your Charisma bonus (if any) as a dodge bonus to your Armor Class and Combat Maneuver Defense. You lose this bonus when you lose your Dexterity bonus to Armor Class, when you are immobilized or helpless, when you wears any armor, or when you carry a medium or heavy load.
+
+**Fighting style (Ex):** You are defined by your choice of fighting style, the abilities that you focus on beyond all others. At 1st level, you must select one fighting style to focus upon and two secondary styles. Any style(s) not selected becomes a prohibited style.
+
+* At first level, you gain proficiency with the weapons of your primary fighting style.
+* At 4th level, 10th level, and 18th level, you gain a special ability from their fighting style.
+
+You select special moves from your primary and secondary styles, see special moves, below. Your fighting style also decides which style feats you learn at level 2, 5, and 8. After that, you can pick any style feat. See style feats, below.
+
+**Special Moves (Ex; Cha):** Unlike other martial characters, you bring a whole new flair to combat, your fighting style uniquely tailored to whatever battle they’re in, able to change special moves at a moment’s notice. At 1st level, 3rd level, 6th level, and every six levels thereafter, you learn two special moves.
+
+Whenever you select special moves at a new level, you may pick any number of special moves from your primary fighting style, but your selection from other paths is limited. You must select half or more of your special moves from your primary fighting style, no more half from your secondary fighting styles together, and none from a forbidden fighting style.
+
+Unless otherwise noted, the save DC for each technique are 10 + ½ your class level + your Charisma modifier. All spell-like effects have a caster level equal to the your class level.
+
+You may treat every two levels as non-chi warrior level for the purposes of their effective chi warrior level to qualify for advancement in each special move, for caster level with spell-like special moves, and to calculate the save DCs of their techniques.
+
+Special move come in three basic types, tsuki, kata, and uke. You cannot use the same tsuki or uke two rounds in a row. This may force you to make ordinary attacks in between special moves, especially at low level.
+* //Tsuki:// A tsuki requires a **standard** action to use, targeting an opponent with either an attack roll or other effect.
+* //Kata:// A kata requires either a **move** or a **swift** action to use, somehow increasing the abilities of the user. A chi warrior can only have one kata special move running at any time.
+* //Uke:// A uke requires an **immediate** action to use, and is done in response to a triggering event specified for each ability.
+
+> Tsuki, Kata, Uke:
+> In keeping with the exotic source of the chi warrior’s power, an internal discipline with mysterious, possibly otherworldly origins, the powers that flow from “Chi” have specific categories and names:
+> 
+> * Tsuki (zoo-key) – “to strike”, an application of directed power of attack
+> * Kata – “form”, an exercise that prepares the user to apply an act, to improve the user’s abilities
+> * Uke (oo-kay) – “ block”, a response to an opponent’s action, to counter their attack
+
+**Fast Movement (Ex)**: At 3rd level, you gain an enhancement bonus to your land speed, as shown on //Table: Chi Warrior///. You lose this extra speed while carrying a medium or heavy load.
+
+**Signature Weapon (Ex):** At 2nd level, you gain [[[Weapon Focus]]] with unarmed strikes and with all the weapons of your primary fighting style as bonus feats. Additionallly, you can gain additional signature weapons; any weapon you have the [[[Weapon Focus]]] feat for is considered a signature weapon. A signature weapon always adds the your full Strength bonus to damage.
+
+Whenever you hit with a signature weapon, the weapon deals damage equal to the weapon’s base damage or your unarmed base damage. This increase in damage does not affect any other aspect of the weapon, and doesn’t apply to alchemical items, bombs, or other weapons that only deal energy damage.
