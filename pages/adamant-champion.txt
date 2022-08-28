@@ -42,3 +42,27 @@ This is a spell-like effect.
 * At 10th level, invigorating spirit can be used again right after it ends.
 * At 16th level, instead of granting temporary hit points you can heal an equal amount of hit point damage. You may only use this special move this way a number of times per day equal to your Cha modifier (minimum 1.) This is a spell-like effect.
 -----
+
+**Metal Idol (Kata, Ex):** As a move or swift action, your unarmed and signature weapon attacks count as magical weapons for the next 5 minutes. As you advance in level, your attacks gain additional properties.
+
+* At 4th level, the chi warrior’s unarmed attacks count as silver and cold iron.
+* At 10th level, the chi warrior’s unarmed attacks count as geranite, mercurial, and platinum.
+* At 16th level, the chi warrior’s unarmed attacks are treated as adamantine, dreamstone, fire-forged steel, mawine or weapons for the purpose of overcoming damage reduction and bypassing hardness.
+-----
+**Power of Perfection (Kata, Ex):** As a move or swift action, you receive a bonus on either [[[Deception]]], [[[Intimidate]]], or [[[Sense Motive]]] equal to her Constitution modifier (minimum +1) for one round. Out of combat, she can maintain this power indefinitely.
+
+* At 4th level, you may choose two skills to receive the bonus with.
+* At 10th level, you instead receives the bonus on all three skills.
+* At 16th level, you can add any one class skill to the list, and receives the bonus to all four skills.
+-----
+**Shrug It Off (Uke, Ex):** As an immediate action whenever you take damage, you can treat it as nonlethal damage. You cannot use this ability if you have previously taken any nonlethal damage. If you are immune to nonlethal damage cannot use this ability at any level.
+
+* At 4th level, you recover nonlethal damage equal to the sum of your Charisma and Constitution modifiers each round. This can be nonlethal damage from any source.
+* At 10th level, you only take nonlethal damage equal to ½ the amount of lethal damage you converted.
+* At 16th level, you can shrug off damage even when you already suffered nonlethal damage, but cannot halve the converted damage when doing so.
+-----
+**Steel Guardian (Uke, Ex):** As an immediate action whenever you are adjacent to an ally who has been hit by a melee or ranged attack, you can instead receive the damage that your ally would have taken.
+
+* At 4th level, when you use steel guardian, your ally receives a bonus to their AC equal to your Cha modifier (minimum +1) until the beginning of their next round.
+* At 10th level, the damage you take is nonlethal damage. If you are immune to nonlethal damage cannot use this ability.
+* At 16th level, you reduce the damage of the triggering attack by ½.
