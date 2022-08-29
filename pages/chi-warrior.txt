@@ -137,3 +137,8 @@ If you already have uncanny dodge (see above) from another class, the levels fro
 **Lightning Kata (Ex):** At 19th level, you have become entirely synced with their way of fighting. You may activate one special move kata or style feat stance per round as a free action. You do not gain the ability to maintain multiple kata special moves simultaneously.
 
 **Chi Avatar (Ex):** At 20th level, you become a magical creature. You are forevermore treated as a fey rather than a humanoid for the purpose of spells and magical effects. Additionally, you gain damage reduction 10/cold iron. You are restored to your starting age and ceases to age—some would say you never grew up at all. Finally, you gain resistance 5 against every type of energy damage: acid, cold, electricity, fire, radiant, and sonic.
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="250" tags="chi-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
