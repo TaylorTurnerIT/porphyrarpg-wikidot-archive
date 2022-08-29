@@ -1,0 +1,59 @@
+title:Shade Phantom
+**Shade Phantom**
+Stalkers of the night, figures of deep mystery whose deeds are known only by word of mouth, often rumored to not even exist. Shade phantom are the sound in the night, the darkness that hungers, working best when no one can see them, and hunt those who would dare stand against them.
+
+**Signature Weapons:** Dagger, kukri, rapier, shuriken, starknife, war razor.
+**Style Feat:** [[[Panther Style]]]
+
+**Special Abilities**
+* At 4th level, you gain [[[darkvision]]].
+* At 10th level, you are treated as having full concealment whenever you have concealment. This does not make you invisible, but it does provide an automatic distraction to use [[[Stealth]]] and a 50% miss chance.
+* At 18th level, you may not be detected through scent, blindsense, tremorsense, or blindsight.
+----
+**Crippling Onslaught (Tsuki, Ex):** As a standard action, you may make a melee attack roll against one target. If this attack roll is successful, the target takes twice as much damage as normal. Additional damage, like that from a flaming weapon or sneak attack, is not multiplied.
+* At 4th level, the target must also make a Fortitude, Will, or Reflex save, as decided by you when you use this ability. If it fails the Fortitude save, it is [[[exhausted]]]. If it fails the Reflex save, it is [[[staggered]]]. If it fails the Will save, it is [[[confused]]]. All effects from this special move last one round.
+* At 10th level, all effects from this special move last a number of rounds equal to the your Cha modifier (minimum 1).
+* At 16th level, the target must make all three saving throws.
+-----
+**Shadow Duplicate (Kata, Sp):** As a move or swift action, you can create an shadow copy of yourself in an adjacent square. Creating a shadow duplicate counts as a successful distraction to use [[[Stealth]]] for you, and the duplicate serves you to the best of its abilities.
+
+The copy has the exact same statistics as you, although it only has ½ of your hit points. The shadow duplicate last for a number of rounds equal to your Cha modifier (minimum 1). The shadow duplicate (and all gear) disappears when reduced to zero hit points, when rendered helpless, or when the duration runs out. Any one-use or charged magic item the shadow duplicate uses affects the original item you are wearing, destroying the original item or consuming charges as appropriate. Any item taken from or dropped by the shadow duplicate disappears. This is a spell-like shadow effect. Any condition the shadow duplicate is summoned with cannot be removed.
+* At 1st level, the shadow duplicate is constantly dazed and works best as a decoy.
+* At 4th level, the copy cannot take any action but can make attacks of opportunity. It cannot use special moves.
+* At 10th level, the copy is staggered instead of dazed and may take one standard or move action per round, but cannot use special moves.
+* At 16th level, the copy is no longer staggered and can use special moves.
+-----
+**Shadow Grace (Kata, Ex/Sp):** As a move or swift action, you may increase their base land speed by 20 ft. for one round.
+* At 4th level, you do not lose your Dexterity bonus to Armor Class when using the [[[Acrobatics]]] or [[[Athetics]]] skills.
+* At 10th level, you movement does not provoke attack of opportunity during the duration of this special move.
+* At 16th level, you may use [[[dimension door]]] as a spell-like ability when activating this kata.
+-----
+**Shadow Tsuki (Tsuki, Sp):** As a standard action, the chi warrior may make an attack and then move her speed and gain concealment until the beginning of her next turn.
+* At 4th level, you also gain an automatic distraction to hide when using this ability. You do not suffer any [[[Stealth]]] penalties for attacking or moving when using Shadow Tsuki.
+* At 10th level, you can use [[[shadow step]]] as a spell-like ability instead of the movement normally allowed by shadow tsuki.
+* At 16th level, you can make two attacks as a part of this special move.
+-----
+**Soul Carver (Tsuki, Su):** As a standard action, you may make a melee attack roll against one target. If this attack roll is successful, the target takes no damage, but must make a Fortitude save or receive 1 negative level that last 5 minutes.
+* At 4th level, the target also takes normal damage from the attack.
+* At 10th level, the negative levels last 24 hours, which means they can become permanent unless the target can pass another Fortitude saving throw as above.
+* At 16th level, the target gains 2 negative levels, and gains one negative level even on a successful save.
+-----
+**Tendon Slice (Tsuki, Ex):** As a standard action, you may make a melee attack roll against the target. If it is successful, the target takes no damage but has all its movement speeds halved until it receives a successful [[[Heal]]] check (DC 15, as removing caltrops) or until it heals a hit point. A target that has taken no damage recovers from tendon strike in 5 minutes.
+* At 4th level, the target also takes normal damage from the attack.
+* At 10th level, tendon slice is only negated when the target is fully healed.
+* At 16th level, all the target’s speeds are reduced to 5 ft. A flier cannot fly in this condition.
+-----
+**Umbral Dweller (Kata, Ex/Sp):** As a move or swift action, you may grant themselves a bonus to [[[Stealth]]] checks equal to your Cha modifier (minimum +1) for 5 minutes.
+* At 4th level, you have no scent while using this effect. 
+* At 10th level, you are affected by [[[invisibility]]] for the duration of this special move. This is a spell-like effect.
+* At 16th level, you are affected [[[greater invisibility]]] as per the spell in addition to the normal effect. This is a spell-like effect.
+-----
+**Umbral Fade (Uke; shadow; Sp):** As an immediate action in response to taking damage you may create an illusory copy of yourself that immediately does a realistic death sequence. You take damage normally from the attack, but gains concealment until the end of your next round and has an automatic distraction to use [[[Stealth]]].
+* At 4th level, you can make a [[[Stealth]]] roll to hide as a part of the immediate action.
+* At 10th level, you can teleport up to your land speed and then make a [[[Stealth]]] roll to hide as a part of the immediate action.
+* At 16th level, the chi warrior takes only half damage from the triggering attack.
+-----
+**Vitality Drain (Tsuki, Ex):** As a standard action, you may make a melee attack roll against the target. If it is successful, the target takes no damage but must make a Fortitude save or be fatigued for a number of rounds equal to the your Cha modifier (minimum 1).
+* At 4th level, the target also takes normal damage from the attack.
+* At 10th level, the duration of the fatigue is increased to 5 minutes.
+* At 16th level, the target is instead exhausted.
