@@ -1,0 +1,56 @@
+title:Storm Fist
+**Storm Fist**
+Strong of body and mind, those rare few who care more about victory than their own well being, willing to risk everything to win. Storm fists are known for hitting harder than anyone else, taking risks that normal warriors would consider suicidal in order to come out on top, regardless of the situation.
+
+**Signature Weapons:** Brass knuckles, cestus, gauntlet, natural attacks, rope gauntlet.
+**Style Feats:** [[[Dragon Style]]]
+
+**Special Abilities**
+* At 4th level, your critical threat range with unarmed strike increases by 1. This effect stacks with other critical enhancing effects.
+* At 10th level, your critical threat range with all signature weapons (including unarmed strikes) increases by 1, to a maximum of 18-20. This effect stacks with other critical enhancing effects.
+* At 18th level, you may make an additional attack as a swift action in any round in which they use a tsuki special move.
+-----
+**Cloud Walk (Kata, Ex/Sp):** As a swift or move action, the you gain a bonus on [[[Acrobatics]]] checks to jump equal to your class level. You no longer lose your Dexterity bonus to Armor Class when using [[[Acrobatics]]]. This kata lasts 5 minutes.
+* At 4th level, all your jumps count as running jumps. You also add the bonus on [[[Acrobatics]]] checks to slow a fall, and for every 10 points on the roll you reduce the effective length of the fall by 10 ft.
+* At 10th level, you ignore difficult terrain and no longer triggers pressure-plate traps. In addition, while active, you can cross any solid surface, even if it would normally not support your weight.
+* At 16th level, you can [[[fly]]] and [[[water walk]]]. These are spell-like abilities.
+-----
+**Gale Force Blow (Tsuki, Su):** As a standard action, you may make a melee attack roll against one target. If this attack is successful, the target takes no damage but is pushed back 20 ft. and must make a Fortitude save or be [[[staggered]]] for one round. The target benefits from a [[[feather fall]]] effect for one round.
+* At 4th level, the target also takes normal damage from the attack.
+* At 10th level, the target is [[[staggered]]] a number of rounds equal to the your Cha modifier (minimum 1). A new saving throw is allowed each round on the your turn to negate the effect.
+* At 16th level, the target is [[[stunned]]] instead of [[[staggered]]].
+-----
+**Hurricane Haymaker (Tsuki, Ex):** As a standard action, you may make a melee attack against one target, dealing two times as much damage as normal. This attack provokes an attack of opportunity from the target, resolved before the your attack.
+* At 4th level, the target’s attack of opportunity is resolved after your attack.
+* At 10th level, the damage is tripled instead of doubled.
+* At 15th level, this does not trigger an attack of opportunity.
+-----
+**Indomitable Soul (Uke, Ex):** As an immediate action whenever you would fail a Fortitude save that would bestow a negative condition (such as dead, fatigued, exhausted, cursed, petrified, etc), you may suppress this condition for one round.
+* At 4th level, this applies to all kinds of saving throws.
+* At 10th level, the effect is suppressed for a number of rounds equal to your Cha modifier (minimum 1).
+* At 16th level, when a suppressed effect would normally resume, you may make another saving throw, being treated as though you passed the initial saving throw if you pass.
+-----
+**Iron Fist (Kata, Ex):** As a move or swift action, your attacks may ignore up to 5 hardness for the next 5 minutes. Hardness (and later damage reduction) in excess of this limit is not reduced.
+* At 4th level, you may instead ignore up to 10 hardness and up to 5 points of damage reduction.
+* At 10th level, you may instead ignore up to 10 points of hardness and damage reduction.
+* At 16th level, you may instead ignore up to 20 points of hardness and damage reduction.
+-----
+**Overpowering Ukepunch (Uke, Ex):** As an immediate action when you are targeted by a melee attack, you may make an opposed attack roll against the attack being made against you. If your attack roll is higher than the triggering attack, the target takes damage as though you had landed a successful attack.
+* At 4th level, if the overpowering ukepunch hits, the target must make a Fortitude save or her attack misses.
+* At 10th level, if the attacker fails her save against overpowering ukeattack, it is dazed until the end of its current round, losing any remaining actions or attacks this turn.
+* At 16th level, the daze lasts for one round, costing the attacker her next round of actions.
+-----
+**Reckless Defense (Uke, Ex):** As an immediate action when you are targeted by a melee attack, you may give the attack a bonus on attack and damage rolls equal to your Cha modifier (minimum +1) on one attack. If you do, you receive the same bonus on attack and damage rolls on your next attack against the original attacker.
+* At 4th level, your bonus to attack and damage applies to all attacks against the attacker made for one round.
+* At 10th level, you can let the opponent keep the bonus for as long as they remain within 30 ft. As long as the enemy retains the bonus, you do as well. You can end the effect as a free action on your turn.
+* At 16th level, you can apply the effect to any number of targets within 30 ft., not only the attacker.
+-----
+**Rolling Thunder (Tsuki, Ex):** As a standard action, you may make a charge attack. Once this attack resolves, you provoke an attack of opportunity from the target. Your round ends as soon as this special move is complete.
+* At 4th level, on a successful attack, the target takes damage as normal and must make a Reflex save or fall prone.
+* At 10th level, you only provoke an attack of opportunity on a missed attack.
+* At 16th level, this attack deals two times as much damage as normal. Additional damage, like that from a flaming weapon or sneak attack, is not multiplied.
+-----
+**Typhoon Assault (Tsuki, Ex):** As a standard action, you may make a standard attack, and can make one additional attack at your highest attack bonus. All attack rolls you make with this special move are made with a -2 penalty, and you take a -2 penalty to their AC until the beginning of their next round.
+* At 4th level, you take no penalty on Armor Class with this special move.
+* At 10th level, you take no penalty on attacks made with this special move.
+* At 16th level, you may make a second additional attack with this special move.
