@@ -1,0 +1,37 @@
+title:Agathion, Strigifal
+**Agathion, Strigifal (CR 9)**
+Medium [[[outsider]]] ([[[agathion]]])
+**Init** 15; **Senses** [[[environmentsight|arcticsight]]], [[[darkvision]]], [[[detect magic]]], [[[true seeing]]]; **Notice** 27
+**Aura** fear aura (20 ft., W-DC 17)
+__Defense__
+**AC** 25, flat-footed 18; **SR** 17
+(+6 Dex, +1 dodge, +8 natural)
+**HP** 94 (9d10+45)
+**Fort** +8, **Ref** +11, **Will** +11; +4 vs. poison
+**DR** 10/hellstone; **Immune** agathion immunities, cold
+**Weakness** light sensitivity
+__Offense__
+**Speed** 40 ft., fly 90 ft.
+**Melee** 2 claws +15 (2d6+3), 2 wings +10 (2d6+1)
+**Special Attacks** blizzard
+**Spell-Like Abilities** (CL 9th; caster check +12)
+Constant—[[[detect magic]]], [[[true seeing]]]
+At will—[[[aid]]], [[[blur]]], [[[command]]] (W-DC 14), [[[dimension door]]], [[[dispel magic]]], [[[gust of wind]]] (F-DC 15), [[[hold person]]] (W-DC 16)
+3/day—[[[cone of cold]]] (R-DC 18), [[[blackness]]]
+__Statistics__
+**Str** 17, **Dex** 21, **Con** 20, **Int** 15, **Wis** 21, **Cha** 16
+**Base Atk** +9; **CMB** +12; **CMD** 29
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]], [[[Weapon Focus]]] (claw)
+**Skills** [[[Deception]]] +15, [[[Diplomancy]]] +15, [[[Intimidate]]] +15, [[[Knowledge]]] (religion) +14, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Spellcraft]]] +11, [[[Stealth]]] +17
+**Languages** Auran, Celestial, Common, Orcam; [[[truespeech]]] (animal)
+**SQ** [[[lay on hands]]] (4d6, 4/day)
+__Ecology__
+**Environment** arctic, Realms Beyond (Wilderlands)
+**Organization** solitary, pair, or squad (3–6)
+**Treasure Value** 4,250 gp
+__Special Abilities__
+**Blizzard (Su)** As a full-round action, a strigifal can create a stationary blizzard that fills a 20-foot-radius spread centered on themselves. Every additional strigifal who aids the first increases the area of the blizzard’s radius by 20 feet. Once created, the blizzard remains active for 1 hour if it was created in a cold environment, or for 1 minute if created elsewhere.The blizard region counts as difficult terrain. A strigifal can move through a blizzard without penalty.
+
+Strigifals are owl agathions that enjoy night skies and wintry climates, stalking and destroying evil despoilers who think they can avoid good’s servants by working their malice by night, in the inhospitably cold and snowy reaches of the universe. Their powerful but slender forms are built for silent flight and ambush, a tactic in which they specialize, and they are known for appearing, seemingly out of nowhere, to intercept interlopers in areas designated as protected by their overlords (or chosen as their personal territory.) Their powerful sensory perception is almost unmatched in the Outer Planes, there is little that they miss that goes on there, in the hours of darkness, at least. On their home planes they tend to avoid other agathions, hunting beasts and watching carefully for incursions of disruptive beings. They dislike hot regions and places with too little water. They enjoy travelling to the Prime Material plane on missions, and are quite eager for battle. For some reason they have a particular dislike for tengu.
+
+Strigifals are the special servants of [[[Ithreia]]], wintry goddess of Porphyra, and their special domain on the Prime Material Plane is the sea dedicated to Her name, the northern Sea of Ithreia. They travel the multiverse in Her name, carrying messages, raising troops, aiding the faithful, and protecting animals that are sacred to Old Mother Owl.
