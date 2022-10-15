@@ -1,6 +1,14 @@
 title:I Am An Old Gamer
 This is a location for cross-referencing when things have been renamed.
 ----
+**Table: Caster Check DCs**
+||~ Situation||~ Caster Check DC||
+||Cast defensively||15 + double spell level||
+||Dealt damage||10 + damage + spell level||
+||Restrained||Escape CMD + spell level||
+||Unfavorable condition||10/15/20 + spell level||
+
+----
 **Containers:** 600 coins per cubic feet.
 * **Backpack:** 1,200 coins
 * **Basket:** 1,200 coins
