@@ -4,5 +4,7 @@ A surge of churning, rushing water from the Plane of Water drives you swiftly ac
 **Prerequisite(s):** [[[Knowledge]]] (planes) 7 ranks.
 **Benefit(s):** As a standard action, you can call forth a tide of water that flows around your feet and enhances your speed, as per [[[slipstream]]].
 You can use this feat’s benefit for a number of minutes per day equal to your ranks in [[[Knowledge]]] (planes). These minutes need not be consecutive, but they must be spent in 1-minute increments.
+
+You gain a -1 penalty to spells and effects with the water descriptor while using this feat.
 -----
 **[[[Knowledge]]] (planes) 14 ranks:** You duration increases to 5 minutes/rank, but they must be taken in 5 minute intervals.
