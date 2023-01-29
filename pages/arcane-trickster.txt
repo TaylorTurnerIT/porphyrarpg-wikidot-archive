@@ -14,7 +14,7 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 **Table – Arcane Trickster**
 ||~ Class Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||||||||~ Spells Per Day||
 || || || || || || ||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||
-||1st||+0||+0||+2||+2||Cantrips, ranged legerdemain||3||1||—||—||—||—||—||
+||1st||+0||+0||+2||+2||Cantrips, distracted training, ranged legerdemain||3||1||—||—||—||—||—||
 ||2nd||+1||+0||+3||+3||[[[Scribe scroll]]], trapfinding||4||2||—||—||—||—||—||
 ||3rd||+2||+1||+3||+3||Evasion, sneak attack +1d6||4||3||—||—||—||—||—||
 ||4th||+3||+1||+4||+4||Rogue talent, trap sense +1||4||3||1||—||—||—||—||
@@ -49,11 +49,20 @@ You can cast only a certain number of spells of each spell level per day. Your b
 
 You may know any number of spells. You must choose and prepare your spells ahead of time by getting 8 hours of sleep and spending 1 hour studying your spellbook. While studying, you decide which spells to prepare.
 
-**Starting Spells:** You begin play with a spellbook containing all 0-level sorcerer/wizard spells plus three 1st-level spells of his choice. The arcane trickster also selects a number of additional 1st-level spells equal to his Intelligence modifier to add to the spellbook. At each new arcane trickster level, he gains two new spells of any spell level or levels that he can cast (based on his new arcane trickster level) for his spellbook. At any time, an arcane trickster can also add spells found in other arcane spellbooks to his own (see Magic in the Pathfinder Roleplaying Game Core Rulebook).
+**Starting Spells:** You begin play with a spellbook containing all 0th-level spells plus three 1st-level spells of his choice. You also select a number of additional 1st-level spells equal to your Intelligence modifier to add to the spellbook. At each class level, you gain two new spells of any spell level or levels that you can cast for your spellbook. At any time, you can also add spells found in other spellbooks to his own.
+
+**Cantrips:** You can prepare a number of cantrips, or 0-level spells, each day, as noted in the class table under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
+
+**Distracted Training:** Due to your split focus you are unable to learn exotic spells or prepare more complex spells at any level than simple spells.
 
 
-Cantrips: Arcane tricksters can prepare a number of cantrips, or 0-level spells, each day, as noted on Table 5.1 – Arcane Trickster under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
-Ranged Legerdemain (Su): An arcane trickster can use Disable Device and Sleight of Hand at a range of 30 feet. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less. He can only use this ability if he has at least 1 rank in the skill being used and has mage hand prepared as a cantrip.
+
+
+
+**Ranged Legerdemain (Su):** An arcane trickster can use Disable Device and Sleight of Hand at a range of 30 feet. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less. He can only use this ability if he has at least 1 rank in the skill being used and has mage hand prepared as a cantrip.
+
+
+
 Scribe Scroll: At 2nd level, an arcane trickster gains Scribe Scroll as a bonus feat.
 Trapfinding (Ex): An arcane trickster of 2nd level or higher adds ½ his level to Perception skill checks made to locate traps and to Disable Device skill checks and use Disable Device to disarm magic traps.
 Evasion (Ex): At 3rd level and higher, an arcane trickster can avoid even magical and unusual attacks with great agility. If he makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if the arcane trickster is wearing light armor or no armor. A helpless arcane trickster does not gain the benefit of evasion.
