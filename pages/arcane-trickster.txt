@@ -16,14 +16,14 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 || || || || || || ||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||
 ||1st||+0||+0||+2||+2||Cantrips, ranged legerdemain||3||1||—||—||—||—||—||
 ||2nd||+1||+0||+3||+3||[[[Scribe scroll]]], trapfinding||4||2||—||—||—||—||—||
-||3rd||+2||+1||+3||+3||Evasion, sneak attack +1d6||4||3||—||—||—||—||
-||4th||+3||+1||+4||+4||Rogue talent, trap sense +1||4||3||1||—||—||
+||3rd||+2||+1||+3||+3||Evasion, sneak attack +1d6||4||3||—||—||—||—||—||
+||4th||+3||+1||+4||+4||Rogue talent, trap sense +1||4||3||1||—||—||—||—||
 ||5th||+3||+1||+4||+4||Sneak attack +2d6||4||4||2||—||—||—||—||
 ||6th||+4||+2||+5||+5||Arcane bond, tricky spells 1/day||5||4||3||—||—||—||—||
 ||7th||+5||+2||+5||+5||Sneak attack +3d6||5||4||3||1||—||—||—||
 ||8th||+6||+2||+6||+6||Rogue talent, trap sense +2||5||4||4||2||—||—||—||
 ||9th||+6||+3||+6||+6||Sneak attack +4d6, tricky spells 2/day||5||5||4||3||—||—||—||
-||10th||+7||+3||+7||+7||Impromptu sneak attack 1/day||5||5||4||3||1||—||
+||10th||+7||+3||+7||+7||Impromptu sneak attack 1/day||5||5||4||3||1||—||—||
 ||11th||+8||+3||+7||+7||Sneak attack +5d6||5||5||4||4||2||—||—||
 ||12th||+9||+4||+8||+8||Rogue talent, tricky spells 3/day, trap sense +3||5||5||5||4||3||—||—||
 ||13th||+9||+4||+8||+8||Sneak attack +6d6||5||5||5||4||3||1||—||
@@ -41,11 +41,17 @@ These are all the class features of the arcane trickster.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple, hand crossbow, rapier, sap, shortbow, and short sword), and armor (light).
 
-**Spells (Int):** An arcane trickster casts arcane spells drawn from the sorcerer/wizard spell list. An arcane trickster must choose and prepare his spells ahead of time. An arcane trickster only ever learns to cast spells up to level 6. Sorcerer/wizard spells of level 7 or higher are not on the arcane trickster’s spell list.
-To learn, prepare, or cast a spell, the arcane trickster must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against an arcane trickster’s spell is 10 + the spell level + the arcane trickster’s Intelligence modifier.
-An arcane trickster can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table 5.1 – Arcane Trickster. In addition, he receives bonus spells per day if he has a high Intelligence score (see Table: Ability Modifiers and Bonus Spells).
-An arcane trickster may know any number of spells. He must choose and prepare his spells ahead of time by getting 8 hours of sleep and spending 1 hour studying his spellbook. While studying, the arcane trickster decides which spells to prepare.
-Starting Spells: An arcane trickster begins play with a spellbook containing all 0-level sorcerer/wizard spells plus three 1st-level spells of his choice. The arcane trickster also selects a number of additional 1st-level spells equal to his Intelligence modifier to add to the spellbook. At each new arcane trickster level, he gains two new spells of any spell level or levels that he can cast (based on his new arcane trickster level) for his spellbook. At any time, an arcane trickster can also add spells found in other arcane spellbooks to his own (see Magic in the Pathfinder Roleplaying Game Core Rulebook).
+**Spells (Int):** You may learn simple and complex spells of 6th level or less. You may never learn spells with the healing or positive energy descriptors. These spells make up your spell list. You must choose and prepare his spells ahead of time.
+
+To learn, prepare, or cast a spell, you must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your spellcasting modifier.
+
+You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given in the class table above. In addition, you receive bonus spells per day if you have a high Intelligence score.
+
+You may know any number of spells. You must choose and prepare your spells ahead of time by getting 8 hours of sleep and spending 1 hour studying your spellbook. While studying, you decide which spells to prepare.
+
+**Starting Spells:** You begin play with a spellbook containing all 0-level sorcerer/wizard spells plus three 1st-level spells of his choice. The arcane trickster also selects a number of additional 1st-level spells equal to his Intelligence modifier to add to the spellbook. At each new arcane trickster level, he gains two new spells of any spell level or levels that he can cast (based on his new arcane trickster level) for his spellbook. At any time, an arcane trickster can also add spells found in other arcane spellbooks to his own (see Magic in the Pathfinder Roleplaying Game Core Rulebook).
+
+
 Cantrips: Arcane tricksters can prepare a number of cantrips, or 0-level spells, each day, as noted on Table 5.1 – Arcane Trickster under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
 Ranged Legerdemain (Su): An arcane trickster can use Disable Device and Sleight of Hand at a range of 30 feet. Working at a distance increases the normal skill check DC by 5, and an arcane trickster cannot take 10 on this check. Any object to be manipulated must weigh 5 pounds or less. He can only use this ability if he has at least 1 rank in the skill being used and has mage hand prepared as a cantrip.
 Scribe Scroll: At 2nd level, an arcane trickster gains Scribe Scroll as a bonus feat.
