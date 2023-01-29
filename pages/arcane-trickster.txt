@@ -14,7 +14,7 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 **Table – Arcane Trickster**
 ||~ Class Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||||||||~ Spells Per Day||
 || || || || || || ||~ 0||~ 1||~ 2||~ 3||~ 4||~ 5||~ 6||
-||1st||+0||+0||+2||+2||Cantrips, distracted training, ranged legerdemain||3||1||—||—||—||—||—||
+||1st||+0||+0||+2||+2||Cantrips, distracted training, ranged legerdemain, spells, spellbook||3||1||—||—||—||—||—||
 ||2nd||+1||+0||+3||+3||Magical training, trapfinding||4||2||—||—||—||—||—||
 ||3rd||+2||+1||+3||+3||Evasion, sneak attack +1d6||4||3||—||—||—||—||—||
 ||4th||+3||+1||+4||+4||Rogue talent, trap sense +1||4||3||1||—||—||—||—||
@@ -59,58 +59,28 @@ You may know any number of spells. You must choose and prepare your spells ahead
 
 **Magical Training (feat):** At 2nd level, you gain an item creation feat or a metamagic feat that you possess the prerequisites for as a bonus feat.
 
-**Trapfinding (Ex):** An arcane trickster of 2nd level or higher adds ½ his level to Perception skill checks made to locate traps and to Disable Device skill checks and use Disable Device to disarm magic traps.
+**Trapfinding (Ex):** You add ½ your level to [[[Perception]]] skill checks made to locate traps and to [[[Disable Device]]] skill checks and use [[[Disable Device]]] to disarm magic traps.
 
-Evasion (Ex): At 3rd level and higher, an arcane trickster can avoid even magical and unusual attacks with great agility. If he makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if the arcane trickster is wearing light armor or no armor. A helpless arcane trickster does not gain the benefit of evasion.
-Sneak Attack (Ex): At 3rd level, when an arcane trickster can catch an opponent when he is unable to defend themselves effectively from his attack, he can strike a vital spot for extra damage.
-The arcane trickster’s attack deals extra damage anytime his target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the arcane trickster flanks his target. This extra damage is 1d6 at 3rd level, and increases by 1d6 every two arcane trickster levels thereafter. Should the arcane trickster score a critical hit with a sneak attack, this extra damage is not multiplied. Ranged attacks can count as sneak attacks only if the target is within 30 feet.
-With a weapon that deals nonlethal damage (like a sap,
-— 13 —
-whip, unarmed strike, or frostbite), an arcane trickster can make a sneak attack that deals nonlethal damage instead of lethal damage. He cannot use an attack that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty.
-The arcane trickster must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. An arcane trickster cannot sneak attack while striking a creature with concealment. Sneak attack from several sources stacks.
-Rogue Talents: At 4th level, an arcane trickster starts to learn a number of rogue talents that aid her and confound her foes. Starting at 4th level, an arcane trickster gains one rogue talent. He gains an additional rogue talent for every 4 levels of arcane trickster. An arcane trickster cannot select an individual talent more than once.
-Talents marked with an asterisk add effects to an arcane trickster’s sneak attack. Only one of these talents can be applied to an individual attack and the decision must be made before the attack roll is made. Below is a list of rogue talents that are thematically appropriate for an arcane trickster, additional rogue talents can be found in both Pathfinder Roleplaying Game supplements and in 3rd party products.
-Befuddling Strike* (Ex): When the arcane trickster deals sneak attack damage against an opponent, that opponent takes a –2 penalty on attack rolls against the arcane trickster for 1d4 rounds.
-Canny Observer (Ex): When an arcane trickster with this talent makes a Perception check to hear the details of a conversation or to find concealed or secret objects (including doors and traps), he gains a +4 bonus.
-Charmer (Ex): Once per day, the arcane trickster can roll two dice while making a Diplomacy check, and take the better result. He must choose to use this talent before making the Diplomacy check. An arcane trickster can use this ability one additional time per day for every 5 arcane trickster levels he possesses.
-Coax Information (Ex): An arcane trickster with this talent can use Bluff or Diplomacy in place of Intimidate to force an opponent to act friendly toward him.
-Combat Swipe: An arcane trickster who selects this talent gains Improved Steal as a bonus feat.
-Convincing Lie (Ex): When an arcane trickster with this talent lies, he creates fabrications so convincing that others treat them as truth. When an arcane trickster with this talent successfully uses the Bluff skill to convince someone that what he is saying is true, if that individual is questioned later about the statement or story, that person uses the arcane trickster‘s Bluff skill modifier to convince the questioner, rather than his own. If his Bluff skill modifier is better than the arcane trickster ‘s, the individual can use his own modifier and gain a +2 bonus on any check to convince others of the lie. This effect lasts for a number of days equal to 1/2 the arcane trickster ‘s level + the arcane trickster ‘s Charisma modifier.
-Cunning Trigger (Ex): An arcane trickster with this talent can use a swift action to set off any trap within 30 feet that he constructed.
-Deft Palm (Ex): An arcane trickster with this talent can make a Sleight of Hand check to conceal a weapon while holding it in plain sight, even while he is being observed.
-Esoteric Scholar (Ex): Once a day, an arcane trickster with this talent may attempt a Knowledge check, even when he is not trained in that Knowledge skill.
-Fast Fingers (Ex): Once per day, an arcane trickster with this talent can roll two dice while making a Sleight of Hand check and take the better result. He must choose to use this talent before making the Sleight of Hand check. An arcane trickster can use this ability one additional time per day for every 5 arcane trickster levels he possesses.
-Fast Getaway (Ex): After successfully making a sneak attack or Sleight of Hand check, an arcane trickster with this talent can spend a move action to take the withdraw action. He can move no more than his speed during this movement.
-Fast Picks (Ex): An arcane trickster with this talent can use the Disable Device skill to attempt to open a lock as a standard action instead of a full-round action.
-Fast Stealth (Ex): This ability allows an arcane trickster to move at full speed using the Stealth skill without penalty.
-Getaway Artist (Ex): An arcane trickster with this talent adds Fly, Handle Animal, and Ride to his list of class skills, and gains a +2 bonus on all driving checks.
-Honeyed Words (Ex): Once per day, the arcane trickster can roll two dice while making a Bluff check, and take the better result. He must choose to use this talent before making the Bluff check. An arcane trickster can use this ability one additional time per day for every five arcane trickster levels he possesses.
-Ledge Walker (Ex): This ability allows an arcane trickster to move along narrow surfaces at full speed using the Acrobatics skill without penalty. In addition, an arcane trickster with this talent is not flat-footed when using Acrobatics to move along narrow surfaces.
-Quick Disable (Ex): It takes an arcane trickster with this ability half the normal amount of time to disable a
-— 14 —
-trap using the Disable Device skill (minimum 1 round).
-Quick Disguise (Ex): An arcane trickster with this talent can use the items at hand and seemingly innocuous material hidden on his person to create startlingly effective disguises, reducing the amount of time it takes to create a disguise using the Disguise skill.
-The time needed for the arcane trickster to alter his appearance in this manner is based on the complexity of the disguise, as noted on the following table. The times are cumulative, so if a female arcane trickster wants to disguise herself as a male of a different race, that takes 2 minutes.
-Disguise
-Time
-Minor details only
-1 full-round action
-Disguise as a different gender
-1 minute
-Disguise as a different race
-1 minute
-Disguise as a different age category
-1 minute
-Disguise as a different size category
-1 minute
-Quick Trapsmith (Ex): As a full-round action, an arcane trickster with this talent can set a simple trap with a CR no greater than 1/2 her rogue level. To do this, he must purchase the components, spend the required time constructing the trap in advance, and have its components at hand. The type of trap that can be constructed in this way is subject to GM discretion.
-Rogue Crawl (Ex): While prone, an arcane trickster with this ability can move at half speed. This movement provokes attacks of opportunity as normal. An arcane trickster with this talent can take a 5-foot step while crawling.
-Slow Reactions* (Ex): Opponents damaged by the arcane trickster’s sneak attack can’t make attacks of opportunity for 1 round.
-Stand Up (Ex): An arcane trickster with this ability can stand up from a prone position as a free action. This still provokes attacks of opportunity for standing up while threatened by a foe.
-Trap Spotter (Ex): Whenever an arcane trickster with this talent comes within 10 feet of a trap, he receives an immediate Perception skill check to notice the trap. This check should be made in secret by the GM.
-Underhanded* (Ex): An arcane trickster with this talent gains a +4 circumstance bonus on all Sleight of Hand checks made to conceal a weapon. Furthermore, if he makes a sneak attack during the surprise round using a concealed weapon that his opponent didn’t know about, he does not have to roll sneak attack damage, and the sneak attack deals maximum damage. An arcane trickster can only use the underhanded talent a number of times per day equal to his Charisma modifier (minimum 0).
-Wall Scramble (Ex): An arcane trickster with this talent rolls twice when making Climb checks and takes the better of the two rolls. If he already rolls twice while making a Climb check because of another ability or effect, he gains a +2 insight bonus on both of those rolls instead. If the arcane trickster is under the effect of a spell or ability that forces her to roll two dice and take the worse result, he only needs to roll 1d20 while making Climb checks.
-Trap Sense (Ex): At 4th level, an arcane trickster gains an intuitive sense that alerts his to danger from traps, giving him a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses increase by one for every for arcane trickster levels. Trap sense bonuses gained from multiple classes stack.
+**Evasion (Ex):** At 3rd level and higher, an arcane trickster can avoid even magical and unusual attacks with great agility. If he makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if the arcane trickster is wearing light armor or no armor. A helpless arcane trickster does not gain the benefit of evasion.
+
+**Sneak Attack (Ex):** At 3rd level, when you can catch an opponent when they are unable to defend themselves effectively from your attack, you can strike a vital spot for extra damage.
+
+Your attack deals extra damage anytime your target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when you flank your target. This extra damage is 1d6 at 3rd level, and increases by 1d6 every two class levels thereafter. Sneak attack damage is not increased on a critical hit. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
+
+With a weapon that deals nonlethal damage (like a [[[truncheon]]], [[[whip]]], [[[unarmed strike]]], or [[[frostbite]]]), you can make a sneak attack that deals nonlethal damage instead of lethal damage. He cannot use an attack that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty.
+
+Sneak attack from several sources stacks.
+
+**Rogue Talents:** At 4th level, you start to learn a number of rogue talents that aid you and confound your foes. Starting at 4th level, you gain one rogue talent. You gain an additional rogue talent for every 4 class levels. You cannot select an individual talent more than once.
+
+Talents marked with an asterisk add effects to your sneak attack. Only one of these talents can be applied to an individual attack and the decision must be made before the attack roll is made.
+
+[[module ListPages category="*" order="title" perPage="250" tag="rogue-talent" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Trap Sense (Ex):** At 4th level, you gain an intuitive sense that alerts you to danger from traps, giving you a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses increase by one for every four class levels. Trap sense bonuses gained from multiple classes stack.
+
 Arcane Bond (Ex or Sp): At 6th level, arcane tricksters form a powerful bond with an object or a creature. This bond can take one of two forms: a familiar or a bonded object. A familiar is a magical pet that enhances the arcane trickster’s skills and senses and can aid him in magic, while a bonded object is an item an arcane trickster can use to cast additional spells or to serve as a magical item. Once an arcane trickster makes this choice, it is permanent and cannot be changed.
 Rules for bonded items are given below, while rules for familiars are located under Familiars in the Pathfinder Roleplaying Game Core Rulebook. Arcane tricksters who select a bonded object must possess or acquire a magic item or masterwork item from the following categories: amulet, ring, staff, wand, or weapon to act as the bonded object. If the object is an amulet or ring, it must be worn to have effect, while staves, wands, and weapons must be held in one hand. If an arcane trickster attempts to cast a spell without his bonded object worn or in hand, he must make a concentration check or lose the spell. The DC for this check is equal to 20 + the spell’s level. If the object is a ring or amulet, it occupies the ring or neck slot accordingly.
 A bonded object can be used once per day to cast any one spell that the arcane trickster has in his spellbook and is capable of casting, even if the spell is not prepared. This spell is treated like any other spell cast by the arcane trickster, including casting time, duration, and other effects dependent on the arcane trickster’s level. This spell cannot be modified by metamagic feats or
