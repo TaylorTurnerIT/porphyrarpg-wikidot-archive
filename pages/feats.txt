@@ -33,7 +33,7 @@ This page will include all the feats designed for the //Porphyra Roleplaying Gam
 [[/module]]
 [[/tab]]
 [[tab Psionic]]
-[[module ListPages category="*" order="title" perPage="250" tags="psionic" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="psionic -monster" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
