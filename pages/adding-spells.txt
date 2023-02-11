@@ -1,0 +1,13 @@
+title:Adding Spells
+||~ Spell Level||||||~ Writing Cost||
+|| ||~ Simple||~ Complex||~ Exotic||
+||0||5 gp||10 gp||15 gp||
+||1||10 gp||20 gp||30 gp||
+||2||40 gp||80 gp||120 gp||
+||3||90 gp||180 gp||270 gp||
+||4||160 gp||320 gp||480 gp||
+||5||250 gp||500 gp||750 gp||
+||6||360 gp||720 gp||1080 gp||
+||7||490 gp||980 gp||1470 gp||
+||8||640 gp||1280 gp||1920 gp||
+||9||810 gp||1620 gp||2430 gp||
