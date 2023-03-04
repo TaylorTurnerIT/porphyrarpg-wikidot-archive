@@ -1,0 +1,43 @@
+title:Writing Spells Into Your Spellbook
+**Magical Writings**
+To record a spell in written form, a character uses complex notation that describes the magical forces involved in the spell. The writer uses the same system no matter what you native language or culture. However, each character uses the system in your own way. Another person’s magical writing remains incomprehensible to even the most powerful spellcaster until they takes time to study and decipher it with [[[Spellcraft]]] or [[[read magic]]].
+
+To decipher magical writing (such as a single spell in another’s spellbook or on a scroll), a character must make a [[[Spellcraft]]] check (DC 20 + the spell’s level). If the skill check fails, the character cannot attempt to read that particular spell again until the next day.
+
+Once a character deciphers a particular piece of magical writing, you do not need to decipher it again. Deciphering magical writing allows the reader to identify the spell and gain some idea of its effects. If the magical writing is a scroll and the reader can cast spells, you can attempt to use the scroll.
+
+**Borrowed Spellbooks:*** You can use a borrowed spellbook to prepare spells, if the spells are on your spell list and you have deciphered the book (as above).
+-----
+**Adding Spells to a Spellbook**
+You can add new spells to your spellbook through several methods. You can add spells that are on your spell list.
+
+**Spells Gained at a New Level:** You perform a certain amount of spell research between adventures. Each time you attain a new spellcaster level, you gain two spell of your choice to add to your spellbook. The two free spells must be of spell levels you can cast.
+
+**Spells Copied from Another’s Spellbook or a Scroll:** You can also add a spell to your book whenever you encounter one on a magic scroll or in another spellbook. No matter what the spell’s source, you must first decipher the magical writing. Next, you must spend 1 hour studying the spell. After deciphering the spell you can copy it into your spellbook if its on your spell list. The process leaves a spellbook that was copied from unharmed, but a spell successfully copied from a magic scroll disappears from the parchment.
+If the check fails, you cannot understand or copy the spell. You cannot attempt to learn or copy that spell again until one week has passed. Failure to copy a spell harm neither the source spellbook or scroll.
+
+**Independent Research:** A spellcaster can also research a spell independently, duplicating an existing spell or creating an entirely new one. The cost to research a new spell, and the time required, are left up to GM discretion, but it should probably take at least 1 week and cost at least 1,000 gp and 100 craft points per level of the spell to be researched.
+-----
+**Writing a New Spell into a Spellbook**
+Once a spellcaster understands a new spell, they can record it into their spellbook.
+
+**Time:** The process takes 1 hour per spell level. 0th levels spells take 30 minutes to record.
+**Space in the Spellbook:** A spell takes up one page of the spellbook.
+**Materials and Costs:** The cost for writing a new spell into a spellbook depends on the level and complexity of the spell, as noted on the following table.
+
+||~ Spell Level||~ Writing Cost|| 
+|| ||~ Simple||~ Complex||~ Exotic||
+||0||5 gp||10 gp||15 gp||
+||1||10 gp||20 gp||30 gp||
+||2||40 gp||80 gp||120 gp||
+||3||90 gp||180 gp||270 gp||
+||4||160 gp||320 gp||480 gp||
+||5||250 gp||500 gp||750 gp||
+||6||360 gp||720 gp||1080 gp||
+||7||490 gp||980 gp||1470 gp||
+||8||640 gp||1280 gp||1920 gp||
+||9||810 gp||1620 gp||2430 gp||
+
+**Replacing and Copying Spellbooks:** A spellcaster can use the procedure for learning a spell to reconstruct a lost spellbook. If they already have a particular spell prepared, they can write it directly into a new book at the same cost required to write a spell into a spellbook.
+
+**Selling a Spellbook:** Captured spellbooks can be sold for an amount equal to half the cost of purchasing and inscribing the spells within.
