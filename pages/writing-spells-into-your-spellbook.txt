@@ -25,8 +25,8 @@ Once a spellcaster understands a new spell, they can record it into their spellb
 **Space in the Spellbook:** A spell takes up one page of the spellbook.
 **Materials and Costs:** The cost for writing a new spell into a spellbook depends on the level and complexity of the spell, as noted on the following table.
 
-||~ Spell Level||~ Writing Cost|| 
-|| ||~ Simple||~ Complex||~ Exotic||
+||~ Spell Level||||||~ Writing Cost|| 
+||~ ||~ Simple||~ Complex||~ Exotic||
 ||0||5 gp||10 gp||15 gp||
 ||1||10 gp||20 gp||30 gp||
 ||2||40 gp||80 gp||120 gp||
