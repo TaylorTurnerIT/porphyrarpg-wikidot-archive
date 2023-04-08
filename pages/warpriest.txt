@@ -100,3 +100,9 @@ The enhancement bonus and armor special abilities are determined the first time 
 When you use this ability, he can also use his sacred weapon ability as a free action by expending one use of fervor.
 
 **Aspect of War (Su):** At 20th level, you can embody an aspect of war, growing in power and martial ability. Once per day as a swift action, you can treat your level as your base attack bonus, gains DR 10/—, and can move at his full speed regardless of the armor you are wearing or your encumbrance. In addition, the blessings you call upon during this time don't count against your daily limit. This ability lasts for 1 minute.
+
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="250" tags="warpriest-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
