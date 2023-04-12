@@ -1,0 +1,6 @@
+title:Gullible Spell
+**Gullible Spell (Metamagic)**
+Your spell is more difficult to avoid.
+**Benefit:** Whenever a gullible spell requires a Will saving throw, the target creature(s) must roll the saving throw twice and take the worst result. A gullible spell uses up a spell slot one level higher than the spell's actual level.
+-----
+**(CL 5th)** You may prepare or use Gullible Spell once per day without using a higher spell slot.
