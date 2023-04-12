@@ -1,0 +1,6 @@
+title:Unlucky Spell
+**Unlucky Spell (Metamagic)**
+Your spell is more difficult to resist.
+**Benefit:** Whenever an unlucky spell requires a saving throw, the target creature(s) must roll the saving throw twice and take the worst result. An unlucky spell uses up a spell slot two levels higher than the spell's actual level.
+-----
+**(CL 9th)** You may prepare or use Unlucky Spell once per day without using a higher spell slot.
