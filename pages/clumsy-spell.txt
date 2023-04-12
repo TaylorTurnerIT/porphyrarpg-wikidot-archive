@@ -1,0 +1,6 @@
+title:Clumsy Spell
+**Clumsy Spell (Metamagic)**
+Your spell is more difficult to avoid.
+**Benefit:** Whenever a clumsy spell requires a Reflex saving throw, the target creature(s) must roll the saving throw twice and take the worst result. An unlucky spell uses up a spell slot one level higher than the spell's actual level.
+-----
+**(CL 5th)** You may prepare or use Clumsy Spell once per day without using a higher spell slot.
