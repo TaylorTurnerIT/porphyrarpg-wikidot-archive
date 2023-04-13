@@ -1,0 +1,33 @@
+title:Tiger
+**Tiger (CR 4)**
+Large animal
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 20
+__Defense__
+**AC** 14, flat-footed 12 
+(+2 Dex, +3 natural, –1 size)
+**HP** 45 (6d8+18)
+**Fort** +8, **Ref** +7, **Will** +3
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +10 (1d8+6 plus [[[grab]]]), bite +9 (2d6+6 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +10, 1d8+6)
+__Statistics__
+**Str** 23, **Dex** 15, **Con** 17, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +4; **CMB** +11; **CMD** 23
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] (Perception), [[[Weapon Focus]]] (claw)
+**Skills** [[[Athletics]]] +15, [[[Perception]]] +10
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forests
+**Organization** solitary or pair
+**Treasure Value** none
+
+Tigers stand more than 3 feet tall at the shoulder and are about 9 feet long. They weigh from 400 to 600 pounds.
+
+Tigers are usually the top animal predators in their territories, and have been known to kill bears, crocodiles, giant snakes, wolves, and even other great cats. Even humanoids are far from safe, especially in cases where a tiger has developed a taste for humanoid flesh. Tigers prefer terrain with plenty of cover and proximity to water as their hunting grounds.
+
+While the tiger itself is a fearsome predator, its strength and ferocity pales in comparison to that of the larger dire tiger. Known to many scholars as the smilodon and to tribal societies as the saber-toothed tiger, the dire tiger is invariably one of the region's top predators. Its defining feature is a pair of huge incisors that hang down like fearsome knives from the upper jaw, protruding menacingly even when the creature's mouth is shut.
+
+These immense hunting cats grow to be over 12 feet long and can weigh up to 6,000 pounds.
