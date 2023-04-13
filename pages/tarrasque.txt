@@ -1,8 +1,8 @@
 title:Tarrasque
 **Tarrasque (CR 25)**
 Colossal [[[magical beast]]]
-**Init** 17; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 45
-**Aura** frightful presence (300 ft., W-DC 27)
+**Init** 17; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 45
+**Aura** [[[frightful presence]]] (300 ft., W-DC 27)
 __Defense__
 **AC** 40, flat-footed 37; **SR** 44 
 (+3 Dex, +35 natural, –8 size)
