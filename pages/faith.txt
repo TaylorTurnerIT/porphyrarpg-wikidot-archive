@@ -3,6 +3,11 @@ All faiths are personified by at least four clerical domains. Some possess more 
 -----
 The inhabitants of Porphyra worship a vast variety of otherworldly powers. Below is a table of some of these other worldly forces.
 
+++ Archangels
+[[module ListPages category="*" order="title" perPage="250" tags="archangel +faith" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
 ++ Archdevils
 [[module ListPages category="*" order="title" perPage="250" tags="archdevil +faith" separate="no"]]
 * [[[%%name%%|%%title%%]]]
