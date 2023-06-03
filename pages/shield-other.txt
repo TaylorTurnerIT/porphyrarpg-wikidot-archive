@@ -10,6 +10,8 @@ Abjuration
 **Saving Throw** Will negates (harmless)
 **Spell Resistance** yes (harmless)
 
-This spell wards the subject and creates a mystic connection between you and the subject so that some of its wounds are transferred to you. The subject gains a +1 deflection bonus to AC and a +1 resistance bonus on saves. Additionally, the subject takes only half damage from all wounds and attacks that deal hit point damage. The amount of damage not taken by the warded creature is taken by you. .
+This spell wards the subject and creates a mystic connection between you and the subject so that some of its wounds are transferred to you. The subject gains a +1 deflection bonus to AC and a +1 resistance bonus on saves. Additionally, the subject takes only half damage from all wounds and attacks that deal hit point damage. The amount of damage not taken by the warded creature is taken by you.
 
-   If you and the subject of the spell move out of range of each other, the spell ends.
+If you and the subject of the spell move out of range of each other, the spell ends. 
+
+> You can only have one active //shield other// spell at a time.
