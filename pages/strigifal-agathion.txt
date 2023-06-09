@@ -22,7 +22,7 @@ __Statistics__
 **Str** 17, **Dex** 21, **Con** 20, **Int** 15, **Wis** 21, **Cha** 16
 **Base Atk** +9; **CMB** +12; **CMD** 29
 **Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]], [[[Weapon Focus]]] (claw)
-**Skills** [[[Deception]]] +15, [[[Diplomancy]]] +15, [[[Intimidate]]] +15, [[[Knowledge]]] (religion) +14, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Spellcraft]]] +11, [[[Stealth]]] +17
+**Skills** [[[Deception]]] +15, [[[Diplomacy]]] +15, [[[Intimidate]]] +15, [[[Knowledge]]] (religion) +14, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Spellcraft]]] +11, [[[Stealth]]] +17
 **Languages** Auran, Celestial, Common, Orcam; [[[truespeech]]] (animal)
 **SQ** [[[lay on hands]]] (4d6, 4/day)
 __Ecology__
