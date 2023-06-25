@@ -54,7 +54,9 @@ You must maintain your firearm, even if it is not yours originally, each morning
 
 > **Trick Shots:** Some deed’s active abilities are referred to as Trick Shots. Trick shots are activated as part of a full attack as a free action, replacing one of the iterative attacks in the full attack with a trick shot, you may choose which of your iterative attacks to replace if they have more than one. You may only use one trick shot per full attack. Trick shots are indicated with the (T) notation. 
 
-
+[[module ListPages category="*" order="title" perPage="250" tags="gunslinger-deed" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 
 Contraptions (Ex & Su): Contraptions represent various contraptions and devices the gunslinger has learned to make. These often are alchemical and supernatural in nature, though many are purely mechanical. Each contraption has a number of uses before it must be replenished. This process takes an hour of the gunslinger mixing chemicals, replacing batteries, and winding mainsprings. The gunslinger may replenish any number of contraptions during the same hour long procedure. Each morning the gunslinger’s contraptions can be replenished at the same time he maintains his weaponry. Contraptions can be replenished in any place suitable to prepare spells in.
 17
