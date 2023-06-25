@@ -1,0 +1,5 @@
+title:Disorienting Round
+**Disorienting Round (Ex; Int; explode, fear, T)**
+//Active:// You fire a round that whistles through the air, leaving whoever it strikes with a head pounding echo. If it strikes an enemy they must have a Will save equal to 10 + ½ the gunslingers level + your Int modifier or be [[[shaken]]] for 1d4 rounds. At 9th level this duration increases to 2d4 rounds, and at 17th level it increases to 3d4. At 11th level you have the option to instead inflict [[[frightened]]], but if you do the number of rounds that is inflicted is reduced by 1d4 rounds (you roll one less 1d4). 
+
+//Passive:// You gain a +1 bonus on saving throws against fear. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level).
