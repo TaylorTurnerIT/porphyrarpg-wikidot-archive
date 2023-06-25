@@ -1,4 +1,6 @@
 title:Dazzling Flare
 **Dazzling Flare (Ex; Int; explode)**
 //Active:// You may fire a shot as a flare, directly upwards as a standard action. It raises the light level within 50 ft. to that of bright light and any creature within the light must make a Reflex saving throw equal to 10 + ½ the gunslinger’s level + your Int modifier for be [[[dazzled]]] for 1d4 rounds. You may instead fire the flare at a target at his normal range increment with a +4 competence bonus. It deals normal damage and the target must make a Reflex saving throw (as above) or catch on fire for 1d4 rounds. This fire deals 1d4 points of fire damage each round (this increases to 2d4 at 5th level, and every 4 levels thereafter to a maximum of 5d4 at 17th level), though the target may attempt a saving throw each round to put out the fire at the beginning of his turn, spending a full round action rolling on the ground to put himself out. The duration of these effects increase to 2d4 at 9th level and 3d4 and 17th level. The range of the light increases to 100ft at 7th level, 150ft at 13th level and 200ft at 19th level.
-//Passive:// You gain energy resistance [Fire] 2, this increases by 2 at 5th level and every four levels thereafter to a maximum of 10 at 17th level.
+
+//Passive:// You gain energy resistance [Fire] 2, this increases by 2 at 5th level and every four levels thereafter to a maximum of 10 at 
+17th level.
