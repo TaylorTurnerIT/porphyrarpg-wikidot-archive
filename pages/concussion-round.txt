@@ -1,0 +1,5 @@
+title:Concussion Round
+**Concussion Round (Ex, Int, T)**
+**Prerequisite(s):** Gunslinger 5th
+//Active:// You fire a concussion round that strikes with a deafening crack. If it strikes an enemy they must make a Fortitude save equal to 10 + ½ the gunslinger’s level + his Int modifier or be deafened for 1d4 rounds. At 9th level this duration increases to 2d4 rounds, and at 17th level it increases to 3d4 rounds. If you roll the maximum amount on any of your duration dice you may roll them again, adding both values together. You may have a total number of rerolls up to your Int modifier (minimum 1).
+//Passive:// You gain a +1 bonus on saving throws that would render you deaf. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level).
