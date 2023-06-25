@@ -1,2 +1,4 @@
 title:Deadeye
-**Deadeye (Ex):** At 1st level, you can resolve an firearm attack with a +4 bonus when firing beyond your firearm’s first range increment. Performing this deed costs 1 grit point per range increment beyond the first. You still take the –2 penalty on attack rolls for each range increment beyond the first when you perform this deed.
+**Deadeye (Ex)**
+//Active:// You can resolve an attack with a +4 competence bonus when firing beyond your firearm’s first range increment by spending a grit point. Performing this deed costs 1 grit point per range increment beyond the first. You still takes the –2 penalty on attack rolls for each range increment beyond the first when you perform this deed.
+//Passive:// The range increment of a firearm you wield is increased by 10ft. It increases by a further 10ft at 11th level.
