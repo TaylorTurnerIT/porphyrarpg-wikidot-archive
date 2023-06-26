@@ -1,0 +1,6 @@
+title:Confident Gambler
+**Confident Gambler (Ex)**
+**Prerequisite(s):** Gunslinger 6th
+//Active:// Each shot sends you forward towards victory. At the beginning of your turn may spend a grit point to wager how many attacks you will hit this turn (minimum 2). The number of grit points must be equal to the number of wagered attacks. If you hit a number of attacks equal to or greater than the wagered grit points you gain a bonus to damage in d4s equal to the number of grit points wagered on each shot for the following round. For instance, if you wagered two grit points, and hit three shots, you would gain 2d4 in bonus damage the following round. If you hit less than the number of attacks you lose double that number of grit points (reducing the gunslinger to a minimum of zero) and receives a penalty to damage equal to the number of wagered grit points.
+
+**Passive:** On any round you hit at least two attacks you gain a +1 bonus to attack on each attack after the second. This bonus increases to +2 at 9th level and +3 at 17th level.
