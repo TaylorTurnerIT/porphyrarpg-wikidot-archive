@@ -1,5 +1,5 @@
 title:Gel Round
 **Gel Round (Ex; Int; explode, T)**
-//Active:// You fire a hollow ball filled with an expanding gel that covers the target and hardens in an instant. If it strikes an enemy they must make a Reflex save equal to 10 + ½ the gunslinger’s level + your Int modifier or be [[[entangled]]] for 1d4 rounds. At 9th level this duration increases to 2d4 rounds, and ad 17th level it increases to 3d4 rounds. At 11th level you have the option to inflict the [[[pinned]]] condition, but if you do, the number of rounds that is inflicted is reduced by 1d4 rounds (he rolls one less 1d4). 
+//Active:// You fire a hollow ball filled with an expanding gel that covers the target and hardens in an instant. If it strikes an enemy they must make a Reflex save or be [[[entangled]]] for 1d4 rounds. At 9th level this duration increases to 2d4 rounds, and ad 17th level it increases to 3d4 rounds. At 11th level you have the option to inflict the [[[pinned]]] condition, but if you do, the number of rounds that is inflicted is reduced by 1d4 rounds (he rolls one less 1d4). 
 
 //Passive:// You gain a +1 bonus on saving throws effects that would render you [[[entangled]]]. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level). At 11th level this bonus also applies against effects that would make you [[[pinned]]].
