@@ -1,5 +1,5 @@
 title:Forceful Shot
 **Forceful Shot (Ex; Int; explode, T)**
-//Active:// You fire a shot that barrels the enemy over, sending him reeling to the floor. If it strikes an enemy they must make a Reflex save equal to 10 + ½ the gunslinger’s level + your Int modifier or be [[[prone]]]. At 9th level you additionally renders the target [[[stunned]]] for 1d4 rounds, this duration increases to 2d4 rounds at 17th level.
+//Active:// You fire a shot that barrels the enemy over, sending him reeling to the floor. If it strikes an enemy they must make a Reflex save or be [[[prone]]]. At 9th level you additionally renders the target [[[stunned]]] for 1d4 rounds, this duration increases to 2d4 rounds at 17th level.
 
 //Passive:// You gain a +1 bonus on CMD against trip or other effects that would knock him [[[prone]]]. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level).
