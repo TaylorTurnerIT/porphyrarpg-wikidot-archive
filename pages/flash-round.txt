@@ -1,0 +1,5 @@
+title:Flash Round
+**Flash Round (Ex; Int; explode, T)**
+//Active:// You fire a round full of metal powder that flashes brightly as it strikes, disrupting the target’s senses. If it strikes an enemy they must make a Will save equal to 10 + ½ the gunslingers level + your Int modifier or be [[[dazzled]]] for 1d4 rounds. At 9th level this duration increases to 2d4 rounds, and at 17th level it increases to 3d4. At 11th level you have the option to instead inflict the [[[dazed]]] condition, but if you do the number of rounds that is inflicted is reduced by 1d4 rounds (he rolls one less 1d4). 
+
+//Passive:// You gain a +1 bonus on saving throws to effects that would render him dazzled. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level). At 11th level this bonus also applies against effects that would make him dazed.
