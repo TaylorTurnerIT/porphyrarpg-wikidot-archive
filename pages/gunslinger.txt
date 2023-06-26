@@ -56,6 +56,8 @@ You must maintain your firearm, even if it is not yours originally, each morning
 
 > **Exploding Duration Dice (explode):** If you roll the maximum amount on any of your duration dice you may roll them again, adding both values together. You may have a total number of rerolls up to his Intelligence modifier (minimum 1). 
 
+> **Saving Throws:** All saving throw are 10 + 1/2 your gunslinger level + your Int modifier.
+
 [[module ListPages category="*" order="title" perPage="250" tags="gunslinger-deed" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
