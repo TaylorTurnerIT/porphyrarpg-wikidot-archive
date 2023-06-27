@@ -1,0 +1,5 @@
+title:Quick Clear
+**Quick Clear (Ex)**
+//Active:// As a move action, you can remove the [[[broken]]] condition from a single firearm you are currently wielding, as long as that condition was gained by a firearm misfire. You must have at least 1 grit point to perform this deed. Alternatively, if you spend 1 grit point to perform this deed, you can perform quick clear as a swift action instead of a move action.
+
+//Passive:// Any firearm you are currently wielding has its misfire chance reduced by 1, to a minimum of 0.
