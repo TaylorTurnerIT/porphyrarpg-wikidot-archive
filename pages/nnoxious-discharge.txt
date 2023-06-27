@@ -1,0 +1,5 @@
+title:Nnoxious Discharge
+**Noxious Discharge (Ex; Int; explode)**
+//Active:// You clear your gun-barrel explosively as a standard action, sending forth built-up grime and fumes. This forms a 10 ft. cone in front of you. Any creature in this cone must make a Reflex saving throw or take 1d6+ 1 acid damage per gunslinger level and be [[[blinded]]] for 1d4 rounds. This cone increases to 20 ft. at 9th level and 30 ft. at 17th level. At 11th level the duration increases to 2d4 rounds. 
+
+//Passive:// You are able to avoid airborne irritants and contaminants. If you succeed on a saving throw against a breathing based attack (ex: [[[cloudkill]]]) that saves for a partial effect you instead takes no ill effect.
