@@ -1,0 +1,6 @@
+title:Unlucky Shot
+**Unlucky Shot (Ex; Int; explode, T)**
+**Prerequisite(s):** Gunslinger 5th
+//Active:// You fire a cursed bullet, with a few crude sigils carved into the lead ball. If it strikes an enemy they must make a Will save or be cursed for 1d4 rounds as per the spell [[[bestow curse]]], using the gunslinger’s level as your caster level. At 9th level this duration increases to 2d4 rounds, and at 17th level it increases to 3d4. 
+
+//Passive:// You gain a +1 luck bonus to saving throws against curse spells. This bonus increases to +2 at 5th level and every 4 levels thereafter (to a maximum of +5 at 17th level).
