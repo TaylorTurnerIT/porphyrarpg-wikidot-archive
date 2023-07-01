@@ -97,7 +97,7 @@ __Table: Early Firearms__
 Advanced firearms are more reliable and accurate than early firearms. The ammunition of an advanced firearm takes the form of metal (usually brass) cartridges that are loaded into a chamber rather than shoved down the muzzle.
 
 **Table: Advanced Firearms**
-|| Firearm||~ 	Cost||~ 	Dmg (S)||~ Dmg (M)||~ Critical||~ Range||~ Misfire||~ Capacity||~ Weight^^1^^||~ Type^^2^^||~ 	Special||
+||~ Firearm||~ 	Cost||~ 	Dmg (S)||~ Dmg (M)||~ Critical||~ Range||~ Misfire||~ Capacity||~ Weight^^1^^||~ Type^^2^^||~ 	Special||
 ||~ One-Handed Firearms||||||||||||||||||||||||~ ||
 ||[[[Revolver]]]||4,000 gp||1d6||1d8||×4||20 ft.||1||6||4 lbs.||B and P||—||
 ||~ Two-Handed Firearms||||||||||||||||||||||||~ ||
