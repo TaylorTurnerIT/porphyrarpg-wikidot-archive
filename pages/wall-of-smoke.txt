@@ -1,0 +1,15 @@
+title:Wall Of Smoke
+**Wall of Smoke**
+Conjuration [fire, wall]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (a piece of burning paper)/F (item of faith)
+**Range** medium (50 ft./level)
+**Effect** opaque sheet of smoke up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high 
+**Duration** concentration + 1 round/level
+**Saving Throw** Fortitude partial
+**Spell Resistance** yes
+
+An immobile, billowing curtain of oily black smoke springs into existence. One side of the wall, selected by you, sends forth toxic vapor, dealing 1d4 points of Constitution damage to creatures within 10 feet of it. The wall deals this damage when it appears, and it deals damage to all creatures in the area on your turn each round. In addition, the wall deals 2d4 points of Constitution damage to any creature passing through it. Creatures that succeed at a Fortitude saving throw do not take this Constitution damage, but must make a saving throw every round they are exposed to the smoke.
+
+If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. Any spell able to great large volumes of air (such as [[[control weather]]] or [[[gust of wind]]]) can negate one 5-foot-length of wall of smoke per level of the wind-related spell.
