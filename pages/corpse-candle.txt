@@ -1,0 +1,16 @@
+title:Corpse Candle
+**Corpse Candle**[[footnote]] [[[The Genius Guide to Fire Magic]]] [[/footnote]]
+Evocation [fire, light]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+**Target** one undead or corpse
+**Duration** 1 round/2 levels or 10 minutes/2 levels (see text)
+**Saving Throw** Reflex negates (object)
+**Spell Resistance** yes (object)
+
+You cause one undead creature or inanimate corpse to burst into flames. If the target is an undead, it takes 2d6 points of damage each round and sheds light like a torch. Any undead that comes within 5 feet
+of the affected undead must make a Reflex saving throw as well (at the spell’s saving throw DC), or catch on fire. An undead killed with this spell is completely burned up, leaving only ash.
+
+If cast on a mundane corpse, the spell still casts light as a torch but lasts for 10 minutes/2 levels. At the end of that time, the corpse is completely burned, leaving only ash.
