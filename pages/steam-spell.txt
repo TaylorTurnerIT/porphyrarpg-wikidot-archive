@@ -1,0 +1,7 @@
+title:Steam Spell
+**Steam Spell [Metamagic]**
+You can cast fire spells as steam spells.
+**Prerequisite:** [[[Spell Focus]]] (evocation).
+**Benefit:** Only spells that normally deal fire damage can be cast as sacred flame spells. The spell’s damage is treated as being cold damage against creatures of that are vulnerable to cold. A steam spell takes a spell slot two levels higher than the spell’s actual level.
+-----
+(CL 9): You may prepare or use Steam Spell once per day without using a higher spell slot.
