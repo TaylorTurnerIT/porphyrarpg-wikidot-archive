@@ -1,0 +1,22 @@
+title:Man O War Tendrils
+**Man-O-War Tendrils**[[footnote]][[[Spells of the Animal Kingdoms]]] [[/footnote]]
+Transmutation [vermin]
+**Level** 4 (simple)
+**Casting Time** 1 standard action
+**Component** V, S, M (brine-preserved nematocysts from a jellyfish)
+**Range** touch
+**Duration** 1 minute/level (D)
+
+When this spell is cast, the recipients arms explode into a writhing, milk white storm comprised of hundreds of lashing, prehensile tendrils. Thin as a hair, but strong and dexterous, each of these tendrils is covered in thousands of tiny, microscopic barbs capable of injecting an agonizingly painful toxin.
+You gain 15 ft natural reach with your tendrils, which are considered natural weapons. You still threaten adjacent squares. Your mass of multiple tendrils provides you with a +8 racial bonus on CMB checks made to steal, disarm or begin a grapple for the duration of the spell. 
+
+Your natural weapons inflict 1d8 + spellcasting modifier modifier points of slashing damage, plus inject
+victims with medusazoan toxin. The toxin’s automatically effects end when the spell’s duration does. Victims must save to resist the effects of the toxin automatically each round a grapple is maintained. You cannot hold or wield objects while your hands and arms are transformed in this manner. 
+
+**Medusazoan Toxin**
+**Type:** injury poison
+**Save:** Fort DC 12 (2 poison damage) 
+**Frequency:** 1/round for 10 rounds
+**Initial Effect:** 1 Dex
+**Secondary Effect:** stunned for 1 round 
+**Cure:** 2 saves
