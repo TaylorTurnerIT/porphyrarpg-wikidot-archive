@@ -1,0 +1,25 @@
+title:Wall Of Glass
+**Wall of Glass**[[footnote]] [[[The Genius Guide to Fire Magic]]] [[/footnote]]
+Conjuration [earth, fire, wall]
+**Level** 8 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (a pinch of ground glass)
+**Range** medium (50 ft./level)
+**Effect** opaque glass wall whose area is up to one 5-ft. square/level (S)
+**Duration** 1 round/level (D)
+**Saving Throw** see text
+**Spell Resistance** yes
+
+This spell creates a wall of molten glass that merges into adjoining surfaces. A wall of glass is 1 inch thick
+per four caster levels and composed of up to one 5-foot square per level. You can double the wall’s area by halving its thickness. The wall cannot be conjured so that it occupies the same space as a creature or another object.
+
+One side of the wall, selected by you, sends forth waves of blast-furnace heat, dealing 2d4 points of fire damage +1 point of fire damage per caster level to creatures within 10 feet and 1d4 points of fire damage +1 point of fire damage per 2 caster levels to those past 10 feet but within 20 feet. The wall
+deals this damage when it appears, and it deals the damage to all creatures in the area on your turn each round. Each round as the molten glass cools, the per-caster-level fire damage dealt by the wall of glass is reduced by 1 point.
+
+Each 5-foot square of wall has 1 hit point per inch of thickness. The wall initially has hardness 5, but as it cools it gains +1 hardness each round. Creatures can hit the wall automatically, though striking it causes them to take the same fire damage it deals once a round. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the DC for the [[[Sap]]] check is 15 + the number of rounds the wall has existed.
+
+Breaking a 5-foot section of the wall of glass causes it to shatter, with the shattering being more spectacular the longer the wall has cooled and hardened. Every creature within 10 feet of the broken section of wall is dealt 1d4 points of damage for every 2 rounds the wall has been in existence. A successful Reflex saving throw reduces this damage by half.
+
+You can create a wall of glass in almost any shape you desire. The wall created need not be vertical; however, it must be solidly supported by a firm foundation. Like any other glass wall, this one can be destroyed by a [[[disintegrate]]] spell or by normal means such as breaking and chipping.
+
+It is possible, but difficult, to trap mobile opponents within or under a wall of glass, provided the wall is shaped so it can hold the creatures. Creatures can avoid entrapment with successful Reflex saving throws. At the end of the spell’s duration, the glass crumbles harmlessly into sand.
