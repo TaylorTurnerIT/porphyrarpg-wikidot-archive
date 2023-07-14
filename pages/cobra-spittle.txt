@@ -1,0 +1,12 @@
+title:Cobra Spittle
+**Cobra Spittle**[[footnote]] [[[Spells of the Animal Kingdoms]]] [[/footnote]]
+Transmutation [animal]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Component** V, S, M (a tiny vial of diluted cobra venom, worth 5 gp)
+**Range** touch
+**Duration** 1 round/level
+
+Greenish saliva drips from the lips and temporarily forked tongue of a creature transmuted by this spell. Once per round while this spell is active, the recipient gains the ability to spit a bit of cobra’s venom as a ranged caster check with a maximum range of 30 ft and no range increment. 
+
+A creature struck by the spittle suffers 1d6 points of acid damage + 1 point/2 caster levels (maximum 1d6+10 acid). On a natural 19-20, the acidic venom is spit directly into the target’s eyes, causing blindness for 1d6 rounds in addition the acid damage. This secondary aspect of the spell is useless against creatures immune to either acid or poison, creatures without eyes, or creatures whose eyes are completely protected, such as by goggles, a full helmet or thick blindfold.
