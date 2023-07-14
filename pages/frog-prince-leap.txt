@@ -1,0 +1,10 @@
+title:Frog Prince Leap
+**Frog Prince Leap**[[footnote]][[[Spells of the Animal Kingdoms]]] [[/footnote]]
+Transmutation [animal]
+**Level** 3 (simple)
+**Casting Time** One standard action
+**Components** V, S, M (dried skin from a frog)
+**Range** touch
+**Duration** 1 minute per level
+
+This spell functions as [[[frog leap]]] and has the following additional benefit. The recipient of the magic rolls 2d20 for all [[[Acrobatics]]] checks made to jump for the spell’s duration. If both dice come up 10 or less, the recipient adds the die results together.
