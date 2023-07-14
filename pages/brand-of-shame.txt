@@ -1,0 +1,16 @@
+title:Brand Of Shame
+**Brand of Shame** [[footnote]] [[[The Genius Guide to Fire Magic]]] [[/footnote]]
+Evocation [fire, rune]
+**Level** 3 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+**Target** one creature
+**Duration** instantaneous
+**Saving Throw** Will partial
+**Spell Resistance** yes
+
+Your palm glows as if it is red-hot, and a rune of shame is seared into the flesh of the target. The rune deals 1d4 points of damage per level (maximum 10d4). Half this damage is fire, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks. The target can make a Will saving throw for half damage. A target creature that is engaged in an activity that violates the ethos of your deity suffers a secondary effect. The brand becomes a permanent mark (although it can be removed by [[[remove curse]]], [[[restoration]]], [[[heal]]], or similar magic), marking the target as a criminal in the eyes of your god. The target takes a penalty to all [[[Diplomacy]]] checks with worshipers of your deity equal to half your level until the brand is removed. Even if a worshiper can’t see the brand, a sense of distrust remains and the [[[Diplomacy]]] penalty applies. A target that makes its Will saving throw is not subject to this secondary effect.
+
+A target that is not engaged in an activity that violates the ethos of your deity when you cast this spell gains a +2 bonus to its Will saving throw. If its saving throw is successful, you must also make a Will
+saving throw or suffer the effects of your own brand of shame.
