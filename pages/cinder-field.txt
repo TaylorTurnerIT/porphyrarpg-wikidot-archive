@@ -1,0 +1,13 @@
+title:Cinder Field
+**Cinder Field** [[footnote]] [[[The Genius Guide to Fire Magic]]] [[/footnote]]
+Transmutation [fire]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, F (flint and steel)
+**Range** medium (50 ft./level)
+**Area** one 20-ft. square/level
+**Duration** 1 minute/level (D)
+**Saving Throw** Reflex partial
+**Spell Resistance** yes
+
+You cause a large section of the ground to be covered in brightly glowing motes of fire. These cinders impede progress through an area and deal damage. Any creature moving on foot into or through the spell’s area moves at half speed. In addition, each creature moving through the area takes 1d6 points of fire damage +1 point of fire damage per caster level when it enters the area (max 1d6+15), and each time it begins its move in the area. A successful Reflex saving throw reduces this damage by half.
