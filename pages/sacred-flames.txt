@@ -1,0 +1,7 @@
+title:Sacred Flames
+**Sacred Flames [Metamagic]**
+You can cast fire spells that deal holy damage.
+**Prerequisite:** [[[Knowledge]]] (religion) as a class skill. 
+**Benefit:** Only spells that normally deal fire damage can be cast as sacred flame spells. Half the spell’s damage becomes divine damage that is not subject to fire resistance. A sacred flame spell takes a spell slot one level higher than the spell’s actual level.
+-----
+**(CL 5):** You may prepare or use Sacred Flames once per day without using a higher spell slot.
