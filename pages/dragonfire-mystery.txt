@@ -1,0 +1,27 @@
+title:Dragonfire Mystery
+**Dragonfire Mystery**
+An oracle of the mystery of dragonfire is privy to the arcane secrets that make red and gold dragons’ breath weapons so much more than just flame. Not only do such dragons eventually gain breath weapons that deal more damage than lava, but also the very sight of dragonfire causes fear in the hearts
+of mighty heroes. The distinction might seem a subtle one to most, but to the oracle of dragonfire it is
+the source of endless wonder and surprisingly versatile power. 
+
+
+**Class Skills:** An oracle with the dragonfire mystery adds [[[Acrobatics]]] (Dex), [[[Intimidate]]] (Cha), [[[Knowledge]]] (arcana)(Int), and [[[Use Magic Device]]] (Cha) to her list of class skills.
+
+**Bonus Spells:** [[[produce flame]]] (2nd), [[[flame blade]]] (4th), [[[protection from energy]]] (6th), [[[flame strike]]] (8th), [[[fire snake]]](10th), [[[form of the dragon I]]] (dragons with fire breath weapons only)(12th), [[[form of the dragon II]]] (dragons with fire breath weapons only) (14th), [[[form of the dragon III]]] (dragons with fire breath weapons only)(16th), [[[meteor swarm]]] (18th).
+
+**Revelations:** An oracle with the dragonfire mystery can choose from any of the following revelations.
+* **Blazing Flames (Su):** When you deal fire damage, you can increase the damage by +1 per die of fire damage dealt. You can do this once per day, plus one additional time per day for every five class levels.
+* **Burning Gaze (Su):** Your eyes flicker from within as if illuminated by a great conflagration. You gain a bonus to [[[Intimidate]]] checks equal to half your class level. At 5th level, as a swift action, you can also illuminate a 30-foot cone (this functions as the [[[light]]] spell except for the area).
+* **Dragon Senses (Su):** You gain [[[low-light vision]]]. At 5th level you gain [[[darkvision]]]. At 11th level you gain [[[blindsense]]] with a range of 5 feet. At 17th level your [[[blindsense]]] increases to a range of 30 feet.
+**Fearful Flames (Su):** Whenever you deal fire damage to a target, you can also make an [[[Intimidate]]] check to demoralize the foe as a swift action.
+* **Fiery Flesh (Ex):** You gain DR 3/magic, resist fire 10, and vulnerability to cold. This increases to DR 5/magic and resistance 20 at 5th level, and then DR 8/magic and immunity to fire at 11th level. At 17th level, you gain DR 15/magic.
+* **Greater Fire Breath (Su):** As a standard action, you can unleash a 30-foot cone of flame from your mouth. This flame deals 1d6 points of fire damage per level. A successful Reflex saving throw halves this damage. You can use this ability once per day. The saving throw DC is Charisma-based. You must be at least 11th level to select this revelation.
+* **Purifying Flames (Su):** When you deal damage to targets in an area with a fire spell, spell-like ability, or supernatural ability, as a free action you can also [[[dispel magic]]] within the same area. This functions as the area dispel option of a [[[greater dispel magic]]] spell, affecting the same areas as the fire effect you created. You can use this ability once per day. You can use this ability one additional time
+per day at 7th level and 15th level. You must be at least 7th level to select this revelation.
+* **Scathing Vitality (Ex):** As you learn to channel dragonfire, your mortal form is toughened and invigorated. You gain 1 hit point per class level. At 5th level, you gain a +3 bonus to your Fortitude saving throws. At  11th level you gain a +3 bonus to your Reflex saving throws. At 17th level, these increase to +5 bonuses to Fortitude and Reflex saving throws.
+* **Searing Knowledge (Ex):** You are proficient with any weapon that deals fire damage, including (but not limited to) weapons with the [[[flaming]]] or [[[flaming burst]]] special ability, and the weapon created with the [[[flame blade]]] spell. 
+* **Smoke (Ex):** When you cast a fire spell, you can choose to create a [[[wall of smoke]]] as a swift
+action. The caster level for the wall of smoke is equal to double the spell level of the fire spell used to create it. You can do this once per day, plus one additional time for every five class levels.
+
+**Final Revelation:** At 20th level you have become a master of dragonfire. Any fire spell you cast can be cast as a cone, with a range of 15 feet + 5 feet per spell level. If the spell is not normally an area spell, it affects all targets within the area as if they had been the targets of the original spell. You are immune
+to fear effects from dragons, and you gain SR equal to your class level +10 from dragon’s spells and spell-like effects.
