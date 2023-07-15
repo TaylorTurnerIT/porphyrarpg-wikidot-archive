@@ -1,12 +1,14 @@
 title:Aasimar, Onatai
 **Aasimar, Onatai**
 Though the most common aasimar on Porphyra is the Midlander geralites, descended from archon warriors allied with Gerana and her lieutenant, Lapis, there are many descended from the angelic forces that fought in the NewGod Wars, as well.The greatest number of these are with the clan of So’cha Fourlanders known as the O’jitsa, who live in the forests of the marches of the Great Green.These people suffered horribly against the khashabi, oakling, and elementalist forces of Lord Grunzol Firestorm, and a good portion of the survivors did so only because of their angelic ancestry. Gendewitha, angelic lover of Saren, is the archangel of Love, and entire tribes are said to be her descendants, truthfully or not, and many onatai, as these angel-blooded beings are called, live among the O’jitsa So’cha.
+
 Some few onatai in other areas of the world are descended from other angel clans, all being known for their startling otherworldly attractiveness and independence, refusing to be part of any cause not of their choosing. Outside of the O’jitsa Marches, onatai have little tribal recognition as the geralites do but make a supernatural impression on their peers.
 
 **Onatai Racial Characteristics**
 Onatai player characters are defined by class levels—they do not possess racial hit dice. As an onatai, you possess the following racial characteristics.
 
 * **+2 Str, +2 Cha:** You are descended from angels that lived and fought for two hundred years in The Great Green and the Fourlands during the NewGodWars. Most of these angels were followers of Saren and his archangel, Gendewitha. Angel-blooded aasimars, known as ‘onatai,’ are powerful warriors graced with the heavenly beauty of their ancestors.
+* **Divine-kin:** You are a [[[humanoid]]] with the [[[planar]]] subtype.
 * **Medium:** You are a Medium creature and have no bonuses or penalties due to their size.
 * **Scion of Humanity:** The heavenly ancestry of onatai is at least 800 years old since the NewGodWars, and their celestial background is rarely outwardly visible. You are a humanoid creature with the planar subtype. 
 * **Normal Speed:** You have a base speed of 30 ft. 
@@ -15,8 +17,8 @@ Onatai player characters are defined by class levels—they do not possess racia
 * **Heaven’s Humility (Sp; Cha):** Onatai change their beautiful forms to reduce others’ envy and desire or take humble forms to test others’ generosity. You can use [[[alter self]]] once per day as a spell-like ability (caster level equal to the onatai’s class level)
 * **Heavenly Touch:** You have a +2 racial bonus on [[[Heal]]] and [[[Knowledge]]] (planes) checks.
 **Languages:** You begin play speaking Common. Onatai with high intelligence can choose from the following languages: Celestial, Draconic, Elven, Halfling, Old Porphyran, Orcish, and Sylvan.
-
-Racial Traits
+-----
+**Racial Traits**
 The following are race traits specifically for onatai player characters, which may take one race trait.
 
 **Battlefield’s Child (Onatai):** The angelic troops of Gendewitha and Kshathra often fought together in the NewGodWars and had camp followers who bore their children. You gain +1 bonus to your initiative and +1 bonus to [[[Knowledge]]] (local) checks. 
