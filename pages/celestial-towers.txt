@@ -19,6 +19,6 @@ __Denizens__
 * **Qualities** fly speed equal to base speed (average)
 -----
 **Monsters of the Celestial Towers**
-[[module ListPages category="*" order="title" perPage="20" tags="monster +celestial-towers" separate="no"]]
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +celestial-towers" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
