@@ -22,6 +22,6 @@ In mockery of Gerana’s simple, dedicated rituals, the decadent followers of Za
 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Zaqqit-the-Fallen" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Zaqqit-the-Fallen zaqqit" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
