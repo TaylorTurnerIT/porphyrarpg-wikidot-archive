@@ -28,6 +28,6 @@ Most Khamelites carry a small set of replicas and use wine in the field.
 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Khamael-the-Victorious" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Khamael-the-Victorious khamael" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
