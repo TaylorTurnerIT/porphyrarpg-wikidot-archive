@@ -27,6 +27,6 @@ of prayer beads painted in the Hierarchy of Metals (copper, silver, gold, platin
 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Lapis-the-Steadfast" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Lapis-the-Steadfast lapis" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
