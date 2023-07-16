@@ -1,0 +1,80 @@
+title:The Hymnal Of Qadif
+**The Hymnal of Qadif (value: 3,000 gp)**
+The original Hymnal of Qadif, compiled and written by the hand of Elvyra Kirsh’s mortal adventuring companion and At’fa’al’s first chorister, is likely lost to the ages in the Lesser Armageddon of 1001 AC, but many full and fragmentary copies exist, mostly in the hands of Elvyran and Atfalian clerics and church bards. Geranites and Lapisians consider ownership of a copy blasphemy, and it is banned in the Middle Kingdoms. Alerians, Gendewithans, Khamaelites, Kshathrans, and Nerians all use the Hymnal on various occasions, and it is especially prized among elemental-kin who revere these deities. It might startle or horrify ecclesiasts that the followers of Zaqqit enthusiastically collect the Hymnal of Qadif and greatly enjoy using it in demonic concerts for gullible/curious/sacrificial commoners.
+
+The Hymnal of Qadif cannot be purchased, as such, but bards that desire the music within can be rewarded by the orders listed above by being granted access to its contents, or it might be found as treasure in a monster’s hoard or a ruined monastery.
+
+> I’ve always followed my heart and pursued my dreams, and I imagine that people find that inspiring. I hope that is the effect I have on my (fanatical followers) and people in general. I definitely want to project positive energy out into the world.
+> -Saint Britney of the Spear, Warpriest-Bard of the Elvyran Host
+
+**Boon:** If a party has a full (7 pieces) copy of the Hymnal of Qadif, up to seven of their members can, when the party gains a level collectively, choose to additionally gain one of the following: a hit point, a skill point, or restore a drained ability point. This is an  exceptional effect and only takes place if a bard is in the party.
+
+**Angelic Anthem** [Bardic Note]
+Enchantment [language, sonic]
+**Range** personal
+**Target** you
+**Duration** 1 minute
+
+This soaring held note progressively (a free action) gives you the appearance of an angelic being and some of their physical qualities. One the first round, choose one of the characteristics from the following list, granting another characteristic until all five are possessed: resist acid 5, resist electricity 5, low-light vision, and protection from outsiders (daemon, demon).
+
+**Angelic Chorus** [Bardic Melody]
+Enchantment [language, sonic]
+**Range** personal or 50 ft.
+**Target** you or up to six targets, no two of which may be more than 20 ft. apart.
+**Duration** 1 minute/level
+
+With this chord, enunciated with supernaturally multiple harmonies from a single throat, you can apply the characteristics of the angelic anthem immediately to yourself and one other target for every three bard levels. Alternatively, you can personally gain resist acid 10, resist electricity 10, darkvision, DR 5/hellstone, feathered wings that give you a flying speed of 30, while all of your weapons are counted as being of cold iron.
+
+**Cry of the Convert** [Bardic Note]
+Transmutation [language]
+**Range** personal
+**Target** you
+**Duration** 1 minute/level
+
+This loud lament of sorrow and promise for change has two purposes: the first is to change a racial element resistance to a resistance of a different element, i.e., a sylph with resist electricity 5 could change it to resist sonic 5. The other purpose is to negate one’s creature type or subtype for the duration of the spell so that bonuses to enemies or penalties to oneself vs. others are negated. This effect also cancels out any bonuses the target receives
+against enemies due to type or subtype.
+
+**Forsooth, I’ve Done it Again** [Bardic Note]
+Enchantment [mind]
+**Range** 50 ft.
+**Target** one creature
+**Duration** 2 rounds
+**Saving Throw** Will negates
+
+You reach into the target’s mind and put its thought processes into a temporary loop. Whatever full-round, standard, or move actions the creature takes on its first turn after you sing this note, it must repeat on the turn after that. The creature must take the same type of actions in the same order (for example, making a full attack, casting a specific spell, withdrawing, attempting a [[[bull rush]]] combat maneuver, or activating a magic item) and must act against the same target or targets. It doesn’t have to make exactly the same choices (such as using [[[Power Attack]]] when attacking, moving exactly 15 feet, or choosing “drop” for the [[[command]]] spell). If the circumstances would prevent the target from repeating an action, such as if the target of its attack is dead or the target cannot cast the same spell again, the target instead becomes confused until the spell ends. A creature currently affected by this note can’t be targeted with another forsooth, I’ve done it again. A creature affected by forsooth, I’ve done it again can’t delay, and if it readies an action on its first turn, it must ready the same action on its second turn. 
+
+**Infant, Once More** [Bardic Chord]
+Enchantment [mind, sonic]
+**Range** 50 feet
+**Target** Up to one living creature/level, no two of which can be more than 20 feet apart
+**Duration** instantaneous
+
+This guttural, repetitive chorus causes a slip in time that restores one “uses per day” ability of those who hear it, such as a cleric’s channel or a round of barbarian rage or stalwart defender’s defensive stance. As long as it is a “uses per day” ability that is dependent on an ability score, one point of a pool or round of use will be restored.
+
+**Mercenary Music** [Bardic Chord]
+Evocation [camp]
+**Range** touch
+**Target** creature touched; see text
+**Duration** 1 day until discharged (D)
+
+This musical ritual takes 1 hour to perform and involves transferring the ability to create bardic music magic to another creature. Only bardic music of the bardic notes list, with the abjuration, divination, and conjuration (healing) descriptors, can be transferred, and they must be known by the transferring bard. This creature must have a minimum Charisma and
+Intelligence of 9 and be able to speak a humanoid language in order to receive the music. The transfer process requires a sacrifice of 100 gp per note, and a maximum of 4 notes may be transferred; the target must have at 1 HD per note transferred, and multiple castings of mercenary music cannot exceed this. The sacrificed money or equivalent simply evaporates into the ether, never to be seen again. The transferring bard may not refill the music slot until all of the transferred notes have been cast. All notes are cast at the level and parameters of the caster of mercenary music. If the casting bard loses the ability to cast chords (by being deceased, energy drain), the transferred notes disappear.
+
+**Unstoppable Feeling** [Bardic Chord]
+Enchantment [mind, sonic]
+**Range** 30 ft. cone
+**Target** 1 or more living creatures
+**Duration** 1 round/ 2 levels (D)
+
+While you drone the lyric “Ooga chaka, ooga ooga ooga chaka” (a move action), those  caught within the chord’s target area must roll on the table below and abide by the conditions of the emotion listed, rerolling each round: 
+
+||~ d6 ||~ Emotion and Effect||
+||1||anger (-2 AC, +2 to-hit, damage; rage negates further rolls)||
+||2|| fear (shaken)||
+||3 ||joy (+2 morale bonus to saving throws)||
+||4 ||love (dazed)||
+||5 ||calm (ends rage and any emotion effects)||
+||6 ||sadness (no actions, -2 AC, lose Dexterity bonus)||
+
+
+//Purple Duck Note:// A barbarian in a rage suffering effect #1 will expend no further rounds of rage until the chord is finished.
