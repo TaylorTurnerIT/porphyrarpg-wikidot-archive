@@ -28,6 +28,6 @@ Gendewithans merge seamlessly with Saren's adherents and are usually the most fl
 Simply stand under the morning star, just before dawn, and briefly murmur your prayers requesting your spells. If you cannot view the sky, likely from being underground, you must pray before a candle or other softly glowing object held high above your head.
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Gendewitha-the-Beautiful" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Gendewitha-the-Beautiful Gendewitha" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
