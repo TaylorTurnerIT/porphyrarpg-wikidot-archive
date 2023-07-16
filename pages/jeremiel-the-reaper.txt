@@ -22,6 +22,6 @@ Jeremiel’s clerics are called Harvesters, though Jeremiel Himself is ‘The’
 At dawn, pluck the petals from a flower or the grains from a head of wheat, reciting prayers and spell mantras. Many Harvesters have cleverly built jeweled rosaries for this purpose, but there are diehards that insist on the traditional way, preserving the materials with gentle repose spells. 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Jeremiel-the-Reaper" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Jeremiel-the-Reaper Jeremiel" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
