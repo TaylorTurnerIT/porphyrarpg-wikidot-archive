@@ -1,0 +1,37 @@
+title:The Forbidden Spell
+**The Forbidden Spell**
+Universal
+**Level** special (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** target within 30 ft.; special
+**Area** special
+**Duration** special
+**Saving Throw** special
+**Spell Resistance** yes
+
+The Forbidden Spell is so named because all magical schools and colleges have banned its use and study. Spellcasters in authority that behold its use will call for the caster’s immediate arrest and punishment. It still surfaces from time to time in old grimoires or scrolls written by mad mages who subsequently disappear from this reality. When casting the spell, the caster suffers 1 point of damage to their spellcasting ability modifier. Though it is typically a 1st level spell, it can be memorized and cast as a higher level spell, which gives the caster the option to alter the result by 1 point per spell level over 1, i.e., cast as a 3rd level a d100 result of 53 could be altered to a 55. The Forbidden Spell must be cast at a target within 30 ft. of the caster, though this is not necessarily where the effect of the spell will take place. When cast, the caster rolls d100 and the listed effect takes place. Variables are as listed or at the minimum caster level to cast a simulated spell. An astute caster will take note of the effect that follows each result, creating a chart or list that can be consulted at subsequent castings.
+
+The effects below are suggestions (used by Elvyra Kirsch in her mortal adventuring) and can be altered by the GMs they see fit.
+
+||~ d100||~ Result||
+||01-05|| as [[[slow]]] spell||
+||06-10|| caster and target roll Will saves and compare; lower result travels 1d12 rounds into the future|| 
+||11-15|| caster and target add all Mental ability scores and roll d20; the lower result is confused for a number of rounds equal to the difference.||
+||16-20 ||as [[[gust of wind]]] spell, F-DC 15 negates ||
+||21-25|| caster reads target’s thoughts for 1d4 rounds||
+||26-30 ||as [[[stinking cloud]]] spell, F-DC 16 negates||
+||31-33||heavy rain falls for 1 round in a 60-foot radius centered on the caster||
+||34-36||a portal to another plane (random) opens for 3d20 minutes||
+||37-46||[[[lightning bolt]]] fired at target 4d6 damage, R-DC 15 halves||
+||47-49||swap a random ability score (1d6) with the target for 1d4 minutes||
+||50-53||stream of metal shards at target 4d6 piercing and 1d6 bleed, R-DC 15 for halves and negates bleed||
+||54-58||blast of light fired at target 4d6 radiant damage and dazzled for 1 hour, R-DC 15 for halves||
+||59-62 ||target and caster become ethereal for 1 minute ||
+||63-69||jet of acid fired at target 4d6, R-DC 15 halves (50%) or cloud of [[[acid fog]]] 15 ft. radius for 1d6 rounds, 5d6 acid to all within (50%)||
+||70-79|| [[[fireball]]] fired at target 4d6 damage, R-DC 15 for half damage||
+||80-84||target and caster both become invisible for 1d6 minutes||
+||85-90||blast of cold fired at target 4d6 R-DC 15 for half damage, [[[staggered]]] for 1 round||
+||91-95||call 2d6 deep ones (60%) or atomies (40%) to serve caster until death||
+||96-97||caster (50%) or target (50%) permanently turns another, random color||
+||98-100||a Visitor is summoned, an outsider of the GM’s choice that is at least CR 8.The Visitor is not under the control of the caster and is free to do as it wishes. It remains for 1 minute unless killed. If the caster is at least CL 8, the Visitor is called permanently to the caster’s plane, though it can use plane shift to return, if possible. Each time this result is rolled by a specific caster, the % result range for this effect increases by one whenever they cast the spell||
