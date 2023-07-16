@@ -1,0 +1,12 @@
+title:Cherry Blossom Strike
+**Cherry Blossom Strike**
+Evocation [air, plant, Sansin]
+**Level** 1 (exotic)
+**Casting Time** 1 immediate action
+**Components** V, S, M (cherry blossom leaf)
+**Range** personal
+**Duration** 1 round
+**Saving Throw** Reflex partial
+**Spell Resistance** yes
+
+This spell is cast in conjunction with an unarmed strike or unarmed flurry of blows. If the attack is successful, the target is enveloped in a spiraling swirl of cherry blossoms that does 1 point of nonlethal damage per caster level (maximum 10 points) and is entangled for the next round if they fail a Reflex save; multiple strikes do not accumulate nonlethal damage or entanglement. If the attack is not successful, the spell is lost.
