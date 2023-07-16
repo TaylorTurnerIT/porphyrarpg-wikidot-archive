@@ -1,0 +1,13 @@
+title:Righteous Decay
+**Righteous Decay**
+Necromancy [Jeremiel, negative energy]
+**Level** 4 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, M (a cut plant)
+**Range** medium (50 ft./level)
+**Target** one living creature without full hit points
+**Duration** 1 round/level
+**Saving Throw** Fortitude negates
+**Spell Resistance** yes
+
+The target of this spell must have received physical damage that is currently unhealed, or the spell has no effect. The target’s saving throw is at -1 if down ¼ or fewer hit points, -2 if down ½ or more hit points, -3 if down ¾ or more hit points, and -4 if it possesses less than ¼ of its total hit points. An affected target immediately takes 1 hit point of damage, loses 1 hit point from their total possible hit points, and 1 point from any fast healing or regeneration power. This increases by 1 point per round. If a target survives the duration of the spell, it regains the total possible hit points through rest only. A creature killed by this spell leaves only bones and wetness to fertilize the earth. These bones cannot be used to create undead.
