@@ -24,6 +24,6 @@ The rituals of Sansin are identical to those of Veiloaria, though those who pass
 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Sansin-the-Benevolent" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Sansin-the-Benevolent sansin" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
