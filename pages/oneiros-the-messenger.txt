@@ -23,6 +23,6 @@ land of dreams. They can thus choose not to wake up if stimuli around them might
 
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="Oneiros-the-Messenger" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="Oneiros-the-Messenger oneiros" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
