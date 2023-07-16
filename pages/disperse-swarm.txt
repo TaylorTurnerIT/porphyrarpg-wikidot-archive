@@ -1,0 +1,13 @@
+title:Disperse Swarm
+**Disperse Swarm**
+Evocation [Jeremiel, vermin]
+**Level** 2 (exotic)
+**Casting Time** 1 standard action
+**Components** S, M (oxtail whip)
+**Range** close (10 ft./level)
+**Target** one swarm
+**Duration** 1 round/level
+**SavingThrow** Will negates
+**Spell Resistance** yes
+
+This spell only affects monsters of the swarm type, and if the swarm fails its saving throw, the entire swarm will disperse to cracks and holes and other places to hide. During the duration of the spell, the constituent parts of the swarm cannot be harmed in any way unless the damage is done over a wide area, and the GM has ruled that the damaging method will do so. At the expiration of the spell, the swarm returns and behaves as though nothing had happened.
