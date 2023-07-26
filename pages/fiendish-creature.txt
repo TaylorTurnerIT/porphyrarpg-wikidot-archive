@@ -1,0 +1,11 @@
+title:Fiendish Creature
+**Fiendish Creature (CR +0 or +1)**
+Creatures with the fiendish template live in the Lower Planes, such as the Abyss and Hell, but can be summoned using spells such as summon monster and planar ally. A fiendish creature's CR increases by +1 only if the base creature has 5 or more HD. A fiendish creature's quick and rebuild rules are the same.
+
+**Rebuild Rules:** **Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and energy resistance as noted on the table; **SR** gains SR (10 + AC + Cha modifier); **Special Attacks** smite foe 1/day as a swift action (adds Cha bonus to attack rolls and damage bonus equal to HD against selected foe; smite persists until target is dead or the fiendish creature rests).
+
+**Fiendish Creature Defenses**
+||~ Hit Dice	||~ Resist Cold and Fire	||~ DR||
+||1–4	||5	||—||
+||5–10	||10	||5/silver or cold iron||
+||11+	||15||10/silver or cold iron||
