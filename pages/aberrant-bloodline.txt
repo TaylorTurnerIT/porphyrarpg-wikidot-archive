@@ -12,7 +12,7 @@ There is a taint in your blood, one that is alien and bizarre. You tend to think
 
 **Bloodline Powers:** Aberrant sorcerers show increasing signs of their tainted heritage as they increase in level, although they are only visible when used.
 
-* **Acidic Ray (Sp):** Starting at 1st level, you can fire an acidic ray as a standard action, targeting any foe within 30 feet as a ranged touch attack. The acidic ray deals 1d6 points of acid damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
+* **Acidic Ray (Sp):** Starting at 1st level, you can fire an acidic ray as a standard action, targeting any foe within 30 feet as a caster check. The acidic ray deals 1d6 points of acid damage + 1 for every two sorcerer levels you possess. You can use this ability a number of times per day equal to 3 + your Charisma modifier.
 * **Long Limbs (Ex):** At 3rd level, your reach increases by 5 feet whenever you are making a melee touch attack. This ability does not otherwise increase your threatened area. At 11th level, this bonus to your reach increases to 10 feet. At 17th level, this bonus to your reach increases to 15 feet.
 * **Unusual Anatomy (Ex):** At 9th level, your anatomy changes, giving you a 25% chance to ignore any critical hit or sneak attack scored against you. This chance increases to 50% at 13th level.
 * **Alien Resistance (Su):** At 15th level, you gain spell resistance equal to your sorcerer level + 10.
