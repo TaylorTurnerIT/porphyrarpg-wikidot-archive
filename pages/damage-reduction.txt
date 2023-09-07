@@ -7,6 +7,7 @@ Some magic creatures have the supernatural ability to instantly heal damage from
    Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack. Damage reduction does not negate energy damage dealt along with an attack or energy drains. Nor does it affect poisons or diseases delivered by inhalation, ingestion, or contact.
 
 Spells, spell-like abilities, and energy attacks (even nonmagical fire) ignore damage reduction.
+
 If a creature has damage reduction from more than one source, the creature gets the benefit of the best damage reduction in a given situation.
 
 **Overcoming DR:** Damage reduction may be overcome by special materials, magic weapons, and certain types of weapons (such as slashing or bludgeoning).
@@ -19,6 +20,10 @@ If a creature has damage reduction from more than one source, the creature gets 
 ||cold iron, hellstone, silver||	+3||
 ||adamantine, dreamstone, fire-forged steel, mawine||+4||
 ||geranite, mercurial, platinum	||+5||
+
+> A creature that has a specific type of damage reduction may bypass that type of damage reduction with its natural attacks.
+> For example, a dragon with DR 10/magic may bypass DR /magic of other creatures. 
+
 -----
 **Common Damage Reductions**
 * **Agathion:** [[[hellstone]]]
