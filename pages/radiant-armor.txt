@@ -1,0 +1,13 @@
+title:Radiant Armor
+**Radiant Armor**
+Conjuration [light, radiance]
+**Level** 3 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** personal
+**Target** you
+**Duration** 1 minute/level
+**Saving Throw** Reflex (see text)
+**Spell Resistance** yes
+
+This spell brings forth armor made of living light, clothing the caster in brilliant radiance. You gain an armor bonus of one-half your caster level (maximum +8) and radiate normal light in a 60 ft. radius. You are immune to being dazzled or blinded. Those that strike you with a natural attack or melee weapon must make a Reflex save or take 1d3 radiant damage.
