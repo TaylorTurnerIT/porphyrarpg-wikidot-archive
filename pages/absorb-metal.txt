@@ -1,0 +1,13 @@
+title:Absorb Metal
+**Absorb Metal**
+Transmutation [metal]
+**Level** 3 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, M (iron filings)
+**Range** personal
+**Target** you
+**Duration** 1 round/level
+**Saving Throw** see text
+**Spell Resistance** no
+
+After casting, any time you are struck or touched by a metal object, you can draw the object into your body. You heal 1d4 hit points. The wielder may make a Reflex save to avoid the absorption, and if the object is magical it can make a Fortitude save as well to avoid being drawn in. While under this spell’s effect the caster can pass through a metal wall or barrier of less than 1 ft. thickness, but that ends the spell’s duration.
