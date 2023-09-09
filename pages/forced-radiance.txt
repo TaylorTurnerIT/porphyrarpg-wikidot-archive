@@ -1,0 +1,13 @@
+title:Forced Radiance
+**Focused Radiance**
+Evocation [light, radiance]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (convex lens)
+**Range** medium (50 ft./level)
+**Effect** ray
+**Duration** instantaneous
+**Saving Throw** no
+**Spell Resistance** yes
+
+By evoking a powerful light, you fire a ray of focused radiance at a target. If your caster check is successful, the target takes 1d3/level radiant damage (10d3 maximum). All others who are within 10 ft. of the ray when it is fired are dazzled for 1 minute and the target is permanently dazzled.
