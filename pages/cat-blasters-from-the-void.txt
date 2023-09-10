@@ -7,29 +7,29 @@ All futuristic technology weapons have a +1 equipment bonus to-hit, and are not 
 **Proficiency:** A character may gain proficiency in a technological item for 6 skill points.
 ------
 ||~ Name||~ Cost||~ Dmg (S)||~ Critical||~ Range||~ Capacity||~ Weight||~ Type||~ Special||
-||||||||||||||||||||||||One-handed Technological Melee Weapons||
+||||||||||||||||||||||~ One-handed Technological Melee Weapons||
 ||Laserclaws||1.5K||1d6||18-20/x2||—||1/12 hrs.||1 lb.||S||armor bypass||
 ||Taserwhip||2K||1d6||19-20/ *||10 ft.||1/12 hrs.||2 lbs.||B/S||stun 1 r. on crit||
 ||Vibroblade||2.5K||1d4||17-20/x3||—||1/6 hrs||1 lb.||S||bypasses DR 1||
-||||||||||||||||||||||||Two-handed Technological Melee Weapons||
+||||||||||||||||||||||~ Two-handed Technological Melee Weapons||
 ||Null Blade||10K||1d8||19-20/x2||—||1/1 hr.||4 lbs.||S||disrupt||
 ||Comet Club (M)||8K||2d6||x3||—||1/1 hr.||8 lbs.||B||see text||
-||||||||||||||||||||||||One-handed Technological Ranged Weapons||
+||||||||||||||||||||||~ One-handed Technological Ranged Weapons||
 ||Bio-Gun||—||1d6||x2||30 ft.||—||2 lbs.||P||1d3 non-lethal on a 1||
 ||Mega-blaster||8K||2d6||x3||50 ft.||10||3 lbs.||force||+2 to hit, loud||
 ||Stinger||2K||1d4||x3||30 ft.||10||1 lb.||P||poison||
-||Void||Projector||3K||1d8||19-20/x2||40 ft.||20||2 lbs.||neg. energy||—||
+||Void Projector||3K||1d8||19-20/x2||40 ft.||20||2 lbs.||neg. energy||—||
 ||Zero-Pistol||4K||1d8/1d6||special||50 ft||10||2 lbs.||see text||select energy type||
-||||||||||||||||||||||||Two-handed Technological Ranged Weapons||
+||||||||||||||||||||||~ Two-handed Technological Ranged Weapons||
 ||Atomic Shotgun||10K||3d4||x3||20 ft.||6||5 lbs.||radiant||20 ft. cone spread, 1 shot/ 2 rounds||
 ||Longclaw Mk VII||8K||2d8||19-20/ x4||50 ft.||6||5 lbs.||P||projectile||
 ||Yowler||9K||3d6||x3||40 ft.||3||5 lbs.||sonic||Fort DC 13 or shaken, 1 r., loud||
 ||Void Cannon||10K||3d6||x4||30 ft.||4||5 lbs.||neg. energy||—||
 ||Xena-Rifle (M)||—||2d6||x2||50 ft.||10||9 lbs.||electricity||+3 vs. metal armor||
-||||||||||||||||||||||||Technological Grenades||
+||||||||||||||||||||||~ Technological Grenades||
 ||Energy grenade||1K||1d8/1d6||—||20 inc.*||1||1 lb.||see text||15 ft. radius||
 ||RPG Mortar (2H)||8K||2d8/2d6||—||40 inc.||2||7 lbs.||see text||15 ft. radius||
 
-||||||||||||||||||||||||||Light Mundane Exotic Melee Weapon||
+||||||||||||||||||||||||||~ Light Mundane Exotic Melee Weapon||
 ||~ Name||~ Cost||~ Dmg (S)||~ Dmg (M)||~ Critical||~ Range||~ Weight||~ Type||
 ||Claw Bracers||20 gp||1d4||1d6||19-20/x2||—||1 lb.||S||
