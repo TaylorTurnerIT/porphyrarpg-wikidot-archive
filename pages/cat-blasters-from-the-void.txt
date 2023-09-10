@@ -33,3 +33,50 @@ All futuristic technology weapons have a +1 equipment bonus to-hit, and are not 
 ||||||||||||||||||||||||||~ Light Mundane Exotic Melee Weapon||
 ||~ Name||~ Cost||~ Dmg (S)||~ Dmg (M)||~ Critical||~ Range||~ Weight||~ Type||
 ||Claw Bracers||20 gp||1d4||1d6||19-20/x2||—||1 lb.||S||
+------
+**Atomic Shotgun:** A nasty weapon used for close quarters combat, the atomic shotgun deals savage burns to all in its area of effect. One-quarter of damage dealt is radiant damage (minimum 1 point). Carefully chambering a round means a fire rate of once every two rounds.
+
+**Bio-Gun:** These ‘starter weapons’ are cheap to make and require no power source other than the wielder themselves. On a natural 1, the weapon fails to fire and inflicts 1d3 non-lethal damage on the wielder. Creatures immune to non-lethal damage cannot use bio-guns.
+
+**Comet Club:** A heavy melee weapon used by the xenarthani. When used in powered mode it acts as though the wielder possessed the [[[Power Attack]]] feat. If the wielder already possesses Power Attack, the weapon acts as if the wielder possesses 
+[[[Furious Focus]]] feat as well. If both feats are possessed by the wielder, the comet club’s critical range increases by 1.
+
+**Claw Bracer:** This is a set of two bracers that are strapped to your arms and hands to allow you to do slashing damage as if you were a great cat. They are often worn by clerics of [[[Bast]]].
+
+**Energy Grenade:** Compact energy-release weapons, they deal damage as does a zero-pistol according to the energy type described. On a 1, the grenade goes off in the user’s paw! Thrown range increment is 20 ft. for Small beings, 30 ft. for Medium, 40 for Large.
+
+**Laserclaws:** Deadly power at your fingerclaws, laserclaws ignore one-half of the target’s armor bonus and/or natural armor bonus.
+
+**Longclaw Mk VII:** Favorite weapon of M’YowR techno-snipers and some gunners. Hurls a shard of processed porphyrite silently for deadly effect.
+
+**Mega-Blaster:** An ostentatiously powerful weapon covered in levers and dishes, a mega-blaster makes a very loud noise when fired, capable of being heard for at least 100 feet.
+
+**Null Blade:** A null blade is a +1 construct–bane bastard sword—using it in this capacity does not consume any charges. The blade’s strange alloy penetrates hardness as if it were made of adamantine. The blade’s battery can be activated as a swift action. While it’s active, a shimmering field of green energy wraps around the blade, disrupting magic and technology alike, and the weapon’s enhancement bonus increases to +2. In addition, the first time in a round that an activated null blade strikes a creature or object, it consumes 10 minutes of battery use and targets the creature or object struck with dispel magic and discharge.
+
+**RPG Mortar:** A heavy grenade cannon, this weapon requires two hands. Damage listed is for a direct hit with a standard energy grenade, listed above, with standard damage to those in blast radius from struck target or detonation off-target. For large targets such as craft, a miss location will usually be short or beyond, at least one more increment.
+
+**Stinger:** A tiny, easily-concealed weapon, a stinger depends on delivering a dose of poison manufactured separately.
+
+**Stinger poison:** injury; save Fort DC 12 (2 poison damage); frequency 1/round for 4 rounds; effect 1d2 Strength; cure 1 save
+
+**Stun poison:** injury; track Strength; save Fort DC 12; frequency once; effect stunned for 1d4 rounds; cure 1 save
+Taserwhip: Used by the aloof priests of Bast, taserwhips act as scorpionwhips when unpowered. On a critical hit the target is stunned for 1 round, unless a DC Fort save equal to the rolled to-hit score is made, whereby they are merely shaken.
+
+**Vibroblade:** A feared hand-weapon used by the bravest or most dedicated killers, unpowered its critical range is 19-20 and it does not penetrate DR.
+
+**Void Cannon:** Skvik heavy weapon used for Maze defense and major assaults.
+
+**Void Projector:** The standard-issue weapon of the scurrilous skvik space-rats, these cone-shaped weapons fire blasts of negative energy.
+
+**Xena-Rifle:** The standard-issue weapon of xenarthan troops, Small size beings suffer a -4 size penalty to-hit when trying to use a xena-rifle. These weapons gain a +3 bonus to hit targets wearing metal armor or carrying a metal shield.
+
+**Yowler:** Favored heavy weapon of the m’YowR space kittens. Releases a horrifying blast of concentrated sound; the user must wear a pair of sound-dampening headphones that reduce Perception and initiative by 1. Those hit by a yowler must make a DC 13 Fort save or be shaken for 1 round. These weapons have the loud quality, as the mega-blaster.
+
+**Zero-Pistol:** Standard issue for m’YowR Prowler Patrols, zero pistols can be set as a move action to six different energy settings as below:
+
+* Acid: 1d8 acid for two rounds, four rounds on critical
+* Cold: 1d8 cold damage, 1 point of Dexterity damage and x2 on critical
+* Electric: +3 to hit targets wearing metal armor or shield and x2 on critical
+* Fire: 1d8 fire damage, R-DC 13 or acquire 1 burn and x2 on critical
+* Radiant: 1d8 radiant damage, F-DC 13 of dazzled for 1 round and x2 on a critical
+* Sonic: 1d8 sonic damage, F-DC 13 save on a critical hit to avoid being shaken for 1 round.
