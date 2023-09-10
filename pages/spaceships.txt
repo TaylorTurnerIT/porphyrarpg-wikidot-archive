@@ -1,0 +1,26 @@
+title:Spaceships
+**Starships and Spacecraft**
+These rules concentrate on tactical roleplaying, not ship-to-ship combat, so many rules, as such, for spacecraft can be hand-waved or abstracted, like movement and three-dimensional movement. Any special ‘maneuvers’ can be tested against the pilot’s Ride score; they generally need 2 ranks per ship size to pilot such a vehicle properly—though trial and error is fun, too!
+
+A simple system for ‘spaceship fights’ or ground-to-air attacks can be used:
+
+**Armor Class:** listed plus the pilot’s CMD; combat maneuvers like ‘full defense’ can be used with spacecraft, as with normal combat.
+**DR:** vs. all weapons fire (mundane and energy) except sonic
+**Durability:** “Hit points” from energy weapons/effects only
+**Weapons:** energy type and damage, multiple weapons can be aimed at multiple targets if there is a gunner present. To-hit equals the gunners/pilots ranged to-hit bonus, +2 with a dedicated gunner.
+**Stealth:** bonus to beat ship sensors
+**Sensors:** Perception to detect whatever it is the pilot/technician wants to detect, though only one designation per turn
+-----
+**Pod**
+A small craft (10 ft. long, two Small, one Medium sized) used to travel from a larger craft another ship or the surface of a body, across long land distances, or to perform crude extravehicular action. Pods can be outer-space worthy, or atmosphere only.
+**AC** 4; **DR** 2/—; **Weapons** 1 (any type) 1d8; **Durability** 15; **Stealth** +6; **Sensors** +4
+-----
+**Skimmer**
+A medium craft (25 ft. long, 6 Small, 4 Medium sized) for transporting patrols or raiders to their targets, or carrying a ton of cargo with a pilot. Most are spaceworthy.
+AC 3; DR 3/—; Weapons 2 (all types but sonic) 1d10; Durability 30; Stealth +2; Sensors +6
+Vess el
+A large craft (50 ft. long, 20 Small, 12 Medium sized) for major exploration or warfare, carrying 10 tons of cargo. All are spaceworthy and require at least 3 crew to fly (pilot, technician, gunner/copilot).
+AC 2; DR 5/—; Weapons 3 (radiant) 1d12; Durability 80; Stealth +0; Sensors +8
+M’Yow’R Configurations: Inherited or manufactured from Ancient One technology, they appear as tubes with leg-like landing gear, sort of like a centipede. At most, each m’YowR settlement would have 1 vessel sized craft each.
+Skvik Configurations: Skvik prefer modules that can be attached to others and lived in. Most are cubical or rounded polyhedrons, patched with nasty protrusions.
+Xenarthan Configurations: The Xenarthani Space Force has uniform ship code, all appearing as various sizes of metal wedges, nearly equilateral triangles. Some craft may be special purpose.
