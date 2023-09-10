@@ -2,3 +2,20 @@ title:Technological Armor
 Mundane armor is virtually non-existent in the Vaarian system, though m’YowR nomads create their own out of leathers and scavenged materials.
 
 Technological armor is designed to provide no armor check penalty. Wearer still receive armor check penalties due to encumbrance.
+
+||~ Name||~ Cost||~ Bonus||~ Resistance||~ Weight||~ Special||
+||Cat-suit||—||+5||electric 2, fire 2||8 lbs.||+2 equipment bonus to [[[Escape Artist]]]||
+||Rayshield||1K||+2||keyed 2||3 lbs.||set resist as standard||
+||Tank Suit||15K||+8||all 2||40 lbs.||space, powered, guns||
+||Void Armor||2K||+4||acid 2, cold 2, neg. energy 3||10 lbs.||space, radiant vulnerable||
+||Xeno-armor (M)||—||+4||all 1||20 lbs.||space||
+
+**Cat-suit:** The most common armor worn by space kittens, manufactured by Ancient One machinery. Suited to their lithe forms, a cat-suit adds a +2 equipment bonus to [[[Escape Artist]]] attempts, and radiates warmth in cold temperatures to keep one comfortable at 50 degrees, but no lower.
+
+**Rayshield:** Used by all races, made of solidified crystal or polished metal. The shield can be keyed to resist any energy type 2 as a standard action.
+
+**Tank Suit:** Heavy armor of many configurations, it adds a +2 equipment bonus to Strength for lifting and carrying purposes. It can be used in outer space, and can move 30 ft. per round in such environments. A suit bears an arm-mounted gun that fires keyed blasts for 1d8 damage every other round, from an internal power supply with at least a month’s duration.
+
+**Void Armor:** Configuration used by the skvik ratfolk, though m’YowR can struggle into a suit. Absorbs negative energy and adds +2 equipment bonus to saves involving negative energy. Automatically configures for outer space as an immediate action. Void armor shorts out for a round if hit by radiant energy, losing half bonus and all resistance.
+
+**Xeno-Armor:** Standard automatic issue for all xenarthan space force, it qualifies for all classes regardless of restriction. Automatically configures for outer space as an immediate action.
