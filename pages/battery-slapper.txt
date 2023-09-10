@@ -1,0 +1,9 @@
+title:Battery Slapper
+**Battery Slapper**
+You can coax another shot or two out of a depleted weapon battery.
+**Prerequisite:** [[[Knowledge]]] (engineering) 3 ranks
+**Benefit:** When your weapon has only one charge remaining (or 1 minute remaining for a melee weapon) you can make a [[[Knowledge]]] (engineering) DC 20 as a move action to add another charge to the battery. Two checks can be made per battery.
+-----
+**([[[Knowledge]]] [engineering] 7 ranks):** You can make four checks per battery and these checks are now swift actions.
+-----
+**Special:** If a 1 is rolled for the check, the battery is permanently dead and cannot be slapped.
