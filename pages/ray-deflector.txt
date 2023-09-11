@@ -1,0 +1,11 @@
+title:Ray Deflector
+**Ray Deflector**
+Abjuration [force]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (shard of mirror)
+**Range** personal
+**Effect** creates mobile energy shield
+**Duration** 1 minute/level
+
+This spell creates a faintly shimmering field of energy that attempts to harmlessly deflect energy rays targeting the caster. The caster receives a +1 deflection bonus to Armor Class against missiles, rays, and beam effects and a 30% chance that a ray spell, effect or beam weapon will be harmlessly deflected, rolled after the to-hit chance is determined.
