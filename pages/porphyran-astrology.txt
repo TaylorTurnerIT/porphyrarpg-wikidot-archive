@@ -1,0 +1,141 @@
+title:Porphyran Astrology
+Astrology among the Pre-Calling peoples of Porphyra, especially the zendiqi, was a secondary but respected cosmological system that acknowledged the enigmatic stars, the powers of the Elements, as well as the powerful “monsters” that dwelt among humanoids. More learned or intuitive humanoid races such as elves and orcs had nearly identical systems, pointing to a very distant common ancestor to all humanoid races, and the effect of the stars on those progenitors.
+
+Those who pursue the science of astrology must purchase a table of horoscopes specific to their sign, which typically costs 15 gp for a book of chart or stellar alignments of constellations and moon placements. An astrologer wizard archetype will likely be able to sell a horoscope for 1d6 silver pieces. If they also have the Lunomancy feat, they can make a predictive consult to the patterns of stars and moon phases, which has the game effect of allowing the character to roll on the Lunomancy table an additional time when the horoscope is read, granting two effects in that same 24 hour period, a true horoscope showing the interaction of stars in conjunction.
+-----
+**Character Creation Option**
+You may add the following step to the list of character creation steps that are listed on page 5 of the Porphyra Roleplaying Game.
+
+**Step 2a—Determine Your Qaritat (optional)**
+The stars of the Porphyran sky can have a profound impact on an individual's habits, personality, and skills. A character's qaritat sign is randomly determined with a d12 roll. There are three houses of the Qaritat; the Elements, the Beasts, and the Beings. Beasts tend more towards action, Beings towards empathy, and Elements towards self-examination, but there is a lot of latitude within. The three houses bear a -1 qaritat penalty [[[Diplomacy]]] penalty towards the other and tend to bicker and favor their own House. Qaritat signs grant the qaritat bonus type unless listed otherwise.
+
+A character who does not know their sign can only have their horoscope read if an embody zodiac spell has been cast upon them, or a combination of planetarium and either detect thoughts or detect desires. Thereafter, the spellcaster and those who viewed the casting will know the character’s sign.
+
+-----
+The Elements
+Element signs imply a primal, raw personality, untied from the artificiality of civilization and its petty issues. Element signs are pure, uncorrupted, joyous and simple.
+-----
+**1 — The Bonfire — (“Misheal”)**
+Those born under the sign of The Bonfire have fiery personalities and are known for accomplishing much in a short time. They create and destroy things with equal efficiency. They are passionate but lack commitment. They can be undependable and self-centered.
+
+* +1 bonus to [[[Deception]]], [[[Diplomacy]]], and [[[Intimidate]]] skill checks
+* +1 bonus to damage rolls (1/2 character level round/day; free action)
+* use [[[horoscope]]] as a spell-like ability (1/week) at noon
+* -2 penalty to caster checks, -1 penaly to [[[Athletics]]] skill checks, full defense bonus is halved
+-----
+**2 — The Mountain — (“Jabal”)**
+Those born under the sign of The Mountain have calm personalities and are known for thinking things over for a long time. They contemplate rather than create and are great scholars. They are quiet and shy but dedicated. They can be boring and indecisive.
+* +1 bonus to [[[Knowledge]]] skill checks
+* +1 natural bonus to armor class (1/2 character level rounds/day; immediate action)
+* use [[[horoscope]]] as a spell-like ability (1/week) when on a natural height-of-land
+* -2 to initiative, -1 to [[[Acrobatics]]] skill checks, aid another bonus is halved
+-----
+3 — The Wave — (“Mawja”)
+Those born under the sign of The Wave are eminently changeable and are known for looking at the issue from all sides. The adapt to the situation rather than attempt to change it and are great critics. They go with the flow and tend to do what others expect. They can be passive and ineffectual.
+•
++1 bonus to Handle Animal, Perception, and Survival skill checks
+•
++1 bonus CMD (1/2 character level rounds/day; immediate action)
+4
+•
+use horoscope as a spell-like ability (1/week) at dusk or dawn
+•
+-2 penalty to CMB, -1 penalty to Deception checks, -1 penalty to CMD to resist demoralization.
+4 — The Wind — (“Yunfakh”)
+Those born under the sign of The Wind are flighty and open-minded and know a lot of everything a little bit. They move from one issue to another and are jacks-of-all trades. They never stop learning and moving and are friends to all. They can be unfocused and frustrating.
+•
++1 bonus to Acrobatics, Escape Artist, and Ride skill checks
+•
++5 ft. to your base movement speed
+•
+use horoscope as a spell-like ability (1/week) in a breezy place
+•
+-1 penalty to Will saves, -1 penalty to Perception skill checks
+The Beings
+Being signs are humanity defined in all of its aspects, concerned with the legacy of the individual and how to manipulate the cosmos in a way that mere mortals see fit. Beings are moody, complicated, exciting, progressive and mercurial.
+5 — The Child — (“At’fal”)
+Those born under the sign of The Child are considered special and sacred, born to end conflict and bring new beginnings. They see everything with new, fresh eyes and bring an innocent perspective. They can be naïve and over-trusting.
+•
++1 skill Point per level
+•
+Diplomacy always class skill, if your class grants Diplomacy as a class skill you gain a +1 bonus to Diplomacy instead
+•
+use horoscope as a spell-like ability (1/week) after you fail a save or take damage
+•
+-1 to Reflex saves, -1 penalty to Sense Motive skill checks
+6 — The Sheik — (“Shayk”)
+Those born under the sign of The King believe themselves born to rule, or at least dominate their chosen field. They are confidence personified and are considered blessed and chosen by destiny. They can be arrogant and prideful.
+5
+•
++1 bonus on Fort/Ref/Will (randomly determined) when the sign is selected
+•
++1 bonus to attack rolls or caster checks (1/2 character level rounds/day; immediate action)
+•
+use horoscope as a spell-like ability (1/week) after a successful save or critical hit
+•
+-1 penalty to Knowledge skill checks, flanking bonus is halved
+7 — The Dancer — (“Raqisa”)
+Those born under the sign of The Dancer are in tune with all of the senses, are creatures of sensation, perception and empathy. They are desirable, whether beautiful or not, and have instinctual knowledge of psychology. They rarely have practical natures.
+•
++1 bonus to Reflex saves, +1 bonus to Perception checks
+•
++1 to dodge AC (1/2 character level rounds/day; immediate action)
+•
+use horoscope as a spell-like ability (1/week) just before sleep
+•
+-1 penalty to Acrobatics and Escape Artist skill checks, cannot aid another
+8 — The “Squid-Man” — (“Ktulu”)
+The true name of “The Squid-Man” is rarely and fearfully spoken, as Ktulu was leader of the Great Invasion of interstellar beings. Those born under this sign are alien in behaviour, intelligent in an unfathomable way, and have intuitive understanding of unusual phenomena. They are hard to get to know and creepy.
+•
+gain a bonus Magic trait, can take two Magic, Faith, or Religion traits
+•
++1 bonus to Will saves
+•
+use wrenching scream as a spell-like ability (1/week)
+•
+-1 penalty Handle Animal and Use Magic Device skill checks, all morale bonuses are halved
+The Beasts
+Beasts occupy the middle ground between Beings and Elements, living creatures with senses and agenda, but essentially different from humanoids. Beasts embody the “Other” of intelligent life, a mortal (but less mortal) point of view that suggest instinct over innovation, reflex over reason.
+6
+9 — The Dragon — (“Tanin”)
+Those born under the sign of The Dragon are the leaders of the Beast signs, and embody their ethos of intelligent instinct, born to know and intrinsically powerful. Those born under this sign are aggressive and ruthless, vigilant and cunning. They can be greedy and lazy.
+•
++1 to Fort saves
+•
+reroll an attack roll or skill check (1/day)
+•
+use horoscope as a spell-like ability (1/week) when holding gold or gems worth 100 gp or more
+•
+Rolling a natural 1 causes you to be dazed for 1 round (1/day); this cannot be rerolled
+10 — The Sphinx — (“Al’Hul”)
+Those born under the sign of The Sphinx seem old before their time, or even timeless, seeming to enjoy observing as much as participating. They are acquisitive, often see relationships as possessions and have good memories. They can be cold and uncaring.
+•
+Gain a bonus general feat
+•
+reroll a saving throw (1/day)
+•
+use horoscope as a spell-like ability (1/week); you start play with a free horoscope table
+•
+-1 penalty to Deception and Intimidate skill checks, you cannot take Religion or Social traits
+11 — The Unicorn — (“Alqarn”)
+Those born under the sign of The Sphinx are inherently warm and caring, or at least have strong feelings of protection for those they love. They think mostly of the common good, the caring solution. They can be judgemental and vain.
+•
++1 to Diplomacy, Handle Animal, and Use Magic Device skill checks
+•
+use detect thoughts as a spell-like ability (1/day)
+•
+use horoscope as a spell-like ability (1/week) when you touch a creature not of your type
+•
+-1 penalty to attacks of opportunity, -1 penalty to CMD
+12 —The Roc — (“Rukh”)
+Those born under the sign of The Roc are noble and aloof, always looking
+7
+to the future and even greater vistas and endeavours. They see day to day endeavours as a chore, and constantly seek to better themselves and their situation. They can be gruff and dismissive.
+•
++1 bonus to Athletics, Intimidate, and Sap skill checks
+•
++1 bonus to initiative
+•
+use horoscope as a spell-like ability (2/month)
+•
+-1 penalty to Heal and Survival skill checks, -1 penalty to CMB
