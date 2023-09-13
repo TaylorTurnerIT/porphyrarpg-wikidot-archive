@@ -61,53 +61,37 @@ Those born under the sign of The King believe themselves born to rule, or at lea
 * use [[[horoscope]]] as a spell-like ability (1/week) after a successful save or critical hit
 * -1 penalty to [[[Knowledge]]] skill checks, flanking bonus is halved
 -----
-7 — The Dancer — (“Raqisa”)
+**7 — The Dancer — (“Raqisa”)**
 Those born under the sign of The Dancer are in tune with all of the senses, are creatures of sensation, perception and empathy. They are desirable, whether beautiful or not, and have instinctual knowledge of psychology. They rarely have practical natures.
-•
-+1 bonus to Reflex saves, +1 bonus to Perception checks
-•
-+1 to dodge AC (1/2 character level rounds/day; immediate action)
-•
-use horoscope as a spell-like ability (1/week) just before sleep
-•
--1 penalty to Acrobatics and Escape Artist skill checks, cannot aid another
-
-8 — The “Squid-Man” — (“Ktulu”)
+* +1 bonus to Reflex saves, +1 bonus to Perception checks
+* +1 to dodge AC (1/2 character level rounds/day; immediate action)
+* use [[[horoscope]]] as a spell-like ability (1/week) just before sleep
+* -1 penalty to [[[Acrobatics]]] and Escape Artist skill checks, cannot aid another
+-----
+**8 — The “Squid-Man” — (“Ktulu”)**
 The true name of “The Squid-Man” is rarely and fearfully spoken, as Ktulu was leader of the Great Invasion of interstellar beings. Those born under this sign are alien in behaviour, intelligent in an unfathomable way, and have intuitive understanding of unusual phenomena. They are hard to get to know and creepy.
-•
-gain a bonus Magic trait, can take two Magic, Faith, or Religion traits
-•
-+1 bonus to Will saves
-•
-use wrenching scream as a spell-like ability (1/week)
-•
--1 penalty Handle Animal and Use Magic Device skill checks, all morale bonuses are halved
-
+* gain a bonus Magic trait, can take two Magic, Faith, or Religion traits
+* +1 bonus to Will saves
+* use [[[wrenching scream]]] as a spell-like ability (1/week)
+* -1 penalty [[[Handle Animal]]] and [[[Use Magic Device]]] skill checks, all morale bonuses are halved
+-----
 ++ The Beasts
 Beasts occupy the middle ground between Beings and Elements, living creatures with senses and agenda, but essentially different from humanoids. Beasts embody the “Other” of intelligent life, a mortal (but less mortal) point of view that suggest instinct over innovation, reflex over reason.
-
-9 — The Dragon — (“Tanin”)
+-----
+**9 — The Dragon — (“Tanin”)**
 Those born under the sign of The Dragon are the leaders of the Beast signs, and embody their ethos of intelligent instinct, born to know and intrinsically powerful. Those born under this sign are aggressive and ruthless, vigilant and cunning. They can be greedy and lazy.
-•
-+1 to Fort saves
-•
-reroll an attack roll or skill check (1/day)
-•
-use horoscope as a spell-like ability (1/week) when holding gold or gems worth 100 gp or more
-•
-Rolling a natural 1 causes you to be dazed for 1 round (1/day); this cannot be rerolled
-
-10 — The Sphinx — (“Al’Hul”)
+* +1 to Fort saves
+* reroll an attack roll or skill check (1/day)
+* use [[[horoscope]]] as a spell-like ability (1/week) when holding gold or gems worth 100 gp or more
+* Rolling a natural 1 causes you to be dazed for 1 round (1/day); this cannot be rerolled
+-----
+**10 — The Sphinx — (“Al’Hul”)**
 Those born under the sign of The Sphinx seem old before their time, or even timeless, seeming to enjoy observing as much as participating. They are acquisitive, often see relationships as possessions and have good memories. They can be cold and uncaring.
-•
-Gain a bonus general feat
-•
-reroll a saving throw (1/day)
-•
-use horoscope as a spell-like ability (1/week); you start play with a free horoscope table
-•
--1 penalty to Deception and Intimidate skill checks, you cannot take Religion or Social traits
-
+* Gain a bonus general feat
+* reroll a saving throw (1/day)
+* use [[[horoscope]]] as a spell-like ability (1/week); you start play with a free horoscope table
+* -1 penalty to [[[Deception]]] and [[[Intimidate]]] skill checks, you cannot take Religion or Social traits
+-----
 11 — The Unicorn — (“Alqarn”)
 Those born under the sign of The Sphinx are inherently warm and caring, or at least have strong feelings of protection for those they love. They think mostly of the common good, the caring solution. They can be judgemental and vain.
 •
