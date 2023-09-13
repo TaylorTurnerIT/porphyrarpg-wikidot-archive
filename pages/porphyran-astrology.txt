@@ -92,26 +92,16 @@ Those born under the sign of The Sphinx seem old before their time, or even time
 * use [[[horoscope]]] as a spell-like ability (1/week); you start play with a free horoscope table
 * -1 penalty to [[[Deception]]] and [[[Intimidate]]] skill checks, you cannot take Religion or Social traits
 -----
-11 — The Unicorn — (“Alqarn”)
+**11 — The Unicorn — (“Alqarn”)**
 Those born under the sign of The Sphinx are inherently warm and caring, or at least have strong feelings of protection for those they love. They think mostly of the common good, the caring solution. They can be judgemental and vain.
-•
-+1 to Diplomacy, Handle Animal, and Use Magic Device skill checks
-•
-use detect thoughts as a spell-like ability (1/day)
-•
-use horoscope as a spell-like ability (1/week) when you touch a creature not of your type
-•
--1 penalty to attacks of opportunity, -1 penalty to CMD
-
-12 —The Roc — (“Rukh”)
-Those born under the sign of The Roc are noble and aloof, always looking
-7
-to the future and even greater vistas and endeavours. They see day to day endeavours as a chore, and constantly seek to better themselves and their situation. They can be gruff and dismissive.
-•
-+1 bonus to Athletics, Intimidate, and Sap skill checks
-•
-+1 bonus to initiative
-•
-use horoscope as a spell-like ability (2/month)
-•
--1 penalty to Heal and Survival skill checks, -1 penalty to CMB
+* +1 to [[[Diplomacy]]], [[[Handle Animal]]], and [[[Use Magic Device]]] skill checks
+* use [[[detect thoughts]]] as a spell-like ability (1/day)
+* use [[[horoscope]]] as a spell-like ability (1/week) when you touch a creature not of your type
+* -1 penalty to attacks of opportunity, -1 penalty to CMD
+-----
+**12 —The Roc — (“Rukh”)**
+Those born under the sign of The Roc are noble and aloof, always looking to the future and even greater vistas and endeavours. They see day to day endeavours as a chore, and constantly seek to better themselves and their situation. They can be gruff and dismissive.
+* +1 bonus to [[[Athletics]]], [[[Intimidate]]], and [[[Sap]]] skill checks
+* +1 bonus to initiative
+* use [[[horoscope]]] as a spell-like ability (2/month)
+* -1 penalty to [[[Heal]]] and [[[Survival]]] skill checks, -1 penalty to CMB
