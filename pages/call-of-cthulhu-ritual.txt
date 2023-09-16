@@ -5,15 +5,14 @@ title:Call Of Cthulhu Ritual
 **Casting Time** 10 minutes
 __Requirements__
 To call upon the dread powers of Cthulhu, you must chant before a carved idol of Cthulhu worth at least 900 gp- this item collapses into dust after the ritual is held. The ritual must be performed when the stars are right, (determined by starsight or planetarium spells, 1 in 144 chance per night).
-Challenges
-The King in Yellow does not tolerate the influence of Cthulhu on the world of Porphyra. Any creatures attempting to contact Cthulhu will be attacked by 1d4 byakhee.
+__Challenges__
+The King in Yellow does not tolerate the influence of Cthulhu on the world of Porphyra. Any creatures attempting to contact Cthulhu will be attacked by 1d4 [[[byakhee]]].
 Additionally, the ritualist suffers 1 point of Wisdom drain.
-Practice
+__Practice__
 Upon completion of the ritual, the caster gains the following permanent abilities:
-d12
-Effect
-1-2
-touch of the sea (at will)
+
+||~ d12||~ Effect||
+||1-2||[[[touch of the sea]]] (at will)||
 3-4
 Call 1d8+12 deep ones who obey until death
 5
