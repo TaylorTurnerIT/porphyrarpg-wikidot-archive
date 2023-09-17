@@ -1,0 +1,26 @@
+title:Manifest Zodiac
+**Manifest Zodiac**
+Conjuration [elf, qaritat, orc, zendiqi]
+**Level** 7 (exotic)
+**Casting Time** 1 round
+**Components** V, S, M (a horoscope inked in powdered gems, 1 000 gp value)
+**Range** close (10 ft./2 levels)
+**Effect** higher level spell/summon effect
+**Duration** 1 round/2 levels or as indicated
+**Saving Throw** as spell
+**Spell Resistance** no
+
+This spell summons the essence of an astrological sign to do the bidding of the caster. The results are generally more powerful than the spell level would indicate (but still have saving throws as a 7th level spell as duration as indicated), but are somewhat unpredictable, subject to the whims of the star-paths themselves. Range is as above. When the spell is cast, roll d12:
+||~ d12||~ Qaritat||~ Spell Effect||
+||1||The Wind||[[[whirlwind]]]||
+||2||The Wave||[[[tsunami]]] (2 rounds)||
+||3||The Mountain||[[[earthquake]]] (1 round)||
+||4||The Bonfire||[[[incendiary cloud]]]||
+||5||The Sheik’s Tulwar||heightened [[[blade barrier]]] (7th level)||
+||6||The Squid-Man||[[[frightful presence]]] (1 minute)||
+||7||The Child||[[[euphoric tranquility]]]||
+||8||The Dancer||[[[Roshal’s irresistible dance]]]||
+||9||The Dragon||[[[summon monster VII]]] [[[[summons a [[[juvenile green dragon]]] (desert, forest, jungle, plains), [[[young adult white dragon]]] (arctic, mountains, hills, underground, urban) or a [[[juvenile imperial sea dragon]]] (marine, marsh)]]]]||
+||10||The Sphinx||[[[summon monster VII]]] (summons an [[[androsphinx]]])||
+||11||The Unicorn||[[[summon monster VII]]] (summons a [[[karkadaan]]])
+||12||The Roc||[[[summon monster VII]]] (summons a roc)||
