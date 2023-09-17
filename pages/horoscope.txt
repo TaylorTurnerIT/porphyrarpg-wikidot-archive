@@ -1,0 +1,26 @@
+title:Horoscope
+**Horoscope**
+Divination [qaritat, rune]
+**Level** 0 (simple)
+**Casting Time** 1 round
+**Components** V, F (horoscope chart)
+**Range** close (10 ft./level)
+**Target** 1 willing humanoid or monstrous humanoid
+**Duration** 24 hours
+
+Armed with a tome of astrological alignments, this spell enables a spellcaster to perform a horoscope on a willing target who has told them their birth sign. A horoscope can only be cast on an individual once per day. When the horoscope is performed, roll on the table below. {*Note that the text of these can be changed to suit the GM’s whim, but should remain with 1 negative and 1 ineffectual horoscope}
+
+||~ d%||~ Horoscope||
+||01-08||Your forceful personality will grant you respect and romance. (+2 to one Charisma-based skill or ability check)||
+||09-16||Taking the advice of those around you will advance your agenda (+2 to one Wisdom-based skill or ability check)||
+||17-24||Seeking the knowledge of the Sphinx is the highest avocation that will call you today. (+2 to one Intelligence-based skill or ability check)||
+||25-32||The dusty tides of Atuma pull at your physical form, guard your health (-1 to the next relevant Fortitude save)||
+||33-40||Today is the day for you to attempt something meaningful, no matter what setbacks you encounter on the journey (reroll 1 die today)||
+||41-48||You will become favored by The Dancer among the stars by helping someone less fortunate than you (+2 to the next Aid Another check you make, +3 to the bonus)||
+||49-56||If you wonder what your future holds, then you just might be ready. Come to peace with the fact that you can’t win every battle, but you can always do your best. (+2 to one attack roll today, but not if you act before your opponent)||
+||57- 64||When Jinaath conjuncts in retrograde with Limnar, all ascending principles will be dominant, unless they are occluded. (Nothing whatsoever)||
+||65-72||The coalition of Cendara and Bora in a glittering duality suggest material wealth will soon come your way. (1d12 gp or equivalent comes into target’s possession today)||
+||73-80||It is true that your Quaqualog is illuminating, which means that you should keep sight of people that are of the sign of the Sheik, which are as likely as not to break your heart. (+1 to your next relevant Will save today.)||
+||81-88||Tanin and Rukh are at war in the star and in your life. Beware dangers physical and metaphysical. (add +2 to one damage roll today; the next damage to you after this adds +2)||
+||89-96||The Bonfire, the Wind, the Wave and the Mountain swirl about you, bestowing blessing upon you. (Apply 1d4 resistance to the elements, each point roll d4 and apply to fire, electricity, cold or acid.)||
+||97-00||Planetary Alignment: apply two horoscopes.||
