@@ -11,6 +11,7 @@ Conjuration [elf, qaritat, orc, zendiqi]
 **Spell Resistance** no
 
 This spell summons the essence of an astrological sign to do the bidding of the caster. The results are generally more powerful than the spell level would indicate (but still have saving throws as a 7th level spell as duration as indicated), but are somewhat unpredictable, subject to the whims of the star-paths themselves. Range is as above. When the spell is cast, roll d12:
+
 ||~ d12||~ Qaritat||~ Spell Effect||
 ||1||The Wind||[[[whirlwind]]]||
 ||2||The Wave||[[[tsunami]]] (2 rounds)||
