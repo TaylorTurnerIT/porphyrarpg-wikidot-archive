@@ -1,0 +1,15 @@
+title:Planetarium
+**Planetarium**
+Illusion [qaritat]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+**Effect** 15-ft.-radius spherical projection of night sky
+**Duration** concentration + 3 rounds
+**Saving Throw** none
+**Spell Resistance** Will disbelief (harmless)
+
+You project an image of the night sky based on your current location and the local time, allowing you to observe the heavens and all of its celestial bodies and features even during the daytime, indoors, or underground. Anyone within the planetarium’s sphere can see the projection, though outside of the sphere the image becomes grainy and indistinct.
+
+Casting a [[[horoscope]]] while a planetarium spell is in effect allows the caster to add or subtract 2% from the horoscope die roll.
