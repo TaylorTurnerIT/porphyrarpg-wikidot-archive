@@ -1,0 +1,27 @@
+title:Embody Zodiac
+**Embody Zodiac**
+Transmutation (qaritat)
+**Level** 3 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, M/F (see below)
+**Range** close (10 ft./level)
+**Target** 1 humanoid or monstrous humanoid of less than 7 HD
+**Duration** 1d6+1 rounds
+**Saving Throw** Will negates (harmless)
+**Spell Resistance** yes (harmless)
+
+A recipient of this spell is possessed by the spirit of their qaritat sign of the Porphyran zodiac, which changes their appearance to reflect their sign. A tome of horoscopy can be used as a focus for the spell, or a set of horoscope charts worth 25 gp can be expended casting the spell, as a material component. After the spell is cast, the target is dazed on their turn, invoking the power of the qaritat by reciting the mantra of the sign. If a target’s sign is not known, roll it randomly d12 on the spot. A All damage and melee effects are as a natural primary attack, though they add damage to weapon attacks as well. Note that the power in the embodied zodiac cannot be “turned off”! An individual cannot be the recipient of embody zodiac more than once in a 24 hour period.
+
+||~ Sign||~ Effect||
+||Bonfire||+1d6 fire damage, resist fire 5||
+||Mountain||+1d6 acid damage, resist acid 5||
+||Wave||+1d6 cold damage, resist cold 5||
+||Wind||+1d6 electricity damage, resist electricity 5||
+||Child||touch grants +2 to saves for target, SR = (AC Value + Cha modifier)||
+||Sheik||attacks demoralize, [[[sanctuary]]] effect (Will DC 12)||
+||Dancer||touch inflicts [[[confusion]]] (Will DC 12), +2 dodge bonus||
+||Squid||attacks sicken (Fort DC 12), immune to confusion||
+||Dragon||+1d3 bonus to hit (roll each round), +1 natural armor bonus||
+||Sphinx||+1 to DC of spells and supernatural abilities, +1 to saving throws||
+||Unicorn||touch heals 1d6+1 hp, fast healing 1||
+||Roc||+1d6 slashing damage; DR 2/—||
