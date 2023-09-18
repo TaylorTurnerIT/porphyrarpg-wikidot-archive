@@ -1,0 +1,8 @@
+title:Illuminated Tome Of Horoscopy
+**Illuminated Tome of Horoscopy (DC 18)**
+Faint enchantment (qaritat); **CL** 3rd
+**Slot** none; **Price** 2,000 gp; **Weight** 4 lbs.
+__Description__
+This gaudy tome, richly decorated and illustrated, allows perfection of the astrologer’s art. The owner adds the horoscope spell to their spell list and spell book, and can, three times per day, choose to do either of the following: apply two [[[horoscopes]]] to a target, as though they had roll 00, or select a specific horoscope of their choice to apply to a target. An illuminated tome of horoscopy gains +4 to [[[Spellcraft]]] checks to identify any of the magic items with the qaritat descriptor.
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level mind spell; **Cost** 1,000 gp, 200 craft
