@@ -1,6 +1,6 @@
 title:Chalkost
 **Chalkost (CR 4)**[[footnote]] [[[Inner Sea Gods]]] [[/footnote]]
-Medium [[[outsider]]] ([[[shapechanger]]])
+Medium [[[outsider]]]
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 19
 __Defense__
 **AC** 16, flat-footed 16; **SR** 16 
@@ -28,7 +28,7 @@ __Special Abilities__
 **Dwarf Blood (Ex)** A chalkost counts as a dwarf for any effect related to race, and has the hardy, slow and steady, and stability dwarven racial traits.
 **Shock Cestus (Su)** As a free action, a chalkost can summon or dismiss a masterwork cestus on one of its hands. While wielded by the chalkost, the cestus deals an extra 1d6 points of electricity damage on a successful hit. If the cestus is given away or taken, the chalkost loses this ability until it reclaims its weapon.
 __Ecology__
-**Environment** any (Celestial Tower)
+**Environment** Realms Beyond (Celestial Tower)
 **Organization** solitary, pair, or team (3–5)
 **Treasure Value** masterwork cestus, 850 gp
 
