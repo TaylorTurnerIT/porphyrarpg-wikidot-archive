@@ -1,0 +1,10 @@
+title:Extraterrestrial Born
+**Extraterrestrial Born**
+You were born on another planet in the Porphyran system, one of Bora, Atuma, Junaath, or Quaqualog, or one of their moons. Your coming to Porphyra is a mystery to be unfolded…
+**Prerequisite:** 1st level character, no ranks in [[[Knowledge]]] (geography, history, nobility)
+**Benefit:** You gain the extraterrestrial subtype. You gain an additional +1 to an ability score that your race starts with as a bonus. You also gain an ability based on your planet of origin:
+* **Bora** fast healing 1 in sunlight, to a maximum per day equal to your Constitution
+* **Atuma** [[[rusting grasp]]] as a spell-like ability once per day
+* **Jinaath** [[[air walk]]] as a spell-like ability once per day, on self only
+* **Quagalog** resist cold 5 (stacks), swim speed 30
+**Drawback:** The benefits of this feat are lost upon the character reaching 6th level unless they return to their home planet. At this point, you may gain ranks in the [[[Knowledge]]] categories above.
