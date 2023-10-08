@@ -21,6 +21,25 @@ Oread player characters are defined by class levels- they do not possess racial 
 * **Stone Magic (Sp):** If you have a spell list, you have access to all spells with the earth descriptor and cast them at +1 caster level.
 * **Languages:** You begin play speaking Old Porphyran and Terran. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Auran, Common, Ignan, and Koinkin.
 -----
+**Alternative Racial Characteristic**
+The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above.
+
+**Child of Dirt:** Descended from the court of Enor Ashlord, Emir of the Verdant Realm, you are one with the fertile soil. You have access to all spells with the plant descriptor and can cast [[[entangle]]] as a spell-like ability once per day (caster level equals your hit dice).
+This replaces stone magic and spell like ability.
+
+**Marunite Ancestor:** Your gem-like skin has reflective properties. You have a +2 racial bonus to AC vs. ray attacks, and can deflect a ray attack once per day as if you possessed the [[[Deflect Arrows]]] feat.
+This replaces stone magic.
+
+**Oread Gem Magic:** By sacrificing the perfection of gems, you can increase your magical power. You can use a 50 gp gem to increase the DC of a saving throw of an earth descriptor spell you cast by 1, or add 1d6 to the damage dealt by the spell.
+This replaces spell-like ability.
+
+**Sapper:** The skills of the war engineers are still passed down in your family. You gain a +1 racial bonus to [[[Disable Device]]] and [[[Knowledge]]] (engineering). Both skills are class skills for you.
+This replaces hatred of angels.
+
+**Stone-Warrior:** You shall not be moved, as the mountains are not moved. You gain a +2 bonus on combat maneuver checks made to bull rush or overrun an opponent.
+This replaces elemental resistance.
+
+-----
 **Race Traits**
 [[module ListPages category="*" order="title" perPage="150" tags="race-trait +oread" separate="no"]]
 * [[[%%name%%|%%title%%]]]
