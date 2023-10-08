@@ -20,7 +20,24 @@ Ifrit player characters are defined by class levels- they do not possess racial 
 * **Memories of War (Ex):** You can choose one of [[[elf]]], [[[orc]]], or [[[human]]] subtypes. You gain a +4 dodge bonus against the chosen subtype.
 * **Spell-Like Ability (Sp):** You can use [[[dancing lights]]] 1/day as a spell-like ability (caster level equals your Hit Dice).
 * **Languages:** You begin play speaking Old Porphyran and Ignan. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Auran, Common, Koinkin and Terran.
+-----
+**Alternate Racial Characteristics**
+The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above.
 
+**Desert Mirage (Ex):** Like smoke, like the burning of the dew in the morning, you can travel unseen. You gain a +2 racial bonus to [[[Stealth]]] checks.
+This replaces fire in the blood.
+
+**Efreeti Child (Sp):** As an abandoned spawn-descendant of Firelord Mal’Eket, you can assume the size of a giant! You can use [[[enlarge person]]] as a spell-like ability once per day, using your character level as your caster level.
+This replaces spell-like ability and fire magic.
+
+**Heart Aflame (Ex):** You cannot stand still, you are like a flame in a windstorm… You gain a +2 racial bonus to initiative.
+This racial characteristic replaces elemental resistance.
+
+**Touch of Flame (Ex; fire):** The flame within cannot be contained in your body. Your unarmed attacks deal 1 additional point of fire damage. You are considered proficient with unarmed attacks.
+This replaces fire magic.
+
+**Warm-Hearted (Ex):** The hatred of eons ago has burned out, leaving a warm coal for all peoples. You gain [[[Diplomacy]]] as a class skill, and if you already have [[[Diplomacy]]] as a class skill you gain a +1 racial bonus bonus to Diplomacy checks. When you attempt to change a creature’s attitude with a [[[Diplomacy]]] check and fail by 5 or more, you can try to influence the creature a second time even if 24 hours have not passed.
+This replaces hatred of angels and memories of war.
 -----
 **Race Traits**
 [[module ListPages category="*" order="title" perPage="150" tags="race-trait +ifrit" separate="no"]]
