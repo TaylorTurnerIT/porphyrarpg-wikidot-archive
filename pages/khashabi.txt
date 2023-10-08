@@ -20,3 +20,20 @@ Khashabi player characters are defined by class levels- they do not possess raci
 * **Rooted (Ex):** You excel at bracing yourself on the earth, you gain a +4 racial bonus to your Combat Maneuver Defense against combat manuevers that change your position while you stand on the ground.
 * **Spell-Like Ability (Sp):** Once per day you can use [[[enlarge person]]] as a spell-like power. Your caster level is equal to your hit dice.
 * **Languages:** You begin play speaking Old Porphyran and Arboreal. If you have high Intelligence, you can choose from the following languages to speak as bonus languages: Aquan, Auran, Common, Ignan, Koinkin, Sylvan and Terran.
+-----
+**Alternative Racial Characteristics**
+The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above
+**Limblithe (Ex):** More like a sapling than a tall timber, you move with the grace of the wind in the trees. You have a base speed of 30.
+This replaces tree-slow and bark-skin.
+
+**Radiant Magic (Sp):** If you have a spell list, you have access to all spells with the [[[radiant]]] descriptor and cast them at +1 caster level.
+This replaces spell-like ability.
+
+**Splinter Strike (Ex):** You are proficient in unarmed strikes and they have a threat range of 19-20.
+This replaces bark-skin.
+
+**Sun-Heal (Su):** Once per day, in full sunlight, you can spend a full-round action to heal 1d8 damage + your Charisma modifier.
+This replaces hatred of angels and memories of war.
+
+**Vengeance of Axes (Ex):** As your treant cousins fell to the axe, so shall the axemen fall… You gain +1 racial bonus to hit with any weapon from the axe weapon group.
+This replaces one with the trees and rooted.
