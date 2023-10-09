@@ -19,6 +19,25 @@ Undine player characters are defined by class levels- they do not possess racial
 * **Water Magic (Sp):** If you have a spell list, you have access to all spells with the water descriptor and cast them at +1 caster level.
 * **Languages:** You begin play speaking Old Porphyran and Aquan. If you have a high Intelligence score you can choose from the following: Arboreal, Auran, Common, Ignan, Koinkin, and Terran
 -----
+**Alternative Racial Characteristics**
+The following alternate racial traits may be selected in place of one or more of the standard racial traits above.
+
+**Aquamancer (Ex):** You have been born into the insular caste of Aquamancers from the city of Freeport. You gain a +2 racial bonus on caster checks.
+This replaces hatred of angels.
+
+**Kin of the Tyrant (Su; Con; cold):** Your ancestors served the Ice Tyrant in battles against the enemy. Once per day, as a standard action, you breathe a 15 ft. cone of frigid air that deals 1d6 points of cold damage. Creatures affected area may make a Reflex saving throw for half damage.
+This replaces spell-like ability and water magic.
+
+**Lakeminded (Ex):** An undine scout patrols all bodies of water near the camps of the Elementalists. You can sense vibrations in water, granting you [[[blindsense]]] 30 feet against creatures that are touching the same body of water.
+This replaces hatred of angels, memories of war, and water magic.
+
+**Tainted (Ex):** Add ingredients to water, and you can make all matter of poison… You are skilled with poison and never risk accidentally poisoning yourself when applying it to weapons.
+This replaces spell-like ability.
+
+**Waterblood (Ex):** The clean fluid that courses through your veins resists pollution of the body and mind. You gain a +2 bonus to saving throw versus mind and poison effects and poison.
+This replaces elemental resistance and memories of war.
+
+-----
 **Race Traits**
 [[module ListPages category="*" order="title" perPage="150" tags="race-trait +undine" separate="no"]]
 * [[[%%name%%|%%title%%]]]
