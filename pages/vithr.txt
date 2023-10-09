@@ -18,3 +18,21 @@ Vithr player characters are defined by class levels- they do not possess racial 
 * **Metal Magic (Sp):** If you have a spell list, you have access to all spells with the water descriptor and cast them at +1 caster level.
 * **Spell-like Ability (Sp):** Once per day you can cast [[[ironskin]]] as a spell-like ability. Your caster level is equal to your hit dice.
 * **Languages:** You begin play speaking Old Porphyran and Koinkin. If you have high Intelligence, you can choose from the following languages to speak as bonus languages: Aquan, Arboreal, Auran, Common, Ignan, and Terran.
+-----
+**Alternative Racial Characteristics**
+The following alternate racial traits may be selected in place of one or more of the standard racial traits above.
+
+**Arrowspeed:** You gain a +10 foot racial bonus to your speed when using the charge, run, or withdraw actions.
+This replaces elemental resistance.
+
+**Battle Fanatic:** You dream and lust for battle, and cannot be stopped. You add +1 to your combat maneuver defense.
+This replaces elemental resistance, metal magic, and spell-like ability.
+
+**Dense Body:** Flesh of steel and ore, fit for defense and war. You gain a +1 natural armor bonus.
+This replaces spell-like ability.
+
+**Ironmind:** The perils of the flesh mean nothing to you. You gain a +2 bonus to all saves with the fear descriptor.
+This replaces memories of war.
+
+**Metalsmith:** Once per day, you can cause a touched piece of iron or steel to grow into an object weighing up to 10 pounds, such as a sword, crowbar, or light steel shield. This object remains in this form for 10 minutes or until broken or destroyed, at which point it shrinks back to its original size and shape.
+This replaces hatred of angels and memories of war.
