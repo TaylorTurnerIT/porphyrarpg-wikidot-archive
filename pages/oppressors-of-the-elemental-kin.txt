@@ -1,0 +1,15 @@
+title:Oppressors Of The Elemental Kin
+**Oppressors of the Elemental-kin (DC 22)**
+Moderate enchantment; **CL** 7th
+**Slot** none; **Price** 7,000 gp each; **Weight** —
+__Description__
+The oppressors of the elemental-kin are shaped as iconic items connected to the various Lords of the Six Elements, a chisel for the oreads, a ewer (pitcher) for the undines, a pair of hibashi (fireplace tongs) for the ifrits, secateurs (pruning shears) of the khashabi, a crude metal shiv for the vithr, and the uchiwa (paper fan) for the sylphs. Each can cast a specific 0th level spell 7 times per day, but their primary power is, once per week to cast [[[dominate person]]] on a member of the native outsider the item is keyed to, with a DC 16 Will save against the effect. If any elemental-kin possess an oppressor of the elemental-kin of any type, they are shaken for the entire duration of their possession, and 1 minute afterwards.
+The oppossers grant the following spell-like abilities:
+* Chisel—[[[acid splash]]]
+* Ewer—[[[purify food and drink]]]
+* Hibashi—[[[spark]]]
+* Secateurs—[[[flare]]]
+* Shiv—[[[bleed]]]
+* Uchiwa—[[[scent bane]]]
+__Construction__
+[[[Craft Wondrous Item]]], 4th level mind spell, creator must be a zendiqi; **Cost** 3,500 gp, craft 700
