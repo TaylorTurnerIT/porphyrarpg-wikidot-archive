@@ -20,6 +20,24 @@ Sylph player characters are defined by class levels- they do not possess racial 
 * **Spell-Like Ability (Sp):** You can use [[[alter winds]]] 1/day as a spell-like ability (caster level equals your hit dice).
 * **Storm-Blood (Su):** You gain fast healing 2 for 1 round anytime you take electricity damage. A sylph can heal up to 2 points per level per day with this ability, after which it ceases to function.
 * **Languages:** You begin play speaking Old Porphyran and Auran. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Common, Ignan, Koinkin and Terran.
+-----
+**Alternative Racial Characteristics**
+The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above.
+
+**Airship Connections (Ex):** You have connections within the Fourlander Flight guild, and know your way around an airship. You gain a +1 racial bonus to [[[Knowledge]]] (engineering), and can procure a free 1-time round trip journey to any location on Porphyra for your party.
+This replaces memories of war.
+
+**Breeze-kissed (Su):** You are surrounded by swirling winds, gaining a +2 racial bonus to AC against non-magical ranged attacks. You can calm or renew these winds as a swift action. Once per day, you can channel this wind into a single gust, making a bull rush or trip combat maneuver attempt against one creature within 30 feet. Doing so exhausts your breeze-kissed ability for 24 hours.
+This replaces air-magic, spell-like ability, and storm-blood.
+
+**Shadowborn (Ex):** The fanatical followers of Kurofu were well versed in biological warfare, and careful not to become infected themselves. You gain a +2 racial bonus on saving throws against disease, ingested poisons, and becoming nauseated or sickened.
+This replaces storm-blood.
+
+**Whisperwind (Ex):** Like a breath of air, you can move unseen… You reduce the penalty for using Stealth while moving by 5 and can make Stealth checks while running at a –20 penalty.
+This replaces memories of war and spell-like ability.
+
+**Windcaller (Ex):** As a son of Qarryn, you can call the living wind to stay by your side. When summoning a creature of the air subtype, you may increase the spell duration by 2 rounds.
+This replaces hatred of angels.
 
 -----
 **Race Traits**
