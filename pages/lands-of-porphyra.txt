@@ -1,0 +1,4 @@
+title:Lands Of Porphyra
+[[module ListPages category="*" name="a*" order="title" perPage="500" tags="land" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
