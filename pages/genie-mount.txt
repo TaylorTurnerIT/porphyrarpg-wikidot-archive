@@ -3,8 +3,7 @@ title:Genie Mount
 A mount’s abilities are determined by the genie rider’s level and its animal racial traits. //Table: Mount Base Statistics// determines many of the base statistics of the mount. They remain creatures of the animal type for purposes of determining which spells can affect them.
 
 **Table: Mount Base Statistics**
-||~ Level||~ HD||~ BAB||~ Fort||~ Ref||~ Will||~ Skills||~ Feats||~ Natural
-Armor Bonus||~ Str/Dex Bonus||~ Bonus Tricks||~ Special||
+||~ Level||~ HD||~ BAB||~ Fort||~ Ref||~ Will||~ Skills||~ Feats||~ Natural Armor Bonus||~ Str/Dex Bonus||~ Bonus Tricks||~ Special||
 ||1st||1||+1||+2||+2||+0||2||1||+0||+0||1||Link||
 ||2nd||2||+2||+3||+3||+0||4||1||+0||+0||1||—||
 ||3rd||3||+3||+3||+3||+1||6||2||+2||+1||2||Evasion||
