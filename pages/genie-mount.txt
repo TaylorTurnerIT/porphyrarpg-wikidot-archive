@@ -1,0 +1,100 @@
+title:Genie Mount
+**Genie Mounts**
+A mount’s abilities are determined by the genie rider’s level and its animal racial traits. //Table: Mount Base Statistics// determines many of the base statistics of the mount. They remain creatures of the animal type for purposes of determining which spells can affect them.
+
+**Table: Mount Base Statistics**
+||~ Level||~ HD||~ BAB||~ Fort||~ Ref||~ Will||~ Skills||~ Feats||~ Natural
+Armor Bonus||~ Str/Dex Bonus||~ Bonus Tricks||~ Special||
+||1st||1||+1||+2||+2||+0||2||1||+0||+0||1||Link||
+||2nd||2||+2||+3||+3||+0||4||1||+0||+0||1||—||
+||3rd||3||+3||+3||+3||+1||6||2||+2||+1||2||Evasion||
+||4th||4||+4||+4||+4||+1||8||2||+2||+1||2||Ability score increase||
+||5th||5||+5||+4||+4||+1||10||3||+2||+1||2||—||
+||6th||6||+6||+5||+5||+2||12||3||+4||+2||3||Devotion||
+||7th||7||+7||+5||+5||+2||14||4||+4||+2||3||—||
+||8th||8||+8||+6||+6||+2||16||4||+4||+2||3||Ability score increase||
+||9th||9||+9||+6||+6||+3||18||5||+6||+3||4||[[[Multiattack]]]||
+||10th||10||+10||+7||+7||+3||20||5||+6||+3||4||—||
+||11th||11||+11||+7||+7||+3||22||6||+6||+3||4||—||
+||12th||12||+12||+8||+8||+4||24||6||+8||+4||5||Ability score increase||
+||13th||13||+13||+8||+8||+4||26||7||+8||+4||5||—||
+||14th||14||+14||+9||+9||+4||28||7||+8||+4||5||—||
+||15th||15||+15||+9||+9||+5||30||8||+10||+5||6||Improved evasion||
+||16th||16||+16||+10||+10||+5||32||8||+10||+5||6||Ability score increase||
+||17th||17||+17||+10||+10||+5||34||9||+10||+5||6||—||
+||18th||18||+18||+11||+11||+6||36||9||+12||+6||7||—||
+||19th||19||+19||+11||+11||+6||38||10||+12||+6||7||—||
+||20th||20||+20||+12||+12||+6||40||10||+12||+6||7||Ability score increase||
+
+**Level:** This is the character’s genie rider level. The genie rider’s class levels stack with levels of any other classes that are entitled to an mount for the purpose of determining the companion’s statistics.
+
+**HD:** This is the total number of eight-sided (d8) Hit Dice the mount possesses, each of which gains a Constitution modifier, as normal.
+
+**BAB:** This is the mount’s base attack bonus. An mount’s base attack bonus is the same as that of a genie rider of a level equal to the animal’s HD. Mounts do not gain additional attacks using their natural weapons for a high base attack bonus.
+
+**Fort/Ref/Will:** These are the mount’s base saving throw bonuses. A mount has good Fortitude and Reflex saves.
+
+**Skills:** This lists the animal’s total skill ranks. Mounts can assign skill ranks to any skill listed under [[[Animal Skills]]]. If an mount increases its Intelligence to 10 or higher, it gains bonus skill ranks as normal. Mounts with an Intelligence of 3 or higher can purchase ranks in any skill. A mount cannot have more ranks in a skill than it has Hit Dice.
+
+**Feats:** This is the total number of feats possessed by an mount. Mounts should select their feats from those listed under Animal Feats.
+
+**Natural Armor Bonus:** The number noted here is an improvement to the mount’s existing natural armor bonus.
+
+**Str/Dex Bonus:** Add this modifier to the mount’s Strength and Dexterity scores.
+
+**Bonus Tricks:** The value given in this column is the total number of “bonus” tricks that the animal knows in addition to any that the druid might choose to teach it (see the [[[Handle Animal]]] skill for more details on how to teach an animal tricks). These bonus tricks don’t require any training time or [[[Handle Animal]]] checks, and they don’t count against the normal limit of tricks known by the animal. The druid selects these bonus tricks, and once selected, they can’t be changed.
+
+**Special:** This includes a number of abilities gained by mounts as they increase in power. Each of these bonuses is described below.
+* **Link (Ex):** You can handle your mount as a free action, or push it as a move action, even if she doesn’t have any ranks in the [[[Handle Animal]]] skill. The genie rider gains a +4 circumstance bonus on all [[[Handle Animal]]] checks made regarding an mount.
+* **Evasion (Ex):** If a mount is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.
+* **Ability Score Increase (Ex):** The mount adds +2 to one of its ability scores.
+* **Devotion (Ex):** A mount gains a +4 morale bonus on Will saves against enchantment spells and effects.
+* **Multiattack:** A mount gains [[[Multiattack]]] as a bonus feat if it has three or more natural attacks and does not already have that feat. If it does not have the requisite three or more natural attacks, the mount instead gains a second attack with one of its natural weapons, albeit at a –5 penalty.
+* **Improved Evasion (Ex):** When subjected to an attack that allows a Reflex saving throw for half damage, an mount takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.
+-----
+**Animal Skills**
+Mounts can have ranks in any of the following skills: [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Perception]]] (Wis), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis). These skills are class skills. Mounts with an Intelligence of 3 or higher can put ranks into any skill.
+-----
+**Animal Feats**
+Mounts can select from any combat, general or teamwork feat that for which they possess the prerequisites.
+-----
+**Animal Choices**
+Each mount has different starting sizes, speed, attacks, ability scores, and special qualities. All animal attacks are made using the creature’s full base attack bonus unless otherwise noted. Animal attacks add the animal’s Strength modifier to the damage roll, unless it is its only attack, in which case it adds 1-1/2 its Strength modifier. Some have special abilities, such as scent. See Special Abilities for more information on these abilities.
+-----
+**Camel**
+**Size** Large; **Speed** 50 ft.; **AC** +1 natural armor; **Attack** bite (1d4) or spit (ranged attack, target is [[[sickened]]] for 1d4 rounds, range 10 feet); **Ability Scores** Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4; **Special Qualities** [[[low-light vision]]], [[[scent]]].
+
+**4th-Level Advancement**
+**Ability Scores** Str +2, Con +2.
+-----
+**Lion**
+**Size** Medium; **Speed** 40 ft.; **AC** +1 natural armor; **Attack** bite (1d6), 2 claws (1d4); **Ability Scores** Str 13, Dex 17, Con 13, Int 2, Wis 15, Cha 10; **Special Attacks** rake (1d4); **Special Qualities** [[[low-light vision]]], [[[scent]]].
+
+**7th-Level Advancement**
+**Size** Large; **AC** +2 natural armor; **Attack** bite (1d8), 2 claws (1d6); **Ability Scores** Str +8, Dex –2, Con +4; **Special Attacks** [[[grab]]], [[[pounce]]], [[[rake]]] (1d6) .
+-----
+**Horse**
+**Size** Large; **Speed** 50 ft.; **AC** +4 natural armor; **Attack** bite (1d4), 2 hooves* (1d6); **Ability Scores** Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6; **Special Qualities** [[[low-light vision]]], [[[scent]]].
+
+**4th-Level Advancement**
+**Ability Scores** Str +2, Con +2
+@@*@@ This is a secondary natural attack.
+-----
+**Mawgriff**
+**Size** Medium; **Speed** 60 ft.; **AC** +3 natural armor; **Attacks** gore (1d6), 2 hooves* (1d4); **Abilities** Str 12, Dex 15, Con 15, Int 2, Wis 12, Cha 7
+
+**4th-Level Advancement**
+**Size** Large; **AC** +2 natural armor; **Attack** gore (1d8), 2 hooves* (1d6); **Abilities** Str +8, Dex -2, Con +4; **Special Attacks** powerful charge
+@@*@@ This is a secondary natural attack.
+-----
+**Pony**
+**Size** Medium; **Speed** 40 ft.; **AC** +2 natural armor; **Attack** 2 hooves (1d3); **Ability Scores** Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4; **Special Qualities** [[[low-light vision]]], [[[scent]]].
+
+**4th-Level Advancement**
+**Ability Scores** Str +2, Con +2
+-----
+**Wolf**
+**Size** Medium; **Speed** 50 ft.; **AC** +2 natural armor; **Attack** bite (1d6 plus trip); **Ability Scores** Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6; **Special Qualities** [[[low-light vision]]], [[[scent]]].
+
+**7th-Level Advancement**
+**Size** Large; **AC** +2 natural armor; **Attack** bite (1d8 plus trip); **Ability Scores** Str +8, Dex –2, Con +4.
