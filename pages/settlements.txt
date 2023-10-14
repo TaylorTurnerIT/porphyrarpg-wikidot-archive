@@ -101,6 +101,6 @@ Just as a settlement can have unusual qualities, it can also suffer from disadva
 * **Wild Magic Zone:** Due to physical or metaphysical reasons, magic use is unpredictable here.
 -----
 **Sample Settlements**
-[[module ListPages category="*" order="title" perPage="150" tags="settlement" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="settlement2" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
