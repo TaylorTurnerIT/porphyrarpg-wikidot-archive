@@ -1,0 +1,8 @@
+title:Null Gauntlets
+**Null Gauntlets (DC 22)**
+Moderate transmutation; **CL** 7th; **Price** 21,000 gp
+**Slot** hands; **Weight** 3 lb.
+__Description__
+These heavy metallic gauntlets are stiff and adorned with wires and blinking lights. Weapons wielded when wearing them are at -1 to hit, and there is a 10% arcane spell failure chance, as well. With a successful attack or caster check against a construct, the null gauntlets emit a pulse that makes it helpless for up to 7 rounds upon failing a DC 14 Will save. A construct so affected gains a saving throw to negate the effect at the end of each of its turns.
+__Construction__
+[[[Craft Construct]]], [[[disable construct]]]; **Cost** 10,500 gp, 4,200 craft
