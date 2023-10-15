@@ -100,7 +100,12 @@ Just as a settlement can have unusual qualities, it can also suffer from disadva
 * **Polluted:** Due to waste disposal, war, or magical reasons, those who stay there for more than 24 hours suffer a -2 penalty on all Fortitude saves.
 * **Wild Magic Zone:** Due to physical or metaphysical reasons, magic use is unpredictable here.
 -----
-**Sample Settlements**
+**New Sample Settlements**
 [[module ListPages category="*" order="title" perPage="150" tags="settlement2" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Old Sample Settlements**
+[[module ListPages category="*" order="title" perPage="150" tags="settlement" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
