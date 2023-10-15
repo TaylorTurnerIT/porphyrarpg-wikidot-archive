@@ -1,0 +1,19 @@
+title:Mage Nuggets
+**Mage-Nugget**
+An apparently natural phenomena found where subterranean veins of high-grade metallic ore intersect with a porphyrite seam, creating colored crystalline nodules. They detect as magical, but no skill or power short of a commune spell can specify what effect they will have, only trial and error will. Dwarves and gnomes refer to them as frikra as a common term. Their properties are determined by color, and their power is released by licking the stone with a wet tongue or analogous organ as a swift action; the spell power is released on the subsequent round. Each mage-nugget weighs about ½ a pound, has hardness 8 and 1 hit point. They are found in geodes of 1d4 per CR of the party, and the caster level of the effect of the nugget is 1d4, rolled once for the entire batch. Colors and properties are as follows, roll on the table below:
+
+||~ d12||~ Color||~ Property||
+||1||Red||[[[adhesive spittle]]]||
+||2||Orange||[[[cure light wounds]]]||
+||3||Yellow||[[[endure environment]]]||
+||4||Green||[[[enlarge person]]]||
+||5||Blue||[[[reduce person]]]||
+||6||Indigo||[[[keen senses]]]||
+||7||Violet||[[[negate aroma]]]||
+||8||Gold||[[[heightened awareness]]]||
+||9||Silver||[[[body capacitance]]]||
+||10||Copper||[[[ray of sickening]]]||
+||11||Iron||[[[mage armor]]]||
+||12||Clear||[[[blurred movement]]]||
+
+Mage-nuggets are hard to sell, as their properties are difficult to prove without using them. Dwarves and gnomes will pay 50+1d10 gp per nodule, and haggling (DC 15 [[[Diplomacy]]] check) will yield +/- 1d10 more.
