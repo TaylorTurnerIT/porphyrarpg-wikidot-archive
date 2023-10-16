@@ -1,0 +1,34 @@
+title:Alcestus
+**Alcestus (CR 5)**
+Large [[[magical beast]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 22
+__Defense__
+**AC** 17, flat-footed 15
+(+2 Dex, +6 natural, -1 size)
+**HP** 57 (6d10+24)
+**Fort** +9, **Ref** +7, **Will** +5
+**DR** 5/cold iron; **Defensive Abilities** antler point defense; **Resist** acid 10, cold 10, electricity 10
+__Offense__
+**Speed** 50 ft., fly 100 ft.
+**Melee** gore +10 (1d10+5) and 2 hooves +5 (1d8+2)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** antler force blasts, [[[attacks]]] (cold iron)
+**Spell-like Abilities** (CL 6th; caster check +7)
+Constant—[[[pass without trace]]]
+__Statistics__
+**Str** 20, **Dex** 14, **Con** 18, **Int** 10, **Wis** 12, **Cha** 12
+**Base Atk** +6; **CMB** +12; **CMD** 24 (28 vs. trip)
+**Feats** [[[Endurance]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Stealth]]]
+**Skills** [[[Athletics]]] +10, [[[Perception]]] +12, [[[Stealth]]] +7; **Racial Modifiers** +4 [[[Perception]]]
+**SQ** camouflage
+**Languages** Celestial, Sylvan (cannot speak)
+__Ecology__
+**Environment** forest, hills, plains
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Antler Attack and Defense (Su; force)** The antlers of the alcestus absorb the power of the sun during the day. The alcestus’ antlers can destroy two small missiles fired at it per round with beams of force. As a standard action, an alcestus can fire beams of force from its antlers up to 100 ft. that always hit, doing 3d4+3 force damage.
+
+From time to time, a champion of the forest is created in large herbivores with an infusion of celestial blood. Alcesti are larger than their terrestrial cousins, stronger and more intelligent, and bear enormous wings to fly across their chosen domain. Almost as singular as their wings are their antlers; beautiful, perfectly formed and almost crystalline in appearance. These antlers draw in the power of the life-giving sun and allow the alcestus to fire beams of force to repel arrows and dismay hunters that pursue them. There have even been reports of an alcestus destroying some ugly work of greedy humanoids, that would displease the nature gods. Alcesti do not use their force-blast power in melee combat, as they find honor in the fight; they do not participate in regular mating battles of their normal relatives, and never shed their horns.
+
+Said to be beasts sacred to Saren, the Great Warden, alcesti stride through the forests of the Great Green and the Jotun Forest, sometimes wandering into Giant’s Retreat and the Holdfast of the Celestial Parishes. Regarded with awe by most beings in these places, the largest, most silver-haired alcestus is hunted in a ritual festival in a small forest in the Scrublands, the Argo Bush. Competing teams of hunters from near and far pursue the legendary Argo Bull, with the reward of the beast’s crystalline horns, which function as a pair of magical staves, casting magic missile (1 charge) and protection from arrows (2 charges) at caster level 5th.
