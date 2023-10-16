@@ -1,0 +1,35 @@
+title:Backdraft
+**Backdraft (CR 17)**
+Large [[[outsider]]] ([[[air]]], [[[elemental]]], [[[fire]]])
+**Init** 20; **Senses** [[[darkvision]]]; **Notice** 43
+__Defense__
+**AC** 30, flat-footed 24; **SR** 34
+(+6 Dex, +15 natural, -1 size)
+**HP** 275 (22d10+154)
+**Fort** +16, **Ref** +19, **Will** +15
+**DR** 10/[[[porphyrite]]]; **Defensive Abilities** elemental traits; **Immune** electricity, fire
+__Offense__
+**Speed** fly 40 ft.
+**Melee** slam +27/+27/+22/+22 (8d6 fire or electricity damage)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** conflagration, explosion (R-DC 28)
+__Statistics__
+**Str** 10, **Dex** 22, **Con** 25, **Int** 12, **Wis** 14, **Cha** 19
+**Base Atk** +22; **CMB** +29; **CMD** 39
+**Feats** [[[Agile Maneuvers]]], [[[Blind-Flight]]], [[[Combat Reflexes]]], [[[Counter Missile]]], [[[Great Fortitude]]], [[[Quick Flight]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Step Up]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +31, [[[Diplomacy]]] +29, [[[Intimidate]]] +29, [[[Knowledge]]] (nature) +26, [[[Knowledge]]] (planes) +26, [[[Perception]]] +33, [[[Stealth]]] +33
+**SQ** [[[luminous]]] (daylight; 60 ft.)
+**Languages** Auran, Ignan
+__Ecology__
+**Environment** Realms Within ([[[Atmosphaira]]], [[[Ignatius]]])
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Conflagration (Su; fire; Con)** A backdraft can make a combat maneuver check to occupy the same space as up to four Medium or smaller opponents. The opponent is cannot move out of the backdraft without making a successful grapple or Escape Artist check against the backdraft’s CMD. While sharing space, the target suffers 8d6 fire damage per round but may attack the backdraft. All targets outside the backdraft have cover. The backdraft may make additional combat maneuver checks to move and engulf others while dragging along its original target.
+**Explosion (Su; electricity, fire, force; Con)** As a full-round action, a backdraft consumes all the oxygen within a 60 ft. radius. During this round, all opponents within 60 ft. must make a Reflex save or be knocked prone and pulled 10 ft. toward the backdraft. Immediately at the start of the backdraft’s next round, it explodes outward dealing 8d6 fire damage, 8d6 electricity damage, and 8d6 force damage to all creatures within 60 ft. Creatures that are prone receive no save to this damage, while others can make a Reflex save for half damage if they are within a single move of the edge of the explosion radius.
+
+The elemental planes of [[[Atmosphaira]]] and [[[Ignatius]]] are kept separate and non-porous because of simple physics. That much pure air combined with primordial fire would likely set ablaze the substance of the Multiverse, or at the very least, singe it badly. But occasional pores do develop, and the meddling of elemental wizards can bring about a strange para-elemental such as the so-called backdraft. Some puzzlement exists over whether these lethal creatures have a native environment of their own or just surf the fringes of Fire and Air.
+
+Some sages have speculated upon the existence of a Para-Elemental Plane of Ash, an overlapping of the Air and Fire planes. Such a place, inhospitable though it might be, might house several of the things, which would be where they would be summoned from by a foolish magic-user that discovered the right formula.
+
+A backdraft appears as a 10-foot spherical ball of combusting blue gas, surrounded by orbiting jets of multicolored flame. They float constantly above the ground and make little noise, merely the hiss of combusting gas, giving off minimal heat until they wish to start something on fire. The heavy gases that compose the being give it a weight of 500 lbs.
