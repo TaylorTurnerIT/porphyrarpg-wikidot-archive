@@ -1,0 +1,35 @@
+title:Attractor
+**Attractor [Sin-Spider] (CR 4)**
+Large [[[magical beast]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[detect desires]]]; **Notice** 20
+__Defense__
+**AC** 15, flat-footed 14
+(+1 Dex, natural +4)
+**HP** 37 (5d10+10)
+**Fort** +6, **Ref** +5, **Will** +2
+**Defensive Ability** lure charge; **Resist** cold 5 or fire 5
+__Offense__
+**Speed** 20 ft., burrow 20 ft., climb 20 ft., swim 20 ft.
+**Melee** bite +8 (1d8+4 plus [[[grab]]] plus [[[poison]]])
+**Space** 10 ft. **Reach** 5 ft.
+**Special Attacks** attractive lure (W-DC 17), [[[constrict]]] (1d8+4)
+**Spell-like Abilities** (CL 5th; caster check +8)
+At will—[[[detect desires]]] (W-DC 16, see below), [[[ghost sound]]] (Wd-DC 13)
+__Statistics__
+**Str** 17, **Dex** 12, **Con** 14, **Int** 2, **Wis** 14, **Cha** 16
+**Base Atk** +5; **CMB** +9; **CMD** 21 (33 vs. trip)
+**Feats** [[[Ability Focus]]] (attractive lure), [[[Improved Initiative]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Perception]]] +10, [[[Stealth]]] +5
+**SQ** [[[no breath]]]
+__Ecology__
+**Environment** any
+**Organization** solitary, clutch (2-5)
+**Treasure Value** 5d6 gp
+__Special Abilities__
+**Attractive Lure (Su; Cha)** The iridescent organ on an attractor’s back takes on the appearance of that which at least one viewer desires most, such as an attractive member of one’s desired gender, a pile of food or gold, etc. In a dormant state, this is typically what the last victim wanted when the attractor killed it. If the attractor can use its detect desires ability for 3 rounds, one target within range must make a DC 17 Will save at the end of this time or be unable to resist attaining the lure, subjecting itself to shieldless, flat-footed surprise attack from the attractor.
+**Lure Charge (Ex)** If an opponent uses a ranged attack specifically against a hidden attractor’s lure and does damage, the attractor will become enraged and get a free charge attack against that opponent.
+**Attractor Poison (Ex; Con)** Bite—injury; //save// F-DC 14 (4 poison damage), //effect// 1d2 Dex, //cure// 2 consecutive saves
+
+The attractor is an ambush predator that looks like a large, flabby-bodied spider with a distended abdomen, bearing a raised, iridescent organ on its top. Also called ‘sin-spiders’, attractors are not sentient but have a low cunning when it comes to what its prey desires, and the magical abilities to detect what that is. Attractors bury or submerge themselves in whatever medium is handy; water, sand, coins, snow- exposing their abdomens, which resemble a round stone. They can produce magical sounds to draw prey to their location, scan their desires, and then lure them to their doom. If prey is plentiful, a group of attractors will share a hunting space, perhaps with different dormant ‘lures’ presented to maximize feeding success. Attractors adapt well to their surroundings, and either resist fire (to live in deserts or even in large coal-pits) or cold (to live in snowbound locations) and are frequently found in shallow pools or streams. They have even been known to infiltrate garbage dumps and middens by submerging themselves in filth, though otyughs jealously defend their territory against attractors and will fight the beasts ferociously. Attractors are hermaphrodites and lay clutches of 1-6 stonelike eggs every other year; their young are treated as giant crab spiders until they grow their lure organ at about 2 years of age. There have been attempts by various ‘morality’ based religious cults to domesticate sin-spiders as temple guards, with various degrees of success; they will not cooperate unless they can make their kills themselves.
+
+Attractors are found in many parts of Porphyra, in almost every terrain, rural, urban and wilderness. The zendiqi call them al-khadae, deceivers, and warn of them lurking in dunes and at oases, and the sikoyans of the northern tundra name them var-tulipalo, “false fires” as they often appear as such. As for temple guardians, any deity with the Charm or Trickery domain may have attractors lurking somewhere, especially Lyvalia but excepting Aleria, whose church finds the things loathsome.
