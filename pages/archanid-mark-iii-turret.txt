@@ -1,0 +1,32 @@
+title:Archanid Mark III Turret
+**Arachnid Mark III Turret (CR 15)**
+Huge [[[construct]]] ([[[robot]]])
+**Init** 11; **Senses** [[[darkvision]]], [[[tremorsense]]] 120 ft.; **Notice** 37
+__Defense__
+**AC** 32, flat-footed 30; +4 vs. AoO
+(+1 Dex, +1 dodge, +22 natural, -2 size)
+**HP** 230 (20d10+120)
+**Fort** +6, **Ref** +7, **Will** +10
+**DR** 10/adamantine; **Immune** construct traits
+**Vulnerable** critical hits (F-DC 15), electricity
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** slam +27/+27/+22/+22 (2d6+8/17-20)
+**Ranged** electrowebs +22/+22/+17/+17 (entangle + 2d6 electricity; R-DC 20; HP 20)
+**Special Attacks** iterative attacks (electrowebs, slam), [[[targeting]]] (Wis)
+__Statitics__
+**Str** 26, **Dex** 13, **Con** —, **Int** 10, **Wis** 18, **Cha** 1
+**Base Atk** +20; **CMB** +30; **CMD** 41 (57 vs. trip)
+**Feats** [[[Dodge]]], [[[Far Shot]]], [[[Improved Critical]]] (slam), [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Spring Attack]]], [[[Toughness]]], [[[Warning Shot]]], [[[Weapon Focus]]] (slam), [[[Wind Stance]]]
+**Skills** Athletics +31, Perception +27
+**Languages** Common, Xenarth
+__Ecology__
+**Environment** any
+**Organization** solitary, pair, pack (3-6)
+**Treasure Value** none
+__Special Abilities__
+**Electrowebs (Ex)** The Arachnid Mark III Turret can fire four webs each round as if it possess the web special ability except that the webs are technological in nature and electrified to deal 2d6 points of electricity damage to anyone entangled by them.
+
+The Arachnid Mark III Turret is an autonomous robot that is used by some armies to incapacite the enemy before combat is fully engaged. The turret is able to target up to four different enemies each round with its electrowebs.
+
+Arachnid Mark III Turrets have only been seen in the Advent Imperiax. The femanx who rule this technological land did not create these robots but instead they are stolen from one of their extraterrestrial enemies, the xenarthans. So far, incursions by the xenarthani have been minor, as if testing the femanx’s defenses.
