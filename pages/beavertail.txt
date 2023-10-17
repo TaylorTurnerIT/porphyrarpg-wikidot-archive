@@ -1,0 +1,37 @@
+title:Beavertail
+**Beavertail [Bebruzila] (CR 3)**
+Small [[[fey]]]
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 21
+__Defenses__
+**AC** 18, flat-footed 17
+(+3 armor, +4 natural, +1 size)
+**HP** 51 (6d6+30)
+**Fort** +5, **Ref** +5, **Will** +7
+**DR** 5/cold iron; **Resist** cold 5
+**Defensive Abilities** immortal
+__Offense__
+**Speed** 20 ft., fly 20 ft., swim 40 ft.
+**Melee** bite +10 (1d6+3), 2 claws +10 (1d3+3), tail slap +6 (1d4+1 plus [[[dazed]]] [2 rounds])
+**Special Attacks** adamantine teeth
+**Spell-like Abilities (CL 6th, caster check +7)**
+1/day—[[[create food and water]]]
+3/day—[[[enthrall]]] (W-DC 14), [[[mud buddy]]]
+5/day—[[[enhance water]]], [[[mending]]], [[[summon instrument]]]
+__Statistics__
+**Str** 16, **Dex** 10, **Con** 16, **Int** 14, **Wis** 14, **Cha** 14
+**Base Atk** +4; **CMB** +6; **CMD** 16
+**Feats** [[[Improved Natural Attack]]] (bite), [[[Skill Focus]]] ([[[Knowledge]]] [engineering]), [[[Weapon Focus]]] (tail slap)
+**Skills** [[[Athletics]]] +11 (+19 swim), [[[Knowledge]]] (engineering) +11, [[[Knowledge]]] (local) +14, [[[Knowledge]]] (nature) +14, [[[Perception]]] +11, [[[Profession]]] (carpenter) +11, [[[Profession]]] (storyteller) +11, [[[Sense Motive]]] +11; **ACP** -1
+**Languages** Common, Grippli, Sylvan
+**SQ** [[[hold breath]]], enhanced creation, [[[grace]]]
+__Ecology__
+**Environment** forest, marine
+**Organization** pair, lodge (3-10)
+**Treasure Value** mwk artisan’s tools, mwk studded leather armor, 575 gp
+__Special Abilities__
+**Adamantine Teeth (Ex)** The teeth of a beavertail have the same damage-resistance and hardness bypassing qualities of adamantine.
+**Enhanced Creation (Sp)** Beavertail have great skill in making things. They spend no craft points to construct nonmagical items out of wood. They can craft any other item as a cost of 1/2 the number of craft points.
+
+Known by amused humans and giants as “beavertails” due to their close resemblance of the riparian rodent, the industrious fey that call themselves bebruzila in the Sylvan tongue live along forested rivers. They serve at the call of the Faerie Court, acting as intermediaries with agricultural peoples, making them happy and content to get along with the fey. Though they work hard maintaining their wood-lodge houses and keeping rivers and ponds free of debris, beavertails also love to bring happiness to groups of humanoids, in the forms of food, drink and music. At the behest of the Faerie Court, lodges of beavertails organize festivals in the summer season, whereby they entertain local folk and create goodwill among all. One of their favorite events is to offer prizes to those that can catch their small magical mud servants, which they typically used to patch dams and lodges.
+
+Beavertails are native to the Holdfast of the Celestial Parishes and the Great Green, but can be found anywhere that there are forests and rivers. Because they were close allies to the Cormazog Alliance, the bebruzila race suffered much at the hands of the Zendiq Order, as they did not flee before their invasion of the Great Green.
