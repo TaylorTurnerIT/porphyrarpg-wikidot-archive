@@ -15,7 +15,7 @@ __Statistics__
 **Base Atk** +0; **CMB** +0; **CMD** 11 (15 vs. trip)
 **Feats** [[[Iron Will]]]
 **Skills** [[[Athletics]]] +5, [[[Perception]]] +5, [[[Survival]]] +1 (+5 tracking by scent)
-**SQ** [[[combat trained]]], [[[optimism]]]
+**SQ** [[[combat trained]]], optimism
 __Ecology__
 **Environment** forests, plains
 **Organization** solitary, pair, or pack (3-12)
