@@ -1,0 +1,36 @@
+title:Bladeleaf
+**Bladeleaf (CR 1)**
+Tiny [[[fey]]]
+**Init** 18; **Senses** [[[low-light vision]]]; **Notice** 18
+__Defense__
+**AC** 17, flat-footed 12
+(+4 Dex, +1 dodge, +2 size)
+**HP** 25 (3d6+9)
+**Fort** +3, **Ref** +7, **Will** +5
+**Defensive Abilities** [[[immortal]]], [[[natural invisibility]]]; **Immune** poison
+__Offense__
+**Speed** 20 ft., fly 40 ft.
+**Melee** 2 claws +3 (1d2-1)
+**Ranged** mwk longbow +9 (1d4+4/19-20 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** [[[bow mastery]]], leafstorm (R-DC 12)
+__Statistics__
+**Str** 8, **Dex** 18, **Con** 14, **Int** 10, **Wis** 14, **Cha** 12
+**Base Atk** +1; **CMB** -2; **CMD** 12
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]
+**Skills** [[[Knowledge]]] (geography) +6, [[[Knowledge]]] (nature) +6, [[[Perception]]] +8, [[[Sense Motive]]] +8, [[[Stealth]]] +28, [[[Survival]]] +8
+__Ecology__
+**Environment** [[[forest]]], [[[jungle]]]
+**Organization** solitary, circle (2–12), clan (13–40)
+**Treasure Value** 260 gp
+__Special Abilities__
+**Leafstorm (Su; Cha)** Three times per day, as a full-round action a bladeleaf can create a leafstorm. This whirling clould of sharp leaves appears within 10 ft. of the bladeleaf. It can maintain this storm for 3 rounds as a free action. The storm can be directed to move up to 20 feet per round as a move action. When the storm enters a square of a creature, it deals 2d6 points of slashing damage, with a Reflex save (DC 12) for half.
+The leafstorm can be disrupted by 10 points of fire damage or by a wind of more than 20 miles per hour.
+**Poison (Ex; Con)** Bladeleafs brew a nerve toxin for their arrows which causes numbness. They may poison their weapons as a free action.
+//Bladeleaf Toxin//—injury; save F-DC 14 (4 poison damage); Effect 1d2 Dex;  cure 1 save
+
+Bladeleafs are cruel, sadistic fey that nonetheless see themselves as guardians of the forest, and they often work with evil druids towards that goal. Unlike thorn sprites, they are found mostly in healthy woods, rich in plant life, though their own forms bespeak the desiccation of summer and high autumn. They oppose all intrusion into ‘protected’ areas of the forest, though they feel obliged to post ‘fair warning’ – usually the skull of some Tiny creature dangling from a thin vine, hardly noticeable without a [[[Perception]]] check (DC 25.Once someone passes by this warning (whether he sees it or not), the bladeleaf considers him fair game.
+
+Bladeleafs are ancient native fey creatures most commonly found in the Graspwood iand Snakewood of the Barony of Tuthon. The citizens of Sanity Lost know well the signs that mark the territory of the bladeleafs and are extremely respectful of their natural borders.
+
+A bladeleaf stands about 20 inches tall, with a similar wingspan, and weighs about 5 lbs. A circle of these fey will claim a territory of several square miles, and a well-established clan with allies will occupy a forest of a hundred square miles, traveling incessantly to patrol its borders.
