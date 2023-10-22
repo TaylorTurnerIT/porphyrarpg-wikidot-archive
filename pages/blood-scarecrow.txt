@@ -1,0 +1,41 @@
+title:Blood Scarecrow
+**Blood Scarecrow (CR 4)**
+Medium [[[undead]]]
+**Init** 16; **Senses** [[[lifesense]]]; **Notice** 21
+__Defense__
+**AC** 16, flat-footed 14
+(+2 Dex, +4 natural)
+**HP** 45 (6d8+18)
+**Fort** +5, **Ref** +4, **Will** +7
+**DR** 5/slashing; **Immune** undead traits
+__Offense__
+**Speed** 30 ft., fly 60 ft.
+**Melee** +1 [[[keen]]] [[[throwing]]] pitchfork +9 (1d8+5/19-20) or 2 slams +8 (1d4+4 plus grab)
+**Ranged** +1 [[[keen]]] [[[throwing]]] pitchfork +7 (1d8+5)
+**Special Attack** choke (1d2 Con), paralyzing fear gaze, pitchfork, [[[strangle]]]
+**Spell-Like Abilities** (CL 6th; caster check +9)
+3/day—[[[summon monster III]]] (1d4+ [[[fiendish-raven|fiendish ravens]]])
+__Statistics__
+**Str** 18, **Dex** 14, **Con** —, **Int** 10, **Wis** 15, **Cha** 17
+**Base Atk** +4; **CMB** +8; **CMD** 20
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Deception]]] +12, [[[Intimidate]]] +12, [[[Perception]]] +11, [[[Stealth]]] +14
+**Languages** Common, Necril
+__Ecology__
+**Environment** hills, plains
+**Organization** solitary or pair
+**Treasure Value** 1,150 gp
+__Special Abilities__
+**Choke (Su)** When a blood scarecrow grapples an opponent, it attempts to smother its opponent each round by holding them tight against its body. On a successful grapple check to deal damage its opponent takes an additional 1d2 points of Con damage.
+**Moonlight Flight (Su)** At night, the blood scarecrow can fly 60 ft. per round.
+**Paralyzing Fear Gaze (Su; paralysis, fear; Cha)** [[[frightened]]] and [[[paralyzed]]] for 2d6 rounds, 30 ft., W-DC 16 [each effect rolled separately].
+**Pitchfork (Su)** A blood scarecrow can turn any normal farming tool into a +1 [[[keen]]] [[[throwing]]] pitchfork with a touch. The pitchfork returns to its normal form when the blood scarecrow is slain or when it transforms a new implement.
+
+The blood scarecrow is a free-willed corporeal undead creature which is created when an ordinary scarecrow is dressed in the clothing once worn by a murdered man. Sometimes, when conditions are correct, the spirit of the deceased returns and inhabits the scarecrow, looking for vengeance on those who killed him.
+
+Blood scarecrows are dangerously obsessed creatures.
+
+While they can be talked to, they cannot be reasoned with, and no amount of persuasion can convince them to abandon their quest. They are immune to any spell effects which would likewise cause them to do so, even if such spells are somehow tailored to affect undead. If they feel someone or something is keeping them from their mission, they attack; otherwise, they ignore anyone but those they feel they must avenge themselves upon.
+
+“Old Straw Jack” is said to hunt corrupt clergy and adventurers on the outskirts of Beacon on the Island of Calopia. Rumors persist that the malevolent spirit that now inhabits the creature was refused sanctuary by the Church of Gerana and was then later killed by members of the Golden Quest. Children along the Crystalbridge are heard to sing the skipping song The Moonlight Flight of Old Straw Jack.
