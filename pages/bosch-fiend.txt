@@ -56,3 +56,105 @@ A 7th level, 8th level, or 9th level bosch fiend selects one special ability for
 * **Fiend of Ice (Su):** The bosch fiend gains the cold subtype. Additionally, it is surrounded by a chilling nimbus of energy that deals 1d6 points of cold damage each round to any creatures or objects within its reach. All terrain within it reach becomes caked with snow and ice and is treated like difficult terrain. This ice and snow will melt naturally after the fiend is gone. You may not select the Fiend of Ice if you have already selected the Fiend of Fire option.
 * **Hollow Thing (Ex):** The bosch fiend is hollow and can carry smaller creatures within it. The bosch fiend may allow creatures to enter it or exit is as a move action. Additionally, the bosch fiend gains the swallow whole special ability. The damage taken when swallowed is equal to ¼ the bosch fiends Hit Dice in d6s of acid damage. 
 * **Trample (Ex):** The bosch fiend gains the trample special ability.
+-----
+**Bosch Fiend Leveled Templates**
+Use these templates when creating bosch fiends. Note that no two bosch fiends have the same appearance, though their statistics may be identical.
+
+**1st level Bosch Fiend (CR 1/2)**
+Small [[[outsider]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 15
+__Defense__
+**AC** 13, flat-footed 11
+(+2 Dex, +1 size)
+**HP** 7 (1d10+2)
+**Fort** +0, **Ref** +4, **Will** +3
+__Offense__
+**Speed** 20 ft.
+**Melee** natural attack +3 (1d4+1)
+__Statistics__
+**Str** 12, **Dex** 14, **Con** 11, **Int** 5, **Wis** 12, **Cha** 8
+**Base Atk** +1; **CMB** +1; **CMD** 13
+**Feats** [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +6, [[[Perception]]] +5, [[[Stealth]]] +10
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** One special ability from Menu A. 
+-----
+**2nd level Bosch Fiend (CR 1)**
+Medium [[[outsider]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 16
+__Defense__
+**AC** 12, flat-footed 11
+(+1 Dex, +1 natural)
+**HP** 17 (2d10+6)
+**Fort** +2, **Ref** +4, **Will** +4
+__Offense__
+**Speed** 30 ft.
+**Melee** natural attack +5 (1d6+4)
+__Statistics__
+**Str** 16, **Dex** 12, **Con** 13, **Int** 6, **Wis** 12, **Cha** 10
+**Base Atk** +2; **CMB** +5; **CMD** 16
+**Feat** [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +6, [[[Intimidate]]] +5, [[[Perception]]] +6, [[[Stealth]]] +6
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Two special abilities from Menu A.
+-----
+**3rd level Bosch Fiend (CR 2)**
+Medium [[[outsider]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
+__Defense__
+**AC** 14, flat-footed 13
+(+1 Dex, +3 natural)
+**HP** 25 (3d10+9)
+**Fort** +2, **Ref** +4, **Will** +4
+__Offense__
+**Speed** 30 ft.
+**Melee** natural attack +6 (1d6+4)
+__Statistics__
+**Str** 16, **Dex** 12, **Con** 13, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +3; **CMB** +6; **CMD** 17
+**Feats** [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +7, [[[Intimidate]]] +6, [[[Knowledge]]] (planes) +5, [[[Perception]]] +7, [[[Stealth]]] +7
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Three special abilities from Menu A.
+----
+**4th level Bosch Fiend (CR 3)**
+Large [[[outsider]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 18
+__Defense__
+**AC** 15, flat-footed 15
+(+6 natural, -1 size)
+**HP** 42 (4d10+20)
+**Fort** +4, **Ref** +4, **Will** +5
+__Offense__
+**Speed** 40 ft.
+**Melee** natural attack +10 (1d8+10)
+**Space** 10 ft.; **Reach** 10 ft.
+__Statistics__
+**Str** 24, **Dex** 10, **Con** 17, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +4; **CMB** +12; **CMD** 22
+**Feats** [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +7, [[[Intimidate]]] +7, [[[Knowledge]]] (planes) +6, [[[Perception]]] +8, [[[Stealth]]] +3
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** One special ability from Menu B or two special abilities from Menu A.
+-----
+**5th level Bosch Fiend (CR 5)**
+Large [[[outsider]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 20
+__Defense__
+**AC** 18, flat-footed 18
+(+9 natural, -1 size)
+**HP** 63 (6d10+30)
+**Fort** +5, **Ref** +5, **Will** +6
+__Offense__
+**Speed** 40 ft.
+**Melee** natural attack +12/+7 (1d8+10)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[iterative attacks]]] (natural attack)
+__Statistics__
+**Str** 24, **Dex** 10, **Con** 17, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +6; **CMB** +14; **CMD** 24
+**Feats** [[[Cleave]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +9, [[[Intimidate]]] +9, [[[Knowledge]]] (planes) +8, [[[Perception]]] +10, [[[Stealth]]] +5
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Two special abilities from Menu B, or one from Menu B and two special abilities from Menu A, or four special abilities from Menu A.
+-----
