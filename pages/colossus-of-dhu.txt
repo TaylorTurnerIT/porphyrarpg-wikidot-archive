@@ -1,0 +1,39 @@
+title:Colossus Of Dhu
+**Colossus of Dhu (CR 22)**
+Colossal [[[construct]]]
+**Init** 14; **Senses** [[[darkvision]]], [[[see invisible]]], [[[tremorsense]]] 200 ft.; **Notice** 44
+__Defense__
+**AC** 35, flat-footed 35
+(+33 natural, –8 size)
+**HP** 475 (30d10+310); [[[fast healing]]] 20
+**Fort** +10, **Ref** +12, **Will** +11
+**DR** 20/adamantine and bludgeoning; **Immune** construct traits, magic
+__Offense__
+**Speed** 60 ft.
+**Melee** slam +41/+41/+36/+36 (2d8+22/17-20)
+**Space** 30 ft.; **Reach** 30 ft.
+**Special Attacks** [[[attacks]]] (adamantine), [[[iterative attacks]]] (slam), scorching blast (70 ft. cone, R-DC 26 halves, 15d6 fire and slashing; 15/day), commanding gaze 100 ft. (W-DC 26 negates)
+**Spell-like Abilities** (CL 30th, caster check +31)
+At will—[[[greater dispel magic]]], [[[seek thoughts]]] (W-DC 13), [[[true seeing]]]
+3/day—[[[mass-spell|mass]]] [[[heal]]]
+__Defense__
+**Str** 40, **Dex** 10, **Con** —, **Int** 12, **Wis** 12, **Cha** 12
+**Base Atk** +30; **CMB** +53; **CMD** 63
+**Combat Manuevers** +4 awesome blow, bull rush
+**Feats** [[[Arcane Strike]]], [[[Awesome Blow]]], [[[Blind-Fight]]], [[[Cleave]]], [[[Critical Focus]]], [[[Dreadful Carnage]]], [[[Fleet]]], [[[Furious Focus]]], [[[Improved Critical]]] (slam), [[[Improved Bull Rush]]], [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Knowledge]]] (geography) +31, [[[Knowledge]]] (local) +31, [[[Perception]]] +31
+**SQ** oasis defender
+**Languages** Common, Old Porphyran
+__Ecology__
+**Environment** desert
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Commanding Gaze (Su; Cha)** As a standard action, the commanding gaze of the colossus of Dhu can be unleashed, affecting all targets within 100 ft. in front of it. Those affected are as the spell mass charm monster, and will all be commanded to leave the area of the Dhuhi Oasis by the most expedient manner, remaining away for a month.
+**Oasis Defender (Su)** The colossus of Dhu gains 150 bonus hit points as long as it’s within 1 mile of the Dhuhi Oasis. It also can use all of the senses it possesses within one mile of the Dhuhi Oasis, if it is also within that one mile radius.
+
+The immense construct that is the colossus of Dhu guards an oasis far from the beaten paths of commerce, all the more valuable for its isolation in the trackless sands.
+
+The colossus guards the oasis from the taint of conflict, as well as a mile radius around it. Those that engage in combat harsher than that of words will be quickly met with a command to leave by the mas-sive, intelligent statue. Those that refuse will be commanded by the power of its gaze or word- those that still resist, or have taken a life, will be annihilated, their bodies left to feed the palm trees of the tranquil oasis. The colossus is intelligent and dedicated to its task, no mere automaton, and it will readi-ly question those in the oasis as to their purpose and intentions, judging those it deems unworthy of its respite and removing them if it deems necessary. Permanent residence at the oasis is not allowed, and caravans must move on at the colossus’s request after a period of no longer than a month. Typi-cally, no more than 500 persons may visit the oasis, with the colossus the untiring and unflappable keeper of record and number. Legends that desert dwellers tell around the campfire speak of the co-lossus’s arrival at the oasis as the favor from a god for the courageous service of single denizen of the desert lands, protecting the livelihood of his people in perpetuity.
+
+The colossus of Dhu, and the Dhuhi Oasis itself is named for a Ghadabi wizard of the NewGod Wars era named Dhu. This courageous mortal saved the denizens of the oasis, the Elementalist army that defended it, and the Deist army about to attack it by singlehandedly intervening with the Risen god Toma Thule, pleading for tolerance for all sides, imparting his soul into a golem with the power to temporarily hold back the conflict. The Lion who Rules was so moved by Dhu’s sacrifice that he enlarged and empowered the golem into the powerful colossus that guards the oasis to this day, a God’s penance for blood shed in the name of war.
