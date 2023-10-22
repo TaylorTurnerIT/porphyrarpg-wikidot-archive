@@ -1,0 +1,35 @@
+title:Blooded Guardian
+**Blooded Guardian (CR 24)**
+Huge [[[construct]]]
+**Init** 9; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 40, flat-footed 40
+(-1 Dex, + 33 natural, -2 size)
+**HP** 344 (48d10+80)
+**Fort** +16, **Ref** +15, **Will** +16
+**DR** 15/[[[mawine]]]; **Immune** construct traits, magic, radiant, slashing weapons; **Resist** acid 30, cold 30, electricity 30, sonic 20
+**Weakness** blood link
+__Offense__
+**Speed** 30 ft.
+**Melee** claw +62/+62/+57/+57 (4d6+24 plus [[[grab]]])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[iterative attacks]]] (claws), [[[powerful blows]]] (claws), [[[rampage]]], [[[rend]]] (8d6+48)
+__Statistics__
+**Str** 42, **Dex** 8, **Con** —, **Int** —, **Wis** 10, **Cha** 1
+**Base Atk** +48; **CMB** +62; **CMD** 71
+**Combat Maneuvers** +4 grapple
+**SQ** [[[alternate form]]] (pool of blood), blood link
+__Ecology__
+**Environment** urban
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Alternate Form (Ex)** When at rest a blooded guardian forms a huge pool of blood. As a full-round action, it can assume the form of a humanoid body and defend its charge.
+**Blood Link (Su)** When a blooded guardian is created its life is tied to a specific creature. While the blooded guardian lives and is within 1 mile of its charge, the charge benefits from a constant combat power spell. If the specific creature is killed the blooded guardian is destroyed as well.
+**Magic Immunity (Ex)** A blooded guardian is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spell descriptors function differently against the creature, as noted below.
+* Any cold spell slows the blooded guardian for 1 round per spell level.
+* Any spell that specifically affects the target’s blood functions normally.
+
+Historians point out to those who think of that the NewGod Wars as abstract battles between genies and angels, giants and devils that mortal life was involved in conflict for over two centuries and that whole nations came close to being wiped out. Outsiders and elementals care not at all for the lives of the mortals beside them as their ensouled substance simply meant more future immortal warriors for the effort. The nation-building mortal races such as humans, dwarves, elves, and erkunae feared for the intact nature of their countries, as a battle for the capital city of a land could easily exterminate all inhabitants, including the royal family. For many of these nations, they were so intent on preserving the bloodline of their royalty that they created magical guardians for their heirs—the blooded guardians. Keyed to the existence of one individual creature, the cost of a blooded guardian in materials, magical effort and even the health of the nation is extremely high. Though the secret of their making is kept a secret, it is known that at least 5,000 citizens, from all regions of the land ruled by the royal personage to be guarded, must donate blood to create the blooded guardian, in addition to powerful powders and oils.
+
+A blooded guardian contains nearly 2,000 litres of thick fluid, weighing about 400 lbs and standing over 20 ft. in height when in its active state.
