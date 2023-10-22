@@ -1,0 +1,38 @@
+title:Blindbraun
+**Blindbraun (CR 2)**
+Medium [[[undead]]]
+**Init** 14; **Senses** [[[blind]]], [[[lifesense]]]; **Notice** 21
+__Defense__
+**AC** 14, flat-footed 14; **SR** 16
+(+4 natural)
+**HP** 26 (4d8+8)
+**Fort** +3, **Ref** +1, **Will** +6
+**Immune** undead traits, visual effects
+__Offense__
+**Speed** 30 ft., swim 30 ft.
+**Melee** greataxe +6 (1d12+4)
+**Special** Attacks blinding gaze
+**Spell-Like Abilities** (CL 4th; caster check +4)
+At will—[[[detect creature]]]
+1/day—[[[find traps]]]
+__Statistics__
+**Str** 16, **Dex** 11, **Con** —, **Int** 10, **Wis** 14, **Cha** 15
+**Base Atk** +3; **CMB** +6; **CMD** 16
+**Feats** [[[Improved Initiative]]], [[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Disable Device]]] +4, [[[Perception]]] +12, [[[Sense Motive]]] +12, [[[Stealth]]] +7
+**Languages** Common, Dwarven
+__Ecology__
+**Environment** underground
+**Organization** solitary or haunting (2-13)
+**Treasure Value** 550 gp
+__Special Abilities__
+**Blinding Gaze (Su; Cha)** Blinded for 1 minute, 30 feet, Fortitude DC 14 negates.
+**Unnerving Wail (Su; fear ; Cha)** As a standard action once per minute, a blindbraun can unleash a low, eerie wail. Anyone that hears within 30 feet must succeed on a Will save (DC 14) or become [[[shaken]]] for 1 minute. Creatures that cannot see the blindbraun are [[[frightened]]] instead of [[[shaken]]]. Neither effect stacks with any other fear effect. The wail echoes magically and does not help pinpoint the blindbraun’s location.
+
+Seething with frustration and blind rage, blindbrauns linger in death to seek revenge for being killed ignobly. Most blindbrauns were once dwarves or other stoutly honorable souls, slain by sabotage, betrayal, or underhanded deception. They generally died with the knowledge that, if their enemies had fought fairly, they would have lived and prevailed instead of perishing.
+
+In undeath, blindbrauns haunt the areas where they died. They attempt to kill any person that reminds them of their frustration, such as thieves, rogues, tricksters, charlatans, and sometimes even politicians. Others may also be targeted if they associate with such characters. Anyone else with the misfortune to run into a blindbraun may be terrorized by the frustrated and jealous spirit, but their lives are not usually jeopardized by the encounter.
+
+Blindbrauns have the same build as dwarves and average 4 feet in height. They tend to look over, under or otherwise just past an undead creature. They likewise seldom interfere with vermin, animals or similar creatures of less than humanoid intelligence, unless their activities have a potential for damaging the structure of their environment, typically a mine, dwarf-hold, fortress or fortification.
+
+The Purple Mountain Hargrymsdotter mine, for example is haunted by several blindbraun who died from sabotage of their mining equipment. On a few occasions, subterranean neighbours of such undead have been able to come to some agreement with blindbraun for protection or cooperation, as they are intelligent, if blinded, so to speak, by their tragic state.
