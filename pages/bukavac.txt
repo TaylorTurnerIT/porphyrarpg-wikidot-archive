@@ -1,0 +1,31 @@
+title:Bukavac
+**Bukavac (CR 11)**
+Large [[[animal]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 36
+__Defense__
+**AC** 29, flat-footed 26
+(+2 Dex, +1 dodge, +17 natural, -1 size)
+**HP** 97 (15d8+30)
+**Fort** +11, **Ref** +11, **Will** +7
+__Offense__
+**Speed** 20 ft., jump 40 ft.
+**Melee** bite +14 (1d8+4), 2 claws +14 (1d6+4 plus grab)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** jumping shriek (F-DC 16), [[[rake]]] (2 claws +14, 1d6+4), [[[strangle]]]
+__Statistics__
+**Str** 18, **Dex** 14, **Con** 14, **Int** 2, **Wis** 15, **Cha** 8
+**Base Atk** +11; **CMB** +16; **CMD** 28 (36 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Dodge]]], [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Spring Attack]]], [[[Step Up]]], [[[Wind Stance]]]
+**Skills** [[[Perception]]] +26, [[[Stealth]]] +22
+**SQ** [[[hold breath]]]
+__Ecology__
+**Environment** marine, marsh
+**Organization** solitary
+**Treasure Value** 11d6 gp
+__Special Abilities__
+**Jumping Shriek (Ex; fear; Cha)** Bukavac can jump 40 ft. from their watery lairs as a move action. When they do they emit a terrible shriek. Those creatures within 30 ft. must make a Fortitude save of be paralyzed by fear for 1 round.
+
+Bukavac are ambush hunters that lurk is sluggish and stagnant waters in virtually every warm region of Porphyra. Humanoids living near their hunting grounds call them “swamp screamers” and fear them greatly; ridding an area of such a beast is guaranteed to put a village in an adventuring party’s debt. The beasts seem to be some solitary-dwelling species of alligator or crocodile, but with a more flexible tail, and backward-pointing horns. Bukavac use their tails to anchor themselves to snags and rocks, defying the sluggish currents of their habitats. Their reddish-brown hides blend well with the tea-colored waters of their native swamps.
+
+Mating season for these beasts changes the danger they present, as the beasts leave the water and roam the banks of sluggish streams, stagnant lakes, and miry swamps to find a mate. Though at this time they are less stealthy, they are irritable and hungry, bellowing horrible shrieks and lashing their tails. If two males meet there is likely to be a fight, and all creatures best leave the area. A successfully mated pair will swiftly part, and the female returns to her territory, laying 2-5 eggs in a dry nest, guarding it obsessively. Except for certain jaded gladiatorial arenas, there is not much value to such eggs, and they are difficult to obtain!
