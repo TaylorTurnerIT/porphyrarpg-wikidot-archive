@@ -158,3 +158,92 @@ __Statistics__
 __Special Abilities__
 **Bosch Diversity (Ex/Sp/Su)** Two special abilities from Menu B, or one from Menu B and two special abilities from Menu A, or four special abilities from Menu A.
 -----
+**6th level Bosch Fiend (CR 7)**
+Huge [[[outsider]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 22
+__Defense__
+**AC** 20, flat-footed 20
+(-1 Dex, +13 natural, -2 size)
+**HP** 84 (8d10+40)
+**Fort** +7, **Ref** +5, **Will** +7
+__Offense__
+**Speed** 50 ft.
+**Melee** natural attack +17/+12 (2d6+16)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[iterative attacks]]] (natural attack)
+__Statistics__
+**Str** 32, **Dex** 8, **Con** 21, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +8; **CMB** +21; **CMD** 30
+**Combat Maneuvers** +4 [[[awesome blow]]], [[[bull rush]]]
+**Feats** [[[Awesome Blow]]], [[[Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +10, [[[Intimidate]]] +11, [[[Knowledge]]] (planes) +10, [[[Perception]]] +12, [[[Stealth]]] +2
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Three special abilities from Menu B, or two from Menu B and two special abilities from Menu A, or one special abilities from Menu B and four special abilities from Menu A, or six special abilities from Menu A.
+-----
+**7th level Bosch Fiend (CR 9)**
+Huge [[[outsider]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 24
+__Defense__
+**AC** 23, flat-footed 23
+(-1 Dex, +16 natural, -2 size)
+**HP** 125 (10d10+70)
+**Fort** +8, **Ref** +6, **Will** +8
+__Offense__
+**Speed** 50 ft.
+**Melee** natural attack +19/+14 (2d6+16)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[iterative attacks]]] (natural attack)
+__Statistics__
+**Str** 32, **Dex** 8, **Con** 21, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +10; **CMB** +23; **CMD** 32
+**Combat Maneuvers** +4 [[[awesome blow]]], [[[bull rush]]]
+**Feats** [[[Awesome Blow]]], [[[Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +12, [[[Intimidate]]] +13, [[[Knowledge]]] (planes) +12, [[[Perception]]] +14, [[[Stealth]]] +4
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** One special ability from Menu C, or two items from menu B.
+-----
+**8th level Bosch Fiend (CR 11)**
+Gargantuan [[[outsider]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 26
+__Defense__
+**AC** 25, flat-footed 25
+(-1 Dex, +20 natural, -4 size)
+**HP** 174 (12d10+108)
+**Fort** +11, **Ref** +7, **Will** +9
+__Offense__
+**Speed** 60 ft.
+**Melee** natural attack +23/+23/+18 (2d8+22/19-20)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[iterative attacks]]] (natural attack)
+__Statistics__
+**Str** 40, **Dex** 8, **Con** 25, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +12; **CMB** +31; **CMD** 40
+**Combat Maneuvers** +4 [[[awesome blow]]], [[[bull rush]]]
+**Feats** [[[Awesome Blow]]], [[[Cleave]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (natural attack), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +14, [[[Intimidate]]] +15, [[[Knowledge]]] (planes) +14, [[[Perception]]] +16, [[[Stealth]]] +2
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Two special abilities from Menu C, or one special abilities from Menu C and two special abilities from Menu B, or four special abilities from Menu B.
+-----
+**9th level Bosch Fiend (CR 13)**
+Gargantuan [[[outsider]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 28
+__Defense__
+**AC** 28, flat-footed 28
+(-1 Dex, +23 natural, -4 size)
+**HP** 203 (14d10+126)
+**Fort** +11, **Ref** +8, **Will** +10
+__Offense__
+**Speed** 60 ft.
+**Melee** natural attack +25/+25/+20 (2d8+22/18-20)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[iterative attacks]]] (natural attack)
+__Statistics__
+**Str** 40, **Dex** 8, **Con** 25, **Int** 8, **Wis** 12, **Cha** 10
+**Base Atk** +14; **CMB** +33; **CMD** 42
+**Combat Maneuvers** +4 [[[awesome blow]]], [[[bull rush]]]
+**Feats** [[[Awesome Blow]]], [[[Cleave]]], [[[Critical Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (natural attack), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +16, [[[Intimidate]]] +17, [[[Knowledge]]] (planes) +16, [[[Perception]]] +18, [[[Stealth]]] +4
+__Special Abilities__
+**Bosch Diversity (Ex/Sp/Su)** Three special abilities from Menu C, or two special abilities from Menu C and two special abilities from Menu B, or one special ability from Menu C and four special abilities from Menu B, or six special abilities from Menu B.
+
+During the NewGods War many bosch fiends fought alongside deist forces. After the war, they seem to pop up unexpectantly when conjuration magic goes awry.
