@@ -1,0 +1,31 @@
+title:Boxbiter
+**Boxbiter (CR 4)**
+Small [[[aberration]]]
+**Init** 14; **Senses** [[[all-around vision]]], [[[darkvision]]]; **Notice** 18
+__Defense__
+**AC** 16, flat-footed 16; SR 10
+(+5 natural, +1 size)
+**HP** 42 (5d8+20)
+**Fort** +3, **Ref** +3, **Will** +4
+**DR** 10/piercing or slashing; **Defensive Abilities** amorphous, no scent
+__Offense__
+**Speed** 20 ft.; climb 20 ft.
+**Melee** 6 claws +6 (1d3+2)
+**Special Attacks** multiple rend (per each 2 claws, 1d3+3)
+__Statistics__
+**Str** 14, **Dex** 10, **Con** 14, **Int** 3, **Wis** 10, **Cha** 6
+**BAB** +3; **CMB** +4; **CMD** 14 (can’t be tripped)
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +8, [[[Stealth]]] +12
+**SQ** [[[no breath]]], spin flesh
+__Ecology__
+**Environment** underground, urban
+**Organization** solitary or trove (2-4)
+**Treasure Value** 5d6 gp
+__Special Abilities__
+**Multiple Rend (Ex)** The extruded attack-arms of a boxbiter possess hardened claw-tips that can rend and tear flesh, and a boxbiter can do so up to three times per round, if all three pairs of claws hit, even if directed at multiple targets.
+**Spin Flesh (Ex)** A boxbiter has no discrete organs to speak of and has considerable abilities to manipulate its flesh. It can pass its body through a hole no bigger than the average keyhole or a crack of the same width. A boxbiter cannot do this quickly, taking at least a minute to pass its body through such an opening. A boxbiter can also flatten and spread its body out to cover a 10 ft. by 10 ft. square, at a few inches thick.
+
+A menace to treasure hunters above and below ground, the term ‘boxbiter’ is the most common name for a malleable ambush hunter whose favorite hiding place is within good-sized containers, typically treasure chests. Drawn to small enclosed spaces, a boxbiter will seek such locations out, drawing its rubbery body out like wire and entering through a keyhole or crack. Boxbiters have also been found flattened out at the bottom of shallow pits, unaffected by falling meals that would do bludgeoning damage, most of which the creature shrugs off. When in a comfortable lurking venue, the boxbiter goes into a torpor where its metabolism slows considerably, waiting to be discovered by greedy searchers. After leaping out of its hiding place and ferociously ripping tasty treasure -seekers apart with rending claws, the boxbiter slurps up the remains with a toothless maw in its underside.
+
+Found in a color range of bilious green to nauseous yellow, the body of a boxbiter is studded with glassy, transparent eyespots, and as such it cannot be flanked in combat. Boxbiters are believed to reproduce through fission, budding off small replicas after feasting heavily. Many of the habits of this strange species have evolved to draw adventurer prey: its droppings quickly support fluorescent fungi to light to the way to their waiting lairs, a nesting boxbiter scoops out a small amount of treasure to make room for itself (the listed type) and it is preternaturally quiet, as they do not even draw breath to indicate its presence.
