@@ -1,0 +1,101 @@
+title:Crystallax Creature
+**Crystallax Creature**
+Thought by some to be undead creature, a crystallax is actually a malevolent psionic infection given physical form. Slowly this infection hides in the body of the infected until upon its death they are rebuild as a psionic crystalline lifeform.
+
+**Appearance Changes**
+The creatures flesh has been replaced by a green, sharp crystalline shell. No natural flesh remains and they often appear skeletal.
+
+**Creating a Crystallax**
+“Crystallax” is a template that can be added to any corporeal creature with flesh and a skeletal system (referred to hereafter as the “base creature”). A crystallax uses all the base creature’s statistics and special abilities except as noted here.
+**CR:** Same as base creature +2
+**Type:** The creature’s type changes to aberration. They gain the [[[earth]]] and [[[psionic]]] subtypes. Do not recalculate Hit Dice, BAB, saves, or skills.
+**Senses:** Crystallax gain [[[darkvision]]] and [[[tremorsense]]] 30 ft.
+**AC:** Natural armor bonus increases by +5.
+**Defensive Abilities:** A crystallax gains DR 5/bludgeoning, resist (cold 10, electricity 10, and fire 10), immune (critical hits, disease, petrification, poison, and sleep), they do not need to eat or breathe, but they are vulnerable to sonic attacks.
+**Melee:** The creature gains two natural claw attacks based upon its size, if it did not previously possess them.
+**Special Abilities:** A crystallax gains the following special abilities, in addition to those it previously possessed.
+* **Implant (Ex; Con):** Any creature struck with a crystallax’s natural attacks must make a Fortitude save or be infected with crystallax shards. An infected creature shows no ill effects until it dies, at which point crystallax shards begins growing through its flesh. An infected creature will rise as a new crystallax in 3d4 days unless remove disease, shatter or stone to flesh is cast on the corpse. A creature that rises as a crystallax cannot be restored to life by any means short of a ritual magic unless the crystallax matter is destroyed (see below). Any corporeal undead creature with flesh that contracts crystallax shards must make a new Fortitude save each day or take 1d4 points of Dexterity damage per day as the crystal grows through its body. Creatures immune to ability damage are still affected normally. An undead creature reduced to 0 Dexterity by this infection is destroyed and becomes a crystallax. Three consecutive successful saves cures the undead of the infection and all damage dealt thus far.
+* **Psi -Like Abilities:** A crystallax has natural psionic abilities as indicated on table below. Its manifester level is equal to its Hit Dice and its saving throws are Charisma-based.
+||~ HD||~ Psi-Like Abilities||
+||1–2||3/day—[[[far hand]]]; 1/day—[[[crystal shard]]]||
+||3–4||3/day—[[[mind thrust]]], [[[my light]]]||
+||5–6||1/day—[[[body adjustment]]], [[[read thoughts]]]||
+||7–8||1/day—[[[psionic blast]]], [[[flight]]]||
+||9–10||3/day—[[[energy adaptation]]]; 1/day—[[[psychic crush]]]||
+||11–12||1/day—[[[claw of energy]]]||
+||13–14||1/day—[[[energy current]]], [[[planar travel]]]||
+||15–16||3/day—[[[psychoport]]]||
+||17–18||1/day—[[[reddopsi]]]||
+||19–20||1/day—[[[energy conversion]]]||
+
+**Abilities:** Str +6, Dex +2, Con +6, Wis -2 (minimum 1), Cha +6
+**Organization:** solitary.
+-----
+**Sample Crystallax Creatures**
+For this template I have decided to use the minotaur and the wyvern as my base creatures.
+
+**Crystallax Minotaur (CR 6)**
+Large [[[aberration]]] ([[[earth]]], [[[psionic]]])
+**Init** 11; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 18
+__Defense__
+**AC** 20, flat-footed 19
+(+1 Dex, +10 natural, –1 size)
+**HP** 63 (6d10+30)
+**Fort** +9, **Ref** +6, **Will** +4
+**DR** 5/bludgeoning; **Defensive Abilities** [[[natural cunning]]]; **Immune** acid, critical hits, disease, petrification, poison, sleep; **Resist** acid 10, electricity 10, fire 10
+**Vulnerable** sonic
+__Offense__
+**Speed** 30 ft.
+**Melee** greataxe +12 (3d6+11/×3), gore +7 (1d8+3 plus implant) or 2 claws +12 (1d6+7 plus implant), gore +12 (1d8+7 plus implant)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[powerful charge]]] (gore +14, 2d8+11 plus implant)
+**Psi-Like Abilities** (ML 6th; manifester check +8)
+3/day—[[[far hand]]]^^A^^, [[[mind thrust]]]^^A^^ (W-DC 15), [[[my light]]]^^A^^
+1/day—[[[body adjustment]]]^^A^^, [[[crystal shard]]]^^A^^, [[[read thoughts]]]^^A^^ (W-DC 15)
+__Statistics__
+**Str** 25, **Dex** 12, **Con** 21, **Int** 7, **Wis** 8, **Cha** 14
+**Base Atk** +6; **CMB** +14; **CMD** 25
+**Combat Maneuvers** +4 [[[bull rush]]]
+**Feats** [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Power Attack]]]
+**Skills** [[[Intimidate]]] +16, [[[Perception]]] +8
+**Languages** Giant, Terran
+__Ecology__
+**Environment** ruins, underground
+**Organization** solitary
+**Treasure** greataxe, 1,925 gp
+__Special Abilities__
+**Implant (Ex; Con)** As template.
+**Natural Cunning (Ex)** As a minotaur.
+-----
+**Crystallax Wyvern (CR 8)**
+Large [[[aberration]]] ([[[earth]]], [[[psionic]]])
+**Init** 16; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft., [[[scent]]]; **Notice** 23
+__Defense__
+**AC** 25, flat-footed 23
+(+2 Dex, +14 natural, –1 size)
+**HP** 94 (7d12+49)
+**Fort** +12, **Ref** +7, **Will** +8
+**DR** 5/bludgeoning; **Immune** acid, critical hits, disease, paralysis, petrification, poison, sleep; **Resist** acid 10, electricity 10, fire 10
+**Vulnerable** sonic
+__Offense__
+**Speed** 20 ft., fly 60 ft.
+**Melee** sting +13 (1d6+7 plus [[[poison]]] plus implant), bite +13 (2d6+7 plus [[[grab]]] plus implant), 2 claws +13 (1d6+7 plus implant), 2 wings +8 (1d6+3 plus implant)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attack** [[[rake]]] (2 talons +13, 1d6+7)
+**Psi-Like Abilities** (ML 8th; manifester check +10)
+3/day—[[[far hand]]]^^A^^, [[[mind thrust]]]^^A^^ (W-DC 16), [[[my light]]]^^A^^
+1/day—[[[body adjustment]]]^^A^^, [[[crystal shard]]]^^A^^, [[[flight]]], [[[psionic blast]]]^^A^^ (W-DC 16), [[[read thoughts]]]^^A^^ (W-DC 16)
+__Statistics__
+**Str** 25, **Dex** 14, **Con** 24, **Int** 7, **Wis** 10, **Cha** 15
+**Base Atk** +7; **CMB** +15; **CMD** 27
+**Combat Manuevers** +4 grapple
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +12, [[[Perception]]] +13, [[[Sense Motive]]] +10, [[[Stealth]]] +8
+**Languages** Draconic, Terran
+__Ecology__
+**Environment** hills
+**Organization** solitary
+**Treasure Value** 3,350 gp
+__Special Abilities__
+**Implant (Ex; Con)** As template.
+**Wyvern Poison (Ex; poison; Con)** Sting—injury; save DC 20; frequency 1/round for 6 rounds; effect 1d4 Constitution damage; cure 2 consecutive saves.
