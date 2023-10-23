@@ -1,2 +1,26 @@
 title:Crater Beetle, Adult
+**Crater Beetle, Adult (CR 4)**
+Large [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 30 ft; **Notice** 10
+__Defense__
+**AC** 17, flat-footed 17
+(+8 natural, -1 size)
+**HP** 37 (6d8+24)
+**Fort** +9, **Ref** +2, **Will** 2
+**DR** 5/—; **Defensive Abilities** [[[death throes]]] (R-DC 17), [[[hive mind]]] (1 mile); **Immune** fire, flat-footed, flanking, mind
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** gore +9 (1d8+6), bite +9 (1d8+6 plus 1d6 fire plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[powerful charge]]] (2d8+12 plus 1d6 fire)
+__Statistics__
+**Str** 23, **Dex** 10, **Con** 19, **Int** —, **Wis** 10, **Cha** 3
+**Base Atk** +4; **CMB** +11; **CMD** 21 (29 vs. trip)
+**Skills** [[[Athletics]]] +6
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Weapon Finesse]]]^^B^^
+__Special Abilities__
+**Death Throes (Ex; fire; Con)** When an adult crater beetle dies, lava erupts from its body dealing 2d6 fire damage to all creatures within 5 ft. unless they make a Reflex save for half damage.
+
+
 Crater beetles live near the volcanos of Porphyra. The various growth stages of the species can be found in any combination of [[[juvenile-crater-beetle|juvenile]]], [[[young-crater-beetle|young]]] and [[[adult-crater-beetle|adult]]], though only adults lay eggs.
