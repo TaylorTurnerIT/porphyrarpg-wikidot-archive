@@ -1,0 +1,19 @@
+title:Young Crater Beetle
+**Crater Beetle, Young (CR 2)**
+Medium [[[vermin]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 30 ft; **Notice** 10
+__Defense__
+**AC** 15, flat-footed 14
+(+1 Dex, +4 natural)
+**HP** 19 (3d8+6)
+**Fort** +5, **Ref** +2, **Will** +1
+**DR** 2/—; **Defensive Abilities** [[[hive mind]]] (1 mile); **Immune** fire, flat-footed, flanking, mind
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** gore +3 (1d6+1), bite +3 (1d6+1 plus [[[grab]]])
+__Statistics__
+**Str** 13, **Dex** 12, **Con** 15, **Int** —, **Wis** 10, **Cha** 3
+**Base Atk** +2; **CMB** +3; **CMD** 14 (22 vs. trip)
+**Skills** [[[Athletics]]] +1
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Weapon Finesse]]]^^B^^
