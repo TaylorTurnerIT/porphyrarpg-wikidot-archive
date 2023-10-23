@@ -1,0 +1,25 @@
+title:Crater Beetle, Juvenile
+**Crater Beetle, Juvenile (CR 1/2)**
+Small [[[vermin]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 30 ft.; **Notice** 10
+__Defense__
+**AC** 12, flat-footed 11
+(+1 Dex, +1 size)
+**HP** 4 (1d8)
+**Fort** +2, **Ref** +1, **Will** +0
+**Defensive Abilities** [[[hive mind]]] (1 mile); **Immune** fire, flat-footed, flanking, mind
+__Offense__
+**Speed** 20 ft., climb 10 ft.
+**Melee** gore +1 (1d4-1), bite +1 (1d4-1 plus [[[grab]]])
+__Statistics__
+**Str** 8, **Dex** 12, **Con** 11, **Int** —, **Wis** 10, **Cha** 3
+**Base Atk** +0; **CMB** -1; **CMD** 10 (18 vs. [[[trip]]])
+**Skills** [[[Athletics]]] -1
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Weapon Finesse]]]^^B^^
+__Ecology__
+**Environment** mountains, underground
+**Organization** solitary, brood (2-8), or swarm (9-15)
+**Treasure Value** none
+
+Crater beetles live near the volcanos of Porphyra. The various growth stages of the species can be found in any combination of juvenile, young and adult, though only adults lay eggs.
