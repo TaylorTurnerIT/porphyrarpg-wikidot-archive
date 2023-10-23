@@ -1,0 +1,38 @@
+title:Crypt Mother
+**Crypt Mother (CR 6)**
+Medium [[[undead]]]
+**Init** 12; **Senses** [[[lifesense]]]; **Notice** 27
+**Aura** haunting lullaby (30 ft., [[[confused]]] for 1d4 rounds, W-DC 20 negates)
+__Defense__
+**AC** 18, flat-footed 16
+(+2 Dex, +6 natural)
+**HP** 68 (8d8+32)
+**Fort** +6, **Ref** +4, **Will** +9
+**DR** 10/magic; **Defensive Abilities** [[[channel resistance]]] +2; **Immune** sonic, undead traits
+__Offense__
+**Speed** 20 ft.
+**Melee** 2 claws +9 (1d8+3)
+**Special Attacks** [[[channel negative energy]]] 7/day (W-DC 20, 4d6)
+__Statistics__
+**Str** 16, **Dex** 14, **Con** —, **Int** 13, **Wis** 16, **Cha** 18
+**Base Atk** +6; **CMB** +9; **CMD** 21
+**Feats** [[[Ability Focus]]] (lullaby aura), [[[Command Undead]]], [[[Improved Channel]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Knowledge]]] (nobility) +17, [[[Knowledge]]] (religion) +20, [[[Perception]]] +17, [[[Sense Motive]]] +14, [[[Stealth]]] +13; **Racial Modifier** +8 on any [[[Knowledge]]] skill check
+**Languages** Common, Necril, Old Porphyran; [[[speak with dead]]]
+**SQ** mother of dead children
+__Ecology__
+**Environment** underground
+**Organization** solitary plus 10-60 children of the dead
+**Treasure Value** 4,000 gp
+__Special Abilities__
+**Haunting Lullaby (Su; sonic; Cha)** A crypt mother constantly issues a haunting, wordless lullaby to her children, which causes confusion to all within its affected area.
+**Mother of Dead Children (Ex)** A crypt mother gives abominable birth to the quasi-undead children of the dead on a regular basis, and they are totally devoted and obedient to her mental commands, and are always found in her company. The amount accompanying a crypt mother depends on the space and food available to the [[[children of the dead]]], but is never less than 10.
+**Speak With Dead (Ex)** A crypt mother can speak to any dead creature provided she has access to its body. Crypt mothers regularly talk to the dead to gain knowledge of the world above.
+
+The tragic story behind each crypt mother would bring tears to the hardest heart capable of such feeling. These aristocratic, merciless undead were once princesses, queens and lauded ladies of nobility, but in each case were propelled in a state of undeath, typically by some necromantic catastrophe, while pregnant.
+
+The haughty will of the noble, determined to provide an heir for her lord carries on unto undeath, and the crypt mother surrounds herself with a ‘court’ of half-undead children of the dead who obey her every whim and are succored by her haunted lullabies of misbegotten motherhood. They usually roam the ruined catacombs of their once-home castle or estate, what remains of a proud life; some might exist under the halls of a functioning castle, if they met their fate secretly, through some dark rite or accident. Some believe that these macabre beings can be put to rest much like certain ghosts, fulfilling some need that they left unfulfilled in life; those seeking to communicate with them, for it is possible, normally find themselves driven mad by hearing “Mother”s endless lullabies to the dead, and consumed by the ravenous children of the dead that are found in large quantities around them. A crypt mother can spawn a ‘child’ once per month, and as many as 60 can be in her environs, if there is a food supply; her children are not undead themselves, only having certain characteristics of that monster type.
+
+Some crypt mothers can be identified by their disintegrating clothing and features, and the monster can be identified with Knowledge (nobility) as well as Knowledge (religion). Crypt mothers speak easily and conversationally with the dead, and as such may learn a lot of information about the outside world and the past.
+
+The most infamous crypt mother positively identified in lore is Im-Fakhur, the Red Empress of Ghadab. The catacombs beneath the curse-blasted Ghadabi Plateau crawl with her spawn, the children of the dead, and other undead blasphemies. Others have been reported in jungle ruins in the Pyynian Coast, the blasted moors of the Plains of Ash, and, of course, the Empire of the Dead - anywhere that the touch of powerful necromantic energies has blasted Porphyra. It is rumored that some powerful dhampir lords are actually exceptional offspring of these terrifying beings.
