@@ -1,0 +1,38 @@
+title:Daemon, Rancor
+**Daemon, Rancor (CR 14)**
+Large [[[outsider]]] ([[[daemon]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 34
+__Defense__
+**AC** 28, flat-footed 27
+(+10 armor, +8 natural, +1 Dex, -1 size)
+**HP** 237 (19d10+133)
+**Fort** +13, **Ref** +12, **Will** +13
+**DR** 10/geranite; **Defensive Abilities** unshakable; **Immune** acid, death effects, disease, poison; **Resist** cold 10, electricity 10, fire 10
+__Offense__
+**Speed** 40 ft. (50 ft. without armor)
+**Melee** +1 [[[shocking burst]]] greatsword +28/+28/+23/+23 (3d6+13/16-20 plus 1d6 electricity), tongue +21 (1d8+4 plus grab plus poison)
+**Space** 10 ft.; **Reach** 10 ft. (15 ft. with tongue)
+**Special Attacks** [[[rend]]] (tongue and grab, 2d8+12), strength in numbers
+**Spell-Like Abilities** (CL 14th; caster check +18)
+At will—[[[rage]]] (daemons only)
+1/day—[[[summon]]] (level 9; 5d4 daemons of CR 3 or less 100%)
+1/week—[[[gate]]]
+__Statistics__
+**Str** 27, **Dex** 13, **Con** 21, **Int** 14, **Wis** 14, **Cha** 18
+**Base Atk** +19; **CMB** +28; **CMD** 39 (43 vs. [[[bull rush]]], [[[trip]]])
+**Combat Maneuvers** +4 dirty trick, grapple
+**Feats** [[[Diehard]]], [[[Endurance]]], [[[Great Fortitude]]], [[[Improved Critical]]] (greatsword), [[[Improved Dirty Trick]]], [[[Power Attack]]], [[[Shield of Swings]]], [[[Toughness]]], [[[Vital Strike]]], [[[Weapon Focus]]] (greatsword)
+**Skills** [[[Athletics]]] + 30, [[[Acrobatics]]] +23, [[[Diplomacy]]] +26, [[[Intimidate]]] +26, [[[Knowledge]]] (history) +24, [[[Knowledge]]] (planes) +24, [[[Perception]]] +24, [[[Survival]]] +24
+**Languages** Abyssal, Celestial, Common, Draconic, Infernal
+**SQ** [[[stability]]]
+__Ecology__
+**Environment** Realms Beyond (Perdition)
+**Organization** solitary, force (1 + 2d4 other daemons)
+**Treasure Value** +1 [[[shocking burst]]] [[[greatsword]]], +2 [[[bone]]] [[[full plate]]]
+__Special Abilities__
+**Rancor Poison (Ex; Con)** Tongue—injury; save F-DC 24 (14 poison damage); effect 1d4 Strength; cure 2 consecutive saves.
+**Unshakable (Ex)** While under the obligation of a contract, rancor daemons gain a +1 profane bonus for every daemon in the company to all saving throws against any spells or effects that would force one or more daemons back to the Realms Beyond. In addition, while employed, all Companions in the company are immune to all spells with the fear and mind descriptors.
+
+Rancors are the masters of the daemonic mercenary companies. Unlike other daemonic soldiers, they do not give over to pure hatred of their for-hire enemies. Rather, they plot the unraveling of their opponents’ plans with an accomplished ease. When the mercenary company has taken a job, the rancors meet and discuss their new assignment, mulling over their foe’s every weakness and taking the deepest pleasure in determining the path the company will take in fulfilling the bargain.
+
+In the aftermath of the NewGod Wars, captured rancors became elite gladiators in the arenas of the Jheriak Continuance.
