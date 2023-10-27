@@ -1,0 +1,34 @@
+title:Darlith
+**Darlith (CR 3)**
+Medium [[[aberration]]]
+**Init** 14; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 17
+__Defense__
+**AC** 15, flat-footed 15
+(+5 natural)
+**HP** 30 (4d8+12)
+**Fort** +4, **Ref** +3, **Will** +4
+**DR** 5/adamantine
+__Offense__
+**Speed** 20 ft.
+**Melee** 4 tentacles +5 (1d2+2 plus adhesive [R-DC 14])
+**Special Attacks** adhesive, [[[constrict]]] (2d2+4), rolling charge
+__Statistics__
+**Str** 15, **Dex** 10, **Con** 16, **Int** 1, **Wis** 10, **Cha** 5
+**Base Atk** +3; **CMB** +5; **CMD** 15 (can’t be tripped)
+**Combat Maneuver** grapple automatically
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]]
+**Skills** [[[Perception]]] +7, [[[Survival]]] +7
+__Ecology__
+**Environment** desert
+**Organization** solitary or pack (3-5)
+**Treasure Value** none
+__Special Attacks__
+**Rolling Charge (Ex)** By retracting its tentacles as a free action, the darlith may move up to eight times its speed as a rolling charge. During this movement it may turn any direction it wishes to hunt down prey. If the charge attack is successful, it hits with all four tentacles.
+
+Rolling across the desert, darliths attack anything that appears to be a potential food source from within its protective shell. Out of its shell, a darlith is a six-legged, squid-like creature 4 to 6 feet long. Its skin is soft and rust-colored, and a half-dozen tentacles surround its bulbous mouth. To protect its vulnerable body, a darlith secretes a natural adhesive. As it scuttles over sand and rocks, all manner of debris clings to its skin, eventually forming a thick, hardened casing over most of its body. The darlith can safely roll inside the shell, propelling itself with its tentacles and dragging in prey close enough to feed through small holes in the stone.
+
+Once a year, darliths shed their shells to mate. Newborn darliths nest in the discarded casings, and both parents vigorously defend their offspring until the newborns are mature enough to venture out on their own.
+
+A darlith’s adhesive-producing glands can be removed from its corpse with a DC 17 Survival or Knowledge (dungeoneering) check. Failing the check by 5 or more destroys the glands. The glands can be used to create a dose of all-purpose glue worth 50 gp. The glue can be used to coat half a square foot of material. It takes 1 round to set, and objects glued together require a DC 20 Strength check to pry apart.
+
+Darliths are fairly common aberrations at the edge of the Glass Sea in Southern Blix. Halfling alchemists in Junt will pay handsomely for adhesive glands of a darlith. The merchant militia of Junt, Sart, and Daftin have erected barricades around each of their cities to prevent an errant darlith from rolling into town and disrupting business.
