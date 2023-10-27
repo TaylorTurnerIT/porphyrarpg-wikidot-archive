@@ -1,0 +1,36 @@
+title:Dancer In The Glade
+**Dancer in the Glade (CR 1)**
+Medium [[[fey]]]
+**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 17
+__Defense__
+**AC** 16, flat-footed 10
+(+6 Dex)
+**HP** 15 (3d6+15)
+**Fort** +3, **Ref** +9, **Will** +4
+**DR** 5/cold iron; **Defensive Abilities** acrobatic grace, infinite endurance
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +10 (1d4)
+**Ranged** sling +10 (1d4)
+**Special Attacks** compel dance (W-DC 16)
+__Statistics__
+**Str** 10, **Dex** 22, **Con** 15, **Int** 11, **Wis** 13, **Cha** 16
+**Base Atk** +1; **CMB** +1; **CMD** 17
+**Feats** [[[Ability Focus]]] (compel dance), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +12, [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Perception]]] +7, [[[Profession]]] (dancer) +7, [[[Stealth]]] +12
+**Languages** Common, Elvish, Sylvan
+**SQ** grace, immortal
+__Ecology__
+**Environment** forest
+**Organization** solitary or troupe (2-8)
+**Treasure Value** 260 gp
+__Special Abilities__
+**Compel Dance (Su; Cha)** A dancer can compel a creature to dance as a free action if any of the following conditions is met:
+* The creature is already dancing.
+* The creature asks for a dance, or accepts the invitation of another to dance.
+* The creature moves in two successive combat rounds.
+The creature may resist the compulsion with a successful Will save (DC 16). Those that fail are forced to dance for 1d6 rounds and suffer 1d6 points of damage each round. This compulsion may be renewed any time it expires. Any creature who successfully resists the compulsion is immune to this ability for 24 hours.
+
+Dancers in the glade dance in clearings in the deep forest. These glades can be identified by the tracks of other dancers, by the grinning stones, or sacred sigils that mark the trees. The dancers in the glade love to dance, so sprites and fauns bring pipes and harps to the forest glades to provide the music. Not all their dances are gentle and courtly ones – there are tales of mortals who were torn apart by frenzying dancers caught up in bloody, violent music. They are quite friendly to trespassers in their woods – as long as the trespassers will dance with them for a night…
+
+There are tales of mortals who entered the Great Green to find the dancers and dance with them freely, thereby winning a magical boon or blessing from the fey. Dancers are thought to reward those mortals who can keep up with their dancing throughout the night.
