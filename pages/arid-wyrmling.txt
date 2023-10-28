@@ -1,0 +1,24 @@
+title:Arid Wyrmling
+**Arid Dragon, Wyrmling (CR 3)**
+Small [[[dragon]]] (earth)
+**Init** 17; **Senses** dragon senses; **Notice** 18
+__Defense__
+**AC** 17, flat-footed 14; SR 12
+(+3 Dex, +3 natural, +1 size)
+**HP** 34 (4d12+8)
+**Fort** +6, **Ref** +7, **Will** +5
+**Immune** acid, paralysis, sleep
+__Offense__
+**Speed** 60 ft., burrow 40 ft., fly 150 ft.
+**Melee** bite +7 (1d6+3), 2 claws +7 (1d4+2)
+**Special Attacks** breath weapon (40 ft. line; 2d6 piercing; R-DC 14; 2/day)
+**Spells Known** (CL 1st; caster check +1)
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 15, **Dex** 16, **Con** 15, **Int** 10, **Wis** 13, **Cha** 10
+**Base Atk** +4; **CMB** +5; **CMD** 18 (22 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Intimidate]]])
+**Skills** [[[Acrobatics]]] +10, [[[Intimidate]]] +12, [[[Knowledge]]] (arcana) +7, [[[Knowledge]]] (geography) +7, [[[Perception]]] +8, [[[Sense Motive]]] +8
+__Ecology__
+**Treasure Value** 2,400 gp
