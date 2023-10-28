@@ -1,0 +1,41 @@
+title:Demon Lord Balakor
+**Demon Lord, Balakor (CR 25)**
+Huge [[[outsider]]] ([[[demon lord]]])
+**Init** +20; **Senses** [[[darkvision]]], [[[lifesight]]], [[[trueseeing]]]; **Notice** 52
+**Aura** destructive aura (30 ft; 20 rounds), fear (60 ft.; Will DC 37)
+__Defense__
+**AC** 34, flat-footed 28; SR 30
+(+6 Dex, +10 natural, +10 profane, -2 size)
+**HP** 510 (20d10+400); [[[fast healing]]] 20
+**Fort** +31, **Ref** +28, ***Will** +36
+**DR** 15/epic and cold iron; **Defensive Abilities** death’s embrace; **Immune** acid, critical hits, electricity, poison; **Resist** cold 20, fire 20
+__Offense__
+**Speed** 40 ft., fly 60 ft.; [[[freedom of movement]]]
+**Melee** Ruin +46/+46/+41/+41 (2d8+24/17-20/x3 plus 1d6 fire plus)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** channel negative energy 17/day (W-DC 29; 10d6), ruinous strike
+**Spell-Like Abilities** (CL 20; caster check +30)
+Constant—[[[freedom of movement]]], [[[true seeing]]]
+18/day—acid dart (30 ft.; 1d6+10 acid), bleeding touch (1d6 damage for 20 rounds), death’s kiss (20 rounds), destructive smite (+10 damage)
+At will—[[[circle of death]]] (F-DC 26), [[[combat power]]], [[[corrosive consumption]]], [[[create undead]]], [[[death knell]]] (W-DC 22), [[[destroy with sound]]] (F-DC 27), [[[destruction]]] (F-DC 27), [[[earthquake]]], [[[enervation]]], [[[etherealness]]], [[[see in blackness]]], [[[stone shape]]], [[[wall of stone]]]
+3/day—[[[gate]]], [[[greater create undead]]], [[[implosion]]] (F-DC 29), summon (level 9; any 1d4, CR 13 or lower demon or 90 HD of undead; 100%)
+**Domains** Death, Destruction, Earth, Undead
+__Statistics__
+**Str** 36, **Dex** 22, **Con** 30, **Int** 28, **Wis** 28, **Cha** 30
+**Base Atk** +20; **CMB** +35; **CMD** 51
+**Combat Maneuvers** +4 awesome blow, sunder
+**Feats** [[[Blind-Fight]]], [[[Blinding Critical]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Command Undead]]], [[[Critical Focus]]], [[[Improved Awesome Blow]]], [[[Improved Critical]]] (warhammer), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] + 29, [[[Athletics]]] +36, [[[Autohypnosis]]] +32, [[[Deception]]] +33, [[[Diplomacy]]] +33, [[[Escape Artist]]] +29, [[[Heal]]] +32, [[[Intimidate]]] +33, [[[Knowledge]]] (arcana, engineering, history, nobility, planes, psionics, religion) +32, [[[Perception]]] +42, [[[Sense Motive]]] +32, [[[Spellcraft]]] +32, [[[Survival]]] +32, [[[Use Magic Device]]] +33
+**SQ** heightened senses, legendary power, ritual magic
+**Languages** Abyssal, Celestial, Common, Draconic, Giant, Goblin, Ignan, Infernal, Old Porphyran; [[[telepathy]]]
+**SQ** surefooted
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]] – [[[Balakoria]]])
+**Organization** solitary or caravan (Balakor plus 1–2 [[[janusarin demon]]]s, 8-10 [[[schir demon]]]s, and 4–20 shadows or wraiths)
+**Treasure Value** 555,000 gp
+__Gear__
+**Ruin, the Hammer of Balakor:** Balakor the Unrepentant wields a huge night-black adamantine hammer, crawling with sullen red runes that functions as a Gargantuan +5 [[[adamantine]]] [[[flaming burst]]] [[[warhammer]]].
+__Special Abilities__
+The demon lord Balakor once boasted of an embassy-stronghold on the Prime Material Plane, the demon-city of Bhaal-aak. Surrounded by powerful undead and demons, Balakor cared little for the politics of the Abyss and held sway over much of a benighted land. When mysterious forces demanded a truce of peace, the Corpse-King defied them, and rallied his armies to destroy the lone spokesman standing before the city. With one note from an otherworldly Balehorn, the City of Demons, Bhaal-aak, was no more, destroyed, with Balakor cast back to an unfriendly Abyss and a few followers fleeing to hidden corners of the world.
+
+Balakor blames all others for his losses, and hates all outsiders, tolerating very few demons or other outsiders in his entourage or court, most of those being shadow demons and legions of schir demons, tolerated only for their goatlike features. His forces make lightning raids on other planes- not just in the lower, either- to destroy structures and then retreat to the desolation of Balakoria, a plane of endless broken ruins that seem to grow in broken form like stony plants, interrupted by vast graveyards of suffocated petitioners, meagre replacements from the few refugees of his scattered followers. Necromancers and demoniacs claim an upper hand when dealing with Balakor, due to assumed desperation on the part of the somewhat reduced Lord, often a deadly assumption on their part.
