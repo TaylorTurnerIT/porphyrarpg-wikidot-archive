@@ -1,0 +1,30 @@
+title:Adult Ashen Dragon
+**Ashen Dragon, Adult (CR 11)**
+Large [[[dragon]]] ([[[fire]]])
+**Init** 15; **Senses** [[[dragon senses]]], [[[smokesight]]]; **Notice** 27
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 17)
+__Defense__
+**AC** 26, flat-footed 25; **SR** 27
+(+1 Dex, +16 natural, -1 size)
+**HP** 149 (13d12+65)
+**Fort** +11, **Ref** +9, **Will** +9
+**DR** 5/obsidian; **Immune** acid, fire, paralyis, poison, sleep
+__Offense__
+**Speed** 50 ft., fly 200 ft.; [[[earth glide]]]
+**Melee** bite +18 (2d6+7), 2 claws +17 (1d8+5 plus 1d4 acid), 2 wings +17 (1d6+5), tail slap +18 (1d8+7)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
+**Special Attacks** breath weapon (40 ft. cone; 10d6 poison or fire; R-DC 19; 6/day)
+**Spell-Like Abilities** (CL 13th; caster check +18)
+At will—[[[fireball]]] (R-DC 14)
+**Spells Known** (CL 7th; caster check +12)
+3rd (6/day)—any four
+2nd (6/day)—any four
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 21, **Dex** 12, **Con** 17, **Int** 12, **Wis** 13, **Cha** 13
+**Base Atk** +13; **CMB** +19; **CMD** 30 (34 vs. trip)
+**Feats** [[[Combat Casting]]], [[[Improved Initiative]]], [[[Multiattack]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (bite, tail slap)
+**Skills** [[[Diplomacy]]] +17, [[[Knowledge]]] (arcana) +17, [[[Knowledge]]] (planes) +17, [[[Perception]]] +17, [[[Scrutiny]]] +17, [[[Spellcraft]]] +17, [[[Survival]]] +17
+__Ecology__
+**Treasure Value** 21,000 gp
