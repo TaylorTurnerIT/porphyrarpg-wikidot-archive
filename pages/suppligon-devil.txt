@@ -1,0 +1,33 @@
+title:Suppligon Devil
+**Devil, Suppligon (CR 8)**
+Large [[[outsider]]] ([[[devil]]])
+**Init** 18; **Senses** [[[see in blackness]]]; **Notice** 27
+**Aura** [[[fear]]] (10 ft., W-DC 15)
+__Defense__
+**AC** 23, flat-footed 19; SR 25
+(+4 Dex, +10 natural, –1 size)
+**HP** 94 (9d10+45); [[[regeneration]]] 5 (silver)
+**Fort** +8, **Ref** +10, **Will** +10
+**DR** 10/silver; **Immune** fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 40 ft.; sprint 80
+**Melee** 2 hooves +16 (1d6+7), gore +15 (2d6+7)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** infernal gaze (40-ft. cone, 4d6 fire plus 1d4 Con, R-DC 21, 4/day)
+**Spell-Like Abilities** (CL 9th; caster check +11)
+At will—[[[greater teleport]]], [[[major image]]] (WD-DC 15), [[[invisibility purge]]], [[[wall of fire]]] (R-DC 16)
+1/day—[[[disintegrate]]] (F-DC 18), summon (level 4, 2d10 lemures 60% or 1 suppligon 40%)
+__Statistics__
+**Str** 24, **Dex** 18, **Con** 21, **Int** 15, **Wis** 14, **Cha** 15
+**Base Atk** +9; **CMB** +17; **CMD** 31 (35 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (hooves)
+**Skills** [[[Acrobatics]]] +16, [[[Deception]]] +14, [[[Diplomacy]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (planes) +14, [[[Perception]]] +17, [[[Sense Motive]]] +14, [[[Survival]]] +14
+**Languages** Common, Draconic, Infernal; [[[telepathy]]]
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Seven Circles]]])
+**Organization** solitary, pair, or gang (2–4)
+**Treasure Value** 3,350 gp
+__Special Abilities__
+**Infernal Gaze (Su; fire; Str)** As a standard action, the suppligon devil can emit a cone-shaped gaze of pure hellfire at its opponents. This attack deals both fire and Constitution damage.
+
+Suppligon devils have entrenched themselves in the iconography of The Realms Below and the collective memories of mortals. Suppligons may seem bestial at first glance but have the privilege of rank among devils, used a weapons of destruction among arrogant mortals, and tools of retribution against outsider interlopers. As many of their powers are fire-based, they are not typically in conflict with other devils, and act as minor ambassadors of pit lords or even archdevils,
