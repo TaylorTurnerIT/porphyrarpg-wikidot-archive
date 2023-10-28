@@ -40,4 +40,4 @@ Once a spellcaster understands a new spell, they can record it into their spellb
 
 **Replacing and Copying Spellbooks:** A spellcaster can use the procedure for learning a spell to reconstruct a lost spellbook. If they already have a particular spell prepared, they can write it directly into a new book at the same cost required to write a spell into a spellbook.
 
-**Selling a Spellbook:** Captured spellbooks can be sold for an amount equal to half the cost of purchasing and inscribing the spells within.
+**Selling a Spellbook:** Captured spellbooks can be sold for an amount equal to half the cost of: purchasing them as a scoll and inscribing the spells within. 0th level spells are not worth anything in this calculation.
