@@ -1,0 +1,38 @@
+title:Ashen Dragon
+**Dragon, Ashen**
+Ashen dragons make their lair within the poisonous caldera of the most active volcanos.
+
+**Ashen Dragon (Base Statistics)**
+Dragon (fire)
+**CR** 4; **Hit Dice** 5d12
+**Speed** 50 ft.
+**Natural Armor** +4; **Breath Weapon** cone, 2d6 poison or fire
+**Str** 13, **Dex** 14, **Con** 13, **Int** 10, **Wis** 11, **Cha** 11
+**Languages** Draconic
+__Ecology__
+**Environment** mountains
+**Organization** solitary
+**Treasure Value** triple
+__Special Abilities__
+**Acidic Claws (Ex; claws)** The volcanic gases of the ashen dragon leave an acidic residue on its claws. From a young age its claws deal an additional 1d4 points of acid damage.
+**Breath Weapon (Su; fire or poison; Con)** The ashen dragon’s breath weapon can deal either fire or poison damage.
+**Death Throes (Ex; poison; Con)** As the ashen dragon dies, its blood aspirates creating a poisonous cloud (as below; except inhaled) in its affected area for 3 rounds.
+**Poisonous Bite (Ex; poison; Con)** The bite of an old ashen dragon carries a powerful toxin. This toxin harms Strength at old age, but affects an additional ability score with increasing age.
+//Ashen Dragon Poison//—injury; Fort DC varies; Track varies; Effect W(1-4)—I(1-4)—H(1-4)—D(1-4)—death; Cure varies
+**Smokesight (Ex)** An ashen dragon can see through smoke, fog, and other atmospheric conditions created from volcanic activity as if they were perfectly clear, ignoring the miss chance for these obstructions, up to its normal range of vision.
+**Spell-Like Abilities (Sp; Cha)** An ashen dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Adult—[[[fireball]]]; Ancient—[[[geyser]]]; Invictus—[[[firebrand]]]
+**Summon Storm of Wrath (Su; acid; Str)** All creatures within the storm must make a Reflex save or suffer 15d6 acid damage from volcanic gases. Those that make their save suffer half damage. Creatures may not benefit from evasion to reduce this damage to zero.
+
+||~ Age||~ Special Abilities||~ CL||
+||Wyrmling||Immunity to acid, fire, and poison, smokesight||1st||
+||Young||DR 5/obsidian, acidic claws (1d4)||4th||
+||Adult||earth glide, fireball (at will)||7th||
+||Old||DR 10/obsidian, poisonous bite (Str; 1 save)||10th||
+||Ancient||geyser (at will), poisonous bite (Dex, 2 saves)||13th||
+||Great||DR 15/obsidian, poisonous bite (Con, 2 consecutive saves)||16th||
+||Invictus||firebrand (at will),invictus abilities, poisonous bite (Wis, 3 consecutive saves)||19th||
+-----
+**Ashen Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="ashen-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
