@@ -1,0 +1,34 @@
+title:Dinosaur, Dasshenpyrosaurus
+**Dinosaur, Dasshenpyrosaurus (CR 15)**
+Huge [[[animal]]]
+**Init** 11; **Senses** low-light vision; **Notice** 38
+__Defense__
+**AC** 28, flat-footed 27; +4 vs. AoO
+(+1 Dex, +19 natural, -2 size)
+**HP** 300 (24d8+192)
+**Fort** +20, **Ref** +15, **Will** +9
+__Offense__
+**Speed** 30 ft.; burst of speed (6x)
+**Melee** bite +26 (4d6+20/17-20 plus 2d6 fire)
+**Ranged** spit ball of fire +17 (8d6 fire; 5 ft square)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** fearsome roar (60 ft.; W-DC 22; frightened 1d6 rounds), [[[powerful blows]]] (bite), raging fire, [[[trample]]] (4d6+10 plus 2d6 fire; R-DC 32)
+__Statistics__
+**Str** 31, **Dex** 13, **Con** 23, **Int** 1, **Wis** 13, **Cha** 10
+**Base Atk** +18; **CMB** +30; **CMD** 41
+**Combat Maneuvers** +4 [[[bull rush]]], [[[overrun]]]
+**Feats** [[[Bleeding Critical]]], [[[Charge Through]]], [[[Combat Manuevers]]], [[[Dodge]]], [[[Critical Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Overrun]]], [[[Power Attack]]], [[[Spring Attack]]], [[[Toughness]]], [[[Vital Strike]]]
+**Skills** [[[Perception]]] +28, [[[Survival]]] +28
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary
+**Treasure Value** 24d6 gp
+__Special Abililites__
+**Raging Fire (Ex; fire)** The internal metabolism of the dasshenpyrosaurus runs unusually hot. All their natural attacks deal 2d6 points of fire damage. Additionally, they may spit a ball of fire that does 8d6 points of fire damage to a single square within 60 ft. It can spit a ball once every 4 rounds.
+
+In the unbelievably fecund forests of Californ, on the Isle of Steam, there are many creatures, natural and otherwise, that defy straightforward description. In any other place, a beast like the dasshenpyrosaurus would be ascribed to the ill-advised experiments of a mad wizard or misguided druid. In the Green Madness of Californ, however, such monstrosities are not particularly unusual. Druids and sages that have actually seen such a thing have tentatively ascribed such wild evolutionary energies to the presence of the Monolith, the great spire of copper that dominates the horizon in that jungle-covered land.
+
+A dasshenpyrosaurus is a huge and dangerous predator, and when it is active, the whole environment suffers. The simple act of it killing and eating its prey, which are typically other huge dinosaurids, can light whole swathes of forest afire, the longer the hunt, the more devastation. Such monstrosities would have few predators, for even the largest of challenging carnivorous dinosaurs do not possess its fiery metabolism. Only a full-grown dragon can challenge a dasshenpyrosaurus, and it is these clashes that keeps them in check, it is believed.
+
+After consuming large prey, these solitary beasts will seek a place to sleep of their meal- one that is not engulfed in fire, as they have no resistance to that element themselves. No one has seen more than one dasshenpyrosaurus at the same time, and, understandably, little is known of their reproductive or family life.
