@@ -1,0 +1,44 @@
+title:Deigen
+**Deigen (CR 1/2)**
+Deigen fighter 1
+Medium [[[humanoid]]] ([[[planar]]])
+**Init** 13; **Notice** 10
+__Defense__
+**AC** 12, flat-footed 11; flash of insight
+(+1 Dex, +1 racial)
+**HP** 11 (1d10+1)
+**Fort** +3, **Ref** +1, **Will** +4
+__Offense__
+**Speed** 30 ft.
+**Melee** spear +4 (1d8+4/x3)
+**Ranged** shortbow +2 (1d6/x3)
+**Spell-Like Abilities** (CL 1st; caster check +1)
+0th—[[[alleviate]]], [[[mending]]], [[[stabilize]]]
+__Statistics__
+**Str** 17, **Dex** 12, **Con** 13, **Int** 12, **Wis** 10, **Cha** 10
+**Base Atk** +1; **CMB** +4; **CMD** 15
+**Feats** [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Precise Shot]]]
+**Skills** [[[Athletics]]] +7, [[[Knowledge]]] (religion) +4, [[[Knowledge]]] (planes) +4, [[[Ride]]] +5, [[[Survival]]] +4
+**SQ** astral speed, martial training, stamina (2)
+**Language** Common, Celestial, Goblin
+__Ecology__
+**Environment** [[[Realms Between]]] ([[[Astral Plane]]])
+**Organization** solitary
+**Treasure Value** NPC gear (260 gp)
+
+Deep within the Astral Plane float the bodies of dead gods. From these divine carcasses, the deigenae are born. They spring from the dead god’s body fully formed like in the tales of legendary heroes. Though their appearance varies depending on the form of the dead god that spawned them, deigenae are able to interbreed with others of their kind and sustain their race. The personality of a deigen is often affected by their ancestor god’s portfolio and personality.
+
+Deigen are new immigrants to the Lands of Porphyra. Their “divine” heritage is hotly contested by avoodim and it is not uncommon for the two races to come to blows over interpretations of faith, scripture, planes, or the nature of divinity.
+-----
+**Deigenae Racial Characteristics**
+Deigenae are defined by their class levels-they do not possess racial Hit Dice. As a deigenae, have the following racial characteristics.
+* **+2 Strength, -2 Intelligence, +2 Charisma:** Strength in body and personality characterizes your race. Though you are not stupid you often lack the “common sense” of other races.
+* **Beyond Human:** You are [[[humanoid]]] with the [[[planar]]] subtype.
+* **Medium:** You are a Medium creatures and have no bonuses or penalties due to your size.
+* **Normal Speed:** You have a base speed of 30 ft.
+* **Astral Speed:** You gain a +2 racial bonus to initiative.
+* **Gods and their Domains:** You gain a +2 racial bonus to [[[Knowledge]]] (religion) and [[[Knowledge]]] (planes) checks.
+* **Flash of Insight:** You gain a +1 racial bonus to AC.
+* **Spell-Like Abilities (Cha):** You may use three simple or complex 0th level spells once per day.
+* **Strength of Will:** You may use your Charisma modifier in place of your Wisdom modifier to determine your Will save, or you may start with [[[Iron Will]]] as a bonus feat.
+* **Languages:** You begin play speaking Common plus any one of the following Abyssal, Celestial, or Sylvan. Deigenae with high Intelligence scores can choose any languages they want (except secret languages).
