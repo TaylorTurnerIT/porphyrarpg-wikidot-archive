@@ -1,0 +1,38 @@
+title:Divine Guardian
+**Divine Guardian (CR 3)**
+Medium [[[construct]]]
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 16
+(+6 natural)
+**HP** 62 (4d10+40)
+**Fort** +1, **Ref** +1, **Will** +1
+**Immune** construct traits
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +6 (1d8+2)
+__Statistics__
+**Str** 15, **Dex** 10, **Con** —, **Int** —, **Wis** 11, **Cha** 10
+**Base Atk** +4; **CMB** +6; **CMD** 16
+**SQ** divine possession
+__Ecology__
+**Environment** urban
+**Organization** solitary
+**Treasure Value** 550 gp
+__Special Abilities__
+**Divine Possession (Su)** When a divine being wants to speak directly to its faithful or act on their behalf, it may imbue an appropriate divine vessel with a fraction of its essence for up to 1 hour per month. When acting as a host for the divine the vessel gains the following abilities:
+* Melee 2 slams +7 (2d6+2)
+* Spell-Like Abilities (CL 4th; caster check +8)
+1/day—one third level spell
+3/day—two second level spells
+At will—three first level spells
+* **Int** 18, **Wis** 18, **Cha** 18
+* **Feats** [[[Improved Natural Attack]]] (slam), [[[Weapon Focus]]] (slam)
+* **Skills** [[[Diplomacy]]] +8, [[[Knowledge]]] (religion) +8, [[[Perception]]] +8, [[[Spellcraft]]] +8, plus 2 other mental skills at +8
+* **Languages** Common and any three others, typically Abyssal, Celestial, Infernal
+
+Bereft of a celestial essence, a divine guardian is a witless hulk. It can obey the commands of the priests who created it, but all it can do is hammer enemies with its fists. When inhabited by a divine spark, the inhabiting being can use some of its innate abilities to bolster the vessel.
+
+Most large deist temples have at least one divine guardian on site. They provide a sense of safety and comfort to the faithful in the fractious world. Most of the NewGods will possess each divine vessel at least once a year to let their followers know they are ever present and watching.
+
+The appearance of a divine guardian depends specifically on the god in whose temple the construct dwells. Many are statues of the most common conception of the deity (see [[[Deist Spirits]]]) but composed of mundane substances. Some are built to represent more abstract concepts, like the one pictured here, found in a temple dedicated to Yolana, the Twins of Time.
