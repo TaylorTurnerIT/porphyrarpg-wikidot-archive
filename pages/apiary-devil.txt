@@ -1,0 +1,36 @@
+title:Devil, Apiary
+**Devil, Apiary (CR 3)**
+Medium [[[outsider]]] ([[[devil]]])
+**Init** 16; **Senses** [[[see in blackness]]]; **Notice** 19
+__Defense__
+**AC** 17, flat-footed 14; +4 vs. AoO
+(+2 Dex, +1 dodge, +4 natural)
+**HP** 34 (4d10+12)
+**Fort** +4, **Ref** +6, **Will** +6
+**DR** 5/silver; **Defensive Abilities** [[[hive mind]]] (1 mile); **Immune** fire, poison; **Resist** acid 10, cold 10
+__Offense__
+**Speed** 40 ft., climb 40 ft.
+**Melee** 2 claws +7 (1d6+3), bite +7 (1d4+3 plus poison)
+**Spell-Like Abilities** (CL 4th; caster check +4)
+1/day—summon (level 2; one apiary devil, 50%)
+__Statistics__
+**Str** 16, **Dex** 15, **Con** 17, **Int** 11, **Wis** 14, **Cha** 10
+**Base Atk** +4; **CMB** +7; **CMD** 19
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]
+**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +10, [[[Deception]]] +7 (+15 armored warrior), [[[Profession]]] (construction) +9, [[[Perception]]] +9, [[[Survival]]] +9
+**Languages** Celestial, Draconic, Infernal; [[[telepathy]]]
+**SQ** armored disguise, hive making
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Seven Circles]]])
+**Organization** pocket (4-12), unit (13-48), or hive (50-150)
+**Treasure Value** 800 gp
+__Special Abilities__
+**Apiary Poison** (Ex; Con) Bite—injury; save F-DC 15 (4 poison damage); track Con; effect W(1-4)—I(1-4); cure 1 save.
+**Armored Disguise (Ex)** Apiary devils tend to look like heavily armored warriors from a distance. They gain a +8 racial bonus to [[[Deception]]] checks to disguise themselves as armored warriors.
+**Hive Making (Ex)** Apiary devils can construct large black hives out of found objects and a foam they secrete from their bodies. A single apiary devil could construct a 20 ft. by 20 ft. room within 15 minutes. If an apiary devil is within 30 ft. of a structure they participated in the construction of they are considered to be native outsiders.
+
+Apiary devils are a highly organized infernal caste of devil. Their job in any conflict is to establish a foothold in enemy territory and hold it. In any new invasion they will construct a multitude of hives that can serve as command posts, garrisons, or barricades as well as grounding their apiary devils to the Material Plane making it difficult for them to be driven back to the Realms Beyond.
+
+All apiary devils are part of a hive. There is no single apiary devil that is more important than any other. For evil creatures they show a surprising amount of co-operation and selflessness with others of their kind. They will cede their hives to other strong devilish forces and then build new structures for themselves.
+
+During the NewGod Wars, a portal was opened in the Dagger Peaks. From here a horde of apiary devils challenged the dominace of the Tower of Blood. Though they were never able to consume this land, the many apiary devils maintain black hive outposts through the region.
