@@ -1,0 +1,30 @@
+title:Dinosaur, Liopleurodon
+**Dinosaur, Liopleurodon (CR 5)**
+Large [[[animal]]] ([[[aquatic]]])
+**Init** 16; **Senses** [[[keen scent]]], [[[low-light vision]]]; **Notice** 22
+__Defense__
+**AC** 17, flat-footed 16
+(Dex +2, natural +6, size -1)
+**HP** 73 (7d8+42)
+**Fort** +9, **Ref** +7, **Will** +4
+__Offense__
+**Speed** 10 ft., swim 50 ft.; [[[burst of speed]]] (x4; swim only)
+**Melee** bite +12 (2d8+7 plus [[[grab]]]), tail slap +6 (1d10+3)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[ambush attack]]]
+__Statistics__
+**Str** 24, **Dex** 14, **Con** 18, **Int** 2, **Wis** 14, **Cha** 8
+**Base Atk** +5; **CMB** +13; **CMD** 25 (29 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Toughness]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Perception]]] +12, [[[Stealth]]] +8
+**SQ** accelerate, [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Ambush Attack (Ex)** If a liopleurodon hits a foe with its bite attack in the surprise round, it inflicts an additional 1d6 points of damage and threatens on an 18–20.
+
+A liopleurodon is a primeval aquatic creature related to the plesiosaurs, but with a short neck and a larger head. Their jaws are extremely powerful. These beasts are ambush predators, counting on speed and unaware prey to let them quickly close in for the kill. Liopleurodons prefer warm water, and will seasonally shift hunting grounds to follow prey fish. A liopleurodon typically measures just over 20 feet in length, and weighs around 2,400 pounds.
+
+Primeval creatures lurk and thrive around the Arm of Parl and the ocean reaches between Erkusaa and Sharira, the Pinnacle Lands. Legends tell of a land-dwelling magical leiopleurodon that knows the location to the many secret entrances to Purple Mountain.
