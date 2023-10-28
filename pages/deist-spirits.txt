@@ -1,0 +1,68 @@
+title:Deist Spirits
+**Deist Spirits (CR 7)**
+Medium [[[undead]]] ([[[spirit]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 16, flat-footed 14; **SR** 20
+(+4 deflection, +2 Dex)
+**HP** 85 (10d8+40)
+**Fort** +7, **Ref** +5, **Will** +10
+**Defensive Abilities** incorporeal, living spirit, undead traits
+__Offense__
+**Speed** 30 ft., fly 20 ft.
+**Melee** incorporeal strike +11/+6 (1d8+1d6 negative or positive energy)
+**Special Attacks** channel energy (7/day; 5d6; W-DC 19), quest (W-DC 19)
+**Spell-Like Abilities** (CL 10th; caster check +14)
+3/day—deity-specific spells
+At-will—[[[detect the faithful]]], [[[guidance]]], [[[peace of mind]]], [[[doom]]] (W-DC 14)
+__Statistics__
+**Str** —, **Dex** 14, **Con** —, **Int** 14, **Wis** 16, **Cha** 18
+**Base Atk** +7; **CMB** +7; **CMD** 19
+**Feats** [[[Improved Initiative]]], [[[Selective Channel]]], [[[Skill Focus]]] ([[[Knowledge]]] [religion], [[[Sense Motive]]]), [[[Spell Focus]]] (any one school)
+**Skills** [[[Acrobatics]]] +12, [[[Diplomacy]]] +17, [[[Intimidate]]] +17, [[[Knowledge]]] (religion) +15, [[[Perception]]] +16, [[[Sense Motvie]]] +16
+**SQ** embodiment of the gods
+**Languages** [[[truespeech]]]
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Deity-specific Spells (Sp)** Deist spirits have the power to cast two spells taken from the domain spells available to their patron god of 5th level or lower.
+**Embodiment of the Gods (Su)** Deist spirits exist as a tiny fraction of the will of their constituent god. They can speak in the god’s voice, giving instruction, admonition and doom to those it interacts with. Additionally, deist spirits may task followers with a quest. Failure to complete a quest within one year and a day results in affected creatures suffering 20 points of disapproval and be unable to benefit from healing magic until the quest is complete.
+
+The interests of the gods cannot always be plainly revealed to the clerics of that deity, due to politics, competition, spies, or simply the whimsy of those who dwell Beyond. Deist spirits are materialized on the Porphyra as a minute fragment of the god’s will. It is said that each god may only materialize 27 of these spirits at any given time, or risk losing cohesion of their divine selves.Thus it is extremely rare to see more than one spirit of a deity in a given place.
+
+Deist spirits appear as humanoid representations of their patron deity, with characteristics of that god’s character. It might even be possible for the spirit to walk among other humanoids without any being the wiser. These spirits have a near-immediate conduit to their patron, and the consequences for situations and secrets discovered by these representatives could be quite momentous, requiring the action of an entire religion. That being said, spirits of the New Gods rarely interact directly with a place of worship of its followers, preferring to be the hand of the god at large, dealing with more far-flung issues.
+
+The manifested spirits of the New Gods are typically, though not exclusively, found in the Lands brought to Porphyra by their god, or in the land favored by that god; Chiuta in the Fenian Triarchy, or Rajuk Amon-Gore in Avandrool for example. Spirits of Risen Gods such as Shade, Myketa and Nemyth Vaar can be found anywhere on Porphyra, as they are of that world. Spirits of the New Gods act as heralds, guardians, messengers or even avengers of their patrons, always as a result of the willful attention of a god.
+-----
+**Sample Deist Spirits**
+The spirits of the Landed and Risen gods of Porphyra are detailed here. Each listing describes: the deity the spirit serves, the spirit’s name, it’s appearance, and common quests assigned.
+||~ Faith||~ Name||~ Appearance||~ Quest||
+||Aleria||Garden Spirit||garlanded half-elven woman in a green robe||plant a city garden||
+||Chiuta||River Spirit||female humanoid with crocodilian skin and human features||catch a fish in a river with your bare hands||
+||Eshalqua||Corruption Spirit||bizarre-appearing humanoid with strange clothing with a bag of books and games||bribe an official to gain an advantage||
+||Fenris Kul||Spirit of Terror||a bare-chested orc with flaming eyes and two knives||slay a family within their home||
+||Ferrakus||Forge Spirit||flame-haired dwarf in blacksmith’s apparel and hammer||forge a weapon that of steel and stone||
+||Gerana||Spirit of Truth||armored human woman with long grey hair and a book||bring a wrongdoer to justice||
+||Ithreia||Winter Spirit||slender orcam female with a white-feathered headdress and wings||Using a ranged weapon, hunt, kill and eat a wild animal||
+||Kamus||Spirit of Oppression||a bronze-skinned hobgoblin wearing armor made of chains||sell a sentient into slavery||
+||Linium||Spirit of||Industry||a bald, goggled humanoid in a long white coat||build a useful device with moving parts||
+||Lyvalia||Spirit of Subtlety||vaguely reptilian-looking, silver-haired humanoid female||spread a harmful rumor||
+||Mâl||Spirit of Destruction||mâlite with glowing violet eyes||destroy a building completely||
+||Myketa||Mourning Spirit||black-robed sooty-skinned halfling female with a spear||donate 500 gp to a group of widows||
+||Nemyth Vaar||Nightmare Spirit||knight in jagged armor with a purple glow||act as a mercenary for a stranger||
+||Neria||Dreaming Spirit||an elven woman bedecked in fortune-telling trinkets||consult with oracles and learn three possible fates||
+||Nise||Battle Spirit||human female in pirate gear, constantly soaked with sea spray, shouting a lot and heavily armed ||defeat seven opponents in hand-to-hand combat||
+||Paletius||Spirit of Knowledge||glowing-eyed, elderly human in a kimono with skin tattooed with moving script||build or expand a library with books||
+||Rajuk Amon-Gore||Spirit of Death||humanoid figure with concealing black robes and beautiful, bone-white limbs and face||create an artistic display using corpses||
+||Rolterra||Spirit of Revolution||bronze-masked humanoid female in outlandish red robes and a flag||denounce and overthrow a leader||
+||Saren||Forest Spirit||wereboar with greenish skin and rough hide clothes||free double your HD of animals from captivity||
+||Shade||Spirit of Greed||gleefully normal-looking elf in grey and green, always with a knife in hand||steal an item worth at least 500 gp||
+||Shankhil||Twilight Spirit||purple-robed human man with a light grey and dark grey side||cross 12 porphyrite borders||
+||Toma Thule||Spirit of Nobility||golden-armored aasimar riding a shining mount||defend a beleaguered community for 24 hours||
+||Tulis||Martyr Spirit||tall, raggedly clothed human woman with scars and a long sword||seek battle until you drop||
+||Ul’Ul||Dancing Spirit||humanoid female with animate hair and flowing silk clothing, never still||choreograph a new dance that lasts for 1 hour||
+||Vortain||Spirit of Addiction||jackal-like, hairless humanoid in heavily embroidered robes, constantly smoking||purchase and consume 500 gp worth of drugs||
+||Veiloaria||Wandering Spirit||humanoid female of extremely mixed race in dusty brown robes, a staff, and a compass||travel 100 miles on foot||
+||Yolana||Spirit of Memory||pale-skinned and hairless female humanoid with two faces, front and back, in monk’s robes, carrying scrolls||transcribe your life story||
