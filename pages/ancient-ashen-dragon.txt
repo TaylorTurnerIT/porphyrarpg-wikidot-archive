@@ -1,0 +1,34 @@
+title:Ashen Dragon, Ancient
+**Ashen Dragon, Ancient (CR 16)**
+Gargantuan [[[dragon]]] ([[[fire]]])
+**Init** 14; **Senses** [[[dragon senses]]]; **Notice** 44
+**Aura** [[[frightful presence]]] (150 ft.; W-DC 24)
+__Defense__
+**AC** 36, flat-footed 36; **SR** 40
+(-1 Dex, +31 natural, -4 size)
+**HP** 304 (21d12+167)
+**Fort** +18, **Ref** +13, **Will** +18
+**DR** 10/obsidian; **Immune** acid, fire, paralyis, poison, sleep
+__Offense__
+**Speed** 50 ft., fly 250 ft.; [[[earth glide]]]
+**Melee** bite +29 (4d6+17 plus poison [F-DC 26]), 2 claws +28 (2d8+17 plus 1d4 acid), 2 wings +28 (2d6+17), tail slap +29 (2d8+17)
+**Space** 20 ft.; **Reach** 15 ft. (20 ft. with bite)
+**Special Attacks** breath weapon (60 ft. cone; 18d6 poison or fire; R-DC 26; 10/day), crush (4d6+17; R-DC 26), tail sweep (2d6+17; R-DC 26)
+**Spell-Like Abilities** (CL 21st; caster check +29)
+At will—[[[fireball]]] (R-DC 17), [[[geyser]]] (R-DC 19)
+**Spells Known** (CL 13th; caster check +21)
+7th (6/day)—any four
+6th (6/day)—any four
+5th (6/day)—any four
+4th (at will)—any four
+3rd (6/day)—any four
+2nd (6/day)—any four
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 33, **Dex** 8, **Con** 23, **Int** 18, **Wis** 19, **Cha** 19
+**Base Atk** +21; **CMB** +36; **CMD** 45 (49 vs. trip)
+**Feats** [[[Combat Casting]]], [[[Improved Initiative]]], [[[Improved Natural Armor]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Power Attack]]], [[[Toughness]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (bite, tail slap)
+**Skills** [[[Deception]]] +28, [[[Diplomacy]]] +28, [[[Intimidate]]] +28, [[[Knowledge]]] (arcana) +28, [[[Knowledge]]] (dungeoneering) +28, [[[Knowledge]]] (planes) +28, [[[Perception]]] +34, [[[Scrutiny]]] +28, [[[Spellcraft]]] +28, [[[Survival]]] +28
+__Ecology__
+**Treasure Value** 75,000 gp
