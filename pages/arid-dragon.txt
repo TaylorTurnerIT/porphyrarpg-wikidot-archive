@@ -1,0 +1,38 @@
+title:Dragon, Arid
+**Dragon, Arid**
+Arid dragons rule over the driest places on Porphyra.Arid Dragon (Base Statistics)
+
+**Dragon (earth)**
+**CR** 3; **Hit Dice** 4d12
+**Speed** 60 ft., burrow 40 ft.
+**Natural Armor** +3; **Breath Weapon** line, 2d6 salt (piercing)
+**Str** 15, **Dex** 16, **Con** 15, **Int** 10, **Wis** 13, **Cha** 10
+**Languages** Draconic
+__Ecology__
+**Environment** desert
+**Organization** solitary
+**Treasure Value** triple
+__Special Abilities__
+**Acidic Bite (Su)** At old age, an arid dragon’s bite deals an additional 1d6 points of acid damage. This damage increases as indicated on the table.
+**Breath Weapon (Su; piercing; Con)** The arid dragon breathes a line of razor sharp salt crystals.
+**Death Throes (Ex; Con)** Acidic blood sprays in all affected areas dealing 10d6 acid damage. A successful Reflex save halves this damage.
+**Desert Stride (Ex)** A young arid dragon can move through the desert without penalty due to difficult terrain and without leaving tracks.
+**Disrupt Ground (Ex)** When an arid dragon is in contact with the ground all the ground within its reach is transformed into difficult terrain.
+**Sandstorm Concealment (Ex)** Any round in which the arid dragon uses its breath weapon it gains total concealment to all creatures outside its reach.
+**Speak with Scorpions (Sp; Cha)** A young arid dragon gains the constant spell-like ability to speak with scorpions. This functions as [[[speak with animals]]], but allows communication with scorpions.
+**Spell-Like Abilities (Sp; Cha)** An arid dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Adult—[[[shifting sand]]]; Ancient—[[[transmute rock to mud]]]; Invictus—[[[rampart]]]
+**Summon Storm of Wrath (Su; Str)** All creatures within the storm must make a Reflex save or suffer 15d6 piercing damage from being sandblasted. Those that make their save suffer half damage. Creatures may not benefit from evasion to reduce this damage to zero.
+
+||~ Age||~ Special Abilities||~ CL||
+||Wyrmling||Disrupt ground, immunity to acid||1st||
+||Young||DR 5/magic, desert stride||3rd||
+||Adult||shifting sand (at will), speak with scorpions||5th||
+||Old||acidic bite (1d6), DR 10/magic||7th||
+||Ancient||acidic bite (2d6), transmute rock to mud (at will)||9th||
+||Great||acidic bite (3d6), DR 15/magic, sandstorm concealment||11th||
+||Invictus||acidic bite (4d6), invictus abilities, rampart (at will)||13th||
+-----
+**Arid Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="arid-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
