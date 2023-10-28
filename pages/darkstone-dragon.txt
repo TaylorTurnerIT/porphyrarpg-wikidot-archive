@@ -1,0 +1,39 @@
+title:Darkstone Dragon
+**Dragon, Darkstone**
+Despite their earthen names, darkstone dragons are common in the jungles of Porphyra.
+
+**Darkstone Dragon (Base Statistics)**
+Dragon (psionic)
+**CR** 2; **Hit Dice** 3d12
+**Speed** 60 ft.
+**Natural Armor** +1; **Breath Weapon** line, 1d6 radiant
+**Str** 13, **Dex** 15, **Con** 13, **Int** 11, **Wis** 12, **Cha** 11
+**Languages** Draconic
+__Ecology__
+**Environment** jungle
+**Organization** solitary, pair
+**Treasure Value** triple
+__Special Abilities__
+**Crackling Wings (Su; radiant)** At adulthood, the wings of the darkstone dragon begin to crackle with radiant energy. Wing attacks deal additional radiant damage starting at this age.
+**Breath Weapon (Su; radiant; Con)** The ashen dragon’s breath weapon can deals radiant damage. This breath weapon does not hurt plants or plant creatures.
+**Death Throes (Ex; poison; Con)** As the darkstone dragon dies, its wings send out arcs of 7d6 points of radiant energy. A successful Reflex save halves this damage. The area of the darkstone dragon’s death throws becomes full daylight for 30 minutes.
+**Friend of the Woodland (Ex)** Creatures native to the jungle in which the darkstone dragon lives have an initial attitude of friendly when encountering the dragon and are immune to its frightful presence.
+**Pass Without Trace (Su; self)** The darkstone dragon can move through the jungle leaving no trails of any kind.
+**Psionic Summoner (Ex)** The darkstone dragon adds summon nature’s ally to each of its power levels known as if they were psionic powers.
+**Spell-Like Abilities (Sp; Cha)** A darkstone dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Adult—[[[entangle]]]; Ancient—[[[spike growth]]]; Invictus—[[[tree stride]]]
+**Summon Storm of Wrath (Su; radiant, Str)** All creatures within the storm must make a Reflex save or suffer 11d6 radiant damage from focused sunlight. Those that make their save suffer half damage. Creatures may not benefit from evasion to reduce this damage to zero.
+**Wood Immunity (Su)** Darkstone dragons are immune to an spell or effect with the wood descriptor if the effect allows spell resistance or a saving throw.
+
+||~ Age||~ Special Abilities||~ ML||
+||Wyrmling||Immunity to radiant, greensight||—||
+||Young||DR 5/adamantine, wood immunity||2nd||
+||Adult||Crackling wings (1d6), entangle (at will), pass without trace||4th||
+||Old||DR 10/adamantine, friend of the woodland||6th||
+||Ancient||Crackling wings (2d6), spike growth (at will)||8th||
+||Great||DR 15/adamantine, psionic summoner||10th||
+||Invictus||Crackling wings (3d6), invictus abilities, tree stride (at will)||12th||
+-----
+**Darkstone Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="darkstone-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
