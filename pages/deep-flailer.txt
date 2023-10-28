@@ -1,0 +1,32 @@
+title:Deep Flailer
+**Deep Flailer (CR 2)**
+Medium [[[vermin]]] ([[[aquatic]]])
+**Init** 11; **Senses** [[[blindsight]]] 30 ft., [[[tremorsense]]] 30 ft.; **Notice** 10
+__Defense__
+**AC** 12, flat-footed 11
+(+1 Dex, +1 natural)
+**HP** 26 (4d8+8)
+**Fort** +6, **Ref** +2, **Will**  +1
+**Defensive Abilities** deep dweller, suction anchor; **Immune** emotion, mind, visual effects; **Resist** cold 10
+__Offense__
+**Speed** 30 ft., climb 30 ft., swim 40 ft.
+**Melee** slam +5 (1d6+2 plus [[[grab]]])
+**Special Attacks** heat absorption
+__Statistics__
+**Str** 14, **Dex** 12, **Con** 14, **Int** —, **Wis** 10, **Cha** 8
+**Base Atk** +3; **CMB** +5; **CMD** 16 (cannot be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]
+**SQ** [[[camouflage]]], suction anchor
+__Ecology__
+**Environment** marine, underground
+**Organization** brood (3-8)
+**Treasure Value** none
+__Special Abilities__
+**Heat Absorption (Ex; cold)** A deep flailer that successfully grapples an opponent does 1d6 cold damage and 1 point of Strength damage as it draws heat out of the target’s body.
+**Suction Anchor (Ex)** The strong sucker organ on the broad end of a deep flailer anchors it against movement by the streams it lives near and within. If not swimming, the deep flailer can anchor itself to a nearby surface and gain +4 to its combat maneuver defense rating.
+
+Pale white relatives of surface-dwelling giant leeches, the strange creatures known to explorers as “deep flailers” live only in very deep caves more than 500 fathoms underground, in cold, shallow waters running through the depths of the world. They are completely blind and colorless, and seem to subsist on the minerals and organic material that washes down from the sunlit world; they anchor themselves in running water and filter bits of food from the flowing current. As flowing streams and food/mineral content changes, so the deep flailers swim about, sensing their environment through alien sensory organs.
+
+Though they seldom come into contact with warmblooded creatures, a deep flailer will instinctively lash out at any that come near, seeking to absorb that rare heat-generating phenomenon. Creatures grappled by a deep flailer that do not have cold resistance or immunity will take cold damage and have their strength sapped by their clammy clutches. A decaying corpse among a deep flailer brood’s vicinity would be a rare prize, indeed, possibly doubling the size of the colony with its minerals and organic material.
+
+The extreme depths of Creeper’s Rift are home to several colonies of deep flailers, which are kept as sentinels and food sources for many communities of charda, violent creatures of the cold depths of Porphyra. They can be found in any caves deep enough that has a source of running water. Some vermin-loving cults have tried transplanting deep flailers, with minimal success.
