@@ -1,0 +1,33 @@
+title:Arid Dragon, Ancient
+**Arid Dragon, Ancient (CR 15)**
+Gargantuan [[[dragon]]] ([[[earth]]])
+**Init** 14; **Senses** dragon senses; **Notice** 44
+**Aura** [[[frightful presence]]] (150 ft.; W-DC 24)
+__Defense__
+**AC** 33, flat-footed 33; **SR** 37
+(+27 natural, -4 size)
+**HP** 270 (20d12+140)
+**Fort** +19, **Ref** +12, **Will** +17
+**DR** 10/magic; **Immue** acid, paralysis, sleep
+__Offense__
+**Speed** 60 ft., burrow 40 ft., fly 250 ft.
+**Melee** bite +28 (4d6+18 plus 2d6 acid), 2 claws +28 (2d8+12), 2 wings +28 (2d6+12), tail slap +28 (2d8+18)
+**Space** 20 ft.; **Reach** 15 ft. (20 ft. with bite)
+**Special Attacks** breath weapon (120 ft. line; 18d6 piercing; R-DC 22; 10/day), crush (4d6+18; R-DC 26), tail sweep (2d6+18; R-DC 26)
+**Spell-Like Abilities** (CL 20th; caster check +24)
+Constrant—[[[speak-with-animals|speak with scorpions]]]
+At will—[[[shifting sand]]] (R-DC 17), [[[transmute rock to mud]]]]
+**Spells Known** (CL 9th; caster check +13)
+4th (6/day)—any four
+3rd (6/day)—any four
+2nd (6/day)—any four
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 35, **Dex** 10, **Con** 25, **Int** 18, **Wis** 21, **Cha** 18
+**Base Atk** +20; **CMB** +36; **CMD** 46 (50 vs. trip)
+**Feats** [[[Ability Focus]]] (crush, tail sweep), [[[Blind-Fight]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Intimidate]]], [[[Perception]]]), [[[Power Attack]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +23, [[[Athletics]]] +35, [[[Intimidate]]] +41, [[[Knowledge]]] (arcana) +27, [[[Knowledge]]] (geography) +27, [[[Knowledge]]] (history) +27, [[[Perception]]] +34, [[[Sense Motive]]] +28, [[[Spellcraft]]] +27, [[[Use Magic Device]]] +27
+**SQ** desert stride
+__Ecology__
+**Treasure Value** 58,500 gp
