@@ -1,0 +1,28 @@
+title:Dinosaur, Rochahoposaurus
+**Dinosaur, Rochahoposaurus (CR 7)**
+Large [[[animal]]]
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 26
+__Defense__
+**AC** 20, flat-footed 16; +4 vs. AoO
+(+3 Dex, +1 dodge, +7 natural, -1 size)
+**HP** 75 (10d8+30)
+**Fort** +10, **Ref** +10, **Will** +6
+__Offense__
+**Speed** 45 ft.
+**Melee** bite +11 (1d8+4), headbutt +11 (1d8+6 plus stunning blow)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** stunning blow (headbutt, 1d4 rounds; F-DC 19)
+__Statistics__
+**Str** 18, **Dex** 16, **Con** 16, **Int** 1, **Wis** 17, **Cha** 11
+**Base Atk** +7; **CMB** +12; **CMD** 25
+**Feats** [[[Dodge]]], [[[Combat Reflexes]]], [[[Weapon Focus]]] (bite, headbutt), [[[Wind Stance]]]
+**Skills** [[[Perception]]] +16, [[[Stealth]]] +12
+**SQ** [[[camouflage]]], [[[surefooted]]]
+__Ecology__
+**Environment** hills, mountains, underground
+**Organization** solitary, pair, landslide (3-8)
+**Treasure Value** 10d6 gp
+
+A survivor of a lost, previous age, the species of dinosaur catalogued as rochahopasaurus is known by many different names in the habitats the beast inhabit. In the Birdman Mountains and Nor-du-Mag they are known as chuggers for their habit of charging at prey, like the erstwhile mining trains of elder times. In the Mountains of Wrath they are called rockheads by the dwarves who mine there, and are hunted for sport, and to capture prime specimens to pull mine-carts. Those that have escaped captivity have spread through the Underdeep, surprising for such a large species. Occasionally one will be brought to a gladiatorial arena as a prize fighting-beast, used only for the very-most special of occasions. For a creature-type thought long-extinct, the rochahopasaurus does quite well for a species.
+
+They are social for a reptilian predator, though the biggest of the kind hunt alone. They use their bony heads, covered with spiny protrusions, as their main weapon for acquiring prey and defending themselves from other large predators with whom they compete for prey and territory. It has been reported that orcs in Nor-du-Mag have trained a few of these beasts as mounts, when they are not riding coal-fired motorcycles.
