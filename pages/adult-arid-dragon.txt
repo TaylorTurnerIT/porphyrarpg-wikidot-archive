@@ -1,0 +1,31 @@
+title:Arid Dragon, Adult
+**Arid Dragon, Adult (CR 10)**
+Large [[[dragon]]] ([[[earth]]])
+**Init** 16; **Senses** [[[dragon senses]]]; **Notice** 26
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 17)
+__Defense__
+**AC** 26, flat-footed 24; **SR** 27
+(+2 Dex, +15 natural, -1 size)
+**HP** 126 (12d12+48)
+**Fort** +12, **Ref** +10, **Will** +10
+**DR** 5/magic; **Immune** acid, paralysis, sleep
+__Offense__
+**Speed** 60 ft., burrow 40 ft., fly 200 ft.
+**Melee** bite +18 (2d6+9), 2 claws +17 (1d8+6), 2 wings +12 (1d6+3), tail slap +12 (1d8+9)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
+**Special Attacks** breath weapon (80 ft. line; 10d6 piercing; R-DC 14; 6/day)
+**Spell-Like Abilities** (CL 12th; caster check +13)
+Constrant—[[[speak-with-animals|speak with scorpions]]]
+At will—[[[shifting sand]]] (R-DC 14)
+**Spells Known** (CL 3rd; caster check +4)
+2nd (6/day)—any four
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 23, **Dex** 14, **Con** 19, **Int** 12, **Wis** 15, **Cha** 12
+**Base Atk** +12; **CMB** +19; **CMD** 31 (35 vs. trip)
+**Feats** [[[Blind-Fight]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Skill Focus]]] (Intimidate), [[[Power Attack]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +17, [[[Intimidate]]] +21, [[[Knowledge]]] (arcana) +16, [[[Knowledge]]] (geography) +16, [[[Perception]]] +16, [[[Sense Motive]]] +16, [[[Spellcraft]]] +16
+**SQ** desert stride
+__Ecology__
+**Treasure Value** 16,350 gp
