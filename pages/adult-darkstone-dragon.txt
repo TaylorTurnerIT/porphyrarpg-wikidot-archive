@@ -1,0 +1,29 @@
+title:Darkstone Dragon, Adult
+**Darkstone Dragon, Adult (CR 9)**
+Large [[[dragon]]] ([[[psionic]]])
+**Init** 15; **Senses** dragon senses, greensight; **Notice** 32
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 16)
+__Defense__
+**AC** 23, flat-footed 22; **SR** 24
+(+1 Dex, +13 natural, -1 size)
+**HP** 104 (11d12+33)
+**Fort** +10, Ref +8, Will+9
+**DR** 5/adamantine; **Immune** paralysis, radiant, sleep, wood
+__Offense__
+**Speed** 60 ft., fly 200 ft.
+**Melee** bite +15 (2d6+7/19-20), 2 claws +15 (1d8+7), 2 wings +10 (1d6+2 plus 1d6 radiant), tail slap +10 (1d8+7)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
+**Special Attacks** breath weapon (80 ft. line; 5d6 radiant; R-DC 18; 5/day)
+**Spell-Like Abilities** (CL 11th; caster check +12)
+At will—[[[entangle]]] (R-DC 11)
+**Powers Known** (ML 4th; manifester check +5)
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 21, **Dex** 13, **Con** 17, **Int** 12, **Wis** 14, **Cha** 13
+**Base Atk** +11; **CMB** +17; **CMD** 28 (32 vs. trip)
+**Feats** [[[Sickening Critical]]], [[[Flyby Attack]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Diplomancy]]], [[[Perception]]])
+**Skills** [[[Autohypnosis]]] +16, [[[Diplomacy]]] +21, [[[Knowledge]]] (nature) +15, [[[Knowledge]]] (psionics) +15, [[[Perception]]] +22, [[[Spellcraft]]] +15, [[[Survival]]] +16
+**SQ** pass without trace
+__Ecology__
+**Treasure Value** 12,750 gp
