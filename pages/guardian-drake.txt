@@ -1,0 +1,97 @@
+title:Guardian Drake
+**Guardian Drake**
+Guardian drakes are raised to be a loyal companion to a member of the aristocracy. They serve at the side of their bonded noble. All guardian drakes share the following characteristics.
+__Defense__
+**Immune** drake immunities, fear
+__Ecology__
+**Environment** urban
+**Organization** solitary, pack (2–4), litter (1 adult plus 2–6 hatchlings)
+**Treasure Value** standard
+__Special Abilities__
+**Fury (Ex)** When an enemy scores a critical hit against one of the guardian drake’s bonded companions, the drake receives a +2 competence bonus to attack and damage rolls until the enemy is slain or their bonded companion calls them off the attack.
+**Read Emotional Aura (Ex)** As a free action, with a successful [[[Perception]]] check against DC 20 + creature’s HD, the guardian drake can read the target’s emotion state. If successful, this grants the drake a +2 circumstance bonus on [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]] and [[[Sense Motive]]] checks against the target.
+**Project Fear (Su; Fear, Cha)** Once per round as an immediate action, the guardian drake can project a terrible fear into the mind of one foe within 30 ft. If the creature fails its saving throw it is panicked for 3d4 rounds.
+**Skill Sharing (Ex)** The guardian drake also receives this bonus to their [[[Sense Motive]]] skill when one of their bonded companions is in range of their mental bond.
+-----
+**Drake, Guardian (CR 3)**
+Tiny [[[dragon]]]
+**Init** 10; **Senses** dragon senses; **Notice** 23
+__Defense__
+**AC** 16, flat-footed 16 
+(+4 natural, +2 size)
+**HP** 37 (5d12+5)
+**Fort** +5, **Ref** +4, **Will** +6
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +7 (1d3+1), 2 claws +7 (1d2+1), tail slap +2 (1d3+1)
+**Space** 2-1/2 ft.; **Reach** 0 ft. (5 ft. with tail)
+**Special Attacks** fury, project fear (W-DC 12), [[[rake]]] (2 claws +7, 1d2+1), scrappy grappler
+__Statistics__
+**Str** 13, **Dex** 10, **Con** 13, **Int** 5, **Wis** 14, **Cha** 10
+**Base Atk** +5; **CMB** +6; **CMD** 16 (20 vs. [[[trip]]])
+**Feats** [[[Blind-Fight]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Athletics]]] +9, [[[Perception]]] +13, [[[Sense Motive]]] +15
+**SQ** skill sharing ([[[Sense Motive]]] +2)
+-----
+**Drake, Guardian (CR 4)**
+Small [[[dragon]]]
+**Init** 10; **Senses** dragon senses; **Notice** 26
+__Defense__
+**AC** 18, flat-footed 18 
+(+7 natural, +1 size)
+**HP** 52 (7d12+7)
+**Fort** +6, **Ref** +5, **Will** +7
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +10 (1d4+3), 2 claws +10 (1d3+1), tail slap +5 (1d4+3)
+**Space** 5 ft.; **Reach** 5 ft.
+**Special Attacks** fury, project fear (W-DC 14), [[[rake]]] (2 claws +10, 1d3+1), scrappy grappler
+__Statistics__
+**Str** 15, **Dex** 10, **Con** 13, **Int** 5, **Wis** 16, **Cha** 12
+**Base Atk** +7; **CMB** +9; **CMD** 19 (23 vs. trip)
+**Feats** [[[Blind-Fight]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Athletics]]] +12, [[[Perception]]] +16, [[[Sense Motive]]] +20
+**SQ** skill sharing ([[[Sense Motive]]] +4)
+-----
+**Drake, Guardian (CR 5)**
+Medium [[[dragon]]]
+**Init** 10; **Senses** dragon senses; Notice 29
+__Defense__
+**AC** 20, flat-footed 20 
+(+10 natural)
+**HP** 76 (9d12+18)
+**Fort** +8, **Ref** +6, **Will** +10
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +13 (1d6+6), 2 claws +13 (1d4+4), tail slap +13 (1d6+6)
+**Space** 5 ft.; **Reach** 5 ft.
+**Special Attacks** fury, project fear (W-DC 16), [[[rake]]] (2 claws +13, 1d4+4), scrappy grappler
+__Statistics__
+**Str** 19, **Dex** 10, **Con** 15, **Int** 5, **Wis** 18, **Cha** 14
+**Base Atk** +9; **CMB** +13; **CMD** 23 (27 vs. trip)
+**Feats** [[[Blind-Fight]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Athletics]]] +16, [[[Perception]]] +19, [[[Sense Motive]]] +25
+**SQ** skill sharing ([[[Sense Motive]]] +6)
+-----
+**Drake, Guardian (CR 6)**
+Large [[[dragon]]]
+**Init** 10; **Senses** dragon senses; **Notice** 35
+__Defense__
+**AC** 24, flat-footed 24 
+(+15 natural, -1 size)
+**HP** 115 (11d12+44)
+**Fort** +8, **Ref** +6, **Will** +10
+**DR** 5/magic
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +18 (1d8+12), 2 claws +18 (1d6+8), tail slap +18 (1d6+12)
+**Space** 10 ft.; **Reach** 10 ft. (15 ft. with tail slap)
+**Special Attacks** fury, project fear (W-DC 18), [[[rake]]] (2 claws +16, 1d4+8), scrappy grappler
+__Statistics__
+**Str** 27, **Dex** 10, **Con** 19, **Int** 5, **Wis** 20, **Cha** 16
+**Base Atk** +11; **CMB** +18; **CMD** 28 (32 vs. [[[trip]]])
+**Feats** [[[Blind-Fight]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]]), [[[Vital Strike]]]
+**Skills** [[[Athletics]]] +22, [[[Perception]]] +25, [[[Sense Motive]]] +33
+**SQ** skill sharing ([[[Sense Motive]]] +8)
+__Special Abilities__
+**Future Sense (Su)** Guardian drakes are always aware of danger. They and their bonded companions gain +2 insight bonus to AC, reflex saves, CMD, cannot be flanked and are never caught flat-footed.
