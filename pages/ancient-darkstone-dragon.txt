@@ -1,0 +1,32 @@
+title:Darkstone Dragon, Ancient
+**Darkstone Dragon, Ancient (CR 14)**
+Gargantuan [[[dragon]]] ([[[psionic]]])
+**Init** 13; **Senses** dragon senses, greensight; **Notice** +43
+**Aura** frightful presence (150 ft.; W-DC 23)
+__Defense__
+**AC** 30, flat-footed 30; **SR** 34
+(-1 Dex, +25 natural, -4 size)
+**HP** 246 (19d12+123)
+**Fort** +17, **Ref** +12, **Will** +17
+**DR** 10/adamantine; **Immune** paralysis, radiant, sleep, wood
+__Offense__
+**Speed** 60 ft., fly 250 ft.
+**Melee** bite +26 (4d6+17/17-20), 2 claws +26 (2d8+11), 2 wings +26 (2d6+11/17-20 plus 2d6 radiant), tail slap +26 (2d8+17)
+**Space** 20 ft.; **Reach** 15 ft. (20 ft. with bite)
+**Special Attacks** breath weapon (120 ft. line; 9d6 radiant; R-DC 26; 9/day), crush (4d6+17; R-DC 26), tail sweep (2d6+17; R-DC 26)
+**Spell-Like Abilities** (CL 19th; caster check +23)
+At will—[[[entangle]]] (R-DC 15), [[[spike growth]]] (R-DC 17)
+**Powers Known** (ML 8th; manifester check +12)
+4th (6/day)—any four
+3rd (6/day)—any four
+2nd (6/day)—any four
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 33, **Dex** 9, **Con** 23, **Int** 19, **Wis** 20, **Cha** 19
+**Base Atk** +19; **CMB** +34; **CMD** 43 (47 vs. [[[trip]]])
+**Feats** [[[Sickening Critical]]], [[[Flyby Attack]]], [[[Improved Critical]]] (bite, wings), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Diplomancy]]], [[[Perception]]])
+**Skills** [[[Acrobatics]]] +21, [[[Autohypnosis]]] +33, [[[Diplomacy]]] +26, [[[Knowledge]]] (history) +26, [[[Knowledge]]] (nature) +26, [[[Knowledge]]] (psionics) +26, [[[Perception]]] +33, [[[Scrutiny]]] +27, [[[Spellcraft]]] +26, [[[Survival]]] +27
+**SQ** friend of the woodland, pass without trace
+__Ecology__
+**Treasure Value** 45,000 gp
