@@ -1,0 +1,37 @@
+title:Hoard Dragon, Ancient
+**Hoard Dragon, Ancient (CR 19)**
+Gargantuan [[[dragon]]] ([[[metal]]], [[[water]]])
+**Init** 13; **Senses** dragon senses; **Notice** 42
+**Aura** [[[frightful presence]]] (150 ft.; W-DC 28)
+__Defense__
+**AC** 37, flat-footed 37 ; **SR** 43
+(-1 Dex, +32 natural, -4 size)
+**HP** 396 (24d12+240)
+**Fort** +22, **Ref** +15, **Will** +19
+**DR** 10/magic; **Immune** cold, paralysis, sleep, sonic
+__Offense__
+**Speed** 40 ft., fly 250 ft.
+**Melee** bite +32 (4d6+18/17-20 plus forgetful bite [W—DC 30]), 2 claws +32 (2d8+12), 2 wings +32 (2d6+12), tail slap +32 (2d8+18)
+**Space** 20 ft.; **Reach** 15 ft. (20 ft. with bite)
+**Special Attacks** breath weapon (60 ft. cone, 18d6 cold; or 120 ft. line, 18d6 cone; R-DC 30; 12/day), crush (4d6+18; R-DC 30), tail sweep (2d6+18; R-DC 30)
+**Spell-Like Abilities** (CL 24th; caster check +30)
+At will—[[[explosive runes]]], [[[song of discord]]] (W-DC 21)
+**Spells Known** (CL 15th; manifester check +25)
+8th (6/day)—any six
+7th (6/day)—any six
+6th (6/day)—any six
+5th (6/day)—any six
+4th (6/day)—any six
+3rd (6/day)—any six
+2nd (6/day)—any six
+1st (6/day)—any six
+0th (at will)—any six
+__Statistics__
+**Str** 34, **Dex** 8, **Con** 27, **Int** 24, **Wis** 21, **Cha** 22
+**Base Atk** +24; **CMB** +40; **CMD** 50 (54 vs. trip)
+**Feat** [[[Cleave]]], [[[Combat Casting]]], [[[Improved Critical]]] (bite), [[[Improved Natural Armor]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Knowledge]]] [arcana], [[[Perception]]], [[[Spellcraft]]]), [[[Power Attack]]], [[[Toughness]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +26, [[[Diplomacy]]] +32, [[[Intimidate]]] +32, [[[Knowledge]]] (arcana) +45, [[[Knowledge]]] (history) +39, [[[Knowledge]]] (nobility) +39, [[[Knowledge]]] (planes) +39, [[[Knowledge]]] (religion) +39, [[[Scrutiny]]] +39, [[[Spellcraft]]] +45, [[[Perception]]] +32, [[[Sense Motive]]] +32, [[[Stealth]]] +14
+**SQ** change shape (3/day), enhanced magic, read anything, wisdom of the ages
+**Languages** Draconic; [[[truespeech]]]
+__Ecology__
+**Treasure Value** 159,000 gp
