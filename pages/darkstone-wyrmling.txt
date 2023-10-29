@@ -1,0 +1,21 @@
+title:Darkstone Wyrmling
+**Darkstone Dragon, Wymling (CR 2)**
+Small [[[dragon]]] (psionic)
+**Init** 16; **Senses** dragon senses, greensight; **Notice** 20
+__Defense__
+**AC** 14, flat-footed 13; **SR** 14
+(+2 Dex, +1 natural, +1 size)
+**HP** 22 (3d12+3)
+**Fort** +4, **Ref** +5, **Will** +4
+**Immune** paralysis, radiant, sleep
+__Offense__
+**Speed** 60 ft., fly 150 ft.
+**Melee** bite +5 (1d6+1), 2 claws +5 (1d4)
+**Special Attacks** breath weapon (40 ft. line, 1d6 radiant; R-DC 12; 1/day)
+__Statistics__
+**Str** 13, **Dex** 15, **Con** 13, **Int** 11, **Wis** 12, **Cha** 11
+**Base Atk** +3; **CMB** +3; **CMD** 15 (19 vs. [[[trip]]])
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Autohypnosis]]] +7, [[[Diplomacy]]] +6, [[[Knowledge]]] (nature) +6, [[[Knowledge]]] (psionics) +6, [[[Perception]]] +10, [[[Spellcraft]]] +6
+__Ecology__
+**Treasure Value** 1,100 gp
