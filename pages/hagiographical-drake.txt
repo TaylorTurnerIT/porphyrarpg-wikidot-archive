@@ -1,0 +1,94 @@
+title:Hagiographical Drake
+**Hagiographical Drake**
+Hagiographical drakes delight in capturing maidens and burning villages. They neither kill the maidens nor destroy the village outright for that would do little to attract heroes to the area. Hagiographical drakes tend to be raised by evil wizards or corrupt warlords who want to distract their populance with a “dragon” threat.
+__Defense__
+**Immune** dragon weaknesses, drake immunities, fear
+__Ecology__
+**Environment** hills, plains
+**Organization** solitary
+**Treasure Value** standard
+__Special Abilities__
+**Dragon Weakness Immunity (Ex)** Any attack or ability that deals extra damage to dragons does not deal this damage to the drake.
+**Mental Slavery (Ex)** A hagiographical drake can form a mental bond with an unwilling creature that has been in range for at least 5 days. They usually form bonds with the people they kidnap.
+**Skill Sharing (Ex)** The hagiographical drake also receives this bonus to their [[[Intimidate]]] skill when one of their bonded companions is in range of their mental bond.
+**Variable Breath Weapon (Su; variable; Con)** Once every 1d4 rounds the drake can breath a cone of energy at its opponents that deals 3d6 points of damage per size category. This attack deals acid, cold, electricity, fire, radiant, or sonic damage. It have be halved with a successful Reflex save. The energy type must be changed on each exhalation.
+-----
+**Drake, Hagiographical (CR 4)**
+Tiny [[[dragon]]]
+**Init** 16; **Senses** dragon senses; **Notice** 21
+__Defense__
+**AC** 18, flat-footed 16
+(+2 Dex, +4 natural, +2 size)
+**HP** 59 (7d12+14)
+**Fort** +7, **Ref** +7, **Will** +6
+__Offense__
+**Speed** 20 ft., fly 30 ft.
+**Melee** bite +11 (1d3+3), gore +11 (1d3+2), 2 claws +11 (1d2+2), tail slap +6 (1d3+3)
+**Space** 2-1/2 ft.; **Reach** 0 ft. (5 ft. with tail)
+**Special Attacks** [[[breath weapon]]] (30 ft. cone; 3d6 variable; R-DC 15; 3/day), [[[rake]]] (2 claws +7, 1d2+1), scrappy grappler
+__Statistics__
+**Str** 15, **Dex** 14, **Con** 15, **Int** 7, **Wis** 12, **Cha** 13
+**Base Atk** +7; **CMB** +7; **CMD** 19
+**Feats** [[[Blind-Fight]]], [[[Improved Initiative]]], [[[Lunge]]], [[[Skill Focus]]] ([[[Intimidate]]])
+**Skills** [[[Athletics]]] +12, [[[Intimidate]]] +16, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Scrutiny]]] +11
+**SQ** mental slavery, skill sharing ([[[Intimidate]]] +2)
+-----
+**Drake, Hagiographical (CR 5)**
+Small [[[dragon]]]
+**Init** 16; **Senses** dragon senses; **Notice** 23
+__Defense__
+**AC** 20, flat-footed 18
+(+2 Dex, +7 natural, +1 size)
+**HP** 85 (9d12+27)
+**Fort** +9, **Ref** +8, **Will** +7
+__Offense__
+**Speed** 30 ft., fly 30 ft.
+**Melee** bite +14 (1d4+4), gore +13 (1d4+3), 2 claws +13 (1d3+3), tail slap +8 (1d4+4)
+**Space** 5 ft.; **Reach** 5 ft. (10 ft. with tail)
+**Special Attacks** [[[breath weapon]]] (30 ft. cone; 6d6 variable; R-DC 17; 4/day), [[[rake]]] (2 claws +13, 1d3+3), scrappy grappler
+__Statistics__
+**Str** 17, **Dex** 14, **Con** 17, **Int** 7, **Wis** 12, **Cha** 13
+**Base Atk** +9; **CMB** +11; **CMD** 23
+**Feats** [[[Blind-Fight]]], [[[Improved Initiative]]], [[[Lunge]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +15, [[[Intimidate]]] +20, [[[Perception]]] +13, [[[Sense Motive]]] +13, [[[Scrutiny]]] +13
+**SQ** mental slavery, skill sharing ([[[Intimidate]]] +4)
+-----
+**Drake, Hagiographical (CR 6)**
+Medium [[[dragon]]]
+**Init** 16; **Senses** dragon senses; **Notice** 25
+__Defense__
+**AC** 22, flat-footed 20
+(+2 Dex, +10 natural)
+**HP** 115 (11d12+44)
+**Fort** +11, **Ref** +9, **Will** +8
+__Offense__
+**Speed** 30 ft., fly 30 ft.
+**Melee** bite +17 (1d6+7), gore +16 (1d6+5), 2 claws +16 (1d4+5), tail slap +11 (1d6+7)
+**Space** 5 ft.; Reach 5 ft. (10 ft. with tail)
+**Special Attacks** [[[breath weapon]]] (30 ft. cone; 9d6 variable; R-DC 19; 5/day), [[[rake]]] (2 claws +16, 1d4+5), scrappy grappler
+__Statistics__
+**Str** 21, **Dex** 14, **Con** 19, **Int** 7, **Wis** 12, **Cha** 13
+**Base Atk** +11; **CMB** +16; **CMD** 28
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Lunge]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +19, [[[Intimidate]]] +21, [[[Perception]]] +15, [[[Sense Motive]]] +15, [[[Scrutiny]]] +15
+**SQ** mental slavery, skill sharing ([[[Intimidate]]] +6)
+-----
+**Drake, Hagiographical (CR 7)**
+Large [[[dragon]]]
+**Init** 16; **Senses** dragon senses; **Notice** 27
+__Defense__
+**AC** 25, flat-footed 23
+(+2 Dex, +13 natural)
+**HP** 162 (13d12+78)
+**Fort** +14, **Ref** +10, **Will** +9
+__Offense__
+**Speed** 40 ft., fly 40 ft.
+**Melee** bite +20 (2d6+10), gore +19 (1d8+7), 2 claws +19 (1d6+7), tail slap +14 (1d8+10)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with tail)
+**Special Attacks** [[[breath weapon]]] (30 ft. cone; 12d6 variable; R-DC 22; 6/day), [[[rake]]] (2 claws +19, 1d6+7), scrappy grappler
+__Statistics__
+**Str** 25, **Dex** 14, **Con** 23, **Int** 7, **Wis** 12, **Cha** 13
+**Base Atk** +13; **CMB** +21; **CMD** 33
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Improved Natural Attack]]] (bite), [[[Lunge]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +23, [[[Intimidate]]] +25, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Scrutiny]]] +17
+**SQ** mental slavery, skill sharing ([[[Intimidate]]] +8)
