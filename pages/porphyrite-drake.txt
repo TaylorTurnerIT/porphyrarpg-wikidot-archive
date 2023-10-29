@@ -1,0 +1,94 @@
+title:Porphyrite Drake
+**Porphyrite Drake**
+Porphyrite drakes are rarely found far from the porphyrite mineral. It is suspected that they feed on it regularly. Porphyrite drakes are powerful and dangerous, but prone to whims of purpose and attention, and not tractable to direction by any being less powerful than they are except clerics of Shankhil
+
+Porphyra is the only known dimension of residence for the porphyrite drake, as they literally cannot be removed from its physical reality. They are prevalent all over the Dry Peninsula, especially the Fields of Porphyrite between Kesh and the Last Kingdom. A few rampages haunt the northern Wastes of Simoon and the peaks of Mount Xoa, and, of course, the Wyrm’s Quarter.
+
+__Defense__
+**Immune** conjuration spells, drake immunities, fear
+__Ecology__
+**Environment** mountains, porphyrite fields
+**Organization** solitary, pair, or rampage (3-6)
+**Treasure Value** standard
+__Special Abilities__
+**Porphyrite Bite (Ex)** The bite of a porphyrite drake bypasses all types of DR.
+**Porphyrite Passage (Su)** Porphyrite drakes ignore porphyrite borders and barriers, and may pass freely through them.
+**Purple Portal Breath (Su; Con)** As a standard action, a porphyrite drake can breath a line of purple light that is 60 ft. long and 10 ft. wide of porphyrite energy. Those struck by it must make a Reflex save or be teleported 40 ft. (base) to an unoccupied location the drake decides. A being that rolls a natural 1 on their saving throw is instead plane shifted to a randomly determined plane.
+**Skill Sharing (Ex)** The porphyrite drake also receives this bonus to their [[[Knowledge]]] (geography) skill when one of their bonded companions is in range of their mental bond.
+-----
+**Porphyrite Drake (CR 7)**
+Tiny [[[dragon]]]
+**Init** 12; **Senses** dragon senses; **Notice** 22
+__Defense__
+**AC** 20, flat-footed 18
+(+2 Dex, +6 natural, +2 size)
+**HP** 76 (9d12+18)
+**Fort** +8, **Ref** +8, **Will** +6
+__Offense__
+**Speed** 20 ft., fly 30 ft.; [[[porphyrite passage]]]
+**Melee** bite +11 (1d4), 2 claws +11 (1d4), tail slap +6 (1d6)
+**Space** 2-1/2 ft.; **Reach** 0 ft. (5 ft. with tail)
+**Special Attacks** [[[breath weapon]]] (60 ft. line; 40 ft. teleport; R-DC 16; 4/day), porphyrite bite, [[[rake]]] (2 claws +11, 1d4), scrappy grappler
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 15, **Int** 10, **Wis** 11, **Cha** 14
+**Base Atk** +9; **CMB** +7; **CMD** 19
+**Feats** [[[Blind-Fight]]], [[[Improved Natural Attack]]] (bite, claws, tail slap), [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +14, [[[Autohypnosis]]] +12, [[[Knowledge]]] (geography) +9, [[[Perception]]] +12, [[[Scrutiny]]] +12, [[[Stealth]]] +22
+**SQ** skill sharing ([[[Knowledge]]] [geography] +2)
+-----
+**Porphyrite Drake (CR 8)**
+Small [[[dragon]]]
+**Init** 11; **Senses** dragon senses; **Notice** 24
+__Defense__
+**AC** 21, flat-footed 19
+(+1 Dex, +8 natural, +2 size)
+**HP** 115 (11d12+44)
+**Fort** +9, **Ref** +8, **Will** +7
+__Offense__
+**Speed** 30 ft., fly 40 ft.; [[[porphyrite passage]]]
+**Melee** bite +14 (1d8+2), 2 claws +14 (1d8+2), tail slap +9 (2d6+3)
+**Special Attacks** [[[breath weapon]]] (60 ft. line; 80 ft. teleport; R-DC 17; 5/day), porphyrite bite, [[[rake]]] (2 claws +14, 1d8+2), scrappy grappler
+__Statistics__
+**Str** 14, **Dex** 12, **Con** 15, **Int** 10, **Wis** 11, **Cha** 14
+**Base Atk** +11; **CMB** +12; **CMD** 23
+**Feats** [[[Blind-Fight]]], [[[Improved Natural Attack]]] (bite, claws, tail slap), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +15, [[[Autohypnosis]]] +14, [[[Knowledge]]] (geography) +11, [[[Perception]]] +14, [[[Scrutiny]]] +14, [[[Stealth]]] +19
+**SQ** skill sharing ([[[Knowledge]]] [geography] +4)
+-----
+**Porphyrite Drake (CR 9)**
+Medium [[[dragon]]]
+**Init** 14; **Senses** dragon senses; **Notice** 26
+__Defense__
+**AC** 22, flat-footed 22
+(+12 natural)
+**HP** 149 (13d12+65)
+**Fort** +11, **Ref** +8, **Will** +8
+__Offense__
+**Speed** 40 ft., fly 60 ft.; [[[porphyrite passage]]]
+**Melee bite** +17 (2d6+4), 2 claws +17 (2d6+4), tail slap +12 (3d6+6)
+**Special Attacks** [[[breath weapon]]] (60 ft. line; 120 ft. teleport; R-DC 19; 6/day), porphyrite bite, [[[rake]]] (2 claws +17, 2d6+4), scrappy grappler
+__Statistics__
+**Str** 18, **Dex** 10, **Con** 17, **Int** 10, **Wis** 11, **Cha** 14
+**Base Atk** +13; **CMB** +17; **CMD** 27
+**Feats** [[[Blind-Fight]]], [[[Improved Initiative]]], [[[Improved Natural Attack]]] (bite, claws, tail slap), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +16, [[[Autohypnosis]]] +16, [[[Knowledge]]] (geography) +13, [[[Perception]]] +16, [[[Scrutiny]]] +16, [[[Stealth]]] +16
+**SQ** skill sharing ([[[Knowledge]]] [geography] +6)
+-----
+**Porphyrite Drake (CR 10)**
+Large [[[dragon]]]
+**Init** 14; **Senses** dragon senses; **Notice** 28
+__Defense__
+**AC** 25, flat-footed 25
+(+16 natural, -1 size)
+**HP** 149 (15d12+65)
+**Fort** +14, **Ref** +9, **Will** +9
+__Offense__
+**Speed** 40 ft., fly 80 ft.; [[[porphyrite passage]]]
+**Melee** bite +22 (3d6+8), 2 claws +22 (3d6+8), tail slap +17 (4d6+12)
+**Special Attacks** [[[breath weapon]]] (60 ft. line; 160 ft. teleport; R-DC 21; 7/day), porphyrite bite, [[[rake]]] (2 claws +22, 3d6+8), scrappy grappler
+__Statistics__
+**Str** 26, **Dex** 10, **Con** 21, **Int** 10, **Wis** 11, **Cha** 14
+**Base Atk** +15; **CMB** +24; **CMD** 34
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Improved Initiative]]], [[[Improved Natural Attack]]] (bite, claws, tail slap), [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +18, [[[Autohypnosis]]] +18, [[[Knowledge]]] (geography) +15, [[[Perception]]] +18, [[[Scrutiny]]] +18, [[[Stealth]]] +14
+**SQ** skill sharing ([[[Knowledge]]] [geography] +8)
