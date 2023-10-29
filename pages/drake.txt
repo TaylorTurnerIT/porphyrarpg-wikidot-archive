@@ -1,0 +1,29 @@
+title:Drake
+**Drakes**
+A drake is a lesser form of the traditional true dragon. They are smaller in size and generally lack the magical powers of magi dragon. If raised from an egg a drake can be a loyal companion, however when encountered in the wild they cannot be broken.
+
+Drakes like dragons are categorized by their size. As newborn dragons they are tiny and over time will grow to be Large creatures. Although scholars have posited a number of growth cycles for drake they have been shown to be very inconsistent when comparing their age to their relative size.
+
+Each species of drake is unique but they do share several common characteristics as summarized below.
+
+||~ Size||~ CR||~ Hit Dice||~ Natural Armor||~ Breath Weapon||
+||Tiny||Base||Base||Base||Base||
+||Small||Base +1||Base +2||Base +3||Base x2||
+||Medium||Base +2||Base +4||Base +6||Base x3||
+||Large||Base +3||Base +6||Base +9||Base x4||
+
+Most drakes possess bite and claw attacks based upon their size as primary attacks and a tail slap as a secondary attack. Their bite and tail slap deal 1-1/2 times their strength damage. They possess the rake and scrappy grappler special abilities.
+
+**Scrappy Grappler (Ex)** If grappled by another creature, on their turn the drake may make a full attack against the grappler with their bite, claws, and rake attacks.
+
+Additional abilities include:
+* **Immune:** charm, fatigue, sleep, paralysis
+* **Mental Bond (Ex):** A drake may form a telepathic bond with a willing number of creatures equal to size category (1-4). They maintain this bond for a distance of 500 ft. per their size category.
+* **Senses:** dragon senses
+* **Skills:** Drakes have a reduced set of class skills. They consider [[[Acrobatics]]], [[[Athletics]]], [[[Autohypnosis]]], [[[Intimidate]]], [[[Perception]]], [[[Sense Motive]]], [[[Scrutiny]]], [[[Stealth]]], and [[[Survival]]] as their class skills.
+* **Skill Sharing:** When sharing a mental bond with another creature, the creature gains a +1 competence bonus per size category to one skill listed in the drake’s description.
+-----
+**Drakes of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="drake" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
