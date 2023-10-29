@@ -1,0 +1,26 @@
+title:Hoard Wyrmling
+**Hoard Dragon, Wyrmling (CR 7)**
+Small [[[dragon]]] ([[[metal]]], [[[water]]])
+**Init** 12; **Senses** [[[darkvision]]], read anything; **Notice** 11
+__Defenses__
+**AC** 19, flat-footed 17; **SR** 21
+(+2 Dex, +6 natural, +1 size)
+**HP** 92 (8d12+40)
+**Fort** +9, **Ref** +8, **Will** +7
+**Immune** cold, paralysis, sleep, sonic
+__Offense__
+**Speed** 40 ft., fly 150 ft.
+**Melee** bite+11 (1d6+3), 2 claws +11 (1d4+1)
+**Special Attacks** breath weapon (20 ft. cone, 2d6 cold; or 40 ft. line, 2d6 cone; R-DC 17; 4/day)
+**Spells Known** (CL 1st; caster check +3)
+1st (6/day)—any four
+0th (at will)—any four
+__Statistics__
+**Str** 14, **Dex** 14, **Con** 17, **Int** 16, **Wis** 13, **Cha** 14
+**Base Atk** +8; **CMB** +9; **CMD** 21 (25 vs. trip)
+**Feat** [[[Improved Natural Armor]]], [[[Skill Focus]]] ([[[Knowledge]]] [arcana]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +13, [[[Diplomacy]]] +13, [[[Knowledge]]] (arcana) +17, [[[Knowledge]]] (history) +14, [[[Knowledge]]] (nobility) +14, [[[Knowledge]]] (planes) +14, [[[Scrutiny]]] +14, [[[Spellcraft]]] +14, [[[Perception]]] +12
+**SQ** read anything
+**Languages** Draconic; [[[truespeech]]]
+__Ecology__
+**Treasure Value** 7,800 gp
