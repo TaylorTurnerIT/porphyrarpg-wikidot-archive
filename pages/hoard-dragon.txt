@@ -1,0 +1,41 @@
+title:Dragon, Hoard
+**Dragon, Hoard**
+Hoard dragons live in large cities with expansive libraries and universities.
+
+**Hoard Dragon (Base Statistics)**
+Dragon (metal, water)
+**CR** 7; **Hit Dice** 8d12
+**Speed** 40 ft.
+**Natural Armor** +5; **Breath Weapon** cone, 2d6 cold or line, 2d6 sonic
+**Str** 14, **Dex** 14, **Con** 17, **Int** 16, **Wis** 13, **Cha** 14
+**Languages** Aquan, Draconic, Koinkin
+__Ecology__
+**Environment** urban
+**Organization** solitary
+**Treasure Value** triple
+__Special Abilities__
+**Breath Weapon (Su; cold or sonic; Con)** A hoard dragon can breath a cone of cold energy or a line of sonic energy.
+**Change Shape (Su)** A young hoard dragon can assume any animal or humanoid form three times per day as if using [[[polymorph]]].
+**Death Throes (Ex; Con)** The blood of a hoard dragon causes amnesia in all those it touches for 2 days if those in the affected area fail a Will save.
+**Forgetful Bite (Su; Con)** The bite of an old dragon causes temporary amnesia. Those bitten must make a Will save or forgot 1d3 spells (starting at the high spell level prepared) or 1d3 feats (if the creature does not prepare spells). This amnesia last 10 minutes. When the hoard dragon becomes an invictus, the amnesia becomes permanent.
+**Enhanced Magic (Su)** An adult hoard dragon can select 6 spells to know at each spell level and cast spells of each level 8 times per day.
+**Ignore Spell Resistance (Su)** The spells and spell-like abilities of a great hoard dragon automatically bypasses the spell resistance of other living creatures.
+**Read Anything (Ex)** Even as a wyrmling, a hoard dragon can read and understand any written text.
+**Spell-Like Abilities (Sp; Cha)** A hoard dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Adult—[[[explosive runes]]]; Ancient—[[[song of discord]]]; Invictus—[[[destroy with sound]]]
+**Summon Storm of Wrath (Su; slashing, Str)** All creatures within the storm must make a Reflex save or suffer 17d6 slashing damage from thousands of tiny paper cuts. Those that make their save suffer half damage. Creatures may not benefit from evasion to reduce this damage to zero.
+**Wisdom of the Ages (Ex)** Adult hoard dragons may add their Wisdom bonus to all Intelligence-based skills in addition to their Intelligence modifier. Hoard dragon my reroll any Knowledge skill check. The hoard dragon must use the second roll.
+
+||~ Age||~ Special Abilities||~ CL||
+||Wyrmling||Immunity to cold and sonic, read anything, truespeech||1st||
+||Young||Change shape (3/day), DR 5/magic||4th||
+||Adult||Enhanced magic, explosive runes (at will), wisdom of the ages||7th||
+||Old||DR 10/magic, forgetful bite (10 minutes)||11th||
+||Ancient||Song of discord (at will)||15th||
+||Great||DR 15/magic; ignore spell resistance||19th||
+||Invictus||destroy with sound (at will), forgetful bite (permanent), invictus abilities||23rd||
+
+-----
+**Hoard Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="hoard-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
