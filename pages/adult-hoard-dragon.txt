@@ -1,0 +1,32 @@
+title:Hoard Dragon, Adult
+**Hoard Dragon, Adult (CR 14)**
+Large [[[dragon]]] ([[[metal]]], [[[water]]])
+**Init** 15, **Senses** dragon sense; **Notice** 37
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 21)
+__Defense__
+**AC** 29, flat-footed 28 ; **SR** 32
+(+1 Dex, +19 natural, -1 size))
+**HP** 216 (16d12+112)
+**Fort** +15, **Ref** +11, **Will** +12
+**DR** 5/magic; **Immune** cold, paralysis, sleep, sonic
+__Offense__
+**Speed** 40 ft., fly 200 ft.
+**Melee** bite +21 (2d6+9/19-20), 2 claws +21 (1d8+6), 2 wings +16 (1d6+3), tail slap +16 (1d8+9)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
+**Special Attacks** breath weapon (40 ft. cone, 10d6 cold; or 80 ft. line, 10d6 cone; R-DC 17; 8/day)
+**Spell-Like Abilities** (CL 16th; caster check +23)
+At will—[[[explosive runes]]]
+**Spells Known** (CL 7th; caster check +14)
+3rd (6/day)—any six
+2nd (6/day)—any six
+1st (6/day)—any six
+0th (at will)—any six
+__Statistics__
+**Str** 22, **Dex** 12, **Con** 21, **Int** 18, **Wis** 15, **Cha** 16
+**Base Atk** +16; **CMB** +23; **CMD** 34 (38 vs. trip)
+**Feat** [[[Combat Casting]]], [[[Improved Critical]]] (bite), [[[Improved Natural Armor]]], [[[Skill Focus]]] ([[[Knowledge]]] [arcana], [[[Perception]]]), [[[Toughness]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +20, [[[Diplomacy]]] +22, [[[Knowledge]]] (arcana) +31, [[[Knowledge]]] (history) +25, [[[Knowledge]]] (nobility) +25, [[[Knowledge]]] (planes) +25, [[[Knowledge]]] (religion) +25, [[[Scrutiny]]] +25, [[[Spellcraft]]] +25, [[[Perception]]] +27
+**SQ** change shape (3/day), enhanced magic, read anything, wisdom of the ages
+**Languages** Draconic; [[[truespeech]]]
+__Ecology__
+**Treasure Value** 45,000 gp
