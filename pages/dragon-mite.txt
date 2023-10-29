@@ -1,0 +1,39 @@
+title:Dragon Mite
+**Dragon Mite (CR 1/3)**
+Diminutive [[[vermin]]]
+**Init** 14; **Senses** [[[blindsense]]] 30 ft..; **Notice** 11
+__Defense__
+**AC** 20, flat-footed 14
+(+2 Dex, +4 natural, +4 size)
+**HP** 5 (1d8+1)
+**Fort** +2, **Ref** +4, **Will** +1
+**Immune** mind, host energy type
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** bite +3 (1)
+**Space** 1 ft.; **Reach** 0 ft.
+**Special Attacks** breath weapon (5 foot line, 1d4 energy damage by host type, DC 11 Reflex for half, 1/day), dragon infestation
+__Statistics__
+**Str** 8, **Dex** 14, **Con** 12, **Int** —, **Wis** 12, **Cha** 8
+**Base Atk** +0; **CMB** -5; **CMD** 7 (can’t be tripped)
+**SQ** dragon parasite
+__Ecology__
+**Environment** any
+**Organization** infestation (10-40)
+**Treasure Value** none
+__Special Abilities__
+**Dragon Infestation (Ex)** A dragon heavily infested with dragon mites is a cranky, irritated dragon indeed. For every 10 dragon mites infesting a dragon, the dragon suffers a -1 Constitution and Charisma penalty.
+**Dragon Parasite (Ex)** Dragon mites take on the immunity to energy and breath weapon of the host species of dragon they infest.
+
+All living beings are subject to parasites, even the haughty metareptiles known as dragons. Dragon mites quickly adapt to the various species of dragons, and resemble nothing so much as an animate dragon scale, though usually quite smaller than most dragons’ scales, about 6 to 8 inches in length and weigh about ¼ of a pound.
+
+They typically spend their entire lives on the bodies of their hosts, chewing on scales and nibbling skin from the mortified dragon. When dragon mites get knocked off from scratching by the dragon, they might be found wandering around a dragon’s lair. Dragon fighters have sometimes noted having to deal with dragon mites being disturbed from weapon attacks against their hosts, and “defending” the dragon’s body. If a dragon is killed, dragon mites will typically devour much of the carcass, lay their eggs, and then migrate in a neutral configuration to find another host.
+
+A dragon infested with dragon mites will typically do anything to keep any other creature from knowing of its predicament, but good dragons may humbly ask for help from humanoids, neutral dragons will search for unique ways of dealing with an infestation, and evil dragons will sometimes provoke combat with another breath-weapon using enemy to scour dragon mites off the hard way. Some alchemists, druids and wizards prize dragon mites for their infusion of dragon-ness, though they will return to a neutral configuration within a month of leaving their host. Their bodies (living or dead) seem to have many uses, though gathering them can be problematic.
+
+Nearly all species of dragons on Porphyra suffer from dragon mites, even, the legend says, the great Porphyrite Dragon. The Fraternal Order of the Wyrm claims to have one of its dragon mites preserved in alcohol in their Guild-house in Green Bay, a symbol of its vulnerability. Alchemists in The Fourlands especially prize these vermin, and make much of their uses.
+
+**Dinosaur Mites**
+Non-dragon reptilian animals of Gargantuan or Colossal size are also subject to infestation by species of mites similar to dragon mites. These vermin, known as “dinosaur mites” are mottled green in color, and do not have the energy immunity or breath weapon of dragon mites, instead being notorious carriers of salmonella, transmitted with their bite.
+
+//Salmonella Type disease//—injury, contact; save Fortitude DC 14; track physical; onset 6 hours; frequency 1/day; cure 2 saves
