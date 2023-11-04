@@ -1,0 +1,41 @@
+title:Draumrgeiss
+**Draumrgeiss (CR 9)**
+Large [[[magical beast]]]
+**Init** 16; **Senses** [[[darkvision]]], [[[dreamsense]]] 30 ft.; **Notice** 13
+__Defense__
+**AC** 23, flat-footed 21
+(+2 Dex, +12 natural, -1 size)
+**HP** 105 (14d10+28)
+****Fort**** +11, **Ref** +11, **Will** +9
+**DR** 5/[[[blood crystal]]]; **Immune** mind
+____Offense____
+****Speed**** 50 ft.
+****Melee**** gore +17/+17/+12 (1d8+6)
+****Space**** 10 ft.; ****Reach**** 5 ft.
+**Special Attacks** gift of sleep, everyone dreams
+**Spells Prepared** (CL 9th; caster check +17)
+4th (5/day)—[[[cure critical wounds]]], [[[death ward]]], [[[forgetful slumber]]] (W-DC 18)
+3rd (7/day)—[[[animal mind]]] (W-DC 17), [[[cure serious wounds]]], [[[deep slumber]]] (W-DC 17), [[[neutralize poison]]]
+2nd (7/day)—[[[aid]]], [[[consecrate]]], [[[cure moderate wounds]]], [[[eagle’s splendor]]], [[[mantle of love]]]
+1st (7/day)—[[[attention jolt]]], [[[comprehend language]]], [[[cure light wounds]]], [[[hide from undead]]], [[[rally]]], [[[sleep]]] (W-DC 15)
+0th (at will)—[[[alleviate]]], [[[detect disease]]], [[[detect magic]]], [[[disrupt undead]]], [[[light]]], [[[mage hand]]], [[[mending]]], [[[stabilize]]]
+__Statistics__
+**Str** 18, **Dex** 14, **Con** 14, **Int** 17, **Wis** 16, **Cha** 18
+**Base Atk** +14; **CMB** +19; **CMD** 31 (35 vs. trip)
+**Feats** [[[Arcane Strike]]], [[[Combat Casting]]], [[[Enlarge Spell]]], [[[Eschew Materials]]], [[[Extent Spell]]], [[[Improved Initiative]]], [[[Iron Will]]]
+**Skills** [[[Acrobatics]]] +19, [[[Athletics]]] +21, [[[Knowledge]]] (planes) +17, [[[Knowledge]]] (religion) +17, [[[Survival]]] +20
+**Languages** Celestial, Common, Elven, Orcish
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** hills, mountains, plains
+**Organization** herd (21-40)
+**Treasure Value** 4,250 gp
+__Special Abilities__
+**Dreamsense (Su)** The draumrgeiss is able to view the dreams of any sleeping creature. It uses this knowledge to get a true understanding of the dreamer’s nature. From that time on, the draumrgeiss gains a +8 bonus to [[[Sense Motive]]] checks with the creature.
+**Everyone Dreams (Su)** Any spell cast by the draumrgeiss that causes sleep or dreaming is not limited by the creature’s Hit Dice.
+**Gift of Sleep (Su; mind, sleep; Cha)** The draumrgeiss may grant the gift of sleep to any willing creature within 30 ft. This sleep lasts 8 hours that cannot be interrupted. The creature heals 4 hit points for each of its Hit Dice and this sleep acts as complete rest. As a standard action, the draumrgeiss can attempt to force the gift of sleep upon an unwilling target. The target may make a Will save (DC 20) to resist.
+**Spells** A draumrgeiss casts spells as a 9th-level oracle. Their spell list includes all simple spells, positive energy spells, and enchantment spells.
+
+These otherworldly caprines are named ‘draumrgeiss’ in the language of the dwarves, who revere them as holy omens- which, in fact, they are. Draumrgeiss are the guardians of portals to the Dreamlands. Their presence indicates a conduit to that place, or the coming of those who have traffic there.
+
+Draumrgeiss represent the protective, restorative aspect of the goddess Neria, the Dreamspeaker, Oracle of Fate, whereas the wolf, her totem animal, represents the bold visitation of destiny. These majestic beasts defend the waking lands from the creatures beyond the Wall of Sleep, and as such are found mainly in Hesteria.
