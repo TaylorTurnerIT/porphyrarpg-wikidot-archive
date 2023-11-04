@@ -1,0 +1,34 @@
+title:Genie, Shajara
+**Genie, Shajara (CR 6)**
+Large [[[outsider]]] ([[[wood]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 25
+__Defense__
+**AC** 20, flat-footed 19
+(+1 **Dex**, +10 natural, -1 size)
+**HP** 76 (8d10+32); **regeneration** 3 (fire)
+****Fort**** +6, **Ref** +7, **Will** +13
+**Defensive Abilities** meld into wood; Immune radiant
+__Offense__
+**Speed** 20 ft.
+**Melee** 2 slams +13 (1d10+5) or mwk spear +12/+7 (1d10+7)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** arboreal pulse
+**Spell-Like Abilities** (CL 8th; caster check +10)
+At will—[[[entangle]]] (R-DC 13), [[[plane shift]]] (not to the Realms Beyond), [[[tree shape]]]
+3/day—[[[awful radiance]]], [[[command plants]]] (W-DC 16), [[[cure moderate wounds]]], [[[plant growth]]]
+1/day—[[[flame of aurex]]] (R-DC 16), [[[tree stride]]]
+__Statistics__
+**Str** 20, **Dex** 12, **Con** 18, **Int** 14, **Wis** 18, **Cha** 14
+**Base Atk** +8; **CMB** +14; **CMD** 26
+**Feats** [[[Cleave]]], [[[Iron Will]]], [[[Power Attack]]], [[[Weapon Focus]]] (slam)
+**Skills** [[[Heal]]] +15, [[[Knowledge]]] (nature) +13, [[[Perception]]] +15, [[[Sap]]] +16, [[[Sense Motive]]] +15, [[[Spellcraft]]] +13, [[[Stealth]]] +8, [[[Survival]]] +15
+**Languages** Arboreal, Auran, Aquan, Ignan, Koinkin, Old Porphyran, Sylvan, Terran; [[[telepathy]]] 100 ft.
+__Ecology__
+**Environment** **Realms Within** (**Arboria**)
+**Organization** solitary, pair, grove (3-6) or forest (7-12)
+**Treasure Value** 2,000 gp
+__Special Abilities__
+**Arboreal Pulse (Su; radiant)** As a full-round action, a shajara can emit a 30 ft. radius pulse of warm green light that heals plants and creaturew with the wood subtype for 1d8 plus 8 hit points, even restoring hit points to wooden objects. Non-plant beings take 1d8 plus 8 points of radiant damage.
+**Meld into Wood (Sp; wood)** With this ability, a shajara can either enter a wooden structure, living or constructed, in the same way as [[[meld into stone]]] except using wood as a medium, or enter a collection of trees and greenery. The shajara takes damage from attacks on the trees as though it had hardness 8, is expelled by [[[passwall]]] and [[[repel wood]]], and takes 2d8 damage from warp wood. Melding with wood takes a full-round action.
+
+Shajara are relatively reclusive genies from **Arboria**, the Plane of Wood, with flesh of wood and blood of sap, though as vital and mobile as other geniekind. They are not overfond of non-plant life, even other genies, and begrudge being summoned to the Material Plane, unless they can spend extended periods visiting with their beleaguered kin (trees and other plant life) there. They do not seek out combat but will mercilessly beat animal life to a pulp if sufficiently motivated. They are cordial with shaitan and marids, but fear efreeti and falazyr. One of their favorite places on the Material Plane are desert oases, and they are very protective of such places, monitoring them even from **Arboria**.
