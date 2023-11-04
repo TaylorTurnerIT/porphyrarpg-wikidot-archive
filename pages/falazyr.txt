@@ -1,0 +1,35 @@
+title:Genie, Falazyr
+**Genie, Falazyr (CR 7)**
+Large [[[outsider]]] ([[[metal]]])
+**Init** 18; **Senses** [[[darkvision]]]; **Notice** 23
+__Defense__
+**AC** 19, flat-footed 15
+(+4 Dex, +6 natural, –1 size)
+**HP** 84 (8d10+40)
+****Fort**** +5, **Ref** +10, **Will** +7
+**Immune** sonic; **Resist** fire 5
+____Offense____
+****Speed**** 30 ft., climb 30 ft.
+****Melee**** 2 slams +12 (1d10+5/19-20)
+****Space**** 10 ft.; ****Reach**** 10 ft.
+**Special Attacks** [[[adaptive strikes]]] (slam), [[[metal mastery]]]
+**Spell-Like Abilities** (CL 8th; caster check +11)
+At will—[[[make whole]]], [[[plane shift]]] (not to the Realms Beyond), [[[shatter]]] (F-DC 15)
+3/day—[[[chill metal]]], [[[glitterdust]]] (W-DC 15), [[[heat metal]]], [[[rusting grasp]]]
+1/day—[[[absorb metal]]], [[[shout]]] (F-DC 17)
+__Statistics__
+**Str** 20, **Dex** 19, **Con** 16, **Int** 14, **Wis** 15, **Cha** 16
+**Base Atk** +8; **CMB** +14; **CMD** 28
+**Feats** [[[Combat Reflexes]]], [[[Improved Critical]]] (slam), [[[Improved Initiative]]], [[[Toughness]]]
+**Skills** [[[Disable Device]]] +15, [[[Knowledge]]] (engineering) +13, [[[Knowledge]]] (planes) +13, [[[Perception]]] +13, [[[Profession]]] (metalworker) +13, [[[Sap]]] +16, [[[Sense Motive]]] +13, [[[Spellcraft]]] +13
+**Languages** Aquan, Arboreal, Auran, Koinkin, Ignan, Old Porphyran, Terran; [[[telepathy]]]
+**SQ** metalworker
+__Ecology__
+**Environment** Realms Within (The Forge)
+**Organization** solitary, pair, company (3-6), or band (7-12)
+**Treasure Value** 2,600 gp (coins and metal only)
+__Special Abilities__
+**Adaptive Strikes (Ex)** A falazyr can change the damage type of their strikes as a swift action, so that they can do bludgeoning, piercing, or slashing damage. Bludgeoning attacks overcome hardness 5, piercing attacks bypass any DR 1/—, and slashing attacks also doing 1 bleed damage per strike. By default, these strikes are considered to be steel strikes but the falazyr can also change the material type to any other type of metal as a swift action.
+**Metalworker (Su)** A falazyr can shape any type of metal with their bare hands as if they possesses the proper tools. They can can craft any masterwork or common item made of metal in 1 round per pound of metal in the object.
+
+Falazyr are aggressive and unpredictable genies from Forge, the Elemental Plane of Metal, with flesh of steel, hair of wire, and garments of chain-link and plate. They are as likely to create as to destroy, and enjoy each equally. They enjoy combat for its own sake, and tend not to worry too much about the causes of the fights they participate in. They enjoy the company of efreeti and shaitan, especially if they can play rough or build fortifications together, but greatly dislike djinn and marids, and the feeling is mutual. Falazyr are summoned to the Material Plane to aid in bloody warfare, the creation of diabolical machinery- or metal items of great beauty and power.
