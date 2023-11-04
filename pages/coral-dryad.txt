@@ -1,0 +1,40 @@
+title:Dryad, Coral
+**Dryad, Coral (CR 9)**
+Medium [[[fey]]] ([[[aquatic]]])
+**Init** 11; **Senses** [[[low-light vision]]]; **Notice** 14
+__Defense__
+**AC** 22, flat-footed 21
+(+1 Dex, +11 natural)
+**HP** 157 (15d6+105)
+****Fort**** +7, **Ref** +10, **Will** +13
+**DR** 5/cold iron; **Immune** poison
+**Weakness** coral dependent
+____Offense____
+****Speed**** 20 ft., swim 60 ft.
+****Melee**** trident +15/+10 (1d8+4) or 2 slams +15 (1d4 plus poison [F-DC 19])
+**Ranged** underwater lt. crossbow +13/+8 (1d8/19-20)
+**Spell-Like Abilities** (CL 15th; caster check +20)
+Constant—[[[speak with plants]]]
+At will—[[[accelerate poison]]] (F-DC 17), [[[entangle]]] (R-DC 16), [[[hydraulic torrent]]], [[[neutralize poison]]], [[[spike growth]]] (R-DC 18)
+3/day—[[[command plants]]] (W-DC 19), [[[cure critical wounds]]], [[[elemental body I]]], [[[hallucinatory terrain]]] (Wd-DC 19)
+1/day—[[[animate plants]]], [[[azimuth’s freezing sphere]]] (R-DC 21)
+__Statistic__
+**Str** 16, **Dex** 13, **Con** 14, **Int** 10, **Wis** 19, **Cha** 21
+**Base Atk** +7; **CMB** +10; **CMD** 21
+**Feats** [[[Improved Initiative]]], [[[Furious Focus]]], [[[Outflank]]], [[[Power Attack]]], [[[Precise Strike]]], [[[Pushing Assault]]], [[[Shield of Swings]]], [[[Skill Focus]]] ([[[Diplomacy]]])
+**Skills** [[[Athletics]]] +21, [[[Diplomacy]]] +29, [[[Knowledge]]] (geography) +18, [[[Knowledge]]] (nature) +18, [[[Sense Motive]]] +23, [[[Survival]]] +23; **Racial Modifiers** diplomacy can be used on plants and animals
+**SQ** [[[camouflage]]], coral meld, grace, immortal, [[[poison use]]]
+**Languages** Aquan, Sylvan
+__Ecology__
+**Environment** marine
+**Organization** solitary, pair, or reef (3-12)
+**Treasure Value** 4,250 gp
+__Special Abilities__
+**Coral Dependent (Su)** A coral dryad is mystically bonded to a single, enormous patch of coral and must never stray more than 300 yards from it. A coral dryad who moves 300 yards beyond her bonded patch of coral immediately becomes sickened. Every hour thereafter, she must make a DC 15 Fortitude save to resist becoming nauseated for an hour. A dryad that is out of range of her bonded patch for 24 hours takes 1d6 points of Constitution damage, and another 1d6 points of Constitution damage every day that follows—eventually, this separation kills the coral dryad.
+**Coral Meld (Su)** A coral dryad can meld with any patch of coral for as long as she wishes, similar to how the spell [[[meld into stone]]] functions.
+**Poison (Ex; Con)** The touch of a coral dryad can be poisonous to other living creatures if she wishes it to be.
+> Poison—injury; save **Fort** DC 19 (9 poison damage); effect 1d2 Str plus paralysis; cure 2 consecutive saves.
+
+Powerful but limited in territory, the colorful coral dryads of the warm oceans zealously protect those extensive and fragile ecosystems from those that would despoil them. They are closely allied with tritons and locathah, but are guarded against deep ones, merfolk and other undersea races.
+
+Major reef systems on Porphyra include those near the Seven Principalities, the Isles of the Maenads, the Rainbow Isles (beleaguered by the sahuagin nation), Smuggler’s Rest near Jengu-Na, and the sinister indigo dryads who inhabit Y’Ha Reef near the benighted land of Dunmark.
