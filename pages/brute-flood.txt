@@ -1,0 +1,36 @@
+title:The Flood, Brute
+**The Flood, Brute (CR 10)**
+Large [[[plant]]] ([[[extraterrestrial]]])
+**Init** 14; **Senses** [[[low-light vision]]]; **Notice** 28
+**Aura** blight (10 ft. radius; F-DC 14)
+__Defense__
+**AC** 24, flat-footed 24; **SR** 25
+(+15 natural, -1 size)
+**HP** 127 (15d8+60)
+****Fort**** +13, **Ref** +7, **Will** +5; -2 vs. disease
+**DR** 10/fire-forged steel; ****Defensive Abilities**** unstoppable; **Immune** plant traits
+__Offense__
+**Speed** 30 ft.
+**Melee** slam +16/+16/+11 (2d6+9)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** destroyer
+__Statistics__
+**Str** 22, **Dex** 11, **Con** 18, **Int** 7, **Wis** 11, **Cha** 12
+**Base Atk** +11; **CMB** +18; **CMD** 28
+**Combat Maneuvers** +4 [[[drag]]], [[[overrun]]], [[[sunder]]]
+**Feats** [[[Cleave]]], [[[Improved Initiative]]], [[[Improved Drag]]], [[[Improved Overrun]]], [[[Improved Sunder]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Vital Strike]]]
+**Skills** [[[Athletics]]] +24, [[[Perception]]] +18
+**Languages** Sylvan
+__Ecology__
+**Environment** forest, void
+**Organization** solitary or pack (2-5)
+**Treasure Value** none
+__Special Abilities__
+**Aura of Blight (Su; wood; Cha)** Brutes consume all organic matter they contact. They radiate a continuous [[[blight]]] affect as the spell.
+**Destroyer (Ex)** The attacks of a brute are treated as [[[adamantine]]] with respect to overcoming hardness. Their slam attacks bypass all types of damage reduction. Brutes deal +15 damage when attempting to sunder any object.
+
+It often happens that debris falls from the heavens; these objects are sometimes called meteorites. Occasionally, these objects, which appear like irregular porous rocks, make it to earth. These stones emit a strange radiation that warps the fabric of reality, drastically mutating the nature of life around them. From this radiation the Flood is created.
+
+Brutes represent the pinnacle of Flood evolution. They stand nearly ten feet tall, and they look somewhat like an inverted pear with large, powerful legs that can smash everything underfoot into pulp. Two massive stumps serve as arms, existing for the sole purpose of destroying anything in the Flood’s path. Brutes are a greenish-brown, and they consist primarily of primordial organic material. Brutes are destruction personified. They come at the rear of a flood advance, blasting through anything still standing. They leave nothing in their wake, carving a swath of devastation that transforms a living forest into a barren wasteland. They consume all organic material regardless of its origin.
+
+Brutes mindlessly wade into combat, swinging madly at any non-Flood organism within reach. Brutes do not discriminate between mobile and immobile targets; they simply attack the closest object or creature. Brutes usually charge foes before smashing whatever remains.
