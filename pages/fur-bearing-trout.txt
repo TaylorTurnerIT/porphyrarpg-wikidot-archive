@@ -1,0 +1,29 @@
+title:Fur-Bearing Trout
+**Fur-Bearing Trout (CR 1)**
+Small [[[animal]]] ([[[amphibious]]], [[[fearsome critter]]])
+**Init** 12; Senses low-light vision; Notice 16
+__Defense__
+**AC** 14, flat-footed 11
+(+2 Dex +2, +1 natural, +1 size)
+**HP** 9 (2d8)
+****Fort**** +3, **Ref** +5, **Will** +1
+**Resist** cold 10
+____Offense____
+****Speed**** 20 ft.; swim 30 ft.
+****Melee**** bite +4 (1d4 plus trip)
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 11, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +1; **CMB** +0; **CMD** 12
+**Combat Maneuvers** +4 [[[trip]]]
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +6
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, marine, mountains
+**Organization** pair, pack (3-5), or school (6-12)
+**Treasure Value** none (special)
+
+Wily aquatic critters that have a habit of turning on those who would fish for them, fur-bearing trout can be dangerous in numbers, or when extremely hungry, as they have been known to bring down a moose and eat it, hide and all, if they can surprise it from a riverbank. They have a particular taste for giant insects and will go deep into the woods to obtain such. The fur of a fur-bearing trout is soft and silky, much like a rabbit’s, and waterproof; if a fur-bearing trout can be dispatched with a blunt weapon or a single blow from a piercing weapon, the fur can be removed and sold for 11-20 gp per trout.
+
+**Bush Mackerel (Variant)**
+Bush mackerel are a related species to the fur-bearing trout that spend almost all their time on land, entering water only to breed or to escape danger. They spend much of their time in trees, raiding nests, chewing twigs, or dropping on edible things that pass under them. They lack resistance to cold but gain a Climb speed of 20 ft. Instead of a trip attack, they gain a grab attack with their bite. They bear no fur but are said to be rather tasty when smoked. It is said that some bush mackerels serve Saren. They possess the [[[Natural Spell]]] feat and the cleric creature template and are refered to as a holy mackerel.
