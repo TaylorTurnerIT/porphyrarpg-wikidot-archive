@@ -6,12 +6,12 @@ __Defense__
 **AC** 23, flat-footed 21
 (+2 Dex, +12 natural, -1 size)
 **HP** 105 (14d10+28)
-****Fort**** +11, **Ref** +11, **Will** +9
+**Fort** +11, **Ref** +11, **Will** +9
 **DR** 5/[[[blood crystal]]]; **Immune** mind
-____Offense____
-****Speed**** 50 ft.
-****Melee**** gore +17/+17/+12 (1d8+6)
-****Space**** 10 ft.; ****Reach**** 5 ft.
+__Offense__
+**Speed** 50 ft.
+**Melee** gore +17/+17/+12 (1d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** gift of sleep, everyone dreams
 **Spells Prepared** (CL 9th; caster check +17)
 4th (5/day)—[[[cure critical wounds]]], [[[death ward]]], [[[forgetful slumber]]] (W-DC 18)
