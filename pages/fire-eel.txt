@@ -1,0 +1,30 @@
+title:Eel, Fire
+**Eel, Fire (CR 2)**
+Large [[[animal]]] ([[[aquatic]]])
+**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 19
+__Defense__
+**AC** 14, flat-footed 12
+(+2 Dex, +3 natural, -1 size)
+**HP** 26 (4d8+8)
+****Fort**** +6, **Ref** +6, **Will** +3
+**Resist** fire 10
+__Offense__
+**Speed** 5 ft., swim 40 ft.
+**Melee** bite +3 (1d6+1), fiery slap -2 (1d6 fire)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 13, **Dex** 15, **Con** 15, **Int** 2, **Wis** 14, **Cha** 11
+**Base Atk** +3; **CMB** +5; **CMD** 17 (can’t be tripped)
+**Feats** [[[Fast Swim]]], [[[Improved Initiative]]]
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +9
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary or school (2-40)
+**Treasure Value** none
+__Special Abilities__
+**Fiery slap (Ex; fire; Con)** A fire eel can produce a powerful burst of phosphorus from its tail burning opponents. On a critical hit, the creature struck must make a DC 15 Reflex save or catch fire for 1d4 rounds. This fire burns underwater.
+
+Fire eels are an aquatic species of large fish known for their ability to secrete an oil that bursts into flame on contact with air. Measuring 10 feet long and a foot thick, these large fish are normally inoffensive and avoid conflict if they can, though their mating habits can put them in conflict with casual swimmers and wooden boats that travel though their breeding grounds. Fire eels swim to the surface at this time and make fiery courtship-ritual patterns with their bodies to attract mates, as their incendiary body oil burns in and underwater. Fire eels will also surface or go onto a beach to deter predators with their fiery bodies. Those swimmers or hunters that attack or grab a fire eel will receive a toothy bite, and be slapped with the oil-saturated tail, dealing fire damage.
+
+Fire eels have dark grey scales, lightening to white on their bellies. Their broad triangular heads bear many sharp teeth in the manner of their cousins, the moray eels. Each individual fire eel’s flammable body oil burns a different color on contact with air, with specimens bearing green, blue, red or violet flames being observed. Thought their body oil is nearly impossible to harvest, some armorers have turned the [[[fire-eel-hide|fire eel’s hide]]] into supple, fire resistant armor.
