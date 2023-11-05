@@ -38,7 +38,7 @@ For sample hexenbiest it was decided to apply the template to a dire boar and a 
 
 **Briny Hexenbeist Dire Boar (CR 5)**
 Large [[[animal]]]
-**Init** 14; **Senses** [[[llow-light vision]]], [[[scent]]]; **Notice** 22
+**Init** 14; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 22
 __Defense__
 **AC** 17, flat-footed 17
 (+8 natural, –1 size)
@@ -65,7 +65,7 @@ __Special Attacks__
 -----
 **Glacier Hexenbeist Sphinx (CR 9)**
 Large [[[magical beast]]]
-**Init** 15; **Senses** [[[darkvision]]], [[[llow-light vision]]]; **Notice** 31
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 31
 __Defense__
 **AC** 23, flat-footed 22
 (+1 **Dex**, +13 natural, –1 size)
