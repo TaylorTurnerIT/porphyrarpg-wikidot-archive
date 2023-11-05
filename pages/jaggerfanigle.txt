@@ -1,0 +1,31 @@
+title:Jaggerfanigle
+**Jaggerfanigle (CR 2)**
+Medium [[[aberration]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 11
+__Defense__
+**AC** 17, touch 12, flat-footed 15
+(+2 **Dex**, +5 natural)
+**HP** 32 (5d8+10)
+**Fort** +3, **Ref** +3, **Will** +5
+**Immune** illusion
+__Offense__
+**Speed** 30 ft
+**Melee** bite +5 (1d6+2), 2 claws +5 (1d3+2)
+**Special Attacks** [[[bounding charge]]] (80 ft.), [[[rake]]] (2 claws +5, 1d3+2)
+__Statistics__
+**Str** 15, **Dex** 14, **Con** 15, **Int** 5, **Wis** 12, **Cha** 6
+**Base Atk** +3; **CMB** +5; **CMD** 17
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Diehard]]]
+**Skills** [[[Athletics]]] +10, [[[Survival]]] +9
+**Languages** Undercommon; [[[telepathy]]]
+**SQ** luminous (low-light; 20 ft.)
+__Ecology__
+**Environment** underground
+**Organization** pack (3-24)
+**Treasure Value** 550 gp
+__Special Abilities__
+**Bounding Charge (Ex)** As a full-round action that leaves the jaggerfanigle flat-footed, it may drop on all fours to charge up to 80 ft., with any number of turns, and make a full attack at the end of the charge.
+
+The ecology of the cave systems under the surface of Porphyra is extremely dependent on the myriad strains of fungus. Many species of mushroom, mold and lichen strain particles of organic matter out of the air and rock and form the base of the subterranean food chain. Even stranger kinds of fungus grow, multiply and spread subsisting on subtle radiations coming from minerals in the earth like hellstone, mawine, geranite, and other strange metals. Humanoid races such as drow and dwarves comfortably dwell in the Underdeep as their natural environment, while races such as goblins, kobolds and gnomes prefer close-to-the surface burrows. Lore of the latter race have named a species of once-humanoids that grew far too close to the life-giving fungus of the underworld, named in Gnomish, jaggerfanigle, or “tooth-runners”. It is even possible that these pack-oriented [[[aberration]]]s were once gnomes in aeons past. Man-sized, with overlapping chitinous scales, rock-like claws and joint protrusions, and with no visible sense organs, the fish-gasping mouths of these glowing horrors gives them the sensory awareness to run down any prey unfortunate enough to blunder into their territory. The symbiotic nature of the ubiquitous fungus covering most of a jaggerfanigle’s body would seem to be counter to underground survival, giving away their location, but the glowing fungus feeds the creatures while they patiently await prey, and seems to terrify those who perceive and know of their threat, or at least confuse the ever-present glow with the torches and artificial lights of the surface.
+
+Jaggerfanigles are also feared in the Underdeep for their reputation of not negotiating with any other races and hunt drow, dwarves, orcs and gnomes with equal zest. They prefer humanoid prey to the point where they will ignore non-humanoid underground dwellers. Communication with other races consists primarily of greedy mental whispers meant to drive prey being stalked into a state of panic.
