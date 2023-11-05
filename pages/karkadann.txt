@@ -1,0 +1,30 @@
+title:Karkadann
+**Karkadann (CR 9)**
+Huge [[[animal]]]
+**Init** 11; **Senses** [[[llow-light vision]]]; **Notice** 35
+__Defense__
+**AC** 21, flat-footed 10
+(+1 **Dex**, +12 natural, -2 size)
+**HP** 149 (13d8+91)
+**Fort** +13, **Ref** +9, **Will** +7
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +16 (3d8+13 plus poison)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** ground thunder (R-DC 29), [[[powerful charge]]] (gore, 6d8+18 plus poison), [[[trample]]] (3d8+9; R-DC 29)
+__Statistics__
+**Str** 29, **Dex** 12, **Con** 21, **Int** 1, **Wis** 16, **Cha** 10
+**Base Atk** +9; **CMB** +20; **CMD** 31 (35 vs. trip)
+**Feats** [[[Ability Focus]]] (ground thunder, [[[trample]]]), [[[Endurance]]], [[[Great Fortitude]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Perception]]] +25, [[[Survival]]] +19
+__Ecology__
+**Environment** plains
+**Organization** solitary, pair, herd (3-12)
+**Treasure Value** 13d6 gp
+__Special Abilities__
+**Ground Thunder (Ex; Str)** When a karkadann charges or tries to trample an opponent, it shakes the very ground around it. All creatures that are not targeted by the charge or trample but are within the karkadann’s reach must make a Reflex save or fall prone.
+**Poison (Ex; Con)** Gore—injury; save F-DC 21 (11 poison damage); 1d3 Dex; cure 2 saves
+
+The enormous and dangerous karkdaan is a bad-tempered herbivore that inhabits temperate plains, typically roaming in small herds led by a dominant male. They resemble species of megafauna like the baluchitherium, but with a more equine head, sporting a large and deadly horn that secretes a powerful poison. The immense karkadaan stands nearly 18 feet high at the shoulder, measures 30 feet from end to end, and weighs 40,000 pounds, females being slightly smaller.
+
+They feed in a curious manner; they must kneel on the ground so that they can access the ground-growing herbs and grasses that they prefer, and it is the alpha male’s job to watch over the mares and lesser bulls as they feed, eating last. They are especially skittish at foaling time, their single young being nearly the size as a full-grown horse. Solitary males are young karkadaan stallions that have been ejected from the herd by the dominant male. Mating season is especially deadly for karkadaan, as the loser in mating access fights usually does not survive. A properly trained karkadaan makes an excellent mount for large beings such as ogres and giants, though these are rare in the extreme.
