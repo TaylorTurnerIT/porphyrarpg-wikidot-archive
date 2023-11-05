@@ -1,0 +1,27 @@
+title:Golem, Paper Dragon
+**Golem, Paper Dragon (CR 26)**
+Gargantuan [[[construct]]]
+**Init** 11; **Senses** **darkvision**; **Notice** 14
+__Defense__
+**AC** 39, flat-footed 38
+(+1 **Dex**, +32 natural, -4 size)
+**HP** 520 (40d10+300)
+**Fort** +20, **Ref** +20, **Will** +20
+**DR** 15/fire-forged steel; **Defensive Abilities** fortified by stories; **Immune** magic
+__Offense__
+**Speed** 40 ft., fly 60 ft.
+**Melee** bite +51 (4d6+30 plus steal story)
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** quickened spells, steal story (W-DC 36)
+__Statistics__
+**Str** 40, **Dex** 12, **Con** —, **Int** —, **Wis** 18, **Cha** 23
+**Base Atk** +40; **CMB** +49; **CMD** 70
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** 40d6 gp
+__Special Abilities__
+**Fortified by Stories (Ex)** Paper dragons are fortified by the lifeforce of hundreds of sacrificed creatures needed for their creation. They gain an additional 200 hit points from their foul creation.
+**Magic Immunity (Ex)** A paper dragon is immune to any spell or spell-like ability that allows spell resistance, with the exception of spells and spell-like abilities that have the Rune descriptor, which affect it normally.
+**Quickened Spells (Su; Cha)** Each round the paper dragon can use one 7th level spell or lower as a swift action. Its wings grow with a magical blue light when this ability is used. The paper dragon’s “spells” cannot be interrupted or disrupted.
+**Steal Story (Su; mind; Cha)** Any creature bitten by a paper dragon must make a Will save or become amnesiac as the stories of the person’s life are torn away and stored in the dragon’s books.
