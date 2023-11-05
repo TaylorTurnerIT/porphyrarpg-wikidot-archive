@@ -1,0 +1,19 @@
+title:Jellybear, Orange
+**Orange Jellybear (CR 8)**
+**Init** 14; **Senses** [[[blindsight]]] 60 ft.; **Notice** 32
+__Defense__
+**AC** 10, flat-footed 9
+(+1 natural, -1 size)
+**HP** 126 (12d8+72)
+**Fort** +14, **Ref** +4, **Will** +5
+**Defensive Abilities** block attacks, [[[ferocity]]], [[[ooze]]] traits; **Immune** projectiles
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +15 (2d6+6), bite +14 (1d8+6)
+**Special Attacks** [[[blood rage]]], [[[pounce]]]
+__Statistics__
+**Str** 22, **Dex** 10, **Con** 22, **Int** 2, **Wis** 12, **Cha** 1
+**Base Atk** +9; **CMB** +16; **CMD** 26 (30 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]], [[[Survival]]]), [[[Power Attack]]], Step Up, [[[Weapon Focus]]] (claws)
+**Skills** [[[Perception]]] +22, [[[Survival]]] +22
+**SQ** [[[animalistic]]]
