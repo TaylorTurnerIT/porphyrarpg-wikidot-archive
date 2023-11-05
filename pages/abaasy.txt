@@ -1,0 +1,35 @@
+title:Giant, Abaasy
+**Giant, Abaasy (CR 8)**
+Large [[[monstrous humanoid]]]
+**Init** 12; **Senses** **darkvision**, [[[llow-light vision]]], **tremorsense** 60 ft.; **Notice** 21
+__Defense__
+**AC** 20, flat-footed 18
+(+2 Dex, +9 natural, -1 size)
+**HP** 95 (10d10+40)
+**Fort** +7, **Ref** +9, **Will** +5
+**DR** 5/adamantine
+__Offense__
+**Speed** 40 ft., burrow 10 ft.
+**Melee** mwk iron lash +17/+12 (1d6+7) or bite +16 (1d8+7), 2 claws +16 (1d6+7)
+**Space** 10 ft.; **Reach** 5 ft. (15 ft. with iron lash)
+**Special Attacks** [[[attacks]]] ([[[adamantine]]]), freezing gaze (60 ft.), iron lash
+__Statistics__
+**Str** 24, **Dex** 15, **Con** 19, **Int** 14, **Wis** 7, **Cha** 11
+**Base Atk** +10; **CMB** +16; **CMD** 28
+****Combat Maneuvers**** +4 [[[disarm]]], [[[trip]]]
+**Feats** [[[Combat Expertise]]], [[[Craft Masterwork Weapon]]], [[[Improved Disarm]]], [[[Improved Trip]]], [[[[[[Skill Focus]]]]]] ([[[Stealth]]])
+**Skills** [[[Athletics]]] +20, [[[Intimidate]]] +20, [[[Perception]]] +11, [[[Sap]]] +20, [[[Stealth]]] +17, [[[Survival]]] +11
+**Languages** Dwarf, Giant, Undercommon
+__Ecology__
+**Environment** underground
+**Organization** solitary, gang (2-7)
+**Treasure Value** 3,350 gp
+__Special Abilities__
+**Freezing Gaze (Su)** As a move action, an abaasy may make an [[[Intimidate]]] check against any intelligent creature within 60 ft. to demoralize it. If successful, the target is stunned for 1 round instead of being [[[shaken]]].
+**Iron Lash** Abassay craft special iron lashes for themselves. These weapons deal 1d6 points of lethal slashing damage, can be used in melee as well as within a reach of 15 ft. without drawing attacks of opportunity. They also possess the trip special quality.
+
+Abaasy are horrid ogre-like monsters that stalk underground tunnels in search of prey, preferably live humanoids. Their long hair, nails and teeth are made of an iron-like substance, which suggests they may be related to earth elementals. They always tie their manes in seven whip-like braids, imitating the iron-shod lashes they use as weapons. However, their most distinguishing feature is their pupil-less, pale eye, which shine with a gloomy blue light.
+
+Abaasy are brutal bullies, always attempting to overpower their victims via intimidation and sheer size. When forced to engage in melee combat, Abaasy prefer to use their iron lashes to punish their prey from a distance, before closing in to attack with bite and fists.
+
+Unlike most giants, abaasy hold no allegiance to the Elemental Lords. They arrived during The Calling as did their traditional enemies the dwarves. In the aftermath of the NewGods War they have made thier home in the Underdeep.
