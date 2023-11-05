@@ -1,0 +1,34 @@
+title:Jellyfish, Thunderstorm
+**Jellyfish, Thunderstorm (CR 16)**
+Colossal [[[aberration]]] ([[[air]]])
+**Init** 16; **Senses** [[[blindsense]]] 180 ft., [[[darkvision]]]; **Notice** 43
+__Defense__
+**AC** 32, flat-footed 29; +4 vs. AoO
+(+2 **Dex**, +1 dodge, +27 natural, -8 size)
+**HP** 297 (22d8+198)
+**Fort** +18, **Ref** +9, **Will** +17
+**DR** 15/slashing; **Defensive Abilities** [[[amorphous]]], lightning storm; **Immune** electricity, mind
+__Offense__
+**Speed** fly 60 ft.
+**Melee** 6 tentacles +24 (2d8+16/18-20 plus 2d8 electricity plus [[[poison]]])
+**Ranged** 12 lightning strikes +8 (11d6 electricity) or +16 vs. metal targets (11d6 electricity)
+**Space** 30 ft.; **Reach** 90 ft.
+__Statistics__
+**Str** 42, **Dex** 14, **Con** 28, **Int** 8, **Wis** 14, **Cha** 13
+**Base Atk** +16; **CMB** +40; **CMD** 50 (can’t be tripped)
+**Combat Maneuvers** +4 [[[drag]]]
+**Feats** [[[Diehard]]], [[[Dodge]]], [[[Eldritch Claws]]], [[[Great Fortitude]]], [[[Improved Critical]]] (tentacles), [[[Improved Drag]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +25, [[[Perception]]] +33
+**Languages** Auran
+**SQ** compression
+__Ecology__
+**Environment** any
+**Organization** solitary or school (2-4)
+**Treasure Value** 25,000 gp
+__Special Abilities__
+**Lightning Storm (Ex; electricity)** When an metal object, projectile, or creature wearing metal comes withing 60 ft. of the thunderstorm jellyfish it will be attacked by a single lightning strike as an immediate action. A creature, project, or object is only subject to one such attack each round.
+**Poison (Ex; Con)** Tentacle—injury; save F-DC 30 (20 poison damage); 1d3 Dex; cure 2 consecutive saves
+
+The entirely atmospheric world of Jinaath, 5th planet of the Porphyran system, is home to the amazingly beautiful and dangerous thunderstorm jellyfish. They are the hunters and the hunted of the colossal skywhales that are the presumed apex sentients of that world, and the clashes between the airborne colossi are a sight truly to behold. Conflict with anything less than a skywhale or perhaps a full-grown dragon is a largely one-sided affair. Unlike the mindless hydrozoans the inhabit Porphyran seas, thunderstorm jellyfish possess intelligence, though of a different sort than most sentients. They call themselves F’saliya in the Auran tongue, and speak of traveling the winds, interpreting images seen in vast cloud formations, and battle tactics in finding food, if necessary. Thunderstorm jellyfish are not particularly concerned with the sentience and motivation of beings not of their own kind, however, and seem to relish consuming terrestrial beings and ruminating on their crunchy bits.
+
+F’saliya that have been encountered on Porphyra, and, presumably, other planets have likely been transplanted there by interstellar travelers or misguided wizards, and it is rumored that certain scientists of the Advent Imperiax have means to study and control them so that they do not ravage the countryside. Indigestible solids they have consumed are present in the great inflated body-sac, prior to being expelled.
