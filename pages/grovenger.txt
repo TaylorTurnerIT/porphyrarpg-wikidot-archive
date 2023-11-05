@@ -1,0 +1,38 @@
+title:Grovenger
+**Grovenger (CR 14)** 
+Huge [[[plant]]]
+**Init** 9; **Senses** [[[llow-light vision]]]; **Notice** 38
+__Defense__
+**AC** 29, flat-footed 29; SR 22
+(-1 **Dex**, +22 natural, -2 size)
+**HP** 190 (20d8+100)
+**Fort** +17, **Ref** +7, **Will** +11
+**DR** 10/magic; **Immune** [[[plant]]] traits
+**Vulnerable** fire
+__Offense__
+**Speed** 20 ft.
+**Melee** 4 slams +23 (2d8+10/18-20)
+**Space** 10 ft.; **Reach** 15 ft.
+**Special Attacks** withering cloud (F-DC 25)
+**Spell-Like Abilities** (CL 20; caster check +22)
+At will—[[[detect animals or plants]]]], [[[entangle]]] (R-DC 13), [[[spike growth]]] (R-DC 15)
+1/day—[[[control plants]]] (W-DC 20), [[[diminish plants]]], [[[plant growth]]], [[[spike stones]]] (R-DC 16)
+__Statistics__
+**Str** 30, **Dex** 8, **Con** 21, **Int** 10, **Wis** 16, **Cha** 15
+**Base Atk** +15; **CMB** +27; **CMD** 36
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Cleave]]], [[[Dreadful Carnage]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Improved Critical]]] (slam), [[[Improved Grapple]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[[[[Intimidate]]]]]]), [[[Tiring Critical]]]
+**Skills** [[[Intimidate]]] +28, [[[Perception]]] +28
+**Languages** Common, Druidic, Sylvan
+__Ecology__
+**Environment** forest
+**Organization** solitary, pair, or grove (3-9)
+**Treasure Value** 15,000 gp
+__Special Abilities__
+**Withering Cloud (Su; Con)** Every 1d4 rounds of combat, the grovenger expels a 20-ft. lingering cone of microscopic coarse salt and fetid, desiccated plant material. The cloud saps all moisture from the surrounding air and from living creatures. Affected opponents must make a Fortitude save or take 1d3 points of Constitution and Dexterity damage. In addition, the cloud’s misty quality obscures all vision for 1d4 rounds, bestowing concealment to everyone in its area of effect.
+
+A grovenger forms from the remnants of abandoned or destroyed druid groves. It stalks their territory, blindly and indiscriminately seeking vengeance against any entity unfortunate enough to find itself in its relentless path. No matter their originating tree species, all grovengers share the same common characteristics. Completely devoid of leaves, its gnarled trunks and four massive limbs are the only remaining vestiges of its previous lush, vibrant existence. It has wild, purple eyes and a large, gaping maw of pointed needles and thorns that emits a nauseating stench of rot and decay. Its body rests atop a gangly mass of long, black roots resembling parasitic vines, allowing the creature to [[[grab]]] nearby objects and drag itself, its only means of locomotion.
+
+Although the exact mechanism giving birth to these creatures remains the subject of heated speculation, druids unanimously agree that a combination of potent divine magic and the despoilment of the druidic circle undoubtedly play a central role in the process. Once the recipients of bountiful nourishment and loving attention from their druid caretakers, grovengers despise their current existence, primarily blaming humanoids and unnatural creatures for their present condition. Grovengers staunchly defend the ruins of the circle for the rest of their lifetimes, usually deeming a radius of several miles around the location as their territory. Consumed by an irrepressible rage and primordial urge for retribution, they incessantly hunt trespassers. Despite their overwhelming, feral instincts, grovengers often refrain from attacking druids, preferring to monitor their activities and gauge their intentions, in the vain hope that they may possess the means to restore them to their previous existence. Members of the same grove peacefully coexist, yet they mercilessly attack grovengers from other circles without provocation.
+
+Unable to control their insatiable desire for vengeance, they attack with unbridled [[[ferocity]]]. They exhibit no regard for tactics, carelessly wading into battle flailing their massive limbs at their opponents. Regardless of the circumstances, grovengers never retreat, defending the integrity of their land irrespective of the cost.
