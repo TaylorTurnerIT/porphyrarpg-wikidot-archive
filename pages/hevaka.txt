@@ -1,11 +1,11 @@
 title:Hevaka
 **Hevaka (CR 16)**
 Large [[[outsider]]]
-**Init** 12; **Senses** see in blackness; **Notice** 38
+**Init** 12; **Senses** [[[see in blackness]]]; **Notice** 38
 __Defense__
 **AC** 32, flat-footed 9
 (+2 **Dex**, +1 dodge, +20 natural, -1 size)
-**HP** 199 (21d10+84); fast healing 6
+**HP** 199 (21d10+84); **fast healing** 6
 **Fort** +11, **Ref** +14, **Will** +16
 **DR** 10/[[[blood crystal]]]; **Immune** ability damage and drain, acid, disease, radiant, poison; Resist cold 10, electricity 10, fire 10, sonic 15
 __Offense__
