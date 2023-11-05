@@ -1,0 +1,21 @@
+title:Jellybear
+**Jellybear**
+Jellybears are artificially grown oozes infused with the animalistic spirit of bears for their tenacity and power. They are used or sold by alchemists as guardian beasts.
+
+The freelancing zendiqi alchemist Yata Hamal, who controls a small djinni cloud-castle, flies around Porphyra selling embryonic jellybears (ie. gelatinous cubs), or whimsically dropping them here and there.
+
+All jellybears share the following traits.
+Large [[[ooze]]]
+**Space** 10 ft.; **Reach** 5 ft.
+__Ecology__
+**Environment** any
+**Organization** solitary or pair
+**Treasure Value** standard
+__Special Abilities__
+**Animalistic (Ex)** All jellybears possess animal intelligence and instincts. Though they are oozes, the [[[animal]]] spirit which give them skills and feats of [[[animal]]]s.
+**Immunity to Projectiles (Ex)** Jellybears are immune to all damage from arrows, crossbow bolts, darts, sling stones, and firearm projectiles.
+-----
+**Jellybears of Porphyra**
+[[module ListPages category="*" order="title" perPage="250" tag="jellybear" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
