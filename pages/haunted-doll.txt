@@ -1,0 +1,31 @@
+title:Haunted Doll
+**Haunted Doll (CR 3)**
+Small [[[construct]]]
+**Init** 14; **Senses** [[[darkvision]]], [[[lifesense]]] 60 ft; **Notice** 11
+__Defense__
+**AC** 15, flat-footed 11
+(+4 **Dex**, +1 size)
+**HP** 42 (4d10+20)
+**Fort** +1, **Ref** +5, **Will** +2
+**Hardness** 2
+**Vulnerable** channeled energy
+__Offense__
+**Speed** 20 ft.
+**Melee** 2 slams +4 (1d3-1 plus 1d4 bleed)
+**Special Attacks** +2 attack and damage adults
+__Statistics__
+**Str** 8, **Dex** 19, **Con** —, **Int** —, **Wis** 13, **Cha** 15
+**Base Atk** +4; **CMB** +2; **CMD** 16
+****SQ**** someone to love
+__Ecology__
+**Environment** urban
+**Organization** solitary
+**Treasure Value** 4d6 gp
+__Special Abilities__
+**Someone to Love (Su)** Haunted dolls are constructs that contain the souls of murdered children. These dolls form a twisted bond with a single child that finds them. While that child is alive, the haunted doll gains fast healing 5. The haunted doll wants to be the sole person that that child loves and gains a +2 attack and damage bonus against any adults in the child’s life.
+
+Though haunted dolls are small and often crude-looking, they are among the more terrifying constructs ever created by a demented, magically skilled mind. Most (75%) are made of found objects and rough materials, sometimes even lacking a face but always with at least four limbs, two of which can be used for combat. A few (25%) are expensive-looking, with silk clothes and porcelain face and limbs, an extravagant toy for a spoiled aristocratic child. The treasure a haunted doll possesses is usually in the form of some decoration on its form, or perhaps a finely-made toy that it carries around with it to comfort an existing or prospective child-bond.
+
+There are a few different ways in which a haunted doll can come into being, all dark and sinister, requiring the soul of a murdered child. The first is first is to be created by a grieving parent, seeking to give life to their child lost to cruelty and violence, made out of love and desperation. Such a returned soul stays only briefly with their creator, leaving them broken-hearted in search of a “friend” to protect. The second is a spontaneous creation, where the restless soul of the murdered youngster, often one undiscovered and unavenged, seeks and finds a receptacle to inhabit, setting out in its dark mission to protect a living child. The last and darkest type of haunted dolls are created by mad serial killers, creating the sinister poppets from their own victims as a trophy. These macabre [[[construct]]]s often end up murdering their creator and dispersing to prevent that fate on others.
+
+The creation, accidental, well-meaning or otherwise is anathema to virtually all religions, even the maliciously evil ones, if only because a soul could be put to better use as undead or sacrifice. Though they are not undead, they take damage from positive and negative channeled energy as if they were affected by both, and are vulnerable to it, taking an additional 50% damage inflicted by any form of channeled energy.
