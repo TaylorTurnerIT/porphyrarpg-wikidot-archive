@@ -1,0 +1,35 @@
+title:Harpooner
+**Harpooner (CR 13)**
+Large [[[aberration]]]
+**Init** 12; **Senses** [[[[[[see in darkness]]]]]]; **Notice** 14
+__Defense__
+**AC** 32, flat-footed 30
+(+4 cover, +2 **Dex**, +17 natural, -1 size)
+**HP** 135 (18d8+54)
+**Fort** +9, **Ref** +12, **Will** +15
+**DR** 5/magic; **Defensive Abilities** behind cover
+__Offense__
+**Speed** 20 ft.
+**Melee** bite +22/+17/+12 (4d6+15/18-20) or 3 harpoons +22 (1d8+5/18-20 plus [[[pull]]])
+**Space** 10 ft.; **Reach** 5 ft. (60 ft. with harpoons)
+**Special Attacks** [[[pull]]] (harpoon, 15 ft), unexpected yank
+__Statistics__
+**Str** 30, **Dex** 14, **Con** 17, **Int** 8, **Wis** 19, **Cha** 8
+**Base Atk** +13; **CMB** +24; **CMD** 36 (can’t be tripped)
+**Combat Manuevers** +4 [[[disarm]]], +4 [[[pull]]]
+**Feats** [[[Bleeding Critical]]], [[[Critical Focus]]], [[[Eldritch Claws]]], [[[Improved Critical]]] (bite, harpoon), [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Athletics]]], [[[Stealth]]], [[[Survival]]])
+**Skills** [[[Athletics]]] +37, [[[Stealth]]] +25, [[[Survival]]] +31
+**Language** Undercommon
+****SQ**** [[[camouflage]]]
+__Ecology__
+**Environment** forest, jungle, mountains, underground
+**Organization** solitary
+**Treasure Value** 11,600 gp
+__Special Abilities__
+**Behind Cover (Ex)** Harpooners are experts are finding places to hang from that provide cover. If a harpooner is not travelling to a new hunting ground they are considered to have cover (+4 AC, +2 Reflex saves).
+**Harpoons (Ex; piercing)** The harpooner can launch three tendrils (called harpoons) at creatures below it. They tendrils have a length of 60 ft. and can become compressed into a spike that allows the creature to reel the target toward its mouth. The harpooner can not use harpoons and bite in the same round. If the tendril is attacked it has AC 20 and 18 hit points. Damage to the tendrils does not damage the harpooner. A tendril that is destroyed grows back in 4 rounds.
+**Unexpected Yank (Ex)** If a harpooner is able to strike a flat-footed opponent, it may perform a free combat maneuver check to [[[disarm]]] its prey as well as the check to [[[pull]]] it upward.
+
+It is possible that the fearsome harpooner may once have been part of a more intelligent and civilized race, able to build temples and manipulate objects in worship to strange gods. Now, however, they have either devolved from that stage or evolved from a simple cave and forest hunting [[[aberration]]] to a formidable and hungry foe, able to take out an entire guarded caravan, with speed and [[[ferocity]]]. They are equally at home in subterranean tunnels, dense forests, or hanging from a craggy cliff, all to take advantage of their lashing, piercing tendrils.
+
+Though fairly intelligent, harpooners devote most of their faculties towards finding the perfect hiding spot to obtain their next meal. They are smart enough to know that consuming beasts may cause them to avoid its hunting grounds, and consuming humanoids may result in reprisal, so they will nearly always leave the area of a successful hunt. They are at their most vulnerable in transit, and so will not move much more than a mile, and have been know to return to a good hunting spot. They also know how humanoids (their favorite food) value treasure, so a harpooner will drag along valuable items as a lure beneath their lurking spot, or simply leave the valuables of a previous kill, after they have feasted. It is thought that harpooners lay eggs, but no one has seen an immature specimen, or indeed, two harpooners in the same place.
