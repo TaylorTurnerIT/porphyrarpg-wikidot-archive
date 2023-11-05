@@ -1,0 +1,36 @@
+title:Grizzlyboar
+**Grizzlyboar (CR 5)** 
+Large [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+__Defense__
+**AC** 16, flat-footed 15
+(+1 **Dex**, +6 natural, –1 size)
+**HP** 57 (5d8+30)
+**Fort** +8, **Ref** +5, **Will** +2
+**Defensive Abilities** [[[ferocity]]]
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +9 (1d6+5 plus [[[grab]]]), gore +9 (1d8+5)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 21, **Dex** 13, **Con** 19, **Int** 2, **Wis** 12, **Cha** 6
+**Base Atk** +5; **CMB** +11; **CMD** 22 (26 vs. trip)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Endurance]]], Run, [[[Skill Focus]]] ([[[Athletics]]]), [[[Toughness]]]
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +9, [[[Survival]]] +9
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forests
+**Organization** solitary or pair
+**Treasure Value** none
+
+A strange sound emerges from the underbrush, a growling sort of grunting, followed by what seems to be a large brown bear- but with piggy eyes and tusks the size of scimitars!
+
+The grizzlyboar is a fairly straightforward chimeric creation, as the composite species of grizzly bear and wild boar are not terribly dissimilar, both being relatively solitary omnivorous mammals that live in forests. The deranged wizard that magically cross-bred them likely did it as much for the play on their combined names as any specific motivation. Grizzlyboars are a typically underestimated cross-species, as they are more durable than most bears and larger than any normal boar. They have a wider range than either, but are not quite as widespread due to their overly aggressive nature and tasty flesh, which makes them prime hunting targets of brave and idle nobles, who hold that the spearing of a grizzlyboar the highest act of bravery. Grizzlyboars have graced the heraldry of many a noble house, and denote the combined qualities of stubbornness and indomitable strength, traits many humanoids desire.
+
+Grizzlyboars are occasionally found in mated pairs, for a month of the year, raising two cub-shoats of small size; full-grown males are similar in size to large grizzlies, up to 400 pounds in weight, 4 feet at the shoulder and 6 feet long.
+
+Grizzlyboars are fairly common in the western reaches of the Great Green, where the elves there purport that they are actually a legitimate, singular species, not a magical crossbreed. They are also found in the Jotun Forest, holding their own against the giant races there. Grizzlyboars found in the rest of Porphyra are usually gladiatorial [[[animal]]]s (Pyynian Coast, Iskandar, Northlands, among others) or war-mounts (Jheriak, Azagor)
+
+**Blessed of Saren**
+Though they are natural creatures, some grizzlyboar that have showed to defend the general forest as much as there own territories have gained the attention and blessing of Saren, The Tusked God. Those blessed by Saren gain damage reduction 5/magic and add the cleric creature template. They can channel positive energy. They may also cast spells with the [[[animal]]] descriptor in addition to those normally available to the template.
