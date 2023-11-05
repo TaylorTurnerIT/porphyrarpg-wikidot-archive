@@ -1,7 +1,7 @@
 title:Grabast
 **Grabast (CR 1)**
 Medium [[[aberration]]]
-**Init** 16; **Senses** **darkvision**; **Notice** 16
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 16
 __Defense__
 **AC** 14, flat-footed 11
 (+3 **Dex**, +1 natural)
