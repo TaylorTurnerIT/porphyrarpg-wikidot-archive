@@ -1,0 +1,33 @@
+title:Giant, Anakim
+**Giant, Anakim (CR 5)**
+Large [[[monstrous humanoid]]]
+**Init** 17; **Senses** [[[darkvision]]], discerning scent; **Notice** 24
+__Defense__
+**AC** 18, flat-footed 15
+(+4 armor, +3 Dex, +2 natural, -1 size)
+**HP** 67 (9d10+18)
+**Fort** +5, **Ref** +9, **Will** +8
+__Offense__
+**Speed** 40 ft.; desert stride
+**Melee** mwk falchion +12/+7 (2d6+9/18-20)
+**Ranged** mwk composite longbow +9/+4 (2d6+5/x3) or rock +9/+3 (2d6+7 plus [[[bull rush]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** rock catching, rock throwing (90 ft.)
+__Statistics__
+**Str** 21, **Dex** 16, **Con** 15, **Int** 11, **Wis** 15, **Cha** 12
+**Base Atk** +6; **CMB** +12; **CMD** 25
+**Feats** [[[Improved Initiative]]], [[[Deadly Aim]]], [[[Point Blank Shot]]] (longbow), [[[Weapon Specialization]]] (heavy blades), [[[Weapon Focus]]] (heavy blades)
+**Skills** [[[Knowledge]]] (geography) +12, [[[Perception]]] +14, [[[Stealth]]] +10, [[[Survival]]] +14
+**Languages** Giant, Old Porphyra
+****SQ**** [[[desert adaption]]], [[[martial training]]]
+__Ecology__
+**Environment** desert
+**Organization** solitary, family (2-4), raiding party (6-9, one sorcerer 3rd-5th level, 6-9 dire lions, and 3-5 war chariots), tribe (31-40 plus 10-15 dire lions)
+**Treasure Value** mwk chain shirt, mwk falchion, 925 gp
+__Special Abilities__
+**Desert Adaptation (Ex)** Anakim are adapted well to their desert home and possess a +4 bonus to initiative, [[[Knowledge]]] (geography), [[[Perception]]], [[[Stealth]]], and [[[Survival]]] skill checks.
+**Discerning Scent (Ex)** Anakim have very a discerning sense of smell. All the ranges for their [[[scent]]] are tripled and they may determine a creatures type and subtype with a successful [[[Perception]]] check (in place of a monster knowledge check).
+
+Anakim are some of the oldest giants to walk the world. They are a militaristic people who value combat and physical prowess over artistic pursuits. Anakim have no great craftsmen among their numbers, but are willing to trade or raid for the equipment they need. It is not uncommon for anakim to devote themselves to the pursuit of martial perfection as a monk. Though magical study is not of interest to them, occassionally a child is born of mixed elemental bloodine who is able to naturally tap into the magical energies of the world.
+
+The anakim of Siwath and Simoon have a great distaste for all the smaller humanoid races. Many felt betrayed by the defeat of the Elemental Lords and the surrender of their followers. Most anakim will attack any of the humanoid races of Porphyra on sight but they do not have sufficient numbers to wage full-scale war with the mortal world.
