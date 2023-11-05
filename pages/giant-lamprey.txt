@@ -1,0 +1,31 @@
+title:Lamprey, Giant
+**Giant Lamprey (CR 8)**
+Gargantuan [[[animal]]] ([[[aquatic]]])
+**Init** 9; **Senses** [[[low-light vision]]], keen [[[scent]]]; **Notice** 26
+__Defense__
+**AC** 17, flat-footed 19
+(-1 **Dex**, +12 natural, -4 size)
+**HP** 162 (12d8+108)
+**Fort** +15, **Ref** +7, **Will** +5
+**Immune** cold, pressure
+__Offense__
+**Speed** swim 40 ft.
+**Melee** bite +17 (4d6+18 plus [[[attach]]] plus [[[blood drain]]] plus [[[poison]]])
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** [[[blood drain]]] (1d6 Con), [[[poison]]] (F-DC 23)
+__Statistics__
+**Str** 34, **Dex** 8, **Con** 24, **Int** 1, **Wis** 13, **Cha** 10
+**Base Atk** +9; **CMB** +25; **CMD** 34
+**Combat Maneuvers** +4 [[[grapple]]]; grapples automatically
+**Feats** [[[Blind-Fight]]], [[[Diehard]]], [[[Fast Swim]]], [[[Skill Focus]]] ([[[Athletics]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +27, [[[Perception]]] +16
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary or cluster (2-5)
+**Treasure Value** none
+__Special Attacks__
+**Giant Lamprey Poison (Ex; poison; Con)** The bite of a giant lamprey carries a powerful anesthetizing poison. Any creature that fails its saving throw against this poison no longer records hit point damage and is immune to pain effects. They still take hit point damage but they are unaware of how much damage they have taken while under the effects of this poison.
+Giant Lamprey Poison: Bite—injury; save F-DC 23 (13 poison damage; see below); effect see below; cure 2 consecutive saves.
+
+Giant lamprey are common in the deepest and coldest parts of the ocean. They attack enormous sea creatures and slowly rob them of life. Most creatures attacked by a giant lamprey never realize that they have been attacked. They just slowly get sleepier until they wander off this mortal realm.
