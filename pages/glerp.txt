@@ -1,0 +1,78 @@
+title:Glerp
+**Glerp**
+A glerp is a class of sentient oozes affected by elemental energies. They seem to have sprung naturally from the elemental chaos of the NewGods War. 
+
+**Glerp**
+__Defense__
+**Defensive Abilities** blind, coalescence; **Immune** [[[ooze]]] traits
+__Statistics__
+**Languages** one elemental tongue
+__Ecology__
+**Environment** any
+**Organization** solitary or pool (2-5)
+**Treasure Value** 1d3 glerp fragments
+__Special Abilities__
+**Acid (Ex)** A glerp’s acid does not harm metal or stone.
+**Coalescence (Ex)** Glerps rest in an undetectable, inactive form composed of miniscule droplets expressed over a large area.
+**Death Throes (Su; varies; Con)** When killed, a glerp pops in a 10-foot-radius burst that deals 1d6 points of glerp damage per 4 HD (Reflex half).
+**Glerp Damage (Ex; varies):** Glerps deal acid damage but can become attuned to any other type of energy damage (cold, electricity, fire, force, radiation, or sonic). Glerps gain the damage type of any energy damage they receive. This attunement lasts 1d6+2 rounds.
+**Leaping Charge (Su)** Glerps can leap 30 ft. as a charge action that draws no attacks of opportunity. 
+-----
+**Medium Glerp (CR 3)**
+Medium [[[ooze]]]
+**Init** 7; **Senses** [[[blindsight]]] 60 ft.; **Notice** 19
+__Defense__
+**AC** 7, flat-footed 7 
+(-3 **Dex**)
+**HP** 54 (4d8+36)
+**Fort** +13, **Ref** -2, **Will** +3
+__Offense__
+**Speed** 20 ft.
+**Melee** 2 slams +5 (1d8+3 plus 1d4 glerp)
+**Special Attacks** [[[death throes]]] (W-DC 19), leaping charge
+__Statistics__
+**Str** 14, **Dex** 4, **Con** 24, **Int** 10, **Wis** 14, **Cha** 10
+**Base Atk** +3; **CMB** +5; **CMD** 12 (can’t be tripped)
+**Feats** [[[Great Fortitude]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +9, [[[Survival]]] +9
+-----
+**Large Glerp (CR 5)**
+Large [[[ooze]]]
+**Init** 7; **Senses** [[[blindsight]]] 60 ft.; **Notice** 23
+__Defense__
+**AC** 8, flat-footed 8
+(-3 **Dex**, +2 natural, -1 size)
+**HP** 124 (8d8+88)
+**Fort** +17, **Ref** -1, **Will** +6
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +11 (2d6+9 plus 1d6 glerp)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[death throes]]] (W-DC 23), leaping charge
+__Statistics__
+**Str** 22, **Dex** 4, **Con** 28, **Int** 10, **Wis** 14, **Cha** 10
+**Base Atk** +6; **CMB** +13; **CMD** 20 (can’t be tripped)
+**Feats** [[[Great Fortitude]]], [[[Iron Will]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +13, [[[Survival]]] +13
+
+**Huge Glerp (CR 7)**
+Huge [[[ooze]]]
+**Init** 7; **Senses** [[[blindsight]]] 60 ft.; **Notice** 27
+__Defense__
+**AC** 10, flat-footed 10
+(-3 **Dex**, +5 natural, -2 size)
+**HP** 210 (12d8+156)
+**Fort** +21, **Ref** +1, **Will** +6
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 slams +17 (2d8+15 plus 2d4 glerp)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** [[[death throes]]] (W-DC 27), leaping charge
+__Statistics__
+**Str** 30, **Dex** 4, **Con** 32, **Int** 10, **Wis** 14, **Cha** 10
+**Base Atk** +9; **CMB** +21; **CMD** 28 (can’t be tripped)
+**Combat Maneuvers** +4 [[[sunder]]]
+**Feats** [[[Great Fortitude]]], [[[Improved Sunder]]], [[[Iron Will]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (slam)
+**Skills** [[[Perception]]] +17, [[[Survival]]] +17
+
+Within the Trade Consortium of Blix there is an active market for glerp fragments that can be used as supplemental spell components for spells that deal energy damage. A glerp fragment is worth roughly 25 gp.
