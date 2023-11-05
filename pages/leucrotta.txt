@@ -1,0 +1,32 @@
+title:Leucrotta
+**Leucrotta (CR 15)**
+Large [[[animal]]]
+**Init** 11; **Senses** [[[llow-light vision]]], [[[scent]]]; **Notice** 15
+__Defense__
+**AC** 30, flat-footed 29
+(+1 **Dex**, +20 natural, -1 size)
+**HP** 218 (23d8+115)
+**Fort** +16, **Ref** +14, **Will** +7
+__Offense__
+**Speed** 40 ft., climb 30 ft.
+**Melee** bite +22 (2d8+9/18-20 plus damage armor plus [[[trip]]]), 2 hooves +17 (1d6+3), tail +17 (1d3+3 plus [[[trip]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[blood rage]]], ground and pound (2 hooves +17, 2d6+6), [[[powerful attacks]]] (bite), [[[trample]]] (1d6+3; R-DC 27)
+__Statistics__
+**Str** 22, **Dex** 13, **Con** 17, **Int** 2, **Wis** 14, **Cha** 11
+**Base Atk** +17; **CMB** +24; **CMD** 35 (39 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[trip]]]
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Endurance]]], [[[Improved Critical]]] (bite), [[[Lookout]]], [[[Outflank]]], [[[Precise Strike]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]], [[[Survival]]]), [[[Toughness]]]
+**Skills** [[[Perception]]] +5, [[[Stealth]]] +29, [[[Survival]]] +34
+**SQ** [[[camouflage]]], [[[sound mimicry]]] (voices)
+__Ecology__
+**Environment** forest, hills, plains
+**Organization** solitary, pair, or pack (3-6)
+**Treasure Value** 23d6 gp
+__Special Abilities__
+**Damage Armor (Ex)** The bite of the leucrotta damages armor. Any creature struck by the loses 2 points of armor bonus or natural armor bonus. If armor is reduced to +0 it is destroyed. The bite of the leucrotta cannot damage magical armor.
+**Ground and Pound (Ex)** If the leucrotta succussfully hits an opponent with two hooves or trips them, it is able to make two additional hoof attacks against that opponent as a free action.
+
+The leucrota is a nasty beast, thankfully rare, and quarrelsome even amongst its own kind. This alone may keep the leucrota from becoming the apex predator in the regions that it inhabits; that and its lack of humanoid-level intelligence, though it might seem cleverer on the surface. Nearly every other creature, natural and otherwise, despises leucrottas except gnolls, hyenas, and beings with connections to those ill-favored species. Their tolerance of hyena-related creatures is tenuous, and always dependant on food supply and outside threats. The leucrotta has an odd talent for mimicry and can exactly repeat any sound it has heard before in eerily appropriate situations. When hunting predators, they make sounds like wounded prey, or even the target’s lost young. When hunting humanoids, they revert to cries for help in whatever voice and language was used the last time they fed upon such an unfortunate being.
+
+In combat, single leucrotta (usually losers of a pack quarrel) attack the perceived weakest member of a group of opponents, seeking to make a quick kill to drag off to consume. A cooperating group of leucrotta is a serious concern, as they have evolved effective tactics to tear a target to shreds, regardless of armor or defenses. Within the territory leucrotta inhabit, they usually prefer to lair in a desolate, unclean place, and that is where they raise the infrequent pups that are born in pairs. Standing six feet tall at the shoulder, lecurotta are covered with filthy, matter fur of a light, tawny color. They have heavy, sharp hooves whetted on local stones, and a badger-like head with alarmingly sharp teeth that can slice through iron armor. A full-grown beast weighs upwards of 800 pounds.
