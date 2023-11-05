@@ -1,0 +1,30 @@
+title:Hevaka
+**Hevaka (CR 16)**
+Large [[[outsider]]]
+**Init** 12; **Senses** see in blackness; **Notice** 38
+__Defense__
+**AC** 32, flat-footed 9
+(+2 **Dex**, +1 dodge, +20 natural, -1 size)
+**HP** 199 (21d10+84); fast healing 6
+**Fort** +11, **Ref** +14, **Will** +16
+**DR** 10/[[[blood crystal]]]; **Immune** ability damage and drain, acid, disease, radiant, poison; Resist cold 10, electricity 10, fire 10, sonic 15
+__Offense__
+**Speed** 50 ft.
+**Melee** +1 fighting fan +27/+27/+22/+22 (1d6+8/x3) or unarmed strikes +27/+27/+22/+22 (1d6+7 plus boar style)
+**Space** 5 ft.; **Reach** 10 ft.
+**Special Attacks** [[[multiweapon mastery]]]
+__Statistics__
+**Str** 24, **Dex** 15, **Con** 19, **Int** 20, **Wis** 19, **Cha** 16
+**Base Atk** +21; **CMB** +29; **CMD** 41
+**Combat Maneuvers** +4 [[[disarm]]]
+**Feats** [[[Blinding Critical]]], [[[Blind-Fight]]], [[[Boar Style]]], [[[Break Guard]]], [[[Combat Expertise]]], [[[Combat Reflexes]]], [[[Dodge]]], [[[Double Slice]]], [[[Great Fortitude]]], [[[Improved Disarm]]], [[[Nimble Moves]]]
+**Skills** [[[Acrobatics]]] +26, [[[Athletics]]] +31, Deception +27, Diplomacy +27, [[[Intimidate]]] +27, [[[Knowledge]]] (nobility) +29, [[[Knowledge]]] (planes) +29, [[[Knowledge]]] (religion) +29, [[[Perception]]] +28, [[[Profession]]] (bodyguard) +28, [[[Use Magic Device]]] +27
+**Languages** Common, Dark Folk, Infernal, Sign Language, Undercommon
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Halls of Bureaucracy]]])
+**Organization** solitary, pair, agency (3-7)
+**Treasure Value** four +1 fighting fans, 15,780 gp
+
+The treacherous goddess [[[Lyvalia]]], the Whispering Councillor, is known as the subtlest of the New Gods, despising war and crude combat, and preferring assassination and subversion. That being said, power must oppose power, and Lyvalia has never underestimated her opponents, crude though they may be. Among the most powerful of her dedicated outsider servants are the hevaka, a race unto themselves and not to be suborned by any allegiance to daemons, devils or other fiends. These tall, quietly menacing beings seethe with bottled rage, but are imposing and stern, with their polished ram-horns and forehead jewel denoting which great Agent of Lyvalia commands their loyalty. They wear beautiful robes of the court, and their deadly fighting fans are decorated with beautiful patterns drawn on their silk surfaces. They may even be imposed upon to fan their humanoid allies, or pose decoratively- and menacingly.
+
+In a toe-to-toe fight with fiends or celestials hevaka can hold their own, and utilize all possible martial arts fighting techniques, especially using the [[[Break Guard]]] feat and attempts to [[[disarm]]] weapon-wielding foes. The spurn magic power but do not hesitate to use magic items they have taken in battle or knock out of an opponents’ grasp. Hevaka are not known to pursue their own agendas, and any apparent act of doing so is likely due to some secret, long-range plan of their ultimate master, Lyvalia.
