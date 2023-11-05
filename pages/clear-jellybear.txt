@@ -1,0 +1,23 @@
+title:Jellybear, Clear
+**Clear Jellybear (CR 10)**
+**Init** 12; **Senses** [[[blindsight]]] 60 ft.; **Notice** 35
+**Aura** numbing cold (60 ft.)
+__Defense__
+**AC** 15, flat-footed 13
+(+2 **Dex**, +4 natural, -1 size)
+**HP** 161 (14d8+98)
+**Fort** +16, **Ref** +6, **Will** +6
+**Defensive Abilities** [[[ooze]]] traits; **Immune** cold, projectiles
+__Offense__
+**Speed** 30 ft.
+**Melee** 2 claws +16 (1d8+7/18-20 plus 2d6 cold), bite +16 (1d8+7 plus 2d6 cold)
+**Special Attacks** chill (2d6 cold)
+__Statistics__
+**Str** 24, **Dex** 14, **Con** 24, **Int** 2, **Wis** 14, **Cha** 5
+**Base Atk** +10; **CMB** +18; **CMD** 30 (34 vs. trip)
+**Feats** [[[Critical Focus]]], [[[Endurance]]], [[[Improved Critical]]] (claws), [[[Run]]], [[[Skill Focus]]] ([[[Perception]]], [[[Survival]]]), [[[Vital Strike]]]
+**Skills** [[[Perception]]] +25, [[[Survival]]] +25
+**SQ** [[[animalistic
+__Special Abilities__
+**Aura of Numbing Cold (Ex)** Clear jellybears absorb all the ambient heat around them. Any creatures not immune or resistant to cold, or protected by endure elements suffer a -4 penalty to all Dexterity-based rolls.
+**Transparent (Ex)** A DC 15 [[[Perception]]] check is required to notice a clear jellybear.
