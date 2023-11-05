@@ -1,41 +1,11 @@
 title:Lamprey
 **Lamprey**
 Lamprey are an ancient type of jawless fish. They have a toothed funnel-like sucking mouth. There are many varieties of lamprey in the oceans and seas of Porphyra. The most common are listed below. 
-
+-----
 [[include burrowing-lamprey]]
 -----
-
-**Lamprey, Dire (CR 5)**
-Large [[[animal]]] ([[[aquatic]]])
-**Init** 12; **Senses** [[[llow-light vision]]], [[[scent]]]; **Notice** 21
-__Defense__
-**AC** 16, flat-footed 14
-(+2 **Dex**, +5 natural, -1 size)
-**HP** 66 (7d8+35)
-**Fort** +8, **Ref** +7, **Will** +3
-__Offense__
-**Speed** swim 60 ft.
-**Melee** bite +9 (1d6+6 plus [[[attach]]] plus [[[blood drain]]])
-**Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** [[[blood drain]]] (1d6 Con; 18 max)
-__Statistics__
-**Str** 18, **Dex** 14, **Con** 17, **Int** 2, **Wis** 12, **Cha** 2
-**Base Atk** +5; **CMB** +10; **CMD** 22 (can’t be tripped)
-**Combat Maneuvers** +4 [[[grapple]]]; [[[grapple]]] automatically
-**Feats** [[[Fast Swim]]], [[[Skill Focus]]] ([[[Athletics]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
-**Skills** [[[Athletics]]] +17, [[[Perception]]] +11
-**SQ** [[[camouflage]]]
-__Ecology__
-**Environment** marine
-**Organization** solitary or cluster (2-5)
-**Treasure Value** none
-
-Dire lampreys are large, eel-like fish that lack jaws as other fish do, possessing a sphincter-like mouth with many thorn-like teeth. They are over a dozen feet long with a body diameter of three to four feet. Their gray-brown skin has no scales and has the texture of thick, rough leather. These [[[animal]]]s live in deep waters and prey on huge sea-dwelling creatures, attaching themselves to them with their sucker-like mouths and draining blood and other vital organs for nourishment. They are sometimes found attached to whales, the largest of sharks, or even sea serpents and other enormous aquatic monsters. Dire lampreys normally ignore creatures smaller than themselves as not worth attacking and feeding upon, being an inadequate source of food. They will, however, fight to defend themselves aggressively if provoked or if anything interferes with their feeding. A dire lamprey will release its prey when it has drained 18 points of Constitution (blood) and retire to a rocky cave or hole to digest its meal.
-
-Some undersea races such as the mysterious myxini have been known to domesticate various breeds of dire lamprey as mounts and guard beasts, though keeping them well-fed can be a tall order. In these cases, dire lampreys will attack any creatures that they are instructed to. They are greatly disliked by ocean-dwelling varieties of the orcam race, for their habit of feeding on their patron [[[animal]]], the whale. Orcam will seek to kill or drive away any dire lampreys in their vicinity, and will eat the large beasts if given the opportunity.
-
-**Dire Hagfish**
-The closely related dire hagfish resembles a dire lamprey, though it possesses a pair of tentacle –like barbels near its mouth, and it is coated in a thick layer of slimy, reddish-grey mucus. These adaptations give the giant fish a +4 racial bonus to [[[Perception]]] and Escape Artist, and a +8 racial bonus to **CMD** vs. [[[grapple]]]. They are immune to spell that [[[grapple]]] or entangle opponents.They cannot be ridden as mounts, but are sometimes trained as guard beasts by undersea races. 
+[[include dire-lamprey]]
+-----
 
 **Giant Lamprey (CR 8)**
 Gargantuan [[[animal]]] ([[[aquatic]]])
