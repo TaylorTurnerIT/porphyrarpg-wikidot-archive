@@ -1,0 +1,38 @@
+title:Hovara
+**Hovara (CR 5)**
+Small [[[magical beast]]]
+**Init** 19; **Senses** [[[darkvision]]]; **Notice** 20
+__Defense__
+**AC** 18, flat-footed 13
+(+5 **Dex**, +2 natural, +1 size)
+**HP** 52 (7d10+14)
+**Fort** +7, **Ref** +10, **Will** +4
+__Offense__
+**Speed** 5 ft., fly 60 ft.
+**Melee** mandibles +9 (1d6+1), tail +4 (1d4)
+**Special Attacks** steal breath
+**Spell-Like Abilities** (CL 7th; caster check +13)
+At will—[[[color spray]]] (W-DC 13), [[[force armor]]], [[[sleep]]] (F-DC 14), [[[telekinesis]]]
+3/day—[[[charm person]]] (W-DC 14), [[[hold person]]] (W-DC 15), [[[suggestion]]] (W-DC 15)
+1/day—[[[charm monster]]] (W-DC 17), [[[displacement]]], [[[dominate person]]] (W-DC 17)
+__Statistics__
+**Str** 12, **Dex** 21, **Con** 14, **Int** 18, **Wis** 11, **Cha** 15
+**Base Atk** +7; **CMB** +7; **CMD** 22
+**Feats** [[[Combat Casting]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Spell Focus]]] (Enchantment)
+**Skills** [[[Acrobatics]]] +15, [[[Deception]]]+9, [[[Intimidate]]] +9, [[[Perception]]] +10, [[[Sense Motive]]] +10, [[[Stealth]]] +19
+**SQ** [[[camouflage]]]
+**Languages** Common, Goblin, Gnome, Old Porphyran
+__Ecology__
+**Environment** desert, hills, plains
+**Organization** solitary, cage (2-8 plus 1 hovara with the spellcaster template), force (10-40 plus 2-4 slaves, 5 hovara with the spellcaster template).
+**Treasure Value** 1,550 gp
+__Special Abilities__
+**Steal Breath (Ex; Con)** If the hovara hits a living creature with their mandibles the victim must make a Reflex save (DC 15) or the hovara attaches itself to the creature’s face and draws out their breath. The creature immediately begins drowning. The hovara can be removed with a successful Strength check (DC 15) but doing so deals mandible damage to its attached creature.
+
+The hovara are a cruel race of slave traders and spellcasters. A hovara looks somewhat like a manta ray adapted to the air instead of the water. They have silent air jets under their wings that serve to keep them aloft and provide propulsion. Their mouth is puckered with sharp teeth, and two fleshy mandibles shoot off from either side. Their tail is quite dexterous, and is used to cast their foul spells. They have no hands, thumbs, or claws with which to grip objects, but they make up for this with their powerful spell-like abilities.
+
+The hovara make their living by kidnapping members of other races and selling them on the black market. Hovara travel in small bands looking for good slave material. When they find something that pleases them, they attack, attempting to disable, subdue, and immobilize their opponents. These victims are then carried off by the hovara and placed in cages mounted on wagons driven by mawgriffs to be transported to the market for sale.
+
+It is rumored that the hovara were created by intellect devourers specifically to provide them with a steady supply of slaves. This probably isn’t true, although the hovara do sell many slaves to this evil race.
+
+Hovara slave markets are found throughout the original lands of the Patchwork Planet. For reasons not known, hovara have difficulties crossing porphyrite borders. However, just because they cannot cross the Godswall doesn’t mean that there aren’t other races willing to assist them in the sale of slaves.
