@@ -1,0 +1,65 @@
+title:Jakulus
+**Jakulus, Female (CR 15)**
+Huge [[[dragon]]]
+**Init** 14; **Senses** dragon sense; **Notice** 34
+**Aura** greed (30 ft.; W-DC 20)
+__Defense__
+**AC** 28, flat-footed 28
+(+20 natural, -2 size)
+**HP** 189 (18d12+72); **fast healing** 10
+**Fort** +15, **Ref** +13, **Will** +16
+**DR** 10/magic; **Immune** poison, sleep
+__Offense__
+**Speed** 30 ft., fly 60 ft.
+**Melee** bite +25 (2d6+13 plus [[[poison]]]), 2 claws +25 (1d8+9 plus [[[bleed]]]), tail slap +25 (2d6+13)
+**Space** 15 ft.; **Reach** 10 ft. (15 ft. with bite)
+**Special Attacks** [[[bleed]]] (1d8), [[[breath weapon]]] (30 ft cone [cloud persists for 1d3 rounds]; poison; F-DC 23)
+__Statistics__
+**Str** 28, **Dex** 10, **Con** 18, **Int** 10, **Wis** 17, **Cha** 12
+**Base Atk** +18; **CMB** +29; **CMD** 39 (43 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[drag]]]
+**Feats** [[[Cleave]]], [[[Improved Drag]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Acrobatics]]], [[[Perception]]]), [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +27, [[[Athletics]]] +30, [[[Perception]]] +30, [[[Scrutiny]]] +24, [[[Stealth]]] +13, [[[Survival]]] +24
+**SQ** [[[camouflage]]]
+**Languages** Draconic
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary
+**Treasure Value** 39,000 gp
+__Special Abilities__
+**Breath Weapon (Su)** The female jakulus can exhale a 30 foot cone of gaseous poison that hangs in the air for 1d3 rounds.
+* Poison Breath—inhaled; save **Fort** DC 23 [13 poison damage]; 1d3 Dex; cure 2 saves.
+**Greed Aura (Su; emotion; **Cha**)** Any non-dragon that enters the female jakulus’s greed aura must make Will save or fall under the effects of an [[[envious urge]]] spell. This often causes her prey to focus on stealing from her treasure hoard and lead her victim open to her attacks.
+**Poison (Ex)** Bite—injury; save **Fort** DC 12 [2 poison damage]; 1d2 Con; cure 2 saves.
+-----
+**Jakulus, Male (CR 2)**
+Small [[[dragon]]]
+**Init** 14; **Senses** dragon sense; **Notice** 20
+__Defense__
+**AC** 15, flat-footed 11
+(+4 **Dex**, +1 size)
+**HP** 22 (3d12+3)
+**Fort** +4, **Ref** +7, **Will** +7
+**Immune** poison, sleep
+__Offense__
+**Speed** 30 ft., climb 20 ft., fly 60 ft.
+**Melee** bite +8 (1d4 plus [[[bleed]]] plus [[[poison]]] [F-DC 12])
+**Special Attacks** [[[bleed]]] (1d4), diving strike
+__Statistics__
+**Str** 11, **Dex** 19, **Con** 13, **Int** 10, **Wis** 19, **Cha** 11
+Base Ark +3; **CMB** +2; **CMD** 16 (can’t be tripped)
+**Feats** [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +10, [[[Athletics]]] +6, [[[Perception]]] +10, [[[Scrutiny]]] +10, [[[Stealth]]] +17, [[[Survival]]] +10
+**SQ** [[[camouflage]]]
+**Languages** Draconic
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary, pair, nest (3-8)
+**Treasure Value** 550 gp
+__Special Abilities__
+**Diving Strike (Ex)** Male jakulus may leap 90 ft. and make a single attack as a charge action. This action does not draw an attack of opportunity.
+**Poison (Ex)** Bite—injury; save **Fort** DC 12 [2 poison damage]; 1d2 Con (3 rounds); cure 1 save.
+
+The forest-dwelling jakulus species possesses extreme sexual dimorphism, the females are huge and draconic, the males small and snake-like. The female has many dragonish characteristics, collecting treasure, sleeping for long periods of time, and conversing with sentient beings, but her interests are narrow, concerned with the safety of her ‘husbands’, threats in the area, availability of food, and the admiration of its hoard. Danger to these will arouse the jakulus’ slow anger. Females gather their treasure-piles in secluded glades and sleep upon them, with their smaller males slithering around. A surplus of males will be driven away, and the serpentine creatures will adopt a hunting style of wrapping around trees or even the fixtures in nearby buildings.
+
+When a female dies by misadventure or old age (they live about 300 years) the corpse is consumed by the small males, and the one to eat the jakulus’ heart quickly (1 HD/week) transforms into the new protector/female. Jakulus are not attractive dragons, being lumpy, asymmetrical and a mottled moss-green with metallic flecks. A female jakulus is 60 feet long and 20 feet high and weighs 16,000 pounds. Males are about 5 feet long and 20 lbs.
