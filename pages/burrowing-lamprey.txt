@@ -1,0 +1,38 @@
+title:Lamprey, Burrowing
+**Lamprey, Burrowing (CR 1)**
+Small [[[animal]]] ([[[aquatic]]])
+**Init** 13; **Senses** [[[llow-light vision]]], [[[scent]]]; **Notice** 16
+__Defense__
+**AC** 16, flat-footed 13
+(+3 **Dex**, +2 natural, +1 size)
+**HP** 11 (2d8+2)
+**Fort** +4, **Ref** +6, **Will** +1
+__Offense__
+**Speed** swim 40 ft.
+**Melee** bite +5 (1d4 plus attach plus poison)
+**Special Attacks** burrowing
+__Statistics__
+**Str** 10, **Dex** 16, **Con** 13, **Int** 1, **Wis** 12, **Cha** 2
+**Base Atk** +1; **CMB** +0; **CMD** 13 (can’t be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]; grapples automatically
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +6
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine, marsh
+**Organization** solitary, cluster (2-5) or swarm (6-20)
+**Treasure Value** none
+__Special Abilities__
+**Burrowing (Ex)** Once the burrowing lamprey has attached itself, it uses its beak and mouth in tandem to burrow into the flesh of its victim, seeking the vital organs. Starting one round after it attaches itself, it burrows into its victim dealing 1d4 points of Constitution damage a round. While burrowing the lamprey gains cover to attacks from others. Once it has killed the host, it remains within it for up to 48 hours, feeding on the decaying organs, and only leaving when they are too rotted to eat or have all been eaten.
+**Paralytic Venom (Ex; poison; Con)** The bite of the burrowing lamprey contains a paralytic toxin
+* Lamprey Venom: Bite—injury; save **Fort** DC 12; track special; effect paralysis (2d4 rounds); cure 1 save
+
+Long and snakelike, the burrowing lamprey has scaleless skin and the texture of supple leather. The burrowing lamprey is an eel-like fish that attaches to its prey, then burrows into its body, feasting on blood and the rich vital organs. They are a danger to fish and aquatic mammals, and can be as deadly as a school of piranha when encountered in large numbers. Burrowing lampreys resemble eels three to four feet long, with sphincter-like mouths positioned within hardened cartilaginous beaks.
+
+Although they are usually marine creatures, burrowing lampreys breed in coastal freshwater swamps and rivers, and thus can be found in both fresh and saltwater environments.
+
+They prefer to either ambush prey by hiding along the silty ocean floor or in rocky crevices, or swarm around a target if traveling in numbers. However, it is possible that they can be encountered inside a dead creature’s remains, feeding on its vital organs.
+
+Medium- and large-sized burrowing lampreys are less common, but sometimes found in the deeper sea, where they may attack large sharks or even small whales.
+
+Burrowing lampreys seek out targets at least equal to their size category, and up to three sizes larger, if they can, though a starving lamprey attacks just about anything. They attack with their bite, then immediately attempt to burrow into their victim.
