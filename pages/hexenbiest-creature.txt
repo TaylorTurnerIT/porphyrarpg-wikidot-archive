@@ -1,0 +1,99 @@
+title:Hexenbiest Creature
+**Hexenbiest Creature**
+“A monster, which the Blatant beast men call, a dreadful fiend of gods and men ydrad.” – Edmund Spencer
+Witchcraft-wielding hags often employ subservient hexenbiest to help them carry out their wicked schemes. These beasts are captured, tortured, and transformed into malevolent monsters by the hag’s powerful magical hexes.
+
+**Appearance Changes**
+Hexenbiest take on a similar appearance to the hag that created them (see Monsters of Porphyra 2). They also are marked by a glowing, purple rune that floats near their head as a symbol of their binding to the hag.
+
+**Creating a Hexenbiest Creature**
+“Hexenbiest” is a template that can be added to any corporeal living creature (referred hereafter as the base creature. A hexenbiest uses the base creature’s stats and abilities except as noted here.
+
+**CR:** +1^^*^^
+**AC**: Increase the base creature’s natural armor bonus by +2.
+**Defensive Abilities**: Hexenbiest gain an immunity based upon their hag patron.
+* //Briny//: cold
+* //Cave//: illusion
+* //Glacier//: cold
+* //Lunar//: mind, stun
+* //Maelstrom//: electricity
+* //Quagmire:// disease, poison
+**Special Abilities**: All hexenbiest gain a hex gaze that deals poison damage determined by the patron. If the hexenbiest does not have eyes this is a gained touch attack instead.
+* **Poison Gaze (Su; poison; Con)** gaze—30 ft. range; save F-DC 10 + ½ base creature’s Hit Dice + Constitution modifier; duration 1 round; cure 1 save
+* //Briny:// 1d2 Int
+* //Cave:// 1d2 Cha
+* //Glacier:// 1d2 Con
+* //Lunar:// 1d2 Wis
+* //Maelstrom://  1d2 Dex
+* //Quagmire:// 1d2 Str
+**Abilities:** +4 **Str**, +4 **Con**, -2 **Cha**
+**Languages**: All hexenbiest may communicate telepathically with their hag patron up to 10 miles.
+****SQ**:** Hexenbiest with a briny hag patron gains the [[[water breathing]]] special ability.
+**Organization**: solitary
+**Treasure Value:**  none
+^^*^^ It is possible for a coven of different hags to all place their hex upon a hexenbiest. In this case increase the CR +1 per two additional hexes. The damage from the gaze attack of different ability types stacks, so a briny, cave hexenbiest will deal 1d4 Intelligence and 1d4 Charisma with its gaze.
+-----
+**Sample Hexenbiest**
+For sample hexenbiest it was decided to apply the template to a dire boar and a gynosphinx.
+
+**Briny Hexenbeist Dire Boar (CR 5)**
+Large [[[animal]]]
+**Init** 14; **Senses** [[[llow-light vision]]], [[[scent]]]; **Notice** 22
+__Defense__
+**AC** 17, flat-footed 17
+(+8 natural, –1 size)
+**HP** 57 (5d8+35)
+**Fort** +9, **Ref** +4, **Will** +2
+**Defensive Abilities** [[[ferocity]]]; **Immune** cold
+__Offense__
+**Speed** 40 ft.
+**Melee** gore +10 (2d6+12)
+**Special Attacks** poison gaze (F-DC 20)
+__Statistics__
+**Str** 27, **Dex** 10, **Con** 21, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +3; **CMB** +12; **CMD** 22
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Perception]]] +12, [[[Survival]]] +9
+**Languages** [[[telepathy]]] (10 miles; hag patron)
+****SQ**** [[[water breathing]]]
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary
+**Treasure Value** none
+__Special Attacks__
+**Briny Poison Gaze (Su; poison; Con)** gaze—30 ft. range; save F-DC 20 (10 poison damage); 1d2 Int; duration 1 round; ; cure 1 save 
+-----
+**Glacier Hexenbeist Sphinx (CR 9)**
+Large [[[magical beast]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[llow-light vision]]]; **Notice** 31
+__Defense__
+**AC** 23, flat-footed 22
+(+1 **Dex**, +13 natural, –1 size)
+**HP** 126 (12d10+60)
+**Fort** +11, **Ref** +11, **Will** +10
+**Immune** cold
+__Offense__
+**Speed** 40 ft., fly 60 ft.
+**Melee** 2 claws +19 (2d6+8/19–20)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** poison gaze (F-DC 21), pounce, rake (2 claws +17, 2d6+6)
+**Spell-Like Abilities** (CL 12th; caster check +15)
+Constant—[[[comprehend languages]]], [[[detect magic]]], [[[read magic]]], [[[see invisible]]]
+3/day—[[[remote sense]]]
+1/day—[[[dispel magic]]], [[[locate object]]], [[[remove curse]]]
+1/week—one symbol-based form of ritual magic
+__Statistics__
+**Str** 26, **Dex** 13, **Con** 20, **Int** 18, **Wis** 19, **Cha** 17
+**Base Atk** +12; **CMB** +19; **CMD** 30 (34 vs. trip)
+**Feats** [[[Combat Casting]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Acrobatics]]], [[[Perception]]])
+**Skills** [[[Acrobatics]]] +22, [[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Intimidate]]] +16, [[[Knowledge]]] (history) +16, [[[Perception]]] +25
+**Languages** Common, Draconic, Sphinx; [[[telepathy]]] (10 miles; hag patron)
+__Ecology__
+**Environment** arctic, hills
+**Organization** solitary
+**Treasure Value** none
+__Special Attacks__
+**Glacier Poison Gaze (Su; poison; Con)** gaze—30 ft. range; save F-DC 21 (11 poison damage); 1d2 Con; duration 1 round; cure 1 save
+-----
+**Katla and Mujalda**
+On the forbidding icy expanses of The Slab, greatest of all glaciers that lay in the cracks and folds of the northern and mountainous reaches of Porphyra, the glacier hag Katla Bluuface reigns supreme. Much of Katla Bluuface’s power resides in the form of her bodyguard, mount and familiar Mujalda, a bizarrely altered sphinx of the southern elementalist deserts. Mujalda is a hexenbeist, changed by the continuous application of foul hexes and charms by the hag- and likely with the help of a long-dead coven. Mujalda was captured and given as a tribute of fealty to the Zendik Order centuries ago, probably during the NewGods War, to strengthen the servants of the Ice Tyrant against incursion of the Deist forces. The race of hags soon betrayed their Elementalist allies and took various obscure New Gods and even stranger beings as patrons, resulting in the ire of the frost giants and other adherents of The Ice Tyrant in the Northlands. Katla and Mujalda have taken on all comers…
