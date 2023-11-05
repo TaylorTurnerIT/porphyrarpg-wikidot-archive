@@ -1,9 +1,9 @@
 title:Grovenger
 **Grovenger (CR 14)** 
 Huge [[[plant]]]
-**Init** 9; **Senses** [[[llow-light vision]]]; **Notice** 38
+**Init** 9; **Senses** [[[low-light vision]]]; **Notice** 38
 __Defense__
-**AC** 29, flat-footed 29; SR 22
+**AC** 29, flat-footed 29; **SR** 31
 (-1 **Dex**, +22 natural, -2 size)
 **HP** 190 (20d8+100)
 **Fort** +17, **Ref** +7, **Will** +11
