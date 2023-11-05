@@ -1,0 +1,48 @@
+title:Linnorm, Wastelord
+**Linnorm, Wasteland (CR 13)**
+Gargantuan [[[dragon]]]
+**Init** 18; **Senses** dragon senses; **Notice** 30
+__Defense__
+**AC** 28, flat-footed 24; **SR** 33
+(+4 **Dex**, +18 natural, –4 size)
+**HP** 189 (14d12+98); **regeneration** 10 (cold iron)
+**Fort** +16, **Ref** +15, **Will** +12
+**DR** 10/cold iron; **Defensive Abilities** [[[freedom of movement]]], [[[spell reflection]]]; **Immune** acid, curse, mind, paralysis, poison, sleep
+__Offense__
+**Speed** 40 ft., fly 100 ft.
+**Melee** bite +21 (2d8+16 plus 2d6 acid plus [[[poison]]]), 2 claws +21 (1d8+11), tail +16 (2d6+16)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[breath weapon]]] (120 ft line; 14d8 acid and nauseate 1d4 minutes; **Ref**lex DC 24 half; 7/day), [[[death curse]]]
+__Statistics__
+**Str** 32, **Dex** 18, **Con** 25, **Int** 6, **Wis** 16, **Cha** 21
+**Base Atk** +14; **CMB** +31; **CMD** 45 (can’t be tripped)
+**Combat Manuevers** +4 [[[bull rush]]]
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Improved Bull Rush]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +21, [[[Perception]]] +20, [[[Stealth]]] +9, [[[Survival]]] +20
+**Languages** Aklo, Draconic
+__Ecology__
+**Environment** arctic, deserts, plains, magic-dead regions
+**Organization** solitary
+**Treasure Value** 23,200 gp
+__Special Abilities__
+**Breath Weapon (Ex; acid; Con)** A wasteland linnorm can expel a 120-foot line of acidic blood. This line of blood emits a foul stench that will nauseate any target that fails the Reflex save for 1d4 minutes, and the path in which the blood falls will continue to emit stench for two rounds after it has been expelled, affecting any non-linnorm being that crosses it; creatures with the [[[scent]]] ability save at -4.
+**Death Curse (Su; curse; Cha)** When a creature slays a wasteland linnorm, the slayer is affected by the curse of wasting.
+**Curse of Wasting:** save Will DC 22; effect the creature takes 1 point of Constitution damage per day, and ages at an accelerated rate of 1 year per day, eventually incurring all of the penalties of old age but none of the benefits. The creature also gains spell resistance 24 to all “harmless” or beneficial spells, and cannot suppress this effect voluntarily.
+**Poison (Ex; poison; Con)** Bite—injury; save Fort DC 24; 1d2 Con; cure 2 consecutive saves.
+**Spell Reflection (Su)** A spell that targets a wasteland linnorm that does not overcome its spell resistance is instead reflected back upon the caster.
+
+The wasteland linnorm is likely the least variety of that dangerous breed of primeval dragon, said to be a degraded subspecies by some who study them. Scorned by the ferocious draconic kings of the Northlands, wasteland linnorms live further south than most of their kind, on plains swept by wind and dust, rarely seeking the rivers, mountains, and snowfields of their more majestic kin. These linnorms are slightly smarter and craftier than many of their kind, and sometimes actually hunt by stealth, as they dislike being roughed up by their dinner or intruding dragon-hunters- wasteland linnorms cannot fly, and would be self-conscious about it if they were smarter. They like treasure as much as any dragon, but have a hard time discerning between junk and precious items.
+
+Wasteland linnorms have an affinity for regions blasted into barrenness by natural and supernatural disasters, and a decided preference for those areas where magic does not function properly or at all; this may be due to the nature of their breath weapon, a physical rather than supernatural mechanism.
+
+A wasteland linnorm is 60 feet long and weighs close to 12,000 pounds.
+
+Wasteland linnorms are apparently the apex predators of the magic-dead region of Nor-Du-Mag, and have managed to repel other dragons from that land. A few are also found in no-man’s-land border regions such as the Dunnal Moors, the Pardeshi Salt Flats, and the Plains of Ash. They keep the giant clans in check, though if a great chieftain brings one down, he can often unite several clans in a raiding party on neighboring lands, until he dies of old age, that is.
+
+Note that in magic-dead regions, linnorms cannot fly, their spell reflection ability does not function, and the Curse of Wasting does not take effect until the slayer of the linnorm leaves the magic-dead area.
+
+**Treasure of the Wasteland Linnorm**
+On the medium advancement pathway, an encounter with a wasteland linnorm should generate about 23,200 gp worth of treasure. Linnorms, like other dragons tend to collect their treasure in a lair or as part of a horde.
+**Random Lair Treasure:** 60 pp, goggles of minute seeing, ioun torch, potion of reduce animal, potion of resist energy (acid), ring of sacred mistletoe, scroll of mass cure light wounds, scroll of mass bull’s strength, wand of inflict moderate wounds. Total Value: 18,175 gp (~ 5,000 gp for additional customization).
+
+**Random Horde Treasure:** 5,000 cp, 1600 sp, 150 gp, 19 pp, blue dragonhide plate, minor silent metamagic rod, plague rat belt, potion of fox’s cunning, potion of greater magic fang, scroll of inflict critical wounds, a gilded skull of the demon lord Karzerothine, engraved mithril scarab, platinum holy symbol of A’sevelix the Devouring Obsequies. Total Value: 15,000 gp (~8,300 gp for additional customization).
