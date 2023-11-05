@@ -1,0 +1,37 @@
+title:Lavalantula
+**Lavalantula (CR 8)**
+Huge [[[magical beast]]] ([[[fire]]])
+**Init** 15; **Senses** [[[darkvision]]], **tremorsense** 60 ft.; **Notice** 24
+__Defense__
+**AC** 23, flat-footed 22
+(+1 **Dex**, +14 natural, -2 size)
+**HP** 105 (10d10+50)
+**Fort** +12, **Ref** +10, **Will** +4
+**Defensive Abilities** ember hairs; **Immune** fire
+**Vulnerable** cold
+__Offense__
+**Speed** 30 ft., climb 30 ft.
+**Melee** bite +18/+13 (2d8+13 plus 2d6 [[[fire]]])
+**Ranged** ember hairs +9/+4 (2d6 fire plus [[[burn]]])
+**Space** 15 ft. **Reach** 15 ft.
+**Special Attacks** [[[breath weapon]]] (special; see below), [[[burn]]] (2d6 fire; R-DC 18), [[[heat]]] (2d6 fire), [[[iterative attacks]]] (bite, ember hairs)
+__Statistics__
+**Str** 28, **Dex** 12, **Con** 20, **Int** 3, **Wis** 12, **Cha** 6
+**Base Atk** +10; **CMB** +21; **CMD** 32 (44 vs. trip)
+**Feats** [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Perception]]] +14, [[[Stealth]]] +6
+**Languages** Ignan (cannot speak)
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** mountains, underground
+**Organization** solitary, pair or colony (4-13)
+**Treasure Value** 3,350 gp
+__Special Abilities__
+**Breath Weapon (Ex; fire; Con)** 5/day, as a standard action, a lavalantula can expel a blast of lava in a 30 ft. cone. A creature in the area takes 8d6 fire damage (DC 18 Reflex save for half) and continues to burn for 1d4 rounds, dealing 4d6 points of fire damage (DC 14 Reflex save for half). A creature that fails its initial save is also entrapped (DC 14, 1d4 minutes, hardness 5, **HP** 10).
+**Ember Hairs (Ex)** A lavalantula can throw smoldering hairs from its back as a ranged attack (range increment 60 ft.). A creature struck by these hairs take 2d6 fire damage and must make a DC 18 Reflex save or burn for 1d6 damage, for 1d4 rounds. They can make a DC 14 Reflex save each round to stop the burn damage, taking a standard action to do so.
+
+Lavalantulas are a huge species of heat-loving spider that typically inhabit lava-rich chambers beneath dormant volcanoes. Their bodies are almost metallic, and it is presumed that they actually consume molten magma, extracting minerals from it. They certainly keep a great deal of lava in their bodies, and expel it to immobilize organic prey that strays into their caverns; accounts claim that a lavalantula will even attack fire giants and young red dragons; though immune to their fiery essence, they are nauseated and entrapped by the secondary effects of the lavalantula’s attacks. Though only a little smarter than most animals, they are much more intelligent than any surface vermin, and instinctively understand the language of fire beings.
+
+The reproductive habits of lavalantulas is not known, though some paranaturalists theorize that a female lays only a single egg, incubating it in only the perfect temperature of semi-solid magma. Lavalantulas are not as cannibalistic as most surface arachnids. If a lavalantula is forced from its home caverns on the surface, it is likely to be highly uncomfortable and irritated, seeking to ignite the terrain to give it some relief from the ‘cold’ surroundings. Its ember hairs can easily ignite vegetation and most buildings, in this case, in addition to its lava breath.
+
+Lavalantulas served, to horrific effect, as steeds for efreeti generals during the NewGod War, coaxed from their underground lava-chambers and driven to fight for the Elementalist cause. Their numbers greatly reduced in the aftermath of the destruction of the Firemountains of Aish, pockets of their kind exist in the Crumbs that remain in eastern Simoon, and a few subspecies in the Fireeyes. A large colony of lavalantulas are rumored to exist in hot caves beneath Purple Mountain, as well.
