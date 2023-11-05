@@ -17,7 +17,7 @@ __Statistics__
 **Base Atk** +10; **CMB** +18; **CMD** 30 (34 vs. trip)
 **Feats** [[[Critical Focus]]], [[[Endurance]]], [[[Improved Critical]]] (claws), [[[Run]]], [[[Skill Focus]]] ([[[Perception]]], [[[Survival]]]), [[[Vital Strike]]]
 **Skills** [[[Perception]]] +25, [[[Survival]]] +25
-**SQ** [[[animalistic
+**SQ** [[[animalistic]]]
 __Special Abilities__
 **Aura of Numbing Cold (Ex)** Clear jellybears absorb all the ambient heat around them. Any creatures not immune or resistant to cold, or protected by endure elements suffer a -4 penalty to all Dexterity-based rolls.
 **Transparent (Ex)** A DC 15 [[[Perception]]] check is required to notice a clear jellybear.
