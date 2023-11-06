@@ -1,0 +1,34 @@
+title:Pyrhedon
+**Pyrhedon (CR 8)**
+Medium [[[fey]]] ([[[fire]]])
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 11
+__Defense__
+**AC** 21, flat-footed 12; +4 vs. AoO
+(+2 **Dex**, +1 dodge; +8 natural)
+**HP** 102 (12d6+60); **regeneration** 10 (cold iron)
+**Fort** +6, **Ref** +10, **Will** +9
+**DR** 10/cold iron; **Immune** dismemberment, fire
+__Offense__
+**Speed** 30 ft. (fly 5 ft. [individual parts])
+**Melee** 2 slams +10 (1d6+1 plus 1d6 fire plus [[[burn]]] [1d4 fire, R-DC 21]), bite +10 (1d6+1 plus 1d6 fire)
+**Special Attacks** [[[expert grappler]]], [[[heat]]] (1d6 fire)
+**Spell-Like Abilities** (CL 12th; caster check +19)
+At will—[[[burning hands]]] (R-DC 16), [[[flame blade]]], [[[heat metal]]] (W-DC 17), [[[produce flame]]], [[[pyrotechnics]]] (W/F-DC 17)
+3/day—[[[fire trap]]] (W-DC 18), [[[fireball]]] (W-DC 18), [[[flame arrow]]]
+1/day—[[[firefall]]] (W/R-DC 19), [[[wall of fire]]] (W/R-DC 19)
+__Statistics__
+**Str** 12, **Dex** 15, **Con** 15, **Int** 10, **Wis** 13, **Cha** 17
+**Base Atk** +6; **CMB** +8; **CMD** 19
+**Feats** [[[Agile Manuevers]]], [[[Arcane Strike]]], [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Dodge]]], [[[Wind Stance]]]
+**Skills** [[[Acrobatics]]] +17, [[[Deception]]] +18, [[[Diplomacy]]] +18, [[[Handle Animal]]] +18, [[[Knowledge]]] (nature) +15, [[[Profession]]] (dancer) +16
+**SQ** fire magic mastery, grace, immortal
+__Ecology__
+**Environment** forest, jungle, plains
+**Organization** solitary, pair, gang (3-5)
+**Treasure Value**s 3,350 gp
+__Special Abilities__
+**Expert Grappler (Ex)** Pyrhedons never draw attacks of opportunity for trying to [[[grapple]]] another creature. When grappling a foe they may release a limb to maintain the [[[grapple]]] allowing them to act independently of the [[[grapple]]]. They never gain the grappled condition.
+**Fire Magic Mastery (Ex)** Pyrhedons are masters at manipulating and controlling fire. They add a +2 racial bonus to the DC of all fire spells or effects, they add their Charisma modifier to the damage of all spells, and they may select individual squares within an area of effect spell to not be affected by fire.
+**Immunity to Dismemberment (Su)** Pyrhedon’s bodies are able to easily separate into different parts. They can be reassembled by putting the pieces back together. There is no harm in separating a pyrhedon into different parts but it is considered impolite to remove someone else body parts.
+
+Fey that live only for sport and other hedonistic pleasures, pyrehedon casually abuse themselves, other of their kind, and any being they come across for fun. They nominally serve whatever fey royalty that they have sworn fealty to, but then claim some region far from the Seelie Court or an attending nature spirit so they can do as they wish. They are surprisingly careful not to permanently damage their natural environment, which is odd considering their predisposition for fiery conflagration, but their control of the element is such that they can burn or not burn whatever they wish. When any number of the cardinal-headed pyrhedon come across a sentient being, they engage in rough play, to see if their target has a “sense of humor” or can engage in their kind of sport. Since pyrhedons can literally disassemble their bodies, it is not likely that any beings the pyrhedons wish to play with will do well in their games.
