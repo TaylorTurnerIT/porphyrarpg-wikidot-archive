@@ -1,0 +1,29 @@
+title:Owlbear, Snowy
+**Owlbear, Snowy (CR 7)**
+Large [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 30
+__Defense__
+**AC** 22, flat-footed 21
+(+1 **Dex**, +12 natural, -1 size)
+**HP** 95 (10d8+50)
+**Fort** +12, **Ref** +8, **Will** +4
+__Offense__
+**Speed** 40 ft., swim 20 ft.
+**Melee** 2 claws +12 (1d6+6 plus [[[grab]]]), bite +12 (1d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[bear hug]]], [[[pounce]]]
+__Statistics__
+**Str** 23, **Dex** 13, **Con** 21, **Int** 2, **Wis** 13, **Cha** 10
+**Base Atk** +7; **CMB** +14; **CMD** 25 (29 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Arctic Adaptation]]], [[[Endurance]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
+**Skills** [[[Perception]]] +20, [[[Stealth]]] +16
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** arctic
+**Organization** solitary or pair
+**Treasure Value** 10d6 gp
+__Special Abilities__
+**Bear Hug (Ex)** Snowy owlbears gain a +8 racial bonus to damage dealt against foes they are grappling.
+
+Many fierce predators roam the arctic reaches of the world, and each has their niche for surviving in such a hostile environment. The polar bear lurks among the snow drifts to catch unwary seals that come up for ice, and the enigmatic snowy owl swoops silently in the dark to catch unwary rodents in its grasping talons. Combine these two apex predators and you have the arctic owlbear, evolved through natural selection or created by some wizard-naturalist of the Northlands. Though unable to fly, the arctic owlbear is at home in the frigid waters of the arctic as well as on the snowdrifts of that wintry land. They hunt dire penguins, large seals, and herd [[[animal]]]s, typically, but will stalk and attack any beings which enter their hunting territory, which can span many miles. Arctic owlbears pair up only to mate, and the female sits on a pair of eggs in an ice-cave clawed out by the male. A ravenous female with chick-cubs is a force that is difficult to reckon with for any arctic beast or adventurer. Arctic tribes such as ith’n ya’roo revere the arctic owlbear and ascribe many mythological aspects to the creature.
