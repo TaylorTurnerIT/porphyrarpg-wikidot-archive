@@ -1,0 +1,41 @@
+title:Myxini
+**Myxini (CR 1/2)**
+Myxini [[[slayer]]] 1
+Medium [[[humanoid]]] ([[[amphibious]]], [[[lampetra]]])
+**Init** +1; **Senses** [[[darkvision]]]; **Notice** 15
+__Defense__
+**AC** 16, flat-footed 15
+(+5 armor, +1 Dex)
+**HP** 15 (1d10+5)
+**Fort** +5, **Ref** -2, **Will** +1; +1 vs. illusion; **ACP** -4
+__Offense__
+**Speed** 20 ft., swim 20 ft. (with armor)
+**Melee** falchion +3 (2d4+2), bite -2 (1d4+1)
+**Ranged** dagger +2 (1d4+2)
+**Special Attacks** lamprey mouth, studied target (move)
+__Statistics__
+**Str** 15, **Dex** 12, **Con** 16, **Int** 10, **Wis** 13, **Cha** 8
+**Base Atk** +1; **CMB** +3; **CMD** 14
+**Feats** [[[Toughness]]]
+**Skills** Escape Artist +0, [[[Perception]]] +5, [[[Stealth]]] -2 (+2 in marine), [[[Survival]]] +5; **ACP** -4
+**Languages** Aquan, Common
+**SQ** tracker +1, water hunter
+__Ecology__
+**Environment** marine
+**Organization** solitary, wave (2-5), onslaught (6-60)
+**Treasure Value** 38 gp plus falchion, dagger, scale mail, backpack: 1 dose sea urchin poison (as small centipede poison)
+
+The seldom encountered myxini people have such an inhuman aspect that many find it difficult to believe that they are sentient beings with a culture. They are an aquatic race, ascended from jawless parasitic fish such as lampreys and hagfish. It is speculated, as with many races with bestial appearance, if they were magically engineered for some military purpose. No record exists of such work, and the myxini are offended by the notion. They hunt for their food, and hire out as mercenaries for manufactured goods, and are known as terrifying and confounding opponents, savage and persistent. Yet they spend their leisure time composing detailed epics of their experiences in tapestries of mucus, much like zif-writing, and have an amazing knack for recall and detail. Traditional deities of the myxini are Poison Wave, in the ancient and cruel avatar of Lampetra the Nine-Eyed, and the more recent and progressive Chiuta, followed by myxini that have more contact with other races. Myxini are in a truce state with more aggressive races such as the sahuagin and the grindylow, and work for them on occasion. Males and females are indistinguishable, and each generation returns to its home spawning-bed in shallow fresh water to reproduce and die, in middle age.
+-----
+**Myxini Racial Characteristics**
+Myxini are defined by their class levels—they do not possess racial Hit Dice. As a myxini, you have the following racial characteristics.
+* **+2 Constitution, +2 Dexterity, -2 Intelligence:** Survival at any cost has made your people hardy and quick, and not prone to contemplation.
+* **Humanoid:** You are a [[[humanoid]]] with the [[[amphibious]]] and [[[lampetra]]] subtypes.
+* **Medium:** You are a Medium humanoid with no penalty or bonus due to size.
+* **Speed**: You have a base speed of 30 ft., and can swim with a base speed of 30 ft. as well.
+* **Darkvision:** You can see in areas of low light and darkness without penalty.
+* **Eyespots and Barbels:** Your sensory organs consist of primitive eyespots and sensitive feelers on your head. This combination gives you a +1 bonus vs. illusions, and you always have [[[Perception]]] as a class skill.
+* **Lamprey Mouth:** You have a disc-like sucker mouth that can inflict terrible wounds. This is a primary attack that does 1d4 damage, and on a critical hit does an additional 1 bleed damage.
+* **Slimy Body:** Your body is coated in a thick defensive slimy coating. You gain +2 to [[[Escape Artist]]] checks.
+* **Water Hunter:** You gain +4 to [[[Stealth]]] checks when you are in an aquatic environment.
+* **Languages**: Myxini speak Common and Aquan. Myxini with high Intelligence can choose from the following: Aklo, Orcam, Sahuagin or Zif.
