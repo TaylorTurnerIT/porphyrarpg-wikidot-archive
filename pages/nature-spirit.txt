@@ -1,0 +1,136 @@
+title:Nature Spirit
+**Nature Spirits**
+Nature spirits are incorporeal undead that attach themselves to some aspect of nature, be it a tree, rock, hill, mountain, or lake. The nature spirits have gender (such as the Lady of the Lake) and can reproduce, although they do so rarely. The spirits are highly protective of their chosen homes, and they often make defensive alliances with nearby good or neutral forest-dwelling humanoids.Nature Spirit
+**Defensive Abilities** incorporeal; **Immune** undead traits
+__Statistics__
+**Racial Modifiers** [[[Knowledge]]] (geography, nature) are class skills
+**SQ** living spirit
+**Languages** Common, Sylvan
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Spells** All nature spirits cast spells as an oracle of their Hit Dice, their spell list consists of all simple spells and spells with the air, [[[animal]]], earth, fire, metal, water, weather, or wood descriptors.Small 
+-----
+**Nature Spirit (CR 1)**
+Small [[[undead]]] ([[[spirit]]])
+**Init** 14; **Senses** [[[lifesense]]]; **Notice** 20
+__Defenses__
+**AC** 18, flat-footed 14; **SR** 21
+(+3 deflection, +2 **Dex**, +1 size)
+**HP** 15 (2d8+6)
+**Fort** +3, **Ref** +2, **Will** +5
+__Offense__
+**Speed** fly 100 ft.
+**Melee** incorporeal strikes +7 (1d2 Wis)
+**Spells Known (CL 2nd; caster check +5)**
+1st (5/day)—[[[cure light wounds]]], + any 3 others
+0th (at-will)—any 5
+__Statistics__
+**Str** —, **Dex** 14, **Con** —, **Int** 13, **Wis** 14, **Cha** 16
+**Base Atk** +1; **CMB** —, **CMD** –
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Deception]]] +8, [[[Diplomacy]]] +8, [[[Knowledge]]] (nature) +7, [[[Perception]]] +10, [[[Sense Motive]]] +7
+-----
+**Medium Nature Spirit (CR 3)**
+Medium [[[undead]]] ([[[spirit]]])
+**Init** 15; **Senses** [[[lifesense]]]; **Notice** 23
+__Defenses__
+**AC** 19, flat-footed 14; **SR** 23
+(+4 deflection, +3 Dex)
+**HP** 34 (4d8+16)
+**Fort** +7, **Ref** +4, **Will** +7
+__Offense__
+**Speed** fly 100 ft.
+**Melee** incorporeal strikes +10 (1d3 Wis)
+**Spells Known (CL 4th; caster check +8)**
+2nd (4/day)—[[[cure moderate wounds]]], + any 1 other
+1st (7/day)—[[[cure light wounds]]], + any 3 others
+0th (at-will)—any 6
+__Statistics__
+**Str** —, **Dex** 16, **Con** —, **Int** 14, **Wis** 16, **Cha** 18
+**Base Atk** +3; **CMB** —, **CMD** –
+**Feats** [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Deception]]] +11, [[[Diplomacy]]] +11, [[[Knowledge]]] (geography) +9, [[[Knowledge]]] (nature) +9, [[[Perception]]] + 13, [[[Sense Motive]]] +10
+-----
+**Large Nature Spirit (CR 5)**
+Large [[[undead]]] ([[[spirit]]])
+**Init** 16; **Senses** [[[life sense]]]; **Notice** 28
+__Defenses__
+**AC** 20, touch 20, flat-footed 14; **SR** 25
+(+5 deflection, +4 **Dex**, -1 size)
+**HP** 76 (8d8+40)
+**Fort** +9, **Ref** +6, **Will** +12
+__Offense__
+**Speed** fly 100 ft.
+**Melee** incorporeal strikes +15/+10 (1d4 Wis)
+**Space** 10 ft.; **Reach** 5 ft.
+**Spells Known (CL 8th; caster check +13)**
+4th (4/day)—[[[cure critical wounds]]], + any 1 other
+3rd (6/day)—[[[cure serious wounds]]], + any 2 others
+2nd (7/day)—[[[cure moderate wounds]]], + any 3 others
+1st (8/day)—[[[cure light wounds]]], + any 5 others
+0th (at-will)—any 8
+__Statistics__
+**Str** —, **Dex** 18, **Con** —, **Int** 15, **Wis** 18, **Cha** 20
+**Base Atk** +6; **CMB** —, **CMD** –
+**Feats** [[[Great Fortitude]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Knowledge]]] (geography) +13, [[[Knowledge]]] (nature) +13, [[[Perception]]] +18, [[[Sense Motive]]] +18
+-----
+**Huge Nature Spirit (CR 8)**
+Huge [[[undead]]] ([[[spirit]]])
+**Init** 17; **Senses** [[[life sense]]]; **Notice** 36
+__Defenses__
+**AC** 21, flat-footed 14; **SR** 27
+(+6 deflection, +5 Dex, -2 size)
+**HP** 126 (12d8+72)
+**Fort** +12, **Ref** +9, **Will** +17
+__Offense__
+**Speed** fly 100 ft.
+**Melee** incorporeal strikes +20/+15 (1d6 Wis)
+**Space** 15 ft.; **Reach** 10 ft.
+**Spells Known (CL 12th; caster check +22)**
+6th (4/day)—[[[mass-spell|mass]]] [[[cure serious wounds]]], + any 1 other
+5th (6/day)—any 2 others
+4th (7/day)—[[[cure critical wounds]]], + any 3 others
+3rd (7/day)—[[[cure serious wounds]]], + any 4 others
+2nd (8/day)—[[[cure moderate wounds]]], + any 5 others
+1st (8/day)—[[[cure light wounds]]], + any 5 others
+0th (at-will)—any 9
+__Statistics__
+**Str** —, **Dex** 20, **Con** —, **Int** 16, **Wis** 20, **Cha** 22
+**Base Atk** +9; **CMB** —, **CMD** –
+**Feats** [[[Combat Casting]]], [[[Empower Spell]]], [[[Great Fortitude]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Deception]]] +21, [[[Diplomacy]]] +21, [[[Knowledge]]] (geography) +21, [[[Knowledge]]] (nature) +21, [[[Perception]]] +26, [[[Sense Motive]]] +26, [[[Spellcraft]]] +18
+-----
+**Greater Nature Spirit (CR 13)**
+Huge [[[undead]]] ([[[spirit]]])
+**Init** 18; **Senses** [[[lifesense]]]; **Notice** 44
+__Defenses__
+**AC** 23, flat-footed 15; **SR** 30
+(+7 deflection, +6 **Dex**, -2 size)
+**HP** 218 (19d8+133)
+**Fort** +19, **Ref** +12, **Will** +19
+__Offense__
+**Speed** fly 100 ft.
+**Melee** incorporeal strikes +26/+26/+21 (1d8 Wis)
+**Space** 15 ft.; **Reach** 10 ft.
+**Spells Known (CL 19th; caster check +30)**
+9th (4/day)—any 2
+8th (6/day)—[[[mass-spell|mass]]] [[[cure critical wounds]]], + any 2 others
+7th (7/day)—[[[mass-spell|mass]]] [[[cure serious wounds]]], + any 3 others
+6th (7/day)—[[[mass-spell|mass]]] [[[cure moderate wounds]]], + any 3 others
+5th (7/day)—[[[mass-spell|mass]]] [[[cure light wounds]]], + any 4 others
+4th (7/day)—[[[cure critical wounds]]], + any 4 others
+3rd (8/day)—[[[cure serious wounds]]], + any 4 others
+2nd (8/day)—[[[cure moderate wounds]]], + any 5 others
+1st (8/day)—[[[cure light wounds]]], + any 5 others
+0th (at-will)—any 9
+__Statistics__
+**Str** —, **Dex** 22, **Con** —, **Int** 17, **Wis** 22, **Cha** 24
+**Base Atk** +14; **CMB** —, **CMD** –
+**Feats** [[[Combat Casting]]], [[[Empower Spell]]], [[[Enlarge Spell]]], [[[Extend Spell]]], [[[Great Fortitude]]], [[[Heighten Spell]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]], [[[Sense Motive]]]), [[[Widen Spell]]]
+**Skills** [[[Deception]]] +29, [[[Diplomacy]]] +29, [[[Knowledge]]] (geography) +25, [[[Knowledge]]] (nature) +25, [[[Perception]]] +34, [[[Sense Motive]]] +34, [[[Spellcraft]]] +25
+
+Often mistaken for elemental spirits, nature spirits have been part of the fabric of the world long before The Calling. They are not common in the Landed Territories but in any of the Native Porphyran lands they can be quite common, though somewhat aloof. They are most likely to communicate with or aid druids, shamans, spiritualists, or those dedicated to the Animist philosophy.
