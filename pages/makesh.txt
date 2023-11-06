@@ -1,0 +1,55 @@
+title:Makesh
+**Makesh (CR 1/2)**
+Makesh [[[druid]]] 1
+Medium [[[humanoid]]] ([[[aberrant]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 12
+__Defense__
+**AC** 14, flat-footed 12; +2 **AC** in forest
+(+2 armor, +2 Dex)
+**HP** 8 (1d8)
+**Fort** +2, **Ref** +3, **Will** +5
+**Defensive Abilities** bord to land (forest)
+__Offense__
+**Speed** 30 ft.
+**Melee** morningstar +1 (1d8+1)
+**Ranged** javelin +3 (1d6+1)
+**Special Attacks** hatred (elf, halfling)
+**Spells Prepared** (CL 1st; caster check +4)
+1st—[[[cure light wounds]]], [[[entangle]]] (R-DC 14), [[[forbid action]]] (W-DC 14)
+At will—[[[detect magic]]], [[[detect poison]]], [[[read magic]]]
+**Spell-Like Abilities** (CL 1st; caster check +0)
+6/day—[[[summon nature’s ally I]]]
+1/day—[[[anticipate peril]]], [[[detect creatures]]]
+__Statistics__
+**Str** 12, **Dex** 17, **Con** 10, **Int** 11, **Wis** 16, **Cha** 8
+**Base Atk** +0; **CMB** +1; **CMD** 14
+**Feats** [[[Far Shot]]], [[[Precise Shot]]]
+**Skills** [[[Acrobatics]]] +7, [[[Heal]]] +7, [[[Knowledge]]] (nature) +6, [[[Survival]]] +9
+**SQ** headtail dexterity, jumper, nature sense +1, spontaneous casting (polymorph), wilderness dweller
+**Languages** Common, Druidic, Makesh
+__Ecology__
+**Environment** any
+**Organization** solitary, clan (2-8), tribe (9-32)
+**Treasure Value** 104 gp plus javelins (5), leather armor, symbol of faith (holy and mistletoe), spell component pouch, spellbook
+
+In the time before The Calling, the Elemental Lords and their allies realized that the elves of Porphyra were becoming a nuisance. Using ancient magic now lost to the annals of time, the Elemental Lords created the makesh to replace elves as the wilderness’s controllers.
+
+Although believed to have perished during the NewGods War, the makesh somehow survived. It is unclear who the makesh serve in the new social order of Porphyra and many have retreated into isolated communities.
+
+Makesh possess the size and build of humans, but they only possess one eye, no nose, and a headtail. Both male and female makesh share the same light green skin and very thin brown hair. Their eye coloration varies. Despite the absence of a nose, the makesh can smell; olfactory glands embedded in its long, forked tongue allow it to do so. The creature’s headtail extends from the back of the neck to a maximum length of 3 ½ feet. When not in use, the headtail remains coiled around the makesh’s long neck.
+-----
+**Makesh Racial Characteristics**
+Makesh player characters are defined by class levels—they do not possess racial hit dice. As a makesh, you have the following racial characteristics.
+* **+2 Dexterity, -2 Intelligence, +2 Wisdom:** You are agile and perceptive of the natural flow of the world. You life in the wild has left little room for book-learning.
+* **Humanoid:** You are humanoid with the aberrant subtype.
+* **Medium:** You are a Medium creature with no bonuses or penalties due to size.
+* **Normal Speed:** You have a base speed of 30 ft.
+* **Darkvision:** You can see in areas of darkness and low-light without penalty.
+* **Bond to Land (Ex):** You gain a +2 racial bonus to AC in one terrain selected from the environment list on the monster pages.
+* **Dangers of the Wilderness (Sp; Cha):** You can use your spell-like abilities [[[anticipate peril]]] and [[[detect creatures]]] once per day.
+* **Far Shot (feat):** You gain the [[[Far Shot]]] feat as a bonus feat.
+* **Hatred (Ex):** You gain a +1 racial bonus to attack rolls against elves and halflings.
+* **Headtail Dexterity (Ex):** You have a headtail that can hold objects or draw objects from a backpack as a swift action.
+* **Jumper (Ex):** You are always considered to have a running start when making [[[Acrobatics]]] or [[[Athletics]]] checks to jump.
+* **Wilderness Dweller (Ex):** You gain a +1 racial bonus to [[[Knowledge]]] (nature) and [[[Survival]]] checks.
+* **Standard Languages:** You begin play speaking Common and Makesh. With a high Intelligence score you can choose from the following: Catfolk, Draconic, Elven, Giant, Goblin, Halfling, Old Porphyran, Orcish, Sign Language.
