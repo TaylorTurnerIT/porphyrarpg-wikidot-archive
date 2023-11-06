@@ -1,0 +1,46 @@
+title:Ndragg
+**Ndragg (CR 1/2)**
+Ndragg [[[eldritch knight]]] 1
+Medium [[[humanoid]]] ([[[beastborn]]])
+**Init** 11; **Senses** [[[low-light vision]]]; **Notice** 8
+__Defense__
+**AC** 16, flat-footed 15
+(+5 armor, +1 **Dex**)
+**HP** 9 (1d8+1)
+**Fort** +3, **Ref** -3, **Will** +0; **ACP** -4
+**Defensive Abilities** [[[ferocity]]]
+__Offense__
+**Speed** 20 ft.
+**Melee** [[[mwk]]] halberd +4 (1d10+2/x3)
+**Ranged** spear +1 (1d8+2)
+**Special Attacks** resentment of man, spell critical 1/day
+**Spell-Like Abilities** (CL 1st; caster check -2)
+1/day—[[[arcane sight]]] (1 minute), [[[summon monster II]]]
+**Spells Prepared (CL 1st; caster check +0)**
+1st—[[[doom]]] (W-DC 14), [[[enlarge person]]]
+0th—[[[flare]]]
+__Statistics__
+**Str** 15, **Dex** 12, **Con** 12, **Int** 16, **Wis** 6, **Cha** 13
+**Base Atk** +0; **CMB** +2; **CMD** 13
+**Feats** [[[Scribe Scroll]]], [[[Weapon Focus]]] (halberd)
+**Skills** [[[Intimidate]]] +5, [[[Knowledge]]] (arcana) +7, [[[Knowledge]]] (local) +7, Scrutiny +7, [[[Spellcraft]]] +7; **ACP** -4
+**Languages** Common, Ndraggi, Protean
+**SQ** arcane bond (halberd), diverse training
+**Treasure Value** 33 gp plus mwk halberd, [[[potion of cure light wounds]]], scale mail, spear, spellbook [simple 0th level spells, memorized spells plus cause fear, command, lesser confusion, endure environment], spell component pouch
+
+The slowly dwindling race of ndragg live on an archipelago of islands in the Western Cold Sea. More akin to beasts than mankind, but highly intelligent, the ancestors of the ndragg fought a long and brutal war with the human nation that became the erkunae. Both races sought to achieve ascendancy by allying with the extradimensional beings, but where the erkunae allied themselves with the power of Chaos, the ndragg sought a broader path of understanding magic as an entire discipline. In the end, the erkunae wiped their enemies from the mainland, and it amused their emperors to let them live on upon their windswept island chain, snarling at the futilely summoned beings they call with which to wage endless war.
+
+Ndragg stand about 5 ½ feet tall, but stoop to 5 feet. Their bodies are sleekly hairy, with pointed ears, short claws, and eyes of a solid emerald green. Their teeth are not particularly pointed, though they speak the hated Common tongue with a growling accent.
+-----
+**Ndragg Racial Characteristics**
+Ndragg are defined by their class levels—they do not possess racial Hit Dice. As an ndragg, you have the following racial characteristics.
+* **+2 Constitution, +2 Intelligence, -2 Wisdom:** Your ancestry combines bestial savagery and cunning intellect, throwing caution aside.
+* **Humanoid:** You are a [[[humanoid]]] with the [[[beastborn]]] subtype.
+* **Medium:** You are a Medium humanoid with no penalty or bonus due to size.
+* **Speed**: You have a base speed of 30 ft.
+* **Low-Light Vision:** You can see in areas of low light without penalty.
+* **Arcane Eyes (Sp):** As a standard action, the ndragg can shift alter their perception of then natural world. Their solid green eyes turn blue and begin to glow when they use the racial spell-like ability. They can gain the benefits of [[[arcane sight]]] for a single minute.
+* **Ferocity (Ex):** You can remain conscious and continue fighting even if your hit points fall below 0. Ndragg are still staggered at 0 hit points or lower and lose 1 hit point per round as normal.
+* **Hatred (Ex):** The ndragg fought a brutal war with the ancestors of the erkunae, whom they perceived as men like all others on Porphyra. Ndragg gain a +1 racial bonus on attack rolls against humans.
+* **Savage Summoners:** The ndragg made many bargains with interdimensional powers during their war with the erkunae. You may cast [[[summon monster II]]] as a spell-like ability once per day.
+* **Languages**: Ndragg speak Common and their racial language, Ndraggi. Ndragg with high Intelligence can choose from the following: Aquan, **Arboria**n, Auran, Ignan, Koinkin, Terran and Protean.
