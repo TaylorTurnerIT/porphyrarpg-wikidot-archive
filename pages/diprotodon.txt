@@ -1,0 +1,31 @@
+title:Megafauna, Diprotodon
+**Megafauna, Diprotodon (CR 5)**
+Large [[[animal]]]
+**Init** 10; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 24
+__Defense__
+**AC** 17, flat-footed 17
+(+8 natural, –1 size)
+**HP** 59 (7d8+28)
+**Fort** +8, **Ref** +5, **Will** +3
+**Immune** flanking
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +8 (1d8+6) or backkick +8 (1d8+6)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 18, **Dex** 10, **Con** 16, **Int** 2, **Wis** 12, **Cha** 5
+**Base Atk** +5; **CMB** +10; **CMD** 20 (24 vs. trip)
+**Combat Manuevers** +4 [[[bull rush]]]
+**Feats** [[[Endurance]]], [[[Improved Bull Rush]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
+**Skills** [[[Athletics]]] +4, [[[Perception]]] +14, [[[Stealth]]] +9
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, marsh, plains
+**Organization** solitary or wisdom (2-7)
+**Treasure Value** none
+__Special Abilities__
+**Cartilaginous Rear (Ex)** The rear of the diprotodon is reinforced against attacks. Opponents receive no benefits to attack it while flanking.
+
+Swamp bears, called such by wilderness dwellers but no relation to that species, are classified as diprotodons by animal experts. A lesser variety of megafauna, swamp bears are browsers who live near water, and flee to the nearest water-hole when attacked, if they are able. Males, the statistics of which are listed here, will charge at predators to drive them off so females can flee; females have 6 HD and do not possess the Improved Bull Rush feat. Diprotodons have a cartilaginous posterior and no visible tail, and are thus harder to hit when in retreat, kicking with hind claws at pursuers. Smaller subspecies of swamp bear (of Medium size and 4-5 HD) are known to be burrowers and hole-dwellers instead of water-loving, and have a burrow speed of 10 ft.
+
+Swamp bears are common in the regions of Giant’s Retreat and the Jotun Forest, along Hunter’s Creek and the Trollwater. Trolls find them especially delicious and eat them whenever they can; swamp bears can smell a troll a mile away. They are hunted by giants and ogre lions alike in both places.
