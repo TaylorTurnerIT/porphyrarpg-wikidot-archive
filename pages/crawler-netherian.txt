@@ -1,0 +1,34 @@
+title:Netherian, Crawler
+**Netherian, Crawler (CR 3)**
+Medium [[[aberration]]]
+**Init** 13; **Senses** [[[blindsense]]] 60 ft., [[[scent]]]; **Notice** 11 (hearing)
+__Defense__
+**AC** 16, flat-footed 13
+(+3 **Dex**, +3 natural)
+**HP** 32 (5d8+10)
+**Fort** +3, **Ref** +4, **Will** +5
+**Defensive Abilities** [[[hive mind]]] (100 ft.); **Immune** disease, paralysis, visual
+__Offense__
+**Speed** 40 ft., climb 30 ft.
+**Melee** 2 claws +5 (1d4+2 plus [[[grab]]]), bite +5 (1d6+2)
+**Special Attacks** ghoul hunter, [[[pounce]]], [[[rake]]] (2 claws, 1d4+2), [[[tackle]]]
+__Statistics__
+**Str** 15, **Dex** 17, **Con** 14, **Int** 6, **Wis** 12, **Cha** 5
+**Base Atk** +3; **CMB** +5; **CMD** 18 (22 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Swap Places]]]
+**Skills** [[[Athletics]]] +10, [[[Stealth]]] +14
+**Languages** Necril, Undercommon
+__Ecology__
+**Environment** underground
+**Organization** cluster (5-12)
+**Treasure Value** 800 gp
+__Special Abilities__
+**Ghoul Hunter (Ex)** Netherians hate ghouls more than any other creatures. They gain a +1 racial bonus to attack and damage against ghouls and their attacks always bypass any natural damage reduction the ghouls may possess.
+**Tackle (Ex)** Crawlers will drop from the ceiling onto prey. As a full round action, they can fall on foes and make a [[[grapple]]] check against them. If successful, the foe is knocked prone, and is considered pinned by the crawler.
+
+Deep beneath the surface of Porphyra, far into the inky blackness of the Underdeep there scurries a most misunderstood creature. Netherians were originally created as for food source for the Darkhul of the Underdeep but these creatures proved to be more cunning and resourceful thant the ghoul lords suspected. No records exist to say what the nethercrawlers were before the ghouls experimented on them and they seem to have no memory of their time before their transformation.
+
+Crawlers are encounted in clusters of 5 to 12 individuals. When hunting for ghouls they tend to spread out from one another and use their [[[blindsight]]] and hive mind as an elaborate sensor network. Knowing that ghouls prefer the taste of corpses, crawlers will often catch and kill other humanoids in the Underdeep and leave their bodies for a hungry ghoul to find. Then when the ghoul has commenced feasting on the corpse the cluster will close in on it and tear it to pieces before consuming it.
+
+Crawlers tend to travel quickly on all fours skipping over the difficult terrain of the Underdeep as if it were an open field. When climbing, they often will hang upside down from the roof of caverns or cling to stalactites. From this vantage point their dark coloring makes it easy for them to hide and provides them an excellent perch from which to scan the cavern floor with their blindsense or tackle their foes.
