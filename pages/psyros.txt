@@ -1,0 +1,58 @@
+title:Psyros
+**Psyros (CR 13)**
+Medium [[[outsider]]] ([[[fire]]], [[[native]]], [[[psionic]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 31
+__Defense__
+**AC** 28, flat-footed 26; **SR** 31
+(+2 **Dex**, +16 natural)
+**HP** 183 (18d10+84)
+**Fort** +10, **Ref** +13, **Will** +11
+**Immune** elemental traits
+**Vulnerable** water
+__Offense__
+**Speed** 30 ft.
+**Melee** fire lash +22/+22/+17/+17 (9d6 fire)
+**Ranged** mindburn +20 [3 targets] (1d4 Int, 1d4 Cha)
+**Special Attacks** channel essential energy 3/day (W-DC 22, 9d6), mindburn
+**Psi-Like Abilities (ML 18th; manifester check +21)**
+At will—[[[control flames]]]@@*@@, [[[energy ray]]]@@*@@ (fire), [[[weapon of energy]]] (fire)
+3/day—[[[energy bolt]]]@@*@@ (fire), [[[energy burst]]]@@*@@ (fire), [[[energy wall]]] (fire), [[[specified energy adaptation]]]@@*@@ (fire)
+1/day—[[[energy wave]]]@@*@@ (fire), [[[fiery discorporation]]]
+@@*@@ include augmentation based upon the psyros’s manifester level.
+__Statistics__
+**Str** 16, **Dex** 14, **Con** 19, **Int** 12, **Wis** 10, **Cha** 17
+**Base Atk** +18; **CMB** +21; **CMD** 33
+**Feats** [[[Blind-Fight]]], [[[Combat Manifestation]]], [[[Combat Reflexes]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Favored Energy]]] (fire), [[[Psionic Endowment]]], [[[Skill Focus]]] ([[[Autohypnosis]]]), [[[Weapon Focus]]] (fire lash)
+**Skills** [[[Autohypnosis]]] +27, [[[Diplomacy]]] +24, [[[Knowledge]]] (geography) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +21, [[[Psicraft]]] +22
+**Languages** Old Porphyran, Ignan; [[[telepathy]]] 100 ft.
+**SQ** servants
+__Ecology__
+**Environment** desert, ruins
+**Organization** solitary plus 4-20 servants
+**Treasure Value** 11,600 gp
+__Special Abilities__
+**Fire Lash (Su)** A psyros can fashion a 15-foot-long whip of unstable ectoplasmic fire. If it releases its hold, the lash immediately dissipates. The lash deals 9d6 points of fire damage to a target within 15 feet on a successful attack.
+**Mindburn (Su; mind; Cha)** A psyros can contact up to three creatures within 60 feet telepathically as a standard action, psychically igniting their minds. An affected creature’s thoughts become wild and confused, taking on the chaotic aspects of flame. A target of the psyros’s mindburn ability must succeed on a DC 22 Will save or immediately suffer 1d4 points of Intelligence damage and 1d4 points of Charisma damage. If it fails the save, the creature must also make another Will save every subsequent round until it succeeds. Failure means the creature suffers another 1d4 points of Intelligence damage and 1d4 points of Charisma damage. Success means that the creature re-orders and calms its thoughts sufficiently to end the burning. A creature who takes a full-round action to do nothing but focus on calming its thoughts can make an additional save with a +4 bonus.
+Creatures who meet the requirements of the mindburned template and who have their Intelligence and Charisma scores reduced to 0 gain the mindburned template and become the psyros’s servants. All other creatures who have their Intelligence and Charisma scores reduced to 0 fall comatose.
+**Servants (Su)** A psyros constantly senses and controls its mindburned servants within 300 feet as if using a dominate monster spell, but the servants obey even suicidal commands. Using spells or manufactured weapons is beyond the capabilities of the psyros’s servants, but they can use inherent spell-like or supernatural abilities if directed by the psyros. The psyros can also use any of its psi-like abilities through a mindburned servant who is within 300 feet, as if channeling a power through a psicrystal. This requires no action from the mindburned servant.
+
+Psyrosi are creatures from the Elemental Plane of Fire, trapped within mortal bodies on a cold, solid world of Porphyra
+
+Psyrosi are most often the product of summoning spells gone wrong. A spell claims the spirit of an elemental, but not the body, and drags it to the Material Plane. There, the spirit enters the first body it can find–usually that of the summoner–and psychically burns away the body’s mind. The psyros is now safe, but trapped, and unable to return to its planar home. Many psyrosi go mad or destroy themselves, unable to endure the cold and unchanging nature of their new environment. The vicissitudes of flame are lost to them, and their bodies are hurt by the heat they once loved.
+
+Psyrosi often wander aimlessly after their creation, psychically burning away the minds of those in their vicinity. These “mindburned” creatures come under their psyros’s complete control, and their burning thoughts increase the psyros’s power. Most psyrosi, when they accumulate enough servants, engulf themselves–and anyone and anything nearby–in flames. Sometimes, though, a psyros manages to comprehend its new environment, and strives to survive long enough to find a way home. Some even become curious enough to explore their new world. A psyros who chooses to stay on the Material Plane may make itself a residence in a desert or in burned-out ruins, leaving to study magic, terrify mortals, or watch forests catch fire.
+
+Psyrosi are mostly found in the southern deserts of Porphyra. In the aftermath of the NewGod Wars, seven dissident zendiqi attempted to free Drothos from his fiery prison only to have their magic diverted by chaos magic. The raw summoning power instead dragged several fire elementals into the world of Porphyra, where they now exists as the seven pyrosi of the Glass Sea.
+-----
+**The Mindburned**
+A creature who has had its mind completely consumed by a psyros’s psychic flames becomes mindburned. With its mind replaced by flickering chaos, all it can do without direction is crawl about at random, not even attempting to feed or protect itself. A mindburned creature who strays more than 300 feet from its psyros collapses and dies in 1d4 hours, robbed of the psyros’s psychic heat. Even if it comes back within range, its fire has already been severed from the psyros’s, and cannot rejoin its master’s. All mindburned creatures die 1d4 days after their transformation, as their mental fires go cold. A creature who becomes mindburned can only be returned to its previous state by a miracle or wish spell. Should this occur, the creature’s Intelligence and Charisma scores are drained to 0. Restoration and similar spells restore these scores normally.
+
+**Creating a Mindburned Creature**
+“Mindburned” is a template that can be added to any [[[aberration]]], [[[animal]]], [[[dragon]]], [[[humanoid]]], [[[magical beast]]], or [[[monstrous humanoid]]] referred to hereafter as the “base creature”. The creature uses all the base creature’s statistics and abilities except as noted here.
+
+**Size and Type:** Animals with this template become magical beasts. Do not recalculate the creature’s Hit Dice, base attack bonus, saves, or skill points if its type changes. Size is unchanged.
+**Special Attacks**: The mindburned creature retains all the special attacks of the base creature and gains the following.
+**Psi-Like Abilities:** At will—[[[claw of energy]]] (fire), [[[control flames]]]@@*@@, [[[specified energy adaptation]]] (fire). Manifester level 5th.
+@@*@@Includes augmentation for the mindburned’s manifester level.
+**Abilities:** A mindburned creature has no Intelligence score, and a Charisma score of 10. Otherwise same as the base creature.
+**Challenge Rating:** Same as the base creature.
