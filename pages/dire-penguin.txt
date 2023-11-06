@@ -1,0 +1,27 @@
+title:Penguin, Dire
+**Penguin, Dire (CR 1)**
+Large [[[animal]]]
+**Init** 9; **Senses** [[[low-light vision]]]; **Notice** 19
+__Defense__
+**AC** 11, touch, flat-footed 11
+(–1 **Dex**, +3 natural, -1 size)
+**HP** 15 (2d8+6)
+**Fort** +6, **Ref** +2, **Will** +1
+__Offense__
+**Speed** 10 ft., swim 60 ft., toboggan 50 ft.
+**Melee** bite +3 (1d6+3)
+**Space** 10 ft, **Reach** 5 ft.
+__Statistics__
+**Str** 17, **Dex** 8, **Con** 17, **Int** 2, **Wis** 12, **Cha** 7
+**Base Atk** +1; **CMB** +5; **CMD** 14
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +9
+**SQ** [[[camouflage]]], hold breath
+__Ecology__
+**Environment** arctic
+**Organization** solitary, pair, or colony (3–30)
+**Treasure Value** none
+__Special Abilities__
+**Toboggan (Ex)** On snow or ice-covered terrain, a dire penguin can move at a rate of 50 feet by sliding on its belly rather than walking. A colossus penguin can easily [[[bull rush]]], charge, or overrun opponents if the target is in its path; it suffers no penalty to attack for being prone and does not draw attacks of opportunity for this movement.
+
+The close shores off the Eternal Ice are the domain of colossus penguin (also called dire penguins), most massive relative of lesser species of penguin in this region. A full-grown colossus penguin stands 70 inches tall and weighs 250 lbs., with a razor-sharp beak nearly two feet long, the better to hunt large fishes in the cold water of the Eastern Cold Sea. Colossus penguins come ashore to rocky regions to mate and raise their chicks and are there hunted by tribes of ith’n ya’roo. Young ith’n ya’roo must bring down a colossus by themselves and prove their merit by bringing the carcass back over the ice to their waiting tribe members. Due to predations by ith’n ya’roo and other beings, colossus penguins are wary of sentients, unlike many of their more isolated kin. A dire penguin chick rookery will contain 5-30 chicks (1d4 hp) and 21-30 adults who switch shifts to bring food from the sea. Such a conglomeration of food is very attractive to predators, but the nursing adults are hypervigilant and have several watchful guards from higher snowdrifts to toboggan-attack any who approach.
