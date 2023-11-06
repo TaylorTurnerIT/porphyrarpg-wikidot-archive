@@ -1,0 +1,39 @@
+title:Organ Thief
+**Organ Thief (CR 6)**
+Medium [[[fey]]] ([[[extraplanar]]])
+**Init** 14; **Senses** [[[low-light vision]]]; **Notice** 22
+__Defense__
+**AC** 17, flat-footed 12
+(+4 Dex, +1 dodge, +2 armor)
+**HP** 84 (8d6+56)
+**Fort** +6, **Ref** +10, **Will** +7
+**DR** 10/cold iron; **Defensive Abilities** limited immortality
+__Offense__
+**Speed** 30 ft.
+**Melee** organ scalpel +13 (1d6+4/17-20)
+**Special Attacks** [[[create spawn]]], harvest, sneak attack +2d6
+**Spell-Like Abilities** (CL 8th; caster check +11)
+At will—[[[barkskin]]], [[[hide from animals]]], [[[inflict moderate wounds]]] (W-DC 15), [[[invisibility]]], [[[misdirection]]], [[[pass without trace]]]
+1/day—[[[plane shift]]]
+__Statistics__
+**Str** 15, **Dex** 18, **Con** 19, **Int** 14, **Wis** 13, **Cha** 16
+**Base Atk** +4; **CMB** +6; **CMD** 20
+**Combat Maneuver** +10 to bind foes
+**Feats** [[[Canny Tumble]]], [[[Dodge]]], [[[Skill Focus]]] ([[[Acrobatics]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +18, [[[Deception]]] +14, [[[Escape Artist]]] +15, [[[Heal]]] +12, [[[Knowledge]]] (local) +13, [[[Perception]]] +12, [[[Sleight of Hand]]] +15, [[[Survival]]] +12
+**Languages** Common, Sylvan
+**SQ** binder, grace
+__Ecology__
+**Environment** [[[Realms Between]]] ([[[Shadow Plane]]] —[[[The Night Isles]]])
+**Organization** solitary
+**Treasure Value** NPC gear (mwk leather armor, organ scapel, silk rope for bindings, other treasure)
+__Special Abilities__
+**Binder (Ex)** An organ thief uses its Hit Dice in place of its Base Attack Bonus to determine its CMB for creatures that it ties up.
+**Create Spawn (Su)** A mortal creature that has been harvested by the organ thief rises 1d3 days later as a free-willed [[[juju zombie]]].
+**Harvest (Su)** Against a helpless victim, an organ thief can being to meticulously remove a creature’s vital organs. This process takes 1d6 minutes, and deals 1d6 points of Con drain per minute of surgery. Creatures that are not unconscious typically spend this time screaming in agony. If the process is interrupted before the creature’s death, it immediately falls -1 HP and begins dying from shock and organ loss.
+**Limited Immortality (Su)** Provided that organ thieves eats the organs of sentient creatures from the Material Plane on a regular basis they will not age.
+**Organ Scalpel (Su)** The organ thief uses a blade of refined shadow that acts as a //+2 scalpel//. If the organ thief dies, the blade melts away into nothingness.
+
+This foul race of fey dwell within the Realms Between. At one time they were mortal creatures but their cannibal natures caused them to be cursed by the other fey and drove them from the world. The consumption of mortal flesh has made organ thieves strong granting them both magical power and limited immortality.
+
+In the forest that surrounds Silkwood and Oracle in the land of Hesteria is home to a number of organ thieves who have slipped onto the Material Plane through the Wall of Sleep. Screams in the night tend to be 50% due to nightmares and 50% due to organ thieves’ victims.
