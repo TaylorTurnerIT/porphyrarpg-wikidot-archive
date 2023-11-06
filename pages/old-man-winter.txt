@@ -1,0 +1,36 @@
+title:Old Man Winter
+**Old Man Winter (CR 10)**
+Medium fey
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 28
+__Defense__
+**AC** 23, flat-footed 20; **SR** 28
+(+6 armor, +1 **Dex**, +6 natural)
+**HP** 162 (13d6+117)
+**Fort** +10, **Ref** +7, **Will** +10; **AC**P -2
+**DR** 10/cold iron; **Immune** cold
+__Offense__
+**Speed** 40 ft. (50 ft. without armor)
+**Melee** grim axe +18/+13 (1d12+8/x3 plus 1 cold)
+**Special Attacks** frost wind
+**Spell-Like Abilities** (CL 13th; caster check +16)
+1/day—[[[Azimuth’s freezing sphere]]] (R-DC 21), [[[polar ray]]]
+3/day—[[[cone of cold]]] (R-DC 20), [[[ice storm]]]
+At-will—[[[gust of wind]]] (F-DC 17), [[[sleet storm]]]
+__Statistics__
+**Str** 19, **Dex** 13, **Con** 18, **Int** 13, **Wis** 15, **Con** 20
+**Base Atk** +6; **CMB** +10; **CMD** 21
+**Feats** [[[Cleave]]], [[[Endurance]]], [[[Diehard]]], [[[Fleet]]], [[[Great Fortitude]]], [[[Vital Strike]]], [[[Weapon Focus]]] (greataxe)
+**Skills** [[[Diplomacy]]] +21, [[[Intimidate]]] +21, [[[Knowledge]]] (geography) +17, [[[Knowledge]]] (nature) +17, [[[Perception]]] +18, [[[Sense Motive]]] +18 [[[Survival]]] +18; **ACP** -2
+**SQ** grace, immortal
+**Languages** Aquan, Auran, Common, Sylvan, Terran
+__Ecology__
+**Environment** arctic
+**Organization** solitary
+**Treasure Value** +2 hide armor, grim greataxe 
+__Special Abilities__
+**Frost Wind (Su; Cha)** As a full-round action, old man winter may cause a frost wind to blow in a one-mile radius, increasing the wind force within the area to Strong and imposing a –2 penalty on ranged attacks and causing Tiny or smaller creatures to succeed at a **Fort** save (DC 21) or fall prone (or be thrown back 1d6x10 feet if they are flying). In addition, the climate in the area becomes bitter cold, causing creatures in the area to succeed at a Fortitude save (DC 21) each hour or suffer 1d6 points of nonlethal damage and become fatigued. The fatigued state lasts until the nonlethal damage is healed.
+**Grim Greataxe (Cha)** Old man winter’s weapon is a +2 cold [[[linite]]] greataxe with the ability to freeze creatures to death. Any creature successfully damaged by old man winter’s grim greataxe must succeed at a Fortitude save (DC 21) or suffer an additional 1d4 points of Constitution damage, as its body becomes numb and dead from the weapon’s murderous cold.
+
+Old Man Winter is the colloquial term used in reference to a mysterious, powerful fey spirit or spirit that inhabit cold forests during the winter season. It is a terrible and vengeful spirit, bringing down the cold forces of nature on anyone crossing its path. Old Man Winter appears as a human grandfather, with long silvery hair and beard. It carries a large axe and wears hide clothes and armour. Both its weapon and its attire are tinted red with the blood of its victims.
+
+Not all encounters with Old Man Winter are necessarily hostile, provided that the mortal races show them the proper respect. The ith’n ya’roo of the Eternal Ice are known to leave offerings of meat for Old Man Winter during the height of blizzards to quell his rage and seek his protection. Elven scholars, who have studied the blizzard offerings of the ith’n ya’roo, say that Old Man Winter is thought to leave small wooden toys or bone weapons for ith’n ya’roo children on the night of the Winter Solstice if they have been good during the previous year.
