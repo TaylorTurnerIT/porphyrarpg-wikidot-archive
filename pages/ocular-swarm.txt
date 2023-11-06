@@ -1,0 +1,34 @@
+title:Ocular Swarm
+**Ocular Swarm (CR 8)**
+Fine [[[aberration]]] ([[[swarm]]])
+**Init** 18; **Senses** [[[darkvision]]], [[[see invisible]]]; **Notice** 32
+__Defense__
+**AC** 22, flat-footed 17; +4 vs. AoO
+(+4 **Dex**, +1 dodge, +3 natural, +4 size)
+**HP** 78 (12d8+24)
+**Fort** +6, **Ref** +10, **Will** +9
+**Defensive Abilities** swarm traits
+**Weakness** light
+__Offense__
+**Speed** fly 40 ft.
+**Melee** swarm (2d6 plus 1d6 radiant)
+**Space** four-5 ft. squares (shapeable); **Reach** 0 ft.
+**Special Abilities** distraction (F-DC 18), outline enemy
+**Spell-Like Abilities** (CL 12th; caster check +11)
+Constant—[[[see invisible]]]
+__Statistics__
+**Str** 1, **Dex** 19, **Con** 15, **Int** 13, **Wis** 13, **Cha** 8
+**Base Atk** +9; **CMB** —; **CMD** —
+**Feats** [[[Dodge]]], [[[Eldritch Claws]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Wind Stance]]]
+**Skills** [[[Acrobatics]]] +19, [[[Escape Artist]]] +19, [[[Knowledge]]] (dungeoneering) +16, [[[Perception]]] +22, [[[Stealth]]] +19
+**SQ** speak with one voice
+**Languages** Undercommon
+__Ecology__
+**Environment** ruins, underground
+**Organization** solitary, bystanders (2-4), onlookers (5-12)
+**Treasure Value** 12d6 gp
+__Special Abilities__
+**Outline Enemy (Ex)** When a creature is within the ocular swarm’s space they are outlined by radiant energy. They cannot benefit from any form of concealment or invisibility.
+**Speak With One Voice (Ex)** Despite being a swarm composed of hundreds of tiny eyeballs, the swarm speaks as a singular entity. Their voice has an echo-y sustain to its nature. As a result, an ocular swarm can use ventriloquism and message at will, as the spells, to the range of 120 feet, but as an exceptional ability.
+
+The individual ‘flying eyeballs’ that make up an oracular swarm are not in themselves intelligent and cannot survive long on their own; they are not beings that have any singular existence. They behave more like component cells in the grotesque conglomeration that is the swarm, which achieve intelligence and motive force only when in a group. How such an awful and startling organism came to be is lost, if it was ever known at all. Oracular swarms have no known culture, keep no records, and have no racial memory- though they have been observed staring intently at works of art and unusual rock formations in the ruins and underground caverns they frequently inhabit. This may speak to some residue of evolution- or more likely, creation, where the eyes that make up their mass once belonged to sentient humanoids. Oracular swarms ceaselessly patrol a specific territory, muttering, laughing and wailing in deserted caverns and crumbling halls, hunting beasts and treasure hunters to tear into pieces with a myriad of tiny, slimy tentacles. They dislike direct sunlight and flee from magically concentrated sources. It is conjectured that an oracular swarm reproduces by fission after age and food consumption make a single swarm to heavy to fly properly. They will converse with speaking prey, typically just to strike fear in them and make them run, for sport. They are known to taunt prey saying “We see you” before they swarm them; a few have learned other languages than Undercommon.
