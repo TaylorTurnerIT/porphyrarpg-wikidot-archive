@@ -1,0 +1,37 @@
+title:Masagmasvima
+**Masagmasvima (CR 14)**
+Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[fire]]])
+**Init** 15; **Senses** [[[darkvision]]], fluid tremorsense 60 ft.; **Notice** 33
+**Aura** heat sickness (30 ft.; F-DC 25)
+__Defense__
+**AC** 30, flat-footed 29
+(+1 **Dex**, +21 natural, -2 size)
+**HP** 207 (18d10+108)
+**Fort** +12, **Ref** +12, **Will** +15
+**DR** 10/—; **Immune** acid, elemental traits, fire
+**Vulnerable** cold
+__Offense__
+**Speed** 20 ft., burrow 20 ft., swim 40 ft.
+**Melee** bite +26 (2d6+10 plus 1d6 fire), 4 tentacles +26 (1d8+5 plus 1d6 fire plus [[[burn]]])
+**Ranged** hurl magma +17/+17/+12/+12 (1d8+10 plus heat plus [[[push]]])
+**Space** 15 ft.; **Reach** 10 ft. (15 ft. with tentacles)
+**Special Attacks** [[[burn]]] (2d6 fire, R-DC 25, 3d4 rounds), [[[heat]]] (1d6 fire), [[[iterative attacks]]] (hurl magma), [[[push]]] (hurl magma, 15 ft.)
+__Statistics__
+**Str** 30, **Dex** 12, **Con** 22, **Int** 8, **Wis** 14, **Cha** 10
+**Base Atk** +18; **CMB** +30; **CMD** 41 (can’t be tripped)
+**Feats** [[[Bolstered Resilience]]], [[[Charging Hurler]]], [[[Combat Reflexes]]], [[[Deadly Finish]]], [[[Improved Initiative]]], [[[Multiattack]]], [[[Iron Will]]], [[[Opening Volley]]], [[[Point Blank Shot]]]
+**Skills** [[[Athletics]]] +31, [[[Knowledge]]] (planes) +20, [[[Perception]]] +23, [[[Stealth]]] +14, [[[Survival]]] +23
+**SQ** earth glide
+**Languages** Ignan, Terran
+__Ecology__
+**Environment** [[[Realms Within]]] ([[[Ignatius]]], [[[Lithanos]]])
+**Organization** solitary, pair, or school (3-8)
+**Treasure Value** 15,000 gp
+__Special Abilities__
+**Fluid Tremorsense (Ex)** The tremorsense of the masagmasvima is so refined that it can detect vibrations in the earth, magma, or even water.
+**Heat Sickness Aura (Su)** Masagmasvima radiate an intense amount of heat at all times. Creatures without the fire subtype within 30 ft. must save or be sickened. Those creatures that fail their save by 5 or more are nauseated instead.
+**Hurled Magma (Ex)** Masagmasvima can hurl magma from its own body as a ranged attack with a 60 ft. increment. When the magma hits a foe, it drives them backward 15 ft. with a successful [[[bull rush]]] check.
+
+Masagmasvima are elemental creatures forged of both fire and earth matter. They dwell in the border region of Ignatius and Lithanos, but can easily exist within the either. They are territorial and on the elemental planes will act as border guards for efreeti malik or shaitan pasha. On Porphyra, they tend to establish their own domains near volcanic reefs, glass deserts, or within magma plumes. Their passage is often marked by drought or wildfire.
+
+In the time before The Calling, masagmasvima served Ashamar Shining in the Bay of Glass. Now, with the Elemental Lord defeated, many masagmasvima have retreated to the paraelemental plane of magma. The faithful of Ashamar Shining in Aishyim, on the Bay of Glass, can still count on the protection of some of The Glass Queen’s most devoted servants.
