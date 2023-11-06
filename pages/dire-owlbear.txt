@@ -1,0 +1,31 @@
+title:Dire Owlbear
+**Owlbear, Dire (CR 11)**
+Huge [[[animal]]]
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 31
+__Defense__
+**AC** 25, flat-footed 23
+(+2 **Dex**, +15 natural, -2 size)
+**HP** 200 (16d8+128)
+**Fort** +16, **Ref** +12, **Will** +7
+__Offense__
+**Speed** 30 ft., fly 15 ft.
+**Melee** 2 claws +18 (3d6+8 plus [[[grab]]]), bite +18 (2d8+8)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** [[[bear hug]]], [[[rake]]] (2 claws +18, 3d6+8)
+__Statistics__
+**Str** 27, **Dex** 15, **Con** 22, **Int** 2, **Wis** 15, **Cha** 13
+**Base Atk** +12; **CMB** +22; **CMD** 34 (38 vs. trip)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Cleave]]], [[[Dreadful Carnage]]], [[[Endurance]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Rending Claws]]], [[[Run]]], [[[Toughness]]]
+**Skills** [[[Initimidate]]] +24, [[[Perception]]] +21
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forests, hills, mountains, plains
+**Organization** solitary, pair
+**Treasure Value** 16d6 gp
+__Special Abilities__
+**Bear Hug (Ex)** Dire owlbears gain a +8 racial bonus to damage dealt against foes they are grappling.
+
+Extremely rare and highly dangerous, dire owlbears are the apex natural predators of the regions they inhabit, challenged only by more magically inclined beasts, dragons and the like. Unlike their smaller, flightless cousins common owlbears, dire owlbears have the power of flight, albeit clumsy and none too swift. This power gives them the ability to live in a more varied selection of environments, and dire owlbears live on windswept mountain peaks, among rocks on dusty plains, and on craggy hillsides as well as the more typical deep and desolate forests.
+
+Physically, dire owlbears are more avian in form than common owlbears, with long wing-arms tipped with wicked talons, and long, feathered legs. Their ursine aspect is more in the torso, with a powerful chest to support heavy bones. Coloration is jet black, with blazing red eyes, and dire owlbears almost exclusively prefer hunting at night, much like their much smaller avian relatives. Dire owlbears are a highly desirable beast in the gladiatorial arenas, but the only reasonable way to accomplish that is to obtain an egg, and that would require evading or overcoming two of the ferocious beasts at a time, during the biennial mating season.
