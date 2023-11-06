@@ -1,0 +1,66 @@
+title:Moldering Creature
+**Moldering Creature**
+Certain types of subterranean mold and fungus can infect other [[[plant]]] creatures to produce a dangerous hybrid.
+
+These “moldering” creatures combine the aspects of powerful plant monsters, such as shambling mounds and treants, with the foul, consumptive abilities of mold and fungi. Moldering creatures are usually found in the same environment as the base creature, however, certain types of mold, notably green slime, may force the host monster to dwell in moist caverns or deep swamps.
+-----
+**Appearance Changes**
+Moldering creatures are covered with an array of dangerous molds, fungi, and smuts.
+
+**Creating a Moldering**
+“Moldering” is a template that can be added to any [[[plant]]] referred to hereafter as the base creature. A moldering creature uses all the base creature’s statistics and special abilities except as noted here.
+
+**CR:** Same as base creature +1
+**Speed**: Reduce all speeds by 5 ft. (minimum 5 ft.)
+**Attacks:** The moldering creature gains two secondary tendril attacks based upon its size.
+**Special Attacks**: A moldering creature retains all the special attacks of the base creature and gains the following special attack based on the type of mold or fungus it is infected with.
+* **Brown Mold:** Moldering creatures infested with brown mold gain the following special attack.
+ * **Heat Drain (Ex):** Living creatures within 5 feet of a moldering creature infested with brown mold suffer 2d6 points of nonlethal cold damage per round.
+* **Green Slime:** Moldering creatures infested with green slime gain the following special attack.
+ * **Consumption (Ex; Con):** The tendrils of a moldering creature infested with green slime are coated in a flesh-devouring slime, which quickly consumes organic material. Any living creature struck by the moldering creature’s tendril attacks must make a Reflex saving throw or suffer 1d4 points of Constitution damage as the slime devours any exposed flesh. In addition, any metal armor worn by a creature failing the Reflex saving throw takes 2d6 points of damage. This damage ignores the armor’s hardness.
+* **Yellow Mold:** Moldering creatures infested with yellow mold gain the following special attack.
+ * **Spores (Ex; Con):** Whenever a moldering creature infested with yellow mold strikes a target with its tendril attack, a 5-foot cloud of spores is released. Living creature within this cloud must make a successful Fortitude saving throw or take 1d6 points of Constitution damage. The cloud persists for one round.
+**Special Qualities:** A moldering creature retains all the special qualities of the base creature and gain [[[darkvision]]] and [[[fast healing]]] 5. Each moldering creature also gains additional special qualities based on the type of mold or fungus it is infected with.
+* **Brown Mold:** Moldering creatures infested with brown mold gain the following special qualities.
+ * **Cold Vulnerability (Ex):** A moldering creature infested with brown mold takes double damage from all cold-based attacks, regardless of whether a saving throw is allowed, or if the saving throw is a success or a failure.
+ * **Immunity to Fire (Ex):** Moldering creatures infested with brown mold take no damage from fire. Instead, any fire attack used against the moldering creature temporarily grants it 1d2 points of Constitution. The brown moldering creature loses these points at the rate of 1 per hour.
+* **Green Slime:** Moldering creatures infested with green slime gain the following special qualities.
+ * **Sunlight Vulnerability (Ex):** A moldering creature infested with green slime takes 2d6 points of damage per round from natural sunlight (not merely a daylight spell).
+ * **Spell Vulnerability (Ex):** A remove disease spell targeted upon a moldering creature infested with green slime forces it to make a Fortitude saving throw (DC = spell level + relevant ability modifier of the caster) or be destroyed.
+* **Yellow Mold:** Moldering creatures infested with yellow mold gain the following special quality.
+ * **Fire Vulnerability (Ex):** A moldering creature infested with yellow mold takes double damage from all fire-based attacks, regardless of whether a saving throw is allowed, or if the saving throw is a success or a failure.
+**Abilities:** **Dex** –2, **Con** +6, **Int** –2 (minimum 1 for [[[plant]]] creatures with an Intelligence score).
+**Enviroment:** Add forest, hills, jungles, plains, marshes.
+-----
+**Sample Moldering Creatures**
+For this template I have decided to use quickgrass as my base creatures.
+
+**Green Slime Quickgrass (CR 5)**
+Huge [[[plant]]]
+**Init** 5; **Senses** **tremorsense** 60 ft.; **Notice** 19
+__Defense__
+**AC** 17, flat-footed 17
+(+4 cover, -5 **Dex**, +10 natural, -2 size)
+**HP** 63 (6d8+36)
+**Fort** +10, **Ref** -2, **Will** +2
+**Defensive Abilities** blind, cover; **Immune** plant traits
+**Vulnerability** spell ([[[remove disease]]]), sunlight
+__Offense__
+**Speed** 0 ft.
+**Melee** bite +8 (2d6+5 plus [[[grab]]]), 2 tendrils +3 (1d8+2 plus consumption (R-DC 15))
+**Space** 15 ft. (main body); **Reach** 0 ft. (see slick)
+**Special Attacks** [[[slick]]], [[[swallow whole]]] (2d4+7 bludgeoning plus 1d6 acid, **AC** 15, 6 hp)
+__Statistics__
+**Str** 21, **Dex** 1, **Con** 21, **Int** 2, **Wis** 10, **Cha** 6
+**Base Atk** +4; **CMB** +10; **CMD** 15 (can’t be [[[tripped]]])
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Perception]]] +9, [[[Survival]]] +6
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** forest, hills, jungles, plains, marsh
+**Organization** solitary or garden (2-10)
+**Treasure Value** 6d6 gp
+__Special Abilities__
+**Cover (Ex)** Since a quickgrass’s body is buried in the ground, it has cover against other creatures (+4 AC and +2 bonus on Reflex saves against attacks originating from the other side of the cover).
+**Slick (Ex; Str)** If the quickgrass detects prey, it can rapidly fold its blades flat towards its center, creating a slick one way surface that causes all creatures within a 30 foot radius to begin sliding toward its maw. Anyone in the area must succeed on a DC 18 **Ref**lex save (higher if on a steep slope) or slide 25 feet toward the quickgrass (provoking an attack of opportunity from the quickgrass upon entering its threatened area), landing prone. The shrubbery hiding the creature’s body is retracted at this point to prevent creatures from grabbing onto it. Creatures who succeed on their saves must succeed on DC 15 [[[Acrobatics]]] checks each round to move in the slick area. Falling causes a creature to slide 25 feet toward the quickgrass, as above.
