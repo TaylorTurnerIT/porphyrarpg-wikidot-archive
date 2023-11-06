@@ -1,0 +1,34 @@
+title:Nightmare Collector
+**Nightmare Collector (CR 14)**
+Huge [[[construct]]]
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 27, flat-footed 26
+(+1 **Dex**, +18 natural, -2 size)
+**HP** 179 (18d10+80)
+**Fort** +6, **Ref** +7, **Will** +6
+**Defensive Abilities** [[[death throes]]]
+**Vulnerable** courage
+__Offense__
+**Speed** 40 ft. (can’t run); [[[dimension door]]]
+**Melee** 3 claws +26 (2d6+15)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Abilities** [[[animate objects]]], [[[dark duplicate]]] (Wd-DC 20), [[[weird]]] (Wd/F-DC 20)
+__Statistics__
+**Str** 31, **Dex** 12, **Con** —, **Int** —, **Wis** 11, **Cha** 12
+**Base Atk** +18; **CMB** +30; **CMD** 41 (can’t be tripped)
+__Ecology__
+**Environment** urban
+**Organization** solitary
+**Treasure Value** 15,000 gp
+__Special Abilities__
+**Animate Objects (Su; Cha)** Three times per day as a standard action, the nightmare collector can [[[animate objects]]] as the spell.
+**Dark Duplicate (Su; Cha):** A nightmare collector can create a duplicate of any living creature with fewer than 30 HD within 60 feet as a standard action. Only one duplicate can be created per creature per day, and creatures that do not sleep cannot be duplicated. A duplicate forms anywhere within 60 feet that the collector chooses, and ceases to exist after 2d4 rounds, or if the collector is destroyed. Treat a duplicate as if it were conjured by a shades spell. Creatures that do not sleep automatically recognize the duplicates as illusory.
+Duplicates resemble their original counterparts, but are obviously fakes. Many have glowing eyes, fangs, or other sinister features. They can speak, and have all the knowledge of their counterparts, but are obsessed with destroying all living creatures around them.
+**Weird (Su; Cha)** Three times per day as a standard cation, a nightmare collector can affect all creatures in a 30-foot cone with a [[[weird]]] spell.
+**Death Throes (Su; sleep; Cha)** When destroyed, a nightmare collector releases its nightmare energy in a wave. Any creature within a 90-foot spread must succeed on a DC 20 Will save or fall asleep for 1d4 hours.
+**Courage Vulnerability (Ex)** Any creature with a bonus to fear saves add these bonuses to damage against the nightmare collector and the dark duplicates. Creatures immune to fear deal +6 damage.
+**Dimension Door (Su; Cha)** The nightmare collector may travel via [[[dimension door]]] when it is unseen by living creatures.
+**Nightmare Siphon (Su)** Any creature that rests within 1,000 feet of a nightmare collector sleeps peacefully, without disturbing dreams of any sort, and is immune to the spell nightmare. For every creature within range that sleeps 8 hours or more, the nightmare collector is cured of 1 point of damage.
+
+The city-state that created the sinister machines called nightmare collectors seems to have been totally wiped out by their creations, and the immortal constructs have been distributed to hidden chambers and dungeons all throughout Porphyra. Many unscrupulous rulers employ the enigmatic [[[construct]]]s as jailers, torturers and guardians of hidden things, although the machines have no sentience to consider such things- they simply do them as a matter of ancient programming. Their connection to the dream-dimensions of the Wall of Sleep are obvious, and every now and then one will emerge from that bizarre dimensional anomaly.
