@@ -1,0 +1,38 @@
+title:Siccuros
+**Siccuros (CR 15)**
+Large [[[undead]]]
+**Init** 14; **Senses** lifesense; **Notice** 42
+**Aura** unnatural aura (60 ft.)
+__Defense__
+**AC** 30, flat-footed 25; +4 vs. AoO
+(+4 **Dex**, +1 dodge, +12 natural, +4 profane, -1 size)
+**HP** 231 (22d8+132)
+**Fort** +11, **Ref** +13, **Will** +16
+**DR** 10/bludgeoning and magic; **Defensive Abilities** rejuvenation; **Immune** undead traits
+**Weakness** consecrated ground
+__Offense__
+**Speed** 40 ft.
+**Melee** slam +19/+19/+14/+14 (6d6-2 plus 1d2 Con damage)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[iterative attacks]]] (slam)
+**Spell-Like Abilities** (CL 22nd; caster check +26)
+Constant—[[[air walk]]], [[[aura of doom]]] (W-DC 18), [[[diminish plants]]]
+At will—[[[boneshatter]]] (F-DC 18), [[[explosion of rot]]] (R-DC 18), [[[vampiric touch]]]
+3/day—[[[antilife shell]]], [[[circle of death]]] (F-DC 20)
+__Statistics__
+**Str** 6, **Dex** 18, **Con** —, **Int** 8, **Wis** 12, **Cha** 19
+**Base Atk** +16; **CMB** +15; **CMD** 29 (33 vs. trip)
+**Feats** [[[Dodge]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Run]]], [[[Skill Focus]]] ([[[Intimidate]]], [[[Perception]]], [[[Sense Motive]]]), [[[Spring Attack]]], [[[Steadfast Personality]]], [[[Toughness]]], [[[Wind Stance]]]
+**Skills** [[[Intimidate]]] +35, [[[Perception]]] +32, [[[Sense Motive]]] +32
+**Languages** Common, Necril
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Consecrated Ground Weakness (Ex):** A siccuros cannot intentionally enter consecrated ground. If caught in consecrated ground it is staggered and loses all its spell-like abilities, as well as its ability to rejuvenate.
+**Rejuvenation (Su):** Siccuros are difficult to destroy through simple combat: the “destroyed” siccuros restores itself in 2d4 days. Even the most powerful spells are usually only temporary solutions. The only way to permanently destroy a siccuros is to trap it on consecrated ground before destroying it or moving its remains to consecrated ground before rejuvenation.
+
+Siccuros are agents of destruction. They are drawn to areas of prosperity and wealth. Crops are destroyed, lives ended, and rot spreads whereever these creatures tread. They can walk through the air as easily as they traverse the ground. Siccuros hate all living things equally, but do seem to derive specific joy from the destruction of beauty. Druids and fey can easily spot the passage of a siccuros and will often work together to restrict their devastation.
+
+Most blame the Empire of the Dead for this foul creatures, but in truth siccuros are the favored mount of Balakor, the Corpse King. He is said to ride a siccuros of enormous size through the Lower Realms. The Trade Consortium of Blix has clerics of The Guedia on retainer to deal with these menaces should they enter the Consortium’s territory or disrupt its trade routes.
