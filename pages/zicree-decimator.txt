@@ -1,0 +1,38 @@
+title:Zicree, Decimator
+**Zicree, Decimator (CR 16)**
+Gargantuan [[[magical beast]]] ([[[psionic]]]])
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 37
+__Defense__
+**AC** 31, flat-footed 26
+(+4 **Dex**, +1 dodge, +20 natural, -4 size)
+**HP** 325 (21d10+210)
+**Fort** +20, **Ref** +16, **Will** +13
+**DR** 10/magic; **Defensive Abilities** all-around vision
+**Immune** poison; **Resist** acid 10, cold 10, electric 10, fire10, radiant 10, sonic 10
+__Offense__
+**Speed** fly 40 ft.
+**Melee** bite +27 (4d8+10/17-20), 6 tentacle slaps +27 (2d8+10)
+**Ranged** 6 tentacle blasts +21 touch (4d6 acid, cold, electricity, fire, radiant, sonic; R-DC 32 for half)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** scrambling scream (W-DC 25)
+**Psi-Like Abilities (ML 21st; manifester check +23)**
+At-will—[[[entangling debris]]] (R-DC 23), [[[fear cascade]]] (W-DC 23)
+__Statistics__
+**Str** 30, **Dex** 19, **Con** 26, **Int** 15, **Wis** 18, **Cha** 15
+**Base Atk** +21; **CMB** +38; **CMD** 53 (cannot be tripped)
+**Feats** [[[Ability Focus]]] (tentacle blasts), [[[Dodge]]], [[[Improved Critical]]] (bite), [[[Iron Will]]], [[[Multiattack]]], [[[Point-Blank Shot]]], [[[Power Attack]]], [[[Precise Shot]]], [[[Shot On The Run]]], [[[Snatch]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +28, [[[Knowledge]]] (planes) +23, [[[Perception]]] +27, [[[Survival]]] +24
+**Languages** Femanx, Krizlor, Xenarch
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Scrambling Scream (Ex; sonic; Cha)** In any round that the zicree decimator is not speaking, the decimator can emit a reality-altering cacophony in a 40-ft. radius that affects the mind to create a [[[confusion]]] effect (W-DC 22 to resist) each round. This effect also effects technological gear, imposing a 50% malfunction chance each round that a technological items has an attempted use. A DC 25 [[[Knowledge]]] (engineering) check can be attempted to make the item work on a round where it malfunctions.
+**Tentacle Blasters (Ex; all energy types; Con)** The six constantly moving tentacles of a decimator can fire line-shaped blasts of energy 30 feet, each tentacle firing a different kind of energy, and attack with a tentacle slap in the same round. A tentacle can be attacked individually, having an **AC** of 30 and 40 hit points. Once a tentacle takes this damage, it can no longer attack or fire, but this damage does not count against the decimator’s total hit points.
+
+The zicree battle-beast proudly code-named decimator is grown by the zicree in an unfathomable laboratory at the behest of those otherworldly conquerors, for the beast is as a one-being attack force to soften up a nation or planet’s defenses before moving in with more conventional military might. More than one at a time has never been seen, and though the things seem to be wholly biological in nature, they do not seem to be part of the natural order. A decimator, once released to do what its creators or keepers wish it to do, will seek out the most dangerous target within its sensory range to destroy, and lacking a rival, will destroy beings that are capable of combat- using its psionic powers to slow down those that try to run away or approach it threateningly. A decimator will not normally attack structures such as buildings or internal walls, so it will allow itself to be kept in a chamber and will not destroy a town that has been abandoned, unless specifically ordered to do so. A decimator without masters would simply scour the countryside of mobile life, eating as it pleases, until something big or powerful enough came along to destroy it; it does not lair or gather treasure.
+
+Though decimators are intelligent, and can converse, they see, to derive gratification only from the destruction of sentient life, especially that which provides some challenge to their martial abilities. When not emitting their trademark discordant noise, they shout threats of annihilation, urging those it has been set against to flee, only so that it can test itself in running them down and destroying them.
+
+Presences of zicree decimators on Porphyra are due to the efforts of the zicree-xenarthan alliance who grow the “battle-beasts” in off-world laboratories for the purpose of subjugating possible target worlds. When released near the forces of a nation or region, a battalion of infantry types will follow with conventional troops, carefully observing how the attacked peoples respond to the zicree and their level of strength in dealing with such a menace.
