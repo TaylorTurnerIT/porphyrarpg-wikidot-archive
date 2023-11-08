@@ -1,0 +1,50 @@
+title:Wendigo Creature
+**Wendigo Creature**
+Wendigo are troubled souls who descended in cannibalisms when lost in the wilderness. Ancient evil spirits empower their transformation. Wendigos are most often found in the desolate places of the world like the Northlands or the Wastes of Simoon. A wendigo that is truely contrite for their actions may be reverted to their original form via an atonement spell cast upon them during a consecrated hunt of the god Saren.
+
+**Appearance Changes**
+Wendigos look much like their original selves except more savage with sharpened claws and fangs and a bloodlust in their eyes.
+
+**Creating a Wendigo**
+“Wendigo” is a template that can be added to any humanoid creature that has eaten the flesh of another humanoid creature referred to hereafter as the “base creature”. It uses all the base creature’s statistics and special abilities except as noted below.
+
+**CR:** +2
+**Type:** The creature’s type changes to [[[monstrous humanoid]]]. Do not recalculate skills or saves.
+**Senses**: Gain [[[darkvision]]] and [[[scent]]].
+**AC**: The base creature’s natural armor bonus is increased by +3.
+**HP**: Recalculate increasing the Hit Die one step to a minimum of d10.
+**Immune**: Wendigos are immune to cold.
+**Attacks:** The wendigo gains two claw and bite attacks if it did not already possess them based on their size. If they already possess claws or a bite attack its damage is increased one size category.
+**Special Attacks**: A wendigo retains all the special attacks of the base creature, and also gains the special attacks listed below.
+* **Consume (Ex)** When a wendigo scores a critical hit with its bite attack it tears a chunk of flesh off the creature and consumes it. The attack deals 2 points of bleed damage.
+**Abilities:** +4 **Str**, +4 **Con**
+**Feats**: Wendigo gain [[[Iron Will]]] as a bonus feat due to their single-mindedness. Any feats that specific a weapon are changed to claws or bite.
+-----
+**Sample Wendigo**
+This sample uses a halfling barbarian.
+
+**Halfling Wendigo (CR 11)**
+Female [[[halfling]]] [[[barbarian]]] 10
+Small [[[monstrous humanoid]]] ([[[hauflin]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 26
+__Defense__
+**AC** 20, flat-footed 20; +3 vs. traps
+(+4 armor, +2 **Dex**, +3 natural, +1 size); improved uncanny dodge
+**HP** 163 (10d18+60)
+**Fort** +11, **Ref** +5, **Will** +4; +2 vs. fear, +3 vs. traps
+**DR** 2/—; **Immune** cold
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +15 (1d8+5/19-20 plus consume), 2 claws +16 (1d4+5)
+**Special Attacks** low blow, rage (26 rounds; +2 melee, thrown, damage, +20 hp, -2 AC), rage powers (auspicious mark, bleeding blow, powerful stance, roused anger, swift foot)
+__Statistics__
+**Str** 21, **Dex** 14, **Con** 18, **Int** 11, **Wis** 13, **Cha** 10
+**Base Atk** +10; **CMB** +14; **CMD** 26
+**Feats** [[[Improved Critical]]] (bite), [[[Improved Natural Attack]]] (bite; 2nd claw), [[[Iron Will]]]^^B^^, [[[Rending Claws]]], [[[Toughness]]], [[[Weapon Focus]]] (claws)
+**Skills** [[[Acrobatics]]] +17, [[[Knowledge]]] (nature) +13, [[[Perception]]] +16, [[[Survival]]] +14
+**Languages** Common, Halfling
+**SQ** danger sense +3, keen senses, sure-footed, swift as shadows, weapon familiarity
+__Ecology__
+**Environment** arctic, forest, hills, mountains
+**Organization** solitary
+**Treasure Value** 990 gp plus +2 leather armor
