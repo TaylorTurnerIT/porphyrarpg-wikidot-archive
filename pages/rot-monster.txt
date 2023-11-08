@@ -1,0 +1,31 @@
+title:Rot Monster
+**Rot Monster (CR 6)**
+N Medium [[[aberration]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 27
+__Defense__
+**AC** 19, flat-footed 17
+(+2 **Dex**, +7 natural)
+**HP** 75 (10d8+30)
+**Fort** +6, **Ref** +5, **Will** +8
+**Resist** acid 5
+__Offense__
+**Speed** 40 ft., climb 20 ft.
+**Melee** bite +9 (1d3+1), antennae +9 (rot)
+**Special Attacks** rot (R-DC 20)
+__Statistics__
+**Str** 12, **Dex** 15, **Con** 17, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +7; **CMB** +8; **CMD** 20 (28 vs. trip)
+**Feats** [[[Ability Focus]]] (rot), [[[Blind-Fight]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Weapon Finesse]]]
+**Skills** [[[Perception]]] +17, [[[Stealth]]] +18
+__Ecology__
+**Environment** forest, plains, ruins
+**Organization** solitary, pair, or nest (3-10)
+**Treasure Value** 10d6 gp (no leather or paper treasure)
+__Special Abilities__
+**Rot (Ex; Con)** A rot monster’s antennae are a primary attack that causes any object derived from flesh they touch to swiftly liquify and slough off. The fleshy object touched takes half its maximum HP in damage and gains the broken condition—a second hit destroys the item. Against creatures made of fleshy material, a rot monster’s antennae deal 3d6+5 points of damage and 1d3 Con damge. An attended fleshy object, any fleshy magic object, or a living creature can attempt a DC 20 Reflex save to negate this effect.
+
+This sickly-green, insectile monster has four legs, a strange propeller-shaped protrusion at the end of its tail, and two long, sleek antennae. It is thought to be a detritivorous relative of the rust monster which inhabits temperate dry regions; they dislike water and avoid the substance.
+
+Across the body-strewn battlefields of the world, a terrible predator scurries feasting on the flesh of the fallen. Typically 5 ft. long and weighing almost 200 pounds, the lobster-like rot monster consumes the flesh of both living and decreased creatures. The delicate touch of their sleek antennae cause flesh to liquify and slough off of living creatures within seconds. Rot monsters are not intentionally destructive though and concentrate on a single flesh source, liquify it, and spend several minutes consuming the liquid before moving on to a new food source.
+
+In the aftermath of the NewGods War, rot monsters were used to clean-up many of the worlds battlefields so that they could be reused for colonization by Landed races. Since then they have become a bane to both agriculture and silviculture across the planet. Large rot monsters are used in the gladitorial arenas of Dunnal Moor.
