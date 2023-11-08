@@ -1,0 +1,38 @@
+title:Zicree Zicriformer
+**Zicree, Zicriformer (CR 12)**
+Large [[[magical beast]]] ([[[extraterrestrial]]], [[[psionic]]])
+**Init** 9; **Senses** [[[darkvision]]]; **Notice** 35
+**Aura** stench (30 ft., F-DC 23, 10 rounds)
+__Defense__
+**AC** 27, flat-footed 27
+(–1 **Dex**, +19 natural, –1 size)
+**HP** 189 (14d10+112)
+**Fort** +10, **Ref** +8, **Will** +11; -2 save vs. disease
+**Defensive Abilities** [[[all-around vision]]]
+__Offense__
+**Speed** 20 ft. fly 40 ft.
+**Melee** bite +18 (3d6+5), 3 tentacles +18 (1d6+5 plus [[[grab]]])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** 2 eliminator mist weapons (60-ft. cone, poison, F-DC 23, usable every 1d4 rounds), [[[ram]]] +13 (4d6+7)
+**Psi-Like Abilities (ML12th; manifester check +12)**
+3/day—[[[energy adaptation]]] (30 points), [[[inertial barrier]]]
+__Statistics__
+**Str** 20, **Dex** 8, **Con** 22, **Int** 5, **Wis** 15, **Cha** 10
+**Base Atk** +14; **CMB** +20; **CMD** 29 (can’t be tripped)
+**Feats** [[[Diehard]]], [[[Endurance]]], [[[Iron Will]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Acrobatics]]]), [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +22, [[[Perception]]] +25
+**Languages** Krizlor, [[[racial telepathy]]] 100 ft.
+**SQ** zicriform spray
+__Ecology__
+**Environment** any
+**Organization** front (1-3)
+**Treasure Value** 14d6 gp
+__Special Abilities__
+**Eliminator Mist (Ex; acid, poison; Con)** The eliminator mist of the zicriformer can be released from two vents on its body per turn, so long as the areas do not overlap, anywhere in a sphere from the space that it occupies. This breath deals 20 acid damage to objects (F-DC 23 for half) and turns ordinary vegetation and dead [[[animal]]] matter into a thick green ash.
+* **Eliminator Mist**—contact; save F-DC 23 (13 poison damage); 1d4 Con damage for 6 rounds; cure 3 consecutive saves
+**Zicriform Spray (Ex; cold, electricity)** A zicree zicriformer can forgo one or both of its uses of eliminator mist to convert an area destroyed into flora more attractive to the zicree. A loathsome green-and-blue tentacular fungus overgrows all surfaces, glowing a crackling faintly. All beings moving on the surface take 1d4 cold and 1d4 electrical damage for every 10 ft. square they move through. This electricity from this growth affects zicree drones like the repair drone ability of the electroid zicree.
+This growth can be eradicated with channeled or spell-conjured positive or negative energy, and a 50-ft. radius area can be cleared with a rebuke technology spell.
+
+The abhorrent zicriformer is a monstrosity forcefully grown in zicree laboratories by the acquisitive zicree race, for the purpose of turning conquered lands (or those soon to be conquered) into an environment more suitable for the zicree. They are far less intelligent than other breeds, likely due to the poisonous environment that the brain percolates in, or the fact that most zicree are not immune to poison and the masters of the zicriformer do not want it to get any ideas of individuality. Areas conquered by the zicree are turned by the zicriformer into a weird landscape of crackling, twitching growth that swarm over the melted landforms, and even the weather begins to change from the high amounts of static electricity, beginning to be constantly overcast but seldom rainy. Occasionally a zicriformer will be used as a sort of troop carrier, grasping six lesser types in its lower tentacles to a region that needs immediate attention.
+
+Garbled reports from the interior of Azagor speak of swathes of ash-wastes taken over by an eerie fungus-like growth that kills all life that walk on it, and that the weather has changed from occasionally gloomy to constantly overcast. No reports can definitively confirm sightings of hideous brain-shaped creatures floating over the land.
