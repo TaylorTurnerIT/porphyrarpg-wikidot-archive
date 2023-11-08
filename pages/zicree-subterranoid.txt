@@ -1,0 +1,35 @@
+title:Zicree, Subterranoid
+**Zicree, Subterranoid (CR 10)**
+Huge [[[magical beast]]] ([[[extraterrestrial]]], [[[psionic]]])
+**Init** 16; **Senses** [[[darkvision]]], [[[tremorsense]]] 120 ft.; **Notice** 32
+__Defense__
+**AC** 21 flat-footed 19
+(+2 **Dex**, +11 natural, -2 size)
+**HP** 138 (12d10+72)
+**Fort** +10, **Ref** +10, **Will** +8; -2 save vs. disease
+**DR** 5/piercing and slashing; **Resist** acid 5, cold 5, electricity 5, fire 5
+**Weaknesses** light sensitivity
+__Offense__
+**Speed** 20 ft., burrow 20 ft.
+**Melee** bite +16 (2d6+6/18-20), 5 tentacles +14 (1d8+3 plus [[[grab]]])
+**Space** 15 ft.; **Reach** 10 ft. (15 ft. with tentacles)
+**Special Attacks** regurgitate cloud (30 ft. radius hemisphere)
+**Psi-Like Abilities (ML 10th; manifester check +10)**
+Constant—[[[escape detection]]]
+__Statistics__
+**Str** 23, **Dex** 14, **Con** 23, **Int** 10, **Wis** 14, **Cha** 10
+**Base Atk** +12; **CMB** +20; **CMD** 32 (can’t be tripped)
+**Feats** [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Knowledge]]] (dungeoneering) +12, [[[Perception]]] +23;
+**SQ** [[[camouflage]]]
+**Languages** Krizlor, [[[racial telepathy]]] 100 ft.
+__Ecology__
+**Environment** any
+**Organization** solitary
+**Treasure Value** 12d6 gp
+__Special Abilities__
+**Regurgitate Cloud (Ex)** Once per day as a move action, a zicree subterranoid can belch forth a cloud of thick green gas that obscures all sight, including [[[darkvision]]], beyond 5 feet. A creature 5 feet away has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target). Also, all non-zicree must save each round they are in the cloud (W-DC 18) or be confused. Once a victim has made their saving throw they cannot be affected by that subterranoids’ regurgitated cloud for 24 hours.
+
+Another horrendous zicree laboratory creation, a subterranoid has an armored body protecting is large sense-oriented brain, which detects targets through the surrounding rock and earth formations. The subterranoid is used by the zicree forces to deny territory to the enemy like a living minefield, bypass enemy fortifications, mine for resources, and create subterranean complexes for their zicree masters. Barely more intelligent than a lowly drone, subterranoids are content to lurk beneath the earth where they are instructed, to emerge and wreak havoc on enemy troops and intruders. Subterranoids are able to tell friend from foe due to its [[[telepathy]]] with other zicree, and electroid commanders and higher forms direct their actions.
+
+The presence of subterranoids on Porphyra is conjectured from the total disappearance of several Femanx patrols in the northern mountains around the Advent Imperiax; the Triumvirate is currently asking for foreign mercenaries to “map out” the passes in the region to plot the exact locations of whatever is destroying their troops.
