@@ -1,0 +1,48 @@
+title:Racing Snail
+**Racing Snail (CR 2)**
+Large [[[vermin]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]], [[[tremorsense]]] 60 ft.; **Notice** 16
+__Defense__
+**AC** 19, flat-footed 17
+(+2 **Dex**, +8 natural, -1 size)
+**HP** 26 (4d10+4)
+**Fort** +5, **Ref** +3, **Will** +2
+**Immune** emotion, mind, poison
+__Offense__
+**Speed** 10 ft. (special), climb 10 ft.
+**Melee** bite +6 (1d4+3), slam +6 (1d6+3)
+**Ranged** slime rope +5 (usable every 1d6 rounds)
+**Space** 10 ft.; **Reach** 5 ft.
+__Statistics__
+**Str** 16, **Dex** 14, **Con** 12, **Int** 4, **Wis** 12, **Cha** 10
+**Base Atk** +3; **CMB** +6; **CMD** 18 (can’t be tripped)
+**SQ** accelerate, breeding, [[[camouflage]]]
+__Ecology__
+**Environment** forest, urban
+**Organization** solitary plus jockey
+**Treasure Value** none
+__Special Abilities__
+**Accelerate (Ex)** The rhythmic flexing of a jockeyed racing snail’s foot can steadily move the beast to faster and faster speeds. When activated as a full-round action, the snail moves 10 feet on the first round, 20 on the second, up to 50 feet on the 5th and subsequent rounds. Each acceleration requires a Ride check on the jockey’s part equal to 14 plus the rounds of accelerated movement, or the racing snail will “shell out” and crash, being stunned for a round. [[[Athletics]]] checks can be part of this movement, but must be made independently of the Ride checks. [[[Run]]] actions can be applied to any of these movements, but Constitution checks must be made immediately, regardless of whether 12 rounds of “running” have passed. Failure results in a “shell out” and the 1 minute of rest that follows.
+**Breeding (Ex)** Selective breeding of racing snails gives breeders a choice of characteristics for their top racers, and for cavalry breeds. All racing snails possess two bonus feats. The first is [[[Power Attack]]] and the second feat choices include: [[[Dodge]]], [[[Endurance]]], [[[Improved Bull Rush]]], [[[Improved Initiative]]], [[[Improved Overrun]]], [[[Run]]], [[[Toughness]]], and [[[Weapon Focus]]] (slam). Wild racing snails always have [[[Weapon Focus]]] (bite) for their second feat.
+**Slime Rope (Ex)** The protective slime of a racing snail’s foot can be focused into a rope and shot in a 45 degree vector in front of it, up to 60 ft. In the wild, this rope is used by the snail to aid in climbing, but racing snails use it during competitive races; it can be shot once every 1d6 rounds. A racing snail (or any moving target) “roped” by a slower snail loses 10 ft. of speed, while the slower snail gains that speed; this may end up being cumulative, if many snails hit a leader. Ropes decompose in 1d4 rounds. Breaking a rope requires an attack roll against **AC** 10, doing at least 4 points of slashing damage.
+
+Racing snails are domesticated and specially bred specimens of the giant forest snail, an interesting but mostly inconsequential denizen of old growth forests. Racing snails are bred for desirable traits by promoters of the sport, typically the races of gnome, zif, and other gambling-addicted races. The sport emerged from zif breeding the beasts as combat steeds, and indeed, there are some battalions of snail cavalry among the zif, and few gnomish forest clans. In times of peace, bloodlines are preserved through honing them in races in the Snail-Downs, and the sport is catching on in many places. Racing snails are somewhat finicky about their handlers (see Breeding) and are more intelligent than horses, though of a more alien gastropodic mindset. Wild giant snails spend much of their time sifting through the detritus on the floors of old-growth forests, and sometimes can be found hanging from their slime-ropes among the trees. Grippli and boggards claim that they are excellent eating, and there are always a few flesh-buyers at the Downs in case of a particularly nasty “shell-out” (riding accident) or a racing snail owner that has given up on his particular investment.
+
+Racing snails are found primarily in Freeport (in impressive stonework stadiums), the Bulwark of the Halfling Nations (in quaint gnomish woodland arenas) and Tuthon, the homeland of the molluscoid zif. They are used as cavalry in the latter two nations (by gnomes and zif, respectively) and the wild version of the giant snail is found anywhere there is old growth forest, such as Californ, the Forest of Gora, the Gaspwood, and the Great Green.
+-----
+**Additional Rules for Snail Racing**
+The following rules will be useful when attending- or perhaps participating- in a race at the Snail-Downs. The sport is especially loved by gnomes and zif.
+
+**“Boxing”:** Physical altercation between racing snails is called “boxing” in the sport, and is extremely crowd-pleasing. Slam attacks are acceptable, though biting (with rasping tongue) or strikes with the ankus are grounds for disqualification, if observed (though a successful Bluff [feint] check will conceal this). A snail down to 8 **HP** or less will disengage from racing.
+
+**Course Design:** Snail racing tracks (called Downs) are typically in wooded clearings, garbage dumps, or occasionally designed tracks on cobbled stone. A circuit is usually 500 ft., with interesting, climbable obstacles placed on it by the race promoters.
+
+**Critical Rope Hits:** A natural 20 with a slime rope attack hits the jockey of the snail, and he must make a DC 24 Ride check or be yanked from his saddle, thrown 10 ft. (20 ft. if at full speed) taking appropriate damage and leaving him prone until the rope dissolves.
+
+**“Doping”:** Using magic to augment the abilities of racing snails is strictly forbidden, and indeed is seems impossible to make a snail take a potion, and they are immune to drugs and poisons. Routine detect magic spells are cast before and after a race, though there are always rumors…
+
+**Qualifications to Jockey a Racing Snail:** To control one of these noble beasts requires at least 1 rank in [[[Knowledge]]] (nature), Handle Animal, and Ride. A DC 14 [[[Handle Animal]]] check must be made when meeting a racing snail to see if jockey and steed are compatible. Failure usually gets a slime rope to the face.
+
+**Tools of the Trade:** A racing snail requires an [[[exotic racing saddle]]], regalia of the snail’s owner or sponsor, and a snail-goad, called an ankus by some purists. These snail-goads do slashing damage instead of piercing, and serve double duty by guiding the racing snail, and cutting away any debilitating slime-ropes of competitors. They are otherwise as the listed weapon, ankus.
+
+**Track Betting:** Racing snail track odds are horribly complicated. A typical field of 4 snails will have the following default odds, calculated in order, roll d10: Favorite (4 out of 10: pays 2:3), Even (3 out of 10, pays 1:1), Dark Slug (2 out of 10, pays 2:1) and Long Shot (1 out of 10: pays 3:1). If a PC is a jockey, all bets are off…
