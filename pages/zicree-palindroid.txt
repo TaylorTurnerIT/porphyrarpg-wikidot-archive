@@ -1,0 +1,39 @@
+title:Zicree, Palindroid
+**Zicree, Palindroid (CR 9)**
+Large [[[aberration]]] ([[[psionic]]], [[[zicree]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 25
+__Defense__
+**AC** 22, flat-footed 19; **PR** 25
+(+10 natural, +3 **Dex**, -1 size)
+**HP** 105 (10d8+60)
+**Fort** +6, **Ref** +7, **Will** +10; -2 save vs. disease
+**DR** 10/piecing; **Defensive Abilities** collective mind, palindromic reflexes; **Immune** acid; **Resist** cold 5, electricity 5
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +11 (1d8+5 plus poison), 3 tentacles +12 (1d6+5 plus 1d6 ectoplasmic acid)
+**Ranged** ectoplasmic acid +9 (2d6 acid)
+**Special Attacks** alien scream (W-DC 20), ectoplasmic acid
+**Psi-Like Abilities (ML 10th; manifester check +13)**
+At-will—[[[detect psionics]]], [[[battlesense]]]
+3/day—[[[ectoplasmic cocoon]]] (R-DC 18), [[[ectoplasmic form]]], [[[ectoplasmic grapnel]]]
+1/day—[[[ectoplasmic shambler]]], [[[psionic blast]]] (W-DC 18)
+__Statistics__
+**Str** 20, **Dex** 16, **Con** 18, **Int** 16, **Wis** 14, **Cha** 16
+**Base Atk** +7; **CMB** +13; **CMD** 26
+**Combat Maneuvers** can’t be bull rushed, dragged, repositioned or tripped; +4 [[[grapple]]]
+**Feats** [[[Ability Focus]]] (alien scream), [[[Improved Initiative]]], [[[Lightning Reflexes]]],  [[[Toughness]]], [[[Weapon Focus]]] (tentacles)
+**Skills** [[[Athletics]]] +18, [[[Intimidate]]] +16, [[[Knowledge]]] (dungeoneering) +13, [[[Knowledge]]] (engineering) +16, [[[Perception]]] +15, [[[Profession]]] (combat engineer) +12, [[[Survival]]] +15
+**Languages** Aklo, Femanx, Krizlor, Xenarch; [[[racial telepathy]]] 100 ft.
+**SQ** fibroid construction
+__Ecology__
+**Environment** void
+**Organization** command (1 plus 2 battalions), research team (1 plus 2 mentoids)
+**Treasure Value** 4,250 gp (technology, psionic items)
+__Special Abilities__
+**Ectoplasmic Acid (Psi; acid)** The transdimensional slime produced by a palindroid zicree allows its tentacle attacks to hit incorporeal targets, and ensures that a target hit by its tentacle attacks or ectoplasmic acid ranged attack takes damage for 1d4 rounds after the initial attack.
+**Palindromic Reflexes (Ex)** The quasi-symmetrical body and brain of a palindroid zicree enable it to invert itself, as an immediate action, to avoid unwanted physical contact. They are immune to [[[bull rush]]], drag, reposition and trip maneuvers, and gain a +4 bonus to resist a [[[grapple]]].
+**Palindroid Poison (Ex; Con)** Bite—injury; save F-DC 19 (9 poison damage); 1 Str for 6 rounds; cure 2 consecutive saves.
+
+The grotesquely logical palindroid is the pinnacle of the zicree racial invasion force, a single-minded being able to think on many levels of military, interdimensional, biological and geophysical realities, to bring about the will of the inscrutable zicree megaminds, somewhere deep in space. Palindroid differ from many leaders of evil conquering forces because they think through all of the multiple possibilities of their actions, confirming them with mentally superior mentoids and conferring with the platoon commanders in the field to make confident decisions, Their plans are slow but inexorable, to account for both sides of the issue. They make a disgusting sight, dripping psionic ectoplasm and reversing their stance to see all sides of the battlefield, and those that have met them in a zicree laboratory and lived to tell the tale speak of the calm, pure humanoid voice that the horrors use when describing what their cephalapoid minions will do to them, all in the name of the Zicree.
+
+Few have seen or can conceive of a palindroid, save one nearly-mad orc rogue who somehow slipped through his bonds from a zicree troop carrier exploring Azagor, in the Ash Wastes. Though his intelligence may be valuable, few of his fellow believe him…
