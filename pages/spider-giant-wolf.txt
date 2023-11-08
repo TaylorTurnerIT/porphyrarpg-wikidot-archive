@@ -1,0 +1,29 @@
+title:Spider Giant Wolf
+**Spider, Giant Wolf (CR 4)**
+Large [[[vermin]]]
+**Init** 12; **Senses** [[[darkvision]]], **tremorsense** 60 ft.; **Notice** 12
+__Defense__
+**AC** 16, flat-footed 14
+(+2 **Dex**, +5 natural, -1 size)
+**HP** 45 (6d8+18)
+**Fort** +8, **Ref** +4, **Will** +4
+**Immune** emotion, mind
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +5 (1d8 plus poison)
+**Special Attack** death swarm
+__Statistics__
+**Str** 15, **Dex** 15, **Con** 16, **Int** —, **Wis** 14, **Cha** 2
+**Base Atk** +4; **CMB** +7; **CMD** 19 (31 vs. trip)
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** any
+**Organization** solitary or pair
+**Treasure Value** 6d6 gp
+__Special Abilities__
+**Death Swarm (Ex)** Adult giant wolf spiders carry their young on their backs. When the adult dies the spider children transform into two independent spider swarms to attack foes.
+**Poison (Ex; Con)** Bite—injury; save Fort DC 16 (6 poison damage); 1d2 Dex for 4 rounds; cure 1 save.
+
+Wolf spiders are excellent hunters, who do not spin webs. They carry their young on their abdomens.
+
+Giant wolf spiders can be found in any non-arctic habitat on Porphyra from the darkest tunnels of the Underdeep to the hottest deserts of Siwath.
