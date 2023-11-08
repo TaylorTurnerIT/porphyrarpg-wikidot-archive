@@ -1,0 +1,39 @@
+title:Sea Serpent, Brine
+**Sea Serpent, Brine (CR 14)**
+Huge [[[dragon]]] ([[[aquatic]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 30
+__Defense__
+**AC** 29, flat-footed 28
+(+2 **Dex**, +1 dodge, +18 natural, -2 size)
+**HP** 200 (16d12+96)
+**Fort** +16, **Ref** +14, **Will** +11
+**Immune** paralysis, sleep
+__Offense__
+**Speed** swim 40 ft.
+**Melee** bite +20/+20/+15/+15 (2d6+7/18-20 plus [[[grab]]] plus poison)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[breath weapon]]] (50 ft. cone, 10d8 acid; R-DC 24; 8/day), [[[constrict]]] (2d6+7), [[[iterative attacks]]] (bite)
+__Statistics__
+**Str** 21, **Dex** 15, **Con** 23, **Int** 7, **Wis** 13, **Cha** 14
+**Base Atk** +16; **CMB** +23; **CMD** 35 (can’t be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Fast Swim]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +24, Diplomacy +21, [[[Intimidate]]] +21, [[[Perception]]] +20
+**Languages** Aquan, Draconic
+__Ecology__
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 30,000 gp
+__Special Abilities__
+**Breath Weapon (Ex; acid; Con)** The brine sea serpent must wait at least 1 minute before it can use this breath weapon again, as it takes time to replenish its sodium supply.
+**Poison (Ex; poison; Con)** Injury—bite; save Fort DC 24 (14 poison damage); 1d3 Str for 6 rounds; cure 2 saves
+
+This serpentine creature is about 20 feet long, nose to tail, with two sets of large flippers and a wide body. A finned crest runs the length of its back, head to tail. The body is dark blue with a lighter underbelly, often tinged with rust or green highlights.
+
+The brine sea serpent is a relatively stupid and aggressive predator of the deeps, and is the only sea serpent with a breath weapon.
+
+The brine serpent lives in cave lairs on the ocean floor, where it maintains a hoard much like a dragon. It often lives in seas known for their stormy conditions, since it enjoys feeding on humans capsized from boats. Sometimes it even attacks ships directly if it is hungry. It also searches sunken ships for objects of interest to add to its hoard. The eyes of a brine serpent are small, but it possesses large ears, and has exceptional hearing.
+
+Against lone prey, the brine serpent likely closes and attacks with its bite. When confronting larger groups it uses this breath weapon first — the brine sea serpent has a special organ that harvests sodium from seawater and stores it in concentrated form in a gland in its cheek. It generally avoids constricting attacks unless attacking large opponents that do not die from its poisonous bite.
+
+The brine sea serpent may also use the constriction attack against small sea vessels if it is very hungry.
