@@ -1,0 +1,35 @@
+title:Umbral Angler
+**Umbral Angler (CR 7)**
+Huge [[[aberration]]] ([[[extraplanar]]])
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 23
+**Aura** shadow 15 ft.
+__Defense__
+**AC** 19, flat-footed 18
+(+1 **Dex**, +10 natural, -2 size)
+**HP** 115 (10d8+70)
+**Fort** +8, **Ref** +4, **Will** +9
+__Offense__
+**Speed** 20 ft., fly 20 ft., swim 20 ft.
+**Melee** bite +14 (3d6+14 plus [[[grab]]]), 3 tentacles +12 (1d8+4 plus [[[grab]]])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** lure, [[[swallow whole]]] (3d6+14, AC 15, HP 11)
+__Statistics__
+**Str** 28, **Dex** 12, **Con** 20, **Int** 3, **Wis** 14, **Cha** 10
+**Base Atk** +7; **CMB** +18; **CMD** 29 (cannot be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Eldritch Claws]]], [[[Improved Initiative]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Toughness]]]
+**Skills** [[[Perception]]] +21, [[[Stealth]]] +12
+**Languages** Aklo
+__Ecology__
+**Environment** [[[Realms Between]]] ([[[Shadow Plane]]])
+**Organization** solitary
+**Treasure Value** 2,600 gp
+__Special Abilities__
+**Shadow Aura (Ex; darknesss)** Umbral anglers naturally exude darkness in a 15 ft. radius, a nonmagical adaptation that they have developed on the transitional Plane of Shadow and use wherever they hunt. They can suppress this aura as a free action.
+**Lure (Ex)** Umbral anglers lure their prey within striking range with a transparent tentacle with a light-generating organ on the end of it. It can create any color or pattern of light, and the tentacle it is attached to can only be observed with a DC 24 [[[Perception]]] check.
+
+Strange parallels in development of creatures can puzzle the wisest naturalist, and there are some that believe that the umbral angler is simply a coincidental example of an extraplanar being resembling a mundane material one. This massive being enthusiastically hunts game, travellers and livestock. On its native plane, ‘anglers prey on d’ziriak and lurk near planar portals, but on the Porphyra they have adapted to many different terrains and climates. Umbral anglers fly by generation of gases in their bodies, directing themselves with flippers, but rest among deadfalls, in pits and holes underground, among barrels in a warehouse, or even disguise themselves as low hillocks. Once prey has been killed or swallowed, the ‘angler slowly rises out of combat’s way, and finds a quiet place to chew and digest.
+
+All hunting umbral anglers are female, and can be encountered in smaller sizes then that presented here, which is full-grown. Tiny males attach themselves parasitically to the female, and appear as large hairy warts; several males will do so at the same time, and their hairy tentacles change color to help the hunting female [[[camouflage]]] herself. Tiny, small and medium-sized umbral anglers can be seen hunting prey smaller than themselves, usually in forests or lonely swamps, where females lay their clutches of eggs.
+
+Umbral anglers have migrated to Porphyra through thin dimensional barriers in the Tuthon Barony and the Wall of Sleep, and are menaces in the forested hill country in both nations. Fetchlings claim that umbral angler, cooked properly, can feed a village very well for a week.
