@@ -1,0 +1,41 @@
+title:Starfallen Inquisitor
+**Starfallen Inquisitor (CR 11)**
+Otherworldly cleric creature
+Medium [[[monstrous humanoid]]] ([[[extraterrestrial]]])
+**Init** 15; **Senses** [[[darkvision]]], [[[voidsense]]]; **Notice** 31
+__Defense__
+**AC** 25, flat-footed 24 ; **SR** 29
+(+1 **Dex**, +14 natural)
+**HP** 119 (14d10+42)
+**Fort** +7, **Ref** +10, **Will** +15; -2 vs. disease
+**Defensive Abilities** otherworldly mind
+__Offense__
+**Speed** 30 ft., fly 10 ft.
+**Melee** slam +15/+15/+10 (2d6 plus mark of the Starfallen)
+**Special Attacks** channel energy (7/day; 7d6; W-DC 21), orb of idolatry (W-DC 21)
+**Spells Known (CL 11th; caster check +19)**
+5th—[[[greater command]]] (W-DC 20)
+4th—[[[flame strike]]] (R-DC 18), [[[greater interrogation]]] (F-DC 19)
+3rd—[[[aura sight]]], [[[dispel magic]]]
+__Statistics__
+**Str** 11, **Dex** 13, **Con** 13, **Int** 17, **Wis** 19, **Cha** 19
+**Base Atk** +14; **CMB** +14; **CMD** 25
+**Feats** [[[Ability Focus]]] (orb of idolatry), [[[Combat Casting]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Spell Focus]]] (Enchantment, Necromancy), [[[Toughness]]]
+**Skills** [[[Diplomacy]]] +18, [[[Intimidate]]] +18, [[[Knowledge]]] (religion) +17, [[[Perception]]] +23, [[[Profession]]] (techonology) +20, [[[Stealth]]] +18, [[[Survival]]] +23
+**Languages** Terran; [[[telepathy]]] 100 ft.
+**SQ** faith (Najim), [[[no breath]]]
+__Ecology__
+**Environment** void
+**Organization** solitary, coven (2-5), cabal (2-7) or cult (11-20)
+**Treasure Value** 7,000 gp
+__Special Abilities__
+**Mark of the Starfallen (Su; mind; Cha)** When a starfallen inquisitor touches a living, corporeal creature the creature suffers 1d4 points of damage and must succeed at a Will save (DC 21) or be affected as per a [[[dominate person]]] spell at caster level 11th. A creature thus dominated retains the mark of the Starfallen; a star-shaped, bulbous scar that otherwise works as a magic glyph.
+**Orb of Idolatry (Su; mind; Cha)** As a full-round action, a starfallen inquisitor may cause its one eye to blaze and shine with an orange-red glow. Any living, intelligent creature within 30 feet of this reddish glow must succeed at a Will save (DC 23) or become affected by [[[charm monster]]] spell with a permanent duration.
+**Otherworldly Mind (Ex; mind; Cha)** Any creature attempting to contact a starfallen inquisitor’s mind or read its thoughts with a divination spell or similar ability must succeed at a DC 21 Will save or be overwhelmed by the alien thoughts in the creature’s mind. Those who fail take 1d6 points of nonlethal damage and are confused for 1d6 rounds, and the divination effect immediately ends.
+**Cleric Creature** Starfallen inquisitors possess the [[[cleric creature]]] template. Each starfallen inquisitor may channel either positive or negative energy.
+
+In the unreachable depths of space live beings analogous to ones commonly found in the world, but which are in no way similar. These beings live on worlds where, instead of millions of man-sized sentient creatures, there are a few dozen titanic beings, godlike to our perceptions. It is said that one came to the terrestrial world, to assume lordship over the puny ants that lived there- but was waylaid by the young gods of that place, and imprisoned deep underground. This Being’s will was not completely stilled though, and has flung itself out into the comforting Outer Void to find servants and solace. Its will and rage found purchase in a few humanoids, which became Its star inquisitors, who range the void, growing in number and power. Someday, their twisted prophesies say, they will touch down on the dirt below to restore their erstwhile master to Its dark glory. It is likely that those they enslave with their power are eventually and gruesomely transformed into more of their number.
+
+Starfallen inquisitors are greatly in tune with the slumbering mind of their patron, and have spell powers to match
+
+Starfallen inquisitors personify and embody the will of Najim, the Starfallen, would-be ally of the Elemental Lords of Porphyra, but ambushed and imprisoned by the New Gods Linium and Kamus, just after The Calling, a thousand years ago. They roam the orbits of Porphyra, assimilating those who are curious about the outer spaces. As cults of Najim grow in power, they will likely seek to make contact with these extraterrestrial beings, and they may begin to be encountered on Porphyra, as well as above it. Starfallen inquisitors are usually served by at least one emissary of Najim.
