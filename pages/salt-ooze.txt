@@ -1,7 +1,7 @@
 title:Salt Ooze
 **Salt Ooze (CR 4)**
 Huge [[[ooze]]]
-**Init** 5; **Senses** **tremorsense** 60 ft.; **Notice** 11
+**Init** 5; **Senses** [[[tremorsense]]] 60 ft.; **Notice** 11
 **Aura** desiccation (10 ft.; F-DC 20)
 __Defense__
 **AC** 7, flat-footed 7
