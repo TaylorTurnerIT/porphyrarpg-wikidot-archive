@@ -1,0 +1,41 @@
+title:Shadowcat
+**Shadowcat (CR 8)**
+Large [[[magical beast]]] ([[[psionic]]])
+**Init** 17; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 27
+__Defense__
+**AC** 22, flat-footed 19
+(+3 **Dex**, +10 natural, -1 size)
+**HP** 133 (14d10+56)
+**Fort** +13, **Ref** +12, **Will** +4
+**Immune** light; **Resist** fire 10
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +20 (1d8+7/18-20 plus [[[grab]]]), 2 claws +20 (1d6+7)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +20, 1d6+7)
+**Psi-Like Abilities (ML 10th; manifester check +11)**
+At will—[[[cloud mind]]] (W-DC 15), [[[concealing amorpha]]], [[[control light]]]
+__Statistics__
+**Str** 25, **Dex** 16, **Con** 18, **Int** 13, **Wis** 11, **Cha** 12
+**Base Atk** +14; **CMB** +22; **CMD** 35 (39 vs. [[[trip]]])
+**Combat Maneuvers** +4 [[[grapple]]], +4 [[[sunder]]]
+**Feats** [[[Critical Refocus]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Psionic Fist]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +20, [[[Perception]]] +17, [[[Stealth]]] +26
+**SQ** chameleon
+**Languages** Common, Sylvan
+__Ecology__
+**Environment** forest, hills, mountains
+**Organization** solitary, pair, or pack (4-9)
+**Treasure Value** none
+__Special Abilities__
+**Chameleon (Su)** Shadowcats gain a +10 racial bonus to [[[Stealth]]] checks due their natural ability to blend into their surrounding environment.
+
+Shadowcats are known by many names, including ghost cat, gato del diablo, forest spectres, and other similar monikers because they appear to attack from nowhere. Tribal legends say that you can only catch a glimpse of the shadowcats just before it sinks its fangs into your throat. Shadowcats are large feline creatures that resemble black panthers but average 9 to 10 feet in length and weigh around 600 lbs. They have gold eyes and dark, nearly black coats that change colors to match its surroundings. They are carnivorous creatures with a taste for large game [[[animal]]]s (unfortunate and stupid adventurers should be considered game [[[animal]]]s), and they often found lie in wait for their prey on large tree limbs. To bring down extremely large prey, they often cooperate with one another.
+
+Shadowcats use their chameleon abilities to [[[camouflage]]] themselves while they lie in wait for their prey to come within striking distance. Their highly refined sense of smell alerts them to the presence of approaching food.
+
+Once it spots its quarry, a shadowcats uses its psionic ability to turn invisible. As soon as the cat strikes and becomes visible, it switches to its psionic displacement ability to reduce the risk of being struck by its target. Packs of shadowcats often work together to bring down large quarry. Usually, one cat distracts the prey by allowing itself to be seen from a distance. While the prey focuses on the decoy, the other shadowcats simultaneously attack the prey from one or more sides. The visible cat only joins in on the kill if necessary.
+
+Shadowcats dwell as solitary creatures, in mated pairs, or as a part of a larger pack of four to nine creatures. Because of the cats’ size and food requirements, it is rare to encounter packs with more than nine members. A single alpha female, who generally has one main male consort and one or two stringers (in case the her consort is killed), dominates the pack. Mating occurs once a year and produces one or two cubs, although triplets do occasionally occur. The big cats are territorial by nature, and their territory spans several miles.
+
+Shadowcats are highly intelligent and often use the terrain to their attack advantage. Even when at rest, they choose high hills or tall trees to gain better leverage.
