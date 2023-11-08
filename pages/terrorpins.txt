@@ -1,0 +1,31 @@
+title:Terrorpins
+**Terrorpins (CR 12)**
+Large [[[construct]]]
+**Init** 18; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 29, flat-footed 9
+(+20 natural, -1 size)
+**HP** 148 (16d10+60)
+**Fort** +5, **Ref** +8, **Will** +5
+**DR** 10/fire-forged steel; **Immune** construct traits
+**Weakness** steam-powered
+__Offense__
+**Speed** 30 ft.
+**Melee** claws +21/+21/+16/+16 (1d8+9 plus 2d6 fire)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[iterative attacks]]] (claws), [[[powerful blows]]] (claws), steam breath (F-DC 18; 4d6 fire plus concealment; 8/day), [[[rend]]] (2 claws, 1d8+12)
+__Statistics__
+**Str** 22, **Dex** 18, **Con** —, **Int** —, **Wis** 10, **Cha** 11
+**Base Atk** +16; **CMB** +22; **CMD** 32
+**Feats** [[[Improved Initiative]]]^^B^^, [[[Vital Strike]]]^^B^^
+__Ecology__
+**Environment** ruins, urban
+**Organization** solitary or brotherhood (2-4)
+**Treasure Value** none
+__Special Abilities__
+**Steam Breath (Su; Con)** As a full-round action, terrorpins can create a cloud of super hot steam in a 10-ft. radius around them. This cloud deals 4d6 points of fire damage (F-DC 18 save; halves) and create a fog cloud effect around them that lasts for 10 rounds. 
+**Steam-Powered (Ex)** Terrorpins are designed as steam-powered constructs. They require maintenance and regular access to coal to maintain their function. Steam-power gives them increased Dexterity and two bonus feats. A spell with the cold descriptor of at least 3rd level will disrupt their systems and slow them down (as per the spell [[[slow]]] for 1d6 rounds). When slowed they also lose access to their bonus feats.
+
+When the dwarves of Porphyra turned their backs on the [[[Lord Grunzol Firestorm]]], and took to the worship of Ferrakus, clan elders knew there would be consequences. In the aftermath of the NewGods war, dwarven communities have found themselves under near constant siege by aberrant creatures from deep in the Underdeep. To help defend their strongholds, the dwarven clergy of Ferrakus endeavored to create new constructs, such as the terrorpins, to help with both mining operations and defense of their strongholds. The method of construction and maintenance of these constructs has been devised and held by elders and priests, and they are always aware of how much coal must be mined and kept in reserve to keep them running. Water, an even more precious resource, is very important to have nearby, as well. Powerful sigils and enchantments are woven into their thick metal hides, imbuing them with strength and speed, given by the marriage of air, fire, earth and water.
+
+Terrorpins are territorial guardians who will immediately attack any aberration nearing dwarven territory. They are programmed to act reasonably and will not abandon their posts to pursue creatures outside their stronghold. Dwaven clans often paint clan markings on their terrorpins in red, blue, orange, or purple paint.
