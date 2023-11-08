@@ -1,0 +1,33 @@
+title:Sleet Dragon
+**Sleet Dragon (CR 5)**
+Large [[[outsider]]] ([[[elemental]]], [[[water]]])
+**Init** 14; **Senses** [[[darkvision]]], [[[heatsense]]]; **Notice** 11
+__Defense__
+**AC** 18, flat-footed 14
+(+4 **Dex**, +5 natural, -1 size)
+**HP** 59 (7d10+21)
+**Fort** +8, **Ref** +9, **Will** +3
+**Defensive Abilities** sleet cloud; **Immune** cold, elemental traits
+__Offense__
+**Speed** 30 ft., swim 30 ft.
+**Melee** bite +9 (2d6+3 plus 1d6 cold), 2 claws +9 (1d6+3 plus 1d6 cold and [[[grab]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[chill]]] (1d6 cold), [[[constrict]]] (1d6+3 plus 1d6 cold)
+__Statistics__
+**Str** 16, **Dex** 19, **Con** 16, **Int** 7, **Wis** 13, **Cha** 14
+**Combat Manuevers** +4 [[[grapple]]]
+**Base Atk** +7; **CMB** +11; **CMD** 25 (29 vs. [[[trip]]])
+**Feats** [[[Cleave]]], [[[Improved Natural Attack]]] (bite), [[[Power Attack]]], [[[Vital Strike]]]
+**Skills** [[[Athletics]]] +13, [[[Escape Artist]]] +14, [[[Intimidate]]] +13, [[[Stealth]]] +10
+**Languages** Auran, Aquan
+__Ecology__
+**Environment** **Realms Within** ([[[Oceanus]]])
+**Organization** solitary or storm (2-7)
+**Treasure Value** 1,550 gp
+__Special Abilities__
+**Heatsense (Ex)** A sleet dragon can sense the presence of creatures with 120 ft. whose temperature differs significantly from their surroundings, as though they had [[[blindsight]]].
+**Sleet Cloud (Su)** The perpetual rolling cloud of sleet and fog that surrounds the sleet dragon gives it concealment against ranged attacks.
+
+Though normally called dragons, these dangerous serpent-like beings are actually elementals and originate from the border of the Elemental Planes of Air and Water. Summoning or calling a sleet dragon is relatively easy, as they desire constant movement and new victims to clutch and freeze; they are typically called during foul weather such as blizzards, sleet, and hailstorms. Indeed, a violent hailstorm sometimes opens a crack between the dimensions that sleet dragons prowl the planar veil for, and occasionally one can make the crossing unbidden. As temperamental as the weather systems that accompany them wherever they go, sleet dragons require a strong master, typically one that is immune to cold. They are violent and destructive above the water and below it.
+
+Sleet dragons were and are a particular favorite companion of ice giants, those scourges of the maritime reaches. Though not large enough for those giants to use as a mount, sleet dragons enjoy serving ice giants as “hounds”, scouting, guarding, and even drawing crude sleds, typically in groups of four or six. Undine wizards practicing the elemental water arcane school of magic (known as the Arlia Cabal) can call forth sleet dragons using ritual magic.
