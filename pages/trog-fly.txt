@@ -1,0 +1,28 @@
+title:Trog Fly
+**Trog Fly (CR 2)**
+Medium [[[vermin]]]
+**Init** 13; **Senses** [[[blindsense]]] 30 ft..; **Notice** 10
+__Defense__
+**AC** 17, flat-footed 14
+(+3 **Dex**, +4 natural)
+**HP** 22 (4d8+4)
+**Fort** +5, **Ref** +4, **Will** +1
+**Immune** emotion, mind
+__Offense__
+**Speed** 20 ft., climb 20 ft., fly 60 ft.
+**Melee** slam +5 (1d4+2 plus knock prone)
+**Space** 5 ft.; **Reach** 15 ft.
+__Statistics__
+**Str** 14, **Dex** 16, **Con** 13, **Int** —, **Wis** 10, **Cha** 8
+**Base Atk** +3; **CMB** +5; **CMD** 18 (26 vs trip)
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** underground
+**Organization** mating swarm (5-20)
+**Treasure Value** none
+__Special Abilities__
+**Knock Prone (Ex; Str)** Targets hit by the leg slam attack of a trog fly in the surprise round, or without being able to see the trog fly itself (not possessing [[[darkvision]]], for example) will be knocked prone if they fail a DC 14 Reflex save.
+
+Trog flies, named so for the same reasons as the reptilian race of troglodytes, as they dwell in deep caverns beneath the surface. Some scholars who know of their existence claim that they are the only true fliers that never leave the subterranean depths. Trog flies are the adult form of the species, the immature larvae dwelling in shallow running water or pools fed from the surface above. Trog flies do not eat, but fly gracefully through their home caverns feeling their way with 15 foot long segmented legs, contacting the surface regularly. Moving through a cavern with a mating swarm, which is active for about 3 months a year, is dangerous, with many long legs sweeping the cavern floor and walls, capable of knocking a traverser flat, or into a nearby cold-water pool. Trog flies, their eggs and larvae are an important food source in the very deep underground depths, though they are typically deeper and more remote, not near any large communities.
+
+The extreme depths of Creeper’s Rift are home to many colonies of trog flies, though they can be found anywhere in the Underdeep where water seeps down from the surface, and caves go very deep. They are a food source for the reptilian race of troglodytes in their various forms, and it is a troglodyte rite of passage to traverse a cavern full of the mating adults without being stuck by the sweeping legs, and return to the group, a proven adult.
