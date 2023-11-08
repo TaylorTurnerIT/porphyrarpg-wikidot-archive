@@ -1,0 +1,29 @@
+title:Whalecroc
+**Whalecroc (CR 17)**
+Colossal [[[animal]]]
+**Init** 14; **Senses** [[[see in blackness]]]; **Notice** 41
+__Defense__
+**AC** 28, flat-footed 28
+(+26 natural, -8 size)
+**HP** 351 (26d8+234)
+**Fort** +24, **Ref** +15, **Will** +10
+__Offense__
+**Speed** 30 ft., swim 60 ft.
+**Melee** bite +29 (4d8+27/18-20 plus [[[grab]]]), 2 claws +29 (2d6+18/18-20)
+**Space** 30 ft.; **Reach** 30 ft.
+**Special Attacks** [[[burst of speed]]] (x4), [[[death roll]]] (4d8+27 plus trip), [[[fast swallow]]], [[[powerful blows]]] (bite), [[[swallow whole]]] (4d8+18; AC 23; HP 35), [[[trample]]] (2d6+9; R-DC 41)
+__Statistics__
+**Str** 46, **Dex** 10, **Con** 28, **Int** 2, **Wis** 14, **Cha** 10
+**Base Atk** +19; **CMB** +45; **CMD** 55 (67 vs. trip)
+**Combat Maneuvers** +4 [[[grab]]], [[[overrun]]], [[[sunder]]], [[[trip]]]
+**Feats** [[[Bleeding Critical]]], [[[Cleave]]], [[[Improved Critical]]], [[[Improved Critical]]] (bite, claws), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Lunge]]], [[[Power Attack]]], [[[Rending Claws]]], [[[Skill Focus]]] ([[[Athletics]]]), [[[Staggering Critical]]], [[[Vital Strike]]]
+**Skills** [[[Athletics]]] +53, [[[Perception]]] +31
+**SQ** [[[camouflage]]], [[[hold breath]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 26d6 gp
+
+The gigantic beast simplistically called a whalecroc by seafarers and shore-dwellers who chance to see one, may be one of the biggest non-dinosaurian reptiles in existence. A whalecroc, enormous though it is, closely resembles its normal-sized kin, except for the eight paddle-like flippers that it possesses, These massive clawed limbs, which enable it to travel quickly and far in deep aquatic environments, superficially resemble those of the giant cetaceans. These are not true flippers as its ‘whale’ descriptor would imply, such a name-adjective being applied mostly because of its size, which approximates that of adult sperm whales. These massive crocodilians measure up to 70 feet long, including the tail, with a claw-flipper-span nearly equal to that. They can tangle with most any denizen of the deep, being able to hold their breath for over 2 hours at a time. They prefer to hunt seals and small whales and keep the seas south of the Brown Coast relatively shark-free.
+
+Little is known of its reproductive cycle or lairing behaviour, though they do come on land at certain times of year, possibly to lay eggs. These are dangerous times for coastal inhabitants, who keep track in a primitive fashion and call it “Time of the Bellowing Claw” after the horribly loud calls that a whalecroc makes doing whatever it does in the swampy shore-marshes. No one is quite willing to get close enough to find out.
