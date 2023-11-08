@@ -1,0 +1,35 @@
+title:Stalactaur
+**Stalactaur (CR 6)**
+Large [[[magical beast]]]
+**Init** 12; **Senses** [[[see in blackness]]], [[[scent]]]; **Notice** 11
+__Defense__
+**AC** 18, flat-footed 15; +4 vs. AoO
+(+2 **Dex**, +1 dodge, +6 natural, -1 size)
+**HP** 76 (8d10+32)
+**Fort** +10, **Ref** +8, **Will** +5
+**Special Defenses** absorb light; **Immune** radiant
+__Offense__
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +13 (2d6+5 plus [[[grab]]]), tail slap +13 (1d8+5/19-20)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** flashing spikes, slashing tail
+__Statistics__
+**Str** 20, **Dex** 15, **Con** 18, **Int** 3, **Wis** 12, **Cha** 2
+**Base Atk** +8; **CMB** +14; **CMD** 26 (30 vs. trip)
+**Feats** [[[Dodge]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +13, [[[Stealth]]] +9
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** underground
+**Organization** solitary
+**Treasure Value** 1,000 gp
+__Special Abilities__
+**Absorb Light (Su)** The crystals that make up a stalactaur draw ambient light into them creating constant blackness within a 60 ft. radius of them. All creatures with normal vision or [[[low-light vision]]] suffer a -4 penalty to resist the stalactaur’s flashing spikes, creatures with [[[darkvision]]] suffer a -2 penalty, and creatures with see in blackness suffer no penalty.
+**Flashing Spikes (Su; light; Con)** As a swift action, a stalactaur suppress its spikes ability to absorb light and cause them to flash a brilliant light. All seeing creatures within 30 ft. of the stalactaur must make a Fortitude save (DC 18), or become blinded for the next 1d3 rounds. A stalactaur can use this ability once every other round.
+**Slashing Tail (Ex)** Stalactaurs are able to control their slashing tails with unnatural ease. Their tail slap is always treated as a primary attack that deals slashing damage. It threatens a critical hit on rolls of 19-20.
+
+Deep within the bowels of the earth there are regions of utter darkness, darkness so great even the most powerful magics struggle to illuminate the area. Within these dark places, among brackish pools of water and twisting spires of stalagmites, stalactaurs hunt their prey. Omnivorous, they will devour any creature of their size or smaller, but they are not impulsive creatures. Patient hunters, they will stalk prey for miles through the unending darkness hoping to isolate individuals before attacking.
+
+Stalactaurs lay in wait among stalagmites or cling to cave ceilings among stalactites for unsuspecting prey. When the time is right they attempt to blind their prey with their flashing spikes before slashing them with its tail and tearing them to pieces in its snapping jaw.
+
+Stalactaurs are the bane of gnomes that mine for ore in the Creepr’s Rift as many anthracite deposits needed for the Clockwork Lands have been abandoned due to the arrival of stalactaurs. In the Pygmy Lands, stalactaurs emerge from underground caves to hunt dromite, grippli, goblins, and kobolds who get lost in the jungle. Some drow castes send their youth into stalactaur territory as a rite of passage into adulthood. Many drow do not survive the experience but the castes that send just see this as confirmation of their lack of fitness to be called drow. The dwarf clans of Nor-Du-Mag place value on stalactaurs, as their spikes can be hollowed out and polished to make luminous drinking horns.
