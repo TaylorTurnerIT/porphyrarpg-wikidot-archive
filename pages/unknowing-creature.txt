@@ -1,0 +1,59 @@
+title:Unknowing Creature
+**Unknowing Creature**
+A creature that dies unexpectedly and quickly rises from the grave as an undead monstrosity may not even realize that its mortal life has ended. Such is that curse of those creatures referred to by adherents of the Black Crow as the unknowing.
+
+**Appearance Changes**
+Unknowing creatures appear as they did in life.As they are injured or as time passes their bodies start to slowly decay revealing their undead nature.
+
+**Creating an Unknowning**
+“Unknowing” is a template that can be added to any living humanoid or [[[monstrous humanoid]]] creature that dies in a sudden and unexpected way (referred to hereafter as the “base creature”). It uses all the base creature’s statistics and special abilities except as noted below.
+
+**CR:** +1
+**Type:** The creature’s type changes to [[[undead]]]. Do not recalculate Hit Dice, skills, or saves. They lose any racial subtypes.
+**Senses**: Gain [[[lifesense]]].
+**AC**: The base creature’s natural armor increases +4.
+**DR**: Gain DR 5/magic
+**Defensive Abilites:** The creature gains undead traits, [[[fast healing]]] 3, and [[[channel resistance]]] +4.
+**Attacks:** The creature gains two slam attacks with damage appropriate to its size if it has no other attacks.
+**Special Attacks**: An unknowing retains all the special attacks of the base creature, and also gains the special attacks listed below.
+* **Frenzy (Ex; Cha):** When faced with proof that they are dead they enter a blood rage that cannot be ended until both the accuser and the proof has been destroyed. When the frenzy ends, the unknowning loses all memory of the occurrence. Anyone witnessing the frenzy must make a **Will** save or be shaken for the duration of the frenzy.
+**Abilities:** **Str** +4, **Wis** +4, **Cha** +4 (minimum 10); Unknowing possess no Constitution score.
+**Feats**: Unknownings gain one of the following bonus feats: [[[Fleet]]], [[[Power Attack]]], or [[[Toughness]]].
+**Skills**: Unknowings gain a +4 racial bonus to [[[Stealth]]].
+-----
+**Sample Unknowing**
+This sample uses an ogre priest of Drothos
+
+**Giant, Ogre Priest of Drothos (CR 6)**
+Male unknowing ogre cleric of Drothos 3
+Large [[[undead]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[lifesense]]]; **Notice** 19
+__Defense__
+**AC** 21, flat-footed 21
+(+4 armor, –1 **Dex**, +9 natural, –1 size)
+**HP** 67 (4d10+3d8+28); **fast healing** 3
+**Fort** +6, **Ref** +1, **Will** +11; **ACP** -2; +4 vs. channel
+**DR** 5/magic; **Immune** undead traits
+__Offense__
+**Speed** 30 ft. (40 ft. base)
+**Melee** flambard +12/+7 (2d8+10) or 2 slams +12 (1d6+7)
+**Ranged** javelin +4/-1 (1d8+7)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[channel energy]]] (5/day; 2d6 negative energy; W-DC 13), [[[frenzy]]] (W-DC 13)
+**Spell Like Abilities (CL 3rd; caster check +7)**
+5/day—acid dart (1d6+1 acid), fateful touch
+**Spells Prepared (CL 3rd; caster check +7)**
+2nd—[[[admonishing ray]]], [[[desecrate]]], [[[elemental touch]]] (acid), [[[cure moderate wounds]]]
+1st—[[[anticipate peril]]], [[[cure light wounds]]], [[[hypnotism]]] (W-DC 13), [[[magic missile]]]
+0th (at will)—[[[bleed]]] (W-DC 12), [[[detect magic]]], [[[detect poison]]], [[[message]]]
+**Domains** [[[earth-domain|Earth]]], [[[fate-domain|Fate]]
+__Statistics__
+**Str** 25, **Dex** 8, **Con** 15, **Int** 6, **Wis** 14, **Cha** 11
+**Base Atk** +6; **CMB** +14; **CMD** 23
+**Feats** [[[Combat Casting]]], [[[Complex Spell]]] (1st), [[[Iron Will]]], [[[Power Attack]]]^^B^^, [[[Scribe Scroll]]], [[[Toughness]]]
+**Skills** [[[Athletics]]] +10, [[[Diplomacy]]] +6, [[[Knowledge]]] (religion) +4, [[[Perception]]] +9; **Racial Modifiers** +4 [[[Stealth]]]; **ACP** -2
+**Languages** Giant
+__Ecology__
+**Environment** hills, mountains
+**Organization** solitary, pair, gang (3–4), or family (5–16)
+**Treasure Value** 1,366 plus spellbook, spell component pouch, mwk flambard, 2 potions of cure light wounds, 4 javelins, mwk hide armor, holy symbol of Drothas
