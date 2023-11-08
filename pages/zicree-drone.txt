@@ -1,0 +1,36 @@
+title:Zicree, Drone
+**Zicree, Drone (CR 2)**
+Medium [[[aberration]]] ([[[amphibious]]], [[[psionic]]], [[[zicree]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 19
+__Defense__
+**AC** 17, flat-footed 16
+(+2 **Dex**, +5 natural)
+**HP** 16 (3d8+3)
+**Fort** +2, **Ref** +3, **Will** +3; -2 save vs. disease
+**Defensive Abilities** collective mind; **Resist** cold 5, electricity 5
+__Offense__
+**Speed** 30 ft. swim 30 ft.
+**Melee** mwk spear +6 (1d8+3) or slam +5 (1d4+2)
+**Ranged** mwk spear +6 (1d8+2)
+**Special Attacks** alien scream (W-DC 12)
+**Psi-Like Abilities (ML 2nd; manifester check +3)**
+At-will—[[[detect psionics]]]
+1/day—[[[energy ray]]] (electricity), [[[vim]]]
+__Statistics__
+**Str** 14, **Dex** 14, **Con** 12, **Int** 8, **Wis** 10, **Cha** 12
+**Base Atk** +2; **CMB** +4; **CMD** 16 (can’t be tripped)
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (spear)
+**Skills** [[[Perception]]] +9, [[[Profession]]] (combat engineer) +3, [[[Survival]]] +6
+**Languages** Femanx, Krizlor, Xenarch; [[[racial telepathy]]] 100 ft.
+**SQ** fibroid construction
+__Ecology__
+**Environment** void
+**Organization** pair, squad (3-10), platoon (6-12 plus electroid zicree), company 13-20 plus 2 electroid plus 1 mentoid), battalion (21-30 plus 3 electroid plus 2 mentoids plus 1 palindroid)
+**Treasure Value** (NPC gear; mwk spear)
+
+Drone zicree are the lowest rank of that alien breed of planetary conquerors, foot soldiers in their intergalactic campaign of dominance and eradication. They are all genderless clones that obey the commands of their electroid leaders and have little self-direction, though if their leaders are slain they will expend their lives attempting to destroy their leader’s killer. They are easy enough to produce by their mentoid genitors that they can be armed with fibroid weapons and be sent against defenders without resource loss to the zicree effort. Drones will eat any organic material but are directed by their leaders to focus on vegetable material, both to aid in fibroid generation and avoid contamination by local diseases. Drones are equally comfortable on land and in water, and ignore most climate conditions they are exposed to, designed as they are to conquer a myriad of planets. Their hive mind ensures that what one member of a local formation knows, all others quickly do when they get close enough to share their information.
+
+Drone zicree are part of the Xenarthan-zicree alliance to wipe out the last remnants of the Femanx of the nascent Advent Imperiax established on Porphyra. So far the zicree have been content to limit their presence to probing reconnaissance by small groups of drones, but it is likely that their leaders will soon follow.
+
+**Veteran Drones**
+Drones that survive a year in full combat theatres accumulate knowledge and protein enough that they are stronger and survive longer, in preparation to metamorphose into electroid zicree commanders. They have the advanced simple template.
