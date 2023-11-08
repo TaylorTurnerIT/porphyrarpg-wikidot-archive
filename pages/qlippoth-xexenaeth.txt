@@ -1,0 +1,36 @@
+title:Qlippoth, Xexenaeth
+**Qlippoth, Xexenaeth (CR 9)**
+Medium [[[outsider]]] ([[[qlippoth]]])
+**Init** 18; **Senses** [[[darkvision]]], [[[blindsense]]] 30 ft.; **Notice** 27
+__Defense__
+**AC** 22, flat-footed 18
+(+4 **Dex**, +8 natural)
+**HP** 94 (9d10+45)
+**Fort** +8, **Ref** +10, **Will** +11
+**DR** 10/dreamstone; **Immune** cold, flanking, mind, poison; **Resist** acid 10, fire 10, radiant 10
+__Offense__
+**Speed** 30 ft.
+**Melee** bite +12 (1d6+3 plus [[[grab]]]), 2 slams +12 (1d6+3), tentacle +7 (1d4+1 plus 1 Int and 1 Wis)
+**Space** 5 ft. **Reach** 5 ft. (bite 10 ft., tentacles 10 ft.)
+**Special Attacks** [[[constrict]]] (1d6+3), horrific appearance (W-DC 21), thrall control
+**Spell-like Abilities (CL 9th; caster check +16)**
+3/day—[[[detect anxieties]]] (W-DC 20), [[[detect desires]]] (W-DC 19), [[[dispel magic]]]
+1/day—empowered [[[Kadeg’s black tentacles]]], [[[fleshworm infestation]]] (F-DC 21), summon (1-2 shoggti, 40%)
+__Statistics__
+**Str** 17, **Dex** 18, **Con** 20, **Int** 20, **Wis** 21, **Cha** 25
+**Base Attack** +9; **CMB** +12; **CMD** 26
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Combat Reflexes]]], [[[Empower Spell-like Ability]]] (black tentacles), [[[Improved Initiative]]], [[[Improved Natural Attack]]] (slam), [[[Lightning Reflexes]]]
+**Skills** [[[Deception]]] +19, [[[Diplomacy]]] +19, [[[Escape Artist]]] +16, [[[Intimidate]]] +19, [[[Knowledge]]] (local) +17, [[[Knowledge]]] (planes) +17, [[[Knowledge]]] (religion) +17, [[[Perception]]] +17, [[[Sense Motive]]] +17, [[[Stealth]]] +16
+**Languages** Abyssal, Aquan, Auran, Ignan, Old Porphyra, Terran; [[[telepathy]]]
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary or pair (plus 1-8 thralls)
+**Treasure Value** 4,250 gp
+__Special Abilities__
+**Horrific Appearance (Su; gaze, mind; Cha)** Xexenaeth do not normally manifest their horrific appearance unless in combat, though they can do so as a standard action. Creatures that succumb to a xexenaeth’s horrific appearance are sickened for 2d4 rounds.
+**Thrall Control (Ex)** A humanoid lowered to a Wisdom of 1 by a xexenaeth’s attacks can be controlled by that xexenaeth (as [[[dominate person]]]) with a touch (a standard action). The thrall will only perform tasks assigned while the xexenaeth is in physical contact with it, and only while its Wisdom score is 1. An individual xexenaeth can control thralls in number equal to its Hit Dice.
+
+The human-appearing xexenaeth qlippoth are rare among their kind, a breed obviously engineered for interaction with humanoid mortals, outwardly attractive but inwardly as primeval and horrific as the rest of the qlippoth race. They are found almost exclusively on the Material Plane, where their powers are best put to use, manipulating mortals in rejecting religion, and, failing that, turning them into will-less slaves to butcher their fellows. They are among the most intelligent of their kind, short of the powerful thulgant and iathavos. This intelligence allows them to pursue their agendas among mortals but they hold little sway with other qlippoth other than the shoggti, whom they are frequently found with. They excel at insinuating themselves into the courts of petty lords, whereupon they destroy their connection with any religion that might be part of the area, then turn attractive courtiers into their slaves for decadent and murderous purposes. If challenged or uncovered, they will manifest their hidden horrific forms, annihilating challengers and turning witnesses into slaves. It is likely that they are the source of the tiefling breed known as “The Motherless”, or qlippoth-spawn.
+
+Xexenaeth were known as “jamla’raib” (beautiful horrors) by the pre-Calling Zendik Order, and were found in the courts of the more unscrupulous and decadent viceroys of that era, steering elementalists away from any kind of deific worship. The Calling was disastrous for the qlippoth, and only a few renegade xexenaeth remain on Porphyra, seething with hatred for elves and orcs, cruelly killing and manipulating mortals near their isolated retreats.
