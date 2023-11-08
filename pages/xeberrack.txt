@@ -1,0 +1,35 @@
+title:Xeberrack
+**Xeberrack (CR 19)**
+Large [[[aberration]]]
+**Init** 18; **Senses** [[[darkvision]]], [[[true seeing]]]; **Notice** 11
+__Defense__
+**AC** 33, flat-footed 29
+(+4 **Dex**, +20 natural, -1 size)
+**HP** 315 (30d8+180); **fast healing** 10
+**Fort** +14, **Ref** +14, **Will** +18
+**DR** 15/[[[blood crystal]]]; **Defensive Abilities** [[[all-around vision]]]; **Immune** elemental damage, magic, poison, precision damage
+__Offense__
+**Speed** 40 ft.
+**Melee** 2 claws +32 (2d8+11/17-20 plus banish), bite +32 (4d6+11/17-20 plus banish)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with claws)
+**Special Attacks** [[[attacks]]] (porphyrite), [[[banish]]] (W-DC 28), close with enemies
+**Spell-Like Abilities** (CL 30th; caster check +33)
+Constrant—[[[true seeing]]]
+At will—[[[contagious flame]]]
+__Statistics__
+**Str** 32, **Dex** 18, **Con** 19, **Int** 10, **Wis** 13, **Cha** 17
+**Base Atk** +22; **CMB** +34; **CMD** 48
+**Feats** [[[Bleeding Critical]]], [[[Cleave]]], [[[Critical Focus]]], [[[Dreadful Carnage]]], [[[Eldritch Claws]]], [[[Improved Critical]]] (claws, bite), [[[Lunge]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Rending Claws]]], [[[Staggering Critical]]], [[[Step Up]]], [[[Toughness]]], [[[Vital Strike]]]
+**Skills** [[[Athletics]]] +44, [[[Escape Artist]]] +37, [[[Intimidate]]] +44, [[[Survival]]] +34
+**SQ** porphyrite disruption
+**Languages** Common, Old Porphyran
+__Ecology__
+**Environment** hills, plains, porphyrite fields
+**Organization** solitary
+**Treasure Value** 53,000 gp
+__Special Abilities__
+**Banish (Su; Cha)** Outsiders and other creatures with the extraplanar subtype must make a Will save or be sent back to their home plane. Creatures with the planar subtype must save or be stunned for 1d6 rounds.
+**Close With Enemies (Ex)** If a xeberrack downs a foe and does not have any other opponents within its reach, it may as a swift action move up to 40 ft. to place a new creature within its reach. This movement does not provoke attacks of opportunity.
+**Porphyrite Disruption (Su)** Xeberracks consume so much porphyrite that it essentially permeates their entire being. They natural attacks count as porphyrite and they can pass through any porphyrite barrier. When passing through a porphyrite barrier they disrupt it for 100 ft. in all directions for 1 hour.
+
+The phenomenon of the porphyrite mineral and barriers, or ‘godswalls’ created strange problems and even stranger opportunities for both mortals and god-beings. As the desperate Zendik Order, representing the Elementalist cause created apocalyptic beings such as the techtonic terror, so did a select few god-beings. The doom-god Yog Muan, near-mindless Gomm-Thog, and desperate Balakor combined forces to create an engine of destruction particularly suited to the new environment. With the implicit help Shankhil the Eternal, this cabal created the aberrant monstrosity, the xebarrack. Xebarrack are not huge world-destroyers but are engineered to destroy elementals and their supporters. They feed on the porphyrite mineral and have an innate need to vent their powers on beings not native to Porphyra, serving the Deists’ purpose. The fact that xebarrack were too powerful to effectively control was a definite setback that did not allow them to decisively end the elementalist resistance. Having no clear place in the present ecology, xebarrack roam porphyrite fields and borders, unsure of their purpose and often lashing out at all that they perceive, maddened by the magical material that sustains them.
