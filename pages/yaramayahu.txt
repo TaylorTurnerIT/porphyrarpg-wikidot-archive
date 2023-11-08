@@ -1,0 +1,36 @@
+title:Yaramayahu
+**Yaramayahu (CR 6)**
+Small [[[undead]]]
+**Init** 14 ; **Senses** [[[lifesense]]]; **Notice** 25
+__Defense__
+**AC** 22, flat-footed 16
+(+4 **Dex**, +1 dodge, +6 natural, +1 size)
+**HP** 75 (8d8+40)
+**Fort** +5, **Ref** +6, **Will** +7; +2 channel
+**DR** 5/magic and cold iron; **Immune** undead traits; **Resist** cold 10, electricity 10
+__Offense__
+**Speed** 30 ft.; [[[spider climb]]]
+**Melee** 2 slams +9 (1d4+2 plus [[[blood drain]]] plus [[[grab]]]), bite +9 (1d4+2 plus shrinking bite)
+**Special Attacks** [[[blood drain]]] (1d4 Constitution), [[[swallow whole]]] (2d4+4 bludgeoning, AC 13, HP 6)
+__Statistics__
+**Str** 14, **Dex** 18, **Con** —, **Int** 8, **Wis** 12, **Cha** 16
+**Base Atk** +6; **CMB** +7; **CMD** 21
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Dodge]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Toughness]]]
+**Skills** [[[Escape Artist]]] +12, [[[Perception]]] +15, [[[Stealth]]] +22
+**Languages** Abyssal, Common
+**SQ** [[[spider climb]]], enlarged swallowing, regurgitate spawn
+__Ecology__
+**Environment** forest
+**Organization** solitary
+**Treasure Value** 2,000 gp
+__Special Abilities__
+**Enlarged Swallowing (Ex)** The yaramayahu has a grossly enlarged head and can swallow a creature the same size as it is, and does twice the normal damage to swallowed creatures. A victim of this swallowing develops red skin that fades only after a month, and permanently loses 1’ of height, should he survive.
+**Regurgitate Spawn (Su)** A humanoid who dies from being swallowed by the yaramayahu will be regurgitated by the undead, after a resting period of 8 hours, and become another of that kind, seeking a grove of trees further from its ‘parent’ yaramayahu.
+**Shrinking Bite (Su; Cha) Any humanoid bitten by the yaramayahu’s bite must make a DC 17 Fortitude save or be affected as by a [[[reduce person]]] spell, cast at the 8th level of ability.
+
+The bizarre breed of undead known in an ancient dialect as yaramayahu, or “red swallower” exclusively inhabits trees, rarely coming down to the ground below. When an unsuspecting humanoid passes beneath the branches inhabited by a yaramayahu, the scrawny, man-like being quickly comes upon it and sucks it nearly dry of blood with its octopus-like tentacle fingers, weakening it to the point where it easily shrink and swallow it whole.
+
+Yaramayahu do not seem to serve any ecological purpose, and no dark religion claims their allegiance—local people in their territory see them as a warning to avoid laziness and to always be watchful.
+
+It is postulated that yaramayahu came into being during the Red Night of Ghadab, but stories of their strange predations predate The Calling by some centuries. Most dangerous when they haunt oases and forests that flank deserts, they have become more and more common in the Scrublands of the western Great Green, a steady plague on the frontier there.
