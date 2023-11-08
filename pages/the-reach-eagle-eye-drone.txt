@@ -1,0 +1,30 @@
+title:The Reach Eagle Eye Drone
+**The Reach, Eagle Eye Drone (CR 1)**
+Tiny [[[construct]]] ([[[robot]]])
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 23
+__Defense__
+**AC** 17, flat-footed 14
+(+3 **Dex**, +2 natural, +2 size)
+HD 16 (3d10)
+**Fort** +1, **Ref** +5, **Will** +5
+**Immune** construct traits, flanking
+**Vulnerable** critical hits (F-DC 15), electricity
+__Offense__
+**Speed** fly 60 ft.
+**Melee** slam +6 (1d3-3)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** 3, **Dex** 19, **Con** —, **Int** 14, **Wis** 18, **Cha** 1
+**Base Atk** +3; **CMB** -2; **CMD** 12
+**Feats** [[[Skill Focus]]] ([[[Acrobatics]]], [[[Perception]]])
+**Skills** [[[Acrobatics]]] +10, Linguistics +8, [[[Perception]]] +13, [[[Sense Motive]]] +10
+**Languages** any two
+**SQ** record and transmit
+__Ecology__
+**Environment** any
+**Organization** solitary, pair, conspiracy (3-8)
+**Treasure Value** 3d6 gp
+__Special Abilities__
+**Record and Transmit (Ex)** Eagle eye drones can record sound and images up to a distance of 230 ft. and transmit the video live to another reach creature within 23 miles.
+
+Eagle eyes seek out suitable targets for a retrieval drone.
