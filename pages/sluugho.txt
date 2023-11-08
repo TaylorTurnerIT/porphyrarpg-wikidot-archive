@@ -1,0 +1,39 @@
+title:Sluu'gho
+**Sluu’gho (CR 5)**
+Medium [[[outsider]]] ([[[sonic]]])
+**Init** 15; **Senses** [[[blindsense]]] 120 ft., **Notice** 21
+**Aura** noise 30 ft. radius (F-DC 18)
+__Defense__
+**AC** 13, flat-footed 12; **SR** 15
+(+1 **Dex**, +2 deflection)
+**HP** 51 (6d10+18)
+**Fort** +5, **Ref** +6, **Will** +7
+**Immune** incorporeal (limited), sonic traits, visual effects; **Resist** cold 10, electricity 10, fire 10
+**Weaknesses** silence
+__Offense__
+**Speed** fly 50 ft.
+**Melee** 2 sonic strikes +8 (2d6 sonic plus deafness)
+**Ranged** painful speech +8 (1d6 sonic) [30 ft.]
+**Spell-Like Abilities** (CL 6th; caster check +8)
+At-will—[[[shatter]]] (F/W-DC 14)
+1/day—[[[song of discord]]] (W-DC 17), [[[song of healing]]]
+__Statistics__
+**Str** —, **Dex** 13, **Con** 12, **Int** 17, **Wis** 15, **Cha** 14
+**Base Atk** +6; **CMB** +6; **CMD** 17
+**Feats** [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +10, [[[Knowledge]]] (arcana) +12, [[[Knowledge]]] (history) +12, [[[Knowledge]]] (local) +12, [[[Knowledge]]] (planes) +12, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Scrutiny]]] +11, [[[Use Magic Device]]] +11
+**Languages** [[[truespeech]]]
+**SQ** [[[compression]]]
+__Ecology__
+**Environment** [[[Realms Between]]] ([[[Ethereal Plane]]])
+**Organization** solitary, pair or clamor (3-12)
+**Treasure Value** 1,550 gp (no glass objects)
+__Special Abilities__
+**Touch of Deafness (Ex; sonic; Cha)** The touch of a sluu’gho will deafen a target able to hear for 1 hour if they fail a DC 17 Fortitude save. Further successful attacks will extend the duration.
+**Painful Speech (Su; sonic)** Though sluu’gho can speak with any being, to be the recipient of such communication does sonic damage if the “attack” hits.
+
+The Realms Between overlap the Material Plane, yet still there are remote areas of these strange planes, deep gulfs of demi-reality that seem alien even to outsiders that exist beyond mortal comprehension. Within one of these gulfs dwell the bizarre sluu’gho, beings composed of living sound. They are avoided by almost all beings that know of them, as even the presence of sluu’gho can be painful, surrounded as they are by the waves of vibratory sound that they emanate. Yet the sluu’gho are not mindless monsters of noise—they are the caretakers of all the discarded sounds of Creation itself, in the vast warehouse that is their demi-dimension. This occupation gives them singular insight into the dealings of the Multiverse, and they are surprisingly knowledgeable on many topics, even to the intimate details of the comings and goings of mundane people in seemingly ordinary places.
+
+Though occasionally encountered in the Astral and Ethereal planes, sluu’gho come to the Material Plane typically by being summoned by one who wishes access to the singular information that they possess, as they may know virtually any auditory-based information within their fields. Sluu’gho are not aggressive unless threatened, though they don’t realize that their mere presence and conversation is harmful to other beings. They are otherwise curious and studious beings, with unfortunately dangerous forms.
+
+The bard-wizards of Rhenhold are said to have conducted forbidden experiments in accessing the Gulf of the Sluu’gho. Those dabblers have survived their probings, as several free-willed sluu’gho still lurk, confused, in shattered towers here and there on Porphyra.
