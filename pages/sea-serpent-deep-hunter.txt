@@ -1,0 +1,34 @@
+title:Sea Serpent, Deep Hunter
+**Sea Serpent, Deep Hunter (CR 22)**
+Gargantuan [[[dragon]]] ([[[aquatic]]])
+**Init** 15; **Senses** [[[see in blackness]]], [[[scent]]]; **Notice** 38
+__Defense__
+**AC** 37, flat-footed 37
+(+1 **Dex**, +32 natural, -4 size)
+**HP** 324 (24d12+168)
+**Fort** +23, **Ref** +17, **Will** +17
+**Immune** paralysis, sleep
+__Offense__
+**Speed** swim 60 ft.
+**Melee** bite +31/+31/+26/+26 (2d8+15/17-20 plus [[[grab]]] plus poison)
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** [[[constrict]]] (2d8+15), [[[iterative attacks]]] (bite), [[[swallow whole]]] (2d8+15 crushing damage plus 1d8 acid; AC 26; HP 32)
+__Statistics__
+**Str** 31, **Dex** 13, **Con** 24, **Int** 11, **Wis** 13, **Cha** 12
+**Base Atk** +24; **CMB** +38; **CMD** 49
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Cleave]]], [[[Dodge]]], [[[Fast Swim]]], [[[Great Fortitude]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Vital Strike]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +37, [[[Deception]]] +28, [[[Intimidate]]] +28, [[[Knowledge]]] (nature) +27, [[[Perception]]] +28, [[[Stealth]]] +22
+**Languages** Aquan, Draconic
+__Ecology__
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 208,000 gp
+__Special Abilities__
+**Poison (Ex; poison; Con)** Injury—bite; save **Fort** DC 29 (19 poison damage); 1d4 Str for 6 rounds; cure 2 saves
+
+The serpent is about 60 feet long and 10 feet thick. Its body scales are smooth, each about the size of a large shield, and the entire serpent is deep green to jet black in color, with eyes a solid, nearly black red color.
+
+The immense deep hunter serpent lives in deep oceans, and delights in hunting down and killing the most fearsome creatures of the sea. The deep hunter lives on the ocean floor, usually near thermal vents and volcanic areas where it is relatively warm. However, when hunting it may be encountered just about anywhere at sea; its preferred prey are krakens and the largest whales, though it may attack any other fearsome sea predator—the more dangerous, the better.
+
+The deep hunter sea serpent is seldom seen near the surface, as its prey tends to stick to deep waters. It does not initiate combat against creatures it sees as its inferiors, but if it does regard a creature as a threat, it uses stealth to surprise its prey when possible, and launches into a full-scale assault using all of its physical attacks to the best of its ability.
