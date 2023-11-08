@@ -1,0 +1,33 @@
+title:Techtonic Terror
+**Techtonic Terror (CR 19)**
+Large [[[construct]]]
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 40
+**Aura** burning (60 ft.; F-DC 24; 2d6 fire)
+__Defense__
+**AC** 34, flat-footed 31
+(+3 **Dex**, +22 natural, -1 size)
+**HP** 270 (28d10+116); **fast healing** 30
+**Fort** +9, **Ref** +12, **Will** +11
+**DR** 15/[[[porphyrite]]]; **Immune** cold, fire, magic
+__Offense__
+**Speed** 30 ft.
+**Melee** +4 [[[adamantine]]] earthbreaker +41/+41/+36/+36 (4d6+25/17-20, x3 plus 2d6 fire)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[earthquake]]], [[[heat]]] (2d6 fire), [[[jet of magma]]]
+__Statistics__
+**Str** 38, **Dex** 17, **Con** —, **Int** 10, **Wis** 14, **Cha** 11
+**Base Atk** +28; **CMB** +43; **CMD** 56
+**Combat Maneuvers** +4 [[[bull rush]]], [[[sunder]]]
+**Feats** [[[Charge Through]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] ([[[earthbreaker]]]), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Run]]], [[[Shield of Swings]]], [[[Toughness]]]
+**Skills** [[[Intimidate]]] +42, [[[Perception]]] +30
+__Ecology__
+**Environment** mountains
+**Organization** solitary, chain (2-5)
+**Treasure Value** 28d6 gp
+__Special Abilities__
+**Burning Aura (Su; fire; Con)** The air around the techtonic terror becomes super hot. This forces all creatures within 60 ft. of it to make a Fortitude save each round or take 2d6 points of fire damage.
+**Earthquake (Su)** As a full round action, the tectonic terror may strike the ground with its earthbreaker causing an [[[earthquake]]] (as per the spell).
+**Jet of Magma (Su; fire; Str)** Once per four rounds as a swift action, the techtonic terror can project a line of magma 60 ft. long. Creatures in the line of the magma’s path must make a **Ref**lex save or take 7d6 fire damage (save halves) and 7d6 bludgeoning damage and makes a [[[bull rush]]] with a +47 bonus (save avoids).
+**Magic Immunity (Su)** A techtonic terror is immune to any spell or spell-like ability that allows spell resistance, and all spells or spell-like abilities with the earth or fire descriptors. Spells with the water descriptor deal twice as much damage.
+
+The concept of the doomsday machine is not alien or particularly far-fetched in the Patchwork Planet of Porphyra. Many of the Landed territories came from worlds on the verge of apocalypse, and generations past saw terrible engines of destruction whose sole purpose is the ending of a world. It is uncertain if the terrible techtonic terror came from one of those doomed worlds or if it and others like it were constructed in this reality, but they did (and presumably do) exist on Porphyra, at least five of them. A sixth, in accordance with the Rule of Six among the Zendik Order, was completed and released in a last-ditch effort to win the NewGods War in **AC** 199, but a frantic coalition of factions was able to defeat it, including, it is said, some less desperate members of the zendiqi nation. The other five are hidden, waiting for activation, their location hidden on dusty scrolls clutched in the dead hands of Elementalist generals.
