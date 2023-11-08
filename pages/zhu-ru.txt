@@ -1,0 +1,36 @@
+title:Zhu Ru
+**Zhu Ru (CR 1)**
+Small [[[fey]]]
+**Init** 8; **Senses** [[[low-light vision]]]; **Notice** 17
+__Defense__
+**AC** 9, flat-footed 9
+(-2 **Dex**, +1 size)
+**HP** 25 (3d6+15)
+**Fort** +1, **Ref** +1, **Will** +4
+**Weakness** linguistic clarity
+__Offense__
+**Speed** 20 ft.
+**Melee** dagger +4 (1d3-1/19-20)
+**Ranged** dagger +3 (1d3-1/19-20)
+**Special Attacks** spell summoning
+**Spell-Like Abilities** (CL 3rd; caster check +6)
+Constant—[[[mage hand]]], [[[tongues]]], [[[unseen servant]]]
+__Statistics__
+**Str** 9, **Dex** 7, **Con** 10, **Int** 20, **Wis** 13, **Cha** 16
+**Base Atk** +1; **CMB** +2; **CMD** 10
+**Feats** [[[Skill Focus]]] ([[[Sense Motive]]]), [[[Toughness]]]
+**Skills** [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Handle Animals]]] +9, [[[Linguistics]]] +8, [[[Knowledge]]] (geography) +11, [[[Knowledge]]] (history) +11, [[[Profession]]] (historian) +7, [[[Sense Motive]]] +10, [[[Scrutiny]]] +11, [[[Spellcraft]]] +11, [[[Use Magic Device]]] +9
+**Languages** Sylvan, up to 8 others
+**SQ** grace, immortal
+__Ecology__
+**Environment** urban
+**Organization** solitary or research team (2-5)
+**Treasure Value** none
+__Special Abilities__
+**Channel Knowledge (Ex)** Three times per day in a ritual that takes 3 rounds, a zhu ru can consult with records of Taelenor, the Eternal City. The zhu makes an Intelligence check (DC 20) and if successful he gains access to one skill he does not currently possess with 10 skill ranks plus his ability modifier. If the check is a natural one, the zhu ru suffers 1d6 points of Int damage instead and if it is a natural 20 he gains 15 skill ranks plus his ability modifiers.
+**Linguistic Clarity (Ex)** If a zhu ru is within 30 ft. of a creature who is speaking in a nonsensical way (such as casting spells backward, an oracle speaking in tongues, or being near a gibbering mouther), he suffers a -5 penalty all d20 checks and rolls. He must also make a Fortitude save (DC 15) or suffer 1d4 points of nonlethal damage per round.
+**Spell Summoning (Su)** Once per day as a free action, the zhu ru can consult with Taelenor the Eternal City to produce a single wizard spell effect with a caster level of 20. This spell must not have an expensive material component nor can it be used to harm another living creature.
+
+Zhu ru are curious little fey who explore all corners of the world to record the history of every living thing on every known and unknown world. Working alone on in small reserach teams zhu ru are often mistaken for library gnomes. They are friendly and willing to help anyone who seeks knowledge.
+
+In the time of the Elemental Lords, zhu ru suffered much persecution at the hands of zendiqi adherents of the four. Much of the Elemental Lord’s faith and service fell within an oral tradition and the zhu ru’s blasphemous attempts to record it in journals, ledgers, and folios led to their persecution. Since the NewGods War, zhu ru have been able to record some of the Elemental Lord’s teaching with the assistance of followers of the New Way.
