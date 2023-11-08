@@ -1,0 +1,34 @@
+title:Tulgorth
+**Tulgorth (CR 5)**
+Large [[[plant]]]
+**Init** 9; **Senses** [[[llow-light vision]]]; **Notice** 20
+__Defenses__
+**AC** 17, flat-footed 17
+(-1 **Dex**, +9 natural, -1 size)
+**HP** 59 (7d8+28)
+**Fort** +9, **Ref** +3, **Will** +1
+**DR** 5/slashing; **Defensive Abilities** root to spot; **Immune** plant traits
+**Vulnerable** fire
+__Offense__
+**Speed** 20 ft.
+**Melee** slams +9/+4 (1d8+5)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** spore cloud (1/week)
+__Statistics__
+**Str** 20, **Dex** 8, **Con** 19, **Int** 5, **Wis** 9, **Cha** 4
+**Base Atk** +5; **CMB** +11; **CMD** 20
+**Combat Manuevers** +4 [[[bull rush]]]
+**Feats** [[[Cleave]]], [[[Improved Bull Rush]]], [[[Lightning Reflexes]]], [[[Power Attack]]]
+**Skills** [[[Perception]]] +10, [[[Stealth]]] +5
+**SQ** [[[camouflage]]]
+**Languages** Common, Sylvan (can’t speak either)
+__Ecology__
+**Environment** forest, jungle
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Spore Cloud (Ex; Con)** As a standard action, a tulgorth can release a cloud of spores in a 10-foot cube in front of itself.
+* **Transformative Disease:** Spore Cloud—inhaled; save DC **Fort** 17; track physical; frequency 1/day; effect Healthy—Weakened—Impaired—Disabled—Comatose—Dead; upon death creature is reborn as a tulgorth in 1d4 hours; cure 2 consecutive saves.
+**Root to Spot (Ex)** A tulgorth can root itself to the ground and begin feeding on plants in a 30-foot radius as a standard action. All plant life in the area dies within 1d6 rounds. Other plant creatures within this radius suffer 1d3 points of damage per round. A rooted tulgorth gains a +2 bonus to Strength, a +4 bonus to Constitution, and fast healing 1. A rooted tulgorth cannot move from its spot but is not considered flat-footed and can act normally, and must take a move action to uproot itself.
+
+Tulgorths feed on the earth itself, driving their shoulder-vines into the ground and draining the life from nearby plants, leaving only circles of blackened earth. As a tulgorth drains the land, worms and insects often escape from the cracked soil, finding a new home in the tulgorth’s body. As tulgorths mature and ingest more life, their colors become deeper and more vibrant. Tulgorths propagate their species by transforming other creatures. Creatures who come in contact with the tulgorth’s spores become infected. The resulting infection can cause severe skin irritation, shortness of breath, and nausea. An infected creature dies its corpse becomes the central body mass of a newborn tulgorth. The destructive corruption caused by the tulgorth is seem by both Native and Landed Porphyrans as further evidence of Mâl’s influence spreading across the land. Tulgorths though originally from the Forest of Gora have spread as far west as the Great Green.
