@@ -1,0 +1,38 @@
+title:Windrune
+**Windrune (CR 4)**
+Medium [[[outsider]]] ([[[air]]], [[[elemental]]])
+**Init** 19; **Senses** [[[darkvision]]], [[[mistsight]]]; **Notice** 21
+__Defense__
+**AC** 19, flat-footed 14; **SR** 22
+(+5 **Dex**, +4 natural)
+**HP** 39 (6d10+6)
+**Fort** +3, **Ref** +10, **Will** +7
+**DR** 5/—; **Defensive Abilities** [[[air mastery]]], elemental traits; **Immune** electricity
+__Offense__
+**Speed** fly 80 ft.
+**Melee** 2 slam +11 (1d4+1 plus 2d4 electricity)
+**Ranged** scouring gust +11/+6 (1d6)
+**Spell-Like Abilities** (CL 6th; caster check +9)
+At will—[[[gust of wind]]] (F-DC 15)
+3/day—[[[obscuring mist]]], [[[summon monster III]]] (air or elemental subtype only), [[[wind wall]]]
+1/day—[[[lightning bolt]]] (R-DC 16)
+__Statistics__
+**Str** 12, **Dex** 21, **Con** 12, **Int** 16, **Wis** 15, **Cha** 16
+**Base Atk** +6; **CMB** +7; **CMD** 22 (can’t be tripped)
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +14, [[[Deception]]] +12, [[[Escape Artist]]] +14, [[[Knowledge]]] (nature) +12, [[[Knowledge]]] (planes) +12, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Stealth]]] +14, [[[Use Magic Device]]] +12
+**Languages** Aquan, Auran, Common
+__Ecology__
+**Environment** [[[Realms Within]]] ([[[Atmosphaira]]])
+**Organization** solitary or pair
+**Treasure Value** 2,300 gp
+__Special Abilities__
+**Control Air Elemental (Su)** A windrune can, as a swift action, assume control of any Large or smaller monster with the air and elemental subtypes as though they were its summoner. The controlled monster may not have more than 12 Hit Dice.
+
+The ephemeral windrune is a being completely of the air, literally unable to come into contact with the earth. Windrunes have innate powers of air control and summoning, able to generate electricity from the air and directing it at opponents who seek to keep it from places they wish to get to, or who wish to disturb their explorations.
+
+Windrunes summon small elementals as playmates and servants, and will quickly take control of any enslaved air elementals (or mixed types as above) and use them against their summoners. Windrunes love magical treasure, partially because they prefer to travel light, and practice using interesting items at every opportunity.
+
+Windrunes do not get along with djinni, probably envious of their social structure and camaraderie, and djinni generally believe that windrunes should just join the cause of the air elementals and forgo their wanderings.
+
+The status of windrunes as anomalous elemental-kin was somewhat annoying to the Zendik Order in the days before The Calling, as there was no predicting their genesis or their willingness to serve. Some few became powerful strike force leaders, and some quickly joined the forces of the Deists during the War, fanatically following Ithreia, Nise and Veiloaria. Many today are solitary wanderers, pursuing lonely goals in the open spaces of the Patchwork Planet.
