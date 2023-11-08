@@ -1,7 +1,7 @@
 title:Shark, Bloodfrenzy Swarm
 **Shark, Bloodfrenzy Swarm (CR 11)**
 Large [[[animal]]] ([[[swarm]]])
-**Init** 11; **Senses** [[[llow-light vision]]], keen [[[scent]]]; **Notice** 30
+**Init** 11; **Senses** [[[low-light vision]]], [[[keen scent]]]; **Notice** 30
 __Defense__
 **AC** 23, flat-footed 23
 (+1 **Dex**, +13 natural, -1 size)
@@ -16,7 +16,7 @@ __Offense__
 __Statistics__
 **Str** 17, **Dex** 12, **Con** 18, **Int** 1, **Wis** 12, **Cha** 2
 **Base Atk** +12; **CMB** —; **CMD** —
-**Feats** [[[Combat Reflexes]]], [[[Diehard]]], [[[Eldritch Claws]]], [[[Great Fortitude]]], Improved [[[Natural Attack]]] (swarm), [[[Lightning Reflexes]]], [[[Swimby Attack]]], [[[Toughness]]]
+**Feats** [[[Combat Reflexes]]], [[[Diehard]]], [[[Eldritch Claws]]], [[[Great Fortitude]]], [[[Improved Natural Attack]]] (swarm), [[[Lightning Reflexes]]], [[[Swimby Attack]]], [[[Toughness]]]
 **Skills** [[[Athletics]]] +22, [[[Perception]]] +20
 __Ecology__
 **Environment** marine
