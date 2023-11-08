@@ -1,0 +1,79 @@
+title:Worm, Madtockian
+**Worm, Madtockian**
+All madtockian worms share the following traits.
+**SQ** [[[camouflage]]]
+__Special Abilities__
+**Drag (Ex)** If a lesser madtockian worm has grappled a creature that is too large to swallow it make a combat maneuver check on the next round to drag the creature underground. This movement does not trigger attacks of opponunity to either worm or held opponent.
+**Quick Strike (Ex)** A lesser madtockian worm may make a charge attack from below ground a distance listed. Creatures who are not flat-footed will sense a tremor below them if their **Notice** is high enough and gain a +2 circumstance bonus to their **AC** for this attack. Madtockian worms (lesser, adult) deliever a bite with this attack, while greater madtockian worms are able to bite and gore with this charge action.
+**Soft Burrow (Ex)** Madtockian worms can only burrow through sand, dirt, and soft sedimentary rocks.
+__Ecology__
+**Environment** desert
+**Organization** solitary or pair
+**Treasure Value** none
+-----
+**Worm, Lesser Madtockian (CR 6)**
+Large [[[vermin]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[tremorsense]]] 120 ft.; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 10
+(+1 **Dex**, +6 natural, -1 size)
+**HP** 115 (10d8+70)
+**Fort** +14, **Ref** +4, **Will** +3
+**Immune** emotion, mind
+**Vulnerable** sonic
+__Offense__
+**Speed** 20 ft., burrow 20 ft.; soft burrow
+**Melee** bite +12/+7 (1d8+9 plus [[[grab]]] or drag)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[drag]]] (bite, 10 ft.), [[[quick strike]]] (120 ft.; Notice 16), [[[swallow whole]]] (2d6 acid, AC 13, HP 11)
+__Statistics__
+**Str** 22, **Dex** 12, **Con** 24, **Int** —, **Wis** 10, **Cha** 3
+**Base Atk** +7; **CMB** +14; **CMD** 25 (can’t be tripped)
+**Combat Maneuvers** +4 [[[drag]]], [[[grapple]]]
+-----
+**Worm, Adult Madtockian (CR 12)**
+Huge [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]] 150 ft.; **Notice** 12
+__Defense__
+**AC** 23, touch 8
+(+15 natural, -2 size)
+**HP** 202 (15d8+135)
+**Fort** +18, **Ref** +5, **Will** +7
+**Immune** emotion, mind; **Resist** fire 5
+**Vulnerable** sonic
+__Offense__
+**Speed** 30 ft., burrow 30 ft.; soft burrow
+**Melee** bite +21 (2d6+15 plus [[[grab]]] or drag), 2 tentacles +16 (1d8+5 plug [[[grab]]])
+**Space** 15 ft.; **Reach** 10 ft. (20 ft. tentacles)
+**Special Attacks** [[[drag]]] (bite, 20 ft.), [[[fast swallow]]], [[[powerful blows]]] (bite), [[[quick strike]]] (180 ft.; **Notice** 22), [[[swallow whole]]] (2d6 slashing and 4d6 acid, AC 17, HP 20)
+__Statistics__
+**Str** 30, **Dex** 10, **Con** 28, **Int** —, **Wis** 14, **Cha** 5
+**Base Atk** +11; **CMB** +23; **CMD** 33 (can’t be tripped)
+**Combat Maneuvers** +4 [[[grapple]]], [[[drag]]]
+-----
+**Worm, Greater Madtockian (CR 18)**
+Gargantuan [[[vermin]]]
+**Init** 9; **Senses** [[[darkvision]]], [[[tremorsense]]] 180 ft.; **Notice** 9
+__Defense__
+**AC** 31, touch 5
+(-1 **Dex**, +25 natural -4 size)
+**HP** 372 (24d8+264)
+**Fort** +25, **Ref** +7, **Will** +10
+**Immune** emotion, mind; **Resist** fire 5
+**Vulnerable** sonic
+__Offense__
+**Speed** 40 ft., burrow 40 ft.; soft burrow
+**Melee** bite +28 (4d6+28 plus [[[grab]]] or [[[drag]]]), gore +28 (2d6+14), 4 tentacles +23 (2d6+7 plus [[[grab]]])
+**Special Attacks** [[[breath weapon]]] (120 ft. line; 8d6 acid; Ref DC 23 for half, 12/day), [[[drag]]] (bite, 30 ft.), [[[fast swallow]]], [[[powerful blows]]] (bite), [[[quick strike]]] (240 ft.; **Notice** 28), [[[swallow whole]]] (4d6 slashing and 8d6 acid, AC 22, HP 37)
+__Statistics__
+**Str** 38, **Dex** 8, **Con** 32, **Int** —, **Wis** 14, **Cha** 7
+**Base Atk** +18; **CMB** +36; **CMD** 45 (can’t be tripped)
+**Combat Maneuvers** +4 [[[grapple]]], [[[drag]]]
+__Special Abilities__
+**Breath Weapon (Ex; Con; acid)** A greater madtockian worm can exhale a line of acid at its prey every four rounds. This is usually done to soften its food. If it has swallowed a living creature, it cannot use this breath weapon without ejecting its meal a well.
+
+Lesser madtockian worms are seen throughout the Southern deserts of Porphyra. Merchant caravans in the Wastes of Simoon are cautioned to travel with an irregular rhythm to not attract the worms. Zendiqi youth often hunt madtockian worms as they come of age to show that they fear nothing the desert has to offer. Zendiqi warriors will often wear armor made from the skin of the madtockian worms. This armor is very flexible and sheds the desert heat easily.
+
+Faster moving and larger of threat to caravans are the adult madtockian worms. These larger vermin are able to swallow camels and mawgriffs whole or [[[grab]]] them and drag them under the sand to suffocate and devour them more slowly. Somewhat more cunning adult worms will sometimes probe surface prey with their tentacles before launching a quick attack against them. Still lacking any formal intelligence the worms can be distracted by large seismic motions within the range of their tremorsense.
+
+Greater madtockian worms are extremely rare creatures. They tend to be territorial and only hunt in a well-defined region provided there is ample food. Zendiqi dustdancers are known to name these ancient worms and will sometimes leave offerings for them within their hunting territory. It is said that when the zendiqi people have lost all hope, a dustwalker from the Sea of Glass will lead the people anew against the deists of the north, while riding upon a great madtockian worm. Many zendiqi view these tales as childish faerie tales, but in hushed whispers some still believe in the Wormrider.
