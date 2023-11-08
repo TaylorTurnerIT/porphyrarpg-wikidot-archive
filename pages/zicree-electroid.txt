@@ -1,0 +1,37 @@
+title:Zicree, Electroid
+*Zicree, Electroid (CR 4)**
+Medium [[[aberration]]] ([[[psionic]]], [[[zicree]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 19
+__Defense__
+**AC** 18, flat-footed 16
+(+2 **Dex**, +6 natural)
+**HP** 42 (5d8+20)
+**Fort** +3, **Ref** +3, **Will** +5; -2 save vs. disease
+**Defensive Abilities** collective mind; **Immune** electricity; **Resist** cold 5
+__Offense__
+**Speed** 30 ft.
+**Melee** 4 claws +7 (1d4+2+1d6 electricity)
+**Ranged** electric blast +5 (30 ft., 3d6 electricity, R-DC 15)
+**Special Attacks** alien scream (W-DC 15), electric volley (120 ft., 5d6 electricity 10 ft. radius, R-DC 14 negates )
+**Psi-Like Abilities (ML 5th; manifester check +8)**
+At-will—[[[detect psionics]]]
+1/day—[[[battlesense]]], [[[body adjustment]]], [[[coordinate as one]]]
+__Statistics__
+**Str** 17, **Dex** 14, **Con** 14, **Int** 12, **Wis** 12, **Cha** 16
+**Base Atk** +3; **CMB** +6; **CMD** 18 (can’t be tripped)
+**Feats** [[[Improved Initiative]]], [[[Toughness]]], [[[Weapon Focus]]] (claw)
+**Skills** [[[Athletics]]] +11, [[[Intimidate]]] +11, [[[Knowledge]]] (engineering) +9, [[[Perception]]] +9, [[[Profession]]] (combat engineer) +6
+**Languages** Femanx, Krizlor, Xenarch; [[[racial telepathy]]] 100 ft.
+**SQ** fibroid construction, repair drone
+__Ecology__
+**Environment** void
+**Organization** solitary, platoon (1 plus 6-12 drone zicree), company (2 plus 1 mentoid zicree plus 13-20 drones), battalion (3 plus 2 mentoids plus 21-30 drones)
+**Treasure Value** none
+__Special Abilities__
+**Electric Blast (Su; electricity; Con)** An electroid zicree can use its ranged attack to fire an electric blast at a target at least ten feet away. It gains +3 to the attack roll if the target is wearing metal armor or carrying a non-light metal weapon.
+**Electric Volley (Su; electricity; Con)** By forgoing melee attacks, an electroid zicree can become living artillery, firing an massive energy bolt at a 10 ft. radius area within 120 ft. even over walls and obstacles as an indirect attack (granting a +2 bonus to the saving throw).
+**Repair Drone (Ex)** An electroid can extend the lives of his drone soldiers by applying an electric charge to them, healing them for 1d6 damage upon touching a drone zicree.
+
+Zicree electroids are the commanders of the front-line drone zicree troops, and act as living artillery in actions not achievable by simple martial force. Electroids coordinate the missions and attacks of the drones, and have the power of life and death over them, with their electro-healing drone repair. Their frighteningly constant electric power is derived from static electricity in the air, which also supports the electroid, which needs no nourishment when on an atmospheric planet. Electroids also oversee the building of necessary zicree structures when in the field, and answer only to palindroids in military matters.
+
+Encounters with single electroids in remote regions of Porphyra are likely due to a catastrophic drone kill-off by native predators who brook no trespassing, or a rare solo reconnaissance mission. Either are usually dismissed as some summoning ritual gone wrong, accessing some weird elemental dimension.
