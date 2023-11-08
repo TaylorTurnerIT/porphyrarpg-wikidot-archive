@@ -1,0 +1,39 @@
+title:Zicree, Mentoid
+**Zicree, Mentoid (CR 7)**
+Large [[[aberration]]] ([[[psionic]]], [[[zicree]]])
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 24
+__Defense__
+**AC** 20, flat-footed 15; **PR** 23
+(+3 deflection, +2 **Dex**, +6 natural, -1 size)
+**HP** 67 (9d8+27)
+**Fort** +6, **Ref** +5, **Will** +10; -2 save vs. disease
+**Defensive Abilities** collective mind, haze of mind; **Resist** cold 5, electricity 5
+__Offense__
+**Speed** 20 ft.
+**Melee** bite +6 (1d6+1 plus 1d2 Dex), 2 tentacles +1 (1d6 plus 1d2 Dex)
+**Special Attacks** absorb mind (W-DC 19), alien scream (W-DC 19)
+**Psi-Like Abilities (ML 9th; manifester check +16)**
+Constant—[[[concealing amorpha]]]
+At-will—[[[detect psionics]]], [[[read thoughts]]] (W-DC 20), [[[fold space]]]
+3/day—[[[id insinuation]]] (W-DC 18), [[[psionic blast]]] (W-DC 19)
+1/day—[[[correspond]]], [[[wall of ectoplasm]]]
+__Statistics__
+**Str** 12, **Dex** 10, **Con** 16, **Int** 22, **Wis** 14, **Cha** 16
+**Base Atk** +6; **CMB** +8; **CMD** 18 (can’t be tripped)
+**Feats** [[[Ability Focus]]] (absorb mind), [[[Ability Focus]]] (alien scream), [[[Combat Manifestation]]], [[[Iron Will]]], [[[Lightining Reflexes]]]
+**Skills** [[[Athletics]]] +13, [[[Disable Device]]] +9, [[[Escape Artist]]] +12, [[[Heal]]] +11, [[[Knowledge]]] (dungeoneering) +15, [[[Knowledge]]] (engineering) +15, [[[Knowledge]]] (nature) +15, [[[Knowledge]]] (psionics) +18, [[[Perception]]] +14, [[[Profession]]] (combat engineer) +14
+**Languages** Aklo, Common, Femanx, Krizlor, Xenarch; [[[racial telepathy]]] 100 ft.
+**SQ** craft propulsion, fibroid construction, fission
+__Ecology__
+**Environment** void
+**Organization** solitary, company (1 plus 2 electroid zicree plus 13-20 drones), battalion (2 plus 3 electroid zicree plus 21-30 drones)
+**Treasure Value** 2,600 gp (technology, psionic items)
+__Special Abilities__
+**Absorb Mind (Psi; mind; Cha)** If given access to a helpless victim, a mentoid can apply a tentacle to their cranium and learn everything that being knows in 6 rounds. After this time the victim is drained 6d6 mental ability points, starting with Intelligence and moving to Charisma. As well as the knowledge absorbed, the mentoid regains usage of expended psi-like abilities after doing so.
+**Craft Propulsion (Psi)** A mentoid uses its [[[fold space]]] psionic power to move the craft that zicree build with their fibroid construction abilities. A mentoid cannot take any other actions while propelling a zicree craft and is considered dazed.
+**Fission (Ex)** A mentoid can reproduce itself into two half-strength Medium sub-mentoids when commanded by a superior, and each sub-mentoid, who have no psionic powers, requires three months to mature.
+**Haze of Mind (Su)** The mental power of a mentoid is such that they gain their Charisma modifier as a deflection bonus to armor class when conscious.
+
+The mentoid breed of zicree is essential to all the efforts of the zicree race, as they serve the roles of engendering the base drones, propelling the zicree craft across spaces interstellar and planetary, acting as a living communications and reconnaissance device, a number of base-protection offensive abilities, information storage, and science officer. Any shortcomings in offensive capability are minor compared to the variety of the powers of the mind of the mentoid, which takes up a much higher proportion of their total body mass. Mentoids seek to know, to further the knowledge of the mentoid race, in order to expand its control. Those that know of the capabilities of the race also fear the mentoid greatly for its powers of interrogation of prisoners, as the mentoid simply absorbs their minds to disseminate what the hapless victim has experienced, leaving a mindless husk, and rejuvenating their own powers. The personality of a mentoid, if such an alien being can be said to have one, would be much like a paranoid, power-hungry wizard afraid to leave his tower but still wanting to rule the world.
+
+Certainly unorthodox cabals of femanx officers have recognized the zicree threat for what it is, regardless of the confident, oblivious line of the ruling authority. These elements have offered a high reward for the capture of a mentoid zicree, as there have been fragments of reports from decimated scout groups along the Imperiax border.
