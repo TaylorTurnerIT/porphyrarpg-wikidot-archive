@@ -1,0 +1,39 @@
+title:Slithering Abomination
+**Slithering Abomination (CR 4)**
+Large [[[aberration]]]
+**Init** 8; **Senses** [[[darkvision]]]; **Notice** 21
+**Aura** [[[frightful presence]]] (10 ft.; W-DC 10)
+__Defense__
+**AC** 15, flat-footed 15
+(-2 **Dex**, +8 natural, -1 size)
+**HP** 47 (5d8+25)
+**Fort** +4, **Ref** -1, **Will** +4
+**Immune** disease, poison
+**Weakness** light sensitivity
+__Offense__
+**Speed** 20 ft., burrow 20 ft., climb 20 ft.
+**Melee** bite +6 (1d8+4), 2 tentacles +4 (1d6+2 plus [[[grab]]] and disease [F-DC 15])
+**Space** 10 ft.; **Reach** 10 ft. (15 ft with tentacles)
+**Special Attacks** [[[constrict]]] (1d6+2), [[[dream eater]]] (W-DC 10)
+__Statistics__
+**Str** 18, **Dex** 7, **Con** 16, **Int** 3, **Wis** 11, **Cha** 7
+**Base Atk** +3; **CMB** +8; **CMD** 16 (can’t be tripped)
+**Combat Maneuvers** +4 [[[grapple]]]
+**Feats** [[[Multiattack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Athletics]]] +4, [[[Perception]]] +11, [[[Stealth]]] +2
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** ruins, underground
+**Organization** solitary
+**Treasure Value** 1,150 gp
+__Special Abilities__
+**Disease - Slime Blight (Ex)** Tentacles—injury; save **Fort** DC 15, track mental, onset 1 day, frequency 1/day
+**Dream Eater (Su; Cha)** Slithering abominations feed on the dreams of sleeping creatures within a 1 mile radius. Any creature that within this range must make a **Will** save when they go to sleep or be unable to dream. Creatures that lose their dreams suffer a -2 penalty to all ability checks, caster checks, and skill checks for 24 hours or until they get a good night sleep.
+
+Slithering abominations are terrible worm-like monsters spawned eons ago when Porphyra was young. Called dream eaters by some, they are slow, lethargic creatures that consume the dreams of others that sleep within one mile of it. When first encountered, they are often found lying curled up asleep amid heaps of garbage or mounds of dirt. Once roused, a slithering abomination attacks anything that moves. It always attacks until either it has devoured all foes or it is killed itself.
+
+Slithering abominations are always encountered singly, through intelligent creatures often use these creatures as guardians or devourers of refuse. It is said that a huge slithering abomination dwells in the subbasement of Gulag Red where is it used to deprive the prisons inhabitants of their dreams and hopes. The prison guards live within warded areas that prevent them from losing their dreams to the dream eater.
+
+Usually shunned due to their vicious tempers and the horrible contagion they carry, some ancient kobold cultures worshipped them as living embodiments of their own twisted deities. Today, slithering abominations are only found deep underground or in the vaults beneath ancient ruins, like beneath the lands now known as Azag-Ithiel.
+
+Slithering abominations are large, worm-like creatures, equipped with two tentacles that they use to snatch prey. In the center of there tentacles is a larger maw filled with jagged black fangs. The creature has seven eyes that rest above its maw. The hide of the slithering abomination is quite thick and rough to the touch, not unlike granite. An abomination measures about 12 feet long and weighs nearly 3,000 lbs. There are many reports of larger and smaller dream eaters.
