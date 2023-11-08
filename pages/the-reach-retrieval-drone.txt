@@ -1,0 +1,35 @@
+title:The Reach, Retrieval Drone
+**The Reach, Retrieval Drone (CR 10)**
+Huge [[[construct]]] ([[[robot]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 38
+__Defense__
+**AC** 20, flat-footed 20
+(+2 **Dex**, +10 natural, -2 size)
+**HP** 177 (13d10+106)
+**Fort** +4, **Ref** +6, **Will** +10
+**DR** 10/dreamstone; **Immune** construct traits, flanking
+**Vulnerable** critical hits (F-DC 15), electricity
+__Offense__
+**Speed** fly 40 ft.
+**Melee** slam +16 (2d6+7)
+**Ranged** capture beam +19 (6d6 nonlethal plus [[[pull]]])
+**Space** 15 ft.; **Reach** 5 ft.
+**Special Attacks** packaged (F-DC 22, paralysis; **AC** 15; **HP** 15), [[[pull]]] (20 ft.)
+__Statistics__
+**Str** 20, **Dex** 14, **Con** —, **Int** 18, **Wis** 22, **Cha** 1
+**Base Atk** +13; **CMB** +20; **CMD** 42
+**Combat Maneuvers** +4 drag
+**Feats** [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Flyby Attack]]], [[[Skill Focus]]] ([[[Acrobatics]]], [[[Perception]]], [[[Stealth]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +21, [[[Linguistics]]] +16, [[[Knowledge]]] (geography) +20, [[[Perception]]] +28, [[[Sense Motive]]] +22, [[[Stealth]]] +16
+**Languages** any thirteen
+**SQ** perceptive targeting
+__Ecology__
+**Environment** any
+**Organization** solitary, pair, abduction (3-6)
+**Treasure Value** 13d6
+__Special Abilities__
+**Capture Beam (Ex)** The retrieval drone’s deals nonlethal damage and pulls its target toward the drone for packaging. This includes lifting targets from the ground (up to 400 lbs.).
+**Packaged (Ex; poison; Wis)** When a creature is pulled by the capture beam into its space it is placed in an internal compartment similar to being swallowed whole. While inside the retrieval drone, the creature must make a Fortitude save each round or be paralyzed for 1 hour. The creature may attempt to cut itself free of the drone as if they were swallowed whole.
+**Perceptive Targeting (Wis)** The retrieval drone uses its Wisdom modifier in place of Dexterity for its ranged attack.
+
+Retrieval drones seek out and kidnap humanoids for an unknown macabre purpose.
