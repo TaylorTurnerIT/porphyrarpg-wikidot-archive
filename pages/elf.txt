@@ -33,3 +33,9 @@ Elves are defined by their class levels—they do not possess racial Hit Dice. A
 * **Sociable:** When elves attempt to change a creature’s attitude with a Diplomacy check and fail by 5 or more, they can try to influence the creature a second time even if 24 hours have not passed.
 * **Weapon Training:** Elves are proficienct with all bow and treat any weapon with the word “elven” in its name as a martial weapon. 
 * **Standard Languages:** Elves begin play speaking Common and Elven. Elves with high Intelligence scores can choose from the following: Celestial, Draconic, Gnoll, Goblin, Orc, Orcam, and Sylvan.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="elf" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
