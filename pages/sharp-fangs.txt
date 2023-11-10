@@ -1,0 +1,14 @@
+title:Sharp Fangs
+**Sharp Fangs**
+Emulate the naga, not the hated human, and use the weapons S’sluun gave you.
+**Prerequisite:** [[[Nagaji]]]
+**Benefit:** You gain a piercing bite primary attack that deals 1d8 damage + your strength bonus.
+-----
+**(BAB +8; Con):** Your bite is always treated as coated in the following poison and you are considered immune to nagaji venom even if not normally immune to poison:
+
+**Nagaji Venom**
+**Type** poison, injury; **Save** Fort
+**Effect** 1d2 Dexterity for 3 rounds
+**Cure** 1 save
+
+Additionally, you may extract a single dose of nagaji venom from your fangs which depletes your bite attack’s venom for 1d6 days. You may not extract venom from your fangs again until after this recharge period has allotted.
