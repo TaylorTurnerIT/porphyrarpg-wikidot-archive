@@ -40,6 +40,34 @@ The following rules also apply to armor wearers.
 
 **Speed:** Medium armor slows the wearer by 10 ft. Heavy armor slows the wearer by 15 ft. The speed of an armor wearer can never be reduced below 5 ft. You can only run at triple speed in heavy armor.
 -----
+**Masterwork Armor**
+Just as with weapons, you can purchase or craft masterwork versions of armor or shields. Such a well-made item functions like the normal version, except that its armor check penalty is lessened by 1.
+
+A masterwork suit of armor or shield increases the cost of the crafted work by 150 gp. All magic armors and shields are automatically considered to be of masterwork quality.
+-----
+**Armor for Unusual Creatures**
+||||||||||~ Table: Armor for Unusual Creatures||
+||~ Size||||~ Humanoid||~ Nonhumanoid||
+|| ||~ Cost||~ Weight||~ Cost||~ Weight||
+||Tiny or smaller^^*^^||×1/2||×1/10||×1||×1/10||
+||Small||×1||×1/2||×2||×1/2||
+||Medium||×1||×1||×2||×1||
+||Large||×2||×2||×4||×2||
+||Huge||×4||×5||×8||×5||
+||Gargantuan||×8||×8||×16||×8||
+||Colossal||×16||×12||×32||×12||
+^^*^^ Divide armor bonus by 2.
+
+Armor and shields for unusually big creatures, unusually little creatures, and nonhumanoid creatures have different costs and weights from those given on Table: Armor and Shields.
+-----
+**Donning Armor**
+The donning of armor should occur outside of battle but if you are ambushed and need to get into armor in a hurry you may use the following guidelines:
+
+* Shield - full round action
+* Light Armor - 1 minute
+* Medium Armor - 4 minutes
+* Heavy Armor - 8 minutes
+-----
 **Types of Armor**
 [[tabview]]
 [[tab Light]]
