@@ -1,0 +1,22 @@
+title:Fanged Assassin
+**Fanged Assassin (Assassin Racial Archetype)**
+Fanged assassins are the feared dark hand of death of the nagaji priests and their masters, the naga. They serve at the whim of these personages, as killers of their enemies, guardians of temples to S’sluun, even patrol leaders of platoons roaming the steppes. A few fanged assassins travel the outside world as spies-at-large, gathering wealth for the final glorious invasion planned by the spawn of Ra’slen’Re. Fanged Assassins must take the Fanged Assassin Secret.
+
+**Weapon Proficiencies:** You are proficient with all weapons (simple, kukris, sawtooth sabres, short sword).
+This replaces the normal weapon proficiences.
+
+**Poison Feat Path:** You must take the [[[Sharp Fangs]]] racial feat at 1st level. You gain the [[[Venomous Bite]]] racial feat as a bonus feat at 2nd level.
+This replaces poison use.
+
+**Transcendent Poison:** At 16th level, your poisonous bite affects living creatures that are otherwise immune to poison, even if it is a characteristic of their monster type.
+This replaces poison mastery.
+
+**Fanged Assassin (Racial Assassin Secret)**
+Nagaji fanged assassins must take the fanged assassin secret. Fanged assassins are, themselves, their weapon of choice, relying almost exclusively on their virulent internal poison to remove their targets. They have a reputation of being dismissive of their own escape and survival, attacking to ensure that their target will not survive.
+
+**Class Skills:** [[[Deception]]] (Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (religion) (Int), [[[Survival]]] (Wis)
+**Secret Training (Ex):** At 1st level, you have trained from birth to be a perfect muscular weapon of death. You add half your assassin level (minimum +1) to all [[[Athletics]]] and [[[Sap]]] checks.
+**First Step: Deadly Fang-Poison (Ex; poison; Con)** At 6th level, you do an additional 1d6 poison damage from his personal venom, and add 1 to the poison’s duration (1/round for 4 rounds)
+**Second Step: Deadlier Fang-poison (Ex; poison; Con)** At 10th level, your poison does 1d3 bleed damage upon initial exposure, and the target now needs to make to consecutive saves to resist the poison instead of one save.
+**Third Step: Poison Spit (Ex; poison; Con)** At 14th level, a fanged assassin can spit their venom 30 feet as a ranged attack; their venomous spit does 1d10 poison damage in addition to normal poison effects.
+**Fourth Step: Naga Apotheosis (Ex; poison; Con)** At 18th level, your bite does 1d12 poison damage, bleed damage is automatically 3 points, the poison’s duration increases by 1 round (1/round for 5 rounds) and may now deal poison damage to Strength, Dexterity, or Constitution.
