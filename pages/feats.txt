@@ -1,5 +1,46 @@
 title:Feats
-This page will include all the feats designed for the //Porphyra Roleplaying Game//.
+**Feats**
+Some abilities are not tied to your race, class, or skill—things like particularly quick reflexes that allow you to react to danger more swiftly, the ability to craft magic items, the training to deliver powerful strikes with melee weapons, or the knack for deflecting arrows fired at you. These abilities are represented as feats. While some feats are more useful to certain types of characters than others, and many of them have special prerequisites that must be met before they are selected, as a general rule feats represent abilities outside of the normal scope of your character's race and class. Many of them alter or enhance class abilities or soften class restrictions, while others might apply bonuses to your statistics or grant you the ability to take actions otherwise prohibited to you. By selecting feats, you can customize and adapt your character to be uniquely yours.
+-----
+**Types of Feats**
+Some feats are general, meaning that no special rules govern them as a group. Others are item creation feats, which allow characters to create magic items of all sorts. A metamagic feat lets a spellcaster prepare and cast a spell with greater effect, albeit as if the spell were of a higher spell level than it actually is.
+
+**Combat Feats**
+Any feat designated as a combat feat can be selected as a fighter’s bonus feat. This designation does not restrict characters of other classes from selecting these feats, assuming that they meet the prerequisites. Combat feats also often have an additional combat trick that is usable by fighters.
+
+**Critical Feats**
+Critical feats modify the effects of a critical hit by inflicting an additional condition on the victim of the critical hit. Characters can only apply the effects of one critical feat to an individual critical hit. Characters with multiple critical feats can decide which feat to apply after the critical hit has been confirmed. For critical feats that allow a saving throw the DC is equal to 10 + your base attack bonus.
+
+**Item Creation Feats**
+An item creation feat lets a character create a magic item of a certain type. Regardless of the type of item each involves, the various item creation feats all have certain features in common. See Craft Points for more information on magic item creation.
+
+**Metamagic Feats**
+Metamagic feats allow spellcasters to modify their spells, granting the spells new powers and effects. Such spells generally take up a higher-level spell slot than the normal spell. See Magic for more information on Metamagic feats.
+
+**Style Feats**
+Countless monastic and contemplative orders have crafted intricate unarmed fighting styles based on the deadliness and grace of natural and supernatural creatures. Although many such fighting techniques were created by secretive orders, they have since spread to practitioners the world over.
+
+As a swift action, you can enter the stance employed by the fighting style a style feat embodies. Although you cannot use a style feat before combat begins, the style you are in persists until you spend a swift action to switch to a different combat style. You only gain the benefits of the feat while in your stance.
+
+**Teamwork Feats**
+Teamwork feats grant large bonuses, but they only function under specific circumstances. In most cases, these feats require an ally to either flank an opponent or an ally be adjacent to you. Teamwork feats provide no bonus if the listed conditions are not met. Note that allies who are paralyzed, stunned, unconscious, or otherwise unable to act do not count for the purposes of these feats.
+-----
+**Feat Descriptions**
+The following format is used for all feat descriptions.
+
+**Feat Name:** The feat’s name also indicates what subcategory, if any, the feat belongs to, and is followed by a basic description of what the feat does.
+
+**Prerequisite (Optional):** A minimum ability score, another feat or feats, a minimum base attack bonus, a minimum number of ranks in one or more skills, or entry is absent if a feat has no prerequisite. A feat may have more than one prerequisite. A character can't use a feat if you loses a prerequisite, but you do not lose the feat itself. If, at a later time, you regains the lost prerequisite, you immediately regains full use of the feat that prerequisite enables.
+
+**Benefit:** What the feat enables the character (“you” in the feat description) to do. If a character has the same feat more than once, its benefits do not stack unless indicated otherwise in the description. Many feats offer additional benefits when certain additional requirments are met such as attaining a certain caster level, class level, or possessing a specific class ability. These training levels are included in an enclosed purple bracket (). The player gains these additional benefits automatically when the indicated additional requirement is met.
+
+**Saving Throws:** Some feats effects allow for saving throws.
+* Most use the following pattern DC 10 + 1/2 character level + ability modifier.
+* Critical Feats that allow saves follow this pattern DC 10 + your base attack bonus.
+An ability that follows this pattern and was dependent on the Constitution ability modifier for its saving through would include (Con) in its benefit or additional requirement line.
+
+**Special (Optional):** Additional unusual facts about the feat. 
+
 
 [[tabview]]
 [[tab Combat]]
