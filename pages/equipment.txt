@@ -1,4 +1,53 @@
 title:Equipment
+**Wealth And Money**
+You begin play with a number of gold pieces that you can spend on weapons, armor, and other equipment. As you adventure, you accumulate more wealth that can be spent on better gear and magic items. In addition, you begin play with an outfit worth 10 gp or less.
+-----
+**Coins & Trade Goods**
+The commoners of the nations of Porphyra are not well traveled, but there is a certain curiosity even the lowliest peasant has for other lands. To know that across the strange purple border might be a land of ice and snow, or tropical jungle, or alien strangeness to weird to contemplate stimulates the imagination, and those who adventure are often motivated by no more than this. The anomalous placement of climates and cultures creates a stronger flow of international trade, regardless of any isolationism that might exist, and wealth is slightly more evenly distributed. Food prices are slightly higher, so that farmers are that much more prosperous; crafts and goods that are exotic are easier to get, and thus trade is brisker, and hugely profitable trade companies exist, supplying demanding markets.
+
+Herders, farmers, miners, craftsmen; all must be wary of raiders from near and far, and many communities have systems of tribute and bribery in place to placate occasional armed plunder-seekers.
+
+The sentients of Porphyra are races used to war, as suppression of subject nations was common in the days of the Elementalists, and tribute nations were encouraged to squabble among themselves. The Landed nations also knew war on their worlds of origin, and war was often the reason or the catalyst for their exodus. Nearly every community on the planet has stories passed down generation after generation of their involvement in the War.
+
+With the centuries of ‘peace’ following, international trade has been deemed by most royal houses as the best method of ‘getting to know one another’ and promoting economic, rather than military competition. Defeated southern peoples eager for reconstruction (among the zendiqi, Siwathi, and Ghadabi) and the clerical orders of Shankhil, Veiloaria and Linium aggressively have supported this direction; unfortunately, so have the clerics of Rolterra, Shade, Eshsalqua and Vortain, all of whom have strong motives for encouraging brisk trade. In that vein, religious life has a different flavor on Porphyra, as well. Agnosticism or godlessness, difficult on any world with deities that play an active role in their followers’ lives, is extremely risky on Porphyra, for many reasons.
+The most common coin is the gold piece (gp) and the standard way that prices are expressed. But many other currencies exist in the Patchwork World. The standard coin weighs about a third of an ounce (50 to the pound).
+
+**Coin Equivalences**
+* 10 copper pieces (cp) or 10 simba^^1^^ (ss) = 1 silver piece (sp)
+* 5 silver pieces (sp) = 1 black^^2^^ (bp)
+* 10 silver pieces (sp) = 1 gold piece (gp)
+* 5 gold pieces (gp) = 1 flake^^3^^ (fp)
+* 10 gold pieces (gp) = 1 marble^^4^^ (mp)
+* 2 flake (fp) = 1 marble (mp)
+* 3 marbles (mp) = 1 argent^^5^^ (ap)
+* 2 argent (ap) = 1 node^^6^^ (np)
+
+> ^^1^^ decorative seashells ^^2^^ obsidian discs
+> ^^3^^ porphyrite flake ^^4^^ low quality gemstone
+> ^^5^^ 1 oz of mithral ^^6^^ 1 oz. of adamantine
+-----
+**Other Wealth**
+Merchants commonly exchange trade goods without using currency. As a means of comparison, some trade goods are detailed on 
+
+||||~ Table: Trade Goods||
+||~ Cost||~ Item||
+||1 cp||One pound of wheat||
+||2 cp||One pound of flour, or one chicken||
+||1 sp||One pound of iron||
+||5 sp||One pound of tobacco or copper||
+||1 gp||One pound of cinnamon, or one goat||
+||2 gp||One pound of ginger or pepper, or one sheep||
+||3 gp||One pig||
+||4 gp||One square yard of linen||
+||5 gp||One pound of salt or silver||
+||10 gp||One square yard of silk, or one cow||
+||15 gp||One pound of saffron or cloves, or one ox||
+||50 gp||One pound of gold||
+-----
+**Selling Treasure**
+In general, you can negotiate to sell something for **half price**, including weapons, armor, gear, and magic items. This also includes character-created items.
+Trade goods, gemstones, and jewelry may sell for up to **full price**.
+-----
 * [[[Armor]]]
 * [[[Weapon]]]
  * [[[Firearms]]]
