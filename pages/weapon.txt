@@ -116,6 +116,7 @@ Some weapons deal damage of multiple types. In a situation where the damage type
 A masterwork weapon is a finely crafted version of a normal weapon. Wielding it provides a +1 enhancement bonus on attack rolls. The masterwork quality increases the cost of a normal weapon by 300 gp (or by 5 gp to the cost of a single unit of ammunition). Adding the masterwork quality to a double weapon costs twice the normal increase (+600 gp).
 
 Masterwork ammunition is destroyed when used. The enhancement bonus of masterwork ammunition does not stack with any enhancement bonus of the projectile weapon firing it. All magic weapons are automatically considered to be of masterwork quality.
+
 Even though some types of armor and shields can be used as weapons, you can’t create a masterwork version of such an item that confers an enhancement bonus on attack rolls. Instead, masterwork armor and shields have lessened armor check penalties.
 -----
 **Types of Weapons**
