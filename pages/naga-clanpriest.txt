@@ -1,0 +1,15 @@
+title:Naga Clanpriest
+**Naga Clanpriest (Cleric Racial Archetype)**
+Fanatical nagaji that wish to show true devotion to their naga masters will enter the ranks of the clanpriests, and develop powers that mimic the signature aspects of the six most powerful races of naga-kind. This is a calculated risk for the nagaji clerics who choose this way, as a naga leader will see a challenge as well as a devotion in such a choice. It is also important to note that a clanpriest may only mimic five of the naga races, not the entirety, to show that nagaji will never be able to aspire to true naga-hood.
+
+**Religious Fanaticism (Ex):** It takes a particular fanatic to enter the ranks of the clanpriests. Ritual scarring is performed, and many days of meditation and confinement are required. You may retry a failed [[[Knowledge]]] (religion) check (once per failure), and may use [[[Knowledge]]] (religion) for monster lore checks where aberrations are concerned.
+This replaces the racial characteristic of serpent’s sense.
+
+**Naga Clanmark (Ex):** At 2nd level, a naga clanpriest may emulate a characteristic power of one of the six races of nagas, lords and rulers of the nagaji. Spell powers are as though the clanpriest just cast the spell from her memorized spells. She may choose another power at 6th, 10th, 14th and 18th level.
+* **Dark Clanmark:** +2 to saves vs. enchantment effects; cast [[[detect thoughts]]] once per day per cleric level; use 2 charges for 1 use of wand
+* **Guardian Clanmark:** +2 to Charisma-based skill checks; cast [[[poison]]] once per day; cast one less 1st level spell, cannot take until 6th level
+* **Lunar Clanmark:** +1 caster level to divination spells; cast [[[hypnotism]]] spell once per day per cleric level; gain [[[light sensitivity]]]
+* **Royal Clanmark:** +5 to any 1 skill; cast [[[see invisibile]]] once per day per cleric level; cannot take until 6th level
+* **Spirit Clanmark:** +2 to [[[Perception]]]; cast [[[charm person]]] once per day per cleric level; -1 to Will saves
+* **Water Clanmark:** +4 to [[[Athletics]]] checks; cast [[[water breathing]]] once per day; -5 ft. to land based movement
+This ability replaces the bonus feats gained at the same cleric levels.
