@@ -20,56 +20,25 @@ A number of factors and conditions can influence an attack roll. Many of these s
 ||~ Attacker is…||~ Melee||~ Ranged||
 ||[[[Dazzled]]]||–1||–1||
 ||[[[Entangled]]]||–2||–2||
-||[[[Flanking defender]]]||+2||—||
+||Flanking defender||+2||—||
 ||[[[Invisible]]]||+2||+2||
 ||On higher ground||+1||+0||
 ||[[[[Prone]]]||–4||—||
-Shaken or frightened
-–2
-–2
-Squeezing through a space
-–4
-–4
-Table: Armor Class Modifiers
-Defender is…
-Melee
-Ranged
-Behind cover
-+4
-+4
-Blinded
-–2
-–2
-Concealed or invisible
-See
-Concealment
-Cowering
-–2
-–2
-Entangled
-+0
-+0
-Flat-footed
-+0
-+0
-Grappling (but attacker is not)
-+0
-+0
-Helpless
-–4
-+0
-Kneeling or sitting
-–2
-+2
-Pinned
-–4
-+0
-Prone
-–4
-+4
-Squeezing through a space
-–4
-–4
-Stunned
-–2
-–2
+||[[[Shaken]]] or [[[frightened]]]||–2||–2||
+||Squeezing through a space||–4||–4||
+
+||||||~ Table: Armor Class Modifiers||
+||~ Defender is…||~ Melee||~ Ranged||
+||Behind cover||+4||+4||
+||[[[Blinded]]]||–2||–2||
+||Concealed or invisible||See Concealment||
+||[[[Cowering]]]||–2||–2||
+||[[[Entangled]]]||+0||+0||
+||Flat-footed||+0||+0||
+||Grappling (but attacker is not)||+0||+0||
+||[[[Helpless]]]||–4||+0||
+||Kneeling or sitting||–2||+2||
+||[[[Pinned]]]||–4||+0||
+||[[[Prone]]]||–4||+4||
+||Squeezing through a space||–4||–4||
+||[[[Stunned]]]||–2||–2||
