@@ -1,0 +1,10 @@
+title:Combat
+**How Combat Works**
+Combat is cyclical; everybody acts in turn in a regular cycle of rounds. Combat follows this sequence:
+1. When combat begins, all players and significant enemies roll initiative. Most monsters and insignificant enemies have static initiative scores.
+2. Determine which characters are aware of their opponents. These characters can act during a surprise round. See the surprise section for more information.
+3. After the surprise round (if any), all combatants are ready to being the first normal round of combat.
+4. Combatants act in initiative order (highest to lowest).
+5. When everyone has had a turn, the next round begins with the combatant with the highest initiative, and steps 4 and 5 repeat until combat ends.
+-----
+* [[[The Combat Round]]]
