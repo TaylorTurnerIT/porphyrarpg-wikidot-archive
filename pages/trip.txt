@@ -1,6 +1,5 @@
 title:Trip
 + Combat Maneuver
-**Trip**
 You can attempt to trip your opponent in place of a melee attack. If your attack exceeds the target’s CMD, the target is knocked prone. If your attack fails by 10 or more, you are knocked prone instead. If the target has more than two legs, add +2 to the CMD to resist trips for each additional leg it has. Some creatures—such as oozes, creatures without legs, and flying creatures—cannot be tripped.
 
 
