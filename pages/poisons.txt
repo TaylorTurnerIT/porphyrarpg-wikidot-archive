@@ -1,0 +1,18 @@
+title:Poisons
+**Poisons**
+A poison is a substance that interferes with the natural functions of a living creature's body, causing injury or death, typically requiring only a very small amount. The target of a poison may resist with a successful saving throw. Poisons have four categories, based on how they reach the target: contact, ingested, inhaled, or injury.
+
+Any of these substances can be made by a character with the Craft Alchemical Item feat.
+
+**Applying Poison:** One dose of poison smeared on a weapon or some other object affects just a single target. A poisoned weapon or object retains its poison until the weapon scores a hit or the object is touched (unless the poison is wiped off before a target comes in contact with it).
+
+Applying poison to a weapon or single piece of ammunition is a standard action. Whenever you apply or ready a poison for use, there is a 5% chance that you expose yourself to the poison and must save against the poison as normal. This does not consume the dose of poison. Whenever you attack with a poisoned weapon, if the attack roll results in a natural 1, you expose yourself to the poison. This consumes the poison on the weapon.
+
+**Multiple Doses of Poison:** Unlike other afflictions, multiple doses of the same poison "stack," meaning that successive doses combine to increase the poison's DC and duration.
+
+Making your initial saving throw against a poison means stacking does not occur—the poison did not affect you and any later doses are treated independently.
+
+* Increase the duration of the poison by 2 rounds.
+* Increase the poison's DC by 2.
+
+These increases are cumulative. When affected by multiple doses of the same poison, you only make one saving throw at this higher DC when required by the frequency, rather than one saving throw against each dose of the poison.
