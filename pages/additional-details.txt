@@ -1,0 +1,62 @@
+title:Additional Details
+**Vital Statistics**
+The following section determines a character’s starting age, height, and weight. The character’s race and class influence these statistics. Consult your GM before making a character that does not conform to these statistics.
+
+**Age**
+Most characters begin their adventuring as adults but some choose to adventure at middle age, old age, or elder ages.
+* At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
+* At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
+* At elder age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
+
+The modifiers above stack.
+
+Please consult with your GM for what an appropriate starting age would be for your character.
+-----
+**Height and Weight**
+To determine a character’s height, roll the modifier dice indicated on Table: Random Height and Weight and add the result, in inches, to the base height for your character’s race. To determine a character’s weight, multiply the result of the modifier dice by the weight multiplier and add the result to the base weight for your character’s race.
+
+||||||||||||~ Table: Random Height and Weight||
+||~ Race||~ Height||~ Weight (lbs.)||~ Mod. Dice||~ Weight Mult.||
+||Anpur||6’||225||2d8||x5||
+||Dragonblood||4’ 10”||115||2d10||x5||
+||Dwarf||3’ 8”||140||2d4||×7||
+||Elf||5’ 4”||100||2d8||x3||
+||Erkunae||5’ 10”||110||2d10||x5||
+||Eventual||5’ 4”||120||2d8||x5||
+||Half-human||4’ 8”||130||2d12||×7||
+||Orc||6 ft.||200||2d4||x6||
+||Orcam||4’ 10”||130||2d12||x4||
+||Zendiqi||4’ 8”||110||2d10||x5||
+-----
+**Carrying Capacity**
+These carrying capacity rules determine how much a character’s equipment slows you down. Encumbrance comes in two parts: encumbrance by armor and encumbrance by total weight.
+
+**Encumbrance by Armor:** A character’s armor determines your armor check penalty, speed, and running speed. Unless your character is weak or carrying a lot of gear, that’s all you need to know; the extra gear your character carries won’t slow you down any more than the armor already does.
+
+If your character is weak or carrying a lot of gear, however, then you’ll need to calculate encumbrance by weight. Doing so is most important when your character is trying to carry some heavy object.
+
+**Encumbrance by Weight:** If you want to determine whether your character’s gear is heavy enough to slow you down more than your armor already does, total the weight of all the character’s items, including armor, weapons, and gear. Compare your total encumbance to the following ranges below.
+
+**Light Load:** Less than Str x 5 lbs.
+**Medium Load:** Less than Str x 10 lbs. to Str x 5 lbs.
+**Heavy Load:** Less than Str x 20 lbs. to Str x 10 lbs.
+
+For example, a character with 10 Str would consider anything under 50 lbs to be a light load, 100 lbs. to 50 lbs. to be a medium load, and anything from 200 lbs. to 100 lbs. to be a heavy load.
+
+Like armor, a character’s load carries a check penalty (which works like an armor check penalty), reduces the character’s speed, and affects how fast the character can run, as shown on Table: Encumbrance Effects. A medium or heavy load counts as medium or heavy armor for the purpose of abilities or skills that are restricted by armor. Carrying a light load does not encumber a character.
+
+If your character is wearing armor, use the worse figure (from armor or from load) for each category. Encumbrance from armor overlaps with penalties of encumbrance from weight.
+
+||||||||~ Table: Encumbrance Effects||
+||~ Load||~ ACP||~ Speed||~ Run||
+||Medium||–3||-10 ft.||×4||
+||Heavy||–6||-15 ft.||×3||
+
+**Lifting and Dragging:** A character can lift as much as your maximum load over your head. A character’s maximum load is the highest amount of weight listed for a heavy load of the character’s Strength.
+
+A character can lift as much as double your maximum load off the ground, but you or you can only stagger around with it. While overloaded in this way, the character loses any Dexterity bonus to AC and can move only 5 feet per round (as a full-round action).
+A character can generally push or drag along the ground as much as five times your maximum load. Favorable conditions can double these numbers, and bad circumstances can reduce them by half or more.
+
+**Bigger and Smaller Creatures:** A larger bipedal creature can carry more weight depending on its size category, as follows: Large ×2, Huge ×4, Gargantuan ×8, Colossal ×16. A smaller creature can carry less weight depending on its size category, as follows: Small ×3/4, Tiny ×1/2, Diminutive ×1/4, Fine ×1/8.
+
+Quadrupeds can carry heavier loads than bipeds can. Multiply the values corresponding to the creature’s Strength score by the appropriate modifier, as follows: Fine ×1/4, Diminutive ×1/2, Tiny ×3/4, Small ×1, Medium ×1-1/2, Large ×3, Huge ×6, Gargantuan ×12, Colossal ×24.
