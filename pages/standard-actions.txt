@@ -2,7 +2,10 @@ title:Standard Actions
 **Standard Actions**
 Most of the common actions characters take, aside from movement, fall into the realm of standard actions.
 -----
-**Attack**
+
++ heading level 1
+
+Attack
 Making an attack is a standard action.
 
 **Melee Attacks:** With a normal melee weapon, you can strike any opponent within 5 feet unless you have a reach weapon.
