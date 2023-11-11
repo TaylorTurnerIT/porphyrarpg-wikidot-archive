@@ -1,0 +1,5 @@
+title:Swift Actions
+**Swift Actions**
+A swift action consumes a very small amount of time, but represents a larger expenditure of effort than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. You can take a swift action anytime you would normally be allowed to take a free action. Swift actions usually involve spellcasting, activating a feat, or the activation of magic items.
++ Cast a Quickened Spell
+You can cast a quickened spell, or any spell whose casting time is designated as a free or swift action, as a swift action. Only one such spell can be cast in any round, and such spells don’t count toward your normal limit of one spell per round.
