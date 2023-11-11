@@ -57,3 +57,45 @@ Attempting to demoralize an opponent within 30 ft. is a standard action that doe
 Feinting is a standard action. To feint, make a [[[Deception]]] skill check against your opponent’s CMD. If successful, the next melee attack you make against the target does not allow you to use your Dexterity bonus to AC. This attack must be made on or before your next turn.
 
 When feinting against a nonhumanoid you take a –4 penalty. Against a creature of animal Intelligence (1 or 2), you take a –8 penalty. Against a creature lacking an Intelligence score, it’s impossible. Feinting in combat does not provoke attacks of opportunity.
+
++ Mounted Combat
+These rules cover being mounted on a horse in combat but can also be applied to more unusual steeds.
+
+**Mounts in Combat:*** Horses, ponies, and riding dogs can serve readily as combat steeds. Mounts that do not possess combat training are frightened by combat. If you don’t dismount, you must make a DC 20 Ride check each round as a move action to control such a mount. If you succeed, you can perform a standard action after the move action. If you fail, the move action becomes a full-round action, and you can’t do anything else until your next turn.
+
+Your mount acts on your initiative count as you direct it. You move at its speed, but the mount uses its action to move. For simplicity, assume that you share your mount’s space during combat.
+
+**Combat while Mounted:* With a DC 5 [[[Ride]]] check, you can guide your mount with your knees so as to use both hands to attack or defend yourself. This is a free action.
+
+When you attack a creature smaller than your mount that is on foot, you get the +1 bonus on melee attacks for being on higher ground. If your mount moves more than 5 feet, you can only make a single melee attack. Even at your mount’s full speed, you don’t take any penalty on melee attacks while mounted.
+
+If your mount charges, you also take the AC penalty associated with a charge. If you make an attack at the end of the charge, you receive the bonus gained from the charge.
+
+You can use ranged weapons while your mount is taking a double move, but at a –4 penalty on the attack roll. You can use ranged weapons while your mount is running (quadruple speed) at a –8 penalty. In either case, you make the attack roll when your mount has completed half its movement. You can make a full attack with a ranged weapon while your mount is moving. Likewise, you can take move actions normally.
+
+**Casting Spells While Mounted:** You can cast a spell normally if your mount moves up to a normal move either before or after you cast. If you have your mount move both before and after you cast a spell, then you’re casting the spell while the mount is moving, and you have to make a caster check due to the vigorous motion (DC 10 + spell level) or lose the spell. If the mount is running (quadruple speed), you can cast a spell when your mount has moved up to twice its speed, but your caster check is more difficult due to the violent motion (DC 15 + spell level).
+
+**If Your Mount Falls in Battle:** If your mount falls, you have to succeed on a DC 15 Ride check to make a soft fall and take no damage. If the check fails, you take 1d6 points of damage.
+
+**If You Are Dropped:** If you are knocked unconscious, you have a 50% chance to stay in the saddle (75% if you’re in a military saddle). Otherwise you fall and take 1d6 points of damage. Without you to guide it, your mount avoids combat.
+
++ Throw Splash Weapon
+A splash weapon is a ranged weapon that breaks on impact, splashing or scattering its contents over its target and nearby creatures or objects. To attack with a splash weapon, make a ranged attack roll against the target's AC ignoring any armor bonus. Thrown splash weapons require no weapon proficiency, but throwing a splash weapon when threatened still draws attacks of opportunity. A hit deals direct hit damage to the target, and splash damage to all creatures within 5 feet of the target. If the target is Large or larger, you choose one of its squares and the splash damage affects creatures within 5 feet of that square. Splash weapons cannot deal precision-based damage.
+
+You can instead target a specific grid intersection. Treat this as a ranged attack against AC 5. However, if you target a grid intersection, creatures in all adjacent squares are dealt the splash damage, and the direct hit damage is not dealt to any creature. You can’t target a grid intersection occupied by a creature, such as a Large or larger creature; in this case, you’re aiming at the creature.
+
+If you miss the target, roll 1d8. This determines the misdirection of the throw, with 1 falling short (off-target in a straight line toward the thrower), and 2 through 8 rotating around the target creature or grid intersection in a clockwise direction. After you determine where the weapon landed, it deals splash damage to all creatures in that square and in all adjacent squares.
+
++ Two-Weapon Fighting
+If you wield a second weapon in your off hand, you can get one extra attack per round with that weapon. You suffer a –6 penalty with your regular attack or attacks with your primary hand and a –10 penalty to the attack with your off hand when you fight this way. You can reduce these penalties in two ways. First, if your off-hand weapon is light, the penalties are reduced by 2 each. An unarmed strike is always considered light. Second, the Two-Weapon Fighting feat lessens the primary hand penalty by 2, and the off-hand penalty by 6.
+
+||||||~ Table: Two-Weapon Fighting Penalties||
+||~ Circumstances||~ Primary Hand||~ Off Hand||
+||Normal penalties||–6||–10||
+||Off-hand weapon is light||–4||–8||
+||Two-Weapon Fighting feat||–4||–4||
+||Off-hand weapon is light and Two-Weapon Fighting feat||–2||–2||
+
+**Double Weapons:** You can use a double weapon to make an extra attack with the off-hand end of the weapon as if you were fighting with two weapons. The penalties apply as if the off-hand end of the weapon was a light weapon.
+
+**Thrown Weapons:** The same rules apply when you throw a weapon from each hand. Treat a dart or shuriken as a light weapon when used in this manner, and treat a bolas, javelin, net, or sling as a one-handed weapon.
