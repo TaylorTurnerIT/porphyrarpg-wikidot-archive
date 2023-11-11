@@ -36,3 +36,25 @@ From tangled plants to broken stone, there are a number of terrain features that
 A creature can squeeze past a creature while moving but it can’t end its movement in an occupied square.
 
 To squeeze through or into a space less than half your space’s width, you must use the [[[Escape Artist]]] skill. You can’t attack while using [[[Escape Artist]]] to squeeze through or into a narrow space, you take a –4 penalty to AC, and you lose any Dexterity bonus to AC.
+
++ Special Movement Rules
+These rules cover special movement situations.
+
+**Accidentally Ending Movement in an Illegal Space:** Sometimes a character ends its movement while moving through a space where it’s not allowed to stop. When that happens, put your miniature in the closest legal position.
+
+**Minimum Movement:** Despite whatever penalties to movement you might have, you can take a full-round action to move 5 feet in any direction, even diagonally. This rule doesn’t allow you to move through impassable terrain or to move when all movement is prohibited.
+
+**Tiny, Diminutive, and Fine Creatures:** Creatures that take up less than 1 square of space typically have a natural reach of 0 feet, meaning they can’t reach into adjacent squares. They must enter an opponent’s square to attack in melee. This provokes an attack of opportunity from the opponent. You can attack into your own square if you need to, so you can attack such creatures normally. Since they have no natural reach, they do not threaten the squares around them. They also can’t flank an enemy.
+
+**Large, Huge, Gargantuan, and Colossal Creatures:** Very large creatures take up more than 1 square. Creatures that take up more than 1 square typically have a natural reach of 10 feet or more, meaning that they can reach targets even if they aren’t in adjacent squares.
+
+Unlike when someone uses a reach weapon, a creature with greater than normal natural reach still threatens squares adjacent to it.
+
+Large or larger creatures using reach weapons can strike up to double their natural reach but can’t strike at their natural reach or less.
+
++ Cover
+To determine whether your target has cover from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that blocks line of effect or provides cover, the target has cover (+4 to AC, +2 Reflex saves).
+
+When making a melee attack against an adjacent target, your target has cover if any line from any corner of your square to the target’s square goes through a wall (including a low wall). When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
+
+**Low Obstacles and Cover:** A low obstacle (such as a wall no higher than half your height) provides cover, but only to creatures within 30 feet (6 squares) of it. The attacker can ignore the cover if you are closer to the obstacle than your target.
