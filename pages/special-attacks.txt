@@ -1,0 +1,53 @@
+title:Special Attacks
+**Special Attacks**
+This section discusses all of the various standard maneuvers you can perform during combat other than normal attacks, casting spells, or using other class abilities. Some of these special attacks can be made as part of another action or as an attack of opportunity.
+
++ Aid Another
+In melee combat, you can help a friend attack or defend by distracting or interfering with an opponent. If you threaten an opponent that is engaging an ally in melee combat, you can attempt to aid your friend as a standard action. You make an attack roll against AC 10. If you succeed, your friend gains either a +2 bonus on your next attack roll against that opponent or a +2 bonus to AC against that opponent’s next attack, as long as that attack comes before the beginning of your next turn. Multiple characters can aid the same friend, and similar bonuses stack.
+
+You can also use this standard action to help a friend in other ways, such as when you are affected by a spell, or to assist another character’s skill check.
+
++ Charge
+Charging is a special full-round action that allows you to move up to twice your speed and attack during the action. Charging carries tight restrictions on how you can move.
+
+**Movement During a Charge:** You must move before your attack. You must move at least 10 feet and may move up to double your speed directly toward the designated opponent. You can also draw a weapon during a charge attack if your base attack bonus is at least +1.
+
+You must have a clear path toward the opponent, and nothing can hinder your movement. Helpless creatures don’t stop a charge.
+
+If you are able to take only a standard action on your turn, you can still charge, but you are only allowed to move up to your speed. You can’t use this option unless you are restricted to taking only a standard action on your turn such as on a surprise round.
+
+**Attacking on a Charge:** After moving, you may make a single melee attack. You get a +2 bonus on the attack roll or combat maneuver to [[[bull rush]]] and take a –2 penalty to your AC until the start of your next turn.
+
++ Combat Maneuvers
+During combat, you can attempt to perform a number of maneuvers that can hinder or even cripple your foe. Although these maneuvers have vastly different results, they all use a similar mechanic to determine success.
+
+**Combat Maneuver Bonus:** Each character and creature has a Combat Maneuver Bonus (or CMB) that represents its skill at performing combat maneuvers. A creature’s CMB is determined using the following formula:
+
+> CMB = Base attack bonus + Strength modifier^^*^^ + special size modifier
+^^*^^ Creatures that are size Tiny or smaller use their Dexterity modifier in place of their Strength modifier to determine their CMB.
+
+**Performing a Combat Maneuver:** When performing a combat maneuver, you must use an action appropriate to the maneuver you are attempting to perform. Unless otherwise noted, performing a combat maneuver provokes an attack of opportunity from the target of the maneuver. If your target is immobilized, unconscious, or otherwise incapacitated, your maneuver automatically succeeds. If your target is [[[stunned]]], you receive a +4 bonus on your attack roll to perform a combat maneuver against it.
+
+When you attempt to perform a combat maneuver, make an attack roll and add your CMB in place of your normal attack bonus. Add any bonuses you currently have on attack rolls due to spells, feats, and other effects. These bonuses must be applicable to the weapon or attack used to perform the maneuver. The DC of this maneuver is your target’s Combat Maneuver Defense. Combat maneuvers are attack rolls, so you must roll for concealment and take any other penalties that would normally apply to an attack roll.
+
+**Combat Maneuver Defense:** Each character and creature has a Combat Maneuver Defense (or CMD) that represents its ability to resist combat maneuvers, feint, and demoralization. A creature’s CMD is determined using the following formula:
+> CMD = 10 + Base attack bonus + Strength modifier + Dexterity modifier + special size modifier
+
+Some feats and abilities grant a bonus to your CMD when resisting specific maneuvers. A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature’s AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.
+
+**Special Size Modifier:** The special size modifier for a creature’s Combat Maneuver Bonus and Defense is as follows: Fine –8, Diminutive –4, Tiny –2, Small –1, Medium +0, Large +1, Huge +2, Gargantuan +4, Colossal +8. Some feats and abilities grant a bonus to your CMB and CMD when performing specific maneuvers.
+
+**Determine Success:** If your attack roll equals or exceeds the CMD of the target, your maneuver is a success and has the listed effect. Rolling a natural 20 while attempting a combat maneuver is always a success (except when attempting to escape from bonds), while rolling a natural 1 is always a failure.
+-----
+* [[[Bull Rush]]]
+* [[[Dirty Trick]]]
+* [[[Disarm]]]
+* [[[Drag]]]
+* [[[Grapple]]]
+* [[[Overrun]]]
+* [[[Reposition]]]
+* [[[Steal]]]
+* [[[Sunder]]]
+* [[[Trip]]]
+
++ Demoralize (fear)
