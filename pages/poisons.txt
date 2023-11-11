@@ -16,3 +16,129 @@ Making your initial saving throw against a poison means stacking does not occurâ
 * Increase the poison's DC by 2.
 
 These increases are cumulative. When affected by multiple doses of the same poison, you only make one saving throw at this higher DC when required by the frequency, rather than one saving throw against each dose of the poison.
+-----
+||~ Name||~ Type||~ Track||~ Cost||
+||[[[Arsenic]]]||ingested||Con||40 gp||
+||[[[Belladonna]]]||ingested||Str||110 gp||
+||[[[Black adder venom]]]||injury||Con||70 gp||
+Black lotus extract
+contact
+Con
+720 gp
+Bloodroot
+injury
+Wis
+10 gp
+Blue whinnis
+injury
+Con
+40 gp
+Burnt other fumes
+inhaled
+Con
+1,300 gp
+Dark reaver powder
+ingested
+Con
+860 gp
+Deathblade
+injury
+Con
+240 gp
+Drow poison
+injury
+Con
+80 gp
+Falseweb Dust
+inhaled
+Cha
+120 gp
+Giant wasp poison
+injury
+Dex
+70 gp
+Green lotus
+contact
+Cha
+50 gp
+Greenblood oil
+injury
+Con
+20 gp
+Hemlock
+ingested
+Dex
+430 gp
+Id moss
+ingested
+Int
+110 gp
+Insanity mist
+inhaled
+Wis
+120 gp
+Large scorpion venom
+injury
+Str
+70 gp
+Lich dust
+ingested
+Int
+270 gp
+Liege sleep
+ingested
+Con
+1,370 gp
+Medium spider venom
+injury
+Str
+30 gp
+Nightmare vapor
+inhaled
+Wis
+240 gp
+Oil of taggit
+ingested
+Con
+540 gp
+Purple worm poison
+injury
+Str
+380 gp
+Sabarih Root
+contact
+Dex
+190 gp
+Shadow essence
+injury
+Str
+60 gp
+Small centipede poison
+injury
+Dex
+10 gp
+Snakewood concentrate
+contact
+Wis
+100 gp
+Sourroot Paste
+contact
+Dex
+100 gp
+Striped toadstool
+ingested
+Wis
+30 gp
+Wolfsbane
+ingested
+Con
+380 gp
+Wyvern poison
+injury
+Con
+460 gp
+
+-----
+[[module ListPages category="*" order="title" perPage="250" tags="poison" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
