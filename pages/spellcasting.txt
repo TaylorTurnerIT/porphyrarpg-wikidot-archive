@@ -220,3 +220,52 @@ A creature with spell resistance must voluntarily lower the resistance (a standa
 > **Purple Duck Note:** To make the process of concentration, spell targetting, and spell resistance easier to handle at the table it is suggested that for any combination of these tasks the spellcaster only make one caster check and then apply their results to the DC of each circumstance in order of concentration, aiming, and spell resistance.
 
 **Descriptive Text:** This portion of the spell description details what the spell does and how it works.
+
++ Spellcasting Procedures
+Many different classes possess the ability to cast spells but the core spell mechanic is universal for all.
+
+**Spell Slots:** The various character class tables show how many spells of each level a character can cast per day. These openings for daily spells are called spell slots. A spellcaster always has the option to fill a higher-level spell slot with a lower-level spell. A spellcaster who lacks a high enough ability score to cast spells that would otherwise be your due still gets the slots but must fill them with spells of lower levels.
+
+**Preparing Spells**
+A spellcaster’s level limits the number of spells they can prepare and cast. A high spellcasting modifier may allow them to prepare additional spells. They may prepare the same spell more thant once if they wish. To prepare a spell, the spellcaster’s spellcasting ability score must be at least 10 + the spell’s level.
+
+**Saving Throw Difficulty Class:** A saving throw against your spell has a DC of 10 + the spell level + your spellcasting modifier.
+
+**Succeeding on a Saving Throw:** A creature that successfully saves against a spell that has no obvious physical effects feels a hostile force or a tingle. You know if a spell you have cast has failed to affect its target.
+
+**Voluntarily Giving up a Saving Throw:** A creature can voluntarily forego a saving throw.
+
+**Automatic Failures and Successes:** A natural 1 on a saving throw is always a failure, and the spell may cause damage to exposed items (see Items Surviving after a Saving Throw, below). A natural 20 is always a success.
+
+**Items Surviving after a Saving Throw:** Unless the descriptive text for the spell specifies otherwise, all items carried or worn by a creature are assumed to survive a magical attack. If a creature rolls a natural 1 on its saving throw against the effect, however, an exposed item is harmed. Determine which four objects carried or worn by the creature are most likely to be affected and roll randomly among them. The randomly determined item must make a saving throw against the attack form and take whatever damage the attack dealt.
+
+If the selected item is not carried or worn and is not magical, it does not get a saving throw. It simply is dealt the appropriate damage.
+
+||||~ Table: Items Affected by Magical Attacks||
+||~ Order||~ Item||
+||1st||Shield||
+||2nd||Armor||
+||3rd||Magic helmet, hat, or headband||
+||4th||Item in hand (including weapon, wand, or the like)||
+||5th||Magic cloak||
+||6th||Stowed or sheathed weapon||
+||7th||Magic bracers||
+||8th||Magic clothing||
+||9th||Magic jewelry (including rings)||
+||10th||Anything else||
+
+**Rest:** To prepare their daily spells, a spellcaster must first sleep for 8 hours. The spellcaster does not have to slumber for every minute of the time, but must refrain from movement, combat, spellcasting, skill use, conversation, or any other fairly demanding physical or mental task during the rest period. If the rest is interrupted, each interruption adds 1 hour to the total amount of time needed to rest.
+
+**Preparation Environment:** To prepare any spell, a spellcaster must have enough peace, quiet, and comfort to allow for proper concentration. Spellcasters also must have access to their spellbooks to study from and sufficient light to read them. The [[[read magic]]] spell may always be prepared without access to a spellbook.
+
+**Spell Preparation Time:** After resting, a spellcaster must study their spellbook to prepare any spells that day. If they want to prepare all their spells, the process takes 1 hour. Preparing some smaller portion of their daily capacity takes 15 minutes.
+
+**Spell Selection and Preparation:** During the study period, you choose which spells to prepare and may abandon those previously prepared.
+
+When preparing spells for the day, a spellcaster can leave some of these spell slots open. Later during that day, you can repeat the preparation process as often as you likes. During these extra sessions of preparation, you can fill these unused spell slots. Like the first session of the day, this preparation takes at least 15 minutes.
+
+**Spontaneous Casting:** Clerics are able to swap out spells prepared during the day and replace them with spells of equivalent or lower level from their domain list or spells with the healing, negative energy, or positive energy descriptors from their spellbooks.
+
+**Prepared Spell Retention:** Once you prepare a spell, it remains in your mind as a nearly cast spell until you use the prescribed components to complete and trigger it or until you abandon it.
+
+**Death and Prepared Spell Retention:** If a spellcaster dies, all prepared spells stored in your mind are wiped away. Potent magic can recover the lost energy when it recovers the character.
