@@ -68,3 +68,27 @@ Spells or magical effects usually work as described, no matter how many other sp
 **Spells with Opposite Effects:** Spells with opposite effects apply normally, with all bonuses, penalties, or changes accruing in the order that they apply. Some spells negate or counter each other.
 
 **Instantaneous Effects:** Two or more spells with instantaneous durations work cumulatively when they affect the same target.
+
++ Simple, Complex, and Exotic
+There are three categories of spell: simple, complex, and exotic.
+
+Each category signifies how difficult a spell is to learn and cast, and how common it is among all spellcasters. If a character has access to a category of spells, you have all of the spells in that category on your spell list.
+
+**Simple spells** are the easiest and most common. They require the least amount of understanding of the true nature of magic and the simplest words and gestures. They are the spells that teachers and masters most commonly teach their students or apprentices.
+
+**Complex spells** require a real understanding of the fundamental underpinnings of magic. They call for a more focused state of mind and more complex words and gestures. Most nonspellcasters cannot even mimic complex casting— the words and gestures are too bizarre to form.
+
+**Exotic spells** are the most complicated and the rarest spells of all. Often, these are new spells, recently conceived by an individual, and the knowledge hasn’t yet had time to spread. In fact, at some point, as the exotic spell becomes more common, spellcasters might develop it further and figure out a more straightforward way to cast it. Thus, over many decades, or even generations, an exotic spell can become a complex or even a simple spell.
+
+Exotic spells are often very personal—only rarely do two spellcasters know the same exotic spells. Thus, many of them become “signature” spells that a particular caster is known for. Any spell that a caster creates personally through research is automatically an exotic spell. The list of exotic spells provided are only examples, there is potentially an unlimited number of exotic spells.
+
+**Access to Exotic Spells:** In playtest we initially viewed exotic spells as something that you needed to take a feat to able to access. In practice this did not work well, instead we have moved to treat exotic spells as plot devices.
+Anyone who casts spells can learn an exotic spell, add it to their spell list, and their spellbook when they find the magic in the form of a scroll, spellbook, or willing mentor.
+> **Current Rules (Learning):** Exotic spells are complicated and slippery. They resist being learned and scribed. At any time a spellcaster can learn exotic spells that are part of **their spell list**. These sorts of exotic spells can be learned without limit. 
+> A spellcaster may only add additional exotic spells if they discover them. Even then, they may only add one additional spell per spell level to their spellbook. If they accidentally add an additional exotic spell of the same level, the previous spell becomes scrambled.
+> **Current Rule (Scribing):** You may scribe a scroll of an exotic spell that is on your spell list. Others with the same spell list could decipher and learn this spell. To people without this spell on their spell lists they could try to copy it into their spell books if they have addition exotic spell space. 
+> **Current Rule (Selling):** Exotic spells cannot be sold, it insults them and the writing becomes indistinguishable.
+> **Current Rule (Feats):** A general feat called Exotic Spell allows as spellcaster to add two exotic spells that are not on their spell list per spell level to their spellbook. 
+
+
+**World Building:** GMs may always adjust the complexity of spells within their campaign world. These levels are based on a number of presumptions about how magic works in the Lands of Porphyra Campaign Setting.
