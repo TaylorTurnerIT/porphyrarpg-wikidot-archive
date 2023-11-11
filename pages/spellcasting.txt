@@ -269,3 +269,22 @@ When preparing spells for the day, a spellcaster can leave some of these spell s
 **Prepared Spell Retention:** Once you prepare a spell, it remains in your mind as a nearly cast spell until you use the prescribed components to complete and trigger it or until you abandon it.
 
 **Death and Prepared Spell Retention:** If a spellcaster dies, all prepared spells stored in your mind are wiped away. Potent magic can recover the lost energy when it recovers the character.
+-----
+[[include magical-writing]]
+-----
++ Descriptor Effects
+Some spells groups and spell descriptors possess special rules associated with them. Instead of reprinting this text in each related spell it is summarized below:
+
+**[call]:** A calling spell transports a creature from another plane to the plane you are on. The spell grants the creature the one-time ability to return to its plane of origin, although the spell may limit the circumstances under which this is possible. Creatures who are called actually die when they are killed.
+
+**Detect:** Spells with the word detect in their name can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+
+**[darkness]:** Spells that cause darkness can be used to counter or dispel any light spell of equal or lower spell level.
+
+**[emotion]:** Emotion spells tap into the primal feelings of being. They cause them to act outside of the way that they would normally act.
+
+**[fear]:** Constructs are immune to effects with the fear descriptor.
+
+**[fire]:** Fire effects do not function under water unless they are in a pocket of air.
+
+**[force]:** Force effects may always affect incorporeal and ethereal creatures.
