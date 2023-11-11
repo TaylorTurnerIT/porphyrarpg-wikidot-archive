@@ -1,0 +1,44 @@
+title:Vision
+**Vision**
+There are two main times when you need vision information in the game. There is a general need and a tactical need. Like many systems in the game these can operate in slightly different ways.
+
+**General Need**
+General vision is used for travelling outdoors at night when not in combat. To simplify things, I use the following rules.
+* If the night is bright such as with stars and a full moon, people with normal vision suffer no penalties.
+* If the night is dark such as with limited star and moonlight, people with low-light vision or darkvision suffer no penalties.
+* If the night is very dark such as a new moon with limited or no starlight, people with darkvision suffer no penalties.
+
+**Tactical Vision**
+Tactical vision occurs in combat and underground where light sources are used to provide illumination.
+* Normal light is defined by the illumination source.
+* Low-light is defined as twice the illumination source.
+* Darkness is defined as three times the illumination source.
+* Blackness is defined as four or more times the illumination source.
+-----
+**Vision Penalties**
+The most common type of vision penalties that are suffered are concealment or blindness as summarized below.
+* Normal vision suffers concealment in low-light, blinded in darkness and blackness.
+* Low-light vision suffers concealment in darkness and blindness in blackness.
+* Darkvision are blinded in blackness.
+* See in Blackness never suffers penalty.
+-----
+**How Far Can I See In the Day**
+Normal vision (without needing a skill check or suffering penalties) is equal to Notice x 10 ft. This is just a guideline though, common sense should always prevail especially when it comes to spotting large things like mountains, flying castles, and invading armies. These sorts of things should be just automatically seen (see The Most Important Rule, p. 3).
+-----
+**Illumination**
+Below is a table of common illumination sources.
+
+||||||~ Table: Light Sources and Illumination||
+||~ Object||~ Normal||~ Duration||
+||Candle||5 ft.||1 hr.||
+||Everburning torch||20 ft.||Permanent||
+||Lamp, common||15 ft.||6 hr./pint||
+||Lantern, bullseye||60-ft. cone||6 hr./pint||
+||Lantern, hooded||30 ft.||6 hr./pint||
+||Sunrod||30 ft.||6 hr.||
+||Torch||20 ft.||1 hr.||
+||~ Spell||~ Normal||~ Duration||
+||[[[Continual flame]]]||20 ft.||Permanent||
+||[[[Dancing lights]]]||20 ft. (each)||1 min.||
+||[[[Daylight]]]||60 ft.||10 min./level||
+||[[[Light]]]||20 ft.||10 min./level||
