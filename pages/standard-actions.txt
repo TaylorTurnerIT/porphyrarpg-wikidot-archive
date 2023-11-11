@@ -1,0 +1,48 @@
+title:Standard Actions
+**Standard Actions**
+Most of the common actions characters take, aside from movement, fall into the realm of standard actions.
+-----
+**Attack**
+Making an attack is a standard action.
+
+**Melee Attacks:** With a normal melee weapon, you can strike any opponent within 5 feet unless you have a reach weapon.
+
+**Natural Attacks:** Attacks made with natural weapons, such as claws and bites, are melee attacks that can be made against any creature within your reach.
+
+Important rules about natural attacks:
+* Primary natural attacks are made at your full base attack bonus and add your Strength modifier to damage.
+* Secondary natural attacks are made with a -5 penalty on your base attack bonus and add 1/2 your Strength modifier.
+* If you have multiple natural attacks then do you not get iterative attacks. If you have a single natural attack, then you do get iterative attacks. 
+* If you only have one natural attack form you may add 1-1/2 your Strength modifer to the damage.
+* If you can wield weapons and from another limb natural attacks, you may combine them in a full attack action with your natural attacks counting as secondary attacks.
+
+**Ranged Attacks:** With a ranged weapon, you can shoot or throw at any target that is within the weapon’s maximum range and in line of sight.
+-----
+**Unarmed Attacks:** Striking for damage with punches, kicks, and head butts is much like attacking with a melee weapon, except for the following:
+
+**Unarmed Strike Damage:** All damage from unarmed strikes is nonlethal damage. Unarmed strikes count as light weapons (for purposes of two-weapon attack penalties and so on).
+
+**Dealing Lethal Damage:** You can specify that your unarmed strike will deal lethal damage before you make your attack roll, but you take a –4 penalty on your attack roll.
+
+**Multiple Attacks:** A character who can make more than one attack per round must use the full-attack action in order to make more than one attack.
+
+**Shooting or Throwing into a Melee:** If you shoot or throw a ranged weapon at a target engaged in melee with an ally, you may take a –4 penalty on your attack roll. Two characters are engaged in melee if they are enemies of each other and either threatens the other. An unconscious or otherwise immobilized character is not considered engaged unless you are actually being attacked.
+
+If your target is at least 10 feet away from the nearest friendly character, you do not have to take the –4 penalty, even if the creature you’re aiming at is engaged in melee with a friendly character.
+
+If your target is two size categories larger than the friendly characters it is engaged with, this penalty is reduced to –2. There is no penalty for firing at a creature that is three size categories larger than the friendly characters it is engaged with.
+
+If you do not take the penalty and miss your target’s AC by 4 of less points, you strike your ally instead.
+
+**Fighting Defensively as a Standard Action:** You can choose to fight defensively when attacking. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn.
+
+**Critical Hits:** A critical hit deals additional damage on any melee attack, ranged attack, or target spell that requires an attack roll or caster check to hit. The general process is outline below:
+* **Natural 20** You roll a 20 on a d20. You score a critical hit.
+* **Increased Threat Ranges** If your d20 roll hits and is within the expanded range (but not a natural 20), you score a threat.
+* You repeat the attack roll, if you hit your target again you confirm the critical hit.
+
+A critical hit means that you roll your damage more than once, with all your usual bonuses, and add the rolls together.
+
+**Exception:** Precision damage and additional damage dice from special weapon abilities (such as flaming) are not multiplied when you score a critical hit.
+**Increased Critical Multiplier:** Some weapons deal better than double damage on a critical hit.
+-----
