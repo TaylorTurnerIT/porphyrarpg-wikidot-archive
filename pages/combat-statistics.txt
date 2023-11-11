@@ -80,6 +80,11 @@ Sometimes a combatant in a melee lets you guard down or takes a reckless action.
 
 **Reach Weapons:** Most creatures of Medium or smaller size have a reach of only 5 feet. This means that they can make melee attacks only against creatures up to 5 feet (1 square) away. However, Small and Medium creatures wielding reach weapons threaten more squares than a typical creature. In addition, most creatures larger than Medium have a natural reach of 10 feet or more.
 
+[[=image AoO.JPG size="small"]]
+
+> Wikolia would threaten all the red squares with a normal melee weapon.
+> If she were wielding a reach weapon, she would threaten all the yellow squares but not the red squares.
+
 **Provoking an Attack of Opportunity:** Two kinds of actions can provoke attacks of opportunity: moving out of a threatened square and performing certain actions within a threatened square. Free actions, swift actions, and immediate actions never provoke attacks of opportunity.
 
 **Moving:** Moving out of a threatened square usually provokes attacks of opportunity from threatening opponents. (Exception: 5-foot step, Withdraw action).
@@ -87,3 +92,23 @@ Sometimes a combatant in a melee lets you guard down or takes a reckless action.
 **Performing a Distracting Act:** Some actions, when performed in a threatened square, provoke attacks of opportunity as you divert your attention from the battle. Table: Actions in Combat notes many of the actions that provoke attacks of opportunity. Ultimately, the GM may decide is an act is distracting.
 
 **Making an Attack of Opportunity:** An attack of opportunity is a single melee attack that can be made once per round. You don’t have to make an attack of opportunity if you don’t want to. You make your attack of opportunity at your normal attack bonus.
+
+
+
+An attack of opportunity “interrupts” the normal flow of actions in the round. If an attack of opportunity is provoked, immediately resolve the attack of opportunity, then resume character’s turn.
+-----
+**Speed**
+Your speed tells you how far you can move in a round and still do something, such as attack or cast a spell. Your speed depends mostly on your size and your armor.
+
+If you use two move actions in a round (sometimes called a “double move” action), you can move up to double your speed. If you spend the entire round running, you can move up to quadruple your speed (or triple if you are in heavy armor). You are considered flat-footed when you are running.
+-----
+**Saving Throws**
+Generally, when you are subject to an unusual or magical attack, you get a saving throw to avoid or reduce the effect. Like an attack roll, a saving throw is a d20 roll plus a bonus based on your class and level, and an associated ability score. Your saving throw modifier is:
+* **Save:** Base save bonus + ability modifier 
+
+**Saving Throw Types:** The three different kinds of saving throws are Fortitude, Reflex, and Will:
+* **Fortitude:** These saves measure your ability to stand up to physical punishment or attacks against your vitality and health. Apply your Constitution modifier to your Fortitude saving throws.
+* **Reflex:** These saves test your ability to dodge area attacks and unexpected situations. Apply your Dexterity modifier to your Reflex saving throws.
+* **Will:** These saves reflect your resistance to mental influence as well as many magical effects. Apply your Wisdom modifier to your Will saving throws.
+**Saving Throw Difficulty Class:** The DC for a save is determined by the attack itself.
+**Automatic Failures and Successes:** A natural 1 (the d20 comes up 1) on a saving throw is always a failure (and may cause damage to exposed items; see Items Surviving after a Saving Throw). A natural 20 (the d20 comes up 20) is always a success.
