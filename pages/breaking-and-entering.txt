@@ -41,7 +41,7 @@ Very large objects have separate hit point totals for different sections.
 ||Adamantine||20||40/in.||
 -----
 ||||||||~ Table: Object Hardness and Hit Points||
-||||||||~ Object||~ Hardness||~ Hit Points||~ [[[Sap]]] DC||
+||~ Object||~ Hardness||~ Hit Points||~ [[[Sap]]] DC||
 ||Rope (1 in. diameter)||0||2||23||
 ||Simple wooden door||5||10||13||
 ||Small chest||5||1||17||
@@ -56,7 +56,7 @@ Very large objects have separate hit point totals for different sections.
 ||Iron door (2 in. thick)||10||60||28||
 -----
 ||||||~ Table: Common Armor, Weapon, and Shield Hardness and Hit Points||
-||~ Weapon or Shield||~ Hardness^^1^^||Hit Points^^2, 3^^||
+||~ Weapon or Shield||~ Hardness^^1^^||~ Hit Points^^2, 3^^||
 ||Light blade||10||2||
 ||One-handed blade||10||5||
 ||Two-handed blade||10||10||
