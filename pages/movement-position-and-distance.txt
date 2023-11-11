@@ -33,4 +33,4 @@ From tangled plants to broken stone, there are a number of terrain features that
 
 A creature can squeeze past a creature while moving but it can’t end its movement in an occupied square.
 
-To squeeze through or into a space less than half your space’s width, you must use the Escape Artist skill. You can’t attack while using Escape Artist to squeeze through or into a narrow space, you take a –4 penalty to AC, and you lose any Dexterity bonus to AC.
+To squeeze through or into a space less than half your space’s width, you must use the [[[Escape Artist]]] skill. You can’t attack while using [[[Escape Artist]]] to squeeze through or into a narrow space, you take a –4 penalty to AC, and you lose any Dexterity bonus to AC.
