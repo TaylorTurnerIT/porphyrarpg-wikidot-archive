@@ -35,3 +35,58 @@ Some full-round actions can be taken as standard actions, but only in situations
 * [[[Immediate Actions]]]
 
 **Restricted Activity:** In some situations, you may be unable to take a full round’s worth of actions as outlined by your GM.
+-----
+**Actions In Combat**
+During one turn, there are a wide variety of actions that your character can perform, from swinging a sword to casting a spell.
+
+||||~ Table: Actions in Combat||
+||~ Standard Action||~ AoO||
+||Attack (proficient melee)||No||
+||Attack (non-proficient melee)||Yes||
+||Attack (ranged)||Yes||
+||Activate a magic item or use a magical scroll||No||
+||Aid another||Maybe^^1^^||
+||Cast a spell||Yes||
+||Channel energy||No||
+||Concentrate to maintain an active spell||No||
+||Draw a hidden weapon||No||
+||Drink a potion or apply an oil||Yes||
+||Escape a grapple||No||
+||Feint||No||
+||Light a torch with a [[[tindertwig]]]||Yes||
+||Read/Decipher a scroll||Yes||
+||Ready an action||No||
+||Stabilize a dying friend (see [[[Heal]]] skill)||Yes||
+||Total defense||No||
+||Use extraordinary ability||No||
+||Use skill that takes 1 action||Usually||
+||Use spell-like ability||Yes||
+||Use supernatural ability||No||
+||||~ Move Action||~ AoO||
+||Move||Yes||
+||Control a frightened mount||Yes||
+||Direct or redirect an active spell||No||
+||Draw or sheathe a weapon||No||
+||Load a hand crossbow, light crossbow, or firearm||Yes||
+||Open or close a door||No||
+||Mount/dismount a steed||No||
+||Pick up an item||Yes||
+||Stand up from prone||Yes||
+||Ready or drop a shield||No||
+||Retrieve a stored item||Yes||
+||~ Full-Round Action||~ AoO||
+||Charge||No||
+||Deliver coup de grace||Yes||
+||Escape from a net||Yes||
+||Extinguish flames||No||
+||Light a torch||Yes||
+||Load a heavy, repeating crossbow, two-handed firearm||Yes||
+||Lock or unlock weapon in locked gauntlet||Yes||
+||Prepare to throw splash weapon||Yes||
+||Run||Yes||
+||Use skill that takes 1 round||Usually||
+||Use a touch spell on up to six friends||Yes||
+||Withdraw||No||
+||~ Action Type Varies||~ AoO||
+||Perform a combat maneuver||Yes||
+@@1@@ If you aid someone performing an action that would normally provoke an attack of opportunity, then the act of aiding another provokes an attack of opportunity as well.
