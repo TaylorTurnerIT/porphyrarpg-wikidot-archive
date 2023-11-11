@@ -51,3 +51,9 @@ Some feats and abilities grant a bonus to your CMD when resisting specific maneu
 * [[[Trip]]]
 
 + Demoralize (fear)
+Attempting to demoralize an opponent within 30 ft. is a standard action that does not draw an attack of opportunity. To demoralize an opponent, make an [[[Intimidate]]] check against your opponent's CMD. If the check is successful, the target is shaken for 1 round. This duration increases by 1 round for every 5 by which you beat the DC. Using demoralize on the same creature only extends the duration; it does not create a stronger fear condition.
+
++ Feint
+Feinting is a standard action. To feint, make a [[[Deception]]] skill check against your opponent’s CMD. If successful, the next melee attack you make against the target does not allow you to use your Dexterity bonus to AC. This attack must be made on or before your next turn.
+
+When feinting against a nonhumanoid you take a –4 penalty. Against a creature of animal Intelligence (1 or 2), you take a –8 penalty. Against a creature lacking an Intelligence score, it’s impossible. Feinting in combat does not provoke attacks of opportunity.
