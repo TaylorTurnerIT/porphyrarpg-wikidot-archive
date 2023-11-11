@@ -1,0 +1,80 @@
+title:Movement
+**Movement**
+There are three movement scales, as follows:
+* Tactical, for combat, measured in feet (or 5-foot squares) per round.
+* Local, for exploring an area, measured in feet per minute.
+* Overland, for getting from place to place, measured in miles per hour or miles per day.
+
+**Modes of Movement:** While moving at the different movement scales, creatures generally walk, hustle, or run.
+**Walk:** A walk represents unhurried but purposeful movement.
+**Hustle:** A hustle is a jog. A character moving your speed twice in a single round, or moving that speed in the same round that you or you performs a standard action or another move action, is hustling when you or you moves.
+**Run (×3):@@*@@** If you are carrying a heavy load or are wearing heavy armor your run speed is at most 3x their base speed.
+**Run (×4):@@*@@** Your run speed is up to 4x your base speed if you are not wearing heavy armor or carrying a heavy load.
+@@*@@ A character can run for a number of rounds equal to your Constitution score on the local scale without needing to rest.
+
+||||||||||~ Table: Movement and Distance||
+||~ Speed||~ 15 feet||~ 20 feet||~ 30 feet||~ 40 feet||
+||||||||||~ One Round (Tactical)*||
+||Walk||15 ft.||20 ft.||30 ft.||40 ft.||
+||Hustle||30 ft.||40 ft.||60 ft.||80 ft.||
+||Run (×3)||45 ft.||60 ft.||90 ft.||120 ft.||
+||Run (×4)||60 ft.||80 ft.||120 ft.||160 ft.||
+||||||||||~ One Minute (Local)||
+||Walk||150 ft.||200 ft.||300 ft.||400 ft.||
+||Hustle||300 ft.||400 ft.||600 ft.||800 ft.||
+||Run (×3)||450 ft.||600 ft.||900 ft.||1,200 ft.||
+||Run (×4)||600 ft.||800 ft.||1,200 ft.||1,600 ft.||
+||||||||||~ One Hour (Overland)||
+||Walk||1-1/2 miles||2 miles||3 miles||4 miles||
+||Hustle||3 miles||4 miles||6 miles||8 miles||
+||||||||||~ One Day (Overland)
+||Walk||12 miles||16 miles||24 miles||32 miles||
+@@*@@ Tactical movement is often measured in squares on the battle grid (1 square = 5 feet) rather than feet.
+
+**Tactical Movement**
+Tactical movement is used in combat. Characters generally don’t walk during combat, they hustle or run instead. A character who moves your speed and takes some action is hustling for about half the round and doing something else the other half.
+**Hampered Movement (x2 movement cost):** Difficult terrain, obstacles, and poor visibility can hamper movement. When movement is hampered, each square moved into usually counts as two squares, effectively reducing the distance that a character can cover in a move. 
+You can’t run, charge, or take a 5-ft. step in any square that would hamper your movement.
+Some terrain is simply impassable.
+-----
+**Overland Movement**
+Characters covering long distances cross-country use overland movement. Overland movement is measured in miles per hour or miles per day. A day represents 8 hours of actual travel time. For rowed watercraft, a day represents 10 hours of rowing. For a sailing ship, it represents 24 hours.
+**Walk:** A character can walk 8 hours in a day of travel without a problem. Walking for longer than that can wear you out (see Forced March, below).
+**Hustle:** A character can hustle for 1 hour without a problem. Hustling for a second hour in between sleep cycles deals 1 point of nonlethal damage, and each additional hour deals twice the damage taken during the previous hour of hustling. A character who takes any nonlethal damage from hustling becomes fatigued. Eliminating the nonlethal damage also eliminates the fatigue.
+**Run:** A character can’t run for an extended period of time. Attempts to run and rest in cycles effectively work out to a hustle.
+**Terrain:** The terrain through which a character travels affects the distance you can cover in an hour or a day. A highway is a straight, major, paved road. A road is typically a dirt track. A trail is like a road, except that it allows only single-file travel and does not benefit a party traveling with vehicles. Trackless terrain is a wild area with no paths.
+||||||||~ Table: Terrain and Overland Movement||
+||~ Terrain||~ Highway||~ Road or Trail||~ Trackless||
+||Arctic||×1||×3/4||x1/2||
+||Desert||×1||×1/2||×1/2||
+||Forest||×1||×1||×1/2||
+||Hills||×1||×3/4||×1/2||
+||Jungle||×1||×3/4||×1/4||
+||Marsh||×1||×3/4||×3/4||
+||Mountains||×3/4||×3/4||×1/2||
+||Plains||×1||×1||×3/4||
+
+**Forced March:** In a day of normal walking, a character walks for 8 hours. The rest of the daylight time is spent making and breaking camp, resting, and eating.
+A character can walk for more than 8 hours in a day by making a forced march. For each hour of marching beyond 8 hours, a Constitution check (DC 10, +2 per extra hour) is required. If the check fails, the character takes 1d6 points of nonlethal damage. A character who takes any nonlethal damage from a forced march becomes fatigued. Eliminating the nonlethal damage also eliminates the fatigue. It’s possible for a character to march into unconsciousness by pushing himself too hard.
+
+**Mounted Movement:** A mount bearing a rider can move at a hustle. The damage it takes when doing so, however, is lethal damage, not nonlethal damage. The creature can also be ridden in a forced march, but its Constitution checks automatically fail, and the damage it takes is lethal damage. Mounts also become fatigued when they take any damage from hustling or forced marches.
+||||||~ Table: Mounts and Vehicles||
+||~ Mount/Vehicle||~ Per Hour||~ Per Day||
+||||||~ Mount (carrying load)||
+||Light horse||5 miles||40 miles||
+||Light horse (medium)||3 1/2 miles||28 miles||
+||Heavy horse||5 miles||40 miles||
+||Heavy horse (medium)||3-1/2 miles||28 miles||
+||Pony||4 miles||32 miles||
+||Pony (medium)||3 miles||24 miles||
+||Dog, riding||4 miles||32 miles||
+||Dog, riding (medium)||3 miles||24 miles||
+||Cart or wagon||2 miles||16 miles||
+||||||~ Ship||
+||Raft or barge||1/2 mile||5 miles||
+||Keelboat||1 mile||10 miles||
+||Rowboat||1-1/2 miles||15 miles||
+||Sailing ship||2 miles||48 miles||
+||Warship||2-1/2 miles||60 miles||
+||Longship||3 miles||72 miles||
+||Galley||4 miles||96 miles||
