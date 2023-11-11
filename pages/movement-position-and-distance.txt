@@ -1,0 +1,26 @@
+title:Movement, Position, And Distance
+**Movement, Position, And Distance**
+A square on the battle grid is 1 inch across, representing a 5-foot-by-5-foot area. Your speed is determined by your race, your armor or encumbrance. Your speed while unarmored is your base land speed.
+-----
++ Measuring Distance
+As a general rule, distance is measured assuming that 1 square equals 5 feet.
+**Diagonals:** When measuring distance, the first diagonal counts as 1 square, the second counts as 2 squares, the third counts as 1, the fourth as 2, and so on.
+
+You can’t move diagonally past obstacles such as corners, pits or creatures.
+
++ Moving Through a Square
+You can move through an unoccupied square without difficulty in most circumstances. Difficult terrain and a number of spell effects might hamper your movement through open spaces.
+**Friend:** You can move through a square occupied by a friendly character, unless you are charging. When you move through a square occupied by a friendly character, that character doesn’t provide you with cover.
+
+**Opponent:** You can’t move through a square occupied by an opponent unless the opponent is helpless. You can move through a square occupied by a helpless opponent without penalty. Some creatures, particularly very large ones, may present an obstacle even when helpless. In such cases, each square you move through counts as 2 squares.
+
+**Ending Your Movement:** You can’t end your movement in the same square as another creature unless it is helpless.
+
+**Very Small Creature:** A Fine, Diminutive, or Tiny creature can move into or through an occupied square. The creature provokes attacks of opportunity when doing so.
+
+**Square Occupied by Creature Three Sizes Larger or Smaller:** Any creature can move through a square occupied by a creature three size categories larger than itself. A big creature can move through a square occupied by a creature three size categories smaller than it is. Creatures moving through squares occupied by other creatures provoke attacks of opportunity from those creatures.
+
+**Designated Exceptions:** Some creatures break the above rules. A creature that completely fills the squares, it occupies cannot be moved past, even with the Acrobatics skill or similar special abilities.
+
++ Terrain and Obstacles
+From tangled plants to broken stone, there are a number of terrain features that can affect your movement.
