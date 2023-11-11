@@ -48,10 +48,10 @@ These increases are cumulative. When affected by multiple doses of the same pois
 ||[[[Snakewood concentrate]]]||contact||Wis||100 gp||
 ||[[[Sourroot Paste]]]||contact||Dex||100 gp||
 ||[[[Striped toadstool]]]||ingested||Wis||30 gp||
-||[[[[Wolfsbane]]]||ingested||Con||380 gp||
+||[[[Wolfsbane]]]||ingested||Con||380 gp||
 ||[[[Wyvern poison]]]||injury||Con||460 gp||
 
 -----
-[[module ListPages category="*" order="title" perPage="250" tags="poison" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="poisons" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
