@@ -8,18 +8,37 @@ Each spellcasting class has a specific ability score that is used to determine t
 * [[[arcane-archer|Arcane archers]]], [[[arcanist|arcanists]]], [[[eldritch-knight|eldritch knights]]], [[[assassin|mythic assassins]]], [[[rogue|rogues]]], and [[[wizard|wizards]]] use Intelligence. 
 * [[[Animal-lord|Animal-Lords]]], [[[assassin|divine assassins]]], [[[cleric|clerics]]] use Wisdom. 
 * [[[champion|Champions]]] use Charisma. 
------
-**Arcane Schools**
+
++ Arcane Schools
 The following descriptions detail each arcane school and its corresponding powers.
 
 [[module ListPages category="*" order="title" perPage="250" tag="arcane-school" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
------
+
 **Elemental Schools**
 There are six recognized schools of elemental magic. Elemental magic is most often studied by zendiqi and other non-deists. 
 
 [[module ListPages category="*" order="title" perPage="250" tag="elemental-school" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
++ Domains
+Some classes may select domains granted by their faith. Each domain adds a number of domain spells to your spell list, provides a daily code of conduct to follow, and grants access to a number of granted powers.
+
+**Touching a Creature:** Willing creatures can be touched as a standard action; unwilling creatures can only be touched with a succcessful caster check.
+
+**Save:** If a domain power allows a saving thing the DC of that save is equal to 10 + 1/2 your class level + your spellcasting modifier.
+
+Each domain entry follows the format below.
+
+**Domain Name**
+**Faiths:** faiths that may select this domain
+**Codes of Conduct:** Are behaviours that you must observe each day. Breaking a code of conduct earns you a point of disapproval.
+**Granted Powers:** A description and two domain powers. One power is available at 1st level and the second usually becomes available by 6th or 8th level.
+**Domain Spells:** These spells are added to your spell list and spellbook automatically when you are a level high enough to cast them.
+
+[[module ListPages category="*" order="title" perPage="250" tag="domain" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
