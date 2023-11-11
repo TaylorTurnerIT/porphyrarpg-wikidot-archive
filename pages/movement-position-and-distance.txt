@@ -58,3 +58,42 @@ To determine whether your target has cover from your ranged attack, choose a cor
 When making a melee attack against an adjacent target, your target has cover if any line from any corner of your square to the target’s square goes through a wall (including a low wall). When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
 
 **Low Obstacles and Cover:** A low obstacle (such as a wall no higher than half your height) provides cover, but only to creatures within 30 feet (6 squares) of it. The attacker can ignore the cover if you are closer to the obstacle than your target.
+
+**Cover and Attacks of Opportunity:** You can’t execute an attack of opportunity against an opponent with cover relative to you.
+
+**Soft Cover:** Creatures, even your enemies, can provide you with cover against ranged attacks, giving you a +4 bonus to AC. However, such soft cover provides no bonus on Reflex saves, nor does soft cover allow you to make a [[[Stealth]]] check.
+
+**Partial Cover:** If a creature has cover, but more than half the creature is visible, its cover bonus is reduced to a +2 to AC and a +1 bonus on Reflex saving throws.
+
+**Total Cover:** If you don’t have line of effect to your target, you are considered to have total cover from you. You can’t attack a target that has total cover.
+
+**Improved Cover:** In some cases, such as attacking a target hiding behind an arrowslit, cover may provide a greater bonus to AC and Reflex saves. In such situations, the normal cover bonuses to AC and Reflex saves can be doubled (to +8 and +4, respectively). A creature with this improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies.
+
++ Concealment
+To determine whether your target has concealment from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that provides concealment, the target has concealment.
+
+When making a melee attack against an adjacent target, your target has concealment if your space is entirely within an effect that grants concealment. When making a melee attack against a target that isn’t adjacent to you, use the rules for determining concealment from ranged attacks.
+
+Concealment effects overlap, they do not stack.
+
+**Concealment Miss Chance:** Concealment gives the subject of a successful attack a 20% chance that the attacker missed because of the concealment. Make the attack normally—if the attacker hits, the defender must make a miss chance d% roll to avoid being struck.
+
+**Total Concealment:** If you have line of effect to a target but not line of sight, you are considered to have total concealment from you. You can’t attack an opponent that has total concealment, though you can attack into a square that you think you occupies. A successful attack into a square occupied by an enemy with total concealment has a 50% miss chance.
+
+You can’t execute an attack of opportunity against an opponent with total concealment.
+
+**Ignoring Concealment:** Concealment isn’t always effective. An area of low-light or darkness doesn’t provide any concealment against an opponent with darkvision. Although invisibility provides total concealment, sighted opponents may still make [[[Perception]]] checks to notice the location of an invisible character.
+
+**Varying Degrees of Concealment:** Certain situations may provide more or less than typical concealment, and GMs modify the miss chance accordingly.
+
++ Flanking
+When making a melee attack, you get a +2 flanking bonus if your opponent is threatened by another enemy character or creature on its opposite border or opposite corner.
+
+When in doubt about whether two characters flank an opponent in the middle, trace an imaginary line between the two attackers’ centers. If the line passes through opposite borders of the opponent’s space (including corners of those borders), then the opponent is flanked.
+
+**Exception:** If a flanker takes up more than 1 square, it gets the flanking bonus if any square it occupies counts for flanking. Only a creature or character that threatens the defender can help an attacker get a flanking bonus.
+
++ Helpless Defenders
+A helpless opponent is someone who is bound, sleeping, paralyzed, unconscious, or at your mercy.
+
+**Coup de Grace (critical hit):** As a full-round action, you can use a melee weapon to deliver a coup de grace to a helpless opponent. You automatically hit and score a critical hit. If the defender survives the damage, you must make a Fortitude save (DC 10 + damage dealt) or die. Delivering a coup de grace provokes attacks of opportunity from threatening opponents.
