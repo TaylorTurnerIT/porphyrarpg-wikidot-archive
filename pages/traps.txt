@@ -36,50 +36,15 @@ Just as trap points can be spent to increase baseline values, baseline values ca
 * **Reduce Skill DC:** Gain 1 point per 5 points the [[[Perception]]] check DC or [[[Disable Device]]] check DC is reduced.
 
 ||||||||||||||||~ Baseline Trap Values||
-|| ||||||~Trap Effects||~ Attack Bonus||~ Save DC||~ Skill DC||~ Trap Points||
-||~ CR||~ Damage||~ Poison Level||~ Spell Level|| || || || ||
+||~  ||||||~ Trap Effects||~ Attack Bonus||~ Save DC||~ Skill DC||~ Trap Points||
+||~ CR||~ Damage||~ Poison Level||~ Spell Level||~  ||~  ||~  ||~  ||
 ||1||1d8||0||0||+1||12||16||3||
 ||2||2d8||1||0||+2||13||17||3||
-3
-3d8
-2
-1
-+3
-14
-18
-3
-4
-4d8
-3
-1
-+5
-15
-20
-3
-5
-5d8
-4
-2
-+6
-15
-21
-4
-6
-6d8
-5
-2
-+7
-16
-22
-4
-7
-7d8
-6
-3
-+8
-17
-23
-4
+||3||3d8||2||1||+3||14||18||3||
+||4||4d8||3||1||+5||15||20||3||
+||5||5d8||4||2||+6||15||21||4||
+||6||6d8||5||2||+7||16||22||4||
+||7||7d8||6||3||+8||17||23||4||
 8
 8d8
 7
