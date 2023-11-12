@@ -1,0 +1,8 @@
+title:Insanity Mist Trap (CR 8)
+**Insanity Mist Trap (CR 8)**
+This large marble statue of an ornate orchid releases a cloud of insanity mist as soon as anyone approaches within 5 ft. of it.
+
+**Insanity Mist Trap**
+**Effect** poison gas ([[[insanity mist]]]); Fort DC 15 negates (10 ft. radius; 5 rounds)
+**Trigger** proximity ([[[alarm]]]); **Reset** manual
+[[[Perception]]] 25; [[[Disable Device]]] 25
