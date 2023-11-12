@@ -33,7 +33,7 @@ Table: Character Wealth by Level lists the amount of treasure each PC is expecte
 
 Encounters against NPCs typically award three times the treasure a monster-based encounter awards, due to NPC gear. To compensate, make sure the PCs face off against a pair of additional encounters that award little in the way of treasure. Animals, plants, constructs, mindless undead, oozes, and traps are great “low treasure” encounters. Alternatively, if the PCs face a number of creatures with little or no treasure, they should have the opportunity to acquire a number of significantly more valuable objects sometime in the near future to make up for the imbalance. As a general rule, PCs should not own any magic item worth more than half their total character wealth, so make sure to check before awarding expensive magic items.
 
-|||||||~ Table: Treasure Values per Encounter||
+||||||||~ Table: Treasure Values per Encounter||
 ||~ Average Party Level||||||~ Treasure per Encounter||
 || ||~ Slow||~ Medium||~ Fast||
 ||1||170 gp||260 gp||400 gp||
@@ -50,30 +50,12 @@ Encounters against NPCs typically award three times the treasure a monster-based
 ||12||6,000 gp||9,000 gp||13,500 gp||
 ||13||7,750 gp||11,600 gp||17,500 gp||
 ||14||10,000 gp||15,000 gp||22,000 gp||
-15
-13,000 gp
-19,500 gp
-29,000 gp
-16
-16,500 gp
-25,000 gp
-38,000 gp
-17
-22,000 gp
-32,000 gp
-48,000 gp
-18
-28,000 gp
-41,000 gp
-62,000 gp
-19
-35,000 gp
-53,000 gp
-79,000 gp
-20
-44,000 gp
-67,000 gp
-100,000 gp
+||15||13,000 gp||19,500 gp||29,000 gp||
+||16||16,500 gp||25,000 gp||38,000 gp||
+||17||22,000 gp||32,000 gp||48,000 gp||
+||18||28,000 gp||41,000 gp||62,000 gp||
+||19||35,000 gp||53,000 gp||79,000 gp||
+||20||44,000 gp||67,000 gp||100,000 gp||
 
 + Building a Treasure Hoard
 While it’s often enough to simply tell your players they’ve found 5,000 gp in gems and 10,000 gp in jewelry, it’s generally more interesting to give details. Giving treasure a personality can not only help the verisimilitude of your game, but can sometimes trigger new adventures. The information on the below can help you randomly determine types of additional treasure—suggested values are given for many of the objects, but feel free to assign values to the objects as you see fit. It’s easiest to place the expensive items first—if you wish, you can even randomly roll magic items, using the tables in Magic Items, to determine what sort of items are present in the hoard. Once you’ve consumed a sizable portion of the hoard’s value, the remainder can simply be loose coins or nonmagical treasure with values arbitrarily assigned as you see fit.
@@ -82,82 +64,46 @@ While it’s often enough to simply tell your players they’ve found 5,000 gp i
 
 **Gems:** Although you can assign any value to a gemstone, some are inherently more valuable than others. Use the value categories below as guidelines when assigning values to gemstones.
 * **Low-Quality Gems (10 gp) [called marbles]:** agates; azurite; blue quartz; hematite; lapis lazuli; malachite; obsidian; rhodochrosite; tigereye; turquoise; freshwater (irregular) pearl
-* **Semi-Precious Gems (50 gp):** bloodstone; carnelian; chalcedony; chrysoprase; citrine; jasper; moonstone; onyx; peridot; rock crystal (clear quartz);
+* **Semi-Precious Gems (50 gp):** bloodstone; carnelian; chalcedony; chrysoprase; citrine; jasper; moonstone; onyx; peridot; rock crystal (clear quartz);sard; sardonyx; rose, smoky, or star rose quartz; zircon
+* **Medium Quality Gemstones (100 gp):** amber; amethyst; chrysoberyl; coral; red or brown-green garnet; jade; jet; white, golden, pink, or silver pearl; red, red-brown, or deep green spinel; tourmaline
+* **High Quality Gemstones (500 gp):** alexandrite; aquamarine; violet garnet; black pearl; deep blue spinel; golden yellow topaz
+* **Jewels (1,000 gp):** emerald; white, black, or fire opal; blue sapphire; fiery yellow or rich purple corundum; blue or black star sapphire
+* **Grand Jewels (5,000 gp or more):** clearest bright green emerald; diamond; jacinth; ruby
 
+**Nonmagical Treasures:** This expansive category includes jewelry, fine clothing, trade goods, alchemical items, masterwork objects, and more. Unlike gemstones, many of these objects have set values, but you can always increase an object’s value by having it be bejeweled or of particularly fine craftsmanship. This increase in cost doesn’t grant additional abilities—a gem-encrusted masterwork cold iron scimitar worth 40,000 gp functions the same as a typical masterwork cold iron scimitar worth the base price of 330 gp. Listed below are numerous examples of several types of nonmagical treasures, along with typical values.
+* **Fine Artwork (100 gp or more):** Although some artwork is composed of precious materials, the value of most paintings, sculptures, works of literature, fine clothing, and the like come from their skill and craftsmanship. Artwork is often bulky or cumbersome to move and fragile to boot, making salvage an adventure in and of itself.
+* **Jewelry, Minor (50 gp):** This category includes relatively small pieces of jewelry crafted from materials like brass, bronze, copper, ivory, or even exotic woods, sometimes set with tiny or flawed low-quality gems. Minor jewelry includes rings, bracelets, and earrings.
+* **Jewelry, Normal (100–500 gp):** Most jewelry is made of silver, gold, jade, or coral, often ornamented with semi-precious or even medium-quality gemstones. Normal jewelry includes all types of minor jewelry plus armbands, necklaces, and brooches.
+* **Jewelry, Precious (500 gp or more):** Truly precious jewelry is crafted from gold, mithral, platinum, or similar rare metals. Such objects include normal jewelry types plus crowns, scepters, pendants, and other large items.
+* **Masterwork Tools (100–300 gp):** This category includes masterwork weapons, armor, and skill kits—see Equipment for more details and costs for these items.
+* **Mundane Gear (up to 1,000 gp):** There are many valuable items of mundane or alchemical nature detailed in Equipment that can be utilized as treasure. Most of the alchemical items are portable and valuable, but other objects like locks, holy symbols, spyglasses, fine wine, or fine clothing work well as interesting bits of treasure. Trade goods can even serve as treasure—10 pounds of saffron, for example, is worth 150 gp.
+* **Treasure Maps and Other Intelligence (variable):** Items like treasure maps, deeds to ships and homes, lists of informants or guard rosters, passwords, and the like can also make fun items of treasure—you can set the value of such items at any amount you wish, and often they can serve double-duty as adventure seeds.
 
+**Magic Items:** The discovery of a magic item is the true prize for any adventurer. You should take care with the placement of magic items in a hoard—it’s generally more satisfying for many players to find a magic item rather than purchase it, so there’s no crime in placing items that happen to be those your players can use! An extensive list of magic items (and their costs) is given in Magic Items.
 
-sard; sardonyx; rose, smoky, or star rose quartz; zircon
-•
-Medium Quality Gemstones (100 gp): amber; amethyst; chrysoberyl; coral; red or brown-green garnet; jade; jet; white, golden, pink, or silver pearl; red, red-brown, or deep green spinel; tourmaline
-•
-High Quality Gemstones (500 gp): alexandrite; aquamarine; violet garnet; black pearl; deep blue spinel; golden yellow topaz
-•
-Jewels (1,000 gp): emerald; white, black, or fire opal; blue sapphire; fiery yellow or rich purple corundum; blue or black star sapphire
-•
-Grand Jewels (5,000 gp or more): clearest bright green emerald; diamond; jacinth; ruby
-Nonmagical Treasures: This expansive category includes jewelry, fine clothing, trade goods, alchemical items, masterwork objects, and more. Unlike gemstones, many of these objects have set values, but you can always increase an object’s value by having it be bejeweled or of particularly fine craftsmanship. This increase in cost doesn’t grant additional abilities—a gem-encrusted masterwork cold iron scimitar worth 40,000 gp functions the same as a typical masterwork cold iron scimitar worth the base price of 330 gp. Listed below are numerous examples of several types of nonmagical treasures, along with typical values.
-•
-Fine Artwork (100 gp or more): Although some artwork is composed of precious materials, the value of most paintings, sculptures, works of literature, fine clothing, and the like come from their skill and craftsmanship. Artwork is often bulky or cumbersome to move and fragile to boot, making salvage an adventure in and of itself.
-•
-Jewelry, Minor (50 gp): This category includes relatively small pieces of jewelry crafted from materials like brass, bronze, copper, ivory, or even exotic woods, sometimes set with tiny or flawed low-quality gems. Minor jewelry includes rings, bracelets, and earrings.
-•
-Jewelry, Normal (100–500 gp): Most jewelry is made of silver, gold, jade, or coral, often ornamented with semi-precious or even medium-quality gemstones. Normal jewelry includes all types of minor jewelry plus armbands, necklaces, and brooches.
-•
-Jewelry, Precious (500 gp or more): Truly precious jewelry is crafted from gold, mithral, platinum, or similar rare metals. Such objects include normal jewelry types plus crowns, scepters, pendants, and other large items.
-•
-Masterwork Tools (100–300 gp): This category includes masterwork weapons, armor, and skill kits—see Equipment for more details and costs for these items.
-•
-Mundane Gear (up to 1,000 gp): There are many valuable items of mundane or alchemical nature detailed in Equipment that can be utilized as treasure. Most of the alchemical items are portable and valuable, but other objects like locks, holy symbols, spyglasses, fine wine, or fine clothing work well as interesting bits of treasure. Trade goods can even serve as treasure—10 pounds of saffron, for example, is worth 150 gp.
-•
-Treasure Maps and Other Intelligence (variable): Items like treasure maps, deeds to ships and homes, lists of informants or guard rosters, passwords, and the like can also make fun items of treasure—you can set the value of such items at any amount you wish, and often they can serve double-duty as adventure seeds.
-461
-Magic Items: The discovery of a magic item is the true prize for any adventurer. You should take care with the placement of magic items in a hoard—it’s generally more satisfying for many players to find a magic item rather than purchase it, so there’s no crime in placing items that happen to be those your players can use! An extensive list of magic items (and their costs) is given in Magic Items.
-Armor or Shields
-Value Range
-Minor
-0 - 4,000 gp
-Medium
-4,001 - 8,900 gp
-Major
-9,000 - 100,000 gp
-Potions
-Spell Range
-Minor
-0th - 1st
-Medium
-2nd
-Major
-3rd
-Rings & Wondrous Items
-Value Range
-Minor
-0 - 7,999 gp
-Medium
-8,000-27,999 gp
-Major
-28,000- 200,000 gp
-Rods, Staffs, Wands
-Value Range
-Minor
-0 - 3,000 gp
-Medium
-3,0000 - 14,999 gp
-Major
-15,000 - 200,000 gp
-Scrolls
-Spell Range
-Minor
-0th - 3rd
-Medium
-4th - 6th
-Major
-7th - 9th
-Weapons
-Value Range
-Minor
-0 - 8,000 gp
-Medium
-8,001 - 49,999 gp
-Major
-50,000 - 200,000 gp
+||~ Armor or Shields||~ Value Range||
+||Minor||0 - 4,000 gp||
+||Medium||4,001 - 8,900 gp||
+||Major||9,000 - 100,000 gp||
+||Potions||Spell Range||
+||Minor||0th - 1st||
+||Medium||2nd||
+||Major||3rd||
+||Rings & Wondrous Items||Value Range||
+||Minor||0 - 7,999 gp||
+||Medium||8,000-27,999 gp||
+||Major||28,000- 200,000 gp||
+||Rods, Staffs, Wands||Value Range||
+||Minor||0 - 3,000 gp||
+||Medium||3,0000 - 14,999 gp||
+||Major||15,000 - 200,000 gp||
+||Scrolls||Spell Range||
+||Minor||0th - 3rd||
+||Medium||4th - 6th||
+||Major||7th - 9th||
+||Weapons||Value Range||
+||Minor||0 - 8,000 gp||
+||Medium||8,001 - 49,999 gp||
+||Major||50,000 - 200,000 gp||
+
 You should place items with careful consideration of their likely effects on your campaign Random magic item placement should always be tempered with good common sense by the GM.
