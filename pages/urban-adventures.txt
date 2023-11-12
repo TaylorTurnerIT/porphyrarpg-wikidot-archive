@@ -1,0 +1,66 @@
+title:Urban Adventures
+Adventures that take place in cities have two salient differences from their dungeon counterparts. Characters have greater access to resources, and they must contend with law enforcement.
+
+**Access to Resources:** Characters can buy and sell gear quickly in a city. A large city or metropolis probably has high-level NPCs and experts in obscure fields of knowledge who can provide assistance and decipher clues. And when the PCs are battered and bruised, they can retreat to the comfort of a room at an inn.
+
+The freedom to retreat and ready access to the marketplace means that the players have a greater degree of control over the pacing of an urban adventure.
+
+**Law Enforcement:** A city is held together by a code of laws, many of which are explicitly designed to prevent the sort of killing and looting that adventurers engage in all the time. Even so, most cities’ laws recognize monsters as a threat to the stability the city relies on, and prohibitions about murder rarely apply to monsters such as aberrations or evil outsiders. Even when adventurers encounter an evildoer in the act of perpetrating some heinous evil upon the populace of the city, the law tends to frown on the sort of vigilante justice that leaves the evildoer dead or otherwise unable to testify at a trial.
+
++ Weapon and Spell Restrictions
+Different cities have different laws about such issues as carrying weapons in public and restricting spellcasters. Spellcasters in the Middle Kingdoms face restrictions regarding elemental magic without a license.
+
+The city’s laws might not affect all characters equally. A unarmed combatant isn’t hampered at all by a law about peace-bonding weapons, but a cleric is reduced to a fraction of your power if all holy symbols are confiscated at the city’s gates.
+
++ Walls and Gates
+Many cities are surrounded by walls. A typical small city wall is a fortified stone wall 5 feet thick and 20 feet high. Such a wall is fairly smooth, requiring a DC 30 [[[Athletics]]] check to scale. The walls are crenellated on one side to provide a low wall for the guards atop it, and there is just barely room for guards to walk along the top of the wall. A typical small city wall has AC 3, hardness 8, and 450 hp per 10-foot section.
+
+A typical large city wall is 10 feet thick and 30 feet high, with crenellations on both sides for the guards on top of the wall. It is likewise smooth, requiring a DC 30 [[[Athletics]]] check to scale. Such a wall has AC 3, hardness 8, and 720 hp per 10-foot section.
+A typical metropolis wall is 15 feet thick and 40 feet tall. It has crenellations on both sides and often has a tunnel and small rooms running through its interior. Metropolis walls have AC 3, hardness 8, and 1,170 hp per 10-foot section.
+
+Unlike smaller cities, metropolises often have interior walls as well as surrounding walls—either old walls that the city has outgrown, or walls dividing individual districts from each other. Sometimes these walls are as large and thick as the outer walls, but more often they have the characteristics of a large city’s or small city’s walls.
+
+**Watchtowers:** Some city walls are adorned with watchtowers set at irregular intervals. Few cities have enough guards to keep someone constantly stationed at every tower, unless the city is expecting attack from outside. The towers provide a superior view of the surrounding countryside as well as a point of defense against invaders.
+
+Watchtowers are typically 10 feet higher than the wall they adjoin, and their diameter is 5 times the thickness of the wall. Arrow slits line the outer sides of the upper stories of a tower, and the top is crenellated like the surrounding walls are.
+
+Heavy wooden doors, reinforced with iron and bearing good locks, block entry to a tower, unless the tower is in regular use. The captain of the guard keeps the keys to the towers secured on you person, and second copies are in the city’s inner fortress or barracks.
+
+**Gates:** A typical city gate is a gatehouse with two portcullises and murder holes above the space between them. In towns and some small cities, the primary entry is through iron double doors set into the city wall.
+
+Gates are usually open during the day and locked or barred at night. Usually, one gate lets in travelers after sunset and is staffed by guards who will open it for someone who seems honest, presents proper papers, or offers a large enough bribe.
+
++ Guards and Soldiers
+A city typically has full-time military personnel equal to 1% of its adult population, in addition to militia or conscript soldiers equal to 5% of the population. The full-time soldiers are city guards responsible for maintaining order within the city, similar to the role of modern police, and for defending the city from outside assault. Conscript soldiers are called up to serve in case of an attack on the city.
+
+The majority of a city guard force is made up of fighters, mostly 1st level. Officers include higher-level fighters, a fair number of arcane archers, clerics, eldritch warriors, and wizards
+
++ City Streets
+Typical city streets are narrow and twisting. Most streets average 15 to 20 feet wide, while alleys range from 10 feet wide to only 5 feet. Cobblestones in good condition allow normal movement, but roads in poor repair and heavily rutted dirt streets are considered light rubble.
+
+Some cities have no larger thoroughfares, particularly cities that gradually grew from small settlements to larger cities. Cities that are planned, or perhaps have suffered a major fire that allowed authorities to construct new roads through formerly inhabited areas, might have a few larger streets through town.
+
+**Crowds:** Urban streets are often full of people going about their daily lives. In most cases, it isn’t necessary to put every commoner on the map when a fight breaks out on the city’s main thoroughfare. Instead, just indicate which squares on the map contain crowds. If crowds see something obviously dangerous, they’ll move away at 30 feet per round at initiative count 0. It takes 2 squares of movement to enter a square with crowds. The crowds provide cover for anyone who does so.
+
+**Directing Crowds:** It takes a DC 15 [[[Diplomacy]]] check or DC 20 [[[Intimidate]]] check to convince a crowd to move in a particular direction, and the crowd must be able to hear or see the character making the attempt.
+
++ Above and Beneath the Streets
+**Rooftops:** Flat roofs, common only in warm climates, are easy to run across. Moving along the peak of a pitched roof requires a DC 20 [[[Acrobatics]]] check. Moving on an angled roof surface without changing altitude requires a DC 15 [[[Acrobatics]]] check. Moving up and down across the peak of a roof requires a DC 10 [[[Acrobatics]]] check.
+
+Eventually a character runs out of roof, requiring a long jump across to the next roof or down to the ground. The distance to the closest roof is usually 1d3 × 5 feet horizontally, but the next roof is equally likely to be 5 feet higher, 5 feet lower, or the same height.
+
+**Sewers:** To get into the sewers, most characters open a grate (a full-round action) and jump down 10 feet. Sewers are built exactly like dungeons, except that they’re much more likely to have floors that are slippery or covered with water. Sewers are also similar to dungeons in terms of creatures liable to be encountered therein. Some cities were built atop the ruins of older civilizations, so their sewers sometimes lead to treasures and dangers from a bygone age.
+
++ City Buildings
+Most city buildings fall into three categories. The majority of buildings in the city are two to five stories high, built side-by-side to form long rows separated by secondary or main streets. These row houses usually have businesses on the ground floor, with offices or apartments above.
+
+Inns, successful businesses, and large warehouses—as well as millers, tanners, and other businesses that require extra space—are generally large, free-standing buildings with up to five stories.
+
+Finally, small residences, shops, warehouses, or storage sheds are simple, one-story wooden buildings, especially if they’re in poorer neighborhoods.
+
+Most city buildings are made of a combination of stone or clay brick and timbers. Roofs are a mixture of boards, thatch, and slates, sealed with pitch. A typical lower-story wall is 1 foot thick, with AC 3, hardness 8, 90 hp, and a Athletics DC of 25. Upper-story walls are 6 inches thick, with AC 3, hardness 5, 60 hp, and a Athletics DC of 21. Exterior doors on most buildings are good wooden doors that are usually kept locked, except on public buildings such as shops and taverns.
+
++ City Lights
+If a city has main thoroughfares, they are lined with lanterns hanging at a height of 7 feet from building awnings. These lanterns are spaced 60 feet apart, so their illumination is all but continuous. Secondary streets and alleys are not lit; it is common for citizens to hire lantern-bearers when going out after dark.
+
+Alleys can be dark places even in daylight, thanks to the shadows of the tall buildings that surround them. A dark alley in daylight is considered a low-light area.
