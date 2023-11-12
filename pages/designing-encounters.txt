@@ -1,0 +1,41 @@
+title:Designing Encounters
+**Designing Encounters**
+The heart of any adventure is its encounters. An encounter is any event that puts a specific problem before the PCs that they must solve. Most encounters present combat with monsters or hostile NPCs, but there are many other types—a trapped corridor, a political interaction with a suspicious king an awkward argument with a friendly NPC who suspects a PC has betrayed you, or anything that adds drama to the game. Brain-teasing puzzles, roleplaying challenges, and skill checks are all classic methods for resolving encounters, but the most complex encounters to build are the most common ones—combat encounters.
+
+When designing a combat encounter, you first decide what level of challenge you want your PCs to face, then follow the steps outlined below.
+
+**Step 1—Determine APL:** Determine the average level of your player characters—this is their Average Party Level (APL). You should round this value to the nearest whole number. Note that these encounter creation guidelines assume a group of four or five PCs. If your group contains six or more players, add one to their average level. If your group contains three or fewer players, subtract one from their average level. For example, if your group consists of six players, two of which are 4th level and four of which are 5th level, their APL is 6th (28 total levels, divided by six players, rounding up, and adding one to the final result).
+
+**Step 2—Determine CR:** Challenge Rating (CR) is a convenient number used to indicate the relative danger presented by a monster, trap, hazard, or other encounter—the higher the CR, the more dangerous the encounter. Refer to Table: Encounter Design to determine the Challenge Rating your group should face, depending on the difficulty of the challenge you want and the group’s APL.
+
+||||~ Table: Encounter Design||
+||~ Difficulty||~ Challenge Rating Equals…||
+||Easy||APL –1||
+||Average||APL||
+||Challenging||APL +1||
+||Hard||APL +2||
+||Epic||APL +3||
+
+||||~ Table: CR Equivalencies||
+||~ Number of Creatures||~ Equal to…||
+||1 Creature||CR||
+||2 Creatures||CR +1||
+||3 Creatures||CR +2||
+||4 Creatures||CR +3||
+||6 Creatures||CR +4||
+||8 Creatures||CR +5||
+||12 Creatures||CR +6||
+||16 Creatures||CR +7||
+
+**Step 3—Build the Encounter:** Every creature, trap, and hazard is worth an amount of XP equal to its CR. To build your encounter, simply add creatures, traps, and hazards whose combined CR does not exceed the total CR budget for your encounter. It’s easiest to add the highest CR challenges to the encounter first, filling out the remaining total with lesser challenges.
+
+> Ex. A party of four, fourth-level adventurers are travelling south-east from Newport through the Gaspwood to Maidenheim in the Kingdom of Iskandar. They are have an APL of 4. I'm looking to have them face a challenging encounter in the Gaspwood. So they could be encounter a CR 5 creature or two CR 4 creatures, or three CR 3 creatures. I've chosen three CR 3, agropelters for this encounter. The agropelters will be able to harass the players from the treetops and use the trees as cover. If you have a party that specializes in ranged combat, three agropelters may not be enough of a challenge.
+
+**Adding NPCs:** Able companion NPCs have a CR equal to its class level –1. An able companion with only one class level is counted as a CR 1/2.
+
+**High CR Encounters:** The XP values for complicated encounters may seem daunting. Table: CR Equivalencies provides some simple formulas to help you manage these large numbers. When using a large number of identical creatures, this chart can help simplify the math by combining them into one CR, making it easier to find their total XP value. For example, using this chart, four CR 8 creatures are equivalent to a CR 11 creature.
+
+**Favorable Terrain for the PCs:** An encounter against a monster that’s out of its favored element (like a yeti encountered in a sweltering cave with lava, or an enormous dragon encountered in a tiny room) gives the PCs an advantage. Build the encounter as normal, but when you award experience for the encounter, do so as if the encounter were one CR lower than its actual CR.
+
+**Unfavorable Terrain for the PCs:** Monsters are designed with the assumption that they are encountered in their favored terrain—
+encountering a water-breathing aboleth in an underwater area does not increase the CR for that encounter. If the terrain impacts the encounter significantly, you can, at your option, increase the effective XP award as if the encounter’s CR were one higher.
