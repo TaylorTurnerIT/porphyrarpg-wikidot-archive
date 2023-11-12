@@ -1,0 +1,6 @@
+title:Dangerously Hot Floors (CR 3)
+**Dangerously Hot Floors (CR 3):** In the deepest levels of dungeons and caverns there sometime exist vast pools of superheated lava. These lava pools, while dangerous in their own right, also heat the levels directly above, sometimes pushing stone floors to a point at which they are red hot and dangerous to touch.
+
+This terrain hazard affects any characters or creatures that walk over the glowing hot floors. Characters or creatures passing through squares affected by extreme heat below them must make a DC 15 Fortitude save for each square of movement – on a failed check the extreme heat of the hot stone floor inflicts 1d4 points of nonlethal damage. A character knocked prone on the hot floor suffers 2d4 points of nonlethal damage. Any character or creature that is reduced to 0 hit points by this hazard begins suffering 1d4 points of lethal damage each round they remain in the area.
+
+Characters and creatures encased in metal armor suffer +2 points of damage for each round whether or not they succeed on their Fortitude save.
