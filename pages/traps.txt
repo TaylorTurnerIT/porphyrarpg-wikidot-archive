@@ -1,0 +1,188 @@
+title:Traps
+Traps are a common danger in dungeon environments. From gouts of white-hot flame to hails of poisoned darts, traps can serve to protect valuable treasure or stop intruders from proceeding. Traps are a classic element of adventure design, but in play are often abstracted away with a couple of skill checks (one to detect the trap, one to disarm it) or outmaneuvered by clever play.
+
++ Trap Baseline Design
+Pick the nature of your trap, and the intended Challenge Rating (CR). For instance, a trap might do damage (mundane or magic), inflict a poison, or trigger a non-damaging spell effect. Many traps have an attack roll or saving throw; decide how that works. Traps also have a [[[Perception]]] check DC and a [[[Disable Device]]] check DC, but there’s no need to make a decision there yet — they all have it, you don’t have to pick how that works.
+
+Look up the CR on the Baseline Trap Values table. This gives you the base effect (damage, poison grade, spell level), skill check DCs, and attack bonus or save DC. It also gives a certain number of trap points to add modifiers to the trap.
+
++ Basic Trap Modifiers
+There are many modifiers possible. These modifiers adjust the baseline values. More than one point can be spent on a single modifier.
+* **Additional Effect:** Each point spent allows adding 1 CR from another effect column to your trap.
+* **Increase Attack Bonus:** Each point spent adds 5 to the attack bonus.
+* **Increase Effect:** Each point spent increases the effect of the trap by ‘one CR’. This does not increase the attack bonus, save DC, or skill DCs.
+* **Increase Save DC:** Each point spent adds 3 to the save DC.
+* **Increase Skill DC:** Each point spent adds 5 to the DC of [[[Disable Device]]] checks to disable the trap or [[[Perception]]] check to detect a trap.
+* **Increase Effect and Additional Effect:** Each cost 1 point per CR improved. That is, adding a level 1 spell to a trap will cost 3 trap points, adding 2d8 points of damage to trap will cost 2 trap points.
+
+> For example, a basic arrow trap (CR 1) is a mechanical trap doing 1d8 points of damage (average 4 points), with an attack bonus of +1… and 3 points to further enhance the trap. For the sake of simplicity, let’s assume a 0-point trigger, increase the attack bonus to +11, and increase the Perception DC to 21 (this trap is tricky to find, but not too hard to disarm once you know it’s there).
+
++ Other Modifiers
+These modifiers change how the trap works, or elements other than the baseline.
+* **Alchemical Device:** Spend points as if adding an Additional Effect, above.
+* **Automatic Reset:** Spend 1 point to cause the trap to automatically reset within a fixed period of time.
+* **Liquid:** Spend 5 points if the trap involves a danger of drowning if the victims cannot escape.
+* **Multiple Targets:** Spend 2 points for each anticipated doubling of the number of potential targets by doubling the target area from a 5 ft. square.
+* **Never Miss:** Spend 2 points and the trap neither attacks nor allows a saving throw once triggered, but must now have an onset delay. The trap cannot Sell Back (see below) attack bonus or save DC.
+* **Trigger:** Spend 1 point to give the trap a proximity, audio, or visual trigger.
+
++ Selling Back
+Just as trap points can be spent to increase baseline values, baseline values can be sold back to get additional trap points.
+* **Reduce Attack Bonus:** Gain 1 point per 5 points the attack bonus is reduced.
+* **Reduce Damage:** Gain 1 point for each 1d8 points damage is reduced.
+* **Reduce Poison:** Gain 2 points for each poison level that is reduced.
+* **Reduce Spell:** Gain 2 points for each spell level that is reduced.
+* **Reduce Save DC:** Gain 1 point per 3 points the save DC is reduced. This cannot be done if the trap is Never Miss, above.
+* **Reduce Skill DC:** Gain 1 point per 5 points the [[[Perception]]] check DC or [[[Disable Device]]] check DC is reduced.
+
+||||||||||||||||~ Baseline Trap Values||
+|| ||||||~Trap Effects||~ Attack Bonus||~ Save DC||~ Skill DC||~ Trap Points||
+||~ CR||~ Damage||~ Poison Level||~ Spell Level|| || || || ||
+||1||1d8||0||0||+1||12||16||3||
+||2||2d8||1||0||+2||13||17||3||
+3
+3d8
+2
+1
++3
+14
+18
+3
+4
+4d8
+3
+1
++5
+15
+20
+3
+5
+5d8
+4
+2
++6
+15
+21
+4
+6
+6d8
+5
+2
++7
+16
+22
+4
+7
+7d8
+6
+3
++8
+17
+23
+4
+8
+8d8
+7
+3
++10
+18
+25
+4
+9
+9d8
+8
+4
++11
+18
+26
+5
+10
+10d8
+9
+4
++12
+19
+27
+5
+11
+11d8
+10
+5
++13
+20
+28
+5
+12
+12d8
+11
+5
++15
+21
+30
+5
+13
+13d8
+12
+6
++16
+21
+31
+6
+14
+14d8
+13
+6
++17
+22
+32
+6
+15
+15d8
+14
+7
++18
+23
+33
+6
+16
+16d8
+15
+7
++20
+24
+35
+6
+17
+17d8
+16
+8
++21
+24
+36
+7
+18
+18d8
+17
+8
++22
+25
+37
+7
+19
+19d8
+18
+9
++23
+26
+38
+7
+20
+20d8
+19
+9
++25
+27
+40
+7
+Poison Level
+The poison level refers to the number of severity levels a poison can possess.
