@@ -1,0 +1,6 @@
+title:Deathshroom
+**Deathshroom (CR 1; poison):** The deathshroom is a large, brilliantly colored mushroom that only can be found growing on the heads of dead bodies. Other than their lovely appearance, they do little else. However, if ingested they have unusual effects. A deathshroom causes temporary madness and euphoria in those that eat it. Anyone surviving the effects of the bloom discovers that they have received some of the memories from the body upon which the mushroom had fed. Each mushroom eaten bestows 1d6 random memories, selected by the DM. Some may be useful, such as the exact process for casting a spell, or the command word for a magical item. Others may not be so useful, such as visions of the person cleaning a stable, or peering up at a starry sky.
+
+**Deathshroom:** Type poison, ingested; //Save// Fort 15; //Effect// 1 Wis for 5 rounds; //Cure// 1 save
+
+Memories are conveyed immediately upon ingestion, whether or not the saving throws to resist the poison are successful. However, characters immune to poison do not receive the memories.
