@@ -1,0 +1,8 @@
+title:Electricity Arc Trap
+**Electricity Arc (CR 4)**
+An arc of lighting leaps between two copper statues when a character steps between them.
+
+**Electricity Arc Trap**
+**Effect** 4d8 electricity; Reflex DC 15 halves; multiple targets (15 ft. line)
+**Trigger** touch; **Reset** automatic (2 rounds)
+[[[Perception]]] 20; [[[Disable Device]]] 20 (trapfinding)
