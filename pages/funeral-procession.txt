@@ -1,0 +1,12 @@
+title:Funeral Procession (CR 2)
+**Funeral Procession (CR 2):** In the crowded streets of the city, it’s not always easy to move quickly from point to point. Movement becomes even more difficult when your path is blocked by a slowly moving funeral procession. This hazard should be encountered whenever the player characters are in a hurry, such as when they have limited time to reach a specific place in the city or they’re involved in a chase, and you want to increase the tension in the game. The first step in implementing this hazard is determining the size of the funeral procession. You can either roll randomly on the following table or simply select an entry that fits your needs at this time.
+
+||~ D6||~ Procession Size||
+||1||Small procession, 4d6+1 people on foot; hazard remains in effect for 1d3 rounds.||
+||2||Small procession mixed, 6d6+2 people on foot and a single carriage; hazard remains in effect for 1d4+1 rounds.||
+||3||Medium procession, 8d6+3 people on foot; hazard remains in effect for 1d6+2 rounds.||
+||4||Medium procession mixed, 10d6+4 people on foot and 1d4+1 carriages; hazard remains in effect for 1d8+2 rounds.||
+||5||Large procession, 12d6+5 people on foot; hazard remains in effect for 1d12+2 rounds.||
+||6||Large procession mixed, 14d6+6 people on foot and 2d6+2 carriages; hazard remains in effect for 2d12+4 rounds.||
+
+For the duration of the hazard each square on the affected street is treated as either difficult terrain or an obstacle, checking randomly each round: for each square a character attempts to move into roll 1d6 and on a roll of 1-4 the target square is treated as difficult terrain and on a 5 or 6 it is an impassable obstacle. In case the player characters need to move along the same path as the procession, the funeral procession moves at a rate of 10 ft. per round. This is not a suggested use for this hazard, though. It is better used as something the player characters must cross and not something they move with or against. Additionally, for miniatures and map purposes, the hazard is treated as a single unit the fills the full width of the road and is a number of squares long equal to one-half the number of people in the procession + 1 square for each carriage. This represents not the exact amount of space filled by the procession but, rather, the amount of space the members of the procession effect as they proceed.
