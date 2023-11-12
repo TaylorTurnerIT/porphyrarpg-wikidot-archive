@@ -1,0 +1,8 @@
+title:Hail Of Arrows Trap (CR 10)
+**Hail of Arrows (CR 10)**
+When the magical sensor detects a number of living creatures in the area of attack it triggers a hellstorm of hundreds of arrows at the intruders.
+
+**Hail of Arrows**
+**Effect** atk +12 (10d8/x3); multiple targets (all targets in a 20 ft. cube)
+**Trigger** visual (magical sensor); **Reset** automatic (2 rounds)
+[[[Perception]]] DC 24; [[[Disable Device]]] 24
