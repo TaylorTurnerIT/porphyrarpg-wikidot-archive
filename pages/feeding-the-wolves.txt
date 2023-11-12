@@ -1,0 +1,8 @@
+title:Feeding The Wolves (CR 10)
+**Feeding the Wolves (CR 10)**
+This magically trap is triggered by characters getting within 5 feet of the portcullis. When they do so the trap is triggered in this order: the area is sprayed with a fine mist of blood that blinds all characters in a 10 ft. radius, the portcullis falls potentially separating the party (those that make the Reflex save may choose what side of the portcullis to be on), and then 1d4+1 primordial wolves are summoned to attack the bloodsoaked characters for 10 rounds.
+
+**Feeding the Wolves**
+**Effect** [[[summon monster IV]]] (1d4+1 [[[primordial-creature|primordial]]] [[[wolf|wolves]]]) plus spray of blood (10 ft. radius; Ref DC 20 avoids; or [[[blinded]]] for 1d3 rounds) plus portcullis fall (Ref DC 20 avoids; 4d8 damage)
+**Trigger** proximity ([[[alarm]]]); **Reset** automatic (1 minute)
+[[[Perception]]] 27; [[[Disable Device]]] 27 (trapfinding)
