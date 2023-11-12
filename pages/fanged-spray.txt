@@ -1,0 +1,13 @@
+title:Fanged Spray
+**Fanged Spray**
+Conjuration (dragon, poison)
+Level 0 (exotic)
+**Casting Time** 1 round
+**Components** V, S
+**Range** 10 ft.
+**Target** 1 living creature
+**Duration** instantaneous
+**Saving Throw** Fort negates
+**Spell Resistance** yes
+
+This rare spell incites a reaction within the body to create a small amount of poison in one’s mouth, which can be sprayed upon a single target in the following round. If the target fails its saving throw, they suffer 1 point of Constitution damage.
