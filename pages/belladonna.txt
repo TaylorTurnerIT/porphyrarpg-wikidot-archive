@@ -1,2 +1,7 @@
 title:Belladonna
 **Belladonna:** Belladonna is a pretty garden plant whose use is steeped in folklore. Besides making one as weak as a kitten, ingesting it purportedly can reduce the chances of becoming a werewolf!
+
+**BELLADONNA**
+**Type** poison, ingested; **Save** F-DC 14 (4 poison damage)
+**Onset** 10 minutes; **Frequency** 1/minute for 6 minutes
+**Effect** 1d2 Str damage, target can attempt one save to cure a lycanthropy affliction contracted in the past hour; **Cure** 1 save
