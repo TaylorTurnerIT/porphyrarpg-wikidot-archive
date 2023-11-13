@@ -1,0 +1,47 @@
+title:Wrapping Up
+The following content is collected here because it doesn't fit easily into other sections of the book.
++ Ability Score Bonuses
+Some spells and abilities increase your ability scores. Ability score increases with a duration of 1 day or less give only temporary bonuses.
+
+**Permanent Bonuses:** Ability bonuses with a duration greater than 1 day actually increase the relevant ability score after 24 hours. These bonuses should be noted separately in case they are removed.
+
++ Ability Score Damage, Penalty, and Drain
+Spells and other abilities can all deal damage directly to your ability scores. This damage does not actually reduce an ability, but it does apply a penalty to the skills and statistics that are based on that ability.
+For every 2 points of damage you take to a single ability, apply a –1 penalty to skills and statistics listed with the relevant ability. If the amount of ability damage you have taken equals or exceeds your ability score, you die. Unless otherwise noted, damage to your ability scores is healed at the rate of 1 per day to each ability score that has been damaged. Ability damage can be healed through the use of spells, such as healing stones.
+
+Some spells and abilities cause you to take an ability penalty for a limited amount of time. While in effect, these penalties function just like ability damage, but they cannot cause you to fall unconscious or die. In essence, penalties cannot decrease your ability score to less than 1.
+
+**Ability Drain:** Ability drain actually reduces the relevant ability score. Modify all skills and statistics related to that ability. This might cause you to lose skill points, hit points, and other bonuses. Ability drain can be healed through the use of ritual magic.
+
++ Curses
+These magic afflictions can have a wide variety of effects, from a simple penalty to certain checks to transforming the victim into a toad. Unlike other afflictions, most curses cannot be cured through a number of successful saving throws. Curses can be cured through magic via spells such as remove curse and break enchantment.
+
+The following samples present just some of the possibilities when creating curses.
+
+**Baleful Polymorph Spell**
+**Type** curse, spell; **Save** Fortitude DC 17 negates, **Save** W-DC 17 partial
+**Effect** transforms target into a lizard; see [[[baleful polymorph]]] description
+-----
+**Bestow Curse Trap**
+*Type** curse, spell, trap; **Save** W-DC 14
+**Effect** –6 penalty to Strength
+-----
+**Curse of the Ages**
+**Type** curse; **Save** W-DC 17
+**Frequency** 1/day
+**Effect** age 1 year
+-----
+**Lycanthropy**
+**Type** curse, injury; **Save** Fortitude DC 15 negates, **Save** W-DC 15 to avoid effects
+**Onset** the next full moon; **Frequency** on the night of every full moon or whenever the target is injured
+**Effect** target transforms into an animal under the GM's control until the next morning
+-----
+**Mummy Rot**
+**Type** curse, disease, injury; **Save** F-DC 16
+**Onset** 1 minute; **Frequency** 1/day
+**Effect** 1d6 Con damage and 1d6 Cha damage; **Cure** mummy rot can only be cured by successfully casting both [[[remove curse]]] and [[[remove disease]]] within 1 minute of each other.
+-----
+**Unluck**
+**Type** curse; **Save** W-DC 20 negates, no save to avoid effects
+**Frequency** 1/hour
+**Effect** target must reroll any roll decided by the GM and take the worse result
