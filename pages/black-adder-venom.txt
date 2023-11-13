@@ -1,2 +1,7 @@
 title:Black Adder Venom
 **Black Adder Venom:** The venomous black adder of the Pyynian jungles is an invasive species to Porphyra, seen almost as a pet in that mad country. Its venom is relatively weak, but its effects are hard to shake off.
+
+**BLACK ADDER VENOM**
+**Type** poison, injury; **Save** F-DC 11 (1 poison)
+**Frequency** 1/round for 6 rounds
+**Effect** 1d2 Con damage; **Cure** 1 save
