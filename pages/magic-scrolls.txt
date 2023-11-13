@@ -4,7 +4,7 @@ A scroll is a spell that has been stored in written form. A spell on a scroll ca
 
 **Table: Scroll Price**
 ||~ Spell Level||~ Simple||~ Complex||~ Exotic||
-||0th||15 gp||22.5 gp||30 gp||
+||0th|| - gp|| - gp||30 gp||
 ||1st||30 gp||45 gp||60 gp||
 ||2nd||180 gp||240 gp||360 gp||
 ||3rd||450 gp||675 gp||900 gp||
