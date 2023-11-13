@@ -1,2 +1,7 @@
 title:Arsenic
 **Arsenic:** Arsenic is a favorite of murderous landladies and those having to billet enemy soldiers, placed in a victim’s food or drink. It is quite common and instantly identifiable with a [[[detect poison]]] spell.
+
+**ARSENIC**
+**Type** poison, ingested; **Save** F-DC 13 (3 poison damage)
+**Onset** 10 minutes; **Frequency** 1/minute for 4 minutes
+**Effect** 1d2 Con damage; **Cure** 1 save
