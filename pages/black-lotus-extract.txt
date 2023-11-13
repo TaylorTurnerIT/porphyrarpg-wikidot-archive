@@ -1,2 +1,7 @@
 title:Black Lotus Extract
 **Black Lotus Extract:** An incredibly deadly and sought-out poison whose creation is typically commissioned by sheiks and kings. The plant itself grows only in the deepest untouched jungles.
+
+**BLACK LOTUS EXTRACT**
+**Type** poison, contact; **Save** F-DC 20 (10 poison damage)
+**Onset** 1 minute; **Frequency** 1/round for 6 rounds
+**Effect** 1d6 Con damage; **Cure** 2 consecutive saves
