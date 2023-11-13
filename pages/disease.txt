@@ -20,31 +20,22 @@ The following samples represent just some of the possibilities when creating dis
 **Type** disease, inhaled; **Save** F-DC 16
 **Onset** 1 day; **Frequency** 1/day
 **Effect** 1d6 Wis damage; **Cure** 2 consecutive saves
-
-DEMON FEVER
-
-Type disease, injury; Save Fortitude DC 18
-
-Onset 1 day; Frequency 1/day
-
-Effect 1d6 Con damage, target must make a second Fort save or 1 point of the damage is drain instead; Cure 2 consecutive saves
-
-DEVIL CHILLS
-
-Type disease, injury; Save Fortitude DC 14
-
-Onset 1d4 days; Frequency 1/day
-
-Effect 1d4 Str damage; Cure 3 consecutive saves
-
-FILTH FEVER
-
-Type disease, injury; Save Fortitude DC 12
-
-Onset 1d3 days; Frequency 1/day
-
-Effect 1d3 Dex damage and 1d3 Con damage; Cure 2 consecutive saves
-
+----
+**DEMON FEVER**
+**Type** disease, injury; **Save** Fortitude DC 18
+**Onset** 1 day; **Frequency** 1/day
+**Effect** 1d6 Con damage, target must make a second Fort save or 1 point of the damage is drain instead; **Cure** 2 consecutive saves
+-----
+**DEVIL CHILLS**
+**Type** disease, injury; **Save** Fortitude DC 14
+**Onset** 1d4 days; **Frequency** 1/day
+**Effect** 1d4 Str damage; **Cure** 3 consecutive saves
+-----
+**FILTH FEVER**
+**Type** disease, injury; **Save** Fortitude DC 12
+**Onset** 1d3 days; **Frequency** 1/day
+**Effect** 1d3 Dex damage and 1d3 Con damage; **Cure** 2 consecutive saves
+-----
 LEPROSY
 
 Type disease, contact, inhaled, or injury; Save Fortitude DC 12 negates, Fortitude DC 20 to avoid effects
