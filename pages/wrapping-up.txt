@@ -1,5 +1,6 @@
 title:Wrapping Up
 The following content is collected here because it doesn't fit easily into other sections of the book.
+
 + Ability Score Bonuses
 Some spells and abilities increase your ability scores. Ability score increases with a duration of 1 day or less give only temporary bonuses.
 
@@ -45,3 +46,5 @@ The following samples present just some of the possibilities when creating curse
 **Type** curse; **Save** W-DC 20 negates, no save to avoid effects
 **Frequency** 1/hour
 **Effect** target must reroll any roll decided by the GM and take the worse result
+-----
+* [[[Disease]]]
