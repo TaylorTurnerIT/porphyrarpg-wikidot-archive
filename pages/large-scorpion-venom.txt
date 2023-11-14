@@ -1,2 +1,7 @@
 title:Large Scorpion Venom
 **Large Scorpion Venom:** A powerful natural poison harvested from the man-hunting sand-scorpions of the southern deserts, large scorpion venom is a weakening toxin helpful in capturing victims alive.
+
+**LARGE SCORPION VENOM**
+**Type** poison, injury; **Save** F-DC 17 (7 poison damage)
+**Frequency** 1/round for 6 rounds
+**Effect** 1d2 Str damage; **Cure** 1 save
