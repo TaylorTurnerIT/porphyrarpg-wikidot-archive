@@ -10,10 +10,9 @@ No other affliction is so prevalent as poison. From the fangs of a viper to the 
 
 > **Inhaled poisons** are contracted the moment a creature enters an area containing such poisons. Most inhaled poisons fill a volume equal to a 10-foot cube per dose. Creatures can attempt to hold their breaths while inside to avoid inhaling the toxin. Creatures holding their breaths receive a 50% chance of not having to make a Fortitude save each round. See the rules for holding your breath and suffocation in [[[Environment]]]. Note that a character that would normally suffocate while attempting to hold its breath instead begins to breathe normally again.
 
-
 A poison is a substance that interferes with the natural functions of a living creature's body, causing injury or death, typically requiring only a very small amount. The target of a poison may resist with a successful saving throw. Poisons have four categories, based on how they reach the target: contact, ingested, inhaled, or injury.
 
-Any of these substances can be made by a character with the Craft Alchemical Item feat.
+Any of these substances can be made by a character with the [[[Craft Alchemical Item]]] feat.
 
 **Applying Poison:** One dose of poison smeared on a weapon or some other object affects just a single target. A poisoned weapon or object retains its poison until the weapon scores a hit or the object is touched (unless the poison is wiped off before a target comes in contact with it).
 
