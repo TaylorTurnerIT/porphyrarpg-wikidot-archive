@@ -1,2 +1,7 @@
 title:Liege Sleep
 **Liege Sleep:** Thankfully rare, liege sleep is a horrifyingly slow poison that mimics diseases of the blood. Its formula is made from the ichor of certain daemons from the Realms Below.
+
+**LIEGE SLEEP**
+**Type** poison, ingested; **Save** F-DC 19 (9 poison damage)
+**Onset** 1 day; **Frequency** 1/day
+**Effect** 1 Con drain; **Cure** 2 consecutive saves
