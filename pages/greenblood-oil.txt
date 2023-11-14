@@ -1,2 +1,7 @@
 title:Greenblood Oil
 **Greenblood Oil:** The most commonly used combat poison on Porphyra, many hunters prepare this toxic oil from the crushed pits of greencherry fruit. It has the consistency of blood and a sweet smell.
+
+**GREENBLOOD OIL**
+**Type** poison, injury; **Save** F-DC 13 (3 poison damage)
+**Frequency** 1/round for 4 rounds
+**Effect** 1 Con damage; **Cure** 1 save
