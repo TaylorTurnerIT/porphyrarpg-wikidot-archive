@@ -1,2 +1,7 @@
 title:Hemlock
 **Hemlock:** A well-known brushy plant native to Iskandar, it has spread somewhat, and all parts are poisonous when ingested. Iskandari use infusions of hemlock for state executions.
+
+**HEMLOCK**
+**Type** poison, ingested; **Save** F-DC 18 (8 poison damage)
+**Onset** 10 minutes; **Frequency** 1/minute for 6 minutes
+**Effect** 1d6 Dex damage, creatures reduced to 0 Dexterity suffocate; **Cure** 2 consecutive saves
