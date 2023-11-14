@@ -1,2 +1,7 @@
-title:Sabarih Root
-**Sabarih Root:** Processed from the dreaded seeker cactus of the southern wastes, s’abarih root gel protects the goods and property of sheiks and emirs.
+title:Sassone Leaf Residue
+**Sassone Leaf Residue:** Processed from the dreaded seeker cactus of the southern wastes, sassone leaf residue protects the goods and property of sheiks and emirs.
+
+**SASSONE LEAF RESIDUE**
+**Type** poison, contact; **Save** F-DC 16 (6 poison damage)
+**Onset** 1 minute; **Frequency** 1/minute for 6 minutes
+**Initial Effect** 2d12 hit point damage; **Secondary Effect** 1 Con damage; **Cure** 1 save
