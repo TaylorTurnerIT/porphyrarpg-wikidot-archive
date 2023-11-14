@@ -1,2 +1,7 @@
 title:Purple Worm Poison
 **Purple Worm Poison:** Many rogues and assassins boast of using this substance for the reputation of its source. A weakening poison, it is useful against powerful warriors and royal bodyguards.
+
+**PURPLE WORM POISON**
+**Type** poison, injury; **Save** F-DC 24 (14 poison damage)
+**Frequency** 1/round for 6 rounds
+**Effect** 1d3 Str damage; **Cure** 2 consecutive saves
