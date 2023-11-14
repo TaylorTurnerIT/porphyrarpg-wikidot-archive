@@ -1,0 +1,529 @@
+title:Purple Mountain VIII - Bastion Of Entropy
++ Background
+//“And in those days, the earth-god Ferrakus, the Lord Beneath, did defeat and condemn the elemental lord Drothos Lavacaller, and the world itself was smote with his falling. Upon the slopes of the wondrous Purple Mountain was the mark of his defeat, a scar unto the earth. And from this fissure did issue the entropic emanations of pure Chaos, like unto the formless stuff of the Limbo Dimension- whether from the falling of Drothos or a supernatural phenomenon of the Mountain none could say. And so the victorious New Gods did observe the troublesome emanation and decide amongst themselves (with much argument) that the wound would be sealed, and a Bastion set upon it to guard and study it. The New God Linium, the Maker of Ways (being full of pride and ambition upon the ambush of an errant elemental Lord and the theft of his Landed territory) did propose and warrant that He and his inevitable servants should build and staff this Bastion, and thus keep Order in that time of great strife. The others agreed in principle, but a coalition of the gods of Chaos (six in number, belike) protested this favoritism of Law over Chaos, and did assert that they should not approve the sealing of the Chasm of Entropy unless domination of the Bastion be open to the faction of Law or Chaos that could best hold it for a period of 10 years. Not wishing to foment war among the Gods themselves, this was agreed upon, and the Bastion was formed accordingly so that the transition between the Ethics, if it so occurred would not overly upset its purpose. Linium, secretly wroth but still prideful, did start his servants upon their watch, and held his enmity for his chaotic brothers and sisters in check, and his ally Kamus did support and succor him unto the passing of the ages.”//
+-from The War of Balance,
+by Ekkitar the Verbose, dragonblood sage
+
++ Adventure Overview
+The Bastion of Entropy is a Porphyra adventure for four 8th level adventurers on the medium experience track. As well as the core rulebooks, it also extensively uses creatures from Monsters of Porphyra and Monsters of Porphyra 2. All monsters are linked for ease of use.
+
++ The Mission and Reward (or Retribution…)
+The meeting with the demon and azata emissaries provides a motivation for entering the Bastion of Entropy, and a goal to achieve- as well as escape! Changing the venue of their proposal should be quite easy, such as placing them in a tavern or somewhere nearby (any location, really,) looking for likely candidates for their needs. The many powers of the pair can deal with any bystanders (symbols of persuasion /sleep, mind fog) and they can be easily transported to the vicinity of Purple Mountain or whatever setting is proper (shadow walk). The GM can modify the opening scenario as necessary.
+
+The reward, that is, the gratitude of factions in The Abyss and Elysium, might seem vague and unspecific, because it is. Both Stikenveng and Hediflesz are very chaotic and mercurial, as are their masters, but their promises and threats are not casual. As will be further detailed in “Concluding the Adventure”, successful adventurers (even a corpse will do) will receive tokens of the emissary from the raelis and the coloxus, while those that escape the Bastion of Entropy somehow without bringing Chaneng and Romulet back will be targeted by magic glyph from Stikenveng, with Hediflesz assisting the procedure, forcefully, if necessary. Stikenveng will monitor them closely with scrying.
+
++ As Part of The Megadungeon
+Purple Mountain VIII: The Bastion of Entropy can be used as part of the Purple Mountain megadungeon experience using the previous level Purple Mountain VII: Domain of the Hidden God. The tunnel that holds the entrance to the Bastion of Entropy is found 300 ft. east and down from area 7 of the previous level, but could be accessed from a chimney or fissure from levels 3, 4, 5, or 6. The confrontation with Hediflesz and Stikenveng can take place anywhere between those areas and area 1. The effects of the Chasm of Entropy (12a) and the Chaos Bore (area 9) may be felt on any level of the megadungeon, as much as the GM sees fit.
+
++ As a Stand Alone Level
+This adventure can be placed within an existing campaign fairly easily, in a deep tunnel far from civilized lands. The access to area 1, The Coruscating Gate can be as close or as far from the surface as you wish, with whatever perils or obstacles are necessary to bring the party to Area A- a huge swarm of voidworms would be appropriate! The introductory story “Two Emissaries, Two Lovers” is the most appropriate hook to bring an inquisitive party to the adventure area.
+
++ Introduction
+**“Two Emmisaries, Two Lovers”**
+//As you stand in the dimness of the tunnel a thin fog begins to rise, seemingly out of nowhere… A cultured voice, also from nowhere, says “Hadn’t you better say something, you flighty fool?” As you look around, a pair of beings appear; a gaudily dressed woman in a broad-brimmed hat, and an aristocratically dressed humanoid. Only this humanoid bears the head of- a fly, with wings to match.//
+
+> **Purple Duck Note:** A [[[Knowledge]]] (planes) of DC 20 for Stikenveng and DC 22 for Hediflesz is needed to merely identify what manner of beings they are, a [[[raelis azata]]] and a [[[coloxus demon]]], respectively.
+
+//The other being briskly says “Don’t be afraid of my impatient, um… friend Hediflesz, as for once, he means no harm. I am Stikenveng, world traveler, storyteller extraordinaire, and you have an opportunity to be part of a grandly woven story!” You notice that the woman is now a man, with an ornately curled beard. The other waves a perfectly manicured human hand at the man, and says, “And don’t be alarmed by the inconsistent appearance of… that bit of ephemeral fluff. He is from a dimension of silly things that prefer appearance over substance. I have more meaningful conversation for you, if you care to listen.”//
+
+//The other being now appears as a robed priest, dark and somber, a line of ocher over eyes and nose. “Our goals are similar, Hediflesz, why don’t we just make a cooperative effort, for once. Thurin’waethil won’t flay you for getting the job done, even if you aren’t thoroughly awful…”//
+
+//“True enough,” it says, though you can hear <Probably> in the ear of your minds. “Then, ‘Stick’ old bean, since you so desire the sound of your own voice, and desire is the motivation for this assignment, when don’t you relate the details.”
+Stikenveng now appears as an old, grandfatherly dwarf with a long beard. “Oh, the story is a good one, children, gather round! There was once upon a…” He glances at Hediflesz, who coughs demurely. “A queen of the ‘Lands Below’, named Thurin’waethil, who had been rewarded for her part in a war. Not much for rules, a little rough around the edges, but of high station.” Hediflesz seems to be glaring, but it is hard to tell. “Now Thurin’waethil was the last of her kind, apparently, and was lonely. But in her… new home, she found a, um, friend. A very good friend.”//
+
+//“Her lover. Her consort. A privileged rank for an incubus, to be sure, but the demonic heart wants what it wants, to be sure. Nothing to be done about it,” said Hediflesz.//
+
+//“But even the love of a demon lord can be found to be cloying, demanding higher pursuits, and Chaneng the incubus fled Thurin’waethil’s embraces, and took to the Plane Ethereal…” Stikenveng now a preacher in gold, with face shining to the heavens.
+“‘Cloying, unfulfilling, demanding…’” says the bug-headed being, its voice now growing coldly angry. “Then under what circumstances did Romulet, bralani huntress, Favored of Anseres the Purple come across Chaneng there, and why did they then flee further into the Pale Grey Dimension?”//
+
+//As a young girl in high fashion, Stikenveng looks at his/her fingers and says, “Oh, you know bralani, they are inspired by new hunts, adventure, that sort of thing…” He/she turns back, instantly a courtly, feather-hatted bard. “But the two of them were themselves seduced! Seduced, kidnapped, taken, abducted, absconded with, by a force most unnatural…”//
+
+//Hediflesz nods at this, and buzzes “Quite unnatural. Such a minor power, really, of little consequence… who would have thought…”
+“A powerful member of an unusual race, a race known for their appreciation of beauty, and beautiful things. The earth, fertility, things like that. A ‘Yaksha’…” With a twitch of his/her now dark-skinned fingers, Stikenveng creates images of garish beings whose confident demeanors and gold-festooned bodies seem to put them in common.//
+
+The GM can show images of the varieties of yaksha.
+
+//Hediflesz continues; “A yakshini yaksha that calls herself Sonabusa, or “Gilded Ebony” in whatever silly tongue they speak in Limbo. Both of our targets have been compromised by this paramour-stealing trollop.”//
+
+//“This menage-a-trois has absconded itself to the protection of the edifice beyond, a subterranean fortress called the Bastion of Entropy. No inhabitant of the Realms Beyond may trespass without invitation upon pain of Planar War, so our masters are powerless to interfere directly!”//
+
+//Hediflesz: “In any case, we are here to recruit your group to return Chaneng and Romulet to their… superiors. These baubles will help, they are shackles of compliance, geared to be more effective against the particular species.” Both Hediflesz, and, reluctantly, Stikenveng, toss a pair of rather brutal manacles on a table, one of a bluish-white metal, and one of reddish-black.//
+
+//“Please bring these misguided ones back to the surface… it would prevent a great deal of unnecessary unhappiness-“
+“And anger. Widely distributed, poorly aimed anger,” pipes in Hediflesz.//
+
+//“-Yes, yes anger as well. Anseres is not called The Purple merely for his royal station, sadly. Both he and [[[Thurin’waethil]]] will be, through us, extremely grateful. Be assured that there will be a substantial and significant reward for your efforts. The gratitude of certain sectors of Elysium will be available to you, should you succeed.”//
+
+//“And the [[[Abyss]]], as well,” says the fly-headed demon. “And a certain amount of animosity, should you ignore our plea or fail. We know where you are. Or where you will be.”//
+
+//In a puff of smoke, the demon vanishes. There is a pause.//
+
+//“Well, that’s rude,” says the other being, now a tall, imposing judge with a huge black cloak fluttering in an unfelt breeze. “True, but rude. Well, now. Gather up your goods, it is time to go.” Stikenveng lifts his/her long arm, and points to a pulsating Gate of silvery bars. Hediflesz and I will be awaiting your return… the yakshas permit no other personages from Beyond to enter their little hiding place… farewell!”//
+
+//The glittering Gate to the Bastion of Entropy beckons down the hallway before you…//
+
+If a character asks if they can recall any information on the Bastion of Entropy, the ‘Background’ section can be read to them as a “fragment of an old book” if they successfully make a DC 18 [[[Knowledge]]] (history) check.
+
++ Area A: Quest of the Emissaries
+The air quivers a little as you proceed down the tunnel, whereupon you see a curious tapestry hanging on one tunnel wall, and a glittering series of lights further on, in front of you.
+The tapestry depicts two scenes separated by a lightning bolt; a handsome, duck-headed humanoid in purple robes weeping in a nest of gold, and a darkly beautiful vampire with jewelry of glittering crystal sobbing on a throne of purple stone.
+As soon as any PC declares they are going to “look at the tapestry”, proceed to the introduction piece “Two Emissaries, Two Lovers” to introduce the adventure.
+Creatures: This area is invisibly occupied by two “emissaries” of higher and lower powers, seeking adventurers to carry out an important mission for their masters. One is Stikenveng, a raelis azata. He/she represents Anseres the Purple, an Empyreal Lord on Elysium. The other is Hediflesz, a herald and vassal of the Demon Lord Thurin’Waethil, sometimes called Queen of the Vampires, who dwells in a dark city on Sangalor of The Abyss. They are temporary allies with a common problem: the consort of their Lord has run away, and has been tracked to a fortress and level within Purple Mountain, protected by the race of yakshas, who are uncaring of the issues between demons and azatas. Both are inclined by their natures to talk, negotiate, and be civil, but if attacked, will respond; Stikenveng
+7
+will use mage hand to pull down the tapestry (or pull it down him/herself), revealing a prepared symbol of persuasion, and send those affected to area 1; those that still fight will be attacked with hypnotic pattern and suggestion until they do what Stikenveng wishes. Hediflesz will use suggestion and its droning wings ability to further those ends as well.
+Treasure: Though the PCs should not be able to acquire the possessions of the emissaries, Hediflesz the coloxus demon has a ring of deflection +3, and Stikenveng a headband of alluring charisma +2, which increases the DC of all spells and spell-like abilities he/she casts by 1.
+Development: Should the party agree to the mission, the emissaries will be extremely pleased. He/she will require a lock of hair or similar substance from them to act as a focus to scry upon them “so I can offer aid if required”. This will lower any save they make against it by -10, making the save a 28; the azata will check on the party every 3 hours, using all 4th level spells. Stikenveng, or Hediflesz for that matter will offer no aid whatsoever, wishing to avoid the ire of the yaksha nation, except for this; one time in the adventure in The Bastion of Chaos, Stikenveng will risk a plane shift to “drop off” a replacement character should one die in The Bastion, at the next scrying that discovers such an occurrence.
+Within the Bastion: This fortress is exceedingly well-built by the inevitable servants of Linium a short millennium ago. Everything is functional and there are no signs of permanent damage, as per the agreement of the gods after Drothos’ fall. Doors are of crystalline stone and sometimes very heavy, and walls are often decorated with incised mathematical formulae and geometric diagrams- though frequently splashed with paint by the beauty-loving yakshas. There is little artificial light in the Bastion, as all outsiders have darkvision, there is notably light sources in areas 1, 4a, 9 (the Bore itself), 11, and 12 (the Chasm itself). The erkunae in areas 14 and 15 bear personal light sources.
+Area 1: The Coruscating Gate (CR 8)
+Thirty feet beyond your meeting-place, you are confronted with a strange, gate-like structure, composed of seven stout bars of metallic material, which shine and pulse with sound and colored light, perhaps in some sort of pattern. The sound and light briefly stop, and then start again. The chamber beyond can be vaguely seen beyond, bearing decorations on the walls.
+This boundary structure begins its sequence of chaotic sound and light when any being or entity comes within 30 ft. of the caveward side. The bars are made from some extradimensional material that is invulnerable to all forms of magic. In fact, any magic cast upon it within 50 ft. will trigger its effect upon the caster.
+Gate: Touching or triggering the Gate results in a sound burst effect being centered on the offender (10 ft. radius). A DC 13 Fortitude saving throw will negate the spell’s stunning effect. A DC 21 Perception check or a DC 18 Perform (keyboard/percussion/wind/sing) check will note that the pattern is sound, not light based, and that there is a pattern with a pause in between sequences. Similarly, by touching or striking the bars, a DC 18 Perform (keyboard/ percussion/ woodwind) check will duplicate the sequence and deactivate and open the gate for 2 rounds, the bars sliding down into the rock. The sequence MUST be attempted during the pause in the sequence; a failed check results in the spell damage and saving throw, and there is no limit to the number of times it can be activated.
+Coruscating Gate (CR 8)
+Special (see above)
+Creatures: Every time past the first activation of the sound burst, there is a cumulative 10% chance of attracting a wandering monster from back down the tunnel. The chance resets if a wandering monster is indicated.
+Possible monsters are: (d4)
+1. Ascomoid 2. Cloaker
+3. Margoyle 4. Rast
+Development: The first activation of the Gate will not attract any attention from within the Bastion, but the guards in area 2 will be on alert for 1d10 minutes if there are subsequent activations, readying actions to fire their crossbows at anything coming through the secret door entrance.
+8
+Area 1a) Entrance Chamber
+This small chamber is decorated in frescoes depicting similar but very differently themed scenes. The south wall depicts the Twenty-Seven New Gods in straightforward fashion, from the blurred monstrosity that is Mâl, to the loveliness of Aleria. The north wall depicts half-formed and distorted beings cavorting around a beautiful maelstrom of multicolored gems, depicted in what appears to be the real thing. The east wall depicts stern and angular beings in armor glaring at a ball of muddy colors that seems to swirl even as it is in still life.
+With a DC 20 Perception check, secret doors can be found in the north and east walls (1 per successful check) specifically opened by depressing the image of the maelstrom, either wondrous or ugly. Searchers should specify their area of searching.
+Treasure: The gemlike appearance of the northern door trigger is due to real gem fragments, which can be pried loose from their settings; they radiate faint necromantic magic; this is from a mild curse, whoever possesses them suffers a -1 penalty on attack rolls, saves, ability checks, and skill checks (DC 15 to remove). They can be sold to an unsuspecting receiver for 500 gp total, or thrown away to no ill effect.
+Area 2: Outer Guard Station (CR 5)
+This room was obviously once a martially-oriented guard barracks, with diagrams of military maneuvers on the walls, archery targets, hooks and shelves for weapons and armor, and north and south doors with arrow slits. It apparently still is a barracks of sorts, albeit one covered in cushions and carpets, bowls of fruit and intoxicants, stacked clumps of dirt-encrusted crystals, with what weapons are present strewn over the floor. Several neatly-laid out crafting stations are apparent on the floor, though.
+This rather lackadaisical guardroom is the general quarters for the contingent of yakkha yakshas that are the general workforce for the Bastion of Entropy complex. They prefer the trappings of luxury and indulgence, so the whole place is a welter of goods and food- not slovenly, but definitely excessive. Area 1a can be easily observed, as the Coruscating Gate trigger is transparent from this side. The military terms labeled on the walls are in a mixture of Abyssal, Celestial and Infernal.
+Creatures: Permanently stationed here are the elite of the yakkha cadre, five of the mercurial creatures with the advanced template. The yakkha guardroom will ignore the first activation of the Coruscating Gate, but will be attentive for the next hour if it is activated any more times. They can see through the door trigger, they will ready actions to fire their masterwork crossbows (each loaded with a +1 corrosive bolts) at any intruders that do not show a talisman indicating permission from the kubera yakshas that they have a right to enter. They hold daggers in their teeth, as well, that are poisoned with oil of taggit, and have spears nearby at the ready.
+A
+dvance Yakkha Yaksha [5] (CR 3)
+hp 25 each
+Treasure: The elite yakkhas possess masterwork light crossbows in addition to the normal yakkha treasure as indicated, and have 4 more +1 corrosive crossbow bolts on their person. Among the contents of the room are two sets of masterwork artisan’s tools to make crossbow bolts, worth 55 gp each. Total value of the undamaged bolts is 800 gp; 40 gp each.
+Development: If three of the yakkha guards are incapacitated, the rest will vanish and flee to area 3, notifying the dvarapala guard captain there, and coming under his command, where he will hand them fiercer weapons than they possess.
+Area 3: Inner Guard Station (CR 8)
+This large chamber has a high, vaulted roof, and is finished in tiles of various colors, making intricate patterns of no particular image. A large wooden stool stands on the east side of the chamber, in front of a swirling maelstrom seemingly set into a door.
+The door to area 4 is locked and mystically secured with a puzzle (see Area 4),
+Creatures: The guardian of the entry area is Ramasunda, a dvarapala yaksha recruited by Sonabusa to guard
+9
+tacked first; should he be attacked, he will fight ferociously to the death, but otherwise will want some knowledge of who is entering ‘his temple’, as he calls it. Sonabusa recruited him several decades ago, but gives him no reward but more yakkhas to torment him- she passed through a while ago with an azata and a demon in tow, obviously smitten on all sides. Learning of the party’s quest will put him on strict alert. He will firmly tell them, they must leave the way they came in, and could care less about any slain yakkhas, there are plenty where they came from.
+D
+avarapala Yaksha (CR 8)
+hp 95
+Treasure: There is an untidy stack of holy books piled in the northeast corner of the room, all dealing with the Slithering Symphony, a collection of Protean Lords particularly revered by the erkunae. There are 12 books in all, one for each of the Lords (see the porphyra.wikidot.com/protean-lords) and they are rather gaudily appointed, each worth 50 gp and weighing 5 pounds. All are written in Protean and infused with mercurial essence so that reading from them induces confusion (Will-DC 11 to avoid each round) in creatures that fail the save. Reading all 12 (a task of a day that typically inflicts 5d4 points of damage) gives one a +1 divine bonus to Knowledge (planes) and Knowledge (religion) checks, and grants the ability to cast attune weapon (inevitable or archon) as a spell-like ability once per day.
+Development: Ramasunda will try to drive intruders out to the Coruscating Gate but not beyond. He dislikes moving in the cramped passages to the north and east and will try to circle around through the guard station and come around behind the party.
+Area 4: Guarded Treasure Room (CR 8)
+A swirling confluence of color and light seems like part of the wall here, surrounded by a 10 ft. diameter ring of porphyrite stone.
+To enter this room one must pass the mercurial and magically attuned portal-door to the treasure room beyond. The north door of this chamber is identical. The walls of this place are made of brilliant metal. The secret door to 4a can only be detected by detect magic, true seeing, detect secret doors and the like.
+Yakkha Treasure and Names
+Yakkha yakshas love treasure, and typically carry all of it with them, wearing it or storing it on their person. Only occasionally will it consist of a large art object or similar non-portable item. They possess double normal amounts, which can be determined in the list below:
+•
+A masterwork dagger
+•
+Jade-mounted gold jewelry totaling 500 gp; armbands (100 gp for pair), a heavy necklace (200 gp) with matching belt (200 gp)
+•
+A potion [Roll below, each worth 300 gp]
+1.
+Aid
+2.
+Bull’s strength
+3.
+Eagle’s splendor
+4.
+Levitate
+5.
+See invisible
+6.
+Spider climb
+•
+4 doses of silvertongue, a drug in elixir form
+•
+1 dose oil of taggit; 1 dose giant wasp poison (applied to dagger)
+•
+Exotic food and wine (bottled, such as caviar, brandy, saffron)
+Yakkha Names
+Yakkhas do not have gender as such, behaving in the masculine and feminine roles according to their whim. Kuberas force them to answer to names, however, though they like adding sobriquets like “the magnificent” or “the beautiful” when they can. Dvarapala often use the same names, but simply combine two names together, to be just that much more important.
+A-wut, Chati, Gamon, Kasem, Khun, Maew, Nok, Ong Lek, Rama, Siriporn, Sunda, Vaji
+the entrance to the Bastion of Entropy. He is not particularly pleased with the job, as he has to ride herd on a pack of rambunctious yakkhas in a lonely temple. He has met a few erkunae passing through with Sonabusa’s blessing, and greatly admires and envies them.
+Ramasunda is quite open to parley, unless he is at10
+Puzzle: This portal looks like a swirling vortex of bright colors and hues, pulsing out and in randomly. Touching the surface with an object requires a DC 18 Reflex save or it is yanked out of one’s hand, to be randomly dropped in some other world, plane, or dimension. Touching the surface with flesh requires a DC 18 Reflex save or take 1d8+8 damage of a random type [1. acid 2. cold 3. electricity 4. fire 5. positive energy [healing] 6. negative energy 7. sonic 8. force [plus bull rush +8, move 10 feet.] A DC 20 Knowledge (arcane) or (planes) check, or a DC 18 Spellcraft check following a detect magic spell; these successful checks will reveal that the maelstrom radiates strong conjuration (teleportation) magic and is stabilized by magic spells being cast into it. A natural 20 on a check or trial-and-error will show that 0-level spells are reflected back at the caster, 1st level spells stabilize the portal for one round, 2nd level spells stabilize the portal for two rounds, etc.; only one being may pass through per round. A magic item that includes a spell as part of its creation counts as a spell of that level, thus a potion of fly stabilizes the portal for three rounds. Alternatively, a rogue that makes a DC 25 Disable Device check can stabilize the portal for 1 round for every point his check is over 24; a failure incurs random energy damage as above. The conditions for passing back through the other way are the same.
+P
+uzzle Door (CR 8)
+Special (see above)
+Treasure: The floor is covered to a depth of a foot with gold dust, thousands of pounds of low-grade golden grit. It takes two pounds of the material to make 1 gp of worth, and there are about 300,000 pounds of gold dust, worth 150,000 gp; it generally costs 10% of the net worth for processing, so one could conceivable garner 135,000 gp in raw gold from this place. There are also 10 small silver and platinum shovels here and there, each weighing three pounds and worth 100 gp. Even a bag of holding (type IV) can only hold 1,500 lbs., worth about 750 gp, so this treasure would be very difficult to transport.
+Development: Yakshas can literally smell gold, so anyone leaving this room is easily detected by them within 30 ft., as their gear will be saturated with gold dust. In this case they can never be surprised. If the secret invisible door to 4a is opened, vents in the floor will open and drain all of the gold dust away, siphoning it into the entropic phenomenon which will randomly distribute it all over Porphyra and the Realms Beyond.
+Area 4a: Inner Treasure Room (CR 2)
+This chamber’s entrance is invisible but identical to the magic portals in area 4, except that the penalties are doubled, and the saving throw is DC 20.
+This hidden chamber seems to have walls made of the purest metals, silver, gold, and other shiny elements. Soft light issues from the ceiling, as from heaven. Standing on an adamantine plinth in the center of the chamber is what appears to be a clear diamond or other gem as large as an ox-cart. A creature is buzzing around it, a sphere of bronze and copper set with a single eye; this winged creature has two clawed hands, one of which clutches a knife.
+Creature: The tiny being is an arbiter inevitable, one of the last line of defense at the takeover of The Bastion, suffered to remain as a “guard” by Sonabusa, the Gilded Ebony, as a joke, regarding the contingent’s defeat. It calls itself Arbiter 77-49 and would dearly like to do something about its situation, even if it means trusting adventurers. If any clerics of demon or protean lords, dhosari, erkunae, yakkhas, or xaolings are in the party, its initial attitude will be unfriendly. If any eventual, aasimar or character with an orderly manner is present its initial attitude will be friendly. Its plea and suggestion is simple. “Help free prisoners. Map to Bastion will be given. Recovery expedited.”
+A
+rbiter Inevitable (CR 2)
+hp 15
+Treasure: One of the few things that inevitables and yakshas would agree upon is the beauty of the ridiculously huge extraplanar jewel that rests here. Relocated from the Elemental Plane of Earth, the 10 foot diameter gem weighs 5 tons. It radiates moderate divination magic, and indeed any divination spell cast within or upon it (as a focus) adds 1 to its caster level. It is likely that an interplanar war would take place if it were to somehow leave the Bastion of Entropy, but that might not deter determined adventurers…
+Development: Arbiter 77-49 can open the portals easily enough with its spell-like powers, and will leave by the north door, commenting “Yes. Yes. Yes.” at the
+11
+graffiti there. It will head speedily across area 15 to the balcony at 15b, to the cell-block at area 20…. with the consequences thereof. If will aid in any fight to get to area 20, and attempt to manipulate the party into freeing the prisoners there, starting with the zelekhut in the fourth cell. If asked about its seeming combative behavior, 77-49 will explain: “Chaos oppresses. Lawful release frees. Unlawful confinement.” Once the zelekhut is freed, 77-49 will release a blank map (photocopy the Player’s Map) from an internal compartment, and follow the zelekhut from that point, ignoring the party totally.
+Area 5: Junk Room
+In the passageway:
+This passageway seems to be seldom used, and has accumulated a thick layer of dust. Upon both the north and south walls is written, in that dust, “Free the Prisoners. Set them Free.” A featureless door is in the north side of the passage.
+This was written in the dust by Arbiter 77-49, referring to the rearguard prisoners in Area 20. He knows nothing whatsoever of Chaneng and Romulet. The door is locked with a good mechanical lock (DC 20 Disable Device).
+The goods, gear, and implements of the “previous administration’ have been tossed carelessly here by the yakshas, those things they have not simply tossed in the Chasm of Entropy (10a). The pile is mostly covered by pieces of onyx and golden armor (from destroyed maruts) and bits and pieces of arbiters. A great many books are piled here, large, damaged and metallic-papered books, mostly of record-keeping and of little interest to anyone.
+Treasure: At the bottom of the pile, under heavy motheaten cloaks, are seven +1 longswords that are heavily damaged, with 5 out of 15 hit points remaining, and as such are in the broken condition. All of these still have a bit of diamond-like sparkle, whereas one other undamaged +1 longsword has a black brass hilt and is still stained with green blood. This sword belongs to Clefura, the Erinyes devil in area 20b.
+Area 6: The Crystal Caretaker (CR 7)
+At the south or east doors:
+This door is a sheet of mineral crystal, and a disgusting-looking rune is painted upon it.
+[Hardness 8, 60 hp, requires a full-round action to open]
+The rune is in Protean (Linguistics DC 20), and implies the concept of difficulty due to imposed order, with the added notion of something that is controlled/programmed.
+And within:
+This chamber looks like it was formed out of a hollowed-out gemstone, with the center 15 ft. square as a large facet. Alcoves are cut into all sides of the gem-room, most containing piles of shards of minerals. The northeast alcove holds a shimmering white sphere, which rises as you enter, a halo of brilliant gems orbiting its surface.
+12
+This was once an automated guard center for the Bastion, containing a number of constructs called ioun remnants that were crafted by Linium himself after the construction of the fortress. The ioun remnants were also useful for sending down in the Chasm or the Chaos Bore as they are unaffected by the chaotic energies there. Only one remains after two millennia, and the yakshas are not interested in fighting with it, hence the markings on the chamber doors.
+Creature: One ioun remnant remains here, dormant, waiting to be given a task that no being save Linium the Forgefather knows how to give. After a round of not being properly instructed, the construct will activate and destroy the intruders. When using its suggestion power, it will implant the suggestion to leave the chamber by the eastern exit and turn left, proceeding north as far as it can. Ioun remnants have up to eight component ioun stones that give it ray or effect powers, listed below, this remnant has but five:
+I
+oun Remnant (CR 7)
+hp 82
+R
+ay Stone Components
+•
+Clear Spindle: 4d6 nonlethal
+•
+Dull Grey: 2d6 piercing
+•
+Dusty Rose Prism: armor gains the broken condition [magic armor gets a DC 20 Fort save to negate]
+•
+Pink and Green Sphere: 1d2 Charisma damage (Will 20 negates)
+E
+ffect Stone Component
+•
+Pale Lavender Ellipsoid: absorbs spells 4th level or lower; can absorb 10 more levels
+Treasure: The ioun remnant possesses its own treasure, a significant gp value at 27,000 gp, though the pale lavender ellipsoid will degrade to a dull grey stone after absorbing 10 more levels of spells, reducing this amount to 17,000 gp.
+Note: If the GM wishes to limit the amount of treasure/magic items gained, there could be some kind of feedback within the gem-room which will destroy one or more of the ioun stones recovered as treasure, or perhaps transforming them into mundane gemstones worth an appropriate amount, around 3,500 gp; the pink and green sphere is an appropriate value for an encounter of this level, for example.
+Area 7: The Compendium of Chaos (CR 9)
+The door to this room depicts a series of interlinked spheres of varying colors.
+One who listens at the door can hear a series of rapid clicks.
+This room contains several large stone shelves that bear what look like large tomes or books with metal bindings and metal-leaf pages. Three strange beings with fleshy hoods and elongated fingers stand in silent contemplation, holding hands.
+The clicking comes from the constant movement and rapid recording of information collected by the metallic “books” from the creatures that have inhabited this room since its building, a trio of caulborn. The chaotic essences of the Chasm and the Bore cause this recording to fluctuate, which requires much concentration on the knowledge-seeking beings’ part.
+Creatures: The trio of caulborn are disinterested in intruders, inasmuch as they spend a great deal of time scrying on the chaos-laden wormholes in this place. Two full rounds will pass before they will notice PCs, whereupon they will attempt to consume their thoughts, being a new aspect to the phenomenon they are contemplating. If attacked they will do their best to defend themselves and destroy their attackers, and they will move to defend any who interfere with the recording-books, though simply looking at them will not trigger response.
+Caulborn [3] (CR 7)
+hp 76
+Treasure: One of the caulborn wears an amulet of protection from outsiders (yaksha), which imparts that spell upon the wearer on a constant basis, and also makes one immune to the effects of the Chasm and the Bore (see new magic items). If a PC can examine a record-book for one minute, they can add a permanent +1 inherent bonus to any one Knowledge skill of their choosing. Subsequent examinations of the record book adds +1 inherent bonus perminute to a different Knowlege skill each minute, but do 1 point of Intelligence drain, to a maximum of 6 points per year.
+13
+Area 8: Chamber of Procurement
+Several comfortable chairs and divans are spread out here and there, and a table with a large pile of pewter flagons and tin plates. The walls are covered with complicated formulae and diagrams, several of which have gravy and sauce throw on them, while others have little bits of paper stuck with clay attached. A large circular valve or door is in the north wall, ajar at the moment, with complex dials and levels upon it. An odor of the jungle and river fills the room. A golden horn inlaid with colored nodules hangs upon a hook on the wall.
+There is a 20% chance of 1d4 advanced yakkhas being in here at any given time. This chamber allows access to any plane in the Realms Beyond, by adjusting the dials and levers on the portal door according to the formulae on the walls. The befouled ones lead to Heaven, Hell, and Regulus, home of the inevitables. Beyond the door is the jungle-like region of Limbo called Golden Alaka, homeland of the yakshas. This is how the complex is supplied with the luxuries that the inhabitants so enjoy, and the yakkhas at least shift out on a regular basis; Sonabusa and her dvarapala guards are assigned here on a permanent basis. When the door is opened and the horn blown, a native Alakan yakkha will come in 1d10 minutes, to inquire as to what is needed. If the horn-blower cannot explain himself effectively, the yakkha will depart shortly, and send a naunet protean to drive away the intruder, and seal the portal. If the door is close and respun, whoever is on the other side is stranded, and even reestablishing the portal while attach it to another location. Using the portal to access a plane requires three DC 25 Knowledge (planes) in a row, or else the portal will seal itself, not to be opened for 24 hours.
+Treasure: The golden calling-horn is an alakan calling-horn.
+Area 9: The Chaos Bore
+From any point in the hallway
+As soon as you enter this relatively wide hallway, you hear, see and sense a roaring of light, sound and sensation to the north. The pulsing emanation is difficult to contemplate, making your head spin and your stomach clench.
+The ancient inevitables were almost successful in containing this part of the chaotic wound in the flank of Purple Mountain, and have enclosed it to a 10 ft. diameter hole at this point. All mental skills, caster checks, and Will saving throws are -4 in this area, and all attacks and damage are at -1, unless they are a demon, protean, or yaksha. Every round spent here, there is a 5% chance (1 in 20) that a pulse of chaotic energy will surge down the hallway, to splash into the southern end-wall, which churns and seethes like a muddy sore. If a pulse is indicated, one member of any group, whether friend or foe, is randomly selected to be possibly struck, with a +8 attack. This touch is identical to the corporeal instability curse of the chaos beast. Space and reality begin to warp considerably in the Bore indicated off-map, and the chance of being struck by a chaos pulse increases by 5% every 10 feet traveled beyond the map.
+Development: With proper protections and magics, the Chaos Bore could perhaps be used as a portal to other dimensions and settings, a hole in the fabric of reality if the GM so wishes.
+Area 9a: Rest Alcove
+This carved indentation in the native stone feels cool and safe. There is a seat carved into the stone, and a basin with light blue liquid in it.
+A respite for those studying the Bore, the basin contains an elixir that combines the effects of cure light wounds and remove curse (CL 8th) that refills every hour.
+Treasure: The substance in the basin can be removed, but will turn into a cursed potion once removed from the Bastion, inflicting a -6 penalty on a random ability score if a DC 18 Will save is failed.
+Area 10: Ambassador’s Baths (CR 8)
+This chamber is chilly, and the walls and floor are covered with frost. Most of the chamber is taken up with a tiled pool, half-frozen over, and steaming a bit. A few fish can be seen in the water within.
+A recreational facility normally, this chamber is the temporary quarters of a visiting “dignitary” from the
+14
+inner reaches of Limbo, a cunning kukkoad ogdoad. The pool is 15 ft. deep, and the ice (which covers the western half of the pool) can normally support 200 lbs. The water is refreshed daily from the Elemental Plane of Water, as are an assortment of small decorative fish.
+Creatures: Resting here in the form of an ugly, blue-skinned halfling, Isah’vhue, kukkoad ambassador to the mission of the yakshas in the Bastion of Entropy. He is not particularly happy with his assignment, as he would rather be out corrupting mortals and causing real chaos, rather than helping to contemplate the concept of chaos, which he can easily do back home. Isah’vue will quickly decide to join the party as an “ice Halfling” and cheerfully uses Deception and his Knowledge (local) to tell convincing lies to put the party at ease, suppressing his numbing cold aura, naturally. Since he knows about the Two Lovers, he paints himself as a discarded paramour who wants only to go home to “The Icefields of Channoth”. To cement his relationship with the party, he can give detailed information on Sonabusa, Gilded Ebony, the yakshini mistress of this fortress. His fighting style is monklike, doing 1d6+6+1d6 cold due to his Small size. His eventual intentions are to lead the party in the overthrow of some established government, the more rigid the better, like the renegade dwarves on the next lower level (Purple Mountain IX) but any town, village or colony will do. Should the party contain no humans, he may even come to like them, after a fashion. If discovered and rebuked or outright attacked, Isah’vhue will destroy the party by any means necessary.
+K
+ukkoad Ogdoad (CR 8)
+hp 100
+Treasure: All Isah’vhue has is a bandolier of 25 masterwork darts, crafted out of “Channoth Icewood”.
+Area 11: Representative’s Nest (CR 7)
+Outside the room
+There are three alcoves opposite a featureless door, each with a colored circle design at waist height at the back. The northmost is white, the central gray, and the southmost a swirl of rainbow color.
+Entering the alcoves and activating them by touching the design has the following effects, the north and south alcoves radiate law and chaos, respectively. Listening at the door reveals angry hissing and muttering in Protean, a complaint about being restrained and oppressed:
+North: For 1 hour, the user treats all attack rolls, skill checks, ability checks, and saving throws as if the natural d20 roll resulted in an 11.
+Central: Opens door to area 11.
+South: For 1 hour, the user must roll all d20 rolls twice and accept the lower roll, then the higher roll, et cetera.
+This chamber is small but well-appointed, with comfortable couches and chairs, though metal
+15
+flagons and dishware have been tossed about and there is a bit of a mess. One table grandly displays a beautiful set of golden armor, and another wall bears a mirror that looks like it is made of pure quicksilver, flowing and glowing with a soft light.
+Creature: Upon the opening of the door, the inhabitant, a naunet protean, will charge out, ready to fight! The chamber is a “protective custody” room that is comfortable and allows communication with the rest of the complex, but does not allow one free rein of the place. This naunet, Tudu*yark*yak, has irritated Sonabusa with its demands for forays into the rest of Purple Mountain, and has been placed here for the time being. The ‘mirror’ is a communication system whereby the inhabitant can touch the surface and name any place in the complex, and they can see into it. The default room-name is the title of the area, but any descriptive term that does not name a creature will do (you cannot say Sonabusa’s bedroom!). The mirror is immune to weapon damage, inflicting 1 point of damage on any weapon that tries, and will reflect any spell cast upon on the caster.
+N
+aunet Protean (CR 7)
+hp 94
+Treasure: The armor belonging to Bunyant the legion archon is stored here normally, a suit of masterwork full plate, as is the +1 flaming composite longbow belonging to Clefura the Erinyes devil; both are found in area 20, the Dungeon block.
+Area 12: The Chasm of Entropy
+This area can be seen from areas 13, 16 and 17.
+You stand before an underground abyss, a space that might be considered “empty”, yet it is not… There is a ceiling of stone a scant 20 ft. above your heads, a shiny, unnatural formation, and the subterranean rift appears to possess the dimensions of a large arena, though quantifying it is difficult. This chasm roars with color, light, shapes and sounds, a roiling, bubbling pit of primordial chaos that seems to threaten to surge up over the material stone of your standing-place, but it held back by some force, perhaps. Contemplating it is difficult, and makes you uneasy. This should not exist.
+Note that the Chaos Bore and the Chasm of Entropy do not into intersect with any of the other levels of Purple Mountain, unless the GM wants them to! The whole of the exposed area of the Chasm is about the size of a football field.
+As the Chaos Bore has been constrained to a narrow channel, the Chasm of Entropy has been contained by an imperceptible field at the level of the last step of area 16. Being in areas 13, 16 and 17, or being somehow above the Chasm due to flight requires a DC 11 Will saving throw each minute for 5 minutes or suffer the effects of confusion each round until they do make a save, though successfully making 5 saving throws in a row means the character will not be affected and does not have to make saves for 24 hours. Falling into the Chasm means irrevocable destruction/conversion.
+Development: The Chasm is a background for combat with the inhabitants of areas 13 and 17, but may intrigue scholarly PCs who want to study it however briefly; see area 16.
+Area 13: Roost of the Dominant (CR 7)
+This large open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.
+Describe the Chasm with the description of area 12 if they have not already experienced it
+Strange instruments that look like telescoping ladles are stored against one wall, with an enormous nest of incongruous sticks and straw is built against the other.
+This platform is the staging ground for the bizarre games that the incumbent erkunae contingent are playing, a deadly jousting match upon the backs of dinosauroid creatures called dragonnels. Though ostensibly assigned to study the purity of the entropy below, the Erkusaan delegation spends their days fighting for dominance, the “winners” remaining on the large platform, and the “loser” staying in area 17. The dragonnels nest here, while the erkunae males go back and forth from here to area 14. They will always be here when PCs enter this area.
+Creatures: The ‘captain’ of the erkunae delegation is Celefwyx, whose superiority is evidenced in that he has
+16
+the only surviving elder pact creature; this is a small air elemental. His current ally in the ongoing game is Mourynar, and they are currently composing poetry on dragonnel-back to shout at their erstwhile “opponent” in area 17. Their response to intruders will not be automatically hostile, as this is not a military installation, and there may be an assumption that they are invited. There will definitely be posturing, bragging, and intimidation, and the riders will likely prepare for combat (drawing in their opponent at 17) if it seems likely that the intruders are planning on accosting Sonabusa, as she is their meal ticket to a cushy posting.
+Development: If in deadly combat, Celefwyx and Mourynar will seek to dump their opponents into the Chasm of Entropy, but if combat seems easy for them, they will seek to kill the party and secure their goods. They have made all of their saves due to exposure to the Chasm today, and will even dip down below the protective field to secure an advantage, likely with their crossbows firing. At best the dragonnel-riders will not interfere with the PCs, figuring that Sonabusa and her dvarapalas can look after themselves.
+E
+rkunae Dragonnel Riders [2] (CR 7)
+Celefwyx and Mourynar
+Male erkunae cavalier (beast rider) 5
+hp 47
+D
+ragonnel Mount [2] (CR —)
+hp 32
+S
+mall Air Elemental (CR —)
+hp 13
+Treasure: NPC gear, gambling tokens. The long spoons are for dipping out samples of the chaos-stuff, and do the job nicely. What one does with it is anybody’s guess…
+Area 14: Erkunae Quarters (CR 4)
+The door to this area is locked (DC 20 Disable Device), and all erkunae NPCs have the key, a small rod of red metal. There is a symbol on the door in Protean reading “Keep Out! Noise is the Outcome/Product/Result!” (Lingusistics DC 20)
+This smallish chamber is crammed with bedding and personal items all in garish colors and opulent manufacture. Bizarre symbols are drawn on the walls in paint, and florid red light glows from the ceiling.
+The ceiling has had continual flame cast upon it.
+Creatures: Ynasula, lead cleric of the erkunae delegation and mate of the dragonnel captain Celefwyx resides her, meditating or preparing meals for the erkunae with her create food and water, with which she has grown proficient. Aiding her in her duties is her elder-pact creature Rhombus, a small earth elemental. Ynasula worships Ressiheksis the Sybil’s Song, one of the Slithering Symphony, though she has been exiled from its clergy in Erkusaa for heresy. She hopes her to regain her status by forming strong alliances with the yakshas of the Bastion- so far it has not been working, and she frequently has to set wards upon their quarters.
+Ynasula, Cleric of Entropy (CR 4)
+Female erkunae cleric of Ressiheksis 5
+hp 26
+S
+mall Earth Elemental (CR —)
+hp 13
+Trap: The locked door is warded with a glyph of warding, cast by Ynasula, the trigger is set for any being who does not have the ‘human’ subtype, and does 3d8 sonic damage, DC 16 Reflex save for half damage, to all within 5 feet of the intruder. This will naturally alert the inhabitant, Ynasula, and her friends and their mates in 13, 15a, 15b, and 17. The glyph will still be activated if the door is open and a non-human subtype passes through it.
+Development: If alerted, Ynasula will engage in a number of preparations for combat, though she knows her fellows will arrive soon to give her aid. First, she will summon an augmented dretch demon, which will arrive on the following round; if not in combat, she will cast shield of faith and rally on herself and her minions.
+Treasure/Trap: The clutter of six aristocratic persons’ goods is relatively valuable compared to commoners’, such as small silver snuffboxes and combs, silk scarves and the like, with 60 different pieces worth 5 gp each, weighing 30 lbs. in all. Deliberately searching the area for ‘treasure’, any kind of storage structure or the like
+17
+will require a DC 18 Perception check, as well, to locate a twisted, dark lump of wood that looks remarkably like a rectangular box. The latched chest contains a jar of diamond dust (1,000 gp worth, for glyphs of warding), 5,000 gp in Erkusaan spellscrip [3rd level denomination] and the erkunae delegation’s prized possession, a cube of seven sides. The wood of the odd chest is extremely poisonous. Ynasula typically summons a small earth elemental to open the chest when she needs to get inside it.
+T
+wister Root Chest
+Type poison (contact); Save Fortitude DC 16
+Track Dexterity; Onset 1 minute; Frequency 1/minute for 6 minutes
+Cure 1 save
+Area 15: Main Hall of the Bastion (CR 9)
+This vast hall is vaulted and buttressed, with a ceiling 30 feet above the floor. It is grandly decorated in alternating bands of alabaster and onyx, though colorful swathes of rainbow-hued cloth are fastened between the eight great pillars that support the roof. Staircased balconies of grey granite flank each side of the hall, and a gridlike mesh or portcullis masks the south end of the area. There are many large and significantly ornate doors at many points of this grand hall.
+Creatures: Advanced yakkhas are stationed at each pillar, but not necessarily the same one, as yakkhas move through the complex one will take over for another, typically between area 3 and area 21. They do not stand at attention so much as wander around the close vicinity of each pillar, ill at ease but unwilling to risk punishment. Each has a mwk dagger, envenomed with oil of taggit, a masterwork light crossbow loaded with a +1 corrosive bolt (they carry two more +1 corrosive bolts and 7 normal bolts) and a ceremonial spear. When any being enters the Hall, or any incumbent creature says “Hail the Rapture and Glory of Chaos!” they touch their heads to one of the pillars, regardless of what else they may be doing.
+A
+dvanced Yakka Yakshas [8] (CR 3)
+hp 25
+Development: If things are going badly indeed ie. 4 or more of their number fall or more than one is killed in a round, one elite yakkha will run to the statue at 15c and invoke it. They don’t work with the erkunae delegation and fight completely independent of them.
+Treasure: yakkha treasure (see p. 9).
+Areas 15a and 15b: Flanking Balconies
+(CR 4)
+Standing 10 ft. above the dressed stone of the Grand Hall floor is a balcony overlooking the whole expanse; a sturdy railing of marble posts and rods connected by brass spheres. The endmost sphere shines with a steady light, seemingly from within.
+The light is from continual flame spells cast on the northmost railing post-sphere.
+Creatures: Unless they have gone to Ynasula’s aid at Area 14, each balcony will be occupied by one of a pair of twin erkunae sorceresses, Cyllorax and Cyllorix, mates to the dragonnel riders Mourynar (area 13) and Zaddoax (area 17) respectively. They spend their days here, lazily dueling one another with words, magic, and their elder pact creatures, rare and unusual small lightning elementals. The twins greatly miss the outdoors and the turgid weather of Erkusaa, and would enjoy inflicting their powers on intruders. Their pact creature elementals are usually flying lazily in the air between the pillars.
+A
+ir Sorceresses (CR 4)
+Female erkunae sorcerer 5
+Cyllorix, Cyllorax
+hp 22
+S
+mall Lightning Elementals (CR —)
+hp 11 each
+Development: If the twins’ pact creatures are slain they will flee to their husbands’ domains, encouraging them to drive off the invaders.
+18
+Area 15c: Sept of the Grand Leader (CR 8)
+A statue dominates this end of the Hall, a garish representation in malachite-flecked granite of a potbellied, splendidly dressed tusked being indolently leaning on a large club and holding a large sack of coins. To its right is a large door inlaid with cubic geometric designs, and to its left is a 10 ft. ring of shimmering crystal set into the wall. Within the ring is a pentacle incised with five inlaid pictures.
+Each occupying ethic has a certain leeway in decorating the Bastion, and one specific area is the statue here, on a raised dais of basalt, which always represents the highest common order of angel, azata, devil, demon, inevitable or what have you. Minute examination could find tiny fragments of the icon of previous occupiers and identify them as one of the species above with a DC 28 Knowledge (planes) check. The statue and both doors radiate magic, the portal-door and the statue radiate mercurial energies, and the trap/false door radiates order, strongly.
+Creatures: When invoked by a denizen of the Bastion (“Oh Great Lord of Alaka, hear my plea and save your unworthy and decadent servants!”) the statue will, over the next 1d4 rounds, assume a fleshy form and become the actual form of a kubera yaksha! This very powerful outsider has come to assess the situation in the Bastion of Entropy, but will not stay long, as its presence has begun to upset the fabric of the Cosmos…
+In 3 rounds, a rift will form near wherever it is, and a gate archon will begin to emerge- only to have the kubera plunge in and close the rift, leaving his minions to their fates. The kubera’s activities:
+•
+Round 1: Bellows “What simpering toadies of Law dare assault our sanctum?”, then casts summon monster IX, summoning two frost giants.
+•
+Round 2: Frost giants appear, and are directed by the kubera. Kubera uses wish to duplicate mass cure serious wounds to heal/revive all yaksha and erkunae followers that are wounded; this means that “bleed out” numbers will have to be tallied.
+•
+Round 3: Strides into combat and slams two opponents within reach, with a contemptuous open hand. Rift appears at end of round and it leaves to preserve the Balance by fighting its opposite number.
+Trap: The right “door” is only one-way (south), an indestructible trap created by the original inevitable builders. Touching it invokes a flash of green geometric lines that inflicts shout at the 8th caster level, in a 30 ft. cube filling the NE corner of the Hall.
+D
+oor of False Order (CR 8)
+Type magical; Perception DC 30; Disable Device DC 30
+E
+ffects
+Trigger touch; Reset automatic, 8 minutes
+Effect shout (F-DC 16), caster level 8, DC Will 18 to reduce
+The left configuration is actually a magical portal that works on either side of the indicated door, a favorite pastime of many of the previous inhabitants.
+Puzzle: There is a 10 ft. ring of shimmering crystal set into the wall; it detects strongly of conjuration (teleportation) magic. Within the ring is a pentacle incised in the stone, and on each of the points is a stylized figure; a winged figure in white with a halo; a robed figure in purple with a pointed hat and a wand; a sheet-covered figure with extended claws; a horned figure with claws and hooves; and a high-branched tree. If the ring or diagram is touched, a disembodied voice speaks in Common, and a large glowing hand (played by the GM) demonstrates the thaumaturgical hand movements:
+The noble angel cleans the soul of wizard, exorcises ghost profane-
+Mystic wizard burns tree with magic fire, captures demon in pentacle arcane-
+Demon foul enslaves ghostly soul, immolates angel in hellish fire-
+Ghost withers wholesome tree, frightens wizard with undead desire-
+The tree soothes the angelic heart, and withstands the demon, strong and steady…
+Say “Pentacle, Pentacle, Pentacle… then I know that you are ready.”
+Angel - [Thumb to forefinger] Angel purifies Wizard, Angel exorcises Ghost
+Wizard - [Upside-down ‘V’] Wizard burns Tree, Wiz19
+20
+ard summons Demon
+Demon - [Forefinger and pinkie up, 2nd and 3rd fingers held down by thumb] Demon enslaves Ghost, Demon immolates Angel
+Ghost - [All fingers in a ‘claw’ formation] Ghost scares Wizard, Ghost withers Tree
+Tree - [All fingers up, wiggle slightly] Tree soothes Angel, Tree withstands Demon
+“Defeating” the glowing hand, best three out of five, causes the inscribed surface to vanish, revealing the hallway beyond. It stays open for 5 rounds, then resets. Losing to the hand results in a punishing effect to the based on the move that defeated the tester in the last round; this affects everyone within 30 feet of the tester. A clash of symbols takes ½ a round, so a match can be over in as little as 3 or as many as 5 rounds.
+Defeated by
+Effect
+Angel
+Holy light blinds victims; they are dazzled for 8 hours (no saving throw.) If affected again, the penalty is cumulative.
+Wizard
+One random magic item per victim is made nonmagical for 24 hours, DC 18 Will to avoid; this is an arcane, untyped magic effect.
+Demon
+A blast of demonic flame, 8d6 fire and divine damage, DC 18 Reflex for half damage.
+Ghost
+DC 18 Will save or be shaken for 24 hours. If affected again, the victim is panicked for 2d4 rounds.
+Tree
+The victim’s skin becomes woody; they gain +1 natural armor and suffer 1 point of Dexterity damage, DC 18 Fort to avoid; this can be voluntary.
+Area 16: Steps of Sacrifice
+Dully shining obsidian steps lead down from equally darkly gleaming doors, to the very verge of the bubbling pool of color, sound and image that surges in the depths before you. You can hear as much as feel the phenomenon below… an enormous shield, seemingly built for a giant, leans against a roughly carved pillar.
+The Chasm of Entropy is unfettered here, much as the depths of the Chaos Bore at the north end of the Bastion. Those who go to the steps must make a DC 14 Will save every round or be affected by confusion, and no amount of saving throws will end or cease the effect. If an explorer is affected by the Chasm here, they may choose to lose 1 point of Wisdom to roll on the following table, d6:
+1.
+Lose another random point of Intelligence, Wisdom or Charisma.
+2.
+Gain the power to emit a ray equivalent to a rod of wonder 2d6 times.
+3.
+Gain the power to cast a random level 1-4 simple spell as a spell like ability 1d6 times.
+4.
+Gain a random 1st level sorcerer bloodline ability permanently; Wisdom spent is permanent.
+5.
+Heal /lose 3d6 hit points (equal chance, untyped energy damage); if brought below/above 0/total hit points, the victim becomes a chaos beast.
+6.
+Affected can ask a question as commune.
+Treasure: The giant obsidian shield is a masterwork tower shield that grants protection from outsiders (yaksha) upon the wielder once per day, at the 8th caster level, thus one holding it need not make saves vs. the Chasm’s confusion effect. This item, labeled Chasmic Defiance in Celestial, is worth 2,250 gp.
+Area 17: Roost of the Challenger (CR 7)
+This open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.
+More or less identical to area 13, there is a nest for a dragonnel here, and a small first-aid station, consisting of a healer’s kit and a few minor potions.
+Creature: The current ‘loser’ or challenger of the three-part dueling game of the erkunae is Zaddoax, burning with shame at his demotion. To even the odds, he has purchased a dose of oil of taggit from a yakkha for his lance.
+E
+rkunae Dragonnel Riders (CR 7)
+Zaddoax
+Male erkunae cavalier (beast rider) 5
+hp 47
+21
+D
+ragonnel Mount [2] (CR —)
+hp 32
+S
+mall Air Elemental (CR —)
+hp 11
+Treasure: Neatly stashed against the doors is a fully stocked healer’s kit, and 8 potions of cure light wounds in a sturdy rack.
+Area 18: Gate Control Room (CR 7)
+The door to this room is locked (DC 20 Disable Device to open).
+This otherwise bare room contains is a large iron capstan turning wheel.
+This otherwise featureless room contains a capstan turning wheel, that when 18 total points or more of Strength are applied to turning it, opens the cell doors in area 20, the Coruscating Gate at area 1, and the portcullis enclosing area 19.
+Creatures: Seething and growling here is a chaos beast, embodiment of entropy and chaos, and will immediately attack any who intrude.
+Chaos Beast (CR 7)
+hp 85
+Area 19: Banquet Hall (CR 8)
+The large doors to the Bastions feast-hall require the same procedure as the left door at area 15c - The Eternal Pentacle.
+This large hall is set for the feast, with decorations of wealth and plenty everywhere. A vast table sits in the center of the hall, with mushroom-shaped stools spaced around it. Grim-faced bas relief are spaced on the walls- but are daubed with colorful paint; a large onyx statue of a voluptuous woman wearing little else but jewelry stands at the south end of the hall, holding a teardrop-shaped golden object. The north end of the hall holds a large red cube and a similar blue cube. A gilded door is in the north-west corner.
+The blue cube is a specialized food and drink creator, performing a create food and water effect, but with high quality delicacies and wine for twelve beings once per day. It can also generate a summon instrument effect four times per day, at caster level 20th. The yakkhas are typically the musicians. This is done by touching the cube, and speaking the word ‘food’ or ‘music’ which is written on the cube in Protean. The red cube is a trash disintegrator, touching it does 10d6 damage, DC 18 Fort save for half. Neither cube can be removed. The statue is normal and has no special properties, though the object it is holding is identical to the cyst of life that Sonabusa uses to maintain her pleasure-dimension.
+Creatures: Sitting between the pleasure-boxes is Makman, dvarapala guardian of this place, and humiliated butler when Sonabusa deigns to entertain visitors. He is therefore rather testy and will attack first and never ask questions. He is currently bossing two advanced yakkhas cleaning the place; they only have daggers, though they are typically poisoned.
+D
+varapala Yaksha (CR 8; XP 4,800)
+hp 95
+A
+dvanced Yakkha Yaksha [2] (CR 3; XP 800)
+hp 25
+Treasure: Yakkha treasure (see p. 9); the replica cyst of life has the same properties as a cursed stone of weight, though it weighs 10 lbs. itself. An identification attempt must achieve a DC of 25 to detect it as a cursed item, and it will be thought to be the equivalent of a stone of good luck if that check fails. A DC 20 Knowledge (arcana/planes/history) check upon the minor artifact replica will discern the meaning of the object, an item that allows the possessor to maintain the spell create demiplane as long as the item, the cyst of life, exists.
+Area 20: Dungeon Row (CR 3)
+At the top of the stairs there is a vaulted area in front of a corridor, quite obviously the Bastion’s dungeon cells. Fairly stark compared to other yakkha-frequented areas, it nonetheless contains one of that kind, sitting on a hard chair, holding a spear far taller that he is. Strange noises come from the hallway to the south.
+This is the Bastion’s dungeon cells; the doors are controlled from area 4. If Sonabusa wants a close-up visit she can enter magically. From the landing to the end
+22
+of the dungeon hall no summon spells or abilities will function; those with ranks in Spellcraft may make a DC 28 check to perceive the innate field that prevents this. Summoned creatures will wink out of existence upon entering the landing; their summoning time is subtracted from time spent there, but is restored upon leaving, if any time is left. The drain-hole at the end of the passage is narrow, but dry and clean, and may lead to levels below this (Purple Mountain IX)
+Creatures: Minding the unnervingly lawful prisoners here is a punishment duty for yakkhas that run afoul of some whim of the guard dvarapalas. The current one will not leave its post for any reason, even if there is a ruckus in area 5, below. The yakkha knows that the prisoners are very dangerous “warriors”, but he is not sure if there are three or four of them. It is not allowed to speak with or bother them, and his guard duty is mostly to keep curious yakkhas away. If visitors to the bastion come, it is to tell them that Sonabusa will be very angry with them if they go further- that always works… it will desperately attack if it is ignored and the PCs move past it into the dungeon.
+A
+dvanced Yakkha Yaksha (CR 3; XP 800)
+hp 25
+Treasure: spear, standard yakkha treasure (see p. 9).
+20a: First Cell (CR 6)
+A solid stone door bars this cell, with a small barred window. No keyhole is evident. A soft light glows from within.
+If the window is looked through:
+Sitting cross-legged on the floor of the bare cell beyond is a tall, gray-skinned hairless man. He contemplates a small heatless fire springing up from the floor in front of him. He has wings folded upon his back, paler in color and looking somewhat metallic.
+The fire on the floor is a continual flame.
+Creature: This cell holds Bunyant, a legion archon, the rearguard for the retreat that the forces of order made when ousted from the Bastion a decade ago. He was knocked unconscious and is held by a shackle of dimensional anchor by an ankle to the wall. His armor has been taken from him and is kept in area 11; if returned to him, or he is told where it is, he will fight with the party until he contemplates either of the Bore or the Chasm of Entropy (areas 9 or 12) whereupon he will sadly teleport away to rejoin his compatriots in Heaven. If questioned, he will speak plainly of the reason for his captivity (a hostage vaguely kept by Sonabusa, who mocks him from time to time) and ask to be freed. A simple dispel magic will release him, or otherwise 10 points of damage against hardness 10. Bunyant is uninterested in the PCs mission, and only wants his armor back. He will free Clefura, the erinyes devil next door, if possible, as they were colleagues in order back in the day, and are the only companion the other has to talk to. He will refer to the other prisoners as “colleagues” but will speak no further on it.
+L
+egion Archon (CR 7/6 wo armor)
+hp 76
+20b: Second Cell (CR 8)
+A solid stone door bars this cell, with a small barred window. No keyhole is evident.
+If the window is looked through:
+A tall, gray-skinned hairless woman lies on the floor, crystalline blood seeping from bruises and cuts, her metallic wings laying limply nearby. A chain on her ankle links her to the wall, and she moans softly.
+This image is an illusion, created by Clefura the Erinyes, who was, like Bunyant and the nameless inevitable two doors down were captured when the forces of the Bastion were overthrown by the forces led by the yakshas under Sonabusa. The minor image (W-DC 17) created by Clefura masks her true appearance, a pale warrior clad in the entangling rope made from her hair.
+Creature: This cell holds the furious Erinyes Clefura, devilish compatriot of Bunyant, and captured and bereft of her weapons by her conquerors. If freed, she will ignore her rescuers unless they are in possession of either her sword and bow (in areas 5 and 11, respectively) whereupon she will fight to recover them; note
+23
+24
+that she fights with her fists at +14/+8 (1d4+5) or with scavenged weapons at the same bonuses. She wants her weapons back and will tear the place apart or die trying to do so, but is uninterested at reclaiming the Bastion, only wanting to get back to Hell and reclaim her infernal station. She will cooperate with Bunyant if it is convenient to do so, having no animosity towards the archon.
+E
+rinyes Devil (CR 8/7 wo weapons)
+hp 94
+Development: If the yakkhas see any of the escaped prisoners in the Great Hall, they will not hesitate to beg their kubera overlord to assist them!
+Purple Duck Note: If there are a lot of players in a grand melee in the Great Hall, the GM may consider letting players run Clefura or Bunyant to help speed play.
+20c: Third Cell
+A solid stone door bars this cell, with a small barred window. No keyhole is evident.
+This cell is cold, dark and empty. There is no current occupant.
+20d: Fourth Cell (CR 9)
+A solid stone door bars this cell, with a small barred window. No keyhole is evident. The sound of a steady clank of chains comes from within.
+Creatures: A third outsider, a zelekhut inevitable is also imprisoned here, but has been driven to the brink of madness by its captivity, its mind broken by the sneering japes of its chaotic captors. It is chained to the walls of its cell by the chains of its own arm-appendages, and endlessly strains and pulls at them. The creature can no longer speak, but pleads with its eyes to be freed- even damaging one of its chains will allow it to pull free. This tortured zelekhut must make a DC 20 Will save every round or act as if confused.
+Z
+elekhut Inevitable (CR 9)
+(currently confused)
+hp 115
+Development: The zelekhut seeks nothing more than to kill as many of its tormentors as possible, and will use its locate creature ability to find the nearest dvarapala, likely in area 19; Makman will sense his enemies’ presence and come forth to do battle.
+Area 21: Seraglio
+To call this chamber opulent would not exactly apply. The furnishings are expensive and opulent, but there are incongruous touches, like a torture rack and an extensive set of implements in the west end, and what looks like a set of high trapezes above a small garden of miniature boreal plants in the east end. A fountain in the north wall dispenses varying shades of colored liquid, and there are several beds and tables in the center of the chamber. There are three beautiful doors in this room, the leftmost being red, the right blue, and the east door sable-and-gold.
+The magical fountain dispenses various vintages of wine, but one in ten times it is consumed from, the substance is the equivalent of elven absinthe or silvertongue (equal chance of either.) The door to the north can be easily passed through from this side without triggering the trap.
+Creatures: There is a 20% chance of Romulet or Chaneng being here, temporarily out of the favor of Sonabusa. Startled by the PCs presence, any lover here will quickly figure out their purpose and act accordingly, warning of Sonabusa’s wrath if they are bothered.
+Treasure: Three of the objects on the central tables are wands of chakra stimulation with 15, 20 and 15 charges each in them. They are colored red, blue, and black, and vibrate when activated.
+Area 21a: Chaneng’s Chamber
+This occupant of this chamber seems to be trying to recreate some vile level of the Abyss, with all manner of objects with which to inflict pain, paintings and sculptures of mind-searingly decadent acts, and a large armoire made of jet-black steel.
+The demonic objet-d’art are disgusting but harmless, the torture tools are well-made but unexceptional,
+25
+yielding 3 whips, 2 spiked chains, 3 kukri and at least 5 serviceable daggers. Two suits of leather could be put together, but would draw startled looks from nearly any sentient.
+Trap/Treasure: The locked (DC 20 Disable Device) armoire contains Chaneng’s poison and drug collection; 10 vials of brain rot, 8 bottles of hemlock, 12 bottles of bloodwine, and 24 vials of small centipede poison. All are lightly corked and there is a collection of drnking vessels, 12 in all, worth 10 gp each. The bottles are none too clean, and there is a 1 in 12 chance that, when handled, the handler will be exposed to the poison, though they do get a +2 bonus to their saving throw.
+Area 21b: Romulet’s Chamber
+The occupant of this room seems to be pining for open spaces and the hunt; the walls are painted sky blue and fancifully crafted and fletched arrows are mounted everywhere. A hammock hangs simply in the corner, a pile of metal plates or sheets beneath it.
+This is the personal chamber of Romulet the bralani, where she spends odd moments away from her paramours.
+Treasure: The arrows are all beautiful and of masterwork quality, 8 in all. The metal plates are etched depictions of Romulet the bralani azata and her lover and Lord, Anseres the Purple. They are not particularly well done, and would fetch only a dozen gp for the lot.
+Development: If Romulet is shown the artistic plates of her and Anseres the Purple, she will break down and cry for 1d6 minutes, being completely helpless during this time
+Area 22: Sonabusa’s Demiplane
+The passage you enter is damp, and many tiny molds and fungi cling to the walls. You carefully navigate narrow stairs carved into the stone, probably after the initial building of the Bastion of Entropy. At the bottom of the stairs you are surprised to see a square chamber, walled by lush hedges, in which sits an unbelievably beautiful and voluptuous female with black skin, wearing a great deal of golden jewelry and little else. Served by the little green servitors from a multitude of plates and decanters, she has [modify if the party has already met Chaneng or Romulet] a darkly handsome demon and a beautiful airy azata by her sides. She smirks at you as you regard her from no more than 10 ft. away.
+Though this chamber exists exactly as it does on the map, it is currently the entrance for a demiplane created by Sonabusa, Gilded Ebony, the yakshini master of the Bastion of Entropy, with the minor artifact the Cyst of Life. The group cannot see or respond to the party, though Sonabusa can sense them at the entrance. The entrance detects very strongly of conjuration magic, as it is a pervasive create demiplane spell in effect. Entering the “chamber” moves the party to the hedge maze map, Sonabusa’s Demiplane: The Cyst of Life. If both of the lovers are with her, she will dispatch them to separately hunt down and engage the intruders, though she will stay where she is.
+The Hedge Maze
+The environment is tropical and slightly misty, the floor of the maze is covered in semi-decayed vines and leaves. The hedge walls go up into mist 30 ft above to a ceiling identical to the floor 100 ft. above. The hedges are thick and wet, taking half damage from fire and regenerating from all but fire and cold damage at 5 hp/round; a hedge has hardness 2 and take 50 hp to cut through, and is immune to bludgeoning and piercing damage. The extradimensional plants are completely under Sonabusa’s will and cannot be controlled by anyone else.
+At (X): At these locations are placed proximity traps that cast summon nature’s ally V, from the following list, roll d6:
+1.
+dire boar
+2.
+dire wolf (1d3)
+3.
+giant wasp (1d3)
+4.
+owlbear
+5.
+rhinoceros
+6.
+satyr
+These invisible, magical traps are always placed just around a corner or perceived corner, require a DC 25 Perception check to detect and a DC 25 Disable Device to disable.
+26
+27
+At (S): This is where Sonabusa holds court, cavorting with her paramours and bossing yakkhas about. She is supremely confident, doubly protected by the Bastion of Entropy itself and the Cyst of Life with its unending demiplane. When she wishes or needs to discuss with her superiors she does so by using her telepathic bond spell-like power upon the kubera statue in area 15, but otherwise does as she wishes, fearing no demon or angel. She is served here by four elite yakkhas, and usually has both of her lovers by her side. Trays of delicacies and fine drink abound here, provided by her yakkha servitors from area 8.
+At (C): In this out of the way corner is the Cyst of Life, the artifact that allows Sonabusa to maintain her demiplane and further isolates her from the attentions of outside forces that wish to take over the Bastion.
+The Cyst of Life
+The “power source” of Sonabusa’s altered demi-dimension is an artifact/organism known to her inner circle as “The Cyst of Life”. It is contained within a 5 ft. diameter shell of gold leaf, a perfect dome containing a mere 20 lbs. of raw gold, if one were to take the time to crumple it all together (200 gp worth.) Though it is anchored with (golden) stakes, it can be easily lifted to gain access, bypassed with magic, or breached with a weapon (hardness 3, 5 hp.) The object within is obviously highly magical, appearing as a 3 ft. high, levitating, teardrop-shaped core of a tree, with the rings pulsating outward in a coruscation of colors. The unique lesser artifact radiates strong conjuration (creation) magic, has SR 20, and has an aura of fertility as all yakshas do. As it is made primarily of wood, it has hardness 5 and takes 100 hit points of damage before it is destroyed, though it has fast healing 5, as well. Semi-sentient and telepathic, it is bonded to Sonabusa and all of her servants, and can communicate with them whenever it wishes, at any distance, or other thinking beings that can see it.
+Its purpose, quite specifically, is to extend the duration of conjuration (creation) spells cast by its master indefinitely, and to bond those spells to the Material Plane, so that the results do not have the extraplanar quality. Simply put, summoned creatures or created demiplanes are considered native outsiders. The Cyst of Life and its generated demiplane cannot be accessed by plane shift or similar magic, and is further warded against entry by conjuration (teleportation) spells, though such spells can be used while within the Cyst. It likely has further, special creative powers that are unlocked with special rituals by Sonabusa, such as calling creatures to the Cyst to act as guardians. Once per day it can cast teleportation circle as a spell-like ability; this was incorporated by Sonabusa as an emergency escape route, if needed, and can be used by the PCs as their way out if they can coerce the Source into doing so, with a DC 23 Intimidate or Diplomacy check. Intimidation will depend on an actual, demonstrated ability to damage it, and Diplomacy will depend a great deal on the argument given, ie. taking Sonabusa’s paramours away will result in no further disruptive missions to retrieve them.
+A
+dvanced Yakka Yakshas [4] (CR 3)
+hp 25
+B
+ralani Azata (CR 6)
+hp 66
+I
+ncubus Demon (CR 6)
+hp 76
+Yakshini Yaksha (CR 12)
+Sonabusa
+hp 133
+Development: Should the Cyst of Life be destroyed, the demiplane rapidly decays and ends, as well, in 1d6 rounds. All plant life dies in a shower of soot, all creatures are returned to their point of origin, except the PCs, who came in through the “door”. All are sucked through rough portals that appear behind them- if Sonabusa is still alive, read the following detailing her fate:
+A multicolored wheel of light appears behind the furiously beautiful yakshini, halting her angry movement forward. The light clears to show a golden palace of gaudy excess, with many of the bug-eyed little beings you encountered earlier gaping in astonishment. They clear away to show a large, yellow-skinned being on a couch, holding a hookah. It glares impressively, then hauls itself up, snaps the hookah with one hand, and gestures with the other. “SONABUSA!” it calls, and the sable-skinned dictator is pulled into the portal, screaming her anger and revenge at you until she, too, is gone. You are left standing on the floor of a cold, dark, small cavern, where all is still and
+28
+quiet.
+If Chaneng and Romulet are still alive, they will be left weeping and despondent, helpless and submissive to any attempt to chain and contain them. A discolored panel on the east side of the small chamber is an easily found (DC 15 Perception) secret door to the lower depths of Purple Mountain.
+Concluding the Adventure
+If the PCs destroy The Cyst of Life, Chaneng and Romulet will be returned to their home planes. Hediflesz and Stikenveng will arrive to their location. They will also soon arrive if the party manages to drag the two lovers out of the Bastion through the Coruscating Gate.
+Read or paraphrase the following:
+The hideously aristocratic Hediflesz and regal Stikenveng float down to greet you, Stikenveng speaking first. “Well. That was spectacular, wasn’t it? Sonabusa and those bizarre yakshas will think twice about interfering outside their purview, eh? Oh, she, and likely the entire race will be simply furious at you, but think of the goodwill from Hediflesz’s ummm… people and mine!”
+“And so, to your reward. Do receive these (the tokens of the emissary), with Lord Ansereres-“
+“And Lady Thurin’waethil’s gratitude…”
+In unison the two outsiders say goodbye, and vanish from view…
+Appendix I: Dungeon Monsters
+The following monsters appear in the eighth level of
+Purple Mountain. They are arranged here in alphabetical order.
