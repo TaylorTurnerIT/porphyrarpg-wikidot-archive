@@ -60,3 +60,38 @@ Wounds subtract hit points, while healing restores hit points. Some abilities an
 
 + I
 **Initiative:** Whenever combat begins, all creatures involved in the battle must make an initiative check to determine the order in which creatures act during combat. The higher the result of the check, the earlier a creature gets to act.
+
++ L
+**Level:** A character’s level represents their overall ability and power. There are two types of levels. Class level is the number of levels of a specific class possessed by a character. Character level is the sum of all of the levels possessed by a character in all of your classes. In addition, spells have a level associated with them numbered from 0 to 9. This level indicates the general power of the spell. As a spellcaster gains levels, they learn to cast spells of a higher level.
++ M
+**Monster:** Monsters are creatures that rely on racial Hit Dice instead of class levels for their powers and abilities (although some possess heroic class levels as well). PCs are usually not monsters.
+
+**Multiplying:** When you are asked to apply more than one multiplier to a roll, the multipliers are not multiplied by one another. Instead, you combine them into a single multiplier, with each extra multiple adding 1 less than its value to the first multiple. For example, if you are asked to apply a ×2 multiplier twice, the result would be ×3, not ×4. Multipliers may never exceed x4.
++ N
+**Non-player Character (NPC):** These are characters controlled by the GM.
++ P
+**Penalty:** Penalties are numerical values that are subtracted from a check or statistical score. Penalties do not have a type and most penalties stack with one another.
+
+**Player Character (Character, PC):** These are the characters portrayed by the players.
+
+**Precision Damage:** Some attacks rely on being able to see the target well-enough to pick out a vital spot to hit. These attacks deal precision damage. Precision damage is always an added amount of damage, such as +2d6. Precision damage is never multiplied on a critical hit.
++ R
+**Round:** Combat is measured in rounds. During an individual round, all creatures have a chance to take a turn to act, in order of initiative.
+
+**Rounding:** Occasionally the rules ask you to round a result or value. Unless otherwise stated, always round down. For example, if you are asked to take half of 7, the result would be 3. Rounding never results in a value less than 1.
++ S
+**Saving Throw:** When a creature is the subject of a dangerous spell or effect, it often receives a saving throw to mitigate the damage or result. Saving throws are passive, meaning that a character does not need to take an action to make a saving throw—they are made automatically. There are three types of saving throws: Fortitude (used to resist poisons, diseases, and other bodily ailments), Reflex (used to avoid effects that target an entire area, such as fireball), and Will (used to resist mental attacks and spells).
+
+**Skill:** A skill represents a creature’s ability to perform an ordinary task, such as climb a wall, sneak down a hallway, or spot an intruder. The number of ranks possessed by a creature in a given skill represents its proficiency in that skill. As a creature gains Hit Dice, it also gains additional skill ranks that can be added to its skills.
+
+**Spell:** Spells can perform a wide variety of tasks, from harming enemies to bringing the dead back to life. Spells specify what they can target, what their effects are, and how they can be resisted or negated.
+
+**Spell-Like Abilities (Sp):** Spell-like abilities function just like spells, but are granted through a special racial ability or by a specific class ability (as opposed to spells, which are gained by spellcasting classes as a character gains levels).
+
+**Spell Resistance (SR):** Some creatures are resistant to magic and gain spell resistance. When a creature with spell resistance is targeted by a spell, the caster of the spell must make a caster check to see if the spell affects the target. The DC of this check is equal to the target creature’s SR (some spells do not allow SR checks).
+
+**Stacking:** Stacking refers to the act of adding together bonuses or penalties that apply to one particular check or statistic. Generally speaking, most bonuses of the same type do not stack. Instead, only the highest bonus applies. Most penalties do stack, meaning that their values are added together. Penalties and bonuses generally stack with one another, meaning that the penalties might negate or exceed part or all of the bonuses, and vice versa.
+
+**Supernatural Abilities (Su):** Supernatural abilities are magical attacks, defenses, and qualities. These abilities can be always active or they can require a specific action to utilize. The supernatural ability’s description includes information on how it is used and its effects.
++ T
+**Turn:** In a round, a creature receives one turn, during which it can perform a wide variety of actions. Generally in the course of one turn, a character can perform one standard action, one move action, one swift action, and a number of free actions. Less-common combinations of actions are permissible as well.
