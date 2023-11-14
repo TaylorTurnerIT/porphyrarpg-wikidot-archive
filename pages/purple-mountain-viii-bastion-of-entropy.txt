@@ -269,75 +269,98 @@ A recreational facility normally, this chamber is the temporary quarters of a vi
 
 **Creatures:** Resting here in the form of an ugly, blue-skinned halfling, Isah’vhue, kukkoad ambassador to the mission of the yakshas in the Bastion of Entropy. He is not particularly happy with his assignment, as he would rather be out corrupting mortals and causing real chaos, rather than helping to contemplate the concept of chaos, which he can easily do back home. Isah’vue will quickly decide to join the party as an “ice Halfling” and cheerfully uses Deception and his Knowledge (local) to tell convincing lies to put the party at ease, suppressing his numbing cold aura, naturally. Since he knows about the Two Lovers, he paints himself as a discarded paramour who wants only to go home to “The Icefields of Channoth”. To cement his relationship with the party, he can give detailed information on Sonabusa, Gilded Ebony, the yakshini mistress of this fortress. His fighting style is monklike, doing 1d6+6+1d6 cold due to his Small size. His eventual intentions are to lead the party in the overthrow of some established government, the more rigid the better, like the renegade dwarves on the next lower level (Purple Mountain IX) but any town, village or colony will do. Should the party contain no humans, he may even come to like them, after a fashion. If discovered and rebuked or outright attacked, Isah’vhue will destroy the party by any means necessary.
 -----
-**[[[Kukkoad Ogdoad]]] (CR 8)**
+**[[[Kukkoad]]] Ogdoad (CR 8)**
 **hp** 100
 -----
 **Treasure:** All Isah’vhue has is a bandolier of 25 masterwork darts, crafted out of “Channoth Icewood”.
 
 + Area 11: Representative’s Nest (CR 7)
 Outside the room
-There are three alcoves opposite a featureless door, each with a colored circle design at waist height at the back. The northmost is white, the central gray, and the southmost a swirl of rainbow color.
+
+//There are three alcoves opposite a featureless door, each with a colored circle design at waist height at the back. The northmost is white, the central gray, and the southmost a swirl of rainbow color.//
+
 Entering the alcoves and activating them by touching the design has the following effects, the north and south alcoves radiate law and chaos, respectively. Listening at the door reveals angry hissing and muttering in Protean, a complaint about being restrained and oppressed:
-North: For 1 hour, the user treats all attack rolls, skill checks, ability checks, and saving throws as if the natural d20 roll resulted in an 11.
-Central: Opens door to area 11.
-South: For 1 hour, the user must roll all d20 rolls twice and accept the lower roll, then the higher roll, et cetera.
-This chamber is small but well-appointed, with comfortable couches and chairs, though metal
-15
-flagons and dishware have been tossed about and there is a bit of a mess. One table grandly displays a beautiful set of golden armor, and another wall bears a mirror that looks like it is made of pure quicksilver, flowing and glowing with a soft light.
-Creature: Upon the opening of the door, the inhabitant, a naunet protean, will charge out, ready to fight! The chamber is a “protective custody” room that is comfortable and allows communication with the rest of the complex, but does not allow one free rein of the place. This naunet, Tudu*yark*yak, has irritated Sonabusa with its demands for forays into the rest of Purple Mountain, and has been placed here for the time being. The ‘mirror’ is a communication system whereby the inhabitant can touch the surface and name any place in the complex, and they can see into it. The default room-name is the title of the area, but any descriptive term that does not name a creature will do (you cannot say Sonabusa’s bedroom!). The mirror is immune to weapon damage, inflicting 1 point of damage on any weapon that tries, and will reflect any spell cast upon on the caster.
-N
-aunet Protean (CR 7)
-hp 94
-Treasure: The armor belonging to Bunyant the legion archon is stored here normally, a suit of masterwork full plate, as is the +1 flaming composite longbow belonging to Clefura the Erinyes devil; both are found in area 20, the Dungeon block.
-Area 12: The Chasm of Entropy
+
+**North:** For 1 hour, the user treats all attack rolls, skill checks, ability checks, and saving throws as if the natural d20 roll resulted in an 11.
+
+**Central:** Opens door to area 11.
+
+**South:** For 1 hour, the user must roll all d20 rolls twice and accept the lower roll, then the higher roll, et cetera.
+
+//This chamber is small but well-appointed, with comfortable couches and chairs, though metal flagons and dishware have been tossed about and there is a bit of a mess. One table grandly displays a beautiful set of golden armor, and another wall bears a mirror that looks like it is made of pure quicksilver, flowing and glowing with a soft light.//
+
+**Creature:** Upon the opening of the door, the inhabitant, a naunet protean, will charge out, ready to fight! The chamber is a “protective custody” room that is comfortable and allows communication with the rest of the complex, but does not allow one free rein of the place. This naunet, Tudu*yark*yak, has irritated Sonabusa with its demands for forays into the rest of Purple Mountain, and has been placed here for the time being. The ‘mirror’ is a communication system whereby the inhabitant can touch the surface and name any place in the complex, and they can see into it. The default room-name is the title of the area, but any descriptive term that does not name a creature will do (you cannot say Sonabusa’s bedroom!). The mirror is immune to weapon damage, inflicting 1 point of damage on any weapon that tries, and will reflect any spell cast upon on the caster.
+-----
+**[[[Naunet]]] Protean (CR 7)**
+**hp** 94
+-----
+**Treasure:** The armor belonging to Bunyant the legion archon is stored here normally, a suit of masterwork full plate, as is the +1 [[[flaming]]] composite longbow belonging to Clefura the Erinyes devil; both are found in area 20, the Dungeon block.
+
++ Area 12: The Chasm of Entropy
 This area can be seen from areas 13, 16 and 17.
-You stand before an underground abyss, a space that might be considered “empty”, yet it is not… There is a ceiling of stone a scant 20 ft. above your heads, a shiny, unnatural formation, and the subterranean rift appears to possess the dimensions of a large arena, though quantifying it is difficult. This chasm roars with color, light, shapes and sounds, a roiling, bubbling pit of primordial chaos that seems to threaten to surge up over the material stone of your standing-place, but it held back by some force, perhaps. Contemplating it is difficult, and makes you uneasy. This should not exist.
+
+//You stand before an underground abyss, a space that might be considered “empty”, yet it is not… There is a ceiling of stone a scant 20 ft. above your heads, a shiny, unnatural formation, and the subterranean rift appears to possess the dimensions of a large arena, though quantifying it is difficult. This chasm roars with color, light, shapes and sounds, a roiling, bubbling pit of primordial chaos that seems to threaten to surge up over the material stone of your standing-place, but it held back by some force, perhaps. Contemplating it is difficult, and makes you uneasy. This should not exist.//
+
 Note that the Chaos Bore and the Chasm of Entropy do not into intersect with any of the other levels of Purple Mountain, unless the GM wants them to! The whole of the exposed area of the Chasm is about the size of a football field.
-As the Chaos Bore has been constrained to a narrow channel, the Chasm of Entropy has been contained by an imperceptible field at the level of the last step of area 16. Being in areas 13, 16 and 17, or being somehow above the Chasm due to flight requires a DC 11 Will saving throw each minute for 5 minutes or suffer the effects of confusion each round until they do make a save, though successfully making 5 saving throws in a row means the character will not be affected and does not have to make saves for 24 hours. Falling into the Chasm means irrevocable destruction/conversion.
-Development: The Chasm is a background for combat with the inhabitants of areas 13 and 17, but may intrigue scholarly PCs who want to study it however briefly; see area 16.
-Area 13: Roost of the Dominant (CR 7)
-This large open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.
+
+As the Chaos Bore has been constrained to a narrow channel, the Chasm of Entropy has been contained by an imperceptible field at the level of the last step of area 16. Being in areas 13, 16 and 17, or being somehow above the Chasm due to flight requires a DC 11 Will saving throw each minute for 5 minutes or suffer the effects of [[[confusion]]] each round until they do make a save, though successfully making 5 saving throws in a row means the character will not be affected and does not have to make saves for 24 hours. Falling into the Chasm means irrevocable destruction/conversion.
+
+**Development:** The Chasm is a background for combat with the inhabitants of areas 13 and 17, but may intrigue scholarly PCs who want to study it however briefly; see area 16.
+
++ Area 13: Roost of the Dominant (CR 7)
+//This large open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.//
+
 Describe the Chasm with the description of area 12 if they have not already experienced it
-Strange instruments that look like telescoping ladles are stored against one wall, with an enormous nest of incongruous sticks and straw is built against the other.
+
+//Strange instruments that look like telescoping ladles are stored against one wall, with an enormous nest of incongruous sticks and straw is built against the other.//
+
 This platform is the staging ground for the bizarre games that the incumbent erkunae contingent are playing, a deadly jousting match upon the backs of dinosauroid creatures called dragonnels. Though ostensibly assigned to study the purity of the entropy below, the Erkusaan delegation spends their days fighting for dominance, the “winners” remaining on the large platform, and the “loser” staying in area 17. The dragonnels nest here, while the erkunae males go back and forth from here to area 14. They will always be here when PCs enter this area.
-Creatures: The ‘captain’ of the erkunae delegation is Celefwyx, whose superiority is evidenced in that he has
-16
-the only surviving elder pact creature; this is a small air elemental. His current ally in the ongoing game is Mourynar, and they are currently composing poetry on dragonnel-back to shout at their erstwhile “opponent” in area 17. Their response to intruders will not be automatically hostile, as this is not a military installation, and there may be an assumption that they are invited. There will definitely be posturing, bragging, and intimidation, and the riders will likely prepare for combat (drawing in their opponent at 17) if it seems likely that the intruders are planning on accosting Sonabusa, as she is their meal ticket to a cushy posting.
-Development: If in deadly combat, Celefwyx and Mourynar will seek to dump their opponents into the Chasm of Entropy, but if combat seems easy for them, they will seek to kill the party and secure their goods. They have made all of their saves due to exposure to the Chasm today, and will even dip down below the protective field to secure an advantage, likely with their crossbows firing. At best the dragonnel-riders will not interfere with the PCs, figuring that Sonabusa and her dvarapalas can look after themselves.
-E
-rkunae Dragonnel Riders [2] (CR 7)
-Celefwyx and Mourynar
+
+**Creatures:** The ‘captain’ of the erkunae delegation is Celefwyx, whose superiority is evidenced in that he has the only surviving elder pact creature; this is a small air elemental. His current ally in the ongoing game is Mourynar, and they are currently composing poetry on dragonnel-back to shout at their erstwhile “opponent” in area 17. Their response to intruders will not be automatically hostile, as this is not a military installation, and there may be an assumption that they are invited. There will definitely be posturing, bragging, and intimidation, and the riders will likely prepare for combat (drawing in their opponent at 17) if it seems likely that the intruders are planning on accosting Sonabusa, as she is their meal ticket to a cushy posting.
+-----
+**Erkunae Dragonnel Riders [2] (CR 7)**
+[[[Celefwyx]]] and [[[Mourynar]]]
 Male erkunae cavalier (beast rider) 5
-hp 47
-D
-ragonnel Mount [2] (CR —)
-hp 32
-S
-mall Air Elemental (CR —)
-hp 13
-Treasure: NPC gear, gambling tokens. The long spoons are for dipping out samples of the chaos-stuff, and do the job nicely. What one does with it is anybody’s guess…
-Area 14: Erkunae Quarters (CR 4)
-The door to this area is locked (DC 20 Disable Device), and all erkunae NPCs have the key, a small rod of red metal. There is a symbol on the door in Protean reading “Keep Out! Noise is the Outcome/Product/Result!” (Lingusistics DC 20)
-This smallish chamber is crammed with bedding and personal items all in garish colors and opulent manufacture. Bizarre symbols are drawn on the walls in paint, and florid red light glows from the ceiling.
-The ceiling has had continual flame cast upon it.
-Creatures: Ynasula, lead cleric of the erkunae delegation and mate of the dragonnel captain Celefwyx resides her, meditating or preparing meals for the erkunae with her create food and water, with which she has grown proficient. Aiding her in her duties is her elder-pact creature Rhombus, a small earth elemental. Ynasula worships Ressiheksis the Sybil’s Song, one of the Slithering Symphony, though she has been exiled from its clergy in Erkusaa for heresy. She hopes her to regain her status by forming strong alliances with the yakshas of the Bastion- so far it has not been working, and she frequently has to set wards upon their quarters.
-Ynasula, Cleric of Entropy (CR 4)
-Female erkunae cleric of Ressiheksis 5
-hp 26
-S
-mall Earth Elemental (CR —)
-hp 13
-Trap: The locked door is warded with a glyph of warding, cast by Ynasula, the trigger is set for any being who does not have the ‘human’ subtype, and does 3d8 sonic damage, DC 16 Reflex save for half damage, to all within 5 feet of the intruder. This will naturally alert the inhabitant, Ynasula, and her friends and their mates in 13, 15a, 15b, and 17. The glyph will still be activated if the door is open and a non-human subtype passes through it.
-Development: If alerted, Ynasula will engage in a number of preparations for combat, though she knows her fellows will arrive soon to give her aid. First, she will summon an augmented dretch demon, which will arrive on the following round; if not in combat, she will cast shield of faith and rally on herself and her minions.
-Treasure/Trap: The clutter of six aristocratic persons’ goods is relatively valuable compared to commoners’, such as small silver snuffboxes and combs, silk scarves and the like, with 60 different pieces worth 5 gp each, weighing 30 lbs. in all. Deliberately searching the area for ‘treasure’, any kind of storage structure or the like
-17
-will require a DC 18 Perception check, as well, to locate a twisted, dark lump of wood that looks remarkably like a rectangular box. The latched chest contains a jar of diamond dust (1,000 gp worth, for glyphs of warding), 5,000 gp in Erkusaan spellscrip [3rd level denomination] and the erkunae delegation’s prized possession, a cube of seven sides. The wood of the odd chest is extremely poisonous. Ynasula typically summons a small earth elemental to open the chest when she needs to get inside it.
-T
-wister Root Chest
-Type poison (contact); Save Fortitude DC 16
-Track Dexterity; Onset 1 minute; Frequency 1/minute for 6 minutes
-Cure 1 save
-Area 15: Main Hall of the Bastion (CR 9)
+**hp** 47
+
+**[[[Dragonnel Mount]]] [2] (CR —)**
+**hp** 32
+
+**[[[Small Air Elemental]]] (CR —)**
+**hp** 13
+
+**Development:** If in deadly combat, Celefwyx and Mourynar will seek to dump their opponents into the Chasm of Entropy, but if combat seems easy for them, they will seek to kill the party and secure their goods. They have made all of their saves due to exposure to the Chasm today, and will even dip down below the protective field to secure an advantage, likely with their crossbows firing. At best the dragonnel-riders will not interfere with the PCs, figuring that Sonabusa and her dvarapalas can look after themselves.
+
+**Treasure:** NPC gear, gambling tokens. The long spoons are for dipping out samples of the chaos-stuff, and do the job nicely. What one does with it is anybody’s guess…
+
++ Area 14: Erkunae Quarters (CR 4)
+The door to this area is locked (DC 20 [[[Disable Device]]]), and all erkunae NPCs have the key, a small rod of red metal. There is a symbol on the door in Protean reading “Keep Out! Noise is the Outcome/Product/Result!” ([[[Lingusistics]]] DC 20)
+
+//This smallish chamber is crammed with bedding and personal items all in garish colors and opulent manufacture. Bizarre symbols are drawn on the walls in paint, and florid red light glows from the ceiling.//
+
+The ceiling has had [[[continual flame]]] cast upon it.
+
+**Creatures:** Ynasula, lead cleric of the erkunae delegation and mate of the dragonnel captain Celefwyx resides her, meditating or preparing meals for the erkunae with her create food and water, with which she has grown proficient. Aiding her in her duties is her elder-pact creature Rhombus, a small earth elemental. Ynasula worships Ressiheksis the Sybil’s Song, one of the Slithering Symphony, though she has been exiled from its clergy in Erkusaa for heresy. She hopes her to regain her status by forming strong alliances with the yakshas of the Bastion- so far it has not been working, and she frequently has to set wards upon their quarters.
+-----
+**[[[Ynasula]]], Cleric of Entropy (CR 4)**
+Female erkunae cleric of [[[Ressiheksis]]] 5
+**hp** 26
+
+**[[[Small Earth Elemental]]] (CR —)**
+**hp** 13
+-----
+**Trap:** The locked door is warded with a glyph of warding, cast by Ynasula, the trigger is set for any being who does not have the ‘human’ subtype, and does 3d8 sonic damage, DC 16 Reflex save for half damage, to all within 5 feet of the intruder. This will naturally alert the inhabitant, Ynasula, and her friends and their mates in 13, 15a, 15b, and 17. The glyph will still be activated if the door is open and a non-human subtype passes through it.
+
+**Development:** If alerted, Ynasula will engage in a number of preparations for combat, though she knows her fellows will arrive soon to give her aid. First, she will summon an augmented dretch demon, which will arrive on the following round; if not in combat, she will cast [[[shield of faith]]] and rally on herself and her minions.
+
+**Treasure/Trap:** The clutter of six aristocratic persons’ goods is relatively valuable compared to commoners’, such as small silver snuffboxes and combs, silk scarves and the like, with 60 different pieces worth 5 gp each, weighing 30 lbs. in all. Deliberately searching the area for ‘treasure’, any kind of storage structure or the like will require a DC 18 [[[Perception]]] check, as well, to locate a twisted, dark lump of wood that looks remarkably like a rectangular box. The latched chest contains a jar of diamond dust (1,000 gp worth, for glyphs of warding), 5,000 gp in [[[Erkusaan spellscrip]]] [3rd level denomination] and the erkunae delegation’s prized possession, a [[[cube of seven sides]]]. The wood of the odd chest is extremely poisonous. Ynasula typically summons a small earth elemental to open the chest when she needs to get inside it.
+
+**Twister Root Chest**
+**Type** poison (contact); **Save** F-DC 16 (6 poison damage)
+**Onset** 1 minute; **Effect** 1d3 Dex, 1/minute for 6 minutes
+**Cure** 1 save
+
++ Area 15: Main Hall of the Bastion (CR 9)
 This vast hall is vaulted and buttressed, with a ceiling 30 feet above the floor. It is grandly decorated in alternating bands of alabaster and onyx, though colorful swathes of rainbow-hued cloth are fastened between the eight great pillars that support the roof. Staircased balconies of grey granite flank each side of the hall, and a gridlike mesh or portcullis masks the south end of the area. There are many large and significantly ornate doors at many points of this grand hall.
 Creatures: Advanced yakkhas are stationed at each pillar, but not necessarily the same one, as yakkhas move through the complex one will take over for another, typically between area 3 and area 21. They do not stand at attention so much as wander around the close vicinity of each pillar, ill at ease but unwilling to risk punishment. Each has a mwk dagger, envenomed with oil of taggit, a masterwork light crossbow loaded with a +1 corrosive bolt (they carry two more +1 corrosive bolts and 7 normal bolts) and a ceremonial spear. When any being enters the Hall, or any incumbent creature says “Hail the Rapture and Glory of Chaos!” they touch their heads to one of the pillars, regardless of what else they may be doing.
 A
