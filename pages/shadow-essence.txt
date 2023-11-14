@@ -1,2 +1,7 @@
 title:Shadow Essence
 **Shadow Essence:** The method of its manufacture known only to necromancers allied to dark gods, shadow essence distills the power of those strength- and life-draining undead into a wispy liquid form.
+
+**SHADOW ESSENCE**
+**Type** poison, injury; **Save** F-DC 17 (7 poison damage)
+**Frequency** 1/round for 6 rounds
+**Initial Effect** 1 Str drain; **Secondary Effect** 1d2 Str damage; **Cure** 1 save
