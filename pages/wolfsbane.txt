@@ -1,2 +1,7 @@
 title:Wolfsbane
 **Wolfsbane:** Rumored to have power over lycanthropes, this common flower was used in poison bait for rampaging wolves in the Middle Kingdoms. A very large quantity must be gathered and processed to make a viable deadly dose, hence its expense.
+
+**WOLFSBANE**
+**Type** poison, ingested; **Save** F-DC 16 (6 poison damage)
+**Onset** 10 minute; **Frequency** 1/minute for 6 minutes
+**Effect** 1d3 Con damage; **Cure** 1 save
