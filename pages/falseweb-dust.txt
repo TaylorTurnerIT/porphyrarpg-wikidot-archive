@@ -1,2 +1,7 @@
 title:Falseweb Dust
 **Falseweb Dust:** Collected in tiny traces from the cultivation of falseweb fungus, which grows naturally in tombs in the Empire of the Dead. It is grown elsewhere as a deterrent to intruders.
+
+**FALSEWEB DUST**
+**Type** poison, inhaled; **Save** F-DC 15 (5 poison damage)
+**Frequency** 1/round for 4 rounds
+**Initial Effect** 1 Cha drain; **Secondary Effect** 1d2 Cha damage; **Cure** 1 save
