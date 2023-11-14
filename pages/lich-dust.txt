@@ -1,2 +1,7 @@
 title:Lich Dust
 **Lich Dust:** Processed from various substances gleaned from ancient tombs and graves, this pernicious dust is slipped into the drink or food of powerful warriors. If introduced into the body of a sacrificial victim, it has been used to subdue aggressive predators.
+
+**LICH DUST**
+**Type** poison, ingested; **Save** F-DC 17 (7 poison damage)
+**Onset** 10 minutes; **Frequency** 1/minute for 6 minutes
+**Effect** 1d3 Str damage; **Cure** 2 consecutive saves
