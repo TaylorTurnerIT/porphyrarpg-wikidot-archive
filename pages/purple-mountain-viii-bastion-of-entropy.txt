@@ -107,23 +107,28 @@ This rather lackadaisical guardroom is the general quarters for the contingent o
 
 **Creatures:** Permanently stationed here are the elite of the yakkha cadre, five of the mercurial creatures with the [[[advanced template]]]. The yakkha guardroom will ignore the first activation of the Coruscating Gate, but will be attentive for the next hour if it is activated any more times. They can see through the door trigger, they will ready actions to fire their masterwork crossbows (each loaded with a +1 [[[corrosive]]] bolts) at any intruders that do not show a talisman indicating permission from the kubera yakshas that they have a right to enter. They hold daggers in their teeth, as well, that are poisoned with [[[oil of taggit]]], and have spears nearby at the ready.
 -----
-**[[[advanced-template|Advanced]]] [[[Yakkha Yaksha]]] [5] (CR 3)
+[[[advanced-creature|Advanced]]] [[[Yakkha Yaksha]]] [5] (CR 3)
 **hp** 25 each
 -----
-Treasure: The elite yakkhas possess masterwork light crossbows in addition to the normal yakkha treasure as indicated, and have 4 more +1 corrosive crossbow bolts on their person. Among the contents of the room are two sets of masterwork artisan’s tools to make crossbow bolts, worth 55 gp each. Total value of the undamaged bolts is 800 gp; 40 gp each.
-Development: If three of the yakkha guards are incapacitated, the rest will vanish and flee to area 3, notifying the dvarapala guard captain there, and coming under his command, where he will hand them fiercer weapons than they possess.
-Area 3: Inner Guard Station (CR 8)
-This large chamber has a high, vaulted roof, and is finished in tiles of various colors, making intricate patterns of no particular image. A large wooden stool stands on the east side of the chamber, in front of a swirling maelstrom seemingly set into a door.
+**Treasure:** The elite yakkhas possess masterwork light crossbows in addition to the normal yakkha treasure as indicated, and have 4 more +1 [[[corrosive]]] crossbow bolts on their person. Among the contents of the room are two sets of masterwork artisan’s tools to make crossbow bolts, worth 55 gp each. Total value of the undamaged bolts is 800 gp; 40 gp each.
+
+**Development:** If three of the yakkha guards are incapacitated, the rest will vanish and flee to area 3, notifying the dvarapala guard captain there, and coming under his command, where he will hand them fiercer weapons than they possess.
+
++ Area 3: Inner Guard Station (CR 8)
+//This large chamber has a high, vaulted roof, and is finished in tiles of various colors, making intricate patterns of no particular image. A large wooden stool stands on the east side of the chamber, in front of a swirling maelstrom seemingly set into a door.//
+
 The door to area 4 is locked and mystically secured with a puzzle (see Area 4),
-Creatures: The guardian of the entry area is Ramasunda, a dvarapala yaksha recruited by Sonabusa to guard
-9
-tacked first; should he be attacked, he will fight ferociously to the death, but otherwise will want some knowledge of who is entering ‘his temple’, as he calls it. Sonabusa recruited him several decades ago, but gives him no reward but more yakkhas to torment him- she passed through a while ago with an azata and a demon in tow, obviously smitten on all sides. Learning of the party’s quest will put him on strict alert. He will firmly tell them, they must leave the way they came in, and could care less about any slain yakkhas, there are plenty where they came from.
-D
-avarapala Yaksha (CR 8)
-hp 95
-Treasure: There is an untidy stack of holy books piled in the northeast corner of the room, all dealing with the Slithering Symphony, a collection of Protean Lords particularly revered by the erkunae. There are 12 books in all, one for each of the Lords (see the porphyra.wikidot.com/protean-lords) and they are rather gaudily appointed, each worth 50 gp and weighing 5 pounds. All are written in Protean and infused with mercurial essence so that reading from them induces confusion (Will-DC 11 to avoid each round) in creatures that fail the save. Reading all 12 (a task of a day that typically inflicts 5d4 points of damage) gives one a +1 divine bonus to Knowledge (planes) and Knowledge (religion) checks, and grants the ability to cast attune weapon (inevitable or archon) as a spell-like ability once per day.
-Development: Ramasunda will try to drive intruders out to the Coruscating Gate but not beyond. He dislikes moving in the cramped passages to the north and east and will try to circle around through the guard station and come around behind the party.
-Area 4: Guarded Treasure Room (CR 8)
+
+**Creatures:** The guardian of the entry area is Ramasunda, a dvarapala yaksha recruited by Sonabusa to guard tacked first; should he be attacked, he will fight ferociously to the death, but otherwise will want some knowledge of who is entering ‘his temple’, as he calls it. Sonabusa recruited him several decades ago, but gives him no reward but more yakkhas to torment him- she passed through a while ago with an azata and a demon in tow, obviously smitten on all sides. Learning of the party’s quest will put him on strict alert. He will firmly tell them, they must leave the way they came in, and could care less about any slain yakkhas, there are plenty where they came from.
+-----
+[[[Davarapala Yaksha]]] (CR 8)
+**hp** 95
+-----
+**Treasure:** There is an untidy stack of holy books piled in the northeast corner of the room, all dealing with the Slithering Symphony, a collection of Protean Lords particularly revered by the erkunae. There are 12 books in all, one for each of the Lords and they are rather gaudily appointed, each worth 50 gp and weighing 5 pounds. All are written in Protean and infused with mercurial essence so that reading from them induces [[[confusion]]] (Will-DC 11 to avoid each round) in creatures that fail the save. Reading all 12 (a task of a day that typically inflicts 5d4 points of damage) gives one a +1 divine bonus to [[[Knowledge]]] (planes) and [[[Knowledge]]] (religion) checks, and grants the ability to cast [[[attune weapon]]] (inevitable or archon) as a spell-like ability once per day.
+
+**Development:** Ramasunda will try to drive intruders out to the Coruscating Gate but not beyond. He dislikes moving in the cramped passages to the north and east and will try to circle around through the guard station and come around behind the party.
+
++ Area 4: Guarded Treasure Room (CR 8)
 A swirling confluence of color and light seems like part of the wall here, surrounded by a 10 ft. diameter ring of porphyrite stone.
 To enter this room one must pass the mercurial and magically attuned portal-door to the treasure room beyond. The north door of this chamber is identical. The walls of this place are made of brilliant metal. The secret door to 4a can only be detected by detect magic, true seeing, detect secret doors and the like.
 Yakkha Treasure and Names
