@@ -1,2 +1,7 @@
 title:Deathblade
 **Deathblade:** The pinnacle of blade-poisons, it is the standard manufactured assassination poison for high-ranked assassins of various orders. Its possession is quite illegal in Landed nations.
+
+**DEATHBLADE**
+**Type** poison, injury; **Save** F-DC 20 (10 poison damage)
+**Frequency** 1/round for 6 rounds
+**Effect** 1d3 Con damage; **Cure** 2 consecutive saves
