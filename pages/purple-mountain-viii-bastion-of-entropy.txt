@@ -128,38 +128,34 @@ The door to area 4 is locked and mystically secured with a puzzle (see Area 4),
 
 **Development:** Ramasunda will try to drive intruders out to the Coruscating Gate but not beyond. He dislikes moving in the cramped passages to the north and east and will try to circle around through the guard station and come around behind the party.
 
+> + Yakkha Treasure and Names
+> Yakkha yakshas love treasure, and typically carry all of it with them, wearing it or storing it on their person. Only occasionally will it consist of a large art object or similar non-portable item. They possess double normal amounts, which can be determined in the list below:
+>
+> * A masterwork dagger
+> * Jade-mounted gold jewelry totaling 500 gp; armbands (100 gp for pair), a heavy necklace (200 gp) with matching belt (200 gp)
+> * A potion [Roll below, each worth 300 gp]
+> 
+> 1. [[[Aid]]]
+> 2. [[[Bull’s strength]]]
+> 3. [[[Eagle’s splendor]]]
+> 4. [[[Levitate]]]
+> 5. [[[See invisible]]]
+> 6. [[[Spider climb]]]
+> 
+> * 4 doses of [[[silvertongue]]], a drug in elixir form
+> * 1 dose [[[oil of taggit]]]; 1 dose [[[giant wasp poison]]] (applied to dagger)
+> * Exotic food and wine (bottled, such as caviar, brandy, saffron)
+>  
+> **Yakkha Names**
+> Yakkhas do not have gender as such, behaving in the masculine and feminine roles according to their whim. Kuberas force them to answer to names, however, though they like adding sobriquets like “the magnificent” or “the beautiful” when they can. Dvarapala often use the same names, but simply combine two names together, to be just that much more important.
+> 
+> A-wut, Chati, Gamon, Kasem, Khun, Maew, Nok, Ong Lek, Rama, Siriporn, Sunda, Vaji
+
 + Area 4: Guarded Treasure Room (CR 8)
-A swirling confluence of color and light seems like part of the wall here, surrounded by a 10 ft. diameter ring of porphyrite stone.
+//A swirling confluence of color and light seems like part of the wall here, surrounded by a 10 ft. diameter ring of porphyrite stone.//
+
 To enter this room one must pass the mercurial and magically attuned portal-door to the treasure room beyond. The north door of this chamber is identical. The walls of this place are made of brilliant metal. The secret door to 4a can only be detected by detect magic, true seeing, detect secret doors and the like.
-Yakkha Treasure and Names
-Yakkha yakshas love treasure, and typically carry all of it with them, wearing it or storing it on their person. Only occasionally will it consist of a large art object or similar non-portable item. They possess double normal amounts, which can be determined in the list below:
-•
-A masterwork dagger
-•
-Jade-mounted gold jewelry totaling 500 gp; armbands (100 gp for pair), a heavy necklace (200 gp) with matching belt (200 gp)
-•
-A potion [Roll below, each worth 300 gp]
-1.
-Aid
-2.
-Bull’s strength
-3.
-Eagle’s splendor
-4.
-Levitate
-5.
-See invisible
-6.
-Spider climb
-•
-4 doses of silvertongue, a drug in elixir form
-•
-1 dose oil of taggit; 1 dose giant wasp poison (applied to dagger)
-•
-Exotic food and wine (bottled, such as caviar, brandy, saffron)
-Yakkha Names
-Yakkhas do not have gender as such, behaving in the masculine and feminine roles according to their whim. Kuberas force them to answer to names, however, though they like adding sobriquets like “the magnificent” or “the beautiful” when they can. Dvarapala often use the same names, but simply combine two names together, to be just that much more important.
-A-wut, Chati, Gamon, Kasem, Khun, Maew, Nok, Ong Lek, Rama, Siriporn, Sunda, Vaji
+
 the entrance to the Bastion of Entropy. He is not particularly pleased with the job, as he has to ride herd on a pack of rambunctious yakkhas in a lonely temple. He has met a few erkunae passing through with Sonabusa’s blessing, and greatly admires and envies them.
 Ramasunda is quite open to parley, unless he is at10
 Puzzle: This portal looks like a swirling vortex of bright colors and hues, pulsing out and in randomly. Touching the surface with an object requires a DC 18 Reflex save or it is yanked out of one’s hand, to be randomly dropped in some other world, plane, or dimension. Touching the surface with flesh requires a DC 18 Reflex save or take 1d8+8 damage of a random type [1. acid 2. cold 3. electricity 4. fire 5. positive energy [healing] 6. negative energy 7. sonic 8. force [plus bull rush +8, move 10 feet.] A DC 20 Knowledge (arcane) or (planes) check, or a DC 18 Spellcraft check following a detect magic spell; these successful checks will reveal that the maelstrom radiates strong conjuration (teleportation) magic and is stabilized by magic spells being cast into it. A natural 20 on a check or trial-and-error will show that 0-level spells are reflected back at the caster, 1st level spells stabilize the portal for one round, 2nd level spells stabilize the portal for two rounds, etc.; only one being may pass through per round. A magic item that includes a spell as part of its creation counts as a spell of that level, thus a potion of fly stabilizes the portal for three rounds. Alternatively, a rogue that makes a DC 25 Disable Device check can stabilize the portal for 1 round for every point his check is over 24; a failure incurs random energy damage as above. The conditions for passing back through the other way are the same.
