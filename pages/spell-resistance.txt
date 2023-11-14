@@ -11,3 +11,21 @@ __Construction__
 Spell Resistance is normally equal to (10 + 1/2 creature’s Hit Dice + Cha modifier). Some creatures with minor spell resistance do not gain the Cha modifer bonus.
 
 //Format:// SR XX; //Location:// Defensive Abilities
+
++ General
+Spell resistance is the extraordinary ability to avoid being affected by spells. Some spells also grant spell resistance.
+
+To affect a creature that has spell resistance, a spellcaster must make a caster check at least equal to the creature's spell resistance. The defender's spell resistance is like an Armor Class against magical attacks. If the caster fails the check, the spell doesn't affect the creature.
+
+Only spells and spell-like abilities are subject to spell resistance.
+
+A creature can voluntarily lower its spell resistance. Doing so is a free action that does not provoke an attack of opportunity. Once a creature lowers its resistance, it remains down until the creature's next turn. At the beginning of the creature's next turn, the creature's spell resistance automatically returns unless the creature intentionally keeps it down.
+
+A creature's spell resistance never interferes with its own spells, items, or abilities.
+* Normal Spell Resistance: AC + Cha modifier
+* Lesser Spell Resistance: AC + ½ Cha modifier
+
+**Successful Spell Resistance**
+Spell resistance prevents a spell or a spell-like ability from affecting or harming the resistant creature, but it never removes a magical effect from another creature or negates a spell's effect on another creature. Spell resistance prevents a spell from disrupting another spell.
+
+Against an ongoing spell that has already been cast, a failed check against spell resistance allows the resistant creature to ignore any effect the spell might have. The magic continues to affect others normally.
