@@ -442,67 +442,85 @@ The left configuration is actually a magical portal that works on either side of
 ||Tree||The victim’s skin becomes woody; they gain +1 natural armor and suffer 1 point of Dexterity damage, DC 18 Fort to avoid; this can be voluntary.||
 
 + Area 16: Steps of Sacrifice
-Dully shining obsidian steps lead down from equally darkly gleaming doors, to the very verge of the bubbling pool of color, sound and image that surges in the depths before you. You can hear as much as feel the phenomenon below… an enormous shield, seemingly built for a giant, leans against a roughly carved pillar.
+//Dully shining obsidian steps lead down from equally darkly gleaming doors, to the very verge of the bubbling pool of color, sound and image that surges in the depths before you. You can hear as much as feel the phenomenon below… an enormous shield, seemingly built for a giant, leans against a roughly carved pillar.//
+
 The Chasm of Entropy is unfettered here, much as the depths of the Chaos Bore at the north end of the Bastion. Those who go to the steps must make a DC 14 Will save every round or be affected by confusion, and no amount of saving throws will end or cease the effect. If an explorer is affected by the Chasm here, they may choose to lose 1 point of Wisdom to roll on the following table, d6:
-1.
-Lose another random point of Intelligence, Wisdom or Charisma.
-2.
-Gain the power to emit a ray equivalent to a rod of wonder 2d6 times.
-3.
-Gain the power to cast a random level 1-4 simple spell as a spell like ability 1d6 times.
-4.
-Gain a random 1st level sorcerer bloodline ability permanently; Wisdom spent is permanent.
-5.
-Heal /lose 3d6 hit points (equal chance, untyped energy damage); if brought below/above 0/total hit points, the victim becomes a chaos beast.
-6.
-Affected can ask a question as commune.
-Treasure: The giant obsidian shield is a masterwork tower shield that grants protection from outsiders (yaksha) upon the wielder once per day, at the 8th caster level, thus one holding it need not make saves vs. the Chasm’s confusion effect. This item, labeled Chasmic Defiance in Celestial, is worth 2,250 gp.
-Area 17: Roost of the Challenger (CR 7)
-This open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.
-More or less identical to area 13, there is a nest for a dragonnel here, and a small first-aid station, consisting of a healer’s kit and a few minor potions.
-Creature: The current ‘loser’ or challenger of the three-part dueling game of the erkunae is Zaddoax, burning with shame at his demotion. To even the odds, he has purchased a dose of oil of taggit from a yakkha for his lance.
-E
-rkunae Dragonnel Riders (CR 7)
+
+1. Lose another random point of Intelligence, Wisdom or Charisma.
+
+2. Gain the power to emit a ray equivalent to a [[[rod of wonder]]] 2d6 times.
+
+3. Gain the power to cast a random level 1-4 simple spell as a spell like ability 1d6 times.
+
+4. Gain a random 1st level sorcerer bloodline ability permanently; Wisdom spent is permanent.
+
+5. Heal /lose 3d6 hit points (equal chance, untyped energy damage); if brought below/above 0/total hit points, the victim becomes a [[[chaos beast]]].
+
+6. Affected can ask a question as commune.
+
+**Treasure:** The giant obsidian shield is a masterwork tower shield that grants [[[protection from outsiders]]] (yaksha) upon the wielder once per day, at the 8th caster level, thus one holding it need not make saves vs. the Chasm’s [[[confusion]]] effect. This item, labeled Chasmic Defiance in Celestial, is worth 2,250 gp.
+
++ Area 17: Roost of the Challenger (CR 7)
+//This open area looks much like the tower parapets of a surface castle, with low crenellations overlooking an open subterranean gulf.//
+
+More or less identical to area 13, there is a nest for a dragonnel here, and a small first-aid station, consisting of a [[[healer’s kit]]] and a few minor potions.
+
+**Creature:** The current ‘loser’ or challenger of the three-part dueling game of the erkunae is Zaddoax, burning with shame at his demotion. To even the odds, he has purchased a dose of oil of taggit from a yakkha for his lance.
+-----
+[[[Erkunae Dragonnel Riders]]] (CR 7)**
 Zaddoax
 Male erkunae cavalier (beast rider) 5
-hp 47
-21
-D
-ragonnel Mount [2] (CR —)
-hp 32
-S
-mall Air Elemental (CR —)
-hp 11
-Treasure: Neatly stashed against the doors is a fully stocked healer’s kit, and 8 potions of cure light wounds in a sturdy rack.
-Area 18: Gate Control Room (CR 7)
-The door to this room is locked (DC 20 Disable Device to open).
-This otherwise bare room contains is a large iron capstan turning wheel.
+**hp** 47
+
+**[[[Dragonnel Mount]]] [2] (CR —)**
+**hp** 32
+
+**[[[Small Air Elemental]]] (CR —)**
+**hp** 11
+
+**Treasure:** Neatly stashed against the doors is a fully stocked healer’s kit, and 8 potions of [[[cure light wounds]]] in a sturdy rack.
+
++ Area 18: Gate Control Room (CR 7)
+The door to this room is locked (DC 20 [[[Disable Device]]] to open).
+
+//This otherwise bare room contains is a large iron capstan turning wheel.//
+
 This otherwise featureless room contains a capstan turning wheel, that when 18 total points or more of Strength are applied to turning it, opens the cell doors in area 20, the Coruscating Gate at area 1, and the portcullis enclosing area 19.
-Creatures: Seething and growling here is a chaos beast, embodiment of entropy and chaos, and will immediately attack any who intrude.
-Chaos Beast (CR 7)
-hp 85
-Area 19: Banquet Hall (CR 8)
+
+**Creatures:** Seething and growling here is a chaos beast, embodiment of entropy and chaos, and will immediately attack any who intrude.
+-----
+**[[[Chaos Beast]]] (CR 7)**
+**hp** 85
+-----
++ Area 19: Banquet Hall (CR 8)
 The large doors to the Bastions feast-hall require the same procedure as the left door at area 15c - The Eternal Pentacle.
-This large hall is set for the feast, with decorations of wealth and plenty everywhere. A vast table sits in the center of the hall, with mushroom-shaped stools spaced around it. Grim-faced bas relief are spaced on the walls- but are daubed with colorful paint; a large onyx statue of a voluptuous woman wearing little else but jewelry stands at the south end of the hall, holding a teardrop-shaped golden object. The north end of the hall holds a large red cube and a similar blue cube. A gilded door is in the north-west corner.
-The blue cube is a specialized food and drink creator, performing a create food and water effect, but with high quality delicacies and wine for twelve beings once per day. It can also generate a summon instrument effect four times per day, at caster level 20th. The yakkhas are typically the musicians. This is done by touching the cube, and speaking the word ‘food’ or ‘music’ which is written on the cube in Protean. The red cube is a trash disintegrator, touching it does 10d6 damage, DC 18 Fort save for half. Neither cube can be removed. The statue is normal and has no special properties, though the object it is holding is identical to the cyst of life that Sonabusa uses to maintain her pleasure-dimension.
-Creatures: Sitting between the pleasure-boxes is Makman, dvarapala guardian of this place, and humiliated butler when Sonabusa deigns to entertain visitors. He is therefore rather testy and will attack first and never ask questions. He is currently bossing two advanced yakkhas cleaning the place; they only have daggers, though they are typically poisoned.
-D
-varapala Yaksha (CR 8; XP 4,800)
-hp 95
-A
-dvanced Yakkha Yaksha [2] (CR 3; XP 800)
-hp 25
-Treasure: Yakkha treasure (see p. 9); the replica cyst of life has the same properties as a cursed stone of weight, though it weighs 10 lbs. itself. An identification attempt must achieve a DC of 25 to detect it as a cursed item, and it will be thought to be the equivalent of a stone of good luck if that check fails. A DC 20 Knowledge (arcana/planes/history) check upon the minor artifact replica will discern the meaning of the object, an item that allows the possessor to maintain the spell create demiplane as long as the item, the cyst of life, exists.
-Area 20: Dungeon Row (CR 3)
-At the top of the stairs there is a vaulted area in front of a corridor, quite obviously the Bastion’s dungeon cells. Fairly stark compared to other yakkha-frequented areas, it nonetheless contains one of that kind, sitting on a hard chair, holding a spear far taller that he is. Strange noises come from the hallway to the south.
-This is the Bastion’s dungeon cells; the doors are controlled from area 4. If Sonabusa wants a close-up visit she can enter magically. From the landing to the end
-22
-of the dungeon hall no summon spells or abilities will function; those with ranks in Spellcraft may make a DC 28 check to perceive the innate field that prevents this. Summoned creatures will wink out of existence upon entering the landing; their summoning time is subtracted from time spent there, but is restored upon leaving, if any time is left. The drain-hole at the end of the passage is narrow, but dry and clean, and may lead to levels below this (Purple Mountain IX)
-Creatures: Minding the unnervingly lawful prisoners here is a punishment duty for yakkhas that run afoul of some whim of the guard dvarapalas. The current one will not leave its post for any reason, even if there is a ruckus in area 5, below. The yakkha knows that the prisoners are very dangerous “warriors”, but he is not sure if there are three or four of them. It is not allowed to speak with or bother them, and his guard duty is mostly to keep curious yakkhas away. If visitors to the bastion come, it is to tell them that Sonabusa will be very angry with them if they go further- that always works… it will desperately attack if it is ignored and the PCs move past it into the dungeon.
-A
-dvanced Yakkha Yaksha (CR 3; XP 800)
-hp 25
-Treasure: spear, standard yakkha treasure (see p. 9).
+
+//This large hall is set for the feast, with decorations of wealth and plenty everywhere. A vast table sits in the center of the hall, with mushroom-shaped stools spaced around it. Grim-faced bas relief are spaced on the walls- but are daubed with colorful paint; a large onyx statue of a voluptuous woman wearing little else but jewelry stands at the south end of the hall, holding a teardrop-shaped golden object. The north end of the hall holds a large red cube and a similar blue cube. A gilded door is in the north-west corner.//
+
+The blue cube is a specialized food and drink creator, performing a [[[create food and water]]] effect, but with high quality delicacies and wine for twelve beings once per day. It can also generate a summon instrument effect four times per day, at caster level 20th. The yakkhas are typically the musicians. This is done by touching the cube, and speaking the word ‘food’ or ‘music’ which is written on the cube in Protean. The red cube is a trash disintegrator, touching it does 10d6 damage, DC 18 Fort save for half. Neither cube can be removed. The statue is normal and has no special properties, though the object it is holding is identical to the cyst of life that Sonabusa uses to maintain her pleasure-dimension.
+
+**Creatures:** Sitting between the pleasure-boxes is Makman, dvarapala guardian of this place, and humiliated butler when Sonabusa deigns to entertain visitors. He is therefore rather testy and will attack first and never ask questions. He is currently bossing two advanced yakkhas cleaning the place; they only have daggers, though they are typically poisoned.
+-----
+**[[[Dvarapala]]] Yaksha (CR 8; XP 4,800)**
+**hp** 95
+
+**[[[Advanced-creature|Advanced]]] [[[Yakkha]]] Yaksha [2] (CR 3; XP 800)**
+**hp** 25
+
+**Treasure:** Yakkha treasure (see aboved); the replica cyst of life has the same properties as a cursed [[[stone of weight]]], though it weighs 10 lbs. itself. An identification attempt must achieve a DC of 25 to detect it as a cursed item, and it will be thought to be the equivalent of a [[[stone of good luck]]] if that check fails. A DC 20 [[[Knowledge]]] (arcana/planes/history) check upon the minor artifact replica will discern the meaning of the object, an item that allows the possessor to maintain the spell create demiplane as long as the item, the cyst of life, exists.
+
+**Area 20: Dungeon Row (CR 3)**
+//At the top of the stairs there is a vaulted area in front of a corridor, quite obviously the Bastion’s dungeon cells. Fairly stark compared to other yakkha-frequented areas, it nonetheless contains one of that kind, sitting on a hard chair, holding a spear far taller that he is. Strange noises come from the hallway to the south.//
+
+This is the Bastion’s dungeon cells; the doors are controlled from area 4. If Sonabusa wants a close-up visit she can enter magically. From the landing to the end of the dungeon hall no summon spells or abilities will function; those with ranks in Spellcraft may make a DC 28 check to perceive the innate field that prevents this. Summoned creatures will wink out of existence upon entering the landing; their summoning time is subtracted from time spent there, but is restored upon leaving, if any time is left. The drain-hole at the end of the passage is narrow, but dry and clean, and may lead to levels below this (Purple Mountain IX)
+
+**Creatures:** Minding the unnervingly lawful prisoners here is a punishment duty for yakkhas that run afoul of some whim of the guard dvarapalas. The current one will not leave its post for any reason, even if there is a ruckus in area 5, below. The yakkha knows that the prisoners are very dangerous “warriors”, but he is not sure if there are three or four of them. It is not allowed to speak with or bother them, and his guard duty is mostly to keep curious yakkhas away. If visitors to the bastion come, it is to tell them that Sonabusa will be very angry with them if they go further- that always works… it will desperately attack if it is ignored and the PCs move past it into the dungeon.
+-----
+**[[[advanced-creature|Advanced]]] [[[Yakkha]]] Yaksha (CR 3; XP 800)**
+**hp** 25
+-----
+**Treasure:** spear, standard yakkha treasure (see above).
+
 20a: First Cell (CR 6)
 A solid stone door bars this cell, with a small barred window. No keyhole is evident. A soft light glows from within.
 If the window is looked through:
@@ -579,30 +597,35 @@ At (C): In this out of the way corner is the Cyst of Life, the artifact that all
 The Cyst of Life
 The “power source” of Sonabusa’s altered demi-dimension is an artifact/organism known to her inner circle as “The Cyst of Life”. It is contained within a 5 ft. diameter shell of gold leaf, a perfect dome containing a mere 20 lbs. of raw gold, if one were to take the time to crumple it all together (200 gp worth.) Though it is anchored with (golden) stakes, it can be easily lifted to gain access, bypassed with magic, or breached with a weapon (hardness 3, 5 hp.) The object within is obviously highly magical, appearing as a 3 ft. high, levitating, teardrop-shaped core of a tree, with the rings pulsating outward in a coruscation of colors. The unique lesser artifact radiates strong conjuration (creation) magic, has SR 20, and has an aura of fertility as all yakshas do. As it is made primarily of wood, it has hardness 5 and takes 100 hit points of damage before it is destroyed, though it has fast healing 5, as well. Semi-sentient and telepathic, it is bonded to Sonabusa and all of her servants, and can communicate with them whenever it wishes, at any distance, or other thinking beings that can see it.
 Its purpose, quite specifically, is to extend the duration of conjuration (creation) spells cast by its master indefinitely, and to bond those spells to the Material Plane, so that the results do not have the extraplanar quality. Simply put, summoned creatures or created demiplanes are considered native outsiders. The Cyst of Life and its generated demiplane cannot be accessed by plane shift or similar magic, and is further warded against entry by conjuration (teleportation) spells, though such spells can be used while within the Cyst. It likely has further, special creative powers that are unlocked with special rituals by Sonabusa, such as calling creatures to the Cyst to act as guardians. Once per day it can cast teleportation circle as a spell-like ability; this was incorporated by Sonabusa as an emergency escape route, if needed, and can be used by the PCs as their way out if they can coerce the Source into doing so, with a DC 23 Intimidate or Diplomacy check. Intimidation will depend on an actual, demonstrated ability to damage it, and Diplomacy will depend a great deal on the argument given, ie. taking Sonabusa’s paramours away will result in no further disruptive missions to retrieve them.
-A
-dvanced Yakka Yakshas [4] (CR 3)
-hp 25
-B
-ralani Azata (CR 6)
-hp 66
-I
-ncubus Demon (CR 6)
-hp 76
-Yakshini Yaksha (CR 12)
+-----
+**[[[Advanced-creature|Advanced [[[Yakka]]] Yakshas [4] (CR 3)**
+**hp** 25
+
+**[[[Bralani]]] Azata (CR 6)**
+**hp** 66
+
+**[[[Incubus]]] Demon (CR 6)**
+**hp** 76
+
+***[[[Yakshini]]] Yaksha (CR 12)**
 Sonabusa
-hp 133
-Development: Should the Cyst of Life be destroyed, the demiplane rapidly decays and ends, as well, in 1d6 rounds. All plant life dies in a shower of soot, all creatures are returned to their point of origin, except the PCs, who came in through the “door”. All are sucked through rough portals that appear behind them- if Sonabusa is still alive, read the following detailing her fate:
-A multicolored wheel of light appears behind the furiously beautiful yakshini, halting her angry movement forward. The light clears to show a golden palace of gaudy excess, with many of the bug-eyed little beings you encountered earlier gaping in astonishment. They clear away to show a large, yellow-skinned being on a couch, holding a hookah. It glares impressively, then hauls itself up, snaps the hookah with one hand, and gestures with the other. “SONABUSA!” it calls, and the sable-skinned dictator is pulled into the portal, screaming her anger and revenge at you until she, too, is gone. You are left standing on the floor of a cold, dark, small cavern, where all is still and
-28
-quiet.
+**hp** 133
+
+**Development:** Should the Cyst of Life be destroyed, the demiplane rapidly decays and ends, as well, in 1d6 rounds. All plant life dies in a shower of soot, all creatures are returned to their point of origin, except the PCs, who came in through the “door”. All are sucked through rough portals that appear behind them- if Sonabusa is still alive, read the following detailing her fate:
+
+//A multicolored wheel of light appears behind the furiously beautiful yakshini, halting her angry movement forward. The light clears to show a golden palace of gaudy excess, with many of the bug-eyed little beings you encountered earlier gaping in astonishment. They clear away to show a large, yellow-skinned being on a couch, holding a hookah. It glares impressively, then hauls itself up, snaps the hookah with one hand, and gestures with the other. “SONABUSA!” it calls, and the sable-skinned dictator is pulled into the portal, screaming her anger and revenge at you until she, too, is gone. You are left standing on the floor of a cold, dark, small cavern, where all is still and quiet.//
+
 If Chaneng and Romulet are still alive, they will be left weeping and despondent, helpless and submissive to any attempt to chain and contain them. A discolored panel on the east side of the small chamber is an easily found (DC 15 Perception) secret door to the lower depths of Purple Mountain.
-Concluding the Adventure
+
++ Concluding the Adventure
 If the PCs destroy The Cyst of Life, Chaneng and Romulet will be returned to their home planes. Hediflesz and Stikenveng will arrive to their location. They will also soon arrive if the party manages to drag the two lovers out of the Bastion through the Coruscating Gate.
+
 Read or paraphrase the following:
-The hideously aristocratic Hediflesz and regal Stikenveng float down to greet you, Stikenveng speaking first. “Well. That was spectacular, wasn’t it? Sonabusa and those bizarre yakshas will think twice about interfering outside their purview, eh? Oh, she, and likely the entire race will be simply furious at you, but think of the goodwill from Hediflesz’s ummm… people and mine!”
-“And so, to your reward. Do receive these (the tokens of the emissary), with Lord Ansereres-“
-“And Lady Thurin’waethil’s gratitude…”
+
+//The hideously aristocratic Hediflesz and regal Stikenveng float down to greet you, Stikenveng speaking first. “Well. That was spectacular, wasn’t it? Sonabusa and those bizarre yakshas will think twice about interfering outside their purview, eh? Oh, she, and likely the entire race will be simply furious at you, but think of the goodwill from Hediflesz’s ummm… people and mine!”//
+
+//“And so, to your reward. Do receive these (the tokens of the emissary), with Lord Ansereres-“//
+
+//“And Lady Thurin’waethil’s gratitude…”//
+
 In unison the two outsiders say goodbye, and vanish from view…
-Appendix I: Dungeon Monsters
-The following monsters appear in the eighth level of
-Purple Mountain. They are arranged here in alphabetical order.
