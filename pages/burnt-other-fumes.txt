@@ -1,2 +1,7 @@
 title:Burnt Other Fumes
 **Burnt Othur Fumes:** A complicated and expensive recipe whereby poison-soaked herbs are burned for the toxic fumes they give off. The circumstances of use are quite particular.
+
+**BURNT OTHUR FUMES**
+**Type** poison, inhaled; **Save** F-DC 18 (8 poison damage)
+**Frequency** 1/round for 6 rounds
+**Initial Effect** 1 Con drain; **Secondary Effect** 1d3 Con damage; **Cure** 2 consecutive saves
