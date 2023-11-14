@@ -1,2 +1,7 @@
 title:Snakewood Concentrate
 **Snakewood Concentrate:** The poisonous wood of snakewood trees of the southern Tuthon region is ground into sawdust and smoked. Merely touching the substance causes extreme pain and damage to one’s internal organs.
+
+**Snakewood Concentrate**
+**Type** poison, contact; **Save** F-DC 22 (12 poison damage)
+**Onset** 1 minute; **Frequency** 1/minute for 6 minutes
+**Effect** 1d6 Dex damage and paralyzed for 1 minute
