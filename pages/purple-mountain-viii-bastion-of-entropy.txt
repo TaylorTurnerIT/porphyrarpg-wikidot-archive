@@ -361,76 +361,87 @@ Female erkunae cleric of [[[Ressiheksis]]] 5
 **Cure** 1 save
 
 + Area 15: Main Hall of the Bastion (CR 9)
-This vast hall is vaulted and buttressed, with a ceiling 30 feet above the floor. It is grandly decorated in alternating bands of alabaster and onyx, though colorful swathes of rainbow-hued cloth are fastened between the eight great pillars that support the roof. Staircased balconies of grey granite flank each side of the hall, and a gridlike mesh or portcullis masks the south end of the area. There are many large and significantly ornate doors at many points of this grand hall.
-Creatures: Advanced yakkhas are stationed at each pillar, but not necessarily the same one, as yakkhas move through the complex one will take over for another, typically between area 3 and area 21. They do not stand at attention so much as wander around the close vicinity of each pillar, ill at ease but unwilling to risk punishment. Each has a mwk dagger, envenomed with oil of taggit, a masterwork light crossbow loaded with a +1 corrosive bolt (they carry two more +1 corrosive bolts and 7 normal bolts) and a ceremonial spear. When any being enters the Hall, or any incumbent creature says “Hail the Rapture and Glory of Chaos!” they touch their heads to one of the pillars, regardless of what else they may be doing.
-A
-dvanced Yakka Yakshas [8] (CR 3)
-hp 25
-Development: If things are going badly indeed ie. 4 or more of their number fall or more than one is killed in a round, one elite yakkha will run to the statue at 15c and invoke it. They don’t work with the erkunae delegation and fight completely independent of them.
-Treasure: yakkha treasure (see p. 9).
-Areas 15a and 15b: Flanking Balconies
-(CR 4)
-Standing 10 ft. above the dressed stone of the Grand Hall floor is a balcony overlooking the whole expanse; a sturdy railing of marble posts and rods connected by brass spheres. The endmost sphere shines with a steady light, seemingly from within.
-The light is from continual flame spells cast on the northmost railing post-sphere.
-Creatures: Unless they have gone to Ynasula’s aid at Area 14, each balcony will be occupied by one of a pair of twin erkunae sorceresses, Cyllorax and Cyllorix, mates to the dragonnel riders Mourynar (area 13) and Zaddoax (area 17) respectively. They spend their days here, lazily dueling one another with words, magic, and their elder pact creatures, rare and unusual small lightning elementals. The twins greatly miss the outdoors and the turgid weather of Erkusaa, and would enjoy inflicting their powers on intruders. Their pact creature elementals are usually flying lazily in the air between the pillars.
-A
-ir Sorceresses (CR 4)
+//This vast hall is vaulted and buttressed, with a ceiling 30 feet above the floor. It is grandly decorated in alternating bands of alabaster and onyx, though colorful swathes of rainbow-hued cloth are fastened between the eight great pillars that support the roof. Staircased balconies of grey granite flank each side of the hall, and a gridlike mesh or portcullis masks the south end of the area. There are many large and significantly ornate doors at many points of this grand hall.//
+
+**Creatures:** Advanced yakkhas are stationed at each pillar, but not necessarily the same one, as yakkhas move through the complex one will take over for another, typically between area 3 and area 21. They do not stand at attention so much as wander around the close vicinity of each pillar, ill at ease but unwilling to risk punishment. Each has a mwk dagger, envenomed with oil of taggit, a masterwork light crossbow loaded with a +1 [[[corrosive]]] bolt (they carry two more +1 corrosive bolts and 7 normal bolts) and a ceremonial spear. When any being enters the Hall, or any incumbent creature says “Hail the Rapture and Glory of Chaos!” they touch their heads to one of the pillars, regardless of what else they may be doing.
+-----
+**[[[advanced-creature|Advanced]]] [[[Yakka]]] Yakshas [8] (CR 3)**
+**hp** 25
+-----
+**Development:** If things are going badly indeed ie. 4 or more of their number fall or more than one is killed in a round, one elite yakkha will run to the statue at 15c and invoke it. They don’t work with the erkunae delegation and fight completely independent of them.
+
+**Treasure:** yakkha treasure (see above).
+
++ Areas 15a and 15b: Flanking Balconies (CR 4)
+//Standing 10 ft. above the dressed stone of the Grand Hall floor is a balcony overlooking the whole expanse; a sturdy railing of marble posts and rods connected by brass spheres. The endmost sphere shines with a steady light, seemingly from within.//
+
+The light is from [[[continual flame]]] spells cast on the northmost railing post-sphere.
+
+**Creatures:** Unless they have gone to Ynasula’s aid at Area 14, each balcony will be occupied by one of a pair of twin erkunae sorceresses, Cyllorax and Cyllorix, mates to the dragonnel riders Mourynar (area 13) and Zaddoax (area 17) respectively. They spend their days here, lazily dueling one another with words, magic, and their elder pact creatures, rare and unusual small lightning elementals. The twins greatly miss the outdoors and the turgid weather of Erkusaa, and would enjoy inflicting their powers on intruders. Their pact creature elementals are usually flying lazily in the air between the pillars.
+-----
+**[[[Air Sorceresses]]] (CR 4)**
 Female erkunae sorcerer 5
 Cyllorix, Cyllorax
-hp 22
-S
-mall Lightning Elementals (CR —)
-hp 11 each
-Development: If the twins’ pact creatures are slain they will flee to their husbands’ domains, encouraging them to drive off the invaders.
-18
-Area 15c: Sept of the Grand Leader (CR 8)
-A statue dominates this end of the Hall, a garish representation in malachite-flecked granite of a potbellied, splendidly dressed tusked being indolently leaning on a large club and holding a large sack of coins. To its right is a large door inlaid with cubic geometric designs, and to its left is a 10 ft. ring of shimmering crystal set into the wall. Within the ring is a pentacle incised with five inlaid pictures.
-Each occupying ethic has a certain leeway in decorating the Bastion, and one specific area is the statue here, on a raised dais of basalt, which always represents the highest common order of angel, azata, devil, demon, inevitable or what have you. Minute examination could find tiny fragments of the icon of previous occupiers and identify them as one of the species above with a DC 28 Knowledge (planes) check. The statue and both doors radiate magic, the portal-door and the statue radiate mercurial energies, and the trap/false door radiates order, strongly.
-Creatures: When invoked by a denizen of the Bastion (“Oh Great Lord of Alaka, hear my plea and save your unworthy and decadent servants!”) the statue will, over the next 1d4 rounds, assume a fleshy form and become the actual form of a kubera yaksha! This very powerful outsider has come to assess the situation in the Bastion of Entropy, but will not stay long, as its presence has begun to upset the fabric of the Cosmos…
+**hp** 22
+
+**[[[Small Lightning Elementals]]] (CR —)**
+**hp** 11 each
+-----
+**Development:** If the twins’ pact creatures are slain they will flee to their husbands’ domains, encouraging them to drive off the invaders.
+
++ Area 15c: Sept of the Grand Leader (CR 8)
+//A statue dominates this end of the Hall, a garish representation in malachite-flecked granite of a potbellied, splendidly dressed tusked being indolently leaning on a large club and holding a large sack of coins. To its right is a large door inlaid with cubic geometric designs, and to its left is a 10 ft. ring of shimmering crystal set into the wall. Within the ring is a pentacle incised with five inlaid pictures.//
+
+Each occupying ethic has a certain leeway in decorating the Bastion, and one specific area is the statue here, on a raised dais of basalt, which always represents the highest common order of angel, azata, devil, demon, inevitable or what have you. Minute examination could find tiny fragments of the icon of previous occupiers and identify them as one of the species above with a DC 28 [[[Knowledge]]] (planes) check. The statue and both doors radiate magic, the portal-door and the statue radiate mercurial energies, and the trap/false door radiates order, strongly.
+
+**Creatures:** When invoked by a denizen of the Bastion (//“Oh Great Lord of Alaka, hear my plea and save your unworthy and decadent servants!”//) the statue will, over the next 1d4 rounds, assume a fleshy form and become the actual form of a kubera yaksha! This very powerful outsider has come to assess the situation in the Bastion of Entropy, but will not stay long, as its presence has begun to upset the fabric of the Cosmos…
+
 In 3 rounds, a rift will form near wherever it is, and a gate archon will begin to emerge- only to have the kubera plunge in and close the rift, leaving his minions to their fates. The kubera’s activities:
-•
-Round 1: Bellows “What simpering toadies of Law dare assault our sanctum?”, then casts summon monster IX, summoning two frost giants.
-•
-Round 2: Frost giants appear, and are directed by the kubera. Kubera uses wish to duplicate mass cure serious wounds to heal/revive all yaksha and erkunae followers that are wounded; this means that “bleed out” numbers will have to be tallied.
-•
-Round 3: Strides into combat and slams two opponents within reach, with a contemptuous open hand. Rift appears at end of round and it leaves to preserve the Balance by fighting its opposite number.
-Trap: The right “door” is only one-way (south), an indestructible trap created by the original inevitable builders. Touching it invokes a flash of green geometric lines that inflicts shout at the 8th caster level, in a 30 ft. cube filling the NE corner of the Hall.
-D
-oor of False Order (CR 8)
-Type magical; Perception DC 30; Disable Device DC 30
-E
-ffects
-Trigger touch; Reset automatic, 8 minutes
-Effect shout (F-DC 16), caster level 8, DC Will 18 to reduce
+
+* **Round 1:** Bellows //“What simpering toadies of Law dare assault our sanctum?”//, then casts [[[summon monster IX]]], summoning two [[frost-giant|frost giants]]].
+* **Round 2:** Frost giants appear, and are directed by the kubera. Kubera uses wish to duplicate [[[mass-spell|mass]]] [[[cure serious wounds]]] to heal/revive all yaksha and erkunae followers that are wounded; this means that “bleed out” numbers will have to be tallied.
+* **Round 3:** Strides into combat and slams two opponents within reach, with a contemptuous open hand. Rift appears at end of round and it leaves to preserve the Balance by fighting its opposite number.
+
+**Trap:** The right “door” is only one-way (south), an indestructible trap created by the original inevitable builders. Touching it invokes a flash of green geometric lines that inflicts shout at the 8th caster level, in a 30 ft. cube filling the NE corner of the Hall.
+-----
+**Door of False Order (CR 8)**
+**Type** magical; [[[Perception]]] DC 30; [[[Disable Device]]] DC 30
+__Effects__
+**Trigger** touch; **Reset** automatic, 8 minutes
+**Effect** [[[shout]]] (F-DC 16), caster level 8, DC Will 18 to reduce
+
 The left configuration is actually a magical portal that works on either side of the indicated door, a favorite pastime of many of the previous inhabitants.
-Puzzle: There is a 10 ft. ring of shimmering crystal set into the wall; it detects strongly of conjuration (teleportation) magic. Within the ring is a pentacle incised in the stone, and on each of the points is a stylized figure; a winged figure in white with a halo; a robed figure in purple with a pointed hat and a wand; a sheet-covered figure with extended claws; a horned figure with claws and hooves; and a high-branched tree. If the ring or diagram is touched, a disembodied voice speaks in Common, and a large glowing hand (played by the GM) demonstrates the thaumaturgical hand movements:
-The noble angel cleans the soul of wizard, exorcises ghost profane-
-Mystic wizard burns tree with magic fire, captures demon in pentacle arcane-
-Demon foul enslaves ghostly soul, immolates angel in hellish fire-
-Ghost withers wholesome tree, frightens wizard with undead desire-
-The tree soothes the angelic heart, and withstands the demon, strong and steady…
-Say “Pentacle, Pentacle, Pentacle… then I know that you are ready.”
-Angel - [Thumb to forefinger] Angel purifies Wizard, Angel exorcises Ghost
-Wizard - [Upside-down ‘V’] Wizard burns Tree, Wiz19
-20
-ard summons Demon
-Demon - [Forefinger and pinkie up, 2nd and 3rd fingers held down by thumb] Demon enslaves Ghost, Demon immolates Angel
-Ghost - [All fingers in a ‘claw’ formation] Ghost scares Wizard, Ghost withers Tree
-Tree - [All fingers up, wiggle slightly] Tree soothes Angel, Tree withstands Demon
-“Defeating” the glowing hand, best three out of five, causes the inscribed surface to vanish, revealing the hallway beyond. It stays open for 5 rounds, then resets. Losing to the hand results in a punishing effect to the based on the move that defeated the tester in the last round; this affects everyone within 30 feet of the tester. A clash of symbols takes ½ a round, so a match can be over in as little as 3 or as many as 5 rounds.
-Defeated by
-Effect
-Angel
-Holy light blinds victims; they are dazzled for 8 hours (no saving throw.) If affected again, the penalty is cumulative.
-Wizard
-One random magic item per victim is made nonmagical for 24 hours, DC 18 Will to avoid; this is an arcane, untyped magic effect.
-Demon
-A blast of demonic flame, 8d6 fire and divine damage, DC 18 Reflex for half damage.
-Ghost
-DC 18 Will save or be shaken for 24 hours. If affected again, the victim is panicked for 2d4 rounds.
-Tree
-The victim’s skin becomes woody; they gain +1 natural armor and suffer 1 point of Dexterity damage, DC 18 Fort to avoid; this can be voluntary.
-Area 16: Steps of Sacrifice
+
+**Puzzle:** There is a 10 ft. ring of shimmering crystal set into the wall; it detects strongly of conjuration (teleportation) magic. Within the ring is a pentacle incised in the stone, and on each of the points is a stylized figure; a winged figure in white with a halo; a robed figure in purple with a pointed hat and a wand; a sheet-covered figure with extended claws; a horned figure with claws and hooves; and a high-branched tree. If the ring or diagram is touched, a disembodied voice speaks in Common, and a large glowing hand (played by the GM) demonstrates the thaumaturgical hand movements:
+
+> The noble angel cleans the soul of wizard, exorcises ghost profane-
+> 
+> Mystic wizard burns tree with magic fire, captures demon in pentacle arcane-
+> 
+> Demon foul enslaves ghostly soul, immolates angel in hellish fire-
+> 
+> Ghost withers wholesome tree, frightens wizard with undead desire-
+> 
+> The tree soothes the angelic heart, and withstands the demon, strong and steady…
+> 
+> Say “Pentacle, Pentacle, Pentacle… then I know that you are ready.”
+> 
+> Angel - [Thumb to forefinger] Angel purifies Wizard, Angel exorcises Ghost
+> Wizard - [Upside-down ‘V’] Wizard burns Tree, Wizard summons Demon
+> Demon - [Forefinger and pinkie up, 2nd and 3rd fingers held down by thumb] Demon enslaves Ghost, Demon immolates Angel
+> Ghost - [All fingers in a ‘claw’ formation] Ghost scares Wizard, Ghost withers Tree
+> Tree - [All fingers up, wiggle slightly] Tree soothes Angel, Tree withstands Demon
+> 
+> “Defeating” the glowing hand, best three out of five, causes the inscribed surface to vanish, revealing the hallway beyond. It stays open for 5 rounds, then resets. Losing to the hand results in a punishing effect to the based on the move that defeated the tester in the last round; this affects everyone within 30 feet of the tester. A clash of symbols takes ½ a round, so a match can be over in as little as 3 or as many as 5 rounds.
+> 
+||~ Defeated by||~ Effect||
+||Angel||Holy light blinds victims; they are dazzled for 8 hours (no saving throw.) If affected again, the penalty is cumulative.||
+||Wizard||One random magic item per victim is made nonmagical for 24 hours, DC 18 Will to avoid; this is an arcane, untyped magic effect.||
+||Demon||A blast of demonic flame, 8d6 fire and divine damage, DC 18 Reflex for half damage.||
+||Ghost||DC 18 Will save or be shaken for 24 hours. If affected again, the victim is panicked for 2d4 rounds.||
+||Tree||The victim’s skin becomes woody; they gain +1 natural armor and suffer 1 point of Dexterity damage, DC 18 Fort to avoid; this can be voluntary.||
+
++ Area 16: Steps of Sacrifice
 Dully shining obsidian steps lead down from equally darkly gleaming doors, to the very verge of the bubbling pool of color, sound and image that surges in the depths before you. You can hear as much as feel the phenomenon below… an enormous shield, seemingly built for a giant, leans against a roughly carved pillar.
 The Chasm of Entropy is unfettered here, much as the depths of the Chaos Bore at the north end of the Bastion. Those who go to the steps must make a DC 14 Will save every round or be affected by confusion, and no amount of saving throws will end or cease the effect. If an explorer is affected by the Chasm here, they may choose to lose 1 point of Wisdom to roll on the following table, d6:
 1.
