@@ -1,0 +1,62 @@
+title:Common Game Terms
+Below is an alphabetical list of common game terms that are used throughout the body of this text.
++ A
+**Ability Score:** Each creature has six ability scores: Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. These scores represent a creature’s most basic attributes. The higher the score, the more raw potential and talent your character possesses.
+
+**Action:** An action is a discrete measurement of time during a round of combat. Using abilities, casting spells, and making attacks all require actions to perform. There are a number of different kinds of actions, such as a standard action, move action, immediate action, swift action, free action, and full-round action.
+
+**Armour Class (AC): **All creatures in the game have an Armour Class. This score represents how hard it is to hit a creature in combat. As with other scores, higher is better.
+
+**Attack of Opportunity (AoO):** An attack of opportunity is a free attack that can be made on an opponent you threaten if they have acted in a way that exposes them to your attack. You may make one attack of opportunity each round.
+
++ B
+**Base Attack Bonus (BAB):** Each creature has a base attack bonus and it represents its skill in physical combat. As a character gains levels or Hit Dice, your base attack bonus improves. When a creature’s base attack bonus reaches +6, +11, or +16, you receives an additional attack in combat when you take a full-attack action. Spellcasting uses a parallel system based upon their Caster Level.
+
+**Bonus:** Bonuses are numerical values that are added to checks and statistical scores. Most bonuses have a type, and bonuses of the same type are not cumulative (do not “stack”)—only the greater bonus granted applies.
+
++ C 
+**Caster Check:** Spellcasters make caster checks (d20 + their caster level + their spellcasting modifier) to maintain concentration when injured in combat, to target foes with spells, and to overcome the spell resistance of some monsters.
+
+**Caster Level (CL):** Caster level represents a creature’s power and ability when casting spells. When a creature casts a spell, it often contains a number of variables, such as range or damage, that are based on the caster’s level. Characters that must target specific individuals with spells do so by making a caster check.
+
+**Check:** A check is a d20 roll which may or may not be modified by another value. The most common types are attack rolls, ability checks, skill checks, and saving throws.
+
+**Class:** Classes represent chosen professions taken by characters and some other creatures. Classes give a host of bonuses and allow characters to take actions that they otherwise could not, such as casting spells or changing shape. As a creature gains levels in a given class, it gains new, more powerful abilities.
+
+**Combat Maneuver:** This is an action taken in combat that does not directly cause harm to your opponent. The most common combat manuevers are: bull rush, disarm, grapple, overrun, and trip.
+
+**Combat Maneuver Bonus (CMB):** This value represents how skilled a creature is at performing a combat maneuver. When attempting to perform a combat maneuver, this value is added to the character’s d20 roll.
+
+**Combat Maneuver Defense (CMD):** This score represents how hard it is to perform a combat maneuver against this creature. A creature’s CMD is used as the difficulty class when performing a maneuver against that creature.
+
+**Creature:** A creature is an active participant in the story or world. This includes PCs, NPCs, and monsters.
+
++ D 
+**Damage Reduction (DR):** Creatures that are resistant to harm typically have damage reduction. This amount is subtracted from any damage dealt to them from a physical source. Most types of DR can be bypassed by certain types of weapons. This is denoted by a “/” followed by the type, such as “10/cold iron.” Some types of DR apply to all physical attacks. Such DR is denoted by the “—” symbol.
+
+**Difficulty Class (DC):** Whenever a creature attempts to perform an action whose success is not guaranteed, you must make some sort of check (usually a skill check). The result of that check must meet or exceed the Difficulty Class of the action that the creature is attempting to perform in order for the action to be successful.
+
++ E
+**Experience Points (XP):** As a character overcomes challenges, defeats monsters, and completes quests, they gain experience points equal to the challenge rating of the encounter. These points accumulate over time, and when they reach or surpass a specific value, the character gains a level.
+
+**Extraordinary Abilities (Ex):** Extraordinary abilities are unusual abilities that do not rely on magic to function.
+
++ F
+**Feat:** A feat is an ability a creature has mastered. Feats often allow creatures to circumvent rules or restrictions. Creatures receive a number of feats based off their Hit Dice, but some classes and other abilities grant bonus feats. There are many different types of feats.
+
++ G
+**Game Master (GM):** A Game Master is the person who adjudicates the rules and controls all of the elements of the story and world that the players explore. A GM’s responsibility is to provide a fair and fun game.
+
++ H
+**Hit Dice (HD):** Hit Dice represent a creature’s general level of power and skill. As a creature gains levels, it gains additional Hit Dice. Monsters, on the other hand, gain racial Hit Dice, which represent the monster’s general prowess and ability. Hit Dice are represented by the number the creature possesses followed by a type of die, such as “3d8.” This value is used to determine a creature’s total hit points. In this example, the creature has 3 Hit Dice. When rolling for this creature’s hit points, you would roll a d8 three times and add the results together, along with other modifiers.
+
+**Hit Points (HP):** Hit points are an abstraction to show how healthy a creature is at the current moment.
+
+To determine a creature’s hit points, multiply its number of Hit Dice by the average dice value (2.5 for d4, 3.5 for d6, 4.5 for d8, 5.5 for d10, and 6.5 for d12). A creature gains maximum hit points if its first Hit Die roll is for a character class level.
+
+To determine a character’s hit points, the player rolls for hit points or takes the average dice value (whichever is higher) for each hit dice.
+
+Wounds subtract hit points, while healing restores hit points. Some abilities and spells grant temporary hit points that disappear after a specific duration. When a creature’s hit points drop below 0, it becomes unconscious. When a creature’s hit points reach a negative total equal to its Constitution score, it dies.
+
++ I
+**Initiative:** Whenever combat begins, all creatures involved in the battle must make an initiative check to determine the order in which creatures act during combat. The higher the result of the check, the earlier a creature gets to act.
