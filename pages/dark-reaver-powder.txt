@@ -1,2 +1,7 @@
 title:Dark Reaver Powder
 **Dark Reaver Powder:** Its origin and creation a closely-held secret by the half-rakshasas of the [[[Lotus Blossom Steppes]]], those who eat with them should be highly vigilant. Also used to kill horses by mixing it in their feed.
+
+**DARK REAVER POWDER**
+**Type** poison, ingested; **Save** F-DC 18 (8 poison damage)
+**Onset** 10 minutes; **Frequency** 1/minute for 6 minutes
+**Effect** 1d3 Con damage and 1 Str damage; **Cure** 2 consecutive saves
