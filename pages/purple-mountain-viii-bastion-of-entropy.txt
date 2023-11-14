@@ -183,73 +183,98 @@ This chamber’s entrance is invisible but identical to the magic portals in are
 
 + Area 5: Junk Room
 In the passageway:
-This passageway seems to be seldom used, and has accumulated a thick layer of dust. Upon both the north and south walls is written, in that dust, “Free the Prisoners. Set them Free.” A featureless door is in the north side of the passage.
-This was written in the dust by Arbiter 77-49, referring to the rearguard prisoners in Area 20. He knows nothing whatsoever of Chaneng and Romulet. The door is locked with a good mechanical lock (DC 20 Disable Device).
+
+//This passageway seems to be seldom used, and has accumulated a thick layer of dust. Upon both the north and south walls is written, in that dust, “Free the Prisoners. Set them Free.” A featureless door is in the north side of the passage.//
+
+This was written in the dust by Arbiter 77-49, referring to the rearguard prisoners in Area 20. He knows nothing whatsoever of Chaneng and Romulet. The door is locked with a good mechanical lock (DC 20 [[[Disable Device]]]).
+
 The goods, gear, and implements of the “previous administration’ have been tossed carelessly here by the yakshas, those things they have not simply tossed in the Chasm of Entropy (10a). The pile is mostly covered by pieces of onyx and golden armor (from destroyed maruts) and bits and pieces of arbiters. A great many books are piled here, large, damaged and metallic-papered books, mostly of record-keeping and of little interest to anyone.
-Treasure: At the bottom of the pile, under heavy motheaten cloaks, are seven +1 longswords that are heavily damaged, with 5 out of 15 hit points remaining, and as such are in the broken condition. All of these still have a bit of diamond-like sparkle, whereas one other undamaged +1 longsword has a black brass hilt and is still stained with green blood. This sword belongs to Clefura, the Erinyes devil in area 20b.
-Area 6: The Crystal Caretaker (CR 7)
+
+**Treasure:** At the bottom of the pile, under heavy motheaten cloaks, are seven //+1 longswords// that are heavily damaged, with 5 out of 15 hit points remaining, and as such are in the [[[broken]]] condition. All of these still have a bit of diamond-like sparkle, whereas one other undamaged //+1 longsword// has a black brass hilt and is still stained with green blood. This sword belongs to Clefura, the Erinyes devil in area 20b.
+
++ Area 6: The Crystal Caretaker (CR 7)
 At the south or east doors:
-This door is a sheet of mineral crystal, and a disgusting-looking rune is painted upon it.
+
+//This door is a sheet of mineral crystal, and a disgusting-looking rune is painted upon it.//
+
 [Hardness 8, 60 hp, requires a full-round action to open]
-The rune is in Protean (Linguistics DC 20), and implies the concept of difficulty due to imposed order, with the added notion of something that is controlled/programmed.
+
+The rune is in Protean ([[[Linguistics]]] DC 20), and implies the concept of difficulty due to imposed order, with the added notion of something that is controlled/programmed.
+
 And within:
-This chamber looks like it was formed out of a hollowed-out gemstone, with the center 15 ft. square as a large facet. Alcoves are cut into all sides of the gem-room, most containing piles of shards of minerals. The northeast alcove holds a shimmering white sphere, which rises as you enter, a halo of brilliant gems orbiting its surface.
-12
+
+//This chamber looks like it was formed out of a hollowed-out gemstone, with the center 15 ft. square as a large facet. Alcoves are cut into all sides of the gem-room, most containing piles of shards of minerals. The northeast alcove holds a shimmering white sphere, which rises as you enter, a halo of brilliant gems orbiting its surface.//
+
 This was once an automated guard center for the Bastion, containing a number of constructs called ioun remnants that were crafted by Linium himself after the construction of the fortress. The ioun remnants were also useful for sending down in the Chasm or the Chaos Bore as they are unaffected by the chaotic energies there. Only one remains after two millennia, and the yakshas are not interested in fighting with it, hence the markings on the chamber doors.
-Creature: One ioun remnant remains here, dormant, waiting to be given a task that no being save Linium the Forgefather knows how to give. After a round of not being properly instructed, the construct will activate and destroy the intruders. When using its suggestion power, it will implant the suggestion to leave the chamber by the eastern exit and turn left, proceeding north as far as it can. Ioun remnants have up to eight component ioun stones that give it ray or effect powers, listed below, this remnant has but five:
-I
-oun Remnant (CR 7)
-hp 82
-R
-ay Stone Components
-•
-Clear Spindle: 4d6 nonlethal
-•
-Dull Grey: 2d6 piercing
-•
-Dusty Rose Prism: armor gains the broken condition [magic armor gets a DC 20 Fort save to negate]
-•
-Pink and Green Sphere: 1d2 Charisma damage (Will 20 negates)
-E
-ffect Stone Component
-•
-Pale Lavender Ellipsoid: absorbs spells 4th level or lower; can absorb 10 more levels
-Treasure: The ioun remnant possesses its own treasure, a significant gp value at 27,000 gp, though the pale lavender ellipsoid will degrade to a dull grey stone after absorbing 10 more levels of spells, reducing this amount to 17,000 gp.
-Note: If the GM wishes to limit the amount of treasure/magic items gained, there could be some kind of feedback within the gem-room which will destroy one or more of the ioun stones recovered as treasure, or perhaps transforming them into mundane gemstones worth an appropriate amount, around 3,500 gp; the pink and green sphere is an appropriate value for an encounter of this level, for example.
-Area 7: The Compendium of Chaos (CR 9)
-The door to this room depicts a series of interlinked spheres of varying colors.
+
+**Creature:** One ioun remnant remains here, dormant, waiting to be given a task that no being save Linium the Forgefather knows how to give. After a round of not being properly instructed, the construct will activate and destroy the intruders. When using its suggestion power, it will implant the suggestion to leave the chamber by the eastern exit and turn left, proceeding north as far as it can. Ioun remnants have up to eight component ioun stones that give it ray or effect powers, listed below, this remnant has but five:
+-----
+**[[[Ioun Remnant]]] (CR 7)**
+**hp** 82
+__Ray Stone Components__
+* Clear Spindle: 4d6 nonlethal
+* Dull Grey: 2d6 piercing
+* Dusty Rose Prism: armor gains the [[[broken]]] condition [magic armor gets a DC 20 Fort save to negate]
+* Pink and Green Sphere: 1d2 Charisma damage (Will 20 negates)
+__Effect Stone Component__
+* Pale Lavender Ellipsoid: absorbs spells 4th level or lower; can absorb 10 more levels
+
+**Treasure:** The ioun remnant possesses its own treasure, a significant gp value at 27,000 gp, though the pale lavender ellipsoid will degrade to a dull grey stone after absorbing 10 more levels of spells, reducing this amount to 17,000 gp.
+
+**Note:** If the GM wishes to limit the amount of treasure/magic items gained, there could be some kind of feedback within the gem-room which will destroy one or more of the ioun stones recovered as treasure, or perhaps transforming them into mundane gemstones worth an appropriate amount, around 3,500 gp; the pink and green sphere is an appropriate value for an encounter of this level, for example.
+
++ Area 7: The Compendium of Chaos (CR 9)
+//The door to this room depicts a series of interlinked spheres of varying colors.//
+
 One who listens at the door can hear a series of rapid clicks.
-This room contains several large stone shelves that bear what look like large tomes or books with metal bindings and metal-leaf pages. Three strange beings with fleshy hoods and elongated fingers stand in silent contemplation, holding hands.
+
+//This room contains several large stone shelves that bear what look like large tomes or books with metal bindings and metal-leaf pages. Three strange beings with fleshy hoods and elongated fingers stand in silent contemplation, holding hands.//
+
 The clicking comes from the constant movement and rapid recording of information collected by the metallic “books” from the creatures that have inhabited this room since its building, a trio of caulborn. The chaotic essences of the Chasm and the Bore cause this recording to fluctuate, which requires much concentration on the knowledge-seeking beings’ part.
-Creatures: The trio of caulborn are disinterested in intruders, inasmuch as they spend a great deal of time scrying on the chaos-laden wormholes in this place. Two full rounds will pass before they will notice PCs, whereupon they will attempt to consume their thoughts, being a new aspect to the phenomenon they are contemplating. If attacked they will do their best to defend themselves and destroy their attackers, and they will move to defend any who interfere with the recording-books, though simply looking at them will not trigger response.
-Caulborn [3] (CR 7)
-hp 76
-Treasure: One of the caulborn wears an amulet of protection from outsiders (yaksha), which imparts that spell upon the wearer on a constant basis, and also makes one immune to the effects of the Chasm and the Bore (see new magic items). If a PC can examine a record-book for one minute, they can add a permanent +1 inherent bonus to any one Knowledge skill of their choosing. Subsequent examinations of the record book adds +1 inherent bonus perminute to a different Knowlege skill each minute, but do 1 point of Intelligence drain, to a maximum of 6 points per year.
-13
-Area 8: Chamber of Procurement
-Several comfortable chairs and divans are spread out here and there, and a table with a large pile of pewter flagons and tin plates. The walls are covered with complicated formulae and diagrams, several of which have gravy and sauce throw on them, while others have little bits of paper stuck with clay attached. A large circular valve or door is in the north wall, ajar at the moment, with complex dials and levels upon it. An odor of the jungle and river fills the room. A golden horn inlaid with colored nodules hangs upon a hook on the wall.
+
+**Creatures:** The trio of caulborn are disinterested in intruders, inasmuch as they spend a great deal of time scrying on the chaos-laden wormholes in this place. Two full rounds will pass before they will notice PCs, whereupon they will attempt to consume their thoughts, being a new aspect to the phenomenon they are contemplating. If attacked they will do their best to defend themselves and destroy their attackers, and they will move to defend any who interfere with the recording-books, though simply looking at them will not trigger response.
+-----
+**[[[Caulborn]]] [3] (CR 7)**
+**hp** 76
+-----
+**Treasure:** One of the caulborn wears an [[[amulet of protection from outsiders]]] (yaksha), which imparts that spell upon the wearer on a constant basis, and also makes one immune to the effects of the Chasm and the Bore (see new magic items). If a PC can examine a record-book for one minute, they can add a permanent +1 inherent bonus to any one [[[Knowledge]]] skill of their choosing. Subsequent examinations of the record book adds +1 inherent bonus perminute to a different Knowlege skill each minute, but do 1 point of Intelligence drain, to a maximum of 6 points per year.
+
++ Area 8: Chamber of Procurement
+//Several comfortable chairs and divans are spread out here and there, and a table with a large pile of pewter flagons and tin plates. The walls are covered with complicated formulae and diagrams, several of which have gravy and sauce throw on them, while others have little bits of paper stuck with clay attached. A large circular valve or door is in the north wall, ajar at the moment, with complex dials and levels upon it. An odor of the jungle and river fills the room. A golden horn inlaid with colored nodules hangs upon a hook on the wall.//
+
 There is a 20% chance of 1d4 advanced yakkhas being in here at any given time. This chamber allows access to any plane in the Realms Beyond, by adjusting the dials and levers on the portal door according to the formulae on the walls. The befouled ones lead to Heaven, Hell, and Regulus, home of the inevitables. Beyond the door is the jungle-like region of Limbo called Golden Alaka, homeland of the yakshas. This is how the complex is supplied with the luxuries that the inhabitants so enjoy, and the yakkhas at least shift out on a regular basis; Sonabusa and her dvarapala guards are assigned here on a permanent basis. When the door is opened and the horn blown, a native Alakan yakkha will come in 1d10 minutes, to inquire as to what is needed. If the horn-blower cannot explain himself effectively, the yakkha will depart shortly, and send a naunet protean to drive away the intruder, and seal the portal. If the door is close and respun, whoever is on the other side is stranded, and even reestablishing the portal while attach it to another location. Using the portal to access a plane requires three DC 25 Knowledge (planes) in a row, or else the portal will seal itself, not to be opened for 24 hours.
-Treasure: The golden calling-horn is an alakan calling-horn.
-Area 9: The Chaos Bore
+
+**Treasure:** The golden calling-horn is an [[[alakan calling-horn]]].
+
++ Area 9: The Chaos Bore
 From any point in the hallway
-As soon as you enter this relatively wide hallway, you hear, see and sense a roaring of light, sound and sensation to the north. The pulsing emanation is difficult to contemplate, making your head spin and your stomach clench.
+
+//As soon as you enter this relatively wide hallway, you hear, see and sense a roaring of light, sound and sensation to the north. The pulsing emanation is difficult to contemplate, making your head spin and your stomach clench.//
+
 The ancient inevitables were almost successful in containing this part of the chaotic wound in the flank of Purple Mountain, and have enclosed it to a 10 ft. diameter hole at this point. All mental skills, caster checks, and Will saving throws are -4 in this area, and all attacks and damage are at -1, unless they are a demon, protean, or yaksha. Every round spent here, there is a 5% chance (1 in 20) that a pulse of chaotic energy will surge down the hallway, to splash into the southern end-wall, which churns and seethes like a muddy sore. If a pulse is indicated, one member of any group, whether friend or foe, is randomly selected to be possibly struck, with a +8 attack. This touch is identical to the corporeal instability curse of the chaos beast. Space and reality begin to warp considerably in the Bore indicated off-map, and the chance of being struck by a chaos pulse increases by 5% every 10 feet traveled beyond the map.
-Development: With proper protections and magics, the Chaos Bore could perhaps be used as a portal to other dimensions and settings, a hole in the fabric of reality if the GM so wishes.
-Area 9a: Rest Alcove
-This carved indentation in the native stone feels cool and safe. There is a seat carved into the stone, and a basin with light blue liquid in it.
-A respite for those studying the Bore, the basin contains an elixir that combines the effects of cure light wounds and remove curse (CL 8th) that refills every hour.
-Treasure: The substance in the basin can be removed, but will turn into a cursed potion once removed from the Bastion, inflicting a -6 penalty on a random ability score if a DC 18 Will save is failed.
-Area 10: Ambassador’s Baths (CR 8)
-This chamber is chilly, and the walls and floor are covered with frost. Most of the chamber is taken up with a tiled pool, half-frozen over, and steaming a bit. A few fish can be seen in the water within.
-A recreational facility normally, this chamber is the temporary quarters of a visiting “dignitary” from the
-14
-inner reaches of Limbo, a cunning kukkoad ogdoad. The pool is 15 ft. deep, and the ice (which covers the western half of the pool) can normally support 200 lbs. The water is refreshed daily from the Elemental Plane of Water, as are an assortment of small decorative fish.
-Creatures: Resting here in the form of an ugly, blue-skinned halfling, Isah’vhue, kukkoad ambassador to the mission of the yakshas in the Bastion of Entropy. He is not particularly happy with his assignment, as he would rather be out corrupting mortals and causing real chaos, rather than helping to contemplate the concept of chaos, which he can easily do back home. Isah’vue will quickly decide to join the party as an “ice Halfling” and cheerfully uses Deception and his Knowledge (local) to tell convincing lies to put the party at ease, suppressing his numbing cold aura, naturally. Since he knows about the Two Lovers, he paints himself as a discarded paramour who wants only to go home to “The Icefields of Channoth”. To cement his relationship with the party, he can give detailed information on Sonabusa, Gilded Ebony, the yakshini mistress of this fortress. His fighting style is monklike, doing 1d6+6+1d6 cold due to his Small size. His eventual intentions are to lead the party in the overthrow of some established government, the more rigid the better, like the renegade dwarves on the next lower level (Purple Mountain IX) but any town, village or colony will do. Should the party contain no humans, he may even come to like them, after a fashion. If discovered and rebuked or outright attacked, Isah’vhue will destroy the party by any means necessary.
-K
-ukkoad Ogdoad (CR 8)
-hp 100
-Treasure: All Isah’vhue has is a bandolier of 25 masterwork darts, crafted out of “Channoth Icewood”.
-Area 11: Representative’s Nest (CR 7)
+
+**Development:** With proper protections and magics, the Chaos Bore could perhaps be used as a portal to other dimensions and settings, a hole in the fabric of reality if the GM so wishes.
+
++ Area 9a: Rest Alcove
+//This carved indentation in the native stone feels cool and safe. There is a seat carved into the stone, and a basin with light blue liquid in it.//
+
+A respite for those studying the Bore, the basin contains an elixir that combines the effects of [[[cure light wounds]]] and [[[remove curse]]] (CL 8th) that refills every hour.
+
+**Treasure:** The substance in the basin can be removed, but will turn into a cursed potion once removed from the Bastion, inflicting a -6 penalty on a random ability score if a DC 18 Will save is failed.
+
++ Area 10: Ambassador’s Baths (CR 8)
+//This chamber is chilly, and the walls and floor are covered with frost. Most of the chamber is taken up with a tiled pool, half-frozen over, and steaming a bit. A few fish can be seen in the water within.//
+
+A recreational facility normally, this chamber is the temporary quarters of a visiting “dignitary” from the inner reaches of Limbo, a cunning kukkoad ogdoad. The pool is 15 ft. deep, and the ice (which covers the western half of the pool) can normally support 200 lbs. The water is refreshed daily from the Elemental Plane of Water, as are an assortment of small decorative fish.
+
+**Creatures:** Resting here in the form of an ugly, blue-skinned halfling, Isah’vhue, kukkoad ambassador to the mission of the yakshas in the Bastion of Entropy. He is not particularly happy with his assignment, as he would rather be out corrupting mortals and causing real chaos, rather than helping to contemplate the concept of chaos, which he can easily do back home. Isah’vue will quickly decide to join the party as an “ice Halfling” and cheerfully uses Deception and his Knowledge (local) to tell convincing lies to put the party at ease, suppressing his numbing cold aura, naturally. Since he knows about the Two Lovers, he paints himself as a discarded paramour who wants only to go home to “The Icefields of Channoth”. To cement his relationship with the party, he can give detailed information on Sonabusa, Gilded Ebony, the yakshini mistress of this fortress. His fighting style is monklike, doing 1d6+6+1d6 cold due to his Small size. His eventual intentions are to lead the party in the overthrow of some established government, the more rigid the better, like the renegade dwarves on the next lower level (Purple Mountain IX) but any town, village or colony will do. Should the party contain no humans, he may even come to like them, after a fashion. If discovered and rebuked or outright attacked, Isah’vhue will destroy the party by any means necessary.
+-----
+**[[[Kukkoad Ogdoad]]] (CR 8)**
+**hp** 100
+-----
+**Treasure:** All Isah’vhue has is a bandolier of 25 masterwork darts, crafted out of “Channoth Icewood”.
+
++ Area 11: Representative’s Nest (CR 7)
 Outside the room
 There are three alcoves opposite a featureless door, each with a colored circle design at waist height at the back. The northmost is white, the central gray, and the southmost a swirl of rainbow color.
 Entering the alcoves and activating them by touching the design has the following effects, the north and south alcoves radiate law and chaos, respectively. Listening at the door reveals angry hissing and muttering in Protean, a complaint about being restrained and oppressed:
