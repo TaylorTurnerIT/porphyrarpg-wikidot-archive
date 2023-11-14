@@ -1,3 +1,9 @@
 title:Conditions
 **Conditions**
 If more than one condition affects a character, apply them all. If effects can't combine, apply the most severe effect.
+
+-----
+**Conditions**
+[[module ListPages category="*" order="title" perPage="150" +tag="condition" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
