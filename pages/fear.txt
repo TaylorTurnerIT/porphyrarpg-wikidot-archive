@@ -10,4 +10,9 @@ Necromancy [fear]
 **Saving Throw** Will partial
 **Spell Resistance** yes
 
-An invisible cone of terror causes each living creature in the area to become panicked unless it suc-ceeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
+An invisible cone of terror causes each living creature in the area to become [[[panicked]]] unless it succeeds on a Will save. If cornered, a [[[panicked]]] creature begins [[[cowering]]]. If the Will save succeeds, the creature is [[[shaken]]] for 1 round.
+
++ General
+Spells, magic items, and certain monsters can affect characters with fear. A failed saving throw means that the character is [[[shaken]]], [[[frightened]]], or [[[panicked]]].
+
+**Becoming Even More Fearful:** Fear effects are cumulative. A [[[shaken]]] character who is made [[[shaken]]] again becomes [[[frightened]]], and a [[[shaken]]] character who is made [[[frightened]]] becomes [[[panicked]]] instead.
