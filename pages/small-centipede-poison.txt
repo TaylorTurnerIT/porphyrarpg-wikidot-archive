@@ -1,2 +1,7 @@
 title:Small Centipede Poison
 **Small Centipede Poison:** An easily obtainable arrow and dagger poison widely used by small humanoids such as kobolds and goblins. A numbing toxin, it leaves a residue on weapons resembling egg yolk.
+
+**SMALL CENTIPEDE POISON**
+**Type** poison, injury; **Save** F-DC 11 (1 poison damage)
+**Frequency** 1/round for 4 rounds
+**Effect** 1 Dex damage; **Cure** 1 save
