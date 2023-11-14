@@ -1,2 +1,7 @@
 title:Bloodroot
 **Bloodroot:** The secretions of the raw vine which grows on rocks in the Birdman Mountains, bloodroot seems to inflict fear as well as pain on victims exposed to it. Jheriak slavers prize this poison.
+
+**BLOODROOT**
+**Type** poison, injury; **Save** F-DC 12 (2 poison damage)
+**Onset** 1 round; **Frequency** 1/round for 4 rounds
+**Effect** 1 Con damage and 1 Wis damage; **Cure** 1 save
