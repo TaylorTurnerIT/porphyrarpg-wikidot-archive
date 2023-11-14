@@ -1,7 +1,8 @@
 title:Drow Poison
 **Drow Poison:** The ubiquitous tool of the slave-collecting dark elven drow, that race manufactures it from deep subterranean fungi. It must be kept in airtight containers and has a relatively short shelf life.
 
-**DRAGON BILE**
-**Type** poison, contact; **Save** F-DC 26 (6 poison damage)
-**Frequency** 1/round for 6 rounds
-**Effect** 1d3 Str damage
+
+**DROW POISON**
+**Type** poison, injury; **Save** F-DC 13 (3 poison damage)
+**Frequency** 1/minute for 2 minutes
+**Initial Effect** unconsciousness for 1 minute; **Secondary Effect** unconsciousness for 2d4 hours; **Cure** 1 save
