@@ -1,2 +1,12 @@
 title:Wyvern Poison
 **Wyvern Poison:** One of the deadliest natural poisons available on the market, only the bravest of warriors and beast-breeders dare attempt to harvest from these savage dragon-kin.
+
+**WOLFSBANE**
+**Type** poison, ingested; **Save** F-DC 16 (6 poison damage)
+**Onset** 10 minute; **Frequency** 1/minute for 6 minutes
+**Effect** 1d3 Con damage; **Cure** 1 save
+
+**WYVERN POISON**
+**Type** poison, injury; **Save** F-DC 17 (7 damage)
+**Frequency** 1/round for 6 rounds
+**Effect** 1d4 Con damage; **Cure** 2 consecutive saves
