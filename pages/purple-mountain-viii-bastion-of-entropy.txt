@@ -521,82 +521,106 @@ This is the Bastion’s dungeon cells; the doors are controlled from area 4. If 
 -----
 **Treasure:** spear, standard yakkha treasure (see above).
 
-20a: First Cell (CR 6)
-A solid stone door bars this cell, with a small barred window. No keyhole is evident. A soft light glows from within.
++ 20a: First Cell (CR 6)
+//A solid stone door bars this cell, with a small barred window. No keyhole is evident. A soft light glows from within.//
+
 If the window is looked through:
-Sitting cross-legged on the floor of the bare cell beyond is a tall, gray-skinned hairless man. He contemplates a small heatless fire springing up from the floor in front of him. He has wings folded upon his back, paler in color and looking somewhat metallic.
-The fire on the floor is a continual flame.
-Creature: This cell holds Bunyant, a legion archon, the rearguard for the retreat that the forces of order made when ousted from the Bastion a decade ago. He was knocked unconscious and is held by a shackle of dimensional anchor by an ankle to the wall. His armor has been taken from him and is kept in area 11; if returned to him, or he is told where it is, he will fight with the party until he contemplates either of the Bore or the Chasm of Entropy (areas 9 or 12) whereupon he will sadly teleport away to rejoin his compatriots in Heaven. If questioned, he will speak plainly of the reason for his captivity (a hostage vaguely kept by Sonabusa, who mocks him from time to time) and ask to be freed. A simple dispel magic will release him, or otherwise 10 points of damage against hardness 10. Bunyant is uninterested in the PCs mission, and only wants his armor back. He will free Clefura, the erinyes devil next door, if possible, as they were colleagues in order back in the day, and are the only companion the other has to talk to. He will refer to the other prisoners as “colleagues” but will speak no further on it.
-L
-egion Archon (CR 7/6 wo armor)
-hp 76
-20b: Second Cell (CR 8)
-A solid stone door bars this cell, with a small barred window. No keyhole is evident.
+
+//Sitting cross-legged on the floor of the bare cell beyond is a tall, gray-skinned hairless man. He contemplates a small heatless fire springing up from the floor in front of him. He has wings folded upon his back, paler in color and looking somewhat metallic.//
+
+The fire on the floor is a [[[continual flame]]].
+
+**Creature:** This cell holds Bunyant, a legion archon, the rearguard for the retreat that the forces of order made when ousted from the Bastion a decade ago. He was knocked unconscious and is held by a [[[shackle of dimensional anchor]]] by an ankle to the wall. His armor has been taken from him and is kept in area 11; if returned to him, or he is told where it is, he will fight with the party until he contemplates either of the Bore or the Chasm of Entropy (areas 9 or 12) whereupon he will sadly teleport away to rejoin his compatriots in Heaven. If questioned, he will speak plainly of the reason for his captivity (a hostage vaguely kept by Sonabusa, who mocks him from time to time) and ask to be freed. A simple [[[dispel magic]]] will release him, or otherwise 10 points of damage against hardness 10. Bunyant is uninterested in the PCs mission, and only wants his armor back. He will free Clefura, the erinyes devil next door, if possible, as they were colleagues in order back in the day, and are the only companion the other has to talk to. He will refer to the other prisoners as “colleagues” but will speak no further on it.
+-----
+**[[[Legion Archon]]] (CR 7/6 wo armor)**
+**hp** 76
+-----
++ 20b: Second Cell (CR 8)
+//A solid stone door bars this cell, with a small barred window. No keyhole is evident.//
+
 If the window is looked through:
-A tall, gray-skinned hairless woman lies on the floor, crystalline blood seeping from bruises and cuts, her metallic wings laying limply nearby. A chain on her ankle links her to the wall, and she moans softly.
-This image is an illusion, created by Clefura the Erinyes, who was, like Bunyant and the nameless inevitable two doors down were captured when the forces of the Bastion were overthrown by the forces led by the yakshas under Sonabusa. The minor image (W-DC 17) created by Clefura masks her true appearance, a pale warrior clad in the entangling rope made from her hair.
-Creature: This cell holds the furious Erinyes Clefura, devilish compatriot of Bunyant, and captured and bereft of her weapons by her conquerors. If freed, she will ignore her rescuers unless they are in possession of either her sword and bow (in areas 5 and 11, respectively) whereupon she will fight to recover them; note
-23
-24
-that she fights with her fists at +14/+8 (1d4+5) or with scavenged weapons at the same bonuses. She wants her weapons back and will tear the place apart or die trying to do so, but is uninterested at reclaiming the Bastion, only wanting to get back to Hell and reclaim her infernal station. She will cooperate with Bunyant if it is convenient to do so, having no animosity towards the archon.
-E
-rinyes Devil (CR 8/7 wo weapons)
-hp 94
-Development: If the yakkhas see any of the escaped prisoners in the Great Hall, they will not hesitate to beg their kubera overlord to assist them!
-Purple Duck Note: If there are a lot of players in a grand melee in the Great Hall, the GM may consider letting players run Clefura or Bunyant to help speed play.
-20c: Third Cell
-A solid stone door bars this cell, with a small barred window. No keyhole is evident.
+
+//A tall, gray-skinned hairless woman lies on the floor, crystalline blood seeping from bruises and cuts, her metallic wings laying limply nearby. A chain on her ankle links her to the wall, and she moans softly.//
+
+This image is an illusion, created by Clefura the Erinyes, who was, like Bunyant and the nameless inevitable two doors down were captured when the forces of the Bastion were overthrown by the forces led by the yakshas under Sonabusa. The [[[minor image]]] (W-DC 17) created by Clefura masks her true appearance, a pale warrior clad in the entangling rope made from her hair.
+
+**Creature:** This cell holds the furious Erinyes Clefura, devilish compatriot of Bunyant, and captured and bereft of her weapons by her conquerors. If freed, she will ignore her rescuers unless they are in possession of either her sword and bow (in areas 5 and 11, respectively) whereupon she will fight to recover them; note that she fights with her fists at +14/+8 (1d4+5) or with scavenged weapons at the same bonuses. She wants her weapons back and will tear the place apart or die trying to do so, but is uninterested at reclaiming the Bastion, only wanting to get back to Hell and reclaim her infernal station. She will cooperate with Bunyant if it is convenient to do so, having no animosity towards the archon.
+-----
+**[[[Erinyes]]] Devil (CR 8/7 wo weapons)**
+**hp** 94
+-----
+**Development:** If the yakkhas see any of the escaped prisoners in the Great Hall, they will not hesitate to beg their kubera overlord to assist them!
+
+> **Purple Duck Note:** If there are a lot of players in a grand melee in the Great Hall, the GM may consider letting players run Clefura or Bunyant to help speed play.
+
++ 20c: Third Cell
+//A solid stone door bars this cell, with a small barred window. No keyhole is evident.//
+
 This cell is cold, dark and empty. There is no current occupant.
-20d: Fourth Cell (CR 9)
-A solid stone door bars this cell, with a small barred window. No keyhole is evident. The sound of a steady clank of chains comes from within.
-Creatures: A third outsider, a zelekhut inevitable is also imprisoned here, but has been driven to the brink of madness by its captivity, its mind broken by the sneering japes of its chaotic captors. It is chained to the walls of its cell by the chains of its own arm-appendages, and endlessly strains and pulls at them. The creature can no longer speak, but pleads with its eyes to be freed- even damaging one of its chains will allow it to pull free. This tortured zelekhut must make a DC 20 Will save every round or act as if confused.
-Z
-elekhut Inevitable (CR 9)
+
++ 20d: Fourth Cell (CR 9)
+//A solid stone door bars this cell, with a small barred window. No keyhole is evident. The sound of a steady clank of chains comes from within.//
+
+**Creatures:** A third outsider, a zelekhut inevitable is also imprisoned here, but has been driven to the brink of madness by its captivity, its mind broken by the sneering japes of its chaotic captors. It is chained to the walls of its cell by the chains of its own arm-appendages, and endlessly strains and pulls at them. The creature can no longer speak, but pleads with its eyes to be freed- even damaging one of its chains will allow it to pull free. This tortured zelekhut must make a DC 20 Will save every round or act as if confused.
+-----
+**Zelekhut Inevitable (CR 9)**
 (currently confused)
-hp 115
-Development: The zelekhut seeks nothing more than to kill as many of its tormentors as possible, and will use its locate creature ability to find the nearest dvarapala, likely in area 19; Makman will sense his enemies’ presence and come forth to do battle.
-Area 21: Seraglio
-To call this chamber opulent would not exactly apply. The furnishings are expensive and opulent, but there are incongruous touches, like a torture rack and an extensive set of implements in the west end, and what looks like a set of high trapezes above a small garden of miniature boreal plants in the east end. A fountain in the north wall dispenses varying shades of colored liquid, and there are several beds and tables in the center of the chamber. There are three beautiful doors in this room, the leftmost being red, the right blue, and the east door sable-and-gold.
+**hp** 115
+-----
+**Development:** The zelekhut seeks nothing more than to kill as many of its tormentors as possible, and will use its locate creature ability to find the nearest dvarapala, likely in area 19; Makman will sense his enemies’ presence and come forth to do battle.
+
++ Area 21: Seraglio
+//To call this chamber opulent would not exactly apply. The furnishings are expensive and opulent, but there are incongruous touches, like a torture rack and an extensive set of implements in the west end, and what looks like a set of high trapezes above a small garden of miniature boreal plants in the east end. A fountain in the north wall dispenses varying shades of colored liquid, and there are several beds and tables in the center of the chamber. There are three beautiful doors in this room, the leftmost being red, the right blue, and the east door sable-and-gold.//
+
 The magical fountain dispenses various vintages of wine, but one in ten times it is consumed from, the substance is the equivalent of elven absinthe or silvertongue (equal chance of either.) The door to the north can be easily passed through from this side without triggering the trap.
-Creatures: There is a 20% chance of Romulet or Chaneng being here, temporarily out of the favor of Sonabusa. Startled by the PCs presence, any lover here will quickly figure out their purpose and act accordingly, warning of Sonabusa’s wrath if they are bothered.
-Treasure: Three of the objects on the central tables are wands of chakra stimulation with 15, 20 and 15 charges each in them. They are colored red, blue, and black, and vibrate when activated.
-Area 21a: Chaneng’s Chamber
-This occupant of this chamber seems to be trying to recreate some vile level of the Abyss, with all manner of objects with which to inflict pain, paintings and sculptures of mind-searingly decadent acts, and a large armoire made of jet-black steel.
-The demonic objet-d’art are disgusting but harmless, the torture tools are well-made but unexceptional,
-25
-yielding 3 whips, 2 spiked chains, 3 kukri and at least 5 serviceable daggers. Two suits of leather could be put together, but would draw startled looks from nearly any sentient.
-Trap/Treasure: The locked (DC 20 Disable Device) armoire contains Chaneng’s poison and drug collection; 10 vials of brain rot, 8 bottles of hemlock, 12 bottles of bloodwine, and 24 vials of small centipede poison. All are lightly corked and there is a collection of drnking vessels, 12 in all, worth 10 gp each. The bottles are none too clean, and there is a 1 in 12 chance that, when handled, the handler will be exposed to the poison, though they do get a +2 bonus to their saving throw.
-Area 21b: Romulet’s Chamber
-The occupant of this room seems to be pining for open spaces and the hunt; the walls are painted sky blue and fancifully crafted and fletched arrows are mounted everywhere. A hammock hangs simply in the corner, a pile of metal plates or sheets beneath it.
+
+**Creatures:** There is a 20% chance of Romulet or Chaneng being here, temporarily out of the favor of Sonabusa. Startled by the PCs presence, any lover here will quickly figure out their purpose and act accordingly, warning of Sonabusa’s wrath if they are bothered.
+
+**Treasure:** Three of the objects on the central tables are [[[wand-of-chakra-stimulation|wands of chakra stimulation]]] with 15, 20 and 15 charges each in them. They are colored red, blue, and black, and vibrate when activated.
+
++ Area 21a: Chaneng’s Chamber
+//This occupant of this chamber seems to be trying to recreate some vile level of the Abyss, with all manner of objects with which to inflict pain, paintings and sculptures of mind-searingly decadent acts, and a large armoire made of jet-black steel.//
+
+The demonic objet-d’art are disgusting but harmless, the torture tools are well-made but unexceptional, yielding 3 whips, 2 spiked chains, 3 kukri and at least 5 serviceable daggers. Two suits of leather could be put together, but would draw startled looks from nearly any sentient.
+
+**Trap/Treasure:** The locked (DC 20 [[[Disable Device]]]) armoire contains Chaneng’s poison and drug collection; 10 vials of [[[brain rot]]], 8 bottles of [[[hemlock]]], 12 bottles of [[[bloodwine]]], and 24 vials of [[[small centipede poison]]]. All are lightly corked and there is a collection of drnking vessels, 12 in all, worth 10 gp each. The bottles are none too clean, and there is a 1 in 12 chance that, when handled, the handler will be exposed to the poison, though they do get a +2 bonus to their saving throw.
+
++ Area 21b: Romulet’s Chamber
+//The occupant of this room seems to be pining for open spaces and the hunt; the walls are painted sky blue and fancifully crafted and fletched arrows are mounted everywhere. A hammock hangs simply in the corner, a pile of metal plates or sheets beneath it.//
+
 This is the personal chamber of Romulet the bralani, where she spends odd moments away from her paramours.
-Treasure: The arrows are all beautiful and of masterwork quality, 8 in all. The metal plates are etched depictions of Romulet the bralani azata and her lover and Lord, Anseres the Purple. They are not particularly well done, and would fetch only a dozen gp for the lot.
-Development: If Romulet is shown the artistic plates of her and Anseres the Purple, she will break down and cry for 1d6 minutes, being completely helpless during this time
-Area 22: Sonabusa’s Demiplane
-The passage you enter is damp, and many tiny molds and fungi cling to the walls. You carefully navigate narrow stairs carved into the stone, probably after the initial building of the Bastion of Entropy. At the bottom of the stairs you are surprised to see a square chamber, walled by lush hedges, in which sits an unbelievably beautiful and voluptuous female with black skin, wearing a great deal of golden jewelry and little else. Served by the little green servitors from a multitude of plates and decanters, she has [modify if the party has already met Chaneng or Romulet] a darkly handsome demon and a beautiful airy azata by her sides. She smirks at you as you regard her from no more than 10 ft. away.
+
+**Treasure:** The arrows are all beautiful and of masterwork quality, 8 in all. The metal plates are etched depictions of Romulet the [[[bralani azata]]] and her lover and Lord, Anseres the Purple. They are not particularly well done, and would fetch only a dozen gp for the lot.
+
+**Development:** If Romulet is shown the artistic plates of her and Anseres the Purple, she will break down and cry for 1d6 minutes, being completely helpless during this time
+
++ Area 22: Sonabusa’s Demiplane
+//The passage you enter is damp, and many tiny molds and fungi cling to the walls. You carefully navigate narrow stairs carved into the stone, probably after the initial building of the Bastion of Entropy. At the bottom of the stairs you are surprised to see a square chamber, walled by lush hedges, in which sits an unbelievably beautiful and voluptuous female with black skin, wearing a great deal of golden jewelry and little else. Served by the little green servitors from a multitude of plates and decanters, she has [modify if the party has already met Chaneng or Romulet] a darkly handsome demon and a beautiful airy azata by her sides. She smirks at you as you regard her from no more than 10 ft. away.//
+
 Though this chamber exists exactly as it does on the map, it is currently the entrance for a demiplane created by Sonabusa, Gilded Ebony, the yakshini master of the Bastion of Entropy, with the minor artifact the Cyst of Life. The group cannot see or respond to the party, though Sonabusa can sense them at the entrance. The entrance detects very strongly of conjuration magic, as it is a pervasive create demiplane spell in effect. Entering the “chamber” moves the party to the hedge maze map, Sonabusa’s Demiplane: The Cyst of Life. If both of the lovers are with her, she will dispatch them to separately hunt down and engage the intruders, though she will stay where she is.
-The Hedge Maze
+-----
++ The Hedge Maze
 The environment is tropical and slightly misty, the floor of the maze is covered in semi-decayed vines and leaves. The hedge walls go up into mist 30 ft above to a ceiling identical to the floor 100 ft. above. The hedges are thick and wet, taking half damage from fire and regenerating from all but fire and cold damage at 5 hp/round; a hedge has hardness 2 and take 50 hp to cut through, and is immune to bludgeoning and piercing damage. The extradimensional plants are completely under Sonabusa’s will and cannot be controlled by anyone else.
-At (X): At these locations are placed proximity traps that cast summon nature’s ally V, from the following list, roll d6:
-1.
-dire boar
-2.
-dire wolf (1d3)
-3.
-giant wasp (1d3)
-4.
-owlbear
-5.
-rhinoceros
-6.
-satyr
-These invisible, magical traps are always placed just around a corner or perceived corner, require a DC 25 Perception check to detect and a DC 25 Disable Device to disable.
-26
-27
-At (S): This is where Sonabusa holds court, cavorting with her paramours and bossing yakkhas about. She is supremely confident, doubly protected by the Bastion of Entropy itself and the Cyst of Life with its unending demiplane. When she wishes or needs to discuss with her superiors she does so by using her telepathic bond spell-like power upon the kubera statue in area 15, but otherwise does as she wishes, fearing no demon or angel. She is served here by four elite yakkhas, and usually has both of her lovers by her side. Trays of delicacies and fine drink abound here, provided by her yakkha servitors from area 8.
-At (C): In this out of the way corner is the Cyst of Life, the artifact that allows Sonabusa to maintain her demiplane and further isolates her from the attentions of outside forces that wish to take over the Bastion.
-The Cyst of Life
+
+**At (X):** At these locations are placed proximity traps that cast [[[summon nature’s ally V]]], from the following list, roll d6:
+
+1. [[[dire boar]]]
+2. [[[dire wolf]]] (1d3)
+3. [[[giant wasp]]] (1d3)
+4. [[[owlbear]]]
+5. [[[rhinoceros]]]
+6. [[[satyr]]]
+
+These invisible, magical traps are always placed just around a corner or perceived corner, require a DC 25 [[[Perception]]] check to detect and a DC 25 [[[Disable Device]]] to disable.
+
+**At (S):** This is where Sonabusa holds court, cavorting with her paramours and bossing yakkhas about. She is supremely confident, doubly protected by the Bastion of Entropy itself and the Cyst of Life with its unending demiplane. When she wishes or needs to discuss with her superiors she does so by using her telepathic bond spell-like power upon the kubera statue in area 15, but otherwise does as she wishes, fearing no demon or angel. She is served here by four elite yakkhas, and usually has both of her lovers by her side. Trays of delicacies and fine drink abound here, provided by her yakkha servitors from area 8.
+
+**At (C):** In this out of the way corner is the Cyst of Life, the artifact that allows Sonabusa to maintain her demiplane and further isolates her from the attentions of outside forces that wish to take over the Bastion.
+
++ The Cyst of Life
 The “power source” of Sonabusa’s altered demi-dimension is an artifact/organism known to her inner circle as “The Cyst of Life”. It is contained within a 5 ft. diameter shell of gold leaf, a perfect dome containing a mere 20 lbs. of raw gold, if one were to take the time to crumple it all together (200 gp worth.) Though it is anchored with (golden) stakes, it can be easily lifted to gain access, bypassed with magic, or breached with a weapon (hardness 3, 5 hp.) The object within is obviously highly magical, appearing as a 3 ft. high, levitating, teardrop-shaped core of a tree, with the rings pulsating outward in a coruscation of colors. The unique lesser artifact radiates strong conjuration (creation) magic, has SR 20, and has an aura of fertility as all yakshas do. As it is made primarily of wood, it has hardness 5 and takes 100 hit points of damage before it is destroyed, though it has fast healing 5, as well. Semi-sentient and telepathic, it is bonded to Sonabusa and all of her servants, and can communicate with them whenever it wishes, at any distance, or other thinking beings that can see it.
-Its purpose, quite specifically, is to extend the duration of conjuration (creation) spells cast by its master indefinitely, and to bond those spells to the Material Plane, so that the results do not have the extraplanar quality. Simply put, summoned creatures or created demiplanes are considered native outsiders. The Cyst of Life and its generated demiplane cannot be accessed by plane shift or similar magic, and is further warded against entry by conjuration (teleportation) spells, though such spells can be used while within the Cyst. It likely has further, special creative powers that are unlocked with special rituals by Sonabusa, such as calling creatures to the Cyst to act as guardians. Once per day it can cast teleportation circle as a spell-like ability; this was incorporated by Sonabusa as an emergency escape route, if needed, and can be used by the PCs as their way out if they can coerce the Source into doing so, with a DC 23 Intimidate or Diplomacy check. Intimidation will depend on an actual, demonstrated ability to damage it, and Diplomacy will depend a great deal on the argument given, ie. taking Sonabusa’s paramours away will result in no further disruptive missions to retrieve them.
+
+Its purpose, quite specifically, is to extend the duration of conjuration (creation) spells cast by its master indefinitely, and to bond those spells to the Material Plane, so that the results do not have the extraplanar quality. Simply put, summoned creatures or created demiplanes are considered native outsiders. The Cyst of Life and its generated demiplane cannot be accessed by [[[plane shift]]] or similar magic, and is further warded against entry by conjuration (teleportation) spells, though such spells can be used while within the Cyst. It likely has further, special creative powers that are unlocked with special rituals by Sonabusa, such as calling creatures to the Cyst to act as guardians. Once per day it can cast [[[teleportation circle]]] as a spell-like ability; this was incorporated by Sonabusa as an emergency escape route, if needed, and can be used by the PCs as their way out if they can coerce the Source into doing so, with a DC 23 [[[Intimidate]]] or [[[Diplomacy]]] check. Intimidation will depend on an actual, demonstrated ability to damage it, and Diplomacy will depend a great deal on the argument given, ie. taking Sonabusa’s paramours away will result in no further disruptive missions to retrieve them.
 -----
 **[[[Advanced-creature|Advanced]]] [[[Yakka]]] Yakshas [4] (CR 3)**
 **hp** 25
