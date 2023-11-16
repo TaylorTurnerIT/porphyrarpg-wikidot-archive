@@ -1,7 +1,7 @@
 title:Legion Archon
 **Legion Archon (CR 7)**
 Medium [[[outsider]]] ([[[archon]]])
-**Init** 11; **Senses** [[[darkvision]]], [[[detect evil]]]; **Notice** 23
+**Init** 11; **Senses** [[[darkvision]]], [[[detect creature]]]; **Notice** 23
 **Aura** aura of menace (W-DC 17)
 __Defense__
 **AC** 25, flat-footed 24; **SR** 28
@@ -29,7 +29,7 @@ __Statistics__
 __Ecology__
 **Environment** Realms Beyond ([[[Seven Heavens]]])
 **Organization** solitary, pair, or squad (3–12)
-**Treasure Value**  standard (masterwork full plate, other treasure)
+**Treasure Value**  600 gp (masterwork full plate, other treasure)
 __Special Abilities__
 **Flames of Faith (Ex)** A legion archon can manifest a +1 [[[flaming burst]]] greatsword or +1 [[[flaming]]] javelin as a move-equivalent action. The legion archon’s sword vanishes if it leaves its hand, and its javelin vanishes after striking or missing its target.
 **Second Skin (Ex)** A legion archon is proficient in all forms of armor. It takes no reduction to its speed or any armor check penalties from wearing any sort of armor. Most legion archons wear full plate armor.
