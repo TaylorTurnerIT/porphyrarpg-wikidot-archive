@@ -1,0 +1,44 @@
+title:Azata, Raelis
+**Raelis (CR 10)**
+Large [[[outsider]]] ([[[azata]]])
+**Init** 18; **Senses** [[[darkvision]]]; **Notice** 26
+__Defense__
+**AC** 23, flat-footed 19; **SR** 27 
+(+4 Dex, +10 natural, -1 size)
+**HP** 115 (11d10+55)
+**Fort** +8, **Ref** +11, **Will** +9
+**DR** 10/[[[cold iron]]] or [[[hellstone]]]; **Immune** electricity, petrification, rune mastery; **Resist** cold 10, fire 10
+__Offense__
+**Speed** 50 ft., fly 120 ft.
+**Melee** 2 slams +19 (2d8+7)
+**Space** 10 ft.; **Reach** 10 ft.
+**Spell-Like Abilities (CL 12th; caster check +16)**
+Constant—[[[freedom of movement]]], [[[nondetection]]]
+At will—[[[alter self]]]
+3/day—[[[dimension door]]], [[[modify memory]]] (W-DC 17)
+1/day—[[[greater teleport]]] (self plus 50 lbs. of objects only), [[[plane shift]]] (W-DC 21)
+**Sorcerer Spells Known (CL 11th; caster check +15)**
+5th (4/day)—[[[seeming]]], [[[sending]]], [[[symbol of pain]]] (F-DC 20), [[[symbol of sleep]]] (W-DC 20)
+4th (7/day)—[[[confusion]]] (W-DC 18), [[[greater invisibility]]], [[[scrying]]] (W-DC 18)
+3rd (7/day)—[[[beast shape I]]], [[[explosive runes]]] (R-DC 18), [[[glyph of warding]]] (R-DC 18), [[[haste]]], [[[lightning bolt]]] (R-DC 17), [[[sepia snake sigil]]] (R-DC 18), [[[suggestion]]] (W-DC 17)
+2nd (7/day)—[[[detect thoughts]]] (W-DC 16), [[[hypnotic pattern]]] (W-DC 16), [[[invisibility]]], [[[scorching ray]]], [[[see invisible]]]
+1st (7/day)—[[[erase]]], [[[feather fall]]], [[[hypnotism]]], [[[silent image]]] (Wd-DC 15), [[[ventriloquism]]] (Wd-DC 15)
+0 (at will)—[[[dancing lights]]], [[[detect magic]]], [[[detect poison]]], [[[light]]], [[[mage hand]]], [[[magic glyph]]], [[[message]]], [[[prestidigitation]]], [[[read magic]]]
+__Statistics__
+**Str** 24, **Dex** 19, **Con** 20, **Int** 18, **Wis** 15, **Cha** 19
+**Base Atk** +11; **CMB** +19; **CMD** 33
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Initiative]]], [[[Improved Unarmed Strike]]], [[[Power Attack]]], [[[Weapon Focus]]] (slam)
+**Skills** [[[Acrobatics]]] +18, [[[Deception]]] +18, [[[Knowledge]]] (geography) +18, [[[Knowledge]]] (history) +18, [[[Knowledge]]] (planes) +18, [[[Perception]]] +16, [[[Profession]]] (orator) +16, [[[Spellcraft]]] +18, [[[Stealth]]] +18, [[[Use Magic Device]]] +18
+**Languages** Celestial, Common, Draconic, Infernal; [[[truespeech]]]
+**SQ** rune mastery, word caller
+__Ecology__
+**Environment** Realms Beyond ([[[Isle of Fortune]]])
+**Organization** solitary, pair, or band (3-6)
+**Treasure Value** 5,450 gp
+__Special Abilities__
+**Rune Mastery (Ex)** Raelises add explosive runes, glyph of warding, sepia snake sigil, symbol of pain, and symbol of sleep to their list of spells known and increase these spells' DCs by 1. Additionally, raelises are immune to these spells.
+**Spells (Cha)** Raelises casts spells as 11th-level oracles.
+**Word Caller (Su)** Raelises sense the presence and basic topics of any books, scrolls, or other writings. As a standard action, they can read 100 pages of nonmagical writing, or read one scroll as if with read magic. These abilities' range is 50 feet.
+
+Formed from the souls of authors, artists, and storytellers, raelises travel to the farthest corners of the planes searching for epic stories, poems, and simple tall tales.
