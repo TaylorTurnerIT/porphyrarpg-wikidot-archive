@@ -1,0 +1,29 @@
+title:Margoyle
+**Margoyle (CR 5)**
+Medium [[[monstrous humanoid]]] ([[[earth]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 20
+__Defense__
+**AC** 18, flat-footed 16 
+(+2 Dex, +6 natural)
+**HP** 69 (6d10+36)
+**Fort** +6; **Ref** +7; **Will** +4
+**DR** 10/magic
+__Offense__
+**Speed** 40 ft., fly 60 ft.
+**Melee** 2 claws +9 (1d6+3), bite +9 (1d6+3), gore +9 (1d6+3)
+**Special Attacks** [[[attacks]]] (magic)
+__Statistics__
+**Str** 17, **Dex** 15, **Con** 19, **Int** 8, **Wis** 12, **Cha** 8
+**Base Atk** +6; **CMB** +9; **CMD** 21
+**Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Acrobatics]]]),[[[ Toughness]]]
+**Skills** [[[Acrobatics]]] +12, [[[Perception]]] +10, [[[Stealth]]]  +11
+**Languages** Common, Terran
+**SQ** [[[camouflage]]], [[[freeze]]]
+__Ecology__
+**Environment** marine, ruins, underground
+**Organization** solitary, pair, or wing (1–2 margoyles and 4–6 gargoyles)
+**Treasure Value** 1,550 gp
+
+A margoyle is a slightly larger version of the standard gargoyle. It is meaner, eviler, and deadlier than the normal gargoyle. Margoyles are most often encountered in subterranean regions and often have a pack of gargoyles with them. In such cases, the margoyle is looked upon as the master or leader of the group.
+
+Several different varieties of gargoyles exist, and each is detailed below. For all their differences, they do share some common traits. They prefer to remain still and then suddenly attack or dive into their prey. Green guardians attempt to hold their victims and then fly off with them. A group of margoyles and/or gargoyles works in unison to bring down their opponents.
