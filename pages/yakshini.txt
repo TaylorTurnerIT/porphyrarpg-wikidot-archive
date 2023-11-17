@@ -1,0 +1,41 @@
+title:Yaksha, Yakshini
+**Yakshini (CR 11)**
+Medium [[[outsider]]] ([[[yaksha]]])
+**Init** 19; **Senses** [[[darkvision]]], [[[detect magic]]], [[[goldsense]]]; **Notice** 33
+**Aura** fertility (30 ft.)
+__Defense__
+**AC** 25, flat-footed 19; **SR** 31
+(+5 Dex, +1 Dodge, +9 natural)
+**HP** 133 (14d10+56); **regeneration** 5 ([[[cold iron]]])
+**Fort** +8, **Ref** +14, **Will** +13
+**DR** 10/[[[cold iron]]]; **Immune** acid, disease, paralysis, petrification, sleep effects; **Resist** fire 10, electricity 10
+__Offense__
+**Speed** 40 ft., fly 60 ft.
+**Melee** 2 slams +18 (1d8+4 plus 1d3 Wisdom drain), bite +18 (1d6+4 plus 1d6 [[[bleed]]])
+***Special Attacks** wisdom drain
+**Spell-like Abilities (CL 14th; caster check +20)**
+At will—[[[detect magic]]], [[[charm animal]]] (W–DC 17), [[[speak with animals]]]
+3/day—[[[summon nature’s ally IV]]], [[[tree shape]]]
+1/day—[[[greater teleport]]] (self plus 50 lbs. of objects only), summon (level 4, 1d4 dvarapala, 45%, or 1 yakshini 20%)
+**Spells Known (CL 14th; caster check +20)**
+7th (3/day)—joyful rapture, waves of ecstasy (W-DC 23)
+6th (6/day)—geas/quest, mass suggestion (W-DC 22)
+5th (7/day)—major creation, secret chest, telepathic bond
+4th (7/day)—communal nondetection, dimension door, locate creature, stoneskin
+3rd (7/day)—deep slumber (W-DC 19), dispel magic, minor dream, seek thoughts (W- DC 19)
+2nd (8/day)—communal protection from law, commune with birds, glitterdust (W-DC 18), invisibility, unnatural lust (W-DC 18)
+1st (8/day)—charm person (W-DC 17), disguise self, polypurpose panacea, see alignment, unseen servant
+0th (at will)—arcane mark, bleed, detect poison, ghost sound, mage hand, mending, message, read magic, prestidigitation
+Statistics
+Str 18, Dex 20, Con 18, Int 16, Wis 18, Cha 22
+Base Atk +14; CMB +18; CMD 33 Feats AlertnessB, Combat Reflexes, Dodge, Expanded Arcana, Great Fortitude, Iron Will, Improved InitiativeB, Skill Focus (Fly), Weapon Focus (bite)
+Skills Appraise +20, Bluff +23, Fly +12, Knowledge (nature, planes) +20, Perception +23, Perform (any two) +23, Sense Motive +23, Spellcraft +20
+Languages Common, Protean; truespeech; speak with animals
+ECOLOGY
+Environment planes (Realms Beyond)
+Organization solitary, pair or circle (3-5)
+Treasure double
+SPECIAL ABILITIES
+Fertility Aura (Su) Manifestations of fecundity and growth, yakshini radiate fertility in a 30 ft. radius, within which all living beings receive +1 to Fortitude saves, and all spells that do not deal hit point or ability score damage are treated as though modified by the Empower Spell metamagic feat. This aura can be suppressed or activated by the yakshini as a swift action.
+Embodiments of fecundity and wealth, world-wandering yakshini seek to spread their passion about both, whether following personal goals of advice, influence and meddling, or on missions placed indolently upon them by their kubera masters. They take up and abandon causes with ease, though they always have a soft spot for animals, children, and shiny agglomerations of wealth. Though often appearing as exaggeratedly voluptuous women with shining black skin, shining eyes and valuable decorations, yakshini can sometimes appear as strong, handsome men- they prefer a female form to distance themselves from their years of grudging servitude as dvarapalas. Just as likely to be found advising wealthy lords on building vast, gaudy palaces and temples as wandering a beleaguered forest, the ire of a yakshini is a terrible thing to behold, and woe betide those that insult one, or harm any in her care.
+In combat, yakshini rely on their vast magical powers, and usually have enlisted a group of admirers as bearers of their goods and impromptu protectors- though they need little protecting. If a yakshini physically attacks, the results are savage and swift, reducing victims to bleeding, drooling slaves. All yakshini have true names that are used when in Golden Alaka, but travel under flattering nicknames when on the Material plane.
