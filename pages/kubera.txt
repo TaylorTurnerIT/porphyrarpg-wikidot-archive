@@ -11,18 +11,16 @@ __Defense__
 **DR** 10/cold iron; **Immune** acid, disease, paralysis, petrification, sleep effects; **Resist** fire 10, electricity 10
 __Offense__
 **Speed** 40 ft., fly 40 ft.
-
-
-Melee +1 greatclub +30/+25/+20/+15 (3d8+13) or 2 slams +28 (2d8+8 plus curse)
-Space 15 ft., Reach 15 ft.
-Special Attacks curse of delights, shower of coins
-Spell-like Abilities (CL 17th; concentration +24)
-Constant—detect magic, feather fall, [[[see invisible]]], stone shape
-At will—alter self, cure serious wounds, enlarge person (F- DC 20), invisibility, enlarge/reduce person (F-DC 20), scrying (W-DC 22)
-5/day—animate objects, chaos hammer (W-DC 21), major creation, wall of thorns
-3/day—dispel evil, dispel good, dispel law (W-DC 22), plane shift, wall of stone
-1/day—gate, mass charm monster (W–DC 25), summon nature’s ally IX, wish
-Statistics
+**Melee** //+1 greatclub// +30/+25/+20/+15 (3d8+13) or 2 slams +28 (2d8+8 plus curse)
+**Space** 15 ft., **Reach** 15 ft.
+**Special Attacks** curse of delights, shower of coins
+**Spell-like Abilities (CL 17th; caster check +24)**
+Constant—[[[detect magic]]], [[[feather fall]]], [[[see invisible]]], [[[stone shape]]]
+At will—[[[alter self]]], [[[cure serious wounds]]], [[[enlarge person]]] (F-DC 18), [[[invisibility]]], [[[reduce person]]] (F-DC 18), [[[scrying]]] (W-DC 21)
+5/day—[[[animate objects]]], [[[detonate]]] (W-DC 21), [[[major creation]]], [[[wall of thorns]]]
+3/day—[[[dispel outsider]]] (W-DC 22), [[[plane shift]]], [[[wall of stone]]]
+1/day—[[[gate]]], [[[mass-spell|mass]]] [[[charm monster]]] (W–DC 21), [[[summon nature’s ally IX]]], [[[wish]]]
+__Statistics__
 Str 26, Dex 20, Con 24, Int 22, Wis 22, Cha 25
 Base Atk +22; CMB +32; CMD 37
 Feats AlertnessB, Awesome Blow, Cleave, Great Fortitude, Greater Grapple, Improved Unarmed Strike, Improved Bull Rush, Improved Grapple, Improved InitiativeB, Iron Will, Power Attack, Toughness, Weapon Focus (greatclub)
