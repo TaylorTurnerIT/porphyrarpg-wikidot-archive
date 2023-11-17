@@ -10,7 +10,7 @@ __Defense__
 **DR** 10/cold iron; **Immune** acid, disease, paralysis, petrification, sleep; **Resist** fire 10, electricity 10
 __Offense__
 **Speed** 30 ft.
-**Melee** //+1 heavy mace/// +15/+10 (2d6+8)
+**Melee** //+1 heavy mace// +15/+10 (2d6+8)
 **Space** 10 ft. **Reach** 10 ft.
 **Special Attacks** breath weapon (30 ft. line, 6d6 acid damage; R-DC 19 for half; usable once every 1d4 rounds)
 **Spell-like Abilities (CL 10th; caster check +14)**
@@ -28,7 +28,7 @@ __Statistics__
 __Ecology__
 **Environment** Realms Beyond ([[[Golden Alaka]]])
 **Organization** solitary, pair, or group (4-12)
-**Treasure Value** 1,000 gp (///+1 heavy mace//, masterwork scale mail)
+**Treasure Value** 1,000 gp (//+1 heavy mace//, masterwork scale mail)
 __Special Abilities__
 **Dedicated Guardian (Ex)** In the area in which the dvarapala is a guardian, (a palace, riverbank, valley, etc.) it treats that place as favored terrain, as the ranger class ability; this grants a +2 bonus to initiative checks, [[[Perception]]], [[[Stealth]]] and [[[Survival]]] checks while it is in this area. This bonus is lost if the dvarapala moves out of the area designated.
 
