@@ -1,0 +1,39 @@
+title:Yaksha, Kubera
+**Kubera (CR 18)**
+Huge [[[outsider]]] ([[[yaksha]]])
+**Init** 19; **Senses** [[[darkvision]]], [[[detect magic]]], [[[goldsense]]], [[[see invisible]]]; **Notice** 43
+**Aura** fertility (30 ft.)
+__Defense__
+**AC** 29, flat-footed 24; **SR** 36
+(+5 Dex, +16 natural, -2 size)
+**HP** 297 (22d10+176); [[[fast healing]]] 5
+
+
+Fort +22, Ref +11, Will +21
+DR 10/lawful and cold iron; Immune acid, disease, paralysis, petrification, sleep effects; Resist fire 10, electricity 10; SR 29
+Offense
+Speed 40 ft., fly 40 ft. (average)
+Melee +1 greatclub +30/+25/+20/+15 (3d8+13) or 2 slams +28 (2d8+8 plus curse)
+Space 15 ft., Reach 15 ft.
+Special Attacks curse of delights, shower of coins
+Spell-like Abilities (CL 17th; concentration +24)
+Constant—detect magic, feather fall, [[[see invisible]]], stone shape
+At will—alter self, cure serious wounds, enlarge person (F- DC 20), invisibility, enlarge/reduce person (F-DC 20), scrying (W-DC 22)
+5/day—animate objects, chaos hammer (W-DC 21), major creation, wall of thorns
+3/day—dispel evil, dispel good, dispel law (W-DC 22), plane shift, wall of stone
+1/day—gate, mass charm monster (W–DC 25), summon nature’s ally IX, wish
+Statistics
+Str 26, Dex 20, Con 24, Int 22, Wis 22, Cha 25
+Base Atk +22; CMB +32; CMD 37
+Feats AlertnessB, Awesome Blow, Cleave, Great Fortitude, Greater Grapple, Improved Unarmed Strike, Improved Bull Rush, Improved Grapple, Improved InitiativeB, Iron Will, Power Attack, Toughness, Weapon Focus (greatclub)
+Skills Appraise +31, Bluff +32, Diplomacy +39, Fly +23, Intimidate +29, Knowledge (engineering, nature, planes, religion) +31, Perception +33, Perform (any) +29, Sense Motive +33
+Languages Common, Abyssal, Celestial, Protean; truespeech; telepathy 100 ft.
+Ecology
+Environment planes (Realms Beyond)
+Organization solitary or pair
+Treasure double (+1 greatclub, bag of holding type IV, other treasure)
+Special Abilities
+Curse of Delights (Su) Slam–contact; save Will DC 25; frequency 1 day; effect 2 Int drain, gain 1 Cha.
+Fertility Aura (Su) Manifestations of fecundity and growth, kubera radiate fertility in a 30 ft. radius, within which all living beings receive +1 to Fortitude saves, and all spells that do not deal hit point or ability score damage are treated as though modified by the Empower Spell metamagic feat. This aura can be suppressed or activated by the yakshini as a swift action.
+Shower of Coins (Su) Three times per day as a standard action, a kubera can open its ever-present bag of gold and cause coins to rain down in a 10-foot high, 40-foot radius cylinder centered on the kubera, dealing 15d6 points of bludgeoning damage (Reflex DC 20 for half). This attack does not harm the kubera, and all those who take damage from the shower must make a DC 20 Will save or scoop up coins (2d20 per round) instead of taking an action ( as if stunned) until the save is made. This is a mind-affecting effect. Both saves are Charisma-based.
+Kubera are the taskmasters of the yakshas, given the job of redistributing the wealth of the Multiverse and assuring the proper fertility of whatever region of reality they see fit to observe. Though possessed of considerable martial might, kubera are more reluctant administrators than warriors, and count on their usefulness to the universe as protection. They are great hedonists, enjoying all that reality has to offer when they can get a moment to themselves, and a mortal that can bring a new experience to a kubera is likely to be well rewarded. Kubera possess a great deal of jumbled knowledge, gleaned from a myriad of negotiations with all manner of benign and fiendish outsiders, and some come to Golden Alaka or attend a rare visitation of a beautiful temple on the Material Plane to consult with a kubera.
