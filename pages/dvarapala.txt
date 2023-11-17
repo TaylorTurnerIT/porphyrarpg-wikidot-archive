@@ -17,7 +17,7 @@ __Offense__
 Constant—[[[detect magic]]], [[[see invisible]]]
 At will—[[[augury]]], [[[cause fear]]] (W-DC 14), [[[remove fear]]]
 3/day—[[[dispel magic]]], [[[dimension door]]]
-1/day—[[[contagion]]] ([[[leprosy]]]; F-DC 17), [[[remove disease]]], [[[stoneskin]]]
+1/day—[[[contagion]]] ([[[disease|leprosy]]]; F-DC 17), [[[remove disease]]], [[[stoneskin]]]
 __Statistics__
 **Str** 20, **Dex** 16, **Con** 20, **Int** 14, **Wis** 16, **Cha** 18
 **Base Atk** +9; **CMB** +15; **CMD** 28 
