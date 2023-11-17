@@ -6,7 +6,7 @@ Huge [[[outsider]]] ([[[yaksha]]])
 __Defense__
 **AC** 29, flat-footed 24; **SR** 36
 (+5 Dex, +16 natural, -2 size)
-**HP** 297 (22d10+176); [[[fast healing]]] 5
+**HP** 319 (22d10+198); [[[fast healing]]] 5
 **Fort** +16, **Ref** +18, **Will** +21
 **DR** 10/cold iron; **Immune** acid, disease, paralysis, petrification, sleep effects; **Resist** fire 10, electricity 10
 __Offense__
@@ -23,9 +23,9 @@ At will—[[[alter self]]], [[[cure serious wounds]]], [[[enlarge person]]] (F-D
 __Statistics__
 **Str** 26, **Dex** 20, **Con** 24, **Int** 22, **Wis** 22, **Cha** 25
 **Base Atk** +22; **CMB** +32; **CMD** 37
-**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (greatclub)
+**Feats** [[[Boar Style]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (greatclub)
 
-2
+
 
 
 Skills Appraise +31, Bluff +32, Diplomacy +39, Fly +23, Intimidate +29, Knowledge (engineering, nature, planes, religion) +31, Perception +33, Perform (any) +29, Sense Motive +33
