@@ -1,13 +1,13 @@
 title:Yaksha, Kubera
 **Kubera (CR 18)**
 Huge [[[outsider]]] ([[[yaksha]]])
-**Init** 19; **Senses** [[[darkvision]]], [[[detect magic]]], [[[goldsense]]], [[[see invisible]]]; **Notice** 43
+**Init** 19; **Senses** [[[darkvision]]], [[[detect magic]]], [[[goldsense]]], [[[see invisible]]]; **Notice** 41
 **Aura** fertility (30 ft.)
 __Defense__
 **AC** 29, flat-footed 24; **SR** 36
 (+5 Dex, +16 natural, -2 size)
 **HP** 319 (22d10+198); [[[fast healing]]] 5
-**Fort** +16, **Ref** +18, **Will** +21
+**Fort** +16, **Ref** +20, **Will** +21
 **DR** 10/cold iron; **Immune** acid, disease, paralysis, petrification, sleep effects; **Resist** fire 10, electricity 10
 __Offense__
 **Speed** 40 ft., fly 40 ft.
@@ -24,16 +24,15 @@ __Statistics__
 **Str** 26, **Dex** 20, **Con** 24, **Int** 22, **Wis** 22, **Cha** 25
 **Base Atk** +22; **CMB** +32; **CMD** 37
 **Feats** [[[Boar Style]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (greatclub)
+**Skills** [[[Acrobatics]]] + 30, [[[Autohypnosis]]] +31, [[[Deception]]] +32, [[[Diplomacy]]] +32, [[[Intimidate]]] +33, [[[Knowledge]]] (engineering) +31, [[[Knowledge]]] (nature) +31, [[[Knowledge]]] (planes) +31, [[[Knowledge]]] (religion) +31, [[[Perception]]] +31, [[[Profession]]] (performer) +31, [[[Sense Motive]]] +31
+**Languages** Common, Abyssal, Celestial, Protean; [[[truespeech]]]; [[[telepathy]]]
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Golden Alaka]]])
+**Organization** solitary or pair
+**Treasure Value** 
 
+double (+1 greatclub, bag of holding type IV, other treasure)
 
-
-
-Skills Appraise +31, Bluff +32, Diplomacy +39, Fly +23, Intimidate +29, Knowledge (engineering, nature, planes, religion) +31, Perception +33, Perform (any) +29, Sense Motive +33
-Languages Common, Abyssal, Celestial, Protean; truespeech; telepathy 100 ft.
-Ecology
-Environment planes (Realms Beyond)
-Organization solitary or pair
-Treasure double (+1 greatclub, bag of holding type IV, other treasure)
 Special Abilities
 Curse of Delights (Su) Slam–contact; save Will DC 25; frequency 1 day; effect 2 Int drain, gain 1 Cha.
 Fertility Aura (Su) Manifestations of fecundity and growth, kubera radiate fertility in a 30 ft. radius, within which all living beings receive +1 to Fortitude saves, and all spells that do not deal hit point or ability score damage are treated as though modified by the Empower Spell metamagic feat. This aura can be suppressed or activated by the yakshini as a swift action.
