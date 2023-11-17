@@ -7,11 +7,11 @@ __Defense__
 **AC** 29, flat-footed 24; **SR** 36
 (+5 Dex, +16 natural, -2 size)
 **HP** 297 (22d10+176); [[[fast healing]]] 5
-**Fort** +14, **Ref** +18, **Will** +21
+**Fort** +16, **Ref** +18, **Will** +21
 **DR** 10/cold iron; **Immune** acid, disease, paralysis, petrification, sleep effects; **Resist** fire 10, electricity 10
 __Offense__
 **Speed** 40 ft., fly 40 ft.
-**Melee** //+1 greatclub// +30/+25/+20/+15 (3d8+13) or 2 slams +28 (2d8+8 plus curse)
+**Melee** //+1 greatclub// +30/+30/+25/+25 (3d8+13) or unarmed strikes +28/+28/+23/+23 (4d8+8 plus curse)
 **Space** 15 ft., **Reach** 15 ft.
 **Special Attacks** curse of delights, shower of coins
 **Spell-like Abilities (CL 17th; caster check +24)**
@@ -21,9 +21,13 @@ At will—[[[alter self]]], [[[cure serious wounds]]], [[[enlarge person]]] (F-D
 3/day—[[[dispel outsider]]] (W-DC 22), [[[plane shift]]], [[[wall of stone]]]
 1/day—[[[gate]]], [[[mass-spell|mass]]] [[[charm monster]]] (W–DC 21), [[[summon nature’s ally IX]]], [[[wish]]]
 __Statistics__
-Str 26, Dex 20, Con 24, Int 22, Wis 22, Cha 25
-Base Atk +22; CMB +32; CMD 37
-Feats AlertnessB, Awesome Blow, Cleave, Great Fortitude, Greater Grapple, Improved Unarmed Strike, Improved Bull Rush, Improved Grapple, Improved InitiativeB, Iron Will, Power Attack, Toughness, Weapon Focus (greatclub)
+**Str** 26, **Dex** 20, **Con** 24, **Int** 22, **Wis** 22, **Cha** 25
+**Base Atk** +22; **CMB** +32; **CMD** 37
+**Feats** [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Power Attack]]], [[[Toughness]]], [[[Weapon Focus]]] (greatclub)
+
+2
+
+
 Skills Appraise +31, Bluff +32, Diplomacy +39, Fly +23, Intimidate +29, Knowledge (engineering, nature, planes, religion) +31, Perception +33, Perform (any) +29, Sense Motive +33
 Languages Common, Abyssal, Celestial, Protean; truespeech; telepathy 100 ft.
 Ecology
