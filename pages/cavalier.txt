@@ -54,6 +54,7 @@ You can challenge an opponent a number of times per day equal to 3 + your cavali
 * **AC:** The mount gains as bonus to its natural armor as listed in the cavalier class chart.
 * **HD/HP:** The mount is treated as having the same Hit Dice as the cavalier. It possesses half the hit points of the cavalier modified by its Constitution modifier. 
 * **BAB:** The mount possesses the same Base Atk Bonus as its cavalier. 
+* **Feats:** The mount gains feats according to its HD as listed above.
 * **Skills:** The mount gains 2 skill points per HD and treats the following skills as class skills: [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Perception]]] (Wis), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis). Additionally, in place of a skill rank a mount may be trained an animal trick from the [[[Handle Animal]]] skill. Mounts may also be trained normally by the cavalier.
 
 You do not take an armor check penalty on [[[Ride]]] checks while riding your mount. The mount is always considered combat trained and is proficient in armor (barding).
