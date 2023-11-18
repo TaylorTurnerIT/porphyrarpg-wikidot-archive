@@ -1,42 +1,39 @@
 title:Ioun Remnant
-Ioun Remnant (CR 7)
-Diminuitive construct
-Init +3; Senses darkvision 60 ft., low-light vision; Perception +3
-Aura rainbow pattern (20 ft., W-DC 20)
-D
-efense
-AC 21, flat-footed 17
+**Ioun Remnant (CR 7)**
+Diminutive [[[construct]]]
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 13
+**Aura** rainbow pattern (20 ft., W-DC 20)
+__Defense__
+**AC** 21, flat-footed 17; [[[all-around vision]]]
 (+3 Dex, +4 natural, +4 size)
-hp 82 (15d10)
-Fort +3; Ref +6, Will +6
-DR 5/adamantine and bludgeoning; Immune construct traits, magic
-Defensive Abilities all-around vision
-O
-ffense
-Speed 30 ft., fly 50 ft.
-Ranged 8 ioun rays +22 (special; see below)
-Space 1 ft.; Reach 0 ft.
-Special Attacks suggestion
-R
-ay Stone Components
-•
-Clear Spindle: 4d6 nonlethal
-•
-Dull Grey: 2d6 piercing
-•
-Dusty Rose Prism: armor gains the broken condition [magic armor gets a DC 20 Fort save to negate]
-•
-Pink and Green Sphere: 1d2 Charisma damage (Will 20 negates)
-E
-ffect Stone Component
-•
-Pale Lavender Ellipsoid: absorbs spells 4th level or lower; can absorb 10 more levels
-S
-tatistics
-Str 6, Dex 16, Con —, Int —, Wis 16, Cha 16
+**HP** 82 (15d10)
+**Fort** +5, **Ref** +8, **Will** +8
+**DR** 5/adamantine and bludgeoning; **Immune** construct traits, magic
+**Defensive Abilities** [[[all-around vision]]]
+__Offense__
+**Speed** 30 ft., fly 50 ft.
+**Ranged** 8 ioun rays +22 (special; see below)
+**Space** 1 ft.; **Reach** 0 ft.
+**Special Attacks** suggestion
+**Ray Stone Components**
+* //Clear Spindle:// 4d6 nonlethal
+* //Dull Grey:// 2d6 piercing
+* //Dusty Rose Prism:// armor gains the [[[broken]]] condition [magic armor gets a DC 20 Fort save to negate]
+* //Pink and Green Sphere:// 1d2 Charisma damage (W-DC 20 negates)
+**Effect Stone Component**
+* //Pale Lavender Ellipsoid:// absorbs spells 4th level or lower; can absorb 10 more levels
+**Statistics**
+**Str** 6, **Dex** 16, **Con** —, **Int** —, **Wis** 16, **Cha** 16
+
+
 Base Atk +15; CMB +9; CMD 22 (can’t be tripped)
 Languages telepathy 100 ft.
 SQ domancy
+__Ecology__
+**Environment** ruins
+**Organization** solitary
+**Treasure Value** 0-8 ioun stones
+
 S
 pecial Abilities
 Dormancy (Ex) When an ioun remnant has been deprived of its eight ioun stones it rests as a single crystal globe in a dormant state. While in this state it acts as a cursed crystal hypnosis ball and uses its power to implant the suggestion in the minds of others to recover eight ioun stones and bring them to it. Once there are eight or more ioun stones within 100 ft., the ioun remnant may instantly take control of all such ioun stones and come to life again.
@@ -85,3 +82,54 @@ If affected by an anti-magic effect, the ioun remnant must make a Fortitude save
 Rainbow Pattern (Su) The continual and scintillating orbits of an ioun remnant’s revolving stones create a rainbow pattern effect (Will negates DC 20). The effect is always centered on the ioun remnant itself. The save DC is Charisma-based.
 Scrying (Su) At will, an ioun remnant may scry.
 Suggestion (Su) Whether dormant or active, an ioun remnant may use its central stone to implant a suggestion (Will save DC 20) once per round. The suggestion is delivered telepathically and is therefore not language-dependant.
+
+Scholars have long posited that lithic intelligences,
+those composed of stone or crystal, have
+established civilizations past and present, existing
+alongside our own. Th e oreads, and perhaps the
+dwarves, as well, have legends about the ‘crystal
+ancients’ and their geode kingdoms in the ground.
+Hardly believable to surface people are the stories
+that these crystalline sentients created automatons
+of their own- to protect their demesnes while
+they were otherwise dormant, asleep to the stones
+of organic beings.
+Foremost and most fearsome are the Remnants,
+powered and armed by magical ioun stones,
+those most desired of personal magic items. Th ey are
+named ‘remnants’ by organics, as they are the most animate
+remains of the crystal ancients’ society. Th at ioun
+stones are so intrinsic to the remnants’ existence gives
+strong evidence to the origin of such items- or perhaps
+the stone beings are more adaptable to outside conditions
+that we give them credit. Th e ioun remnants act
+as guardians and protectors of deep ruins, repositories of
+ancient knowledge, or as mobile war machines of inventive
+and unscrupulous wizard-plunderers.
+In any case, ioun remnants appear as a group of eight
+levitating ioun stones circling a central crystal globe,
+the whole arrangement emitting a rainbow pattern with
+the corresponding eff ects. Th e mobile construct patrols
+a programmed area, and follows complex instructions
+for milennia, to the point of rearming itself if deprived
+of the ioun stones it needs to be animate. Th ey do
+not reason or negotiate, and only those who know the
+particular language and formulae can alter their orders,
+though the remnant itself will communicate to implant
+suggestions as it has been instructed. With its scrying
+power, an ioun remnant can monitor an entire dungeon
+complex, and has been frequently know to do so, to
+would-be archaeologist’s dismay.
+ConsTruCTIon
+Much like ioun stones, solid information on the construction
+of this wondrous construct have been lost to
+the ages. All attempts at creating a controllable ioun
+remnant has resulted in failure and the death of the
+craftsman who challenged fate on this matter.
+on porphyra
+Ioun remnants were the special bodyguards of the
+Elemental Lords, and some still remain in the fastness
+of hidden elemental strongholds. Th eir construction
+predates Th e Calling and some argue it even predates the
+Elemental Lords. Most often ioun remanants are now
+encountered in the ruins of the old world.
