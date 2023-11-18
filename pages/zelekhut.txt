@@ -1,27 +1,24 @@
 title:Zelekhut
-Zelekhut (CR 9)
-Large outsider (inevitable)
-Init +9; Senses darkvision 60 ft., low-light vision, true seeing; Notice 30
-D
-efense
-AC 24, flat-footed 18
+**Zelekhut (CR 9)**
+Large [[[outsider]]] ([[[inevitable]]])
+**Init** 19; **Senses** [[[darkvision]]], [[[true seeing]]]; **Notice** 30
+__Defense__
+**AC** 24, flat-footed 18; **SR** 27
 (+5 Dex, +1 dodge, +9 natural, –1 size)
-hp 115 (10d10+60); regeneration 5 (quicksilver)
-Fort +10, Ref +10, Will +10
-DR 10/quicksilver; Defensive Abilities constructed; SR 20
-O
-ffense
-Speed 50 ft., fly 60 ft.
-Melee 2 chains +17 (2d6+7 plus 1d6 electricity and trip)
-Space 10 ft.; Reach 10 ft.
-Special Attacks attacks (lawful)
-Spell-Like Abilities (CL 10th; caster check +13)
-Constant—true seeing
-At will—distant sense, dimensional anchor, dispel magic, fear (W-DC 17), hold person (W-DC 16), locate creature
-3/day—hold monster (W-DC 18), mark of justice
-1/week—lesser geas (W-DC 17)
-S
-tatistics
+**HP** 115 (10d10+60); [[[regeneration]]] 5 ([[[mercurial]]])
+**Fort** +10, **Ref** +12, **Will** +6
+**DR** 10/[[[mercurial]]]; **Defensive Abilities** constructed
+__Offense__
+**Speed** 50 ft., fly 60 ft.
+**Melee** 2 chains +17 (2d6+7 plus [[[shock]]] and [[[trip]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[attacks]]] ([[[platinum]]]), [[[shock]]] (1d6 electricity)
+**Spell-Like Abilities (CL 10th; caster check +13)**
+Constant—[[[true seeing]]]
+At will—[[[distant sense]]], [[[dimensional anchor]]], [[[dispel magic]]], [[[fear]]] (W-DC 17), [[[hold person]]] (W-DC 16), [[[locate creature]]]
+3/day—[[[hold monster]]] (W-DC 18), [[[mark of justice]]]
+1/week—[[[lesser geas]]] (W-DC 17)
+__Statistics__
 Str 25, Dex 20, Con 16, Int 10, Wis 17, Cha 17
 Base Atk +10; CMB +18; CMD 34 (38 vs. trip)
 Feats Dodge, Improved Initiative, Lightning Reflexes, Weapon Focus (chain), Vital Strike
