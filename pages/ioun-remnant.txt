@@ -1,0 +1,87 @@
+title:Ioun Remnant
+Ioun Remnant (CR 7)
+Diminuitive construct
+Init +3; Senses darkvision 60 ft., low-light vision; Perception +3
+Aura rainbow pattern (20 ft., W-DC 20)
+D
+efense
+AC 21, flat-footed 17
+(+3 Dex, +4 natural, +4 size)
+hp 82 (15d10)
+Fort +3; Ref +6, Will +6
+DR 5/adamantine and bludgeoning; Immune construct traits, magic
+Defensive Abilities all-around vision
+O
+ffense
+Speed 30 ft., fly 50 ft.
+Ranged 8 ioun rays +22 (special; see below)
+Space 1 ft.; Reach 0 ft.
+Special Attacks suggestion
+R
+ay Stone Components
+•
+Clear Spindle: 4d6 nonlethal
+•
+Dull Grey: 2d6 piercing
+•
+Dusty Rose Prism: armor gains the broken condition [magic armor gets a DC 20 Fort save to negate]
+•
+Pink and Green Sphere: 1d2 Charisma damage (Will 20 negates)
+E
+ffect Stone Component
+•
+Pale Lavender Ellipsoid: absorbs spells 4th level or lower; can absorb 10 more levels
+S
+tatistics
+Str 6, Dex 16, Con —, Int —, Wis 16, Cha 16
+Base Atk +15; CMB +9; CMD 22 (can’t be tripped)
+Languages telepathy 100 ft.
+SQ domancy
+S
+pecial Abilities
+Dormancy (Ex) When an ioun remnant has been deprived of its eight ioun stones it rests as a single crystal globe in a dormant state. While in this state it acts as a cursed crystal hypnosis ball and uses its power to implant the suggestion in the minds of others to recover eight ioun stones and bring them to it. Once there are eight or more ioun stones within 100 ft., the ioun remnant may instantly take control of all such ioun stones and come to life again.
+Although it takes eight ioun stones to activate a dormant ioun remnant, once activated, it will remain active until all of its secondary stones are destroyed or its central stone is destroyed. A secondary ioun stone may be targeted and destroyed individually (AC 24, touch 18, flat-footed 24, hp 10, hardness 10).
+36
+Ioun Rays (Su) An ioun remnant can produce up to 8 magical rays each with a range of 100 ft. Each round it can fire all of its rays at any number of targets within range. It cannot make physical attacks in the same round as it fires its ioun rays. The save DC for the ioun rays is 20. The save DC is Charisma-based.
+•
+Central stone - suggestion (Will negates)
+•
+Clear - 4d6 nonlethal (Fort half)
+•
+Dark Blue - slow (Will negates)
+•
+Deep Red - 1d2 Dex damage (Fort negates)
+•
+Dull Grey - 2d6 piercing
+•
+Dusty Rose - armor gains the broken condition (magic armor gets a Fort save)
+•
+Incandescent Blue - 1d2 Wis damage (Will negates)
+•
+Iridescent - crisis of breath (Will negates, Fort partial)
+•
+Pale Blue - 1d2 Str damage (Fort negates)
+•
+Pale Green - crushing despair (Will negates)
+•
+Pink - 1d2 Con damage (Fort negates)
+•
+Pink and Green - 1d2 Cha damage (Will negates)
+•
+Scarlet and Blue - 1d2 Int damage (Will negates)
+Ioun Effects (Su) Not all ioun stones grant the ioun remnant powerful ray attacks. Some ioun stones provide other benefits to the remnant.
+•
+Lavendar and Green - absorbs spells of 8th level or lower. Once the stone has absorbed 50 levels worth of spells it becomes dull grey.
+•
+Orange - +2 DC on all ray attacks
+•
+Pale Lavender - absorbs spells of 4th level or lower. Once the stone has absorbed 20 levels worth of spells it becomes dull grey.
+•
+Pearly White - gains fast healing 1
+•
+Vibrant Purple - stores six levels of spells, as a ring of spell storing
+Immunity to Magic (Ex) An ioun remnant is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
+If affected by an anti-magic effect, the ioun remnant must make a Fortitude save or instantly become dormant for 3d6 rounds or as long as the anti-magic effect persists.
+Rainbow Pattern (Su) The continual and scintillating orbits of an ioun remnant’s revolving stones create a rainbow pattern effect (Will negates DC 20). The effect is always centered on the ioun remnant itself. The save DC is Charisma-based.
+Scrying (Su) At will, an ioun remnant may scry.
+Suggestion (Su) Whether dormant or active, an ioun remnant may use its central stone to implant a suggestion (Will save DC 20) once per round. The suggestion is delivered telepathically and is therefore not language-dependant.
