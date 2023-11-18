@@ -1,7 +1,7 @@
 title:Demon, Incubus
 **Incubus (CR 6)**
 Medium [[[outsider]]] ([[[demon]]])
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 31
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 23
 __Defense__
 **AC** 18, flat-footed 16; **SR** 23
 (+2 Dex, +6 natural)
@@ -18,28 +18,17 @@ At will—[[[charm person]]] (W-DC 16), [[[detect thoughts]]] (W-DC 17), [[[grea
 1/day—[[[crushing despair]]] (W-DC 19), [[[summon]]] (level 3, 2 [[[schir|schirs]]] 40%)
 __Statistics__
 **Str** 20, **Dex** 15, **Con** 18, **Int** 16, **Wis** 15, **Cha** 21
-
-Base Atk +8; CMB +13; CMD 25
-
-Feats Flyby Attack, Lightning Reflexes, Power Attack, Vital Strike
-
-Skills Acrobatics +6, Bluff +16, Diplomacy +16, Escape Artist +6, Fly +13, Intimidate +24, Knowledge (planes) +14, Perception +21, Sense Motive +13, Spellcraft +11, Stealth +11; Racial Modifiers +8 Intimidate, +8 Perception
-
-Languages Abyssal, Celestial, Common; telepathy 100 ft., tongues
-
-SQ change shape (Small or Medium humanoid; alter self)
-
-ECOLOGY
-
-Environment any (Abyss)
-
-Organization solitary, pair, or wing (2–8)
-
-Treasure standard (masterwork scimitar, other treasure)
-
-SPECIAL ABILITIES
-
-Pain Redoubled (Su) When an incubus confirms a critical hit with a melee weapon or a natural weapon, that attack deals an additional 2d6 points of nonlethal damage and the target must succeed at a DC 19 Fortitude save or be wracked by pain, becoming sickened for 1d6 rounds. Multiple uses of this ability extend the duration. The save DC is Charisma-based.
+**Base Atk** +8; **CMB** +13; **CMD** 25
+**Feats** [[[Flyby Attack]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +13, [[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Escape Artist]]] +13, [[[Knowledge]]] (local) +14, [[[Knowledge]]] (planes) +13, [[[Perception]]] +13, [[[Sense Motive]]] +13, [[[Stealth]]] +13
+**Languages** Abyssal, Celestial, Common; [[[telepathy]]], [[[tongues]]]
+**SQ** [[[change shape]]] (Small or Medium humanoid; [[[alter self]]])
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary, pair, or wing (2–8)
+**Treasure Value** 1,700 gp (masterwork scimitar, other treasure)
+__Special Abilities__
+**Pain Redoubled (Su; pain; Cha)** When an incubus confirms a critical hit with a melee weapon or a natural weapon, that attack deals an additional 2d6 points of nonlethal damage and the target must succeed at a DC 19 Fortitude save or be wracked by pain, becoming sickened for 1d6 rounds. Multiple uses of this ability extend the duration.
 
 An incubus in his true form is always muscular and attractive, with long hair and intense eyes. His skin can be of any color, but is always smooth and silky. When not using his wings for flight, an incubus can fold them to drape across its shoulders like a cloak—many decorate both the inside and outside of their wings with tattoos, ink, or self-inflicted scars. Incubi stand between 6 and 6-1/2 feet tall and typically weigh 200 pounds.
 
