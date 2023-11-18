@@ -3,10 +3,10 @@ title:Zelekhut
 Large [[[outsider]]] ([[[inevitable]]])
 **Init** 19; **Senses** [[[darkvision]]], [[[true seeing]]]; **Notice** 30
 __Defense__
-**AC** 24, flat-footed 18; **SR** 27
+**AC** 24, flat-footed 18; +4 vs. AoO; **SR** 27
 (+5 Dex, +1 dodge, +9 natural, –1 size)
 **HP** 115 (10d10+60); [[[regeneration]]] 5 ([[[mercurial]]])
-**Fort** +10, **Ref** +12, **Will** +6
+**Fort** +10, **Ref** +14, **Will** +6
 **DR** 10/[[[mercurial]]]; **Defensive Abilities** constructed
 __Offense__
 **Speed** 50 ft., fly 60 ft.
@@ -19,23 +19,18 @@ At will—[[[distant sense]]], [[[dimensional anchor]]], [[[dispel magic]]], [[[
 3/day—[[[hold monster]]] (W-DC 18), [[[mark of justice]]]
 1/week—[[[lesser geas]]] (W-DC 17)
 __Statistics__
-Str 25, Dex 20, Con 16, Int 10, Wis 17, Cha 17
-Base Atk +10; CMB +18; CMD 34 (38 vs. trip)
-Feats Dodge, Improved Initiative, Lightning Reflexes, Weapon Focus (chain), Vital Strike
-Skills Acrobatics +18, Diplomacy +16, Perception +20, Sense Motive +20, Perform (oratory) +16, Survival +16; Racial Modifiers +4 Perception, +4 Sense Motive
-Languages truespeech
-SQ chains
-ECOLOGY
-
-Environment any land (lawful plane)
-
-Organization solitary
-
-Treasure none
-
-S
-pecial Abilities
-Chains (Ex) A zelekhut’s arms end in long lengths of barbed metal. These chains deal slashing damage and 1d6 points of electricity damage with each hit.
+**Str** 25, **Dex** 20, **Con** 16, **Int** 10, **Wis** 17, **Cha** 17
+**Base Atk** +10; **CMB** +18; CMD 34 (38 vs. trip)
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Weapon Focus]]] (chain), [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +18, [[[Diplomacy]]] +16, [[[Perception]]] +16, [[[Sense Motive]]] +16, [[[Profession]]] (orator) +16, [[[Survival]]] +16
+**Languages** [[[truespeech]]]
+**SQ** chains
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Regulus]]]) 
+**Organization** solitary
+**Treasure Value** none
+__Special Abilities__
+**Chains (Ex)** A zelekhut’s arms end in long lengths of barbed metal. These chains deal slashing damage and 1d6 points of electricity damage with each hit.
 
 Zelekhuts are bounty hunters and executioners all rolled into one. They seek out those beings who continually evade justice—either through active flight, or through power and station—and bring law and justice to the multiverse's most notorious fugitives and criminals.
 
