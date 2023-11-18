@@ -1,37 +1,23 @@
 title:Demon, Incubus
 **Incubus (CR 6)**
 Medium [[[outsider]]] ([[[demon]]])
-**Init** 12; Senses darkvision 60 ft.; Perception +21
-
-DEFENSE
-
-AC 18, touch 12, flat-footed 16 (+2 Dex, +6 natural)
-
-hp 76 (8d10+32)
-
-Fort +10, Ref +6, Will +8
-
-DR 10/cold iron or good; Immune electricity, poison; Resist acid 10, cold 10, fire 10; SR 17
-
-OFFENSE
-
-Speed 30 ft., fly 50 ft. (average)
-
-Melee mwk scimitar +14/+9 (1d6+7/18–20) or2 slams +13 (1d4+5)
-
-Special Attacks pain redoubled
-
-Spell-Like Abilities (CL 8th; concentration +13)
-
-Constant—tongues
-
-At will—charm person (DC 16), detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), suggestion (DC 18)
-
-1/day—crushing despair (DC 19), summon (level 3, 2 schirs 40%)
-
-STATISTICS
-
-Str 20, Dex 15, Con 18, Int 16, Wis 15, Cha 21
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 31
+__Defense__
+**AC** 18, flat-footed 16; **SR** 23
+(+2 Dex, +6 natural)
+**HP** 76 (8d10+32)
+**Fort** +6, **Ref** +8, **Will** +8
+**DR** 10/[[[cold iron]]]; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+__Offense__
+**Speed** 30 ft., fly 50 ft.
+**Melee** mwk scimitar +14/+9 (1d6+7/18–20) or 2 slams +13 (1d4+5)
+**Special Attacks** pain redoubled
+**Spell-Like Abilities (CL 8th; caster check +13)**
+Constant—[[[tongues]]]
+At will—[[[charm person]]] (W-DC 16), [[[detect thoughts]]] (W-DC 17), [[[greater teleport]]] (self plus 50 lbs. of objects only), [[[suggestion]]] (W-DC 18)
+1/day—[[[crushing despair]]] (W-DC 19), [[[summon]]] (level 3, 2 [[[schir|schirs]]] 40%)
+__Statistics__
+**Str** 20, **Dex** 15, **Con** 18, **Int** 16, **Wis** 15, **Cha** 21
 
 Base Atk +8; CMB +13; CMD 25
 
