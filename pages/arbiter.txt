@@ -9,28 +9,29 @@ __Defense__
 **Fort** +5, **Ref** +3, **Will** +1
 **Defensive Abilities** constant vigilance, constructed
 __Offense__
-Speed 20 ft., fly 50 ft.
-Melee short sword +7 (1d3/19–20)
-Space 2-1/2 ft.; Reach 0 ft.
-Special Attacks attune attacks, electrical burst
-Spell-Like Abilities (CL 2nd; caster check +4)
-Constant—know creature
-3/day—command (W-DC 13), make whole, protection outsiders
-1/week—commune (CL 12th, 6 questions)
-S
-tatistics
-Str 11, Dex 16, Con 14, Int 11, Wis 11, Cha 14
-Base Atk +2; CMB +3; CMD 13
-Feats Flyby Attack, Weapon FinesseB
-Skills Diplomacy +7, Knowledge (histroy) +5, Knowledge (planes) +5, Perception +5, Sense Motive +5, Stealth +16
-Languages truespeech
-SQ locate inevitable
-S
-pecial Abilities
-Constant Vigilance (Su) An arbiter gains a +4 bonus to recognize and disbelieve illusions created by creatures with the chaotic subtype or possessing the chaotic descriptor.
-Electrical Burst (Ex) An arbiter can release electrical energy from its body in a 10-foot-radius burst that deals 3d6 electricity damage (DC 13 Reflex half). Immediately following such a burst, the arbiter becomes stunned for 24 hours. The save DC is Constitution-based.
-Locate Inevitable (Su) An arbiter can always sense the direction of the nearest non-arbiter inevitable on the plane, the better to help it report back to its superiors. It cannot sense the range to this inevitable.
-
+**Speed** 20 ft., fly 50 ft.
+**Melee** short sword +7 (1d3/19–20)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** [[[attune attacks]]], [[[electrical burst]]]
+**Spell-Like Abilities (CL 2nd; caster check +4)**
+Constant—[[[know creature]]]
+3/day—[[[command]]] (W-DC 13), [[[make whole]]], [[[protection outsiders]]]
+1/week—[[[commune]]] (CL 12th, 6 questions)
+__Statistics__
+**Str** 11, **Dex** 16, **Con** 14, **Int** 11, **Wis** 11, **Cha** 14
+**Base Atk** +2; **CMB** +3; **CMD** 13
+**Feats** [[[Flyby Attack]]], [[[Weapon Finesse]]]^^B^^
+**Skills** [[[Diplomacy]]] +7, [[[Knowledge]]] (histroy) +5, [[[Knowledge]]] (planes) +5, [[[Perception]]] +5, [[[Sense Motive]]] +5, [[[Stealth]]] +16
+**Languages** [[[truespeech]]]
+**SQ** locate inevitable
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Regulus]]])
+**Organization** solitary, pair, or flock (3–14)
+**Treasure Value** none
+__Special Abilities__
+**Constant Vigilance (Su)** An arbiter gains a +4 bonus to recognize and disbelieve illusions created.
+**Electrical Burst (Ex; electricity; Con)** An arbiter can release electrical energy from its body in a 10-foot-radius burst that deals 3d6 electricity damage (DC 13 Reflex half). Immediately following such a burst, the arbiter becomes stunned for 24 hours. 
+**Locate Inevitable (Su)** An arbiter can always sense the direction of the nearest non-arbiter inevitable on the plane, the better to help it report back to its superiors. It cannot sense the range to this inevitable.
 
 Stealthy, observant, and frequently persuasive, arbiter inevitables are the scouts and diplomats of the inevitable race. Found throughout the multiverse in courts and on battlefields, arbiters keep a close eye on the forces of chaos and do their best to keep the lawful from straying, while simultaneously winning over the hearts and minds of those who might yet be saved. Though their assorted abilities make them extremely useful, arbiters see themselves less as servants than as advisers and counselors, preferring to ride around on their summoners' shoulders and help guide their “partners” on the path of law. They detest being summoned by chaotic individuals, and when teamed with such a creature, they aren't above using Diplomacy to try to influence the summoner's friends or refusing to undertake actions that seem contrary to their programming.
 
