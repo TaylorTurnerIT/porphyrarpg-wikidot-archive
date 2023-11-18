@@ -24,112 +24,50 @@ __Offense__
 * //Pale Lavender Ellipsoid:// absorbs spells 4th level or lower; can absorb 10 more levels
 **Statistics**
 **Str** 6, **Dex** 16, **Con** —, **Int** —, **Wis** 16, **Cha** 16
-
-
-Base Atk +15; CMB +9; CMD 22 (can’t be tripped)
-Languages telepathy 100 ft.
-SQ domancy
+**Base Atk** +15; **CMB** +9; **CMD** 22 (can’t be tripped)
+**Languages** [[[telepathy]]]
+**SQ** domancy
 __Ecology__
 **Environment** ruins
 **Organization** solitary
 **Treasure Value** 0-8 ioun stones
+__Special Abilities__
+**Dormancy (Ex)** When an ioun remnant has been deprived of its eight ioun stones it rests as a single crystal globe in a dormant state. While in this state it acts as a cursed crystal hypnosis ball and uses its power to implant the suggestion in the minds of others to recover eight ioun stones and bring them to it. Once there are eight or more ioun stones within 100 ft., the ioun remnant may instantly take control of all such ioun stones and come to life again.
 
-S
-pecial Abilities
-Dormancy (Ex) When an ioun remnant has been deprived of its eight ioun stones it rests as a single crystal globe in a dormant state. While in this state it acts as a cursed crystal hypnosis ball and uses its power to implant the suggestion in the minds of others to recover eight ioun stones and bring them to it. Once there are eight or more ioun stones within 100 ft., the ioun remnant may instantly take control of all such ioun stones and come to life again.
 Although it takes eight ioun stones to activate a dormant ioun remnant, once activated, it will remain active until all of its secondary stones are destroyed or its central stone is destroyed. A secondary ioun stone may be targeted and destroyed individually (AC 24, touch 18, flat-footed 24, hp 10, hardness 10).
-36
-Ioun Rays (Su) An ioun remnant can produce up to 8 magical rays each with a range of 100 ft. Each round it can fire all of its rays at any number of targets within range. It cannot make physical attacks in the same round as it fires its ioun rays. The save DC for the ioun rays is 20. The save DC is Charisma-based.
-•
-Central stone - suggestion (Will negates)
-•
-Clear - 4d6 nonlethal (Fort half)
-•
-Dark Blue - slow (Will negates)
-•
-Deep Red - 1d2 Dex damage (Fort negates)
-•
-Dull Grey - 2d6 piercing
-•
-Dusty Rose - armor gains the broken condition (magic armor gets a Fort save)
-•
-Incandescent Blue - 1d2 Wis damage (Will negates)
-•
-Iridescent - crisis of breath (Will negates, Fort partial)
-•
-Pale Blue - 1d2 Str damage (Fort negates)
-•
-Pale Green - crushing despair (Will negates)
-•
-Pink - 1d2 Con damage (Fort negates)
-•
-Pink and Green - 1d2 Cha damage (Will negates)
-•
-Scarlet and Blue - 1d2 Int damage (Will negates)
-Ioun Effects (Su) Not all ioun stones grant the ioun remnant powerful ray attacks. Some ioun stones provide other benefits to the remnant.
-•
-Lavendar and Green - absorbs spells of 8th level or lower. Once the stone has absorbed 50 levels worth of spells it becomes dull grey.
-•
-Orange - +2 DC on all ray attacks
-•
-Pale Lavender - absorbs spells of 4th level or lower. Once the stone has absorbed 20 levels worth of spells it becomes dull grey.
-•
-Pearly White - gains fast healing 1
-•
-Vibrant Purple - stores six levels of spells, as a ring of spell storing
-Immunity to Magic (Ex) An ioun remnant is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
-If affected by an anti-magic effect, the ioun remnant must make a Fortitude save or instantly become dormant for 3d6 rounds or as long as the anti-magic effect persists.
-Rainbow Pattern (Su) The continual and scintillating orbits of an ioun remnant’s revolving stones create a rainbow pattern effect (Will negates DC 20). The effect is always centered on the ioun remnant itself. The save DC is Charisma-based.
-Scrying (Su) At will, an ioun remnant may scry.
-Suggestion (Su) Whether dormant or active, an ioun remnant may use its central stone to implant a suggestion (Will save DC 20) once per round. The suggestion is delivered telepathically and is therefore not language-dependant.
+**Ioun Rays (Su; Cha)*8 An ioun remnant can produce up to 8 magical rays each with a range of 100 ft. Each round it can fire all of its rays at any number of targets within range. It cannot make physical attacks in the same round as it fires its ioun rays. The save DC for the ioun rays is 20. 
+* //Central stone// - [[[suggestion]]] (Will negates)
+* //Clear// - 4d6 nonlethal (Fort half)
+* //Dark Blue// - [[[slow]]] (Will negates)
+* //Deep Red// - 1d2 Dex damage (Fort negates)
+* //Dull Grey// - 2d6 piercing
+* //Dusty Rose// - armor gains the [[[broken]]] condition (magic armor gets a Fort save)
+* //Incandescent Blue// - 1d2 Wis damage (Will negates)
+* //Iridescent// - [[[crisis of breath]]] (Will negates, Fort partial)
+* //Pale Blue// - 1d2 Str damage (Fort negates)
+* //Pale Green// - [[[crushing despair]]] (Will negates)
+* //Pink// - 1d2 Con damage (Fort negates)
+* //Pink and Green// - 1d2 Cha damage (Will negates)
+* //Scarlet and Blue// - 1d2 Int damage (Will negates)
+**Ioun Effects (Su)** Not all ioun stones grant the ioun remnant powerful ray attacks. Some ioun stones provide other benefits to the remnant.
+* //Lavendar and Green// - absorbs spells of 8th level or lower. Once the stone has absorbed 50 levels worth of spells it becomes dull grey.
+* //Orange// - +2 DC on all ray attacks
+* //Pale Lavender// - absorbs spells of 4th level or lower. Once the stone has absorbed 20 levels worth of spells it becomes dull grey.
+* //Pearly White// - gains [[[fast healing]]] 1
+* //Vibrant Purple// - stores six levels of spells, as a [[[ring of spell storing]]]
+**Immunity to Magic (Ex)** An ioun remnant is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
+* If affected by an anti-magic effect, the ioun remnant must make a Fortitude save or instantly become dormant for 3d6 rounds or as long as the anti-magic effect persists.
+**Rainbow Pattern (Su; mind; Cha)** The continual and scintillating orbits of an ioun remnant’s revolving stones create a rainbow pattern effect (Will negates DC 20). The effect is always centered on the ioun remnant itself. 
+**Scrying (Su)** At will, an ioun remnant may [[[scry]]].
+**Suggestion (Su; mind; Cha)** Whether dormant or active, an ioun remnant may use its central stone to implant a [[[suggestion]]] (Will save DC 20) once per round. The suggestion is delivered telepathically and is therefore not language-dependant.
 
-Scholars have long posited that lithic intelligences,
-those composed of stone or crystal, have
-established civilizations past and present, existing
-alongside our own. Th e oreads, and perhaps the
-dwarves, as well, have legends about the ‘crystal
-ancients’ and their geode kingdoms in the ground.
-Hardly believable to surface people are the stories
-that these crystalline sentients created automatons
-of their own- to protect their demesnes while
-they were otherwise dormant, asleep to the stones
-of organic beings.
-Foremost and most fearsome are the Remnants,
-powered and armed by magical ioun stones,
-those most desired of personal magic items. Th ey are
-named ‘remnants’ by organics, as they are the most animate
-remains of the crystal ancients’ society. Th at ioun
-stones are so intrinsic to the remnants’ existence gives
-strong evidence to the origin of such items- or perhaps
-the stone beings are more adaptable to outside conditions
-that we give them credit. Th e ioun remnants act
-as guardians and protectors of deep ruins, repositories of
-ancient knowledge, or as mobile war machines of inventive
-and unscrupulous wizard-plunderers.
-In any case, ioun remnants appear as a group of eight
-levitating ioun stones circling a central crystal globe,
-the whole arrangement emitting a rainbow pattern with
-the corresponding eff ects. Th e mobile construct patrols
-a programmed area, and follows complex instructions
-for milennia, to the point of rearming itself if deprived
-of the ioun stones it needs to be animate. Th ey do
-not reason or negotiate, and only those who know the
-particular language and formulae can alter their orders,
-though the remnant itself will communicate to implant
-suggestions as it has been instructed. With its scrying
-power, an ioun remnant can monitor an entire dungeon
-complex, and has been frequently know to do so, to
-would-be archaeologist’s dismay.
-ConsTruCTIon
-Much like ioun stones, solid information on the construction
-of this wondrous construct have been lost to
-the ages. All attempts at creating a controllable ioun
-remnant has resulted in failure and the death of the
-craftsman who challenged fate on this matter.
-on porphyra
-Ioun remnants were the special bodyguards of the
-Elemental Lords, and some still remain in the fastness
-of hidden elemental strongholds. Th eir construction
-predates Th e Calling and some argue it even predates the
-Elemental Lords. Most often ioun remanants are now
-encountered in the ruins of the old world.
+Scholars have long posited that lithic intelligences, those composed of stone or crystal, have established civilizations past and present, existing alongside our own. The oreads, and perhaps the dwarves, as well, have legends about the ‘crystal ancients’ and their geode kingdoms in the ground. Hardly believable to surface people are the stories that these crystalline sentients created automatons of their own- to protect their demesnes while they were otherwise dormant, asleep to the stones of organic beings.
+
+Foremost and most fearsome are the Remnants, powered and armed by magical ioun stones, those most desired of personal magic items. They are named ‘remnants’ by organics, as they are the most animate remains of the crystal ancients’ society. That ioun
+stones are so intrinsic to the remnants’ existence gives strong evidence to the origin of such items- or perhaps the stone beings are more adaptable to outside conditions that we give them credit. The ioun remnants act as guardians and protectors of deep ruins, repositories of ancient knowledge, or as mobile war machines of inventive and unscrupulous wizard-plunderers.
+
+In any case, ioun remnants appear as a group of eight levitating ioun stones circling a central crystal globe, the whole arrangement emitting a rainbow pattern with the corresponding effects. The mobile construct patrols a programmed area, and follows complex instructions for milennia, to the point of rearming itself if deprived of the ioun stones it needs to be animate. They do not reason or negotiate, and only those who know the particular language and formulae can alter their orders, though the remnant itself will communicate to implant suggestions as it has been instructed. With its scrying power, an ioun remnant can monitor an entire dungeon complex, and has been frequently know to do so, to would-be archaeologist’s dismay.
+
+Much like ioun stones, solid information on the construction of this wondrous construct have been lost to the ages. All attempts at creating a controllable ioun remnant has resulted in failure and the death of the craftsman who challenged fate on this matter.
+
+Ioun remnants were the special bodyguards of the Elemental Lords, and some still remain in the fastness of hidden elemental strongholds. Their construction predates The Calling and some argue it even predates the Elemental Lords. Most often ioun remanants are now encountered in the ruins of the old world.
