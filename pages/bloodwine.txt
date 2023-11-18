@@ -1,0 +1,7 @@
+title:Bloodwine
+**Bloodwine (Poison)**
+Bloodwine, a favorite serpentfolk drink, is made from the blood of sentient creatures and spiced with brain mold spores and other subterranean seasonings. Its main ingredient is usually drow, duergar, or svirfneblin blood, but the best vintages of bloodwine contain a higher concentration of morlock blood. Bloodwine affects serpentfolk much like wine affects humans, but it is poisonous to most other creatures. Generally, bloodwine is less harmful to members of races that are used to ingesting blood. Urdefhans suffer no ill effects from drinking it. Drow are immune to the sickening effect but are still susceptible to the bloodwine’s Wisdom damage. Vampires heal 2 hit points or gain 2 temporary hit points for each cup of bloodwine drunk. Immunity to poison gives immunity to the harmful effects of bloodwine.
+
+**Type** poison (ingested); **Save** F-DC 25 (15 poison damage)
+**Effect** 1d4 Wis per minute for 6 minutes
+**Cure** 2 consecutive saves
