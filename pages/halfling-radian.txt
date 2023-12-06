@@ -1,0 +1,19 @@
+title:Halfling, Radian
++ Halfling, Radian
+On the glowing moon of Radia, circling the forest-covered planet of Bora, darkness is a rare event, even in the polar regions of the ‘dark’ side of that celestial body. This is where the halflings of Radia live, the dominant sentient life form, divided into two camps, Northern and Southern. Radian halflings have ebon skin and dark hair to protect them from the ever-present light. Some few tire of the constant clannish conflict on Radia, and the frequent incursion of bizarre beasts from the radiant deserts of the planet-side, and hitch rides to other worlds such as Poprhyra, meeting their bumpkin cousins.
+
+* **+2 Dexterity, +2 Intelligence, –2 Constitution:** You are nimble and wickedly clever, but your small stature makes you less hearty than other races.
+* **Small:** You are a Small creature and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a –1 penalty to their Combat Maneuver Bonus and Combat Maneuver Defense, and a +4 size bonus on Stealth checks.
+* **Humanoid:** You are a [[[humanoid]]] creature with the [[[extraterrestrial]]] and [[hauflin]]] subtypes.  
+* **Slow Speed:** You have a base speed of 20 feet and a climb speed of 20 feet.
+* **Light-Tolerant:** You are used to bright light at all times ands are immune to the dazzled condition. 
+* **Energy Resistant:** You resist fire 5 and radiant 5, and add +1 to all saves against energy types.
+* **Keen Senses:** You receive a +2 racial bonus on [[[Perception]]] skill checks.
+* **Swift as Shadows:** You possess incredible stealth even while moving through obstructed areas. You reduce the penalty for using [[[Stealth]]] while moving by 5, and reduce the Stealth check penalty for sniping by 10.
+* **Weapon Familiarity:** You are proficient with bows and slings and gain +1 to attack with all types.
+* **Languages:** You begin play speaking Arborian and Halfling. Radian halflings with high Intelligence scores can choose from the following: Auran, Common, Ignan, Manxic, Sylvan, Treant.
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="halfling" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
