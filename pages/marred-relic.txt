@@ -1,0 +1,13 @@
+title:Marred Relic
+**Marred Relic (DC 21)**
+Moderate divination; **CL** 6th
+**Slot** none; **Price** 7,200 gp; **Weight** 4 lbs.
+__Description__
+This tiny statue depicts the visage of some forgotten divinity.The visage has been deliberately marred in some way, an insult from some spiteful iconoclast. Although the deity it represents is long dead, a marred relic still contains a spark of divine power. Once per day, the relic can be beseeched to provide divine assistance, replicating the effect of a single random spell. Roll percentile dice on the table below to determine the spell effect. Spell effects from  a marred relic have a caster level of 6.
+__Construction__
+[[[Craft Wondrous Item]]], 1st level evocation, 2nd level mind spell, creator must have 2 ranks in the [[[Knowledge]]] (religion) skill; **Cost** 3,600 gp; **Craft** 720
+
+||~ Spell||~ %d||
+||[[[Guidance]]]|| 01-66%||
+||[[[Combat Favor]]]|| 67-93%||
+||[[[Aid]]]|| 94-100%||
