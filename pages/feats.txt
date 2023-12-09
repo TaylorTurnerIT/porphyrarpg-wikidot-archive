@@ -43,6 +43,11 @@ An ability that follows this pattern and was dependent on the Constitution abili
 
 
 [[tabview]]
+[[tab Class]]
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
 [[tab Combat]]
 [[module ListPages category="*" order="title" perPage="250" tags="combat" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
@@ -75,6 +80,11 @@ An ability that follows this pattern and was dependent on the Constitution abili
 [[/tab]]
 [[tab Psionic]]
 [[module ListPages category="*" order="title" perPage="250" tags="psionic -monster" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
+[[tab Race]]
+[[module ListPages category="*" order="title" perPage="250" tags="race-feat" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
