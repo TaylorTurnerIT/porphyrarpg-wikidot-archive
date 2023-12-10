@@ -1,0 +1,32 @@
+title:I'nsian Skyship
+**I’nsian Skyship (Vehicle)**
+__Description__
+Smaller and more streamlined than the typical airship model, but less expensive to maintain and easier to run, a skyship looks like a massive metallic almond decorated with bright feathers and clan-marks, and bearing beautiful steering wings deployed in flight.The structure of the craft is honeycombed with tubes and chambers that contain and direct a huge air elemental, which provides life and propulsion, without the exposure of a balloon envelope. Passengers and cargo are carried in the ship. 
+
+**I’nsian Skyship**
+Colossal Air vehicle
+**Squares** 48 (20 ft. by 50 ft.); **Cost** 40,000 gp
+__Defense__
+**AC** 2; **Hardness** 4
+**HP** 700 (350)
+**Base Save** +0
+__Offense__
+**Maximum Speed** 150 ft.; **Acceleration** 50 ft.
+**Weapons** Up to 4 Large direct-fire siege engines in banks of two on the port and starboard sides of the ship. The siege engines may only fire out the sides of the ship they are positioned on.They cannot be swiveled to fire toward the forward or aft sides of the ship.
+**Attack** ram 8d8
+**CMB** +8; **CMD** 18
+__Drive__
+**Propulsion** glide (in absence of elemental power; driving check per 1,000 ft descent) and muscle (pushed, 1 huge air elemental)
+**Driving Check** [[[Spellcraft]]] or [[[Knowledge]]] (engineering)
+**Forward Facing** the ship’s forward
+**Driving Device** magic item
+**Driving Space** the nine squares around the controlling magic item that sits at the front of the ship
+**Crew** 5
+__Load__
+**Decks** 2
+**Cargo Up** to 25 tons or 85 passengers.
+
+**Travel and Rates:** For game play, assume 500 miles travel a day, which can be simplified as “a country” for crossing large amounts of territory. Passage costs 5 gp/day for a passenger, and the same for a ton of goods or cargo. An adventuring party will be charged for 1 ton of cargo minimum. Though the crew will man the defence weapons, any passengers would do well to help in any ship
+action.
+
+The iconic I’nsian skyships of the Clandoms of the Fourlands are headquartered in Vestin Za, city of that clan, and there are four dozen Skyracks to hold them, the entire fleet. There is a 75% chance that a skyship will be in the capital city of a foreign land, if that city has more than 10,000 people.The crew of a skyship is lead by an 11th level spellcaster, who uses a modified [[[summon monster VI]]] spell to enslave the motive force, a huge air elemental.
