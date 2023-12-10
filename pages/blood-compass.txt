@@ -1,0 +1,8 @@
+title:Blood Compass
+**Blood Compass (DC 20)**
+Faint necromancy; **CL** 5th
+**Slot** none; **Price** 2,500 gp; **Weight** 1/2 lb.
+__Description__
+This compass has a range of 100 feet, and always points to the healthiest humanoid within that range (the humanoid with the highest Constitution score).
+__Construction__
+[[[Craft Wondrous Item]]], 1st level necromancy; **Cost** 1,250 gp; **Craft** 250
