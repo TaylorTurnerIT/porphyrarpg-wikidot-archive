@@ -32,7 +32,8 @@ title:Melee Simple Weapon Tables
 
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Bayonet]]]|| 5 gp|| 1d4|| 1d6||1d8|| ×2 ||— ||1 lb.|| P ||—||Light blades, close||
-||[[[Boar spear]]]|| 5 gp|| 1d6|| 1d8||2d6|| ×2 ||— ||8 lbs.|| P ||Brace, see text||Spears||
-||[[[Longspear]]]|| 5 gp ||1d6 ||1d8||2d6|| ×3 ||— ||9 lbs. ||P ||Brace, reach||Spears||
+||[[[Barded Spear|Spear, Barded]]]||3 gp||1d6||1d8||x3||15 ft.||6 lbs.||Brace, reach||Spears, thrown||
+||[[[Boar spear|Spear, Boar]]]|| 5 gp|| 1d6|| 1d8||2d6|| ×2 ||— ||8 lbs.|| P ||Brace, see text||Spears||
+||[[[Longspear|Spear, Longspear]]]|| 5 gp ||1d6 ||1d8||2d6|| ×3 ||— ||9 lbs. ||P ||Brace, reach||Spears||
 ||[[[Staff]]]|| — ||1d4/1d4 ||1d6/1d6||1d9/1d8|| ×2|| — ||4 lbs. ||B ||Double, monk||Double, monk||
 ||[[[Spear]]]|| 2 gp ||1d6 ||1d8||2d6|| ×3 ||20 ft.|| 6 lbs.|| P|| Brace||Spears, thrown||
