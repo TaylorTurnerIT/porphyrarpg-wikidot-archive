@@ -1,0 +1,8 @@
+title:Barded Spear
+**Spear, Barbed (Price: 3 gp;Weight 6 lbs.)**
+**Proficiency** simple, two-handed; **DMG** (S) 1d6, (M) 1d8; **Critical*** x3; **Range** Increment 15 ft.
+**Type** piercing; **Special** brace, reach; **Weapon Group** spears, thrown
+__Description__
+A long throwing spear with prominent barbs, designed to lodge into an enemy’s body or shield. The barbed spear has a long iron shank making it very difficult to cut, and as such a shield would often have to be discarded once a barbed spear was embedded in it.
+-----
+**Special:** Anyone wielding a shield pierced by a barbed spear loses their shield bonus, provokes an attack of opportunity from all threatening opponents, and can make only a single move or standard action each round. In addition, it takes a DC 15 [[[Heal]]] check and 5 rounds to safely remove a barbed spear from a target’s flesh.
