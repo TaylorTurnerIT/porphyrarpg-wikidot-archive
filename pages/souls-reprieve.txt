@@ -1,0 +1,8 @@
+title:Soul's Reprieve
+**Soul’s Reprieve (DC 18)**
+Faint necromancy; **CL** 3rd
+**Slot** none; **Cost** 400 gp; **Weight** 1 lb.
+__Description__
+This vial contains a blue flickering liquid with a yellow flame in the center. This can be thrown as a splash weapon. Treat this as a ranged attack with a range increment of 10 feet. A direct hit deals 2d4 points of damage to an undead creature, or 1d4 points of damage to a outsiders harmed by positive energy. When used against an incorporeal undead creature, the vial explodes inside their intangible form. Each undead or outsider harmed by positive energy within 5 feet of the point where the flask hits takes 1 point of damage from the splash. If the creature is a mindless undead, it must succeed a Will save DC 11 or fall inert as its soul passes on and it is freed from the necromantic curse. If the creature is an intelligent undead and it fails the Will save, the creature instead takes 1 point of Cha damage. Undead creatures that take splash damage from soul’s reprieve do not need to make a save. 
+__Construction__
+[[[Craft Wondrous Item]]], 1st level positive energy spell, 2nd level positive energy spell; **Cost** 200; **Craft** 40
