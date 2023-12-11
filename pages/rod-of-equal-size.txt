@@ -1,0 +1,8 @@
+title:Rod Of Equal Size
+**Rod of Equal Size (DC 22)**
+Moderate transmutation; **CL** 7th
+**Slot** none; **Cost** 41,505 gp; **Weight** 5 lbs.
+__Description__
+This rod functions as a +1 light mace. Once per round, if the wielder successfully strikes a large or larger humanoid or monstrous humanoid, the creature must make a Fortitude save DC 16 or be reduced one size category for 1 minute.This ability may be used multiple times on up to five creatures, until the target's size is reduced two categories or is Medium size. If the creature is under the effect of enlarge person or righteous might, the rod of equal size immediately dispels the effect.
+__Construction__
+[[[Craft Rod]]]; 4th level transmutation spell; **Cost** 20,905 gp; **Craft** 4,150
