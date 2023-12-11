@@ -1,0 +1,25 @@
+title:Amalgamate Conveyance
+**Amalgamate Conveyance**
+The amalgamate conveyance was first conceptualized, built, rebuilt, exploded, rebuilt, started on fire, and eventually reliably constructed by the gnomes of Feydolm. The amalgamate conveyance is a multi-purpose piece of farm equipment that can be used for fruit picking, spraying, harvesting, threshing, rock picking, and chicken plucking.The chickens are not okay with this. This four-wheeled contraption is ethanol-powered, hence the fires, and is piloted by a single driver who is assisted by three workers who control the farming actions. 
+
+**Amalgamate Conveyance**
+Large land vehicle
+**Squares** 6 (10 ft. by 15 ft.; 10 ft. high); **Cost** 375 gp
+__Defense__
+**AC** 9; **Hardness** 8
+**HP** 128 (64)
+**Base Save** +1
+__Offense__
+**Maximum Speed** 30 ft.; **Acceleration** 10 ft.
+**CMB** +1; **CMD** 11
+**Ramming Damage** 2d6 (slashing)
+__Description__
+**Propulsion** ethanol combustion (a critical hit triggers a Fort save DC 15 or the conveyance will start on fire. If the fire is not extinguished within 8 rounds, the conveyance will explode dealing 6d6 points of fire damage to all those within 20 ft. [no save])
+**Driving Check** [[[Knowledge]]] (engineering) or [[[Profession]]] (farmer)
+**Forward Facing** variable (the conveyance can be piloted in any direction)
+**Driving Device** wheel, and a multitude of gear shifts
+**Driving Space** two squares at one end of the conveyance
+**Crew** 4 (1 pilot, 3 farm workers)
+**Decks** 2 (a working deck, and a rotating pilot deck)
+**Weapons (Tools)** mechanical arms used for picking fruit can be used to grapple opponents using the worker’s CMB, harvesting arms can be used to make a melee attack with a range of 15 ft. (2d6 slashing damage), crushing arms cab be used to make pulverising melee attacks with a range of 10 ft. (2d8 bludgeoning damage), chicken plucking arms can be used to make a disarm check using to the worker’s
+CMB to either pluck a feathered creature (rendering them flightless for 1d3 rounds) or disarming an armed opponent, the conveyance can be used to trample opponents in its path (R-DC 18; 6d6 bludgeoning damage)
