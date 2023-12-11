@@ -1,0 +1,8 @@
+title:Void Funnel
+**Void Funnel (DC 33)**
+Strong conjuration; **CL** 18th
+**Slot** none; **Price** 46,000 gp; **Weight** 10 lbs.
+__Description__
+This tapered lattice of adamantine and copper channels the essence of one plane to which it has been attuned. Whenever it leaves a plane of existence, it becomes attuned to one of the following planar traits: minor negative dominant, minor positive-dominant, mildly aligned. If the plane has a more  powerful version of one of these traits, the item attunes to the weaker version of the trait. Once per day, when a command word is spoken, the area within a 30-foot-radius emanation centered on the funnel gains the attuned trait for 1 minute. If the user of a void funnel chooses, they become immune to any negative effects of the funnel when it’s activated.
+__Construction__
+[[[Craft Wondrous Item]]], 9th level calling spell; **Cost** 23,000 gp; **Craft** 4,600
