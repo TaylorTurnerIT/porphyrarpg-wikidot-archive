@@ -97,3 +97,53 @@ In the city of Cronal, there is also a small, though damaged, keelboat, small en
 Following the directions given by the Spire Stone is easy, and the captain of the Flying Dolphin will be able to take them there. (Should the players have to go on their own, it’s a [[[Profession]]] (sailor) check (DC 15) to make it there. Should the players fail to find the spire stone, they can determine the direction that the raiders left by a [[[Survival]]] check (DC 25). Failure does mean that it will take longer to get to the Dark Spire, and should that occur, then Mary (in area 6) will no longer be alive. Failing the [[[Profession]]] (sailor) check results in the same outcome.
 
 Traveling to the Spire, using the directions of the spire stone, is a trip of 18 hours so that the players will arrive in the late evening.Without the guidance provided by the spire stone this trip takes an additional 24 hours, as they have to search the area more closely.
+
+
++ Arrival at the Black Spire (CR 10)
+> A storm has brewed for the past hour, and the rain soaks through everything. A strong wind makes the ropes and sail groan as they move. An occasional peal of thunder or crack of lightning breaks up the sounds of the ship as it cuts through the waves.
+> 
+> You note a large, black rock jutting out of the water on the horizon. As you get closer, you can see wooden docks built on its sides and enormous keelboats moored along the docks themselves.Most of the docking slips appear to be empty.The port itself looks abandoned, but on the slopes of the gigantic Spire, you can see flickers of light, like those coming from a warm fire through a glass window.
+
+The players can choose to dock at one of the empty spaces at the docks or take one of the Flying Dolphin’s rowboats in instead.
+
+Whichever one they choose, the next encounter will occur.
+
+**Karankor, Gargantuan [[[Sea Dragon]]] (CR 10) [see p.31]**
+[[[giant-creature|Giant]]] [[[advanced-creature|Advanced]]]
+**HP** 186
+
+**Morale:** Karankor is a subdued “pet” of the Jorfinn. It’s been semi-tamed and has learned that it should guard the Dark Spike and its inhabitants against all smaller races. Anyone size Large or larger will not be attacked unless they attack it first—all attacks all others on sight. Karankor fights to the death.
+
+**Tactics:** Karankor waits for the players to disembark, hoping to catch them while they’re still on the docks. If they land at the docks, he surges out of the water, crashing through them, and anyone failing an [[[Acrobatics]]] check (DC 35) falls into the water. He then targets whoever seems to be the worst swimmer intending to kill the group one at a time.
+
+The inclement weather (rain and heavy winds) affects the fight as follows: Visibility ranges are reduced by half due to the rain, giving a -4 penalty to [[[Perception]]] checks. Ranged attacks suffer a -4 to hit, and creatures of size Small or below must make a Strength check (DC 10) to make headway against the winds. 
+
+Karankor itself has no treasure, but one of the nearby ships has recently come back from a raid and still has the loot stowed aboard a locked and waterproof chest secured on below deck.
+
+Inside the chest are the following items:
+
+> A bronze statue of a giant king (worth 2,500 gp), a rare wood carving of a rabbit (worth 350 gp), 3 spinels (each worth 500 gp), 5 jade gems (each worth 100 gp) and 2 iolities (each worth 35 gp).There are also many coins: 2,792 gp, 7,569 sp, 10,253 cp. Finally, at the very bottom of the chest is a [[[wind-caller compass]]]. 
+
++ The Dark Spire
+Observing the Dark Spire provides the following information:
+
+* **[[[Knowledge]]] (nature or geography) (DC 15):** The Dark Spire's island is not natural, nor is the composite stone itself. Laced within the black stone are deposits of porphyrite.The island is also mobile, though slow, and does not move with the motions of the waves or wind.
+* **[[[Knowledge]]] (local) (DC 20):** The style of buildings on the island is consistent with the types of structures that frost and ice giants use. In particular, the use of carved dragons and frost ice into many of the ships and the houses on the island's slopes are those of ice giants.
+* **[[[Survival]]] (DC 20):** The rain obscures many details, but there is regular if infrequent, traffic from the docks to the houses. Only a few of the tracks lead up to the entrance to the Spire itself.
+* **[[[Perception]]] (DC 25):** While there are lights in a few of the houses on the island's slopes, most homes are empty.There are too many open mooring spots for all the houses to use currently.The houses with the lights must shelter the remaining inhabitants.
+* **[[[Perception]]] (DC 35):** The rain and wind make it almost impossible to see, but the tip of the Dark Spire is hit more often by lightning than should be possible. Unlike the rest of the island, which is covered in snow and ice, the tip of Spire is only lashed by rain.
+
+There are two main ways to get up to the entrance to the Dark Spire from the docks.
+* The main path winds up the side of the island, snaking past a few of the buildings. Only one of the buildings that it passes by has light spilling from the windows (to notice by the sentry characters must make an opposed [[[Stealth]]] check against the sentry’s Notice 20).
+* It’s possible to climb and sneak your way up to the entrance to avoid notice. Sneaking requires a [[[Stealth]]] check (DC 15) as the rain and thunder obscures most things and requires an [[[Athletics]]] check (DC 30) to climb as certain areas are almost impassable, and the weather conditions make footing challenging to find. (Failing the [[[Stealth]]] check has the same effects as taking the main path, see below. Failing the [[[Athletics]]] check means that the character takes 2d6 points of falling damage and must make an [[[Acrobatics]]] check (DC 15) to avoid falling into the rough, cold water around the island). 
+
+Flying would typically be possible, but it is no longer possible to fly due to the wind that has now reached storm levels.The wind would make it difficult for Medium or smaller characters to move, but there is enough cover for them to make their way up the side of the island without having to worry about being checked or pushed back.
+
+Should the characters choose to use the main path and fail (or forego) a Stealth check, they will be noticed by a single ice giant sentry, who has the misfortune to have guard duty on this miserable night.
+
+[[[Ice Giant]]] (CR 10) [see page 26]
+**HP** 150
+
+**Tactics:** The sentry casts ice armor before venturing out of his hut and opens combat by casting [[[freezing sphere]]]. After this, he attacks the character who appears to be most hurt.
+
+Note that once combat starts, each round there is a 10% chance of drawing another ice giant into the fight due to the noise.There are a total of eight ice giants nearby.
