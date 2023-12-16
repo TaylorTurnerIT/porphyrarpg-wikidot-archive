@@ -147,3 +147,55 @@ Should the characters choose to use the main path and fail (or forego) a Stealth
 **Tactics:** The sentry casts ice armor before venturing out of his hut and opens combat by casting [[[freezing sphere]]]. After this, he attacks the character who appears to be most hurt.
 
 Note that once combat starts, each round there is a 10% chance of drawing another ice giant into the fight due to the noise.There are a total of eight ice giants nearby.
+
++ Dark Spire Entrance
+> The Spire looms in the darkness.Made of black stone, it casts ominous shadows as lightning flickers overhead. Rain glistens on the rock, and it looks far too slick to climb.
+> 
+> A set of giant steps lead up to an enormous steel door.The door stands closed against the weather, and its surface is covered in ice and frost. 
+
+Contrary to appearances, climbing the Dark Spire can be done, but the rain-slick surface makes this problematic. Climbing the Spire (to the only other way in, at area 9) requires four successful [[[Athletics]]] checks (DC 35). Failure by four or less means that the character doesn’t go anywhere. Failure by five or more means that the climber falls from her current height, taking normal fall damage.
+
+The door is 12-inch thick steel and well-maintained, but the constant spray of water and the cold temperature emanating from inside has frozen the door shut. ([[[Sap]]] check (DC 20) to break open, hardness 10, 180 HP). 
+
++ Dark Spire Information
+Unless stated otherwise, all rooms in the following descriptions are 15 feet high; all doors are unlocked and made of solid wood, standing 10 feet wide by 12 feet tall. The walls are made from the same dark stone as the Spire and are impervious to damage. All rooms are unlit as the normal inhabitants have
+darkvision. Visiting ice giants bring their torches or use the lichen in area 3 (see below)
+
+The temperature inside the Spire is 20 degrees Fahrenheit, with the same effects as cold weather (an unprotected character must make a Fortitude save each hour (DC 15, +1 per previous check) or take 1d6 points of nonlethal damage. 
+
+The three curved corridors in the area all slope upwards, and the top end is 30 ft. higher up than the lower end of the corridor.
+
+**1 - Ice Column Entrance Chamber (CR 11)**
+> The freezing temperatures in this room are evident as puffs of mist appear with every breath. Ice covers the walls, underneath which are faint images. Four pillars stand guard in the center of the room, holding up a domed ceiling overhead. Painted on the roof between the supporting pillars lies a faint ice-covered mural.
+
+Two doors lead into a room into the north, but the main threat in this room comes from the pillars themselves. Part of an ancient defense system, they activate should anyone pass between the columns.The trap did not affect the ice giants, so the ice giants never deactivated the trap.
+
+**Note:** This trap might trigger in one of two ways - if the characters try to look at the mural over the pillars or if they’re passing through from area 2, towards area 3.
+
+**Breathe of the Ice Tyrant (CR 11)**
+**Effect** spell effect ([[[cone of cold]]], 16d6 cold damage, R-DC 23 save for half damage); multiple targets (all characters in the squares between the pillars).
+**Trigger** location; **Reset** automatic (24 hours)
+[[[Perception]]] DC 30; [[[Disable Device]]] DC 30
+
+Should the players decide to remove the ice from the murals, which takes 10 minutes per square foot if using tools (or applying a torch for a minute). Underneath the ice, they’ll find disturbing images of giants worshiping unspeakable horrors consisting of tentacles, maws, teeth, and eyes.
+
+**2 - Old Sacrificial Pit**
+Like elsewhere, the walls in this room are covered in ice, with faint murals visible underneath.The room itself is bare, but dominating the floor is a 15-foot long enormous rift. It is blanketed in ice, except for a thin black crack, showing a black hole underneath. 
+
+The room was once used to make sacrifices to old gods, throwing the victims into the pit and feeding them to a monster at the bottom. On the rare occasion that living sacrifices were unavailable, various riches were used instead. 
+
+Examining the murals reveal them to be paintings showing living sacrifices  thrown in and devoured by a creature at the bottom of the pit.
+
+The rift is 10 feet wide, but it is currently covered by enough ice to leave a crack only 2 inches wide.The ice is strong enough to support up to 2,000 pounds. Going over this weight causes the ice to collapse and anyone standing over the rift to fall in, suffering 5d6 points of falling damage and 2d6 points of piercing damage due to the bones, ice spikes, and treasure left at the bottom of the pit. (The pit is 60 feet deep)
+
+Removing the ice requires two hours worth of hard labor, using ice picks (and requiring two Constitution checks (DC 15) to avoid being fatigued – one per hour of work) or 100 points of fire damage.
+
+Due to the storm raging outside, any noise made by the party will not attract attention.
+
+Should the players reach the bottom of the rift, read or paraphrase the following: 
+
+> The bottom of the pit is littered with the grisly frozen remains of humanoid sacrifices. Between the corpses are glimpses of metal and valuables, but the dominating is the rotten and frozen corpse of some tentacled horror. At least 20 feet tall, the thing might once have been humanoid in shape, but if so, it was misshapen, with a lumpy head and tentacles instead of arms or legs.
+
+Of more interest to the players is the remains of the sacrificial treasure. A lot has not survived the centuries since the sacrifices, but some things are still intact having withstood the test of time:
+
+> A ceremonial mask with a hideous demonic face, with gemstones for eyes (worth 1,000 gp to a collector), a bright green emerald carved into a clover (worth 5,000 gp), two garnets (worth 500 gp), three zircons (each worth 50 gp) and a [[[cloak of the hedge wizard]]] (abjuration).
