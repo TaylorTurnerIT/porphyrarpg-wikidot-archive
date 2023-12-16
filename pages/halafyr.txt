@@ -9,14 +9,14 @@ __Defense__
 (+6 armor, +4 Dex, +8 natural, –1 size)
 **HP** 150 (12d10+84); **regeneration** 5 (silver)
 **Fort** +9, **Ref** +12, **Will** +13
-**DR** 5/silver; **Defensive Abilities** [[[feign death]]] (W-DC 21), [[[illusion resistance]]], [[[rock catching]]]; **Immune** cold
+**DR** 5/silver; **Defensive Abilities** feign death (W-DC 21), illusion resistance, [[[rock catching]]]; **Immune** cold
 **Vulnerable** fire
 __Offense__
 **Speed** 40 ft., fly 10 ft., swim 30 ft.
 **Melee** +1 [[[icy]]] spear +20/+20/+15 (2d6+12/19-20 plus 1d6 cold) or 2 slams +19 (1d8+8)
 **Ranged** ice boulder +9 (2d8+12)
 **Space** 10 ft.; **Reach** 10 ft.
-**Special Attacks** [[[dream slave]]], [[[night terrors]]] (W-DC 21), [[[rock throwing]]] (120 ft.) 
+**Special Attacks** dream slave, night terrors (W-DC 21), [[[rock throwing]]] (120 ft.) 
 **Spell-Like Abilities (CL 12th; caster check +14)**
 Constant—[[[endure environment]]], [[[protection from outsiders]]]
 At will—[[[ice armor]]], [[[icicle dagger]]]
