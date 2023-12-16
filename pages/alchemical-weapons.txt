@@ -9,10 +9,12 @@ Alchemical weapons are designed to harm others, though they may have additional 
 ||||||||||||||||~ Light Melee Weapons||
 ||~ Name||~ Price||~ Dmg||~ Critical||~ Range||~Weight||~ Type||~ Special||
 ||[[[Liquid blade]]]||40 gp|| 1d6 ||19–20/×2 ||— ||2 lbs.|| P ||[[[Fragile]]], see text||
+||[[[Webbed Salve]]||30 gp||--||--||--||1 lbs.||--||Entangle, see text||
 ||||||||||||||||~ One-handed Melee Weapons||
 ||[[[Flame fountain firework]]]|| 100 gp|| 1d8|| ×2 ||— ||— ||Fire|| See text||
 ||||||||||||||||~ Ranged Weapons||
 ||[[[Acid]]]|| 10 gp ||1d6 ||×2 ||10 ft.|| 1 lb.|| Acid|| Splash||
+||[[[Mining-acid|Acid]]], Mining||25 gp||2d6||x2||10 ft.||1 lb.||Acid||Splash||
 ||[[[Alchemist fire]]]|| 20 gp ||1d6 ||×2 ||10 ft.|| 1 lb.|| Fire ||Splash||
 ||[[[Alkali flask]]] ||15 gp ||1d6 ||×2 ||10 ft. ||1 lb.|| Acid ||Splash, see text||
 ||[[[Banshee ballerina firework]]]|| 75 gp ||— ||— ||10 ft.|| — ||Sonic ||Area, see text||
