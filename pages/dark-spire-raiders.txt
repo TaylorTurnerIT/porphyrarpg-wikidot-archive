@@ -47,3 +47,27 @@ Forbeth knows the following pieces of information:
 * The last attack happened a week ago, but there is no pattern as to when the next town (a small town only two days north, called Cronal) will be razed. Given the previous attacks, it could be between now and a month away. There does seem to be a pattern on which town is next, as the attacks have been happening closer and closer to Port Calist. 
 * Mud-hole has one survivor. He’s described the attackers as being enormous blue-skinned humans, carrying daggers and armor made of ice. He survived by hiding in the nearby woods while they pillaged anything valuable and stole many food and cattle.
 * Forbeth isn’t entirely honest. He is indeed authorized to hire adventurers, but he’s allowed to pay them 5,000 gp. A [[[Sense Motive]]] check versus his [[[Deception]]] check (+13) will show that he’s not honest about the payment.  Furthermore, if pushed, he’s willing to chuck in another 1,000 gp, as he’s suffered some personal losses, and his estate is in Cronal.
+
+Assuming the PCs agree to the payment, Forbeth can arrange transportation on one of his ships (A small [[[keelboat]]], see Appendix II, named Flying Dolphin capable of taking them wherever they need to go). The crew of the Flying Dolphin includes eight sailors (seven Shipmates and one First Mate, see Appendix II) who do not take part in combat.
+
+Port Calist to Cronal is 130 miles, so a two-day journey by horse (or using spells like [[[overland flight]]]), but a three-day trip by foot. The Flying Dolphin can take the players to Cronal, north of Port Calist. It is a two-day journey, and the weather is cold, and the wind is picking up, which is unusual for this time of year and the source of a constant grumbling from the crew and its captain.
+
++ Sailing to Cronal (CR 9)
+The ice giants know that someone will try to stop them eventually and to prevent this from happening, they have driven several sailor’s banes ahead of the Spire.
+
+> As evening begins to settle on the first evening of your travels, the lookout above calls out, “Deck ho!There’s a black…Spot on the water, Captain!”. The captain runs to the side of the ship, carrying a telescope, and after a moment of looking into it, he starts swearing loudly.
+> 
+> “Turn her around!Make the best speed away from here!” – Looking over at you, he quietly faces you and looks you in the eyes. “If any of you have any tricks up your sleeves, now is the time. That there’s a sailor’s bane, and they’re bad news for ships.They eat hulls for breakfast, and the things they do to sailors don’t bear thinking on. I don’t think we’ll be fast enough to escape that, at this distance, so anything you can do would be much appreciated”.
+
+It takes only two rounds for the sailor’s bane to make its way to the ship, starting at a distance of 200 feet (taking a run action on the first turn to get within reach of the boat and the players).
+
+[[[Sailor’s Bane]]] (CR 9) [see page 33]
+**HP** 119
+
+**Morale:** The sailor’s bane has no intelligence and only moved this way due to the ice giants' cold spells. It will attempt to flee when reduced to 20 hp or below. During combat, the sailors and captain do their best to keep out of the way of the players. While the sailors never engage the sailor’s bane, the captain will intervene if 50% or more of the player characters die or become incapacitated. 
+
+After the battle, the captain insists on either killing or (reluctantly) imprisoning anyone implanted during the battle, and refuses to go on until done. 
+
+He’ll release anyone imprisoned once they go ashore and no longer present a danger to his ship. Evidence of a cure for the implanted people, or even a simple illusion to “prove” it, will suffice for him to release the prisoners.
+
+Should the PCs refuse, he tries to reason with them but will dump them at the nearest part of the coastline (50 miles south of Cronal) and sail back to Port Calist to report to Councilman Forbeth.
