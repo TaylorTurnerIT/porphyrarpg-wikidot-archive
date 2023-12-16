@@ -199,3 +199,74 @@ Should the players reach the bottom of the rift, read or paraphrase the followin
 Of more interest to the players is the remains of the sacrificial treasure. A lot has not survived the centuries since the sacrifices, but some things are still intact having withstood the test of time:
 
 > A ceremonial mask with a hideous demonic face, with gemstones for eyes (worth 1,000 gp to a collector), a bright green emerald carved into a clover (worth 5,000 gp), two garnets (worth 500 gp), three zircons (each worth 50 gp) and a [[[cloak of the hedge wizard]]] (abjuration).
+
+**3A - Curved Corridor**
+> This corridor leads upwards, curving back on itself. Covering the walls are faintly glowing lichen, bathing the corridor in shadowy light.
+
+The lichen itself is harmless, but a handful of the lichen functions as a torch for an hour, after which the plant dies, and the light goes out. It cannot be transplanted, as it cannot survive without the nourishment that it draws from the black stone. Note that the other two corridors (areas 3B and 3C) in the complex are similar, except they do not have the lichen growing on the walls.
+
+**4 - Storage Chamber (CR 8)**
+> Filling this room are crates, bags, and sacks with various goods spilling out of them.The room is colder than the rest of the complex, with wind coming from a grate in the floor in the southern end of the room.
+
+The two squares in the southern end of the room are the home of a yellow mold. Underneath the grate is a 5-foot deep pit, where the [[[yellow mold]]] is kept. (The inhabitants trim it back with fire when it spills out of the grate).The yellow mold keeps the room at 0 degrees Fahrenheit, exposing anyone to severe cold. The severe cold causes unprotected characters must make a Fortitude save once every
+10 minutes (DC 15, +1 per previous check), taking 1d6 points of nonlethal on each failed save (see the Porphyra Roleplaying Game for further details).
+
+**Virulent [[[Yellow Mold]]] (CR 8, XP 2,400)**
+The yellow mold itself is constantly disturbed by the room's air currents, eaning that anyone within 10 feet of the grates must make a Fortitude save (DC 20) or take 1d6 points of Constitution damage. Another Fortitude save (DC 20) is required once per round for the next five rounds to avoid taking 1d6 points of Constitution damage each round. A successful Fortitude save ends this effect. Fire destroys a 5-foot patch of the yellow mold (trimming it back down).
+
+In the storage chamber, the players can find the following goods, that the ice giants have stowed away:
+
+> 200 pounds of flour, 10 pounds of tobacco, 5 pounds of cinnamon, 100 pounds of salt (one of the main exports of Cronal), 10 bolts each of linen and wool (each worth 10 gp) and 10 slaughtered cows, hanging on hooks from the ceiling.
+
+**5 -The Haunted Chamber (CR 9)**
+> This chamber is empty, apart from a pile of rubbish in the middle of the room. A low moaning wind echoes through the room itself while the horrid stench of death assaults the senses.
+
+The rubbish in the middle of the room is a priest’s remains and the missing villagers.Their remains were brought here after they were sacrificed in area 7, and they are now only bones and rotting flesh.
+
+The cleric that is part of the despairing cleric haunt was drawn here due to the presence of the small room, but he was overcome with emotion when the villagers were sacrificed. In despair, he killed himself.
+
+**Despairing Cleric (CR 9)**
+//A low weeping sweeps through the area as horrific visions of parishioners torn apart on a monstrous, writhing altar fills the air.//
+-----
+Persistent haunt (30-ft.-by-40-ft. chamber)
+**Caster Level** 9th
+**Notice** DC 26 (to feel a sense of loss)
+**HP** 40, **Trigger** proximity; **Reset** 1 day
+__Effect__
+Victims of this haunt experience disturbing images of their lay worshipers and friends; the villagers they are responsible for are torn apart on a sacrificial altar. Screams, moans, and the cries of the victims echo all around. All witnesses are targeted with a [[[terrible remorse]]] spell (W-DC 17).
+__Destruction__
+The altar in area 7 must be destroyed and the rubble mixed in among the remains in this chamber.
+
+The room to the north has a small door, sized for Medium creatures, leading into it, though the door is both hidden and locked ([[[Perception]]] check (DC 20) to notice, **AC** 3; **hardness** 5; **Hit Points** 20; [[[Sap]]] (DC 23), [[[Disable Device]]] (DC 25)).
+
+The inhabitants of the complex have never entered this room. They haven’t noticed the concealed door, and the haunt in the area keeps them from wanting to stay in the place for long. Even should they see the door, they would need to squeeze through the door into a room that could fit them.
+
+The description of this small chamber can be read or paraphrased:
+
+> This small chamber was once a center of worship as drawings on the walls show scenes of births, marriages, and blessings. Parts of the drawings have decayed over time, making it impossible to tell which deity was worshiped here, though it was benevolent. Some of the newest images show the worshipers slowly turning away from this benevolent god, led by some otherworldly, be-tentacled creatures. However, the images showing these creatures are never obvious and appear more symbolic.
+
+The room once contained a small shrine devoted to the [[[elvyra-the-intrepid|Archangel Elvyra]]], but
+age has caused the images to suffer, and it is no longer possible to determine which god they worshiped here. A [[[Knowledge]]] (religion) check (DC 15) will reveal that it appears to have been a faith dedicated to courage and freedom.
+
+Despite all that’s happened in the Dark Spire, the area itself is still affected by a [[[hallow]]] spell, making it the safest place to rest within the complex.
+
+**6 – Prison**
+> Arranged evenly around the walls of this room are a series of 12 human-sized cages, just barely big enough for a full-grown adult human to stand in.
+> 
+> Hanging on chains attached to the ceiling are human-sized cages, with the bottom of the cage left dangling a few feet of the floor. The chains creak gently, moving with the motions of the Spire itself.
+
+Only four cages contain prisoners. Two of the cages contain corpses, humans who have died of starvation.
+
+Inside the other two cages are two humans, a young girl, maybe six years old, and an older man, around 60.The young girl is unresponsive and unconscious as she has not had food for days. Any attempts at waking her up will fail, as she will need bed rest, food, and drink to regain consciousness.
+
+The older man is just barely hanging on to life. When the PCs enter the room, he motions to them and waves them over, indicating that they should be quiet via gestures (if they are trying to sneak their way through, he has [[[Perception]]] +16 (see Appendix II)).
+
+Named Darvan Kreed, in a low voice, he explains that he is from Cronal and that the cages are for the captives brought back by the ice giants. On the altar in the next room, anyone brought here gets sacrificed to some horrible god by the giants.The sacrifices are done by the leader and his consort, both of whom he calls hideously afflicted giants.
+
+Unfortunately, he explains that he doesn’t know the girl’s name or where she is from, as she arrived here before him and hasn’t been talking, remaining catatonic (her name is Mary Narfey - see Concluding the Adventure). 
+
+Halafyr and Grimhan seem to need the captives alive, so the weakest are sacrificed first, and he fears that the little girl is next. (So far, he and the other prisoners had managed to slip her food and drink to live on). They make a sacrifice each day, and it’s been about a day since the last sacrifice.
+
+The cages themselves are strong steel and have good locks (**AC** 3; **hardness** 15; **HP** 30; [[[Sap]]] (DC 26), [[[Disable Device]]] (DC 30).
+
+Darvan knows that the Halafyr has the keys.
