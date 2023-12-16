@@ -1,0 +1,23 @@
+title:Keelboat
+**Keelboat, the Flying Dolphin**
+This long, flat-bottomed ship has a few oars to supplement its single mast with a square sail. It can make both sea and river voyages.The keelboat can carry 50
+tons of cargo or 100 soldiers. 
+
+**Keelboat**
+Colossal water vehicle
+**Squares** 40 (20 ft. by 50 ft.); **Cost** 13,000 gp
+__Defense__
+**AC** 2; **Hardness** 5
+**HP** 600 (300)
+**Base Save** +4
+__Offense__
+**Maximum Speed** 60 ft. (current) or 30 ft. (muscle); **Acceleration** 15 ft. (muscle) or 30 ft. (current)
+**CMB** +8; **CMD** 18
+**Ramming Damage** 8d8
+__Description__
+**Propulsion** current (air; 20 squares of sails, hp 100), current (water), or muscle (pushed; 8 Medium rowers)
+**Driving Check** [[[Diplomacy]]] or [[[Intimidate]]] while rowed, or [[[Profession]]] (sailor) or [[[Knowledge]]] (nature) +10 to the DC when sail is used
+**Forward Facing** ship's forward
+**Driving Device** rudder
+**Driving Space** the two middle rear squares of the keelboat
+**Crew** 8; **Decks** 1
