@@ -1,0 +1,89 @@
+title:The Ring Of Skills
+**The Rings of Skill**
+The three types of rings are Lesser (+5 to the indicated skill), Greater (+10 to the indicated skill), and True (as greater, with additional powers, being a lesser artifact). The rings of Knowledge are a special case, as described below. Those who know of the True rings [[[[Forge Ring]]], [[[Ectoplasmic Spell]]], [[[Knowledge]]] (arcana)] call the set the Twenty and Two (a Deist colloquialism) and the Jaras al-Eishrin
+(among the Zendik Order). The elves of Purple Mountain study the rings as the Coro-Y-Curuin and have been debating their purpose for millennia. 
+
+The existence of True rings must be discovered through research, and experience (as above), as is this further information:
+
+* **[4 ranks]** The lines of text in the introduction, found upon the gauntlet of rings: A single ring to rule all rings, a ring must die to find the True. A search for [[[Knowledge]]] that is false, to bind sad souls untouched by you. Within the land of (unclear, scarred text) where the Shadow Lord waits…
+* **[8 ranks]** Using a ring of skill as a consumed material component in a ‘Key and Jewel’ spell gives a lesser or greater clue to the location of the corresponding True ring.
+* **[10 ranks]** If a lesser or greater ring of skill (including removal of a “ring of knowledge”) is disrupted or destroyed by a spell or powerful phenomenon, they gain a one or two-second glimpse of the “Lord of Shadows,” and there is a 1 in 10 chance of that being seeing them, too.
+* **[12 ranks]** When a true ring is used, the owner of the Ring of Shadows has a 1 in 20 chance of knowing it, gaining a 1-round glimpse of the user and their surroundings. This also works in reverse, giving glimpses to a true ring-wearer of [[[the Lord of Shadows]]].
+* **[16 ranks]** True rings are destroyed if placed on the finger of an intelligent, corporeal undead, and it passes a DC 31 Will save; if it survives, it becomes advanced and gains +4 channel resistance. Otherwise, the undead is permanently turned to stone, and the ring remains.
+
+**The Rings:** +5 is called ‘Lesser,’ +10 is called ‘Greater’
+
+All rings are of golden metal, though not necessarily of solid gold, bearing the title of the ring in a magical script, readable only with [[[read magic]]]. They are otherwise unadorned, with the greater rings being larger, heavier, and more deeply inscribed than the lesser. ‘True’ rings appear as greater rings, but the script glows with fluorescent color when used.
+
+The description, detection, and construction formula is:
+
+**Lesser Ring of XXXXX (DC 22); +10 if cursed**
+Moderate transmutation; **CL** 7th
+**Slot** ring; **Price** 2,500 gp; **Weight** —
+__Construction__
+[[[Forge Ring]]], creator must have 5 ranks in the appropriate skill; **Cost** 1,250 gp; **Craft** 250
+-----
+**Greater Ring of XXXXX (DC 25); +10 if cursed**
+Moderate transmutation; **CL** 10th
+**Slot** ring; **Price** 10,000 gp; **Weight** —
+__Construction__
+[[[Forge Ring]]], creator must have 5 ranks in the appropriate skill; **Cost** 5,000 gp; **Craft** 1,000
+
+**True Ring of XXXXX (DC 31) [Minor Artifact]**
+Moderate transmutation; **CL** 16th
+**Slot** ring; **Weight** —
+__Destruction__
+True rings are destroyed if placed on the finger of an intelligent, corporeal undead, and it passes a DC 31 Will save; if it survives, it becomes advanced and gains +4 channel resistance. Otherwise, the undead is permanently turned to stone, and the ring remains.
+
+*  **Ring of Assessment:** +5/+10 to [[[Sense Motive]]]; **True** cast [[[detect thoughts]]] at
+will, no save
+* **Ring of Balancing:** +5/+10 to [[[Acrobatics]]]; **True** duplicate bonus to CMD, rise from prone automatically without penalty
+* **Ring of Bypass:** +5/+10 to [[[Use Magic Device]]]; **True** add 1 to charges or uses per day of magic items, add +1 to saving throw of said items
+* **Ring of Coercion:** +5/+10 to [[[Intimidate]]]; **True** cast [[[fear]]], [[[suggestion]]] 3/day (W-DC
+26); immune to fear
+* **Ring of Contest:** +5/+10 to [[[Athletics]]]; **True** gain climb, swim speeds 20 ft.
+* **Ring of Deep Thought:** +5/+10 to [[[Autohypnosis]]]; **True** gain a level of psionic class
+* **Ring of Discretion:** +5/+10 to [[[Diplomacy]]]; **True** [[[modify memory]]] 5/day, no save
+* **Ring of Durability:** +5/+10 to [[[Survival]]]; **True** wearer needs not to eat or drink, gains the [[[scent]]] ability
+* **Ring of Elusion:** +5/+10 to [[[Escape Artist]]]; **True** cast [[[gaseous form]]], [[[grease]]]
+3/day; [[[freedom of movement]]] continuous
+* **Ring of Furtiveness:** +5/+10 to [[[Stealth]]]; **True** [[[invisibility]]] at will, [[[see invisible]]]
+when invisible, but gain [[[light sensitivity]]] and a -2 penalty to Charisma
+* **Ring of Perusal:** +5/+10 to [[[Scrutiny]]]; **True** cast [[[legend lore]]], [[[true seeing]]] 1/day
+* **Ring of Languages:** +5/+10 to [[[Linguistics]]]; **True** gain constant [[[comprehend languages]]] and [[[truespeech]]]
+* **Ring of Legerdemain:** +5/+10 to [[[Sleight of Hand]]]; **True** can make objects invisible at a touch (1 minute) and [[[summon nature’s ally I]]] (animals only) at will
+* **Ring of Lies:** +5/+10 to [[[Deception]]]; **True** You can cast [[[alter self]]] or [[[beast shape I]]] at will, but lose the ability to speak Common.
+* **Ring ofMagery:** +5/+10 to [[[Spellcraft]]]; **True** adds +1 to caster level, may freely learn complex and exotic spells [worn by the elf in the Tale of the Rings]
+* **Ring of Remedy:** +5/+10 to [[[Heal]]]; **True** [[[fast healing]]] 5, cast all cure spells, [[[remove disease]]], [[[neutralize poison]]] 1/day
+* **Ring of the Saddle:** +5/+10 to [[[Ride]]]; **True** summon a fully equipped [[[warhorse]]]/[[[riding horse]]] at will, a [[[nightmare]]] or [[[hieracosphinx]]] 1/3 days for 24 hours, a [[[dragon-horse]]] 1/week for 12 hours, a [[[warcat]]] 1/month for 6 hours.
+* **Ring of Senses:** +5/+10 to [[[Perception]]]; **True** cast [[[true seeing]]] 4/day
+* **Ring of Smashing:** +5/+10 to [[[Sap]]]; **True** [[[shatter]]] 5/day, [[[destroy utterly with sound]]] (bard melody) 3/day, objects only, no save
+* **Ring of Tinkering:** +5/+10 to [[[Disable Device]]]; **True** touch confuses constructs as [[[confusion spell]]] 4/day (W-DC 26)
+* **Ring of Toil:** +5/+10 to [[[Profession]]]; **True** automatically appraises treasure, immune to fatigue, exhaustion, and dragon breath. [This is called the Dwarf Ring and can only be destroyed by being eaten by a true dragon.]
+
+**Gauntlet of Rings (Lesser Artifact) (CR 31)**
+Strong necromancy; **CL** 16th
+**Slot** hands; **Weight** 2 lbs.
+__Description__
+The gauntlet of rings—though there are unsubstantiated rumors that there may be a second, matching, complete gauntlet—is ancient beyond knowing, appearing as a bulky, Large-sized left gauntlet of obsidian and bronze, with threads on the fingers.The palm and fingers of the gauntlet are covered with lines of script in an extinct and unknown language, revealed by comprehend languages or similar magic. The ring finger of the gauntlet is roughly hacked off, obscuring the full meaning of the script, which is repeated above.When first worn, the ring finger of the wearer disintegrates into dust and reforms into one black as obsidian; the wearer gains 4 maximum hit points but loses 5 when the gauntlet is not worn. The gauntlet of rings allows the wearer to wear four rings on that hand, and all will function perfectly.When one ring is worn, the wearer gains resist fire 5; 2 gains resist cold 5, 3 gains resist electricity 5, and 4, if placed on the finger-that-is-not, gains the power to cast quickened burning hands 4 times/day, R-DC 19 for half of 5d4 fire damage. The finger-that-is-not will not accept a ring unless it is the last ring.
+__Compulsion__
+The wearer of the gauntlet of rings is compelled to pursue the wearer of the Ring of Shadows and defeat them, taking the ring.
+__Destruction__
+The gauntlet of rings is destroyed if the True ring of Knowledge is placed on the finger-that-is-not.The wearer, however, will annihilate and reincarnated as a 1st level elf with no possessions except a real ring of all greater Knowledge. If the wearer of the gauntlet of rings is struck by a critical hit from Khamael’s Sword, it loses another finger- losing all of the fingers of the gauntlet will also destroy the gauntlet and turn the wearer into a Balor demon. 
+
+**Rings of Knowledge:** When someone wishes to craft one of the “rings of skill” as listed above, they must roll d20 when all resources are committed. If they roll a ‘1’, they have in their possession, instead, a ‘ring of knowledge.’This also happens if the crafter specifically asks to craft a ‘ring of knowledge,’ but the attempt only “works” if the crafter makes a DC 30 [[[Spellcraft]]] check.Then, the GM rolls a d12 against the list of Knowledge skills on p 120 of the PRPG. The indicated Knowledge skill in the list is apparently what is modified by the ring; if a “12” is rolled, then the ring, to all appearances, modifies all Knowledge skills, to the lesser or greater degree (a lesser/greater ring of “All Knowledge”). These rings are cursed (see PRPG p 556) by insidious magics of the “Lord” and create only an illusion of increased knowledge. If one is used to making a check and the check is successful only by means of the bonus provided, the GM should provide a false interpretation. There is a 5%/10% chance each time these rings are used that the
+wearer will be transformed into an advanced wraith when night next falls. The wraith leaves the area with the ring, which transforms into a magic ring that grants it a +6 bonus to channel resistance.Those “Lords” antithetical to such creatures may create ghosts (CR 7) or a non-undead incorporeal creature instead.
+
+**The Ring of Shadows [Artifact]**
+Strong necromancy; **CL** 20th
+**Slot** ring; **Weight**—
+__Description__
+This is the True Ring of All Greater Knowledge, and only one exists. Its owner can summon 30 levels of incorporeal creatures per day, with a maximum CR of 13, for 13 rounds at a time.
+
+If the “Ring Lord” gains possession of seven more True rings and wears them all, they gain an additional power: once per round, they can fire a blast of eldritch fire that duplicates the spell [[[convert foe]]] (W-DC 35), but only against those that wear a True ring. Immunity to mind spells does not apply. Those converted gain the same power against those with a greater or lesser ring, and those with a greater ring can use this power against those with a lesser ring. 
+
+Lastly, the wielder of the Ring of Shadows may touch a stone and convert it into a [[[crystal ball]]] with telepathy for 20 hours per day.
+__Compulsion__
+The wearer of the Ring of Shadows must build a tower at least 3000 feet high, or at least be actively pursuing its construction and supervision. Once built, the wearer is compelled to never leave it while wearing the ring.
+__Destruction__
+Throwing the Ring of Shadows into a volcano, naturally. All rings of skills will then disintegrate into fine ash…
