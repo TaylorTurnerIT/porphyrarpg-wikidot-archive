@@ -1,0 +1,31 @@
+title:Hororukor
+**Iron-Wolf (“Hororukor”) (Vehicle)**
+These vehicles are two-wheeled monstrosities festooned with spikes and armored bits, typically ridden by an orcish chieftain but capable of carrying two passengers. Powered by coal easily mined from the valleys and ridges of southern Nor-Du-Mag, an iron-wolf is a gift given by the local dwarven holds to the standing orcish chief in return for preventing tribal attacks on the dwarf-holds. As such, there are usually around five iron-wolves (“hororukor” in Orcish) are functional in the Nor-Du-Mag badlands at a time.
+
+**Iron-Wolf**
+Large land vehicle
+**Space** 4 square (t-shaped); **Cost** 1,000 gp
+__Defense__
+**AC** 9; **Hardness** 8
+**HP** 60 (30)
+**Base Save** +2
+__Offense__
+**Maximum Speed** 100 ft.; **Acceleration** 25 ft.
+**CMB** +1; **CMD** 11
+**Ramming Damage** 1d8
+__Description__
+**Propulsion** alchemical (coal-powered, up to 4 hours fully fueled)
+**Driving Check** [[[Profession]]] (biker)
+**Forward Facing** front end of iron-wolf
+**Driving Device** handlebars
+**Driving Space** the most forward square of the iron-wolf
+**Crew** 1; **Cargo** 2 passengers or 500 lbs.
+**Decks** 1
+**Weapons** 1 light ballista can be mounted on an iron-wolf
+**Special Drivers** and/or passengers of an iron-wolf gain +2 to armor class while riding.
+**Orc Wrist-Killer (Price 80 gp; Weight 3 lbs.)**
+**Type** exotic, ranged; **DMG** (S) 1d3, (M) 1d4; **Critical** x2;
+**Range Increment** 30 ft.
+**Type** piercing; **Special** none; **Weapon Group** crossbows
+__Description__
+Crude but deadly missile-shooters based on the hand crossbow, a wrist-killer allows the hands to be free while bringing short range missile fire to bear. Wrist-killers can fire one, two or three standard bolts as a move action, but require a full minute to reload. Both wrists can be so armed but firing with both accrues the same penalties as fighting with two light weapons.
