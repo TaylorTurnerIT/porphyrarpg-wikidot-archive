@@ -1,0 +1,38 @@
+title:Grimhan
+**Ice Giant, Grimhan (CR 13)**
+[[[half-fiend-creature|Half-fiend]]] [[[ice giant]]]
+Large [[[outsider]]] ([[[amphibious]]], [[[native]]])
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 20
+**Aura** cold (30 ft., 1d6 cold)
+__Defense__
+**AC** 26, flat-footed 25; **SR** 30
+(+6 armor, +2 Dex, +9 natural, –1 size)
+**HP** 174 (12d10+84)
+**Fort** +11, **Ref** +10, **Will** +10
+**DR** 10/magic; **Defensive Abilities** [[[rock catching]]]; **Immune** cold, poison; **Resist**
+acid 10, electricity 10, fire 10
+__Offense__
+**Speed** 40 ft., fly 80 ft., swim 30 ft.
+**Melee** +1 [[[icy]]] greatsword +22/+22/+17 (3d6+15/19-20 plus 1d6 cold) or 2 claws +21 (1d6+10), bite +21 (1d8+10)
+**Ranged** ice boulder +13 (2d8+15)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[rock throwing]]] (120 ft.), smite opponent (1/day)
+**Spell-Like Abilities** (CL 12th; caster check +16)
+Constant—[[[endure environment]]]
+At will—[[[ice armor]]], [[[icicle dagger]]]
+5/day—[[[fabricate]]]
+3/day—[[[darkness]]], [[[fog cloud]]], [[[gust of wind]]] (F-DC 16), [[[poison]]] (F-DC 18)
+1/day—[[[Azimuth’s freezing sphere]]] (R-DC 20), [[[contagion]]] (F-DC 17), [[[desecrate]]],
+[[[destruction]]] (F-DC 23), [[[flame strike]]] (R-DC 18)
+__Statistics__
+**Str** 30, **Dex** 14, **Con** 24, **Int** 14, **Wis** 15, **Cha** 19
+**Base Atk** +12; **CMB** +23; **CMD** 35
+**Combat Maneuvers** +4 vs. sunder
+**Feats** [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Quicken Spell-Like
+Ability]]] (icicle dagger), [[[Skill Focus]]] ([[[Acrobatics]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +20, [[[Athletics]]] +25, [[[Intimidate]]] +25, [[[Profession]]] (sailor) +15,
+[[[Perception]]] +18, [[[Survival]]] +18
+**Languages** Aquan, Common, Giant
+**Gear** +1 [[[icy]]] [[[greatsword]]], amber statue resembling a longboat (worth 450 gp), enormous black pearl (worth 1,000 gp), 3 amethysts (each worth 100 gp), 4 moonstones (each worth 50 gp), 2 azurites (each worth 10 gp). 831 gp, 3,555 sp, 12,450 cp
+__Special Abilities__
+**Smite Opponent (Su):** Once per day, as a swift action, Grimhan can choose a single target to smite (+4 to hit, +12 to damage).The smite persists until the target is dead or the Grimhan rests.
