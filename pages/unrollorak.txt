@@ -1,0 +1,32 @@
+title:Unrollorak
+**Sand-Roller (“Unrollorak”)(Vehicle)**
+Unavailable to any but clan-leaders of the Clovenlander dwarf-holds, a sand-roller works on the same coal-fired principle as an iron-wolf but is a large wagon-like machine, an armored box 20 by 40 feet and 15 feet high, with four axles and eight wheels. Sand-rollers go on periodic runs for wasteland patrol or for visiting other holds.
+
+**Sand-Roller**
+Gargantuan land vehicle
+**Space** 32 (20 ft. by 40 ft., 15 ft. high); **Cost** 15,000 gp
+__Defense__
+**AC** 6; **Hardness** 10
+**HP** 480 (240)
+**Base Save** +3
+__Offense__
+**Maximum Speed** 40 ft.; **Acceleration** 10 ft.
+**CMB** +4; **CMD** 14
+**Ramming Damage** 4d8
+__Description__
+**Propulsion** alchemical (coal-powered, up to 8 hours fully fueled)
+**Driving Check** [[[Profession]]] (driver)
+**Forward Facing** cockpit in the top and front of the sandroller
+**Driving Device** steering wheels
+**Driving Space** the forward most squares in the sandroller’s upper deck
+**Decks** 2
+**Crew** 12 (2 pilots, 8 gunners, 2 coalers); **Cargo** 8 passengers or 1000 lbs.
+**Weapons** 10 light ballistae, 2 bow, 2 stern, 3 starboard and aft. Some bear a magnetic cable that capture metal goods within range, replacing a ballista.
+**Special** crew and passengers of a sand-crawler gain +8 to armor class and concealment.
+
+**Skull-Splitter (Price 40 gp; Weight 4 lbs.)**
+**Proficiency** exotic, ranged; **DMG** (S/M) 1d8; **Critical** x3;
+**Ranged Increment** 30 ft.
+**Type** slashing; **Special** none; **Weapon Group** thrown
+__Description__
+A nasty weapon favored in the Cloven Lands, this is a finely crafted and honed boomerang made of scrap metal scavenged from fragment of the ancient Arcologies of Nor- Du-Mag. As such, one cannot acquire one anywhere else than in that locale, and only from a trader or user outside the semi-civilized communities. A skull-splitter comes with a chain-mail glove for retrieval, which reduces the to hit chance of other weapons by 1 unless a full round is spent to remove the glove. Trying to ‘catch’ a returning skull-splitter (one that misses) without the special glove inflicts 1d6 damage upon one who attempts it, including those who have any kind of ability to do so. Because of its specialized construction, a skull-splitter gains +1 to hit and damage, and there is no difference between Small and Medium users.
