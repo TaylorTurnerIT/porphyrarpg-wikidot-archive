@@ -1,0 +1,8 @@
+title:Eclipse Specs
+**Eclipse Specs (DC 22)**
+Moderate transmutation; **CL** 7th
+**Slot** eyes; **Cost** 21,600 gp; **Weight** —
+__Description__
+These ebony spectacles have muddied lenses that do not hinder the wearer's sight. While worn, these glasses grants the wearer [[[darkvision]]]. A creature that already has darkness instead gains the [[[see in blackness]]] ability. In addition, if the wearer has [[[light blindness]]] or [[[light sensitivity]]] it cannot be [[[blinded]]] or [[[dazzled]]] while in bright illumination. Due to the moderate opaqueness of the lenses, the eclipse specs also gives a +2 circumstance bonus on saving throws against gaze attacks. A creature wearing eclipse specs that uses a gaze attack has their save DC lowered by 5 as other creatures have a difficulty seeing its eyes.
+__Construction__
+[[[Craft Wondrous Item]]], 3rd level darkness spell, creator must have [[[darkvision]]]; **Cost** 10,800 gp; **Craft** 2,160
