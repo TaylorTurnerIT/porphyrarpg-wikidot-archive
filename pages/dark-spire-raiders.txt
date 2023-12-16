@@ -270,3 +270,81 @@ Halafyr and Grimhan seem to need the captives alive, so the weakest are sacrific
 The cages themselves are strong steel and have good locks (**AC** 3; **hardness** 15; **HP** 30; [[[Sap]]] (DC 26), [[[Disable Device]]] (DC 30).
 
 Darvan knows that the Halafyr has the keys.
+
+
+**7 - Torture chamber / Shrine (CR 11)**
+> This room is separated into two areas. Arrayed in the lower, southern area are gigantic pews, placed to face north. 
+
+The altar itself is 10 feet long and 5 feet wide, with a top covered in blades and gears and grooves along the edges leading into pipes that descend into the dark stone of the floor.The altar is dedicated to the demon lord, [[[Pasiphae]]], though the ice giants have not discovered their demonic patron.
+
+Draped across the gears and blades are a set of manacles and leather restraints.
+
+Halafyr, the spiritual leader of the ice giant band, is currently cleaning the altar and the restraints. Her fearsome appearance and otherworldly abilities (along with her relationship with Grimhan) mean that no one is about to point out her lack of clerical ability.
+
+Unless the players take precautions to be stealthy, she will notice them as soon as they enter the room.With a hideous grin, she reaches for her spear while shouting (in Giant): “Good, we were almost out of fresh blood!”.
+
+**Note:** This might alert Grimhan to the presence of introduces. Should Halafyr shout, he will need to make a [[[Perception]]] check (DC 25) with his modifier of +17. If Grimhan is alerted, he will prepare his spells but await the intruders in area 10. 
+
+[[[Halafyr]]], Nightmare [[[Ice Giant]]] (CR 11) [see page 29]
+**HP** 150
+
+**Tactics:** Halafyr braces her spear to receive a charge and uses her magical abilities. Only once she has run out of spells, or if things turn desperate, will she resort to using her spear. (Note that Halafyr casts [[[ice armor]]] at the beginning of each day, refreshing it as needed).
+
+Halafyr fights to the death, as she is in the sanctum of her (false) god. 
+
+The altar radiates an overwhelming necromancy aura. 
+
+After putting a sentient being into place and restraining them, anyone standing at the victim’s head can activate the altar as a full-round action. The blades and gears then slide into motion with a horrid screeching and deal 10d6 points of slashing, bludgeoning, and piercing damage per round, to anyone on the altar (ignoring any resistances) until the victim is dead, at which point it automatically stops.
+
+ The blood from the victim is collected and fed into the stone itself, keeping the Dark Spire afloat and mobile.
+
+The person who has made the sacrifice (while Grimhan allows Halafyr the pleasure of attending and cleaning the altar, he handles the sacrifices himself) can control the Dark Spire, allowing it to move at a speed of 20 ft. per round (like a ship). Controlling the Dark Spire requires a standard action, and the controller must be seated on the throne in area 10 to do so.
+
+If not fed every 24 hours, the Dark Spire will sink to the bottom of the ocean bed (at a rate of 20 feet for every 10 minutes, requiring a total of 2 hours to sink entirely below the surface (island height of 120 feet, plus 120 feet for the Dark Spire itself). It will continue sinking until it reaches the ocean floor, where it will remain until fed again. Once fed, it’ll rise at the same speed that it descended. (The ocean’s depth where the Dark Spire is currently is 2 miles (10,560 feet)).
+
+The Dark Spire can also cross porphyrite borders freely, which requires an additional sentient sacrifice just before crossing the border.
+
+The players can get the following information from the altar and Halafyr’s presence:
+* **Knowledge (religion) (DC 20):** The god depicted on Halafyr’s ceremonial robes appears to be false. It bears some resemblance to the gods worshiped by insane cults, but even they have not portrayed this being.
+* **Knowledge (arcana) (DC 25):** Observing the altar gives you an idea of its function. It appears to be a sort of feeding device for an arcane mechanism.
+* **Knowledge (arcane) (DC 35):** The various pipes and grooves collect blood. From the restraints and the markings, whenever sentient beings are sacrificed, it powers some arcane machinery that keeps the Dark Spire floating and mobile.
+
+**Note:** At this point, some players might consider keeping the island for themselves as a mobile base of operations. They can do so, but they will need to sacrifice sentient beings to this machinery continually. The first sacrifice must within 10 minutes of killing Grimhan, or the Dark Spire will begin to sink, as described above.
+
+**8 - Living Quarters**
+> Richly furnished compared to the rest of the complex, this room has two giant thrones and a vast bed draped with furs. A large table covered in papers stands in the middle of the room.
+
+It is serving as the living quarters for Halafyr and Grimhan. It doesn’t contain much interest except for the papers on the table, as the furniture is of average quality.
+
+The papers are written in an odd dialect of Giant, [[[Linguistics]]] check (DC 15) to decipher; they describe Grimhan’s mission in detail.The mission is explicitly to sack and plunder Port Calist and evaluate the other cities in the area for a future invasion.
+
+**9A - Personal Storage**
+This huge closet contains several sets of giant-sized clothing for Halafyr and Grimhan. Among the clothes are a few items of interest, including a small chest holding potions and a necklace.
+
+> Two [[[potion-of-cure-light-wounds|potions of cure light wounds]]], [[[potion-of-cure-serious-wounds|potion of cure serious wounds]]], [[[necklace of fireballs]]] (type I), a crystal decanter in the shape of a swan (worth 400 gp), a delicate vase painted with hunting scenes (worth 250 gp), a golden wedding ring (worth 55 gp) with a dedication saying “My heart belongs to you. J.”.
+
+**9B – Privy**
+This room is bare except for a large latrine (piping leading outside) and a washbasin filled with cold, dirty water.
+
+**10 - Top of the Spire (CR 13)**
+> Reaching the top of the curving corridor, the Spire opens up into a storm tossed plateau. Lightning flashes above constantly above, and the thunder is deafening. Rain pours down, making the ground slick. A throne in the
+middle of the plateau sized to accommodate a giant. 
+
+Grimhan sits on the throne facing the corridor and has a good chance of noticing the players as they come up the stairs. He is committed to his mission and will do his best to kill the players as quickly as possible, starting immediately by casting destruction, as his ice armor is already in effect. If given time, he will then use [[[Azimuth’s freezing sphere]]] followed by flame strike. After that, he relies on his greataxe to clear any remaining opponents.
+
+Grimhan does not accept surrender and will fight to the death. 
+
+**Weather Condition:** The weather conditions are appalling, and anyone in the area, including Grimhan, has a 10% chance of being struck by lightning each round (causing 6d8 points of damage).This chance rises by 10% more if someone wields a metal weapon and another 10% if wearing metal armor. The rain and heavy winds also affect the fight as follows: Visibility ranges are reduced by half due to the rain, giving a -4 penalty to Perception checks. Ranged attacks suffer a -4 to hit, and creatures of size Small or below must make a Strength check (DC 10) to be able to make headway against the winds. 
+
+**[[[Ice Giant]]], [[[Grimhan]]] (CR 13)**
+**HP** 174
+
++ Aftermath
+After the defeat of Grimhan, the whole island shakes as if affected by an earthquake, and the island slowly begins sinking into the waters, as described in area 7. The //Flying Dolphin// will cast off if moored to the docks and wait nearby, with a rowboat out in the water. If none of the players show up before the island has completely sunk, the Dolphin will head back to Port Calist.
+
+Darvan Kreed has no home to return to but informs the players that he should get back to what remains of his family from Port Calist, as he has family in the nearby villages.
+
+Mary Narfey is a different story. Once she’s nursed back to health, she can inform the players that she is not from the Haunted Sea, and instead, she is from “across the ocean” (The details are up to the GM, bearing in mind that the Dark Spire can cross porphyrite borders freely).
+
++ Treasure Throughout the Adventure
+Distributed throughout the adventure, the players will find treasure equal to the ones normally given by the encounters themselves, and these are not tied directly into the creatures themselves.
