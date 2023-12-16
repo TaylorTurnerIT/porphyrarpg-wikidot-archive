@@ -1,0 +1,43 @@
+title:Ice Giant
+**Ice Giant (CR 10)**
+Large [[[monstrous humanoid]]] ([[[amphibious]]])
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 20
+**Aura** cold (30 ft., 1d6 cold)
+__Defense__
+**AC** 24, flat-footed 24
+(+6 armor, +1 Dex, +8 natural, –1 size)
+**HP** 150 (12d10+84)
+**Fort** +9, **Ref** +9, **Will** +9
+**Defensive Abilities** [[[rock catching]]]; **Immune** cold
+**Vulnerable** fire
+__Offense__
+**Speed** 40 ft., swim 30 ft.
+**Melee** +1 [[[returning]]] [[[icy]]] dagger +20/+20/+15 (1d6+8/19-20 plus 1d6 cold) or 2 slams +19 (1d8+8)
+**Ranged** ice boulder +9 (2d8+12)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[rock throwing]]] (120 ft.)
+**Spell-Like Abilities** (CL 12th; caster check +14)
+Constant—[[[endure environment]]]
+At will—[[[ice armor]]], [[[icicle dagger]]]
+5/day—[[[fabricate]]]
+3/day—[[[fog cloud]]], [[[gust of wind]]] (F-DC 14)
+1/day—[[[Azimuth’s freezing sphere]]] (R-DC 18)
+__Statistics__
+**Str** 26, **Dex** 12, **Con** 20, **Int** 14, **Wis** 13, **Cha** 15
+**Base Atk** +12; **CMB** +21; **CMD** 32
+**Combat Maneuvers** +4 vs. [[[sunder]]]
+**Feats** [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] (icicle dagger), [[[Skill Focus]]] (Acrobatics), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +19, [[[Athletics]]] +23, [[[Intimidate]]] +23, [[[Profession]]] (sailor) +14, [[[Perception]]] +17, [[[Survival]]] +17
+**Languages** Aquan, Common, Giant
+__Ecology__
+**Environment** arctic, marine
+**Organization** solitary, raiding party (3-5), ice-ship (6–12 plus 35% noncombatants, oracle or warpriest of 3rd–5th level)
+**Treasure Value** 5,450 gp
+
+Ice giants are an offshoot of frost giants, who spend almost their entire lives at sea. Given magical powers by dark powers of cold and the sea, clans of ice giants create entire ice-ships out of seawater, powering them with crude ice-oars or sails of sealskin. They travel the seas, attacking other ships for plunder and slaves, raiding ashore even on tropical islands- they suffer no discomfort under the heat of the sun.
+
+Seasoned sailors will wear jewelry plundered from their years of piracy, often forged together by their short-lived slaves, who quickly freeze to death in captivity. Other than magic items, ice giants carry few items of note, as they can magically manufacture their own weapons and means of transport. 
+
+The leader of an ice giant ship is its spellcaster, who keeps the others in line with threats of abandonment at sea; lone ice giants are typically these challengers of a captain’s authority. Ice giants do not recognize jarls, and rare instances of more than one ice-ship working in concert is when a particularly successful clan has more than a dozen members, and the respective captains are siblings or parent and child.
+
+Ice giants, called “jabalid” by the zendiqi, were the backbone of the Elementalist naval forces during the NewGodWars. Fanatical servants of the [[[Ice Tyrant]]], with their ability to fabricate massive ships out of nothing but seawater, they were deadly enemies of all seagoing Deists.
