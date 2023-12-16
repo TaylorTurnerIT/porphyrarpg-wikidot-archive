@@ -1,0 +1,45 @@
+title:Halafyr, Nightmare Lord Ice Giant
+**Ice Giant, Halafyr (CR 11)**
+[[[Nightmare lord]]] [[[ice giant]]]
+Large [[[monstrous humanoid]]] ([[[amphibious]]])
+**Init** 18; **Senses** [[[darkvision]]]; **Notice** 27
+**Aura** cold (30 ft., 1d6 cold), [[[fear]]] (60 ft.;W-DC 21), [[[frightful presence]]] (30 ft.; W-DC 21)
+__Defense__
+**AC** 27, flat-footed 24
+(+6 armor, +4 Dex, +8 natural, –1 size)
+**HP** 150 (12d10+84); **regeneration** 5 (silver)
+**Fort** +9, **Ref** +12, **Will** +13
+**DR** 5/silver; **Defensive Abilities** [[[feign death]]] (W-DC 21), [[[illusion resistance]]], [[[rock catching]]]; **Immune** cold
+**Vulnerable** fire
+__Offense__
+**Speed** 40 ft., fly 10 ft., swim 30 ft.
+**Melee** +1 [[[icy]]] spear +20/+20/+15 (2d6+12/19-20 plus 1d6 cold) or 2 slams +19 (1d8+8)
+**Ranged** ice boulder +9 (2d8+12)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[dream slave]]], [[[night terrors]]] (W-DC 21), [[[rock throwing]]] (120 ft.) 
+**Spell-Like Abilities (CL 12th; caster check +14)**
+Constant—[[[endure environment]]], [[[protection from outsiders]]]
+At will—[[[ice armor]]], [[[icicle dagger]]]
+5/day—[[[fabricate]]]
+3/day—[[[deep slumber]]] (F-DC 18), [[[detect thoughts]]] (W-DC 17), [[[dream]]], [[[fog cloud]]], [[[gust of wind]]] (F-DC 17), [[[invisibility]]], [[[nightmare]]] (W-DC 26), [[[plane shift]]] (Material,
+[[[The Dreamlands]]]), [[[shadow walk]]], [[[suggestion]]] (W-DC 17)
+1/day—[[[Azimuth’s freezing sphere]]] (R-DC 21), [[[feeblemind]]] (W-DC 20), [[[modify memory]]] (W-DC 19), [[[shadow conjuration]]] (Wd-DC 23), [[[shadow evocation]]] (Wd-DC 24)
+__Statistics__
+**Str** 26, **Dex** 18, **Con** 20, **Int** 18, **Wis** 15, **Cha** 21
+**Base Atk** +12; **CMB** +21; **CMD** 35
+**Combat Maneuvers** +4 vs. sunder
+**Feats** [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[icicle dagger]]]), [[[Skill Focus]]] ([[[Acrobatics]]]), [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +19, [[[Athletics]]] +23, [[[Intimidate]]] +29, [[[Knowledge]]] (planes) +16, [[[Profession]]] (sailor) +17, [[[Perception]]] +17, [[[Stealth]]] +19, [[[Survival]]] +17
+**SQ** nightmare magic
+**Languages** Aquan, Common, Giant
+**Gear** +1 [[[icy]]] spear, keys for cages in area 6
+__Special Abilities__
+**Dream Slave (Su):** Instead of killing a target with its night terror ability, Halafyr may instead enslave it with a permanent [[[dominate monster]]] effect. The enslaved creature is healed of all Charisma damage taken from night terrors.
+**Feign Death (Ex):** Whenever Halafyr is unconscious, they appears dead. When conscious, Halafyr can also make themselves appear dead as an immediate action. Any creature that physically interacts with Halafyr feigning death must
+succeed at a [[[Heal]]] check orWill save to recognize Halafyr is actually alive. 
+**Frightful Presence (Su, fear; Cha):** This ability activates when Halafyr charges,  attacks during a surprise round, or succeeds at a DC 15 [[[Intimidate]]] or [[[Perform]]] check.Their frightful presence has a range of 30 feet.
+**Illusion Resistance (Ex):** Halafyr automatically disbelieves illusions (no saving throw required) and has a +4 bonus on saving throws to resist illusion effects. 
+**Night Terrors (Su; sleep; Cha):** Once Halafyr enters a target's mind with their dream or nightmare spell-like ability, they can attempt to control the target's dream. If the target fails aWill saving throw, it remains asleep and trapped in the dream world with Halafyr. Thereafter, Halafyr controls all aspects of the dream. Each hour that passes, the target can attempt another saving throw to try to awaken (it automatically awakens after 8 hours or if Halafyr releases it).The
+target takes 1d4 points of Charisma damage each hour it is trapped in the dream; if it takes any Charisma damage, it is fatigued and unable to regain spells for the next 24 hours.The target dies if this Charisma damage equals or exceeds its
+actual Charisma score.
+**NightmareMagic (Su):** Halafyr gains a +4 bonus to the DCs of its fear and illusion spells and spell-like abilities.
