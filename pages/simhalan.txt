@@ -12,8 +12,6 @@ Simhalan player characters are defined by class levels—they do not possess rac
 * **Normal Speed:** You have a base speed of 30 ft. on land.
 * **Health and Wealth:** You love life and wealth in equal measure and ignore material spell component costs of 50 gp or less. You also gain a +4 bonus on Fortitude saves against disease and poison, including magical diseases.
 * **Resistant to Acid:** You have ancient ties to the Elemental Plane of Earth and have acid resistance 5.
-* **Goldsense:** You can ‘smell’ gold within 30 ft. if you spend a movement action to do so. An airtight
-container or a thin layer of lead will block this ability, as will having more than 10 pounds (100 gp) of the
-substance.
+* **Goldsense:** You can ‘smell’ gold within 30 ft. if you spend a movement action to do so. An airtight container or a thin layer of lead will block this ability, as will having more than 10 pounds (100 gp) of the substance.
 * **Seducer (Cha):** You are raw sensuality incarnate. You add +1 to the saving throw DCs for your spells and spell-like abilities of the enchantment school. In addition, if you have a Charisma score of 15 or higher you can cast [[[charm person]]] as a spell-like ability once per day (the caster level is equal to the user’s character level).
 * **Languages:** You begin play speaking Common and Protean. Simhalan with high Intelligence scores can choose from the following: Abyssal, Celestial, Draconic, Terran, or Sylvan.
