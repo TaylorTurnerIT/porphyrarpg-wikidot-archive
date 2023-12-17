@@ -49,7 +49,7 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 [[/module]]
 
 **Anpur**
-[[module ListPages category="*" order="title" perPage="150" tag="race-trait +anpur +gnoll" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +anpur" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
