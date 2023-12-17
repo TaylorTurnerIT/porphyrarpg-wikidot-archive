@@ -44,10 +44,14 @@ These traits are associated with magic and focus on spellcasting and manipulatin
 Race traits are tied to specific races or ethnicities. In order to select a race trait, your character must be of the specified race or ethnicity. Listed below are example traits for each different player character race.
 
 **Aasimar**
-[[module ListPages category="*" order="title" perPage="150" +tag="race-trait aasimar" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +aasimar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Erkunae**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +erkunae" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 
 [[/tab]]
 [[tab Regional]]
