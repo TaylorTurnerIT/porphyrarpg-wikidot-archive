@@ -58,6 +58,11 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Dhosari**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +dhosari" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Dwarf**
 [[module ListPages category="*" order="title" perPage="150" tag="race-trait +dwarf" separate="no"]]
 * [[[%%name%%|%%title%%]]]
