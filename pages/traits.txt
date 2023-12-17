@@ -42,9 +42,13 @@ These traits are associated with magic and focus on spellcasting and manipulatin
 [[/tab]]
 [[tab Race]]
 Race traits are tied to specific races or ethnicities. In order to select a race trait, your character must be of the specified race or ethnicity. Listed below are example traits for each different player character race.
-[[module ListPages category="*" order="title" perPage="150" +tag="race-trait" separate="no"]]
+
+**Aasimar**
+[[module ListPages category="*" order="title" perPage="150" +tag="race-trait aasimar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+
 [[/tab]]
 [[tab Regional]]
 Regional traits are tied to particular regions, often specific nations, territories, or cities in a campaign. Here is a sample of the many regional traits for Porphyra.
