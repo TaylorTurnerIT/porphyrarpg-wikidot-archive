@@ -113,6 +113,11 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Xaolings**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +xaolings" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Zendiqi**
 [[module ListPages category="*" order="title" perPage="150" tag="race-trait +zendiqi" separate="no"]]
 * [[[%%name%%|%%title%%]]]
