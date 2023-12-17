@@ -43,6 +43,7 @@ Doathi player characters are defined by class levels—they do not possess racia
 * **Medium:** You are a Medium creature and have no penalties or bonuses due to size.
 * **Normal Speed:** You have a base speed of 30 ft.
 * **Darkvision:** You possess darkvision 60 ft.
+* **Ogdoad Magic:** You are treated as 1 level higher when casting spells with the water descriptor or using powers of the [[[Water domain]]]. This trait does not give members of your race early access to level-based powers; it only affects powers you could already use without this trait.
 * **Ogdoad Resistances:** You possess resist acid 5 and resist sonic 5.
 * **Unnatural Aura:** Animals dislike your unnaturalness. You suffer a -4 penalty on Charisma-based skills, but gain a +4 racial bonus to AC against animals.
 * **Remember the Sea:** You gain a +4 racial bonus to [[[Athletics]]] checks to swim, and can always take 10 while swimming.
