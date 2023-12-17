@@ -93,6 +93,11 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Tiefling**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +tiefling" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Undine**
 [[module ListPages category="*" order="title" perPage="150" tag="race-trait +undine" separate="no"]]
 * [[[%%name%%|%%title%%]]]
@@ -103,9 +108,8 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
-
 **Other Races**
-[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -zendiqi -catfolk -erkunae -dwarf -anpur -orc -aasimar -undine -sylph" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -zendiqi -catfolk -erkunae -dwarf -anpur -tiefling -orc -aasimar -undine -sylph" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
