@@ -109,7 +109,7 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 [[/module]]
 
 **Other Races**
-[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -doathi -zendiqi -catfolk -erkunae -dwarf -anpur -tiefling -orc -aasimar -undine -sylph" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -dhosari -doathi -zendiqi -catfolk -erkunae -dwarf -anpur -tiefling -orc -aasimar -undine -sylph" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
