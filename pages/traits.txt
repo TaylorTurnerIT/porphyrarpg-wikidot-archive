@@ -53,6 +53,11 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Catfolk**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait +catfolk" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Dwarf**
 [[module ListPages category="*" order="title" perPage="150" tag="race-trait +dwarf" separate="no"]]
 * [[[%%name%%|%%title%%]]]
@@ -74,7 +79,7 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 [[/module]]
 
 **Other Races**
-[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -erkunae -dwarf -anpur -orc -aasimar" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait -elf -catfolk -erkunae -dwarf -anpur -orc -aasimar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
