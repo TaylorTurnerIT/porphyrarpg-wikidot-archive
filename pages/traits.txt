@@ -53,6 +53,11 @@ Race traits are tied to specific races or ethnicities. In order to select a race
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Other Races**
+[[module ListPages category="*" order="title" perPage="150" tag="race-trait -erkunae" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 [[/tab]]
 [[tab Regional]]
 Regional traits are tied to particular regions, often specific nations, territories, or cities in a campaign. Here is a sample of the many regional traits for Porphyra.
