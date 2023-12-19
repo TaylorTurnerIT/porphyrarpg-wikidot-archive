@@ -1,0 +1,70 @@
+title:Wild Magic And The Underhalls
+**Wild Magic and the Underhalls**
+It is dimly remembered in traditions and rituals that the foundation of the encompassing island-city of G’sho’laa’n’rr was laid by uncountable and unknowable outsider beings torn from their homes in the Great Beyond by the ambitious magical pacts of the erkunae, brought to a world where no gods or deific beings had influence to abate or limit their enslavement. Whether by act of defiance, the residue of beings from the Maelstrom and the Dimension of Dreams, or the crushing weight of generations of thousands of abusers of magic, the early caverns, tunnels, storerooms, passages and pits beneath the living quarters of the citizens of the City of Dreams are dominated by the phenomenon ofWild Magic. Spells cast and magic items used here are always subject to aWild Magic Effect (see the table below) and are very untrustworthy and unpredictable, but can change a simple cantrip into a powerful spell, indeed. The delineating border between normal magical environment andWild Magic Zone is rarely razor-sharp, and in any border area between the two (typically 20 ft.) there is a 50% chance of normal magic functioning, on top of any result from the tables of normal function. This unreliable environment keeps Erkusaan authorities (such as they are) from venturing there too often, and they generally hope that the riff-raff accumulating there will simply extinguish itself. Youths itching for a fight also find their way down to the Underhalls to take ears, heads, treasure or whatever they can find to prove themselves worthy to their decadent companions.
+
+Roll to determine the surge or effect before the spell is cast, but apply the result after the spell is cast unless it alters the spell itself in some way (such as changing the effective caster level). Any reference on the table to the spell or the spell’s level applies to the spell being cast, supernatural ability being used, or magic item effect being activated. Similarly, any reference to the caster applies to the character who triggers the surge or effect. If a result requires a caster level, use the caster’s full character level.
+
+**Table: WildMagic Effects**
+||~ d% ||~ Result||
+||1-19||The spell rebounds on its caster with normal effect. If the spell cannot affect the caster, it simply fails.||
+||20-23||A circular pit 15 feet wide opens under the caster's feet; it is 5 feet deep per level of the caster.||
+||24-27||The spell fails, but the target or targets of the spell are pelted with a rain of small objects  anything from flowers to rotten fruit), which disappear upon striking. The barrage continues for 1 round. During this time the targets are blinded and must make caster checks (DC 15 + spell level) to cast
+spells.||
+||28-31||The spell affects a random target or area. Randomly choose a different target from among  those in range of the spell or center the spell at a random place within range of the spell. To generate
+direction randomly, roll 1d8 and count clockwise around the compass, starting with south. To generate range randomly, roll 3d6. Multiply the result by 5 feet for close-range spells, 20 feet for medium-range spells, or 80 feet for long-range spells.||
+||32-35||The spell functions normally, but any material components are not consumed.The spell is not expended from the caster's mind (the spell slot or prepared spell can be used again). Similarly, an item does not lose charges, and the effect does not count against an item's or spell-like ability's use limit.||
+||36-39||The spell does not function. Instead, everyone (friend or foe) within 30 feet of the caster receives the effect of a [[[heal]]] spell.||
+||40-43||The spell does not function. Instead, a [[[blackness]]] spell effect and a [[[silence]]] spell effect cover a 30-foot radius around the caster for 2d4 rounds.||
+||44-47||The spell does not function. Instead, a [[[reverse gravity]]] effect covers a 30-foot radius around the
+caster for 1 round.||
+||48-51||The spell functions, but shimmering colors swirl around the caster for 1d4 rounds. Treat this as a [[[glitterdust]]] effect with a save DC of 10 + the level of the spell that generated this result.||
+||59-59||Nothing happens. Any material components are used up. The spell or spell slot is used up, an item loses charges, and the effect counts against an item's or spell-like ability's use limit. ||
+||60-71||Nothing happens.The spell does not function. Any material components are not consumed. The spell is not expended from the caster's mind (a spell slot or prepared spell can be used again). An item does not lose charges, and the effect does not count against an item's or spelllike ability's use limit.||
+||72-98|| The spell functions normally.||
+||99-100||The spell functions strongly. Saving throws against the spell incur a –2 penalty.The spell has the maximum possible effect, as if it were cast with the [[[Maximize Spell]]] feat. If the spell is already maximized with the feat, there is no further effect.||
+
+**Wild Magic Surges**
+These differ from wild magic effects in that they are deliberately caused through a feat or a specific item, ability, or spell. If the wild magic surge effect you roll isn’t possible due to the nature of the spell or effect, roll instead on //Table: Universal Surge Effects//. A wild magic surge effect doesn’t allow a saving throw, even if it’s replicating a spell that normally would, and any effect that would normally have a limit on the amount of Hit Dice it can affect ignores that limit. Higher results on the table are more likely to be beneficial, so a GMmight give a bonus or penalty on the check if an action would alter how likely it is that the wild magic surge would be helpful.
+
+**Table:Wild Magic Surge**
+||~ d% ||~ Surge Results||
+||1-2||The caster takes 1d6 points of damage per spell level.||
+||3-4|| The caster is affected by a [[[slow]]] spell for 5 rounds.||
+||5||The spell takes effect at a random location within the spell’s range.||
+||6||The caster is confused for 1 round (as [[[confusion]]]).||
+||7||The caster takes 1 point of Constitution damage||
+||8|| The caster takes 1 point of ability that matches her spellcasting ability score (determine randomly if the creature isn’t a spellcaster).||
+||9-10|| The caster is dazed for 1 round (as [[[daze monster]]]).||
+||11-12 ||The spell deals half as much damage as normal.||
+||13|| The caster takes 1d4 points of bleed damage.||
+||14|| The caster falls asleep for 1 minute (as [[[sleep]]]).||
+||15-16||The caster can’t cast or concentrate on spells for 1 round.||
+||17||The caster is affected by [[[reduce person]]] for 1 minute.||
+||18-19|| The caster becomes [[[sickened]]] for 5 rounds.||
+||20 ||A [[[zone of truth]]] appears, centered on the caster.||
+||21-29|| The caster is affected as if targeted by the spell.||
+||30-32||All targets of the spell are affected by [[[healing stones]]].||
+||33-38|| All targets of the spell are healed of 1d8+1 points of damage.This is a positive energy effect.||
+||39-43||The spell’s area or the targets of the spell become affected by [[[silence]]] for 3 rounds.||
+||44-50||All targets of the spell become invisible for 1 round (as [[[invisibility]]] spell).||
+||51-58|| The area of the spell is filled with [[[daylight]]].||
+||59-64|| A [[[shatter]]] spell affects a 5-foot radius around each target of the spell (or the spell’s area).||
+||65-71 ||The spell’s area is coated in [[[grease]]] (as the spell)||
+||72-74||A spell effect of [[[programmed image]]] creates an illusion of the GM’s making. ||
+||75-78|| A spell effect of [[[ghost sound]]] creates illusory sounds of the GM’s making.||
+||79-80|| Every door within 100 feet of the caster is affected by a [[[knock]]] spell.||||
+||81-83||The caster teleports to a square of her choice adjacent to the spell’s target or within the spell’s area.||
+||84-86|| The next spell targeting the caster is turned back, as [[[spell turning]]].||
+||87-90||The caster gains 2d6 temporary hit points that last 1 hour and don’t stack with any other temporary hit points.||
+||91-92||A random creature eligible to be cast by [[[summon monster I]]] list is summoned in a square adjacent to the caster. It is under the caster’s control.||
+||93-95 ||The caster is affected by [[[tongues]]] for 10 minutes.||
+||96-97 ||The caster is affected by [[[haste]]] for 5 rounds.||
+||98|| The spell is extended.||
+||99 ||The spell is maximized.||
+||100||The spell slot used to cast the spell is not expended.||
+
+||||~ Table: Universal Surge Effects
+||~ d% ||~ Surge Effect||
+||1-20||The caster takes 1d6 points of damage that can’t be prevented in any way.||
+||21-80 ||The caster is affected by a [[[light]]] spell for 1 round. ||
+||81-100|| The caster gains 1d6 temporary hit points that last for 1 hour.These don’t stack with other temporary hit points.||
