@@ -1,0 +1,43 @@
+title:Emperor's Nurse (Erkunae)
+**Emperor’s Nurse** (Erkunae Champion Cause)
+After the disastrous century that saw the fall of the Opal Empire and the catastrophic reign of the Daemon Empress, Xlamidaia, the erkunae people uncharacteristically made constructive, lasting change in their political structure and began the institution of the emperor’s nurse.Though a true bodyguard cadre (where before the emperor was expected to look after himself) the crucial job of the Prime emperor’s nurse is to ‘cure’ the emperor of behaviour that jeopardized the empire- by executing him on the spot. Because the penalty for harming the Opal Throne was death, the righteous nurse was duty-bound to surrender himself to execution by his apprentices, with the gratitude of the citizens of Erkusaa.
+Apart from the nurse Prime, emperor’s nurses may hone their abilities on the mainland if they wish, so long as a proper contingent of the bodyguard/executioner cadre remains, about 30 at any given time in G’sho’laa’n’rr.
+
+**Special:** You gain [[[Perception]]] and [[[Sense Motive]]] as class skills, and may use your Charisma modifier for these skills, if it is higher than your Wisdom Modifier.
+* **1st Level- Apprentice Nurse (Sp):** You can cast [[[discern lies]]] as a spell-like power once per day as a caster of your champion level.
+* **5th Level- Nurse-Initiate (Su):** Once per day you can assume spell resistance of 11 plus your character level for 1 minute for every 5 levels you possess. You can cast [[[detect poison]]] as a spell-like power 3 times/day.  At 17th level you gain +4 to save against all magic, replacing unassailable soul.
+* **10th Level- Nurse-Probationer (Ex):** At 10th level, the emperor’s nurse must take the champion of a person (The Opal Emperor) as a focused devotion.
+* You gain a +4 circumstance bonus on [[[Deception]]], [[[Diplomacy]]], and [[[Intimidate]]] checks made against someone who know of and either fear or respect the The Opal Emperor.
+* **Memory of the Daemon Empress (Sp):** You have a constant [[[detect creatures]]] in effect, but only for creatures of the daemon subtype; you gain +2 to damage daemons.
+* **15th Level - Nurse Assistant (Su):** At this level, you are able to Invoke the Name of the Opal Emperor as the Invoke the Name special ability from the Champion of the Person focused devotion.
+* **20th Level - Emperor’s Nurse Prime (Su):** At this level, you gain Share the Bond with The Opal Emperor as the Share the Bond special ability from the Champion of the Person focused devotion.
+
+**Avatar’s Allies:** Your allies glow with coruscating rainbow colors with opalescent eyes. They bypass all damage resistance up to DR/20.
+-----
+**Nurse-Probationer Dzivik Claa’aad**
+//“As the whims of Chaos and the Opal Emperor’s decree, I am pledged to give my life,”//
+
+**Nurse-Probationer Dzivik Claa’aad (CR 9)**
+Male [[[erkunae]]] [[[champion]]] ([[[Emperor’s Nurse]]]) 10
+Medium [[[humanoid]]] ([[[human]]])
+**Init** +6; **Notice** 24
+__Defense__
+**AC** 23, flat-footed 21; **SR** 20 (3 minutes/day)
+(+12 armor, +1 Dex)
+**HP** 95 (10d10+40); [[[fast healing]]] 1
+**Fort** +9, **Ref** -2, **Will** +8; **ACP** -4
+__Offense__
+**Speed** 20 ft.
+**Melee** //+1 cholokk// +16/+11 (2d8+7/x2; special)
+**Special Attacks** call shield, champion of a person (Opal Emperor), heartening cry (1/day), imbue weapon (1/day, +2, 10 minutes)
+**Spell-like Abilities (CL 10th; caster check +10)**
+Constant—[[[detect creature]]] (daemons only)
+1/day—[[[discern lies]]], [[[detect poison]]]
+__Statistics__
+**Str** 19, **Dex** 13, **Con** 14, **Int** 12, **Wis** 14, **Cha** 10
+**Base Atk** +10; **CMB** +14; **CMD** 23
+**Feats** [[[Armor Focus]]] (full plate), [[[Cathemerility]]], [[[Command of Station]]], [[[Coordinated Defense]]], [[[Improved Initiative]]], [[[Lookout]]], [[[Scroll of the Pledge]]] (eternal strength), [[[Toughness]]], [[[Weapon Focus]]] (cholokk)
+**Skills** [[[Intimidate]]] +17, [[[Knowledge]]] (nobility) +13, [[[Perception]]] +14, [[[Sense Motive]]] +10
+**Languages** Common, Protean
+**SQ** pact of the elements (Medium earth elemental), guard the body
+**Gear** //+2 black [[[dragonhide]]] plate//, //+1 cholokk//, //pledge scroll//; **Combat Gear** [[[potion of cure moderate wounds]]], jeweled headdress (750 gp)
