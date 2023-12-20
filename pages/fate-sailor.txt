@@ -1,0 +1,51 @@
+title:Fate Sailor
+**Fate Sailor** (Eldritch Knight Archetype)
+In Erkusaan cosmology, the ocean that surrounds the Mist-Shrouded Isle is an analog for the sea of Chaos that seethes in all demesnes ofTheMaelstrom, in Limbo, and proper respect and training must be given when traveling and fighting on its surface and in its depths, Fate Sailors are elite marines that fight on and near theMaelstrom-ocean, baroque and stylish in their practice of war, with their iconic tridents with their opal-studded hilts, representing “Chaos, Fate and Victory” the fate sailors’ battle cry. 
+
+**Marine Weaponry (Ex):** The standard issue weapon for fate sailors in the Erkusaan navy, and thus adopted by those who muster out, is the trident, and their sidearm is the tri-bladed katar, a version of the dueling ch’reek. Fate sailors gain +1 to hit and damage with these weapons. This replaces diverse training.
+
+**Sailor on the Seas of Fate (Ex):** Fate sailors are as devout followers of Chaos as the rest of Erkusaan society, and thus have learned to trust in the vagaries of Fate. Starting at 2nd level, three times per day as an immediate action after making a d20 roll, she can roll again and take the better result of the two rolls. At 6th level and every 4 levels thereafter, the number of times she can do this per day increases by one (to a maximum of 7 times per day at 18th level).
+
+This replaces the bonus feats gained at level 6 and 18, and the 3rd spell critical gained at level 10.
+
+**Skilled Marine (Ex):** At 3rd level, a fate sailor gains a +1 circumstance bonus on Armor Class, [[[Acrobatics]]], [[[Athletics]]], [[[Profession]]] (sailor), and [[[Survival]]] checks made in marine terrain, including aboard a ship or along shorelines. These bonuses improve by +1 every three levels after 3rd.
+
+This replaces the bonus feats gained at 3rd, 9th, 12th, 15th and 18th levels.
+
+**The Oceans of Time and Space (Sp):** At 20th level, a fate sailor is unbound from the restrictions of the Material plane, and can venture forth through the myriad dimensions, sailing where they will…Once per month you can cast [[[astral projection]]] without the need of a material component. Fate sailors in
+G’sho’laa’n’rr typically leave their physical bodies at The Pharos of Zoth for safekeeping.
+
+This replaces armored spellcaster.
+-----
+**Obed Marshawq**
+//“The seas are like life. Always changing, ready to destroy  you- but ready to take you anyplace you can think of.”//
+
+**Obed Marshawq (CR 2)**
+Male [[[doathi]]] [[[eldritch knight]]] ([[[fate sailor]]]) 3
+Medium [[[humanoid]]] ([[[aberrant]]])
+**Init** +1; **Senses** [[[darkvision]]]; **Notice** 10
+__Defense__
+**AC** 16, flat-footed 14; +4 vs animals
+(+1 circumstance, +4 armor, +1 Dex)
+**HP** 20 (3d8+6)
+**Fort** +4, **Ref** +2, **Will** +3
+**Resist** acid 5, sonic 5
+__Offense__
+**Speed** 30 ft.
+**Melee** mwk trident + 7 (1d8+4) or triblade +6 (1d6+4/19-20)
+**Ranged** trident +4 (1d8+4) or triblade +4 (1d6+4/19-20)
+**Special Attacks** sailor on the Seas of Fate (3/day), spell critical 1/day
+**Spell-Like Abilities (CL 3rd; caster check +4)**
+4/day—acid dart +4 (1d6+1)
+**Spells Prepaed (CL 3rd, caster check +4)**
+1st—[[[snowball]]], [[[summon monster I]]]
+0th (at-will)—[[[create water]]], [[[know direction]]], [[[mending]]]
+**Opposition Schools** necromancy, illusion
+__Statistics__
+**Str** 17, **Dex** 13, **Con** 14, **Int** 12,Wis 10, Cha 6
+**Base Atk** +2; **CMB** +5; **CMD** 16
+**Feats** [[[Weapon Focus]]] (trident), [[[Weapon Focus]]] (triblade) 
+**Skills** [[[Athletics]]] +14, [[[Acrobatics]]] +10, [[[Profession]]] (sailor) +7, [[[Survival]]] +1
+**Languages** Aquan, Common, Ogdoadt, Protean
+**SQ** fate points (2/day), ogdoad magic, summoner’s charm (+1 round), unnatural aura
+**Combat Gear** [[[potion of cure light wounds]]] (2); **Gear** //+1 studded leather armor//, [[[shard of wonder]]], mwk trident, trident, triblade, jewelry worth 150 gp
