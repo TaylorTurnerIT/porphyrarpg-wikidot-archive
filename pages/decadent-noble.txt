@@ -1,0 +1,59 @@
+title:Decadent Noble
+**Decadent Noble (Fighter Archetype; Erkunae)**
+There are many aristocrats in Erkusaa, many claiming whole halls in the maze of Construction that is G’sho’laa’n’rr, and the competition to stand out and be recognized for exemplary status is fierce. To become exemplary in the eyes of the jaded citizens of G’sho’laa’n’rr, many young nobles who want to avoid the perilous pastime of dueling go into the larger world of Porphyra to find their fortune among the ‘unpure’ of the mainland. Decadent nobles enjoy ‘slumming’ and will associate with any adventuring group that will have them, regardless the tiresome ‘causes’ they might espouse that are casually interesting but probably boring, in the end.
+
+**Member of G’sho’laa’n’rr Nobility:** A decadent noble has resources beyond that of normal humanoids: they start play at 1st level with 900 gp in starting gold. They must always have as many ranks of [[[Knowledge]]] (nobility) as they do Hit Dice or they lose all archetype abilities and must repay the 900 gp or else face dire consequences. Decadent nobles cannot take levels in other classes or lose all archetype abilities and must repay the 900 gp.This replaces martial training.
+
+**Roaming Dilettante:** At 3rd level and every four levels thereafter, to a maximum of four times at 15th level, a decadent noble gain the 1st level class abilities of any other heroic class. Code of conduct strictures need not apply. Each time they gain this ability, they must select a different class. Additionally, as a swift action, the decadent noble gains a +2 bonus to one ability score for their turn. At 11th
+level this bonus increases to +3.
+
+This replaces armor training and weapon training.
+
+**Decadent Indulgence:** Starting at 2nd level and every even level thereafter, a decadent noble may choose a class ability from the list below.This replaces the bonus feats granted at those levels.
+* **Accrue Gambling Debt:** gain 250 gp x your character level, suffer -1 penalty to one of [[[Diplomacy]]], [[[Knowledge]]] (local) or [[[Intimidate]]]. This indulgence can be taken three times, and then an outsider of CR 2 higher than the PCs will come to “persuade” you to pay up.
+* **Armor Caster:** Gain a +1 bonus to armor class when wearing armor in the round in which you have cast a spell; this indulgence can be taken twice.
+* **Casual Depravity:** Once per day per four levels you can double a temporary morale bonus or negate a fear effect that you suffer from.
+* **Decoy Bodyguard:** Gain the services of a [[[doppleganger]]] whose only form is that of your own. This monster serves until slain but can be replaced any number of times by taking this same discovery. The bodyguard gains the advanced template when you attain 6th level, and is augmented (as [[[Augmented Summoning]]]) at 9th level.
+* **Elder Pact Negotiator (Su):** You can activate the summoning ritual of your pact creature/effect twice per day or change your pact once per level.
+* **Gentleman Thief:** choose a rogue talent and gain +1 to [[[Stealth]]]. This indulgence can be taken up to three times.
+* **Ignore Peasants:** gain a circumstance bonus to your AC equal to the difference between you and your attacker when engaged in single combat.
+* **Occult Dabbler:* gain an [[[eldritch tome]]] (collection of at least 2 spell scrolls equal to your character level plus 1, minimum level 2) that only you can read, and can cast as though you were an appropriate spellcaster with the minimum requirements; or your own, if they are higher.This indulgence can be taken multiple times.
+* **Recover from Debauchery (Ex):** You may drink a glass of wine (a standard action) to recover one point of ability damage or reroll a poison or drug addiction save, once per day per five levels.
+* **Seduction (Sp; Cha):** cast [[[suggestion]]] as a spell-like power once per day per five levels, and add 1/3 your character level to the DC of the saving throw.
+* **Skill Acquisition:** Choose and add a class skill to your list of class skills, with a +1 bonus. This discovery can be taken multiple times.
+* **Social Maven of G’sho’laa’n’rr:* Double all bonuses from the G’sho’laa’n’rr native and duel of honor race characteristics, and add +1 to [[[Diplomacy]]] and [[[Intimidate]]].
+
+**Retinue (Sp):** At 19th level, your status is courted by certain beings associated with the royal Erkusaan magical pacts and rituals. You can cast the spell [[[planar ally]]] once per day. At 20th level, you need not submit a monetary payment for services rendered. This replaces armor mastery and weapon mastery.
+
+**Available beings:** [[[garuda]]], [[[ghaele azata]]], [[[imentesh protean]]], [[[kukkoad ogdoad]]], [[[nyogoth qlippoth]]], [[[vrock demon]]]
+-----
+**Zilmoriyyl, the Dancer in the Emerald Tower**
+//“It is the seeking of new sensations that makes life worth living, until the Symphony calls for thee…”//
+
+**Zilmoriyyl (CR 6)**
+Female [[[erkunae]]] [[[fighter]]] ([[[decadent noble]]]) 7
+Medium [[[humanoid]]] ([[[human]]])
+**Init** +2; **Notice** 20
+__Defense__
+**AC** 20, flat-footed 20
+(+8 armor, +2 Dex)
+**HP** 50 (7d10 +14)
+**Fort** +4, **Ref** +3, **Will** +6; **ACP** -3
+__Offense__
+**Speed** 20 ft.
+**Melee** //+1 saa’saath// +9 (1d6+1/19-20/x2) or mwk //zzz’zzt// +9 (1d4/19-20/x3)
+**Ranged** dagger +9 (1d4/19-20/x2)
+**Special Attacks** importance (1/day), command (look at me, scum) 6/day, hero points (3)
+**Music Known** (PL 1st; performer check +4)
+Notes (3/day; DC 14)—[[[countersong]]], [[[cushion fall]]], [[[innocence]]], [[[invigorate]]], [[[minor healing]]], [[[momentary charm]]] (Will), [[[personal knowledge]]] (Will)
+**Spell-like Powers (CL 7th; caster check +10)**
+1/day—[[[detect magic]]], [[[detect poison]]], [[[detect secret doors]]], [[[detect snares and pits]]], [[[guidance]]], [[[guiding star]]]
+2/day—[[[suggestion]]] (W-DC 16)
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 10, **Int** 15, **Wis** 10, **Cha** 17
+**Base Atk** +7; **CMB** +7; **CMD** 19
+**Feats** [[[IronWill]]], [[[Thoroughly Jaded]]], [[[Toughness]]]
+**Skills** [[[Diplomacy]]] +13, [[[Intimidate]]] +13, [[[Knowledge]]] (geography, local) +12, [[[Linguistics]]] +12, [[[Perception]]] +10
+**Languages** Abyssal, Catfolk, Celestial, Common, Draconic, Elven, Giant, Old Porphyran, Ophiduan, Orcish, Protean
+**SQ** everyday hero, indulgences (casual depravity, recover from debauchery, seduction), magic of music +4, pact of the whispering conch
+**Gear** //+1 breastplate//, [[[Erkusaan color-robe]]], //+1 saa’saath//, mwk zzz’zzt, opal hookah; **Combat Gear** potions of invisibilty, cure light wounds, animal aspect; jewelry worth 150 gp
