@@ -1,0 +1,82 @@
+title:Knifespeaker
+**Knifespeaker** (Inquisitor Archetype)
+The knifespeaker caste are the “flesh artists” of G’sho’laa’n’rr, torturers who think of themselves as performers and sculptors of flesh and pain. They ply their trade in Erkusaa and lands that were once held by them (among many races) extracting information from prisoners, entertaining sadistic audiences, and executing prisoners of the state. They sometimes accompany adventuring parties, lending their skills, fanaticism and love of pain to overcoming opposition by means of fear and blood- done most artistically. Skilled knifespeakers even shape their own bodies with tattoos, grafts, and bizarre armor and clothing, showing off their position and power. Those of high rank are often referred to as “Doctor”.
+
+**Faith:** Knifespeakers do not ascribe to a particular faith, and are, in fact, held in anathema by any faith that has the Healing, Liberation, Repose or Travel domains, whose clerics will seek to oppose knifespeakers at every turn. Knifespeakers may choose either the positive or negative energy descriptor, but may use them interchangeably, healing and hurting as they see fit. Otherwise they can choose any faith that does not have the domains indicated above.
+
+**Typical Faiths:** [[[Jassisifrax]]], [[[Neria]]], [[[Ressiheksis]]], [[[Sadiya Shifra]]]
+
+**Inquisitions:** must take the [[[Torture inquisition]]].
+
+**Class Skills:** A knifespeaker removes [[[Athletics]]], [[[Ride]]] and [[[[Survival]]] from their list of class skills and gains [[[Linguistics]]] and [[[Scrutiny]]] as class skills.
+
+**Weapon and Armor Proficiency:** Knifespeakers are proficient with all simple weapons, as well as any weapon that do deal more than 1d6 damage for a Medium creature. They are proficient with light armor but not with shields. 
+
+**Displaying the Instruments (Sp):** When a knifespeaker draws a weapon, they can make an [[[Intimidate]]] check as as free action; they add +5 to [[[Escape Artist]]] checks for those trying to free themselves from bonds placed by the knifespeaker.
+
+Your inquisition-based torturer’s touch is treated as though it was the highest level of spell the knifespeaker can cast, as per the feat [[[Heighten Spell]]]. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+
+This modifies the torture inquisition.
+
+**Knifespeaker Guild Magic (Sp):** Knifespeakers are instructed in specific magics, and must always choose from the spells indicated below for their daily spells; otherwise knifespeakers cast simple spells as inquisitors do, and may choose positive or negative energy descriptor spells to fill out their “Spells per Day” There are many spells that are not specifically simple spells that they have access to, these are indicated by their spell level. A spell that does not appear on this list may be selected for the day only if there are no others from the list to choose from. 
+
+* **Level 1:** [[[creature loresight]]], [[[deathwatch]]], [[[cure light wounds]]]/[[[inflict light wounds]]], [[[interrogation]]], [[[persuasive goad]]]
+* **Level 2:** [[[inflict pain]]], [[[instrument of agony]]]
+* **Level 3:** [[[excruciating deformation]]], [[[slow]]]
+* **Level 4:** [[[fear]]], [[[greater interrogation]]]
+* **Level 5:** [[[pessimism]]], [[[waves of fatigue]]]
+* **Level 6:** [[[planar ally]]], [[[symbol of pain]]] [ritual]
+
+This replaces domain spells.
+
+**Truth Serum…and Other Things (Ex):** Knifespeakers dabble in alchemy to prepare potions that might help in their work, carrying them about just in case. You gain [[[Brew Potion]]] as a bonus feat at 2nd level.
+
+This replaces track.
+
+**Touch of Pain (Su):** Beginning at 3rd level, a knifespeaker can wrack a creature with a touch to inflict intense pain that manifests as real wounds. This ability uses a caster check to inflict 1d6 points of damage for every three levels they possess; this touch of pain bypasses all damage reduction (DR) the creature might possess.
+
+At 6th level, the recipient of the touch of pain is shaken for 1 round. At 12th level the recipient is also sickened for 1 round. At 15th level, the recipient is also staggered for 1 round.
+
+You can use this ability 3 times per day at 3rd level, and an additional time per day every 3 levels above 3rd. 
+
+This ability replaces solo tactics and all of the inquisitor’s teamwork feats.
+
+**Dealing with a Sense of Drama (Su; language, mind; Wis):** At 11th level, you have learned ways of overcoming the dreary defenses of a tortured mind and get to the important work of inflicting horrific pain and obtaining full disclosure. As a standard action, you can either explain what they are going to do to the target (which allows a Will saving throw) or successfully strike them with a melee weapon to inflict a -2 penalty on all Will saves, and to the DC of the spells that they cast for a number of rounds equal to yourWisdom modifier (minimum 1).
+
+This replaces stalwart.
+------
+**Master Jexxik, the Songmaker**
+//“There are those who are reluctant to become participants in my symphonies, in my portraits, but soon they will become the medium, as well as the subject.”//
+
+**Master Jexxik, the Songmaker (CR 11)**
+Male [[[erkunae]]] [[[rogue]]] 1/[[[inquisitor]]] ([[[knifespeaker]]]) 11
+Medium [[[humanoid]]] ([[[human]]])
+**Init** +5; **Notice** 26
+__Defense__
+**AC** 20, flat-footed 19
+(+7 armor, +1 Dex, +2 deflection)
+**HP** 50 (11d8)
+**Fort** +9, **Ref** +6, **Will** +11
+__Offense__
+**Speed** 20 ft.
+**Melee** knifespeaker’s implement +11/+6 (1d3+5/x4 plus special)
+**Special Attacks** bane (11 rounds/day), displaying the instruments, judgement 4/day, sense of drama (W-DC 19, 4 rounds), sneak attack +1d6, touch of pain +15 (6/day; 3d6 plus shaken 1 round)
+**Spell-like Abilities (CL 11th; caster check +13)**
+At-will—[[[detect creature]]]
+11 rounds/day—[[[discern lies]]] (immediate action)
+**Spells Prepared (CL 11th; caster check +15)**
+4th—[[[fear]]] (W-DC 20), [[[greater interrogation]]] (F-DC 20), [[[summon monster IV]]]
+3rd—[[[animate dead]]], [[[excruciating deformation]]] (F-DC 19), [[[premonition]]], [[[slow]]] (W-DC 19), [[[wrathful mantle]]]
+2nd—[[[cat’s grace]]], [[[inflict pain]]] (W-DC 16), [[[instrument of agony]]] (W-DC 18), [[[spectral hand]]], [[[steal sense]]] (F-DC 18)
+1st—[[[creature loresight]]], [[[deathwatch]]], [[[cure light wounds]]], [[[inflict light wounds]]], [[[interrogation]]] (F-DC 17), [[[persuasive goad]]] (F-DC 17)
+0th (at-will)—[[[bleed]]], [[[guidance]]], [[[mage hand]]], [[[prestidigitation]]], [[[read magic]]], [[[stabilize]]]
+**Faith** [[[Jassisifrax]]]; Inquisition Torture
+__Statistics__
+**Str** 10, **Dex** 13, **Con** 10, **Int** 12, **Wis** 19, **Cha** 14
+**Base Atk** +8; **CMB** +8; **CMD** 19
+**Feats** [[[Accumulated Decadence]]], [[[Brew Potion]]], [[[Command of Station]]], [[[Great Fortitude]]], [[[Spell Focus]]] (necromancy, transmutation), [[[Weapon Finesse]]], [[[Weapon Focus]]]
+(knifespeaker’s implement)
+**Skills** [[[Diplomacy]]] +17, [[[Heal]]] +18, [[[Intimidate]]] +25, [[[Knowledge]]] (local) +12, [[[Knowledge]]](nobility) +16, [[[Linguistics]]] +12, [[[Perception]]] +16, [[[Scrutiny]]] +16
+**Languages** Abyssal, Aklo, Celestial, Common, Elven, Maenad, Old Porphyran, Protean
+**SQ** accrued gambling debt (twice; +2,000 gp), monster lore, powers of the void; stern gaze (+5), trapfinding 
+**Combat Gear** [[[potion of cure light wounds]]]; **Gear** //+2 scale mail//, knifespeaker’s implement, darts (10), [[[wand of deflection aura]]], 100 gp in onyxes
