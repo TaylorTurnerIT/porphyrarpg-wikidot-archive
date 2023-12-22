@@ -1,0 +1,63 @@
+title:Tortured Thrall
+**Tortured Thrall (Fighter Archetype; any non-erkunae)**
+A significant portion of the Erkusaan population enjoys public torture displays, supposedly for the edification of the populace, to keep them loyal. Subjects are not always miscreants, or even often, as any deemed appropriate for the virtuoso performances of the latest knifespeaker prodigy can be put on the stage, even mainlanders. Sometimes, if a subject survives, it unlocks in them physical and supernatural powers that enable them to flourish as an adventurer- traumatized, but an adventurer with abilities, nonetheless.
+
+**Marks of the Torturer’s Trade (Ex):** After the knifespeakers’ performance, a tortured thrall is never whole again. At 1st level, you possess a mark or disability of one kind or another, like a curse. Choose one of the following:
+
+//Carved//
+One or more parts of your body have been literally removed and are missing.
+__Effect__
+You have one fewer hit points than are rolled for you, each level. Add +2 to your AC vs. critical hits.
+* At 5th level, you gain a +1 bonus to your natural armor class.
+* At 10th level, add +1 to CMB and CMD.
+* At 15th level, you are immune to critical hits and sneak attack damage.
+
+//Mutilated//
+The torture-artiste added as much as took away from your form, in the name of art.
+__Effect__
+You have one fewer skill points per level. Add +1 to your Will saves.
+* At 5th level, you are immune to the [[[fatigued]]] condition (but not exhaustion)
+* At 10th level, you are not affected by armor check penalties.
+* At 15th level, you acid and fire resistance 15.
+
+//Scarred//
+Your flesh has been used as a drawing-board, with many deliberate scars etched into your skin.
+__Effect__
+You cannot gain any bonuses to Charisma-based skill checks, except Intimidate, with which you gain ½ your tortured fighter level (minimum 1).
+* At 5th level, you gain DR 1/magic.
+* At 10th level, you become immune to spells and effects with the poison descriptor.
+* At 15th level, you become immune to blood drain and Constitution damage (but not drain), and gain DR 2/magic.
+
+**Traumatized (Ex):** At 1st level, a tortured thrall can allow themselves to be dazed, once per day, for 1 round instead of suffering the effects of a mind-affecting effect. They can do this twice per day at 6th level and an additional time per day every five levels thereafter.
+
+This replaces bravery.
+
+**Triggered Reaction (Ex; emotion):** At 3rd level, the tortured thrall can no longer hold back their rage at their mistreatment.The first time each day that they take damage from a visible source, they enter a state equivalent to a wolverine’s rage. While in this rage, the tortured thrall gains a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws. In addition, they take a –2 penalty to Armor Class. While experiencing a triggered reaction, a tortured thrall cannot use any Charisma-, Dexterity-, or Intelligence-based skill (except [[[Acrobatics]]], [[[Intimidate]]], and [[[Ride]]]) or any ability that requires patience or concentration (such as spellcasting). The tortured thrall’s attacks must be directed at the source of the damage done to them, and only that source, until the tortured thrall is incapacitated, the target is dead, or four rounds pass. If the target is dead, the tortured thrall is [[[confused]]] (W-DC 10 + CL saving throw to negate each round or) until four rounds since the damage was acquired has passed or a save is made. After the indicated rounds have passed, the tortured thrall is fatigued until an equal amount of time has passed. An additional time per day of triggered reaction activation is added at levels 7, 11 and 15. Being under the effect of a calm emotions spell prevents or stops this ability.This replaces armor training.
+-----
+**Axeboy, of House Ka’ang**
+“My axe is thirsty, though I thirst not…not for freedom, for freedom is a lie.”
+
+**Axeboy, of House Ka’ang (CR 6)**
+Male [[[dwarf]]] [[[fighter]]] ([[[tortured thrall]]]) 7
+Medium [[[humanoid]]] ([[[dwarf]]])
+**Init** +5; **Senses** [[[darkvision]]], **Notice** 19
+__Defense__
+**AC** 17, flat-footed 16; **SR** 13; +2 vs aberrations
+(+6 armor, +1 Dex)
+**HP** 66 (7d10+28)
+**Fort** +8, **Ref** +5, **Will** +4; +2 vs poison, spells, and spell-like abilities
+**DR** 1/magic; **Defensive Abilities** traumatized 2/day
+__Offense__
+**Speed** 20 ft.
+**Melee** //+1 battleaxe// +12/+7 (1d8+6/x3)
+**Ranged** mwk throwing axe 10 (1d6+4)
+**Special Attacks** triggered reaction 2/day, weapon training (axes)
+__Statistics__
+**Str** 16, **Dex** 13, **Con** 16, **Int** 10, **Wis** 14, **Cha** 6
+**Base Atk** +7; **CMB** +10; **CMD** 21
+**Combat Maneuvers** +2 grapple aberrations; stability
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Talented Crafter]]], [[[Toughness]]], [[[Weapon Focus]]] (battleaxe)
+**Skills** [[[Intimidate]]] +14, [[[Knowledge]]] (dungeoneering) +12, [[[Perception]]] +9, [[[Sap]]] +14
+**Languages** Common, Dwarven
+**SQ** deep warrior, slow and steady, torturer’s mark (scarred), weapon familiarity
+**Combat Gear** [[[potion of cure light wounds]]]; **Gear** breastplate, //+1 battleaxe//, mwk throwing axe
