@@ -1,0 +1,48 @@
+title:Shadow Child
+**Shadow Child (Rogue Archetype)**
+The Shadow Children are well established as being in control of the Under-halls of G’sho’laa’n’rr, foundational tunnels and chambers mostly abandoned by the middle class and aristocracy of the city. Abandoned half-caste children, disgraced duelist, runaway slaves, more than half of the Shadow Children are not erkunae, but a wide mix of other races, many of which are not native to Erkusaa at all. Though supported missions are sent to wipe them out, the Emperor does not sanction them, in the code of “Do as Thou Wilst” and the policy of freedom, so long as it does not threaten the city or the remnants of Empire. Most nobles do not care about the Shadow Children or the Underhalls, as it gives restless youth a place to seek battle and adventure, and maybe will remove a few from society and give it a little peace.
+
+**Muted Personality (Ex):** A shadow child removes [[[Diplomacy]]] and [[[Intimidate]]] from their list of class skills and adds [[[Knowledge]]] (geography) to their list of class skills.
+
+**Magic Saturation (Sp):** A shadow child gains the rogue talent [[[minor magic]]] as a bonus talent at 1st level. This replaces sneak attack, which is instead gained at 3rd level, moving the chain of damage up by two levels, thus +2d6 gained at 5th level.
+
+This modifies the sneak attack special ability.
+
+**Shadow Blending (Su):** At 3rd level, attacks against a shadow child in dim light have a 50% miss chance instead of the normal 20% miss chance.This ability does not grant total concealment; it just increases the miss chance.
+
+This replaces trap sense +1 and +2.
+
+**The Undiscoverable Scourge:**  At 9th level, a shadow child gains the [[[master of disguise]]] advanced rogue talent as a bonus, and all those within 30 ft. of the shadow child with this ability receive it, as well.
+
+This replaces trap sense +3, +4, +5 and +6.
+-----
+**“Tanglebones”**
+//The City Below is beautiful, only in that it is ugly- in its poverty and ugliness it is beautiful, and pure, like the Chaos the Rich Ones love so.”//
+
+**“Tanglebones” (CR 8)**
+Female [[[pitborn]]] [[[rogue]]] ([[[shadow child]]]) 9
+Medium [[[humanoid]]] ([[[planar]]])
+**Init** +6; **Senses** [[[darkvision]]]; **Notice** 26
+__Defense__
+**AC** 19, flat-footed 15
+(+5 armor, +4 Dex)
+**HP** 53 (9d8+9)
+**Fort** +4, **Ref** +10, **Will** +3; +2 vs. hazards, traps
+**Defensive Abilities** evasion, improved uncanny dodge, shadow blending; **Resist** acid 5, cold 5, fire 5
+__Offense__
+**Speed** 30 ft.
+**Melee** //+1 rapier// +11/+6 (1d6+5/18–20)
+**Ranged** dagger +10/+5 (1d4/19–20)
+**Special Attacks** debilitating injury, sneak attack +4d6
+**Spell-like Abilities (CL 9th; caster check +11)**
+3/day—[[[detect magic]]]
+2/day—[[[expeditious retreat]]]
+__Statistics__
+**Str** 10, **Dex** 18, **Con** 12, **Int** 12, **Wis** 10, **Cha** 14
+**Base Atk** +6; **CMB** +10; **CMD** 20
+**Combat Maneuvers** +4 disarm
+**Feats** [[[Agile Maneuvers]]], [[[Combat Expertise]]], [[[Diehard]]], [[[Improved Disarm]]], [[[Skilled]]] ([[[Deception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +16, [[[Deception]]] +16, [[[Disable Device]]] +18, [[[Escape Artist]]] +16,  [[[Knowledge]]] (geography) + 13, [[[Knowledge]]] (local) +14, [[[Perception]]] +16, [[[Sense Motive]]] +12, [[[Sleight of Hand]]] +16, [[[Stealth]]] +16, [[[Use Magic Device]]] +14
+**Languages** Abyssal, Common, Protean
+**SQ** finesse training, rogue talents (bleeding attack +5, master of disguise, major magic, minor magic, slippery mind, surprise attack), trapfinding +4, underworld guide, undiscoverable scourge
+**Combat Gear** [[[potion of cure moderate wounds]]], [[[potion of invisibility]]], [[[potion of tongues]]]; **Gear** //+2 studded leather//, //+1 rapier//,[[[ hat of disguise]]], dagger, thieves’ tools, 373 gp
