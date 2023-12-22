@@ -1,0 +1,77 @@
+title:Mage Of The Promise (Erkunae)
+**Mage of the Promise** (Wizard Archetype; Erkunae)
+The College of the Promise in G’sho’laa’n’rr, with its nine towers and sparkling aura of constant flickering light, is a whispered-of chamber of wild sadistic maelstroms of magic in the outside world, with the truth being only slightly less so. The staid instructors there are the Mages of the Promise, teachers and  guardians of the passing on of arcane knowledge to the greedy wizards of Erkusaa. In their saffron robes and red-and-blue metallic headdresses, they stand above the seething students of magic, guiding them or letting them fall, while protecting their own power base given to them by the Lords of Chaos… Promised Mages are pitied among the populace for their lack of Elder Pact companionship but are admired even more so for their greed and insane headdresses.
+
+**Spellbook of the Flesh (Sp):** The ritual that takes place to induct a Mage of the Promise involves inscribing spell formulae upon the initiate’s skin; thus, a Mage of the Promise need not carry a spellbook, as their body is a spellbook. If the initiate Mage of the Promise wishes to forgo the bonus [[[Scribe Scroll]]] feat, and places a rank in [[[Profession]]] (calligrapher) in every wizard level, they may cast one spell per day as a swift action if it normally costs a standard action, or a standard action if it normally costs a full-round action. This ability cannot be applied to spells modified with metamagic feats, or with spells that take more than a full-round action to cast.
+
+This ability replace the spellbook class feature.
+
+**Promised Soul (Su):** Mages of the Promise undergo a bizarre ritual when they choose to enter the Tower of the Promise; upon death, their souls are promised and bound to go to the Maelstrom to be used by the unknowable anarchic overlords, whatever form they might have now. They cannot be resurrected by any means whatsoever, not even the interference of a deity.
+
+**The Promise of Power (Sp):** Promised Mages give up a great deal for the Promise of power from the Lords of Chaos; they cast all of their spells at +1 CL. 
+
+This power replaces magic bond, and the pact with the elder powers.
+
+**The Pledge of Chaos (Ex):** Further increasing the power of the Promise, aMage of the Promise can, once per day per level of spells that the mage can cast, invoke the power of Chaos to cast a spell. The spells inscribed upon their flesh (his spellbook) are placed in a matrix applied to a dice; thus, with 3 spells of level 4, a d4 is rolled, and the number assigned to the spell is cast; if a number not assigned to a spell is rolled (ie. a 4 on a d4) then the Mage of the Promise may choose which spell is cast. No metamagic feat or special adaptation may be applied to this spell. Headdress of the High Council ofMages: At 5th level, a Mage of the Promise enters the High Council ofMages of the Promise. They receive the iconic ceremonial headdress of their Cult, an enormous Construction extending a foot and a half above and to the sides of their head. This headdress is the equivalent of a [[[helm of linguistics]]], but only for thatMage of the Promise. 
+
+This replaces the bonus feat gained at 5th level.
+------
+**Doctor Y’erfillag of the Fifth Circle**
+//“So, students, what is The Promise? Keep in mind that I cannot tell you whether your answer is correct or not, for not even I know the answer.”//
+
+**Doctor Y’erfillag of the Fifth Circle (CR 4)**
+Male [[[erkunae]]] transmuter ([[[mage of the promise]]]) 5
+Medium [[[humanoid]]] ([[[human]]])
+**Init** +1; **Notice** 11
+__Defense__
+**AC** 17, flat-footed 14
+(+4 armor, +2 Dex, +1 natural)
+**HP** 22 (5d6+5)
+**Fort** +2, **Ref** +2, **Will** +5
+__Offense__
+**Speed** 30 ft.
+**Melee** mwk zzz’zzt +5 (1d4/19-20/x3)
+**Ranged** telekinetic fist +4 (7/day; 1d4+2)
+**Special Attacks** spellbook of the flesh (1/day)
+**Wizard Spells Prepared (CL 6th; caster check +9)**
+3rd—[[[fly]]], [[[haste]]], [[[sculpt sound]]]
+2nd—[[[alter self]]], extended [[[force armor]]], [[[mirror image]]], [[[summon monster II]]]
+1st—[[[fairness]]] (W-DC 15), [[[true strike]]], [[[unseen servant]]]
+0th (at-will)—[[[acid splash]]], [[[mage hand]]], [[[mending]]], [[[resistance]]]
+**Opposition Schools** abjuration, evocation
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 12, **Int** 18, **Wis** 13, **Cha** 10
+**Base Atk** +2; **CMB** +3; **CMD** 14
+**Feats** [[[Extend Spell]]], [[[Weapon Finesse]]], [[[Wild Magic Infusion]]]
+**Skills** [[[Deception]]] +1, [[[Profession]]] (calligrapher) +12, [[[Knowledge]]] (arcane) +10, [[[Knowledge]]] (local) +8, [[[Knowledge]]] (nobility) +9, [[[Knowledge]]] (planes) +10, [[[Linguistics]]] +8, [[[Sense Motive]]] +2, [[[Spellcraft]]] +12
+**Languages** Abyssal, Aklo, Celestial, Common, Draconic, Old Porphyran, Protean
+**SQ** G’sho’laa’n’rr native, duel of honor, physical enhancement, promise of power, promised soul, the pledge of chaos, weapon familiarity
+**Combat Gear** [[[potion of cure light wounds]]] (2), [[[potion of sanctuary]]], [[[wand of magic missiles]]], [[[scroll of invisibility]]]; **Other Gear** mwk zzz’zzt, [[[amulet of natural armor]]] +1,
+headdress of the high council of mages, [[[shard of wonder]]]
+
+**Pledge of Chaos Matrices**
+||~ Level 3||~  (d5)||
+||1|| [[[blink]]]||
+||2||[[[ fly]]]||
+||3|| [[[haste]]]||
+||4|| [[[sculpt sound]]]||
+||5|| pick a spell||
+||~ Level 2 ||~ (d6)||
+||1|| [[[alter self]]]||
+||2|| [[[blur]]]||
+||3||[[[eagle’s splendor]]]||
+||4|| [[[mirror image]]]|| 
+||5|| [[[summon monster II]]]||
+||6|| pick a spell||
+
+||~ Level 1 ||~ (d10)||
+||1||[[[attention jolt]]]||
+||2||[[[identify]]]||
+||3||[[[force armor]]]||
+||4||[[[hypnotism]]]||
+||5||[[[sleep]]]||
+||6|| [[[summon monster I]]]||
+||7||[[[ touch of blindness]]]||
+||8||[[[ true strike]]]||
+||9||[[[unerring weapon]]]||
+||10||pick a spell||
