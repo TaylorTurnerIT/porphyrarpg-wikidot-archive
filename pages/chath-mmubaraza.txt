@@ -1,0 +1,24 @@
+title:Ch'ath Mm'ubaraza
+**Ch’ath Mm’ubaraza (The Dueling Spell)**
+Evocation [erkunae]
+**Level** 1 (exotic)
+**Casting Time** 1 round
+**Components** V, S
+**Range** medium (50 ft./level)
+**Target** 1 spellcaster
+**Effect** variable damage and type
+**Duration** special
+**Saving Throw** none
+**Spell Resistance** yes
+
+This spell is traditional among the erkunae of Erkusaa, and formalized into a ritual of conflict, disagreement, or sheer malicious enjoyment. After a short ritual of challenge, the caster summons power and duels with their opponent, who typically has cast the same spell.The target must be one that is capable of casting spells, or able to use spell-like abilities of a magical nature. The dueling spell has no effect on non-magical beings, passing through them as though they were not there (thus not affecting line-of-sight). The caster must make a caster check to hit their target, and if successful, does 1d6 nonlethal damage plus 1 damage per caster level of a variable energy type:
+
+||~ D6||~  Damage Type||
+||1|| acid||
+||2|| cold||
+||3|| electricity||
+||4 ||fire||
+||5 ||radiant||
+||6|| sonic||
+
+If the caster check is successful, the spell is not used up but can be used again at the same target until such time as the caster check fails or the target is incapacitated. If the caster takes another action besides continuing to use the dueling spell, the spell duration ends.
