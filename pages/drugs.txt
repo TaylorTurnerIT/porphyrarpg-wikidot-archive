@@ -1,4 +1,4 @@
 title:Drugs
-[[module ListPages category="*" order="title" perPage="250" tag="drugs" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="drug" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
