@@ -2,7 +2,7 @@ title:Maelstrom Token
 **Maelstrom Token (DC 22)**
 Moderate universal; **CL** 7th
 **Slot** none; **Price** 4,000 gp; **Weight** 0-3 lbs. (everchanging)
-__Description_
+__Description__
 These indescribable objects have only one constant in that they are crystalline and stay solid until used, changing shape, appearance, and weight from minute to minute. A maelstrom token can be thrown as a grenade-like object and generates a wild magic field (using the [[[wild-magic-and-the-underhalls|Wild Magic Effect]]] table) in a 10-60 ft. radius (roll d6x10 each round) for 2d8-1 rounds. After it has been activated, touching a maelstrom token requires a DC 16 Will save each round it is handled or suffer the effects of confusion. After the token stops generating, it explodes in a pulse that inflicts confusion on all within the final randomly generated radius for 1 round unless they make a DC 16 Will save; then it ceases to exist.
 __Construction__
 [[[Craft Wondrous Item]]],[[[Wild Magic Practitioner]]], 4th level enchantment; **Cost** 2,000 gp; **Craft** 400
