@@ -4,7 +4,7 @@ title:Simple Ranged Weapons
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Blowgun]]]|| 2 gp ||1 ||1d2||1d3|| ×2 ||20 ft. ||1 lb.|| P ||—||Thrown||
 ||[[[Dart]]]|| 5 sp ||1d3 ||1d4||1d6|| ×2 ||20 ft. ||1/2 lb. ||P ||—||Thrown||
-||[[[featherlight-dart|Dart, Featherlight]]]||1 gp||—||—||1||x2||—||P||—||Thrown]]]||
+||[[[featherlight-dart|Dart, Featherlight]]]||1 gp||—||—||1||x2||20 ft.||—||P||—||Thrown||
 ||[[[Heavy crossbow]]]|| 50 gp|| 1d8 ||1d10||3d6|| 19–20/×2|| 120 ft.|| 8 lbs.|| P|| —||Crossbows||
 ||[[[Javelin]]] ||1 gp|| 1d4 ||1d6 ||1d8||×2 ||30 ft. ||2 lbs.|| P ||—||Spears, Thrown||
 ||[[[Light crossbow]]] ||35 gp ||1d6 ||1d8||2d6|| 19–20/×2|| 80 ft.|| 4 lbs. ||P ||—||Crossbows||
