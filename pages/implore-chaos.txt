@@ -1,0 +1,13 @@
+title:Implore Chaos
+**Implore Chaos**
+Universal [erkunae]
+**Level** 2 (exotic)
+**Casting Time** 1 round
+**Components** V, S
+**Range** personal
+**Effect** attempt to cast a higher-level spell
+**Duration** instantaneous
+**SavingThrow** special (Will)
+**Spell Resistance** no
+
+This spell begs the powers of Chaos to grant the petitioner more power. The caster must have a 1st level spell and a 3rd level spell designated; the 1st level spell must be in their spellbook, and they must possess a spell scroll of the 3rd level spell in their possession. In the round following the casting of implore chaos, the caster makes a saving throw against their own spell; if successful, the 3rd level spell is cast, but the scroll is not consumed. If the saving throw is failed, the 1st level spell is cast, and the 3rd level scroll is consumed. If the caster is capable of casting 3rd level spells (making them at least a 5th level caster, typically) then a successful saving throw casts a designated 3rd level spell in their spellbook. A failure in this case casts the 1st level spell and uses up a 3rd level spell slot.
