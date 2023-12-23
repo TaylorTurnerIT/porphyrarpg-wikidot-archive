@@ -28,6 +28,7 @@ title:Exotic Melee Weapons
 **1-Handed**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Bastard sword]]]|| 35 gp|| 1d8|| 1d10||3d6|| 19–20/×2 ||— ||6 lbs.|| S|| —||Heavy blades||
+||[[[Ch’kee ch’ret]]]|| 25 gp|| 1d4|| 1d6||1d8|| 19-20/x2 ||20 ft.|| 2 lbs.|| S|| Block, disarm, hover||Light Blades, Thrown||
 ||[[[Dwarven waraxe]]]|| 30 gp ||1d8 ||1d10||3d6|| ×3 ||— ||8 lbs. ||S ||—||Axes||
 ||[[[Elven Kyreena]]]||105 gp||1d4||1d6||1d8||x2||—||3 lbs.||B/P/S||--||Light Blades||
 ||[[[Falcata]]]|| 18 gp ||1d6 ||1d8||2d6|| 19–20/×3|| —|| 4 lbs. ||S ||—||Heavy blades||
