@@ -7,9 +7,9 @@ Alchemical weapons are designed to harm others, though they may have additional 
 
 **Proficiency:** Simple Weapons
 ||||||||||||||||~ Light Melee Weapons||
-||~ Name||~ Price||~ Dmg||~ Critical||~ Range||~Weight||~ Type||~ Special||
+||~ Name||~ Price||~ Dmg||~ Critical||~ Range||~ Weight||~ Type||~ Special||
 ||[[[Liquid blade]]]||40 gp|| 1d6 ||19–20/×2 ||— ||2 lbs.|| P ||[[[Fragile]]], see text||
-||[[[Webbed Salve]]]||30 gp||--||--||--||1 lbs.||--||Entangle, see text||
+||[[[Webbed Salve]]]||30 gp||—||—||—||1 lbs.||—||Entangle, see text||
 ||||||||||||||||~ One-handed Melee Weapons||
 ||[[[Flame fountain firework]]]|| 100 gp|| 1d8|| ×2 ||— ||— ||Fire|| See text||
 ||||||||||||||||~ Ranged Weapons||
@@ -29,6 +29,7 @@ Alchemical weapons are designed to harm others, though they may have additional 
 ||[[[Itching powder]]]|| 60 gp|| —|| — ||10 ft. ||2 lbs.|| Poison|| Splash, see text||
 ||[[[Keros oil]]]|| 5 gp|| 1d3 ||×2|| 5 ft.|| —|| Fire|| See text||
 ||[[[Liquid ice]]]|| 40 gp|| 1d6 ||×2|| 10 ft.|| 2 lbs. ||Cold|| Splash||
+||[[[Mist Poison]]]||250 gp||—||—||10 ft.||1 lbs.||Poison||Area||
 ||[[[Paper candle firework]]]|| 1 gp ||— ||— ||10 ft.|| — ||— ||See text||
 ||[[[Pellet grenade]]], iron ||50 gp ||1d6/1d6/1d6|| — ||10 ft.|| 1 lb.|| B/P/fire ||Area, see text||
 ||[[[Pellet grenade]]], silver ||70 gp ||1d6/1d6/1d6|| — ||10 ft. ||1 lb. ||B/P/fire ||Area, see text||
