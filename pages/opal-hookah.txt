@@ -1,0 +1,20 @@
+title:Opal Hookah
+**Opal Hookah (DC 18)**
+Faint conjuration; **CL** 3rd
+**Slot** none; **Price** 1,500 gp; **Weight** 2 lbs.
+__Description__
+These common items are possessed by nearly every noble on Erkusaa. Their internal workings can instantly and eternally summon a quantity of mordatha drug, light it, and provide a pleasant smoke for the owner.The owner can, incidentally, cast spark as a spell-like power at will. Effectively, the user will be in a constant state of addiction, gaining +1 to saving throws vs enchantment spells and spells with the fear descriptor (the bonuses stack) but suffer a -1 penalty to Intelligence. Some (10%) opal hookahs have additional powers and properties, which seem to appear spontaneously with no additional cost. These usually make their way to the hands of rich and important nobles.
+
+**Possible Additional Powers (10% chance, roll d10)**
+1. Cast [[[obscuring mist]]] once/day
+2. Obtain kemmozit once per day, consumption only
+3. Cast [[[dragon’s breath]]] once/day
+4. Cast [[[pyrotechnics]]] once/day
+5. Grants user resist fire 5
+6. Immune to smoke effects
+7. Eyes glow with opalescent light; gain [[[darkvision]]]
+8. Become [[[confused]]] for 1 round when you roll a natural 1 on any action
+9. Use [[[tongues]]] as a spell-like power while smoking 
+10. Roll twice on this table
+__Construction__
+[[[Craft Wondrous Item]]], 2nd level conjuration spell, creator must be a mordatha addict; **Cost** 750 gp; **Craft** 150
