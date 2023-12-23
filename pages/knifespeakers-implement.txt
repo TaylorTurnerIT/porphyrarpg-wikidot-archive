@@ -1,0 +1,8 @@
+title:Knifespeaker's Implement
+**Knifespeaker’s Implement (CL 25)**
+Faint necromancy; **CL** 10th
+**Slot** weapon; **Price** 12,000 gp; **Weight** 1 lb.
+__Destruction__
+This tool and weapon is a scalpel-like knife with a supernaturally sharp edge that bypasses the DR of all creatures of 10 HD or less. It functions as a +2 light martial slashing and piercing weapon, x4 critical, that does 1d3 base damage plus the wielder’s Wisdom modifier, so long as they have 10 ranks of [[[Heal]]], otherwise just 1d3 base damage. Anyone wounded by a knifespeaker’s implement suffers -4 penalty to [[[Deception]]] and CMD for 1 minute, subsequent wounds extending the duration of the penalty.
+__Construction__
+[[[Craft Magic Arms and Armor]]], 4th level necromancy, creator must have 10 ranks of Heal; **Cost** 6,000 gp, **Craft** 1,200
