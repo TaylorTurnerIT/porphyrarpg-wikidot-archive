@@ -1,0 +1,26 @@
+title:Bringer Swords
+**Bringer of Storms/Tremors/Waves/Wildfire (Hidden, Lesser, Standard) (DC 24)**
+Moderate conjuration; **CL** 9th
+**Slot** weapon; **Price** n/a; **Weight** 7 lbs.
+__Description__
+This entry describes a total of 12 individual magic, semisentient swords, which the erkunae people see as a sacred collection of weapons embodying the gestalt of their people. None can be buried in tombs or permanently retired and traditionally must be held by an active, living being who can be challenged for the sword’s possession. This arrangement is called “The Hunt Primordial” and is highly publicized in G’sho’laa’n’rr. The magic swords are named: hidden bringer of storms, lesser bringer of storms, bringer of storms; hidden bringer of tremors, lesser bringer of tremors, bringer of tremors; hidden bringer of waves, lesser bringer of waves, bringer of waves; hidden bringer of wildfire, lesser bringer of wildfire and bringer of wildfire. 
+
+All bringer swords are +2 bastard swords and have the built-in purpose of slaying others that bear bringer swords, and the special ability of detecting those bringer sword wielders within 60 ft. They have spell powers according to element, and the wielder can cast them 3 times/day at the weapon’s caster level, as a swift action:
+
+**Storms:** [[[chill touch]]]
+**Tremors:** [[[stone fist]]]
+**Waves:** [[[hydraulic push]]]
+**Wildfire:** [[[burning hands]]]
+
+Hidden bringer swords grant a constant blurred movement effect (as the spell [[[blur]]]), and grant +4 to [[[Stealth]] checks, even without cover or concealment. They gain 20% concealment when within 10 ft. of a significant amount of their sword-element ie. wind blowing over 10 mph, an outcrop of unworked stone, a large body of water, or a fire of over 5 ft. diameter.
+
+Lesser bringer swords grant the wielder +4 to monster knowledge checks, and grants a pact to summon 3 creatures, depending on the element, per week, all at once or one at a time, for 1 hour or until killed:
+
+**Storms:** [[[harpy]]] or [[[night gaunt]]]
+**Tremors:** [[[gargoyle]]] or [[[gray ooze]]]
+**Waves:** [[[devilfish]]] or [[[yeti]]]
+**Wildfire:** [[[primal]]] [[[magma dragon wyrmling]]] or [[[janni]]]
+
+Bringer swords of the highest calibre are +3 and grant the wielder +4 to [[[Knowledge]]] (planes) and allows the wielder to transform into a humanoid composed of the sword’s element, as though under an [[[elemental body]]] spell once per day, transforming as a swift action.
+__Construction__
+[[[Craft Magic Arms and Armor]]], [[[Augment Summoning]]], 4th level conjuration spell; **Cost** n/a
