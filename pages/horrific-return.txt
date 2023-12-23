@@ -1,0 +1,13 @@
+title:Horrific Return
+**Horrific Return**
+Necromancy (fear, negative energy)
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S,M (tiny mirror)
+**Range** close (10 ft./level)
+**Target** one formerly living being or 1 corporeal undead
+**Duration** 1 round
+**SavingThrow** Will negates
+**Spell Resistance** yes
+
+This horrid spell briefly reunites a dead (or undead) body with a fragment of the spirit that formerly inhabited the body. [[[Sanctify corpse]]] will protect a dead body from being interfered with, and a Will saving throw will negate the spell’s effect against an animated undead. An undead creature so affected is stunned for 1 round, as the body’s spirit returns to if and lets out a horrifying scream. A dead body will react in a more startling manner, its spirit screaming out against its macabre return to a rotting shell so that all within 10 ft. take 1 point of Wisdom damage if they fail a Will saving throw. The reanimated corpse remains for the rest of the round, acting as an ally of the caster for conditions of flanking and so forth, and will exercise a touch attack of opportunity if the opportunity arises, using the caster’s BAB. If successful, the victim so touched will be [[[frightened]]] for 1 round. Finally, a dead body that is reanimated with horrific return may reveal some piece of information that it knew in life as if moans and screams, with a base 10% chance plus 1% times the caster’s level.
