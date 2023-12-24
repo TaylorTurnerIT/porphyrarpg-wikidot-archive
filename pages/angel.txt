@@ -11,3 +11,10 @@ title:Angel Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="angel" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 10:** The celestial beings known as angels are personifications of good, and always extraordinarily beautiful.
+**DC 15:** Angels fly swiftly against their enemies, and almost never possess natural weapons, wielding powerful, often unique magical weapons.
+**DC 20:** Hailing from the Celestial Towers, all angels are immune to acid, cold, and petrification, resist fire and electricity, and bear a protective aura that shields it and others against evil.
+**DC 25:** Angels do not have a set ethical code while still others serve good in its purest
+form. Their typical organizational structure is the ‘choir’.
