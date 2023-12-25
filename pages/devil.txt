@@ -14,3 +14,9 @@ title:Devil Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="devil" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 10:** Devils are manipulative outsiders determined to corrupt and ruin all mortal life. Most look humanoid, combined with some kind of noxious animal.
+**DC 15:** Many devils are weapon-armed as for war, and can be commanded by higher ranking devils. Most have natural weapons, as well.
+**DC 20:** The domain of devils are the Seven Circles, and all are immune to fire and poison, and resist most weapons, acid and cold.
+**DC 25:** The Infernal Hierarchy is; least devils, lesser devils, greater devils, and the Lords of Hell—which includes Dukes and Archdevils, ruled over by the Prince of Darkness.
