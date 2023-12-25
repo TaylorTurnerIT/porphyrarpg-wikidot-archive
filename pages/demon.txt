@@ -12,3 +12,10 @@ title:Demon Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="demon" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+-----
+**Knowledge (Planes)**
+**DC 10:** Demons are foul outsiders who seem to have only one purpose- to destroy. Most are hideous and have no resemblance to mortal beings.
+**DC 15:** The chaotic forms of demons are vastly varied, but most are clawed and fanged, and can speak by telepathy to any intelligent creature.
+**DC 20:** Demons are from the Plane of The Abyss, a seemingly infinite collection of ‘layers’. They are immune to electricity and poison, and resist weapons, acid, cold and fire.
+**DC 25:** Foolish mortals often try to summon and control demons, attracted by their power; some worship demon Lords as gods, the highest of their kind.
