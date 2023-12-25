@@ -19,3 +19,9 @@ Fetchling player characters are defined by class levels—they do not possess ra
 [[module ListPages category="*" order="title" perPage="150" +tag="fetchling" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Local, Planes)**
+**DC 10:** These odd-looking human-descended outsiders appear to be drained of color, often making up for it with clothing. They live as long as half-elves.
+**DC 15:** Fetchlings call themselves ‘kayal’, a word in Aklo that means ‘shadow people’, an descriptive term held with pride, as they are descended from humans trapped on the Plane of Shadow.
+**DC 20:** Fetchlings are harder to hit in areas of shadow, and most have the magical ability to disguise themselves, lending them a reputation for deceit.
+**DC 25:** Racial knowledge among ‘kayal’ is gained when one of their number accesses the ability to shift themselves to the Plane of Shadow, to become a leader amongst their colonies there.
