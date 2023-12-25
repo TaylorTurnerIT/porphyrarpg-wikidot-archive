@@ -18,3 +18,9 @@ Ice elementals are creatures made of living snow and ice. They form in especiall
 [[module ListPages category="*" order="title" perPage="20" tags="monster +air +water +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 15:** Ice elementals are made of animated snow and ice, and they can burrow through and walk upon either substance with ease, moving through them without a trace.
+**DC 20:** Even small ice elementals can inflict numbing cold on a target, staggering creatures not resistant to the frozen beings’ makeup. Their vision is also unimpaired by snow.
+**DC 25:** Ice elementals are, naturally, immune to cold and vulnerable to fire. Their cold domain is at the juncture of the Planes of Air and Water.
+**DC 30:** Krion the Transparent is the prince of the ice elementals, an ambitious being seeking an enclave on the Material Plane, and not choosy how he obtains it.
