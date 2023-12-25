@@ -12,3 +12,10 @@ title:Daemon Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="daemon" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 15:** Daemons are destroyers that eat souls and thrive on disaster and ruin. They are
+known to be repelled by pure silver.
+**DC 20:** Many of the greater strains of daemons are personifications of various methods of death. All daemons are immune to acid, death effects, disease and poison, and resist cold, electricity and fire.
+**DC 25:** Daemonic servitors known as deacons organize the lesser fiends in the name of their mysterious lords, seeking to bring death and steal souls, to fuel the power of the Perdition.
+**DC 30:** The dread lords of the horde of daemons are archdaemons called the Four Horsemen of the Apocalypse; Famine, Pestilence, War, and Death.
