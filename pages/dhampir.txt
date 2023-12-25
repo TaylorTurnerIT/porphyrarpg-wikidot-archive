@@ -5,3 +5,9 @@ title:Dhampir Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="dhampir" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Local)**
+**DC 10:** Dhampir are typically handsome humanoids that have an air of undeath about them, avoided by most folk.
+**DC 15:** These half-vampires innately know where true undead are, and are known to be particularly manipulative. 
+**DC 20:** Dhampir are not affected by energy draining effects, until the point where they would actually die.
+**DC 25:** Dhampir that actually indulge their yearning for blood develop dark powers, that do not help their already shaky reputation.
