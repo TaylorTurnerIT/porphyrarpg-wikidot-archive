@@ -12,3 +12,9 @@ title:Azata
 [[module ListPages category="*" order="title" perPage="250" tag="azata" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 10:** Champions of freedom and goodness, azatas are very wild and unpredictable, acting on their whims for noble causes and motivations.
+**DC 15:** Azatas carry magical weapons and are usually spell-casters, eager to prove themselves in battle. Many can transform into pure elemental forms. 
+**DC 20:** Hailing from the exhilarating Isle of Fortune, azatas are immune to electricity and petrification, and resist most weapons, cold and fire.
+**DC 25:** Azata can speak with any intelligent creature, and follow the example of the Empyreal Lords, the divine champions of the Isle of Fortune.
