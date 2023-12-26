@@ -83,3 +83,9 @@ Other content specifically related to grippli.
 [[module ListPages category="*" order="title" perPage="250" tags="grippli -race-trait -archetype" separate="no"]]
 * [[[%%name%%|%%title%%]]] 
 [[/module]]
+-----
+**Knowledge (Local)**
+**DC 10:** Grippli are intelligent humanoid tree frogs that live in forests and marshes, in tribal societies led by clerics. 
+**DC 15:** Grippli are expert hunters of insects and other vermin, who are their main food source, along with fruits and flowers of trees.
+**DC 20:** Grippli have racial skills that give them great advantages within forest and marsh areas, both in movement and in camouflage maneuvers.
+**DC 25:** Being unable to forge goods, grippli are quite keen to trade with more advanced creatures for metal weapons and gemstones.
