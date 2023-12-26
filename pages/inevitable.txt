@@ -12,3 +12,9 @@ title:Inevitable Subtype
 [[module ListPages category="*" order="title" perPage="250" tag="inevitable" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Knowledge (Planes)**
+**DC 10:** Inevitables are a race of semi-mechanical outsiders dedicated to upholding the philosophy of law.
+**DC 15:** Originally, the race of axiomites constructed inevitables as an unflinching army against the protean forces of chaos, at the beginning of time.
+**DC 20:** All inevitables possess truespeech and a specialized form of regeneration. They are living beings, but are ‘constructed’, sharing traits with construct automatons.
+**DC 25:** Among the first and most powerful inevitables are the Primals, ancient goliaths tasked with  protecting the axiomite’s home plane.
