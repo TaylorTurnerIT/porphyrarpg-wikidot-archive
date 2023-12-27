@@ -32,3 +32,9 @@ __Special Abilities__
 **Spell Absorption (Su)** If a quickwood's spell resistance protects it from a magical effect, the creature absorbs that magical energy into its body. It can release this energy to activate its fear aura ability. While the plant is storing a spell, its SR decreases by 5. It can only store one spell at a time.
 
 These carnivorous plants prize human and elven flesh, but eat anything they manage to catch. Quickwoods typically explore an area, taking note of any oak trees, and then root themselves and wait for prey to wander by. They use their oaksight ability to maintain constant surveillance of their hunting grounds and send their roots out to drag likely prey back to them.
+-----
+**Knowledge (Nature)**
+**DC 18:** These carnivorous plants are ambulatory, but not very fast, depending on their roots to drag prey close enough to eat.
+**DC 23:** A quickwood root that grabs a victim can drag it 20 yards or so, so that its mouth in the trunk can bite it.
+**DC 28:** Quickwoods are immune to electricity and fire, and can both resist and absorb magical spells, using the energy to power a strong fear aura.
+**DC 33:** Some relationship with oak trees allows quickwoods to ‘see’ through those plants, observing possible prey coming through their territory.
