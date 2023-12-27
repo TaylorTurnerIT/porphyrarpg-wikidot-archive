@@ -13,3 +13,10 @@ Skulk player characters are defined by class levels—they do not possess racial
 * **Lithe Limbed:** You suffer only half the normal penalties for squeezing (-2 attack and -2 AC).
 * **Skulk Masquerade:** You receive a +8 racial bonus [[[Deception]]] to pass as human, elf, or half-elf as long as you are properly attired with clothing and makeup. In addition, your never suffers a [[[Deception]]]penalty for attempting to appear as another race.
 * **Languages:** You begin play speaking Common and Undercommon. Skulks with high Intelligence scores can choose from the following: Abyssal, Aklo, Elven, and Orcish.
+
+-----
+**Knowledge (Local)**
+**DC 10:** Skulks have a reputation as cowardly robbers that murder people in their sleep, or backstab the unwary.
+**DC 15:** Skulks use weapons to kill or fight if they have to, though they never engage in a fair, stand-up fight.
+**DC 20:** The camouflage ability of skulks enables them to feats of remarkable stealth, blending into environments as chameleons do. They are also hard to track.
+**DC 25:** Exceptional skulks have martial or magical professions as other humanoids do, such as rogues, clerics, rangers or, rarely, wizards.
