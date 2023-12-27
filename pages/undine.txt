@@ -78,3 +78,9 @@ These traits are specifically for undine PCs, usable by other races only at the 
 **Cold Sea Dweller:** Once, before they were needed for the War, undines lived in peaceful cities beneath the frigid waters of the Eastern Cold Sea. You gain a +2 bonus to save vs. the cold descriptor.
 
 **Whiteout:** When the air is full of water, your elemental blood allows you to blend with your surroundings and become one with the precipitation. In areas of nonmagical fog, rain, snow, or similar conditions (such as the spray of a waterfall), you gain the effects of concealment, but with a miss chance of 10%. If the precipitation would already grant you concealment, the miss chances stack.
+-----
+**Knowledge (Local, Planes)**
+**DC 10:** Undines are descended from elemental beings of water, such as marids or water oni. They are perceptive and agile, but are not robust warriors.
+**DC 15:** Undine sorcerers and clerics have an affinity with water, which increases their powers if they specialize in areas relating to that element.
+**DC 20:** Undines possess resistance to cold, and have the inherent ability to create a wave of water to sweep enemies away.
+**DC 25:** Ancient undines are said to secrete a pearl before they die, that holds all the memories they accumulated in life; these are stored in a ‘memory cave’ beneath the sea.
