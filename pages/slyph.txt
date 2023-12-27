@@ -21,3 +21,9 @@ Sylph player characters are defined by class levels- they do not possess racial 
 * **Spell-Like Ability (Sp; air; Cha):** You can use [[[alter winds]]] 1/day as a spell-like ability.
 * **Storm-Blood (Su):** You gain fast healing 2 for 1 round anytime you take electricity damage. A sylph can heal up to 2 points per level per day with this ability, after which it ceases to function.
 * **Languages:** You begin play speaking Old Porphyran and Auran. If you have a high Intelligence score you can choose from the following: Aquan, Arboreal, Common, Ignan, Koinkin and Terran.
+* -----
+**Knowledge (Local, Planes)**
+**DC 10:** Sylphs are planar humanoid. They are descended from air elemental beings such as djinn. They are quick and smart, but not very robust.
+**DC 15:** Sylph clerics and sorcerers have an affinity for air, which increases their powers if they specialize in areas related to that element.
+**DC 20:** Sylphs have resistance to electricity. They also have the magic ability to float like a feather, useful for rogues of this race.
+**DC 25:** “Listening to the wind” is a sylph saying referring to eavesdropping on others’ conversations. A sylph referred to as a ‘wind-ear’ possesses a record of conversations for sale.
