@@ -1,0 +1,98 @@
+title:Armjack
+**The Armjack**
+Dismissed by many warriors as jackbooted dandies, armjacks possess a genuine enthusiasm for weapons and foreign customs. To them, weapons of all kinds tell the stories of cultures and give stimulating insights on how they can be implemented in war. Rarely do they rely upon a single type of weapon, for seasoned armjacks eventually learn to wield any weapon with ease. Born leaders and romantic soldiers, armjacks often serve as militant commanders of mercenary bands and free companies.
+
+**Role:** To live, love, lead, and if need be, die gloriously.
+-----
+**Hit Die:** d10.
+**Starting Wealth:** 175 gp
+-----
+**Class Skills**
+The armjack’s class skills are [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Diplomacy]]] (Cha), [[[Handle Animal]]] (Wis/Cha), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (engineering) (Int), [[[Knowledge]]] (local) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sense Motive]]] (Wis), [[[Sleight of Hand]]] (Dex), [[[Survival]]] (Wis), and [[[Use Magic Device]]] (Cha).
+**Skill Ranks Per Level:** 6 + Int modifier.
+-----
+**Table: Armjack**
+||~ Level||~ BAB||~ FS ||~ RS||~ WS||~ Special||
+||1st||+1||+0||+2||+2||Bardic knowledge, cry to arms, judder strike||
+||2nd||+2||+0||+3||+3||Clamorous combat, bonus feat||
+||3rd||+3||+1||+3||+3||Versed in armors||
+||4th||+4||+1||+4||+4||Arms versatility, bonus feat||
+||5th||+5||+1||+4||+4||Weapon tuning||
+||6th||+6||+2||+5||+5||Bonus feat, outlandish ways||
+||7th||+7||+2||+5||+5||Versed in armors||
+||8th||+8||+2||+6||+6||Bonus feat||
+||9th||+9||+3||+6||+6||Weapon tuning||
+||10th||+10||+3||+7||+7||Bonus feat, jack-of-all-arms||
+||11th||+11||+3||+7||+7||Versed in armors||
+||12th||+12||+4||+8||+8||Bonus feat, self-styled||
+||13th||+13||+4||+8||+8||Weapon tuning||
+||14th||+14||+4||+9||+9||Bonus feat, rabble rouser||
+||15th||+15||+5||+9||+9||Versed in armors||
+||16th||+16||+5||+10||+10||Anthem, bonus feat||
+||17th||+17||+5||+10||+10||Weapon tuning||
+||18th||+18||+6||+11||+11||Bonus feat||
+||19th||+19||+6||+11||+11||Armor mastery||
+||20th||+20||+6||+12||+12||Bonus feat, master of all weapons||
+-----
+**Class Features**
+The following are class features of the armjack.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial), armor (all), and shields (all).
+
+**Bardic Knowledge (Ex):** You add half your class level (minimum 1) to all [[[Knowledge]]] and [[[Profession]]] skill checks.  
+
+**Cry to Arms (Su; emotion, sonic):** You are trained to use oration and similar performances to inspire your allies to feats of combat prowess. At 1st level, you can use this ability for a number of rounds per day equal to 3 + your Charisma modifier. For each level beyond 1st, you can use cry to arms for 2 additional rounds per day.
+
+Starting a cry to arms is a standard action, but it can be maintained each round as a free action. A cry to arms cannot be disrupted, but it ends immediately if you are killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action each round to maintain it.
+
+A cry to arms has audible components, but not visual components. Allies must be able to hear you for the cry to have any effect on them. A deaf armjack has a 20% chance to fail when attempting to use a cry to arms. If he fails this check, the attempt still counts against his daily limit.
+
+At 7th level, you can start a cry to arms as a move action instead of a standard action. At 13th level, you can start a cry to arms as a swift action instead.
+
+Whenever you use your cry to arms, they can select from any of the following performances, gaining each one at the listed level.
+
+* **Focused Attack:** At 1st level, you and your allies gain a +1 morale bonus to attack rolls. At 5th level and every 4 levels afterwards, this morale bonus increases by +1
+* **Inspire Bravery:** At 2nd level, you and your allies gain a +1 morale bonus on Will saves against fear. At 6th level and every 4 levels afterwards, this morale bonus increases by +1.
+* **Specialized Attack:** At 4th level, you and your allies within 60 ft.gain a +2 morale bonus to damage rolls made with manufactured weapons. At 8th level and every 4 levels afterwards, this morale bonus increases by +2.
+* **Inspire Robustness:** At 6th level, you and your allies within 60 ft.gain +1 temporary hit point for every hit die they possess. These hit points last for the duration of the cry to arms or until they are lost, whichever comes first. A creature cannot benefit from this cry to arms more than once per 10 minutes.
+* **Penetrating Attack:** At 10th level, you and your allies within 60 ft. ignore up to 5 points of damage reduction or hardness when attacking with manufactured weapons. At 16th level, allies can ignore up to 10 points of damage reduction or hardness.
+
+**Judder Strike (Su; sonic):** At 1st level, as a free action, you can cause your weapon to sing with vengeful tones, granting the weapon a +1 bonus to damage rolls. This bonus is sonic damage, and increases by 1 at level 5 and every 5 levels thereafter, up to a maximum of +5. At 20th level. The bonus damage dealt by judder strike is multiplied on a critical strike. This ability can only be activated while the armjack is under the effects of a cry to arms or other sonic, emotion effect.
+
+**Clamorous Combat (Ex and Su):** At 2nd level, and every 4 levels thereafter, you gain a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as combat feats. In addition, the armjack can modify the requirements of any combat feat by substituting Charisma in place of Strength. 
+
+Upon reaching 6th level, and every 4 levels thereafter (8th, 12th, and so on), you can choose to learn a new bonus feat in place of a bonus feat you have already learned. In effect, you lose the bonus feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability. You can only change one feat at any given level and must choose whether or not to swap the feat at the time he gains a new bonus feat for the level.
+
+Finally, for the purposes of these feats, you treat your armjack level as your fighter level to meet prerequisites for your bonus feats. 
+
+**Versed in Armors (Ex):** Starting at 3rd level, you learn to be more maneuverable while wearing armor. Whenever you are wearing armor, you reduce the armor check penalty by 1 (to a minimum of 0). Every four levels thereafter (7th, 11th, and 15th), these bonuses increase by +1 each time, to a maximum –4 reduction of the armor check penalty.
+
+You also becomes versed in using armor to dampen harmful sounds. While wearing armor, the armjack gains a bonus on saving throws made against bardic performance, sonic, language-dependent effects, and deafening. This bonus is equal to the AC bonus of the armor being worn.
+
+In addition, you can also move at your normal speed while wearing medium armor. At 7th level, you can move at your normal speed while wearing heavy armor.
+
+Beginning at 7th level, instead of increasing the benefits provided by armor training, you can choose an advanced armor training option (see Advanced Armor Training below). If you do so, you still gain the ability to move at his normal speed while wearing medium armor at 3rd level, and while wearing heavy armor at 7th level. This class feature is treated as armor training for the purposes of being able to select advanced armor trainings and their effects.
+
+**Arms Versatility (Ex):** At 4th level, you become a master of weapon theory and with uncanny luck can quickly learn to use almost any technique when needed. As a swift action you can gain any combat feat you qualify for a number of rounds equal to your Charisma modifier. You can use this ability one additional time per day for every 4 levels he possesses beyond 4th, to a maximum of four times per day at 17th level. If an armjack stops using one feat and switches to a new one, he must expend a new use of this ability.
+
+**Weapon Tuning (Ex; sonic)** Starting at 5th level, you can select one weapon group. Whenever you attack with a weapon from this group, you gain a +1 bonus on attack and damage rolls when using judder strike. This extra damage is sonic damage, and is multiplied on a critical hit.
+
+Every four levels thereafter (9th, 13th, and 17th), you gain an additional weapon group. You gain a +1 bonus on attack and damage rolls when using a weapon from this group. In addition, the bonuses granted by previous weapon groups increase by +1 each. Bonuses granted from overlapping groups do not stack. Take the highest bonus granted for a weapon if it resides in two or more groups.
+Beginning at 9th level, instead of selecting an additional fighter weapon group, an armjack can choose an advanced weapon training option (see Advanced Weapon Training below) for one fighter weapon group that he previously selected with the weapon training class feature. This class feature is treated as weapon training for the purposes of being able to select advanced weapon trainings and their effects.
+
+Weapon groups are defined as follows (GMs may add other weapons to these groups, or add entirely new groups): axes, bows, close, crossbows, double, firearms, flails, hammers, heavy blades, light blades, monk, natural, polearms, siege engines, spears, thrown
+
+**Outlandish Ways (Ex):** At 6th level, you have adopted (or appropriated) the customs of other races and foreigners. He gains a +1 bonus to [[[Diplomacy]]] and [[[Intimidate]]]. In addition, you can ignore the racial requirements of combat feats.
+
+**Jack-of-All-Arms (Ex):** At 10th level, you become familiar with the form and function of all arms. You gain proficiency with all exotic weapons and firearms. In addition, you can select one type of exotic weapon or firearm. Any combat feats that apply to a selected weapon (such as Weapon Focus) now also apply to this weapon.
+
+**Self-Styled (Su):** At 12th level, you ordain yourself with a unique title or rank. This honorific may or may not be official, yet it still grants you an air of legitimacy. You are able to bypass the DR of outsiders belonging to [[[I-am-an-old-gamer|The Disorder]]]. In addition, you also gain DR 5/mawine.
+
+**Rabble Rouser (Su):** At 14th level, you can use your inspire bravery cry to arms without using up any rounds of cry to arms.
+
+**Anthem (Sp; Cha):** At 16th level, in commemoration of your many victories (real or imagined), you has composed a song or poem to celebrate himself and his allies. Once per day, you can cast [[[heroes’ feast]]] as a spell-like ability.
+
+**Living Legend (Su):** At 18th level, you become a living symbol of your own ideals. You can continue, but not begin, you cry to arms ability even while paralyzed, stunned, or knocked unconscious. When you fall unconscious, you can decide to continue to use your cry to arms, doing so until you have run out of rounds or regain consciousness, at which point you can decide to continue or end their cry to arms.
+
+**Armor Mastery (Ex):** At 19th level, you gain immunity to sonic damage and the deafened condition whenever you are wearing armor or using a shield.
+**Master-of-All-Arms (Ex):** At 20th level, you can apply any weapon specific feat you possess and apply it to any weapon you wield. You offset any and all penalties a weapon might give you (such as size or off-hand penalties) by a number equal to your Charisma bonus.
