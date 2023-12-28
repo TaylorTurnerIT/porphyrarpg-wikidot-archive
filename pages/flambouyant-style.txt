@@ -1,0 +1,9 @@
+title:Flamboyant Style
+**Flamboyant Style (Style)**
+You become outrageously deft with flaming weapons, blinding your foes with dazzling flourishes.
+**Prerequisites:** [[[Improved Dirty Trick]]], base attack bonus +6, Cha 13
+**Benefit:** When wielding a melee weapon that deals fire damage, you gain a +2 bonus to [[[dirty trick]]] combat maneuvers when attempting to blind or dazzle a target.
+-----
+**(BAB +10):** When wielding a melee weapon that deals fire damage, you can catch a target on fire by making a single successful melee attack, at your highest base attack bonus, with that weapon. If the attack hits and deals damage, the target catches on fire. This is a standard action.
+-----
+**(BAB +14)** Those you kill with your flaming weapons cannot be brought back to life by magic without a successful caster check DC 15 + ½ your level + your Cha modifier. In addition, when you deal fire damage as part of a critical strike with a melee attack, the fire damage is multiplied by x2.
