@@ -1,0 +1,7 @@
+title:Deafening Judder
+**Deafening Judder (Class, Critical)**
+Your judder strike rings loud enough to deafen your foes.
+**Prerequisites:** Judder strike class feature, [[[Improved Critical]]]
+**Benefit:** On a successful critical hit while using judder strike, your target must make a Fortitude saving throw (DC 10 + 1/2 the armjack’s level + the armjack’s Cha modifier), or else become permanently deafened. This only affects living targets.
+-----
+**(Armjack 15th):** You can set up vibrations within the body of another creature that are fatal. You can use this quivering judder attack once per day. If you strike successfully and the target takes damage from the blow, the quivering judder attack succeeds. The target must make a Fortitude save, as above, or it dies instantly. If the saving throw is successful, the target is not killed but is still deafened.
