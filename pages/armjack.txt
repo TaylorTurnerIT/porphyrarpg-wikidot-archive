@@ -96,3 +96,8 @@ Weapon groups are defined as follows (GMs may add other weapons to these groups,
 
 **Armor Mastery (Ex):** At 19th level, you gain immunity to sonic damage and the deafened condition whenever you are wearing armor or using a shield.
 **Master-of-All-Arms (Ex):** At 20th level, you can apply any weapon specific feat you possess and apply it to any weapon you wield. You offset any and all penalties a weapon might give you (such as size or off-hand penalties) by a number equal to your Charisma bonus.
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="250" tags="armjack-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
