@@ -1,0 +1,22 @@
+title:Revolutionary
+**Revolutionary (Archetype)**
+Sometimes the best way to win a war is to change the way wars are fought. Revolutionaries seek to innovate and improve upon past ideas to achieve their goals. Consummate gun crafters, they believe creating unique firearms will help them win the conflicts to come.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial, firearms) and armor (light, medium). This alters weapon and armor proficiency.
+
+**Gunsmith:** At 1st level, you gain one of the following firearms of your choice: [[[blunderbuss]]], [[[musket]]], or [[[pistol]]]. Your starting weapon is battered, and only you know how to use it properly. All other creatures treat your gun as if it had the [[[broken]]] condition. If the weapon already has the [[[broken]]] condition, it does not work at all for anyone else trying to use it. This starting weapon can only be sold for scrap (it’s worth 4d10 gp when sold). The revolutionary also gains [[[Gunsmithing]]] as a bonus feat. This replaces judder strike.
+
+**Firearm Training and Innovations (Ex):** This functions like the fighter weapon training class feature with the following changes:
+* You may select only the Firearm Weapons Group throughout your career, and gains no other weapon groups at 9th, 13th, and 17th level.
+* The bayonet, club, and greatclub now all count as weapons in the firearm weapon group. Additionally, you can use a one-handed firearm as a club, and a two-handed firearm as a greatclub.
+* The extra damage granted by this class feature is fire damage, for the bullets, barrels, and blades of the your firearms are hot enough to sear flesh. 
+* Finally, at 5th, 9th, 13th, and 17th level, you can add 2 innovations (see below) to a single masterwork firearm that he has successfully crafted.
+ *  **Extended Range:** The range increment of the firearm is increased by 50% (minimum 10 ft.).
+ * **Martial Ammunition:** The firearm can fire martial weapon ammunition (such as arrows). The damage die of the firearm does not change, but if the arrow has a special function, it keeps that function.
+ * **Messenger Gun:** The firearm can launch a rolled up 1 foot square sheet of parchment or paper by using one dose of black powder, up to a maximum range of 5 range increments. The parchment or paper lands harmlessly on its target, a bit scorched around the edges, but still remaining perfectly readable. The firearm can also fire long stem flowers this way.
+ * **Rust-Proof:** The firearm is immune to mundane and magical rusting.
+ * **Safety Switch:** Anyone attempting to use this firearm must make DC 25 [[[Disable Device]]] check to fire this weapon unless they are aware of the safety switch. It takes a swift action to engage or release a safety switch.
+ * **Surefire Way:** The firearm’s misfire chance is lessened by 1. This innovation can be selected twice per firearm. Its effects stack.
+ * **Trigger Trap:** The firearm contains a hidden mechanical trap that reverses the ammunition’s trajectory. Wielders automatically shoot themselves when firing the weapon unless the trap’s hidden switch is bypassed (roll damage as normal). Locating the switch requires a 25 DC [[[Perception]]] check. Resetting or bypassing the switch is a swift action.
+ * **Violent Report:** The firearm can be fired without ammunition to deliver a concussive blast of air. The blast deals non-lethal damage, and has a maximum range of 50 feet. A dose of black powder is still needed to fire the weapon.
+ * **Winter-Proof:** The firearm is immune to cold damage.
