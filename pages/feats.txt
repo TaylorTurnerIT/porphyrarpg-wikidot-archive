@@ -54,8 +54,24 @@ An ability that follows this pattern and was dependent on the Constitution abili
 [[module ListPages category="*" order="title" perPage="250" tags="class-feat +armjack" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
+
+**Cleric**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +cleric" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+
+**Warpriest**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +warpriest" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**Spellcasters**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +spellcaster" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
 **Unsorted**
-[[module ListPages category="*" order="title" perPage="250" tags="class-feat -armjack" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat -armjack -warpriest -cleric -spellcaster" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
