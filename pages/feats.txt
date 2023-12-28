@@ -50,7 +50,12 @@ An ability that follows this pattern and was dependent on the Constitution abili
 
 [[tabview]]
 [[tab Class]]
-[[module ListPages category="*" order="title" perPage="250" tags="class-feat" separate="no"]]
+**Armjack**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +armjack" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+**Unsorted**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat -armjack" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
