@@ -1,0 +1,11 @@
+title:Create Changeling
+**Create Changeling**
+Transmutation [changeling]
+**Level** 4 (exotic)
+**Casting Time** 1 minute
+**Components** S, V, F (must be cast in a henge of standing stones)
+**Range** touch
+**Target** 1 infant (or twins, if identical) that is humanoid, fey, monstrous humanoid, or outsider
+**Duration** Permanent
+
+You transform an infant into a changeling, choosing its exact racial traits at the moment of casting. This effect can be undone by [[[remove curse]]], but only if the subject is willing.
