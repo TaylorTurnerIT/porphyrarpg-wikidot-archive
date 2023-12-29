@@ -1,0 +1,7 @@
+title:Spell Rend
+**Spell Rend (Race)**
+You can quickly cast spells through your claws.
+**Prerequisites:** Changeling, claws racial trait
+**Benefit:** When you confirm a critical hit with your claws against a target, as an immediate action you cast a touch spell on the target. This does not provoke attacks of opportunity.
+-----
+**([[[Improved Critical]]]):** Your touch spell is automatically considered a critical threat.
