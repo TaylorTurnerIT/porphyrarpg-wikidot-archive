@@ -1,0 +1,89 @@
+title:Celestial Knight
+**Celestial Knight**
+Guardians of a sacred trust, the celestial knights are a chivalrous order dedicated to guarding against the schemes of undead and any plots to increase the power of necromancy and undeath. The order is deeply religious, composed of devoted worshipers.
+
+**Role:** A celestial knight is the champion of his faith and a potent protector for his allies.
+-----
+**Hit Die:** d10.
+**Starting Gold:** 175 gp
+-----
+**Class Skills**
+The celestial knight’s class skills (and the key ability for each skill) are [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Diplomacy]]] (Cha), [[[Handle Animal]]] (Wis/Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Cha), [[[Knowledge]]] (arcana) (Int), [[[Knowledge]]] (religion) (Int), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Scrutiny]]] (Int/Wis), [[[Sense Motive]]] (Wis), and [[[Spellcraft]]] (Int).
+**Skill Ranks at Each Level:** 4 + Int modifier.
+-----
+**Table - Celestial Knight**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||
+||1st ||+1|| +2|| +0 ||+0 ||Faith, favored enemy (undead), tactician||
+||2nd ||+2 ||+3 ||+0 ||+0 ||Aegis feat, blessed conviction||
+||3rd ||+3 ||+3 ||+1 ||+1 ||Sentinel against undeath||
+||4th ||+4 ||+4 ||+1 ||+1 ||Teamwork feat||
+||5th ||+5 ||+4 ||+1 ||+1|| 2nd favored enemy||
+||6th|| +6|| +5|| +2|| +2|||| Aegis feat||
+||7th ||+7|| +5|| +2|| +2|| Bulwark against undead||
+||8th ||+8|| +6|| +2|| +2|| Teamwork feat||
+||9th ||+9|| +6 ||+3 ||+3 ||Thwart foul magic||
+||10th ||+10|| +7|| +3|| +3|| 3rd favored enemy||
+||11th ||+11|| +7|| +3 ||+3|| Tactician (move)||
+||12th ||+12|| +8|| +4|| +4 ||Teamwork feat||
+||13th ||+13|| +8|| +4 ||+4|| Purge malevolence||
+||14th ||+14|| +9|| +4|| +4 ||Aegis feat||
+||15th ||+15|| +9|| +5|| +5|| 4th favored enemy||
+||16th ||+16|| +10|| +5|| +5|| Teamwork feat||
+||17th ||+17|| +10|| +5|| +5|| Foil deathcaster||
+||18th ||+18|| +11|| +6|| +6|| Aegis feat||
+||19th ||+19|| +11|| +6|| +6|| Tactician (swift)||
+||20th ||+20|| +12|| +6 ||+6 ||5th favored enemy, raiment of righteousness, teamwork feat||
+
+**Class Features**
+All of the following are class features of the celestial knight.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial, unarmed), armor (light, medium, heavy) and shields (not tower shields).
+
+**Faith (Ex):** You select a powerful being to worship (see [[[faith]]]), this being grants you your supernatural and spell-like abilities. You may not select a faith that has Undead domain or that channels negative energy. Each faith has four domains, and each domain lists a code of conduct. You must adhere to at least one of your code of conduct rules each day of you will gain a point of disapproval. At 20 points of disapproval, you are considered an ex-celestrial knight (see below)
+
+**Favored Enemy (Ex):** At 1st level, You select the undead type as a favored enemy. You gain a +2 bonus on Deception, Knowledge, Perception, Sense Motive, and Survival checks against your favored enemy. Likewise, you get a +2 bonus on weapon attack and damage rolls against them.
+At 5th level and every five levels thereafter (10th, 15th, and 20th level), you may select an additional favored enemy each morning to a maximum of four additional favoured enemies at 20th level. In addition, at each such interval, the bonus against bonus against a favoured enemy increases by +2. At 10th level the first enemy will have a +4 bonus and the second chosen enemy will have a +2 bonus. At 15th level the bonuses are +6/+4/+2 respectively and at 20th level they are +8/+6/+4/+2.
+Alternatively, instead of choosing a monster type, you can select two racial subtypes, such as demon and devil. 
+**Tactician (Ex):** At 1st level, you receive a teamwork feat as a bonus feat. You must meet the  prerequisites for this feat. As a standard action, you can grant this feat, or any other one teamwork feat you possess, to all allies within 30 feet who can see and hear him. Allies retain the use of this bonus feat for 3 rounds plus 1 round for every two class levels you possess. Allies do not need to meet the prerequisites of these bonus feats. You can use this ability once per day at 1st level, plus one additional
+time per day at 5th level and for every 5 levels thereafter. At level 11 using this ability is a move action. At level 19, it can be used as a swift action.
+
+**Aegis Feat (Ex):** At 2nd level, and every four levels thereafter, you gain a bonus feat from the following list: [[[Bashing Finish]]], [[[Covering Defense]]], [[[Following Step]]], [[[Greater Shield Focus]]], [[[Greater Shield Specialization]]], [[[Improved Shield Bash]]], [[[Missile Shield]]], [[[Ray Shield]]], [[[Saving Shield]]], [[[Shield Focus]]], [[[Shield Master]]], [[[Shield Slam]]], [[[Shield Specialization]]], [[[Step Up]]], [[[Step Up And Strike]]], or any feat that requires a shield. You must meet the prerequisites for these feats, but your class levels count as fighter levels for the purposes of meeting these prerequisites.
+
+**Blessed Conviction (Su):** At 2nd level, you gain a bonus on saving throws against spells and effects
+created by favored enemies. This bonus is equal to half the favored enemy bonus for that creature type.
+
+**Sentinel Against Undeath (Ex):** At third level, you gain a bonus equal to 1/3 his class level as a
+dodge bonus to his AC and CMD against attacks made by undead.
+
+**Teamwork Feat (Ex):** At 4th level, and every four levels thereafter, you gain a bonus feat in addition
+to those gained from normal advancement. These bonus feats must be selected from those listed as teamwork feats. You must meet the prerequisites of the selected bonus feat. In addition, at these levels, you may choose to learn a new teamwork feat in place of a teamwork feat you have already learned. In effect, you lose the old teamwork feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability, and you can change only one teamwork feat at any given level.
+
+**Bulwark Against Undead (Ex):** At 7th level, attacks of opportunity you make against undead
+and against spellcasters with prepared necromancy spells do not count against the limit of opportunity attacks per round.
+
+**Thwart Foul Magic (Ex):** At 9th level, whenever you threaten an undead spellcaster, you gain
+the benefit of the [[[Disruptive]]] feat. You count as having this feat for the purposes of qualifying
+for feats or other abilities. When he threatens any spellcaster (not just an undead spellcaster), the caster check DC increases by 2 if the spell being cast is from the necromancy school, has the death descriptor, or has the negative energy descriptor.
+
+For the purpose of this ability, you count as having automatically identified the effect as if you had made a [[[Spellcraft]]] check. This increase only applies if the you are aware of the spellcaster’s location and is capable of making an attack of opportunity. 
+
+**Purge Malevolence (Su):** At 13th level, you can attempt to dispel an ongoing spell effect from the necromancy school or one with the death or negative energy descriptor as part of a melee attack against a creature or object. You must declare the attempt before making the attack, and if you miss, the  attempt is wasted. If the attack hits, eligible effects on the target are subject to a targeted [[[dispel magic]]] effect (caster level equal to your total character level). You can choose to touch your target, in which case it deals no damage. You can use this ability on any melee attack, but only once per round.
+
+**Foil Deathcaster (Ex):** At 17th level, you can force an undead spellcaster that you threaten to reroll a
+concentration check made to cast defensively. The spellcaster must take the lower result.
+
+**Raiment of Righteousness (Su):** At 20th level, once per day as a swift action, you can transfigure your gear into an embodiment of virtuous valor. Your armor (if  metallic) turns silver-gray, gaining the material properties of [[[adamantine]]] in addition to any other material properties it may have. Your shield (if he wears one) glows like a torch and gains the [[[blinding]]] special ability in addition to any other special abilities it has. The shield’s blinding ability has a Reflex saving throw DC of 19 (21 vs. undead). Your cloak (if he wears one) turns bright red, becoming a [[[cloak of resistance]]] +5 in addition to any other properties it has. You weapon gains a +5 enhancement bonus to undead and deals an additional +2d6 damage to undead. These effects last for 1 minute, and only function while you wield or wear these items. A dropped or removed item ceases granting its abilities, but resumes if returned  before the duration expires. The appearance of the transfigured items may be different depending on the your faith. 
+-----
+**Ex-Celestial Knights**
+A celestial knight who grossly violates the code of conduct required by their faith loses all spells and supernatural class features. You cannot thereafter gain level as a celestial knight until you atoneyou’re your deeds (see the [[[atonement]]] spell description).
+-----
+**Alternate Celestial Knights**
+Different knightly orders can focus on other monsters and magic schools, as appropriate to each game world. Simply replace “undead” with another creature type, and “necromancy” with another school of magic. Orders might also be focused on subtypes of creatures or subschools of magic, depending on what fits your game world. Here are some examples:
+
+||~ Creature Type ||~ School of Magic||~ Restricted Domain||
+||Aberation|| Conjuration||Madness||
+||Constructs||Abjuration||Artifice||
+||Dragon||Evocation||Scalykind||
+||Fey|| Enchantment||Charm||
+||Fey ||Illusion||Trickery||
+||Monstrous humanoid ||Transmutation||
