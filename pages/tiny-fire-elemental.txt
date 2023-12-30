@@ -1,0 +1,38 @@
+title:Tiny Fire Elemental
+**Tiny Fire Elemental (Torch Tyke)**
+What seemed, a few moments ago, to be a flickering torch-flame, has jumped onto the curtain and lit it ablaze, cackling wildly in a hissing, eerie voice.
+
+**Torch Tyke (CR 1)
+Tiny [[[outsider]]] ([[[elemental]]], [[[fire]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 17, flat-footed 13
+(+2 Dex, +3 natural, +2 size)
+**HP** 5 (1d10)
+**Fort** +2, **Ref** +4, **Will** +0
+**Immune** elemental traits, fire
+**Vulnerable** cold
+__Offense__
+**Speed** 20 ft.
+**Melee** slam +2 (1d2 plus [[[burn]]])
+**Space** 2 ½ ft; **Reach** 0 ft.
+**Special Attacks** [[[burn]]] (1d2, R-DC 11)
+__Statistics__
+**Str** 10, Dex 14, Con 10, Int 6, Wis 11, Cha 11
+**Base Atk** +1; CMB +1; CMD 11
+**Feats** [[[Improved Initiative]]]
+**Skills** [[[Acrobatics]]] +6, [[[Deception]]] +4, [[[Perception]]] +4, [[[Stealth]]] +14; **Racial Modifiers** +4 Deception (to resemble a static flame)
+**Languages** Ignan
+**SQ** resemble torch
+__Ecology__
+**Environment** Realms Within (Ignatius) 
+**Organization** solitary, pair, or gang (3-10)
+**Treasure Value** none
+**Special Abilities**
+**Resemble Torch (Ex)** When a torch tyke stays still, it can imitate the appearance of a torch flame or similar small fire almost perfectly using its [[[Deception]]] skill as a free action.
+
+Capricious little creatures that love nothing better than seeing flammable things catch fire, tiny fire elementals, typically called torch tykes, seem to have a greater sense of self-preservation than their larger kin. They will hide in nooks and crannies and make a nuisance of themselves, imitating a lit torch to instantly blend in when pursued (or to ambush an unsuspecting servant.) They are often the by-product of a summon spell, though some researchers like to summon a gang of them for strange purposes.
+
+A torch tyke stands about 1 ft. tall, and weighs 1 pound. They typically appear as an indistinct mass of flame with crude eyes and a mouth, moving on tiny, little legs.
+
+Torch tykes are commonly seen as elemental pact-creatures for erkunae commoners, used for light, heat, and starting household hearth-fires. Nobles with this pact have the characteristics of passion and impulsivity, and often favor military action by the nation. Zendiqi who can tame tiny fire elementals use them much like portable heat and light sources, as well.
