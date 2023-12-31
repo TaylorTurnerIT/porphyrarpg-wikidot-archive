@@ -1,0 +1,37 @@
+title:Tiny Wind Elemental, Wind Wimp
+**Tiny Air Elemental (Wind Wisp)**
+You can’t be sure if there is actually an animate being in the air around you, or if it is just the wind carrying dust in a particularly sarcastic way…
+
+**Wind Wisp (CR 1)**
+Tiny [[[outsider]]] ([[[elemental]]], [[[air]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 17, flat-footed 13
+(+2 Dex, +3 natural, +2 size)
+**HP** 5 (1d10)
+**Fort** +0, **Ref** +4, **Will** +2
+**Defensive Abilities** air mastery; Immune elemental traits
+__Offense__
+**Speed** fly 80 ft.
+**Melee** slam +5 (1d4)
+**Space** 2 ½ ft; **Reach** 0 ft.
+**Special Attacks** [[[air mastery]]], ruffle
+__Statistics__
+**Str** 10, **Dex** 14, **Con** 10, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +1; **CMB** -1; **CMD** 11
+**Feats** [[[Flyby Attack]]]
+**Skills** [[[Acrobatics]]] +6, **Knowledge** (Planes) +2, [[[Perception]]] +4, [[[Stealth]]] +12; **Racial Modifiers** +4 [[[Acrobatics]]] while flying
+**Languages** Auran
+__Ecology__
+**Environment** [[[Realms Within]]] ([[[Atmosphaira]]]) 
+**Organization** solitary, pair, or gang (3-10)
+**Treasure Value** none
+__Special Abilities__
+**Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
+**Ruffle (Ex)** As a standard action, a wind wisp can attempt to irritate a target within 20 ft. with its movements. If the target fails a DC 11 Fortitude he suffers a -2 penalty to concentration checks and initiative, and a -1 penalty to Perception for the next round.
+
+Wind wisps are tiny, inconsequential elementals of the air that prefer to spend most of their existence in the upper atmosphere, resisting servitude at all costs. If trapped in an environment where they cannot access open air, they will swirl around aimlessly, stirring up dust and trouble. They dislike cooperating with things that do not fly. They are often the by-product of a summon spell, though some researchers like to summon a gang of them for strange purposes.
+
+Wind wisps are a vague 2 ft. in length and weigh about a pound. They appear as a bit of translucent mist, sand or grit that seems to hold together in thin air.
+
+Wind wisps are commonly seen as elemental pact-creatures for erkunae commoners who work in stuffy, close conditions, or who care for nothing at all and roam the halls and towers in a whimsical fashion. Nobles with this pact are capricious and mercurial, focusing on gossip, trivia, and deliberately inconsequential things- except dragons. They are obsessed with Erkusaan dragons and their potential use. Tiny air elementals are somewhat useful to zendiqi in sandstorms or mines, but are not particularly common.
