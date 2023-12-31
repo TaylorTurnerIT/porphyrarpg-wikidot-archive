@@ -1,0 +1,39 @@
+title:Tiny Water Elemental
+**Tiny Water Elemental (Water Wimp)**
+A small ball of coalescent water leaps out of the fountain before you and rolls around the chamber, seemingly at random.
+
+**Water Wimp (CR 1)**
+Tiny [[[outsider]]] ([[[elemental]]], [[[water]]])
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 14
+__Defense__
+**AC** 18, flat-footed 16
+(+6 natural, +2 size)
+**HP** 8 (1d10+3)
+**Fort** +3, **Ref** +2, **Will** +0
+**Immune** elemental traits
+__Offense__
+**Speed** 20 ft., swim 40 ft.
+**Melee** slam +4 (1d3+1)
+**Ranged** squirt +2 ([[[dazzled]]], 1 round)
+**Space** 2 ½ ft; **Reach** 0 ft.
+**Special Attacks** [[[drench]]], squirt, [[[water mastery]]]
+__Statistics__
+**Str** 12, **Dex** 10, **Con** 12, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +1; **CMB** -1; **CMD** 9
+**Feats** [[[Toughness]]]
+**Skills** [[[Acrobatics]]] +4, [[[Athletics]]] +5, [[[Perception]]] +4, [[[Stealth]]] +12; **Racial Modifiers** +4 Stealth in water
+**Languages** Aquan
+__Ecology__
+**Environment** [[[Realms Within]]] ([[[Oceanus]]])
+**Organization** solitary, pair, or gang (3-10)
+**Treasure Value** none
+__Special Abilities__
+**Drench (Ex)** The elemental’s touch puts out non-magical flames of Medium size or smaller. The creature can dispel magical fire it touches as [[[dispel magic]]] (caster level equals elemental’s HD).
+**Squirt (Ex)** A tiny water elemental can shoot a stream of water up to 10 ft. away, typically aiming it at a nearby creature’s eyes. If it hits, the target is dazzled for 1 round. It will sometimes use its drench ability to put out Small or Tiny fires, like a torch.
+**Water Mastery (Ex)** A water wimp gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground, the elemental takes a –4 penalty on attack and damage rolls. These modifiers apply to bull rush and overrun maneuvers, whether the elemental is initiating or resisting these kinds of attacks.
+
+Playful beings without much ambition or purpose, tiny water elementals frolic and swim in any body of water they can find, and most of their hostile actions are simple-minded play. They are mostly confident in their ability to do as they please without being interfered with or commanded, but are fairly easily put to task by those that summon them. They fear fire somewhat, and have difficulty restraining themselves from putting nearby fires out. They are often the by-product of a summon spell, though some researchers like to summon a gang of them for strange purposes.
+
+A water wimp is generally a foot or so long (or around) and weighs eight pounds. Their shape in water is amorphous, but on land they prefer the shape of a rolling sphere.
+
+Water wimps are commonly seen as elemental pact-creatures for erkunae commoners who engage in close-to-shore fishing, garden maintenance, or cleaning. Nobles with this pact have the characteristics of easily changeable opinions, and supreme confidence; they favor increasing Erkusaa as a sea power. Tiny water elementals are desirable for desert-dwelling erkunae who use their squirt ability as a water source.
