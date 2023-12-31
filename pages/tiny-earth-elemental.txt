@@ -1,0 +1,38 @@
+title:Tiny Earth Elemental
+**Tiny Earth Elemental (Rock Runt)**
+You stub your toe and stagger, and look down to see a lump of stone like a tiny pair of bodiless shoulders ending in crude paws, bearing hole-like eyes and mouth.
+
+**Rock Runt (CR 1)**
+Tiny [[[outsider]]] ([[[elemental]]], [[[earth]]])
+**Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]]; **Notice** 14
+__Defense__
+**AC** 20, flat-footed 18
+(+8 natural, +2 size)
+**HP** 6 (1d10+1)
+**Fort** +3, **Ref** +0, **Will** +2
+**Immune** elemental traits
+__Offense__
+**Speed** 20 ft., burrow 20 ft., [[[earth glide]]]
+**Melee** slam +5 (1d4+1)
+**Space** 2 ½ ft; **Reach** 0 ft.
+**Special Attacks** [[[earth mastery]]], underfoot
+__Statistics__
+**Str** 12, **Dex** 10, **Con** 12, Int 6, Wis 11, Cha 11
+**Base Atk** +1; **CMB** -1; **CMD** 9
+**Feats** [[[Weapon Focus]]] (slam)
+**Skills** [[[Athletics]]] +5, [[[Knowledge]]] (dungeoneering) +2, [[[Perception]]] +4, **Stealth** +12; **Racial Modifiers** +4 Stealth (while on the ground)
+**Languages** Terran
+__Ecology__
+**Environment** [[[Realms Within]]] ([[[Lithanos]]])
+**Organization** solitary, pair, or gang (3-10)
+**Treasure Vlaue** none
+__Special Abilities__
+**Earth Glide (Ex)** A burrowing earth elemental can pass through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. If protected against fire damage, it can even glide through lava. It’s burrowing leaves behind no tunnel or hole, nor does it create any ripple or other sign of its presence. A move earth spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stunning the creature for 1 round unless it succeeds on a DC 15 Fortitude save.
+**Earth Mastery (Ex)** An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. These modifiers apply to bull rush and trip maneuvers, whether the elemental is initiating or resisting these kinds of attacks. (These modifiers are not included in the statistics block.)
+**Underfoot (Ex)** A tiny earth elemental is used to interfering with much larger beings than itself, and can perform a trip attack on Medium creatures without drawing attacks of opportunity.
+
+Cranky little clots of earth and stone, the tiny earth elementals known as rock runts delight in seeing beings bigger than themselves come down to their level, that is, on the ground. Rock runts lurk in caverns and tunnels, or hide in corners in dank castles and dungeons, avoiding command by beings more powerful than themselves. Their tactics are usually hit-and-run. They are often the by-product of a summon spell, though some researchers like to summon a gang of them for strange purposes.
+
+A rock runt is 2 ft. long and weighs 8 pounds. They appears as two lumps of connected stone that can manifest stumpy legs; they can easily be mistaken for a clump of dirt or mundane rubble.
+
+Rock runts are commonly seen as elemental pact-creatures for erkunae commoners who tend indoor gardens or have to seek minerals or special ores in the undeveloped parts of Erkusaa. Nobles with this pact have the characteristics of a stoic nature and stubbornness, and favor isolation from the outside world, as well as building defenses for the nation. Zendiqi who deal with rock runts use them to find ores and minerals, if they can convince them to do so.
