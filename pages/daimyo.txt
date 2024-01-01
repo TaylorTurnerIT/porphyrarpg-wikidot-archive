@@ -1,0 +1,27 @@
+title:Daimyo
+**Daimyo**
+Every army requires a leader, a commander, a general. The garrisons of Jengu-na appoint samurai with the highest leadership qualities into such positions, giving them the title of daimyo. Trained specially to bolster their allies instead of themselves, a daimyo is typically found at the middle of their army rather than the front lines, but more than one enemy has made the mistake of thinking they could face a daimyo in single combat, and paid the price.
+
+**Daimyo’s Banner (Ex):** At 1st level, you gain the daimyo’s banner ability. This ability is identical to the standard samurai’s banner, except that it grants a morale bonuses on all attack rolls, not just those made on a charge, and the bonus increases by +1 at level 5 and every five levels thereafter. You cannot gain any benefits from your own banner. At 10th level, your banner’s range also increases to 120 feet.
+
+This ability replaces resolve.
+
+**Banner of Ease (Ex):** At 4th level, if an ally within range of the banner takes a penalty to their attack rolls because of a feat they are using (such as [[[Power Attack]]] or [[[Combat Expertise]]]), they can reduce the penalty by 1. Reduce the penalty by 1 more at 10th level, and by 1 more at level 16.
+
+This ability replaces mounted archery.
+
+**Resolve (Ex):** At 5th level, you gain resolve that you can call upon to endure even the most devastating wounds and afflictions. This functions as the normal samurai’s resolve ability, but you are treated as being four levels lower for the purposes of your uses per day.
+
+This ability replaces banner.
+
+**Vicious Banner (Ex):** At 8th level, your banner inspires your allies to strike harder and with more ferocity. Allies within range of the banner gain an additional +1 damage on all attacks. This bonus increases by 1 at level 10, and every five levels after, to a maximum of +4 at level 20.
+
+This ability replaces greater resolve.
+
+**Honorable Stand (Ex):** When you use your honorable stand ability, you extend the benefits to all of your allies within range of your banner.
+
+This ability alters honorable stand and replaces demanding challenge.
+
+**True Banner (Ex):** At 17th level, you can spend uses of your resolve to save an ally. If you have at least two uses of resolve remaining, you can spend all of the daily uses of resolve that you have available to prevent an ally within range of his banner from dying. Regardless of the source of the attack that would have killed them, the target is left alive, at -1 (or lower if they were already below -1), nconscious, and stable.
+
+This ability replaces true resolve.
