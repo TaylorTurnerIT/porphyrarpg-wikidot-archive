@@ -1,0 +1,16 @@
+title:Order Of The Lotus
+**Order of the Lotus**
+The samurai of the Lotus Blossom Steppes train only amongst themselves, exchanging knowledge between allied tribes and jealously guarding it from both each other and outsiders. To the people of the Steppes, loyalty is everything, and bonds run strong with them.
+
+**Special:** An order of the lotus samurai must be from the Lotus Blossom Steppes.
+
+**Edicts:** You must place you tribe above all others. You must not conceal anything from those you call allies, but must guard knowledge from those you call enemies. You must recognize the tribe’s friends, and his allies’ friends, as your own, regardless of personal feeling.
+
+**Challenge:** You are adept at sharing you power with your allies, working with them to fight stronger. You only deal ¼ of your samurai level to damage against the target of your challenge. Whenever your allies deal damage to the target of your challenge, they also deal bonus damage equal to ¼ of your samurai level (minimum +1).
+
+**Skills:** You add [[[Knowledge]]] (local) and [[[Knowledge]]] (nature) to your list of class skills. You add ½ your samurai level (minimum +1) to [[[Deception]]] and [[[Intimidate]]] checks against targets who are unfriendly or hostile, and to [[[Diplomacy]]] checks against targets who are friendly or helpful.
+
+**Order Abilities:** You gain the following abilities as you level:
+* **For the Tribe (Ex):** At 2nd level, once per day as a standard action, you can grant the benefits of one teamwork feat you know to your allies within 30 feet for one minute per samurai level. If you have the tactician class feature, or a similar class feature that grants teamwork feats to your allies, you can instead choose to treat this ability as an additional use of that class feature.
+* **United Assault (Ex):** At 8th level, if you and an adjacent ally both hit the same target in a round, the target is dealt an additional 1d8 points of precision damage. This damage increases by an additional 1d8 at 12th level and every four levels after, and is not multiplied on a critical hit.
+* **Noble Sacrifice (Ex):** At 15th level, when an adjacent ally would take damage that would bring them below 0 hp, you can instead choose to take that damage himself as an immediate action.
