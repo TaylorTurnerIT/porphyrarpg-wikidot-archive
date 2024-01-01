@@ -1,0 +1,23 @@
+title:Yamabushi
+**Yamabushi**
+Most samurai are typically clad in heavy armor and specialize in mounted combat, fighting for a lord or for gold. In the highest mountain ranges of the Last Kingdom, one is far more likely to find a yamabushi than a traditional samurai. Well trained in the both the martial and mystical arts, a yamabushi fights not for any purpose other than their own inner tranquility, and mastery of their own body.
+
+**Weapon and Armor Proficiency:** You are not proficient with armor or shields. When wearing armor or shields, the yamabushi loses your AC bonus and fast movement features.
+
+**AC Bonus:** When unarmored and unencumbered, you add your Wisdom bonus (if any) to your AC and CMD. In addition, you gain a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four yamabushi levels thereafter, up to a maximum of +5 at 20th level.
+
+These bonuses to AC apply even against touch attacks or when you are flat-footed. You lose these bonuses when you are immobilized or helpless, when you wear any armor, when you carry a shield, or when you carry a medium or heavy load.
+
+**Fast Movement (Ex):** At 3rd level, you gain fast movement as a [[[monk]]] of your yamabushi level.
+
+This ability replaces mount.
+
+**Ki Pool (Su):** At 3rd level, you gain a pool of ki points, supernatural energy you can use to accomplish amazing feats. The number of points in a your ki pool is equal to 1/2 your yamabushi level + your Wisdom modifier. By spending 1 point from your ki pool as a swift action, you can make one additional attack at your highest attack bonus when making a full attack. This bonus attack stacks with bonus attacks from all sources, including [[[haste]]] and similar effects.
+
+The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.
+
+This ability replaces weapon expertise.
+
+**Ki Power (Su):** At 4th level and every three levels thereafter, you can select a ki power from the [[[monk]]]’s ki power list, using your yamabushi level as your monk level. All ki powers applying to natural or unarmed attacks can instead be applied to all weapons you are proficient with.
+
+This ability replaces mounted archery.
