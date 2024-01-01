@@ -30,3 +30,8 @@ __Special Abilities__
 Qi dragons would be among the dullest of the draconic races, barely above the common [[[animal]]]. Nevertheless their naturally magic-proof scales and ability to breathe acid cause many to believe that their true nature is as creatures of magic. In ancient times they were miscategorised as dragons, but recent study has shown them to simply be very magically resilient animals. Nevertheless, many a rider has tamed one as a mount, and to this day they’ll often proudly proclaim to all who will listen about how they’re riding a dragon.
 
 Jengu-na is the native home of all qi dragons, and they have done little to encourage or spread information about their true nature as non-dragons. Their defensive armies train extensively with the qi dragon as a mount, using their natural resistances and ability to cause lingering damage for anti-mage forces. They are still found in the wild, a reserve force of breeding stock.
+-----
+**Qi Dragon Mounts**
+**Starting Statistics: Size** Large; **Speed** 40 ft.; **AC** +3 natural armor; **Attack** bite (1d6); **Ability Scores** Str 14, Dex 14, Con 12, Int 2, Cha 12; **Special Qualities** [[[darkvision]]], [[[scent]]], razor teeth
+**4th level advancement: Ability Scores** +2 Str, +2 Dex; **Attack** bite 1d8; **Special Qualities** resilient scales, breath weapon (30 ft. cone, 1d6 acid, Reflex save DC 10 + 1/2 HD + Constitution modifier for half, usable once every 1d8 rounds)
+**Special:** Samurai and cavaliers from Jengu-na can take a qi dragon as a mount at level 1.
