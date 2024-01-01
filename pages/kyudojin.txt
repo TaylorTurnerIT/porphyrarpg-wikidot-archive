@@ -1,0 +1,27 @@
+title:Kyudojin
+**Kyudojin**
+The art of the samurai is one of balance and discipline. Horsemanship, blade, and bow all play an important part in the samurai’s training. But, just as many samurai go on to specialize in mounted combat, and others focus solely on the blade, so too do many choose mastery of the bow over all else.
+
+**Challenge (Ex):** Your challenge applies all effects to ranged, rather than melee attacks.
+
+This ability alters challenge.
+
+**Careful Shot (Ex):** You can fire easily into the thick of a melee, hitting your target without needing to worry about your allies. At 1st level, you gain [[[Precise Shot]]] as a bonus feat. You are treated as having [[[Point Blank Shot]]] for the purpose of feat prerequisites. You can also ignore cover against your target provided by an ally for one round. You can use this ability once per day at first level, plus one additional time for every two class levels after the first. You can expend multiple uses of careful shot in a single round, allowing you to ignore one ally per use.
+
+This ability replaces resolve. Uses of this ability count as uses of resolve for the purpose of feats and magic items.
+
+**Mounted Archer (Ex):** At 4th level, you become a master at firing ranged weapons while mounted. You take no penalty on attack rolls with ranged weapons while your mount takes a double move. You also only takes a -2 penalty while his mount is running.
+
+This ability alters mounted archer.
+
+**Trick Shot (Ex):** At 9th level, a you gain one of the following as a bonus feat, even if you don’t meet the normal prerequisites; [[[Ricochet Shot]]], [[[Ace Trip]]] or [[[Ace Disarm]]]. You can spend one use of careful shot to use these feats even if you do not have a grit point, and can spend an additional three uses to ignore all cover and concealment when he does so.
+
+This ability replaces greater resolve.
+
+**Honorable Stand (Ex):** During your honorable stand, you can spend one use of your careful shot to fire your bow without provoking an attack of opportunity for one round.
+
+This ability alters honorable stand.
+
+**Piercing Shot (Ex):** At 17th level, you can aim so precisely, your arrows pierce multiple enemies. Once per round, when firing an arrow, you can spend uses of careful shot to make a line attack from the arrow’s point of origin, up to the weapon’s range. For each use of careful shot you spend, you can attack another target in the line, at a cumulative -2 penalty for each target. If your initial target is the target of your challenge, you can apply the bonus damage from challenge to all targets in the line.
+
+This ability replaces true resolve.
