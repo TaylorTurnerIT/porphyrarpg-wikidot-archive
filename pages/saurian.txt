@@ -24,7 +24,23 @@ Saurian player characters are defined by class levels—they do not possess raci
 * **Languages:** You begin play speaking Common and Draconic (of which saurish is a dialect). Saurian with high Intelligence scores can choose any of the following: dwarven, elven, giant, or infernal.
 
 -----
-**See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="saurian" separate="no"]]
-* [[[%%name%%|%%title%%]]]
-[[/module]]
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing saurian traits. Consult your GM before selecting any of these new options.
+
+**Ancient Knowledge (Ex):** The saurian can tap into the ancient well of knowledge of his people, gaining a +2 to any two [[[Knowledge]]] skills, and they are considered class skills. This racial trait replaces the fearless racial characteristic.
+
+**Feathered One (Ex):** The saurian is covered with fine feathers and a lighter frame, granting resist cold 5, and +2 to [[[Escape Artist]]] checks. This racial trait replaces the natural armor racial characteristic.
+
+**Hornface (Ex):** The saurian may make a gore attack as a natural attack, dealing 1d6 points of damage, as well as a bony frill, granting a +1 natural armor bonus. This racial trait replaces the natural armor racial characteristic.
+
+**Savage Fighter (Ex):** The saurian has massive jaws bristling with teeth, as well as wicked curving claws, each dealing 1d4 points of damage as natural attacks. Savage fighter saurians gain no weapon proficiencies from class level but may take weapon proficiencies as feat choices. This racial trait replaces the natural armor bonus and noble bearing racial characteristic.
+
+**Scale Friend (Ex):** The saurian understands the base instincts of reptiles and their kin, gaining a +4 to [[[Handle Animal]]] checks affecting reptiles and dinosaurs. This racial trait replaces the noble bearing racial characteristic.
+
+**Shelled (Ex):** The saurian has a thick armored shell, granting it a +4 natural armor bonus, and reducing its speed by 10, and increasing its normal weight by half. Any clothing or additional armor worn by the saurian costs +50%. This racial trait replaces the natural armor racial characteristic.
+
+**Sun Worshiper (Ex):** The saurian gains a +10 to its movement in hot environments and a +1 bonus to Reflex saves, and reduces its speed by 10 feet in cold environments. This racial trait replaces the fearless racial characteristic.
+
+**Tail of Old (Ex):** The saurian has a long thick tail, covered in either spikes or ending in a boney knob. The saurian my use its tail as a secondary attack, dealing 1d6 piercing or bludgeoning damage, depending on which type of tail the saurian possesses. Any clothing or armor worn by the saurian costs an additional +25%. This racial trait replaces the natural armor racial characteristic.
+
+**Tongue for Tasting (Ex):** The saurian posses a long sensitive tongue, granting it the scent ability. This racial trait replaces the noble bearing racial characteristic.
