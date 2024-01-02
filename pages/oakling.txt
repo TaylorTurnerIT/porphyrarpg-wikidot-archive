@@ -15,3 +15,22 @@ Oakling player characters are defined by class levels—they do not possess raci
 * **Rooted Foot:** You can stand up from being prone as a swift action without drawing an attack of opportunity.
 * **Sun Heal:** You can heal yourself when exposed to sunlight. In sunlit conditions (magical or true), once per day as a standard action, the oakling can heal 2 points of damage per character level. 
 * **Languages:** You begin play speaking Common and [[[plantspeech]]]. Oaklings with high Intelligence scores can choose from the following: Dwarven, Elven, Halfling, Gnome, Goblin, Orc or Sylvan.
+-----
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing oakling traits. Consult your GM before selecting any of these new options.
+
+**Bloat Soil:** Once per day the oakling may heal 2 points of damage per character level as a standard action by rooting itself in a corpse of at least equal size. Using this ability also provides the oakling with one meal’s worth of nourishment. This racial trait replaces the sun heal racial characteristic.
+
+**Emotionless (Ex):** The oakling gains a +4 racial bonus to saves against the emotion descriptor. This racial trait replaces the sun heal racial characteristic.
+
+**Nature’s Touch (Sp):** The oakling can cast [[[entangle]]], [[[goodberry]]] and [[[shillelagh]]] once per day each, at a caster level equal to the oaklings total Hit Dice. This racial trait replaces the sun heal racial trait.
+
+**No Blood (Ex):** The oakling is immune to bleed damage, and any effect that changes or targets a subject’s blood. This racial trait replaces the protective sap racial characteristics.
+
+**Oaken Fist (Ex):** The oakling gains a +2 racial bonus to damage with an unarmed strike. This racial trait replaces the rooted foot characteristics.
+
+**Seaweed (Ex): The oakling gains the [[[amphibious]]] subtype, and has the appearance of kelp. This racial trait replaces the rooted foot racial characteristics.
+
+**Treelike (Ex):** The oakling gains a +4 racial bonus to [[[Stealth]]] checks when in wooded areas. This racial trait replaces the protective sap racial characteristics.
+
+**Tripping Roots (Ex):** Once per day the oakling may make trip attack against targets of its size or smaller within its reach when making a full attack action, without provoking an attack of opportunity. This racial trait replaces the rooted foot racial characteristics.
