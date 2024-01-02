@@ -15,3 +15,24 @@ Half-ogres are defined by their class levels—they do not possess racial Hit Di
 * **Skill Training:** You gain a +2 racial bonus on [[[Athletics]]], [[[Intimidate]]], and [[[Sap]]] checks, and these skills are always class skills for you.
 * **Frenzy:** Once per day, when you take damage, you may fly into a frenzy as a free action for 1 minute, gaining a +2 racial bonus to Constitution and Strength, but suffering a -2 penalty to AC.
 * **Languages:** Half-ogres begin play speaking Common and Giant. Half-ogres with high Intelligence scores can choose from the following: Aquan, Auran, Draconic, Goblin, Gnoll, Ignan, Old Porphyran, Orc, and Terran.
+-----
+++ Alternate Racial Characteristics
+The following racial traits might be selected instead of existing half-ogre traits. Consult your GM before selecting any of these new options.
+
+**Blend into the Crowd:** The half-ogre is skilled at blending into a crowd of humanoids without standing out. It gains a +2 bonus to [[[Deceptions]]] checks to impersonate a human and a +2 bonus to [[[Stealth]]] checks made to blend into a group of at least five humanoids. This racial trait replaces the imposing figure racial characteristics.
+
+**Civilized:** The half-ogre is smaller than most, and appears to be nearly human, passing as a half-orc. It does not count as an ogre for race-based effects. This racial trait replaces the ogre blood racial characteristics.
+
+**Con-artist:** The half-ogre has a talent for appearing dumber than a sack of potatoes, and gains a +2 bonus to [[[Deception]]] checks. This racial trait replaces the imposing figure racial characteristics.
+
+**Dwarf Tosser:** Some half-ogres have unusually long arms, harkening back to their ogre blood. They gain a +2 racial bonus to grapple checks, and a +4 racial bonus to grapple checks to throw their foes. This racial trait replaces the darkvision racial characteristics.
+
+**Forced Submission:** Using a combination of willpower and raw bulk, the half-ogre can bend animals to its will, gaining a +2 racial bonus to [[[Handle Animal]]] checks. This racial trait replaces the imposing figure racial characteristics.
+
+**Massive:** The half-ogre is larger than most of its kind, gaining all the bonuses and penalties of being Large size. It does not count as a human for race based effects. This racial trait replaces the ogre blood racial characteristics.
+
+**Powerful Shove:** The half-ogre’s powerful frame grants it [[[Improved Bull Rush]]] as a bonus feat. This racial trait replaces the darkvision racial characteristics.
+
+**Tireless:** The half-ogre’s body has the endurance of its larger kin, allowing it to march for hours without rest. The character gains [[[Endurance]]] as a bonus feat. This racial trait replaces the imposing figure racial characteristics.
+
+**Underworld Connections:** The half-ogre has a long history of working with the shady side of the city. It gains a +2 bonus to [[[Deception]]] and [[[Sense Motive]]] checks. This racial trait replaces the darkvision racial characteristics.
