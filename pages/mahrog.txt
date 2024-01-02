@@ -42,3 +42,20 @@ Mahrog player characters are defined by class levels—they do not possess racia
 * **Primitive Skills:** You gain two additional skill ranks per level that may be used on [[[Acrobatics]]], [[[Athletics]]], [[[Handle Animal]]], [[[Knowledge]]] (geography), [[[Knowledge]]] (nature), [[[Perception]]], or [[[Survival]]].
 * **Skin of the Beast:** You gain a +2 natural armor bonus when you are wearing leather or hide armor.
 * **Standard Languages:** You begin play speaking Common and Mahr. With a high Intelligence score you can choose from the following: Boggard, Draconic, Dwarven, Dromite, Giant, Ith’n Ya’roo, Sylvan.
+* -----
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing mahrog traits. Consult your GM before selecting any of these new options.
+
+**Alpine Warrior (Ex):** The mahrog gains resist cold 5. This racial trait replaces the primitive feats racial characteristics.
+
+**Beast Lord (Ex):** The mahrog has a way with wildlife, gaining a +4 to [[[Handle Animal]]] checks. This racial trait replaces the primitive skills racial characteristics.
+
+**Cave Dweller (Ex):** The mahrog comes from a clan that dwelled deep within caves, and gains [[[darkvision]]]. This racial trait replaces the primitive skills racial characteristics.
+
+**Fervor (Ex):** The mahrog feels her goddess within her, and gains a +4 bonus to saves against enchantments. This racial trait replaces the primitive feats racial characteristics.
+
+**Ju Ju (Sp; Cha):** The mahrog has a mystic connection with [[[Mahra]]], and can cast [[[animal messenger]]], [[[detect snares and pits]]], and [[[entangle]]] once per day each, at a caster level equal to the mahrogs total Hit Dice. This racial trait replaces the skin of the beast racial characteristics.
+
+**Primitive Weapon Master (Ex):** The mahrog gains a +2 bonus to hit with primitive weapons, and does not suffer the -2 penalty to damage with bone weapons. This racial trait replaces the skin of the beast racial characteristics.
+
+**Repel Metal (Ex):** The mahrog rejects the trappings of other races, and gains DR 2/metal. The mahrog suffers a -10 ft. penalty to his speed, and a -2 penalty to attack rolls, and skill checks if wearing metal armor of any kind. This racial trait replaces the skin of the beast racial characteristics.
