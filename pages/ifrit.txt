@@ -24,14 +24,29 @@ Ifrit player characters are defined by class levels- they do not possess racial 
 **Alternate Racial Characteristics**
 The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above.
 
+**Azer Blood:** The ifrit can cause a metal melee weapon it holds to be surrounded by a nimbus of flame for 1 round per level per day. These flames deal an extra 1d4 points of fire damage on a hit. This racial trait replaces the elemental affinity racial characteristics.
+
 **Desert Mirage (Ex):** Like smoke, like the burning of the dew in the morning, you can travel unseen. You gain a +2 racial bonus to [[[Stealth]]] checks.
 This replaces fire in the blood.
+
+**Desert Soul:** The ifrit is unaffected by the effects of hot temperatures, as if under the effects of [[[endure environment]]]. This racial trait replaces the elemental resistance racial characteristics.
 
 **Efreeti Child (Sp):** As an abandoned spawn-descendant of Firelord Mal’Eket, you can assume the size of a giant! You can use [[[enlarge person]]] as a spell-like ability once per day, using your character level as your caster level.
 This replaces spell-like ability and fire magic.
 
+**Fire’s Passion:** The ifrit gains a +2 morale bonus to its Dexterity and Charisma for one round per level per day when in the presence of a fire that is at least equal to the ifrit’s size. The number of rounds need not be used all at one time, and the bonuses fade as soon as the fires are quenched, or the ifrit cannot see them. This racial trait replaces the elemental affinity racial characteristics.
+
+**Foe of the Cold:** The ifrit gains a +2 morale bonus to attack and damage against creatures with the cold subtype. This racial trait replaces the elemental affinity racial characteristics.
+
+**Gaze of Flame:** The ifrit gains a bonus to [[[Intimidate]]] checks equal to its character level as long as its target can see the ifrit. This racial trait replaces the darkvision racial characteristics.
+
 **Heart Aflame (Ex):** You cannot stand still, you are like a flame in a windstorm… You gain a +2 racial bonus to initiative.
 This racial characteristic replaces elemental resistance.
+
+**Mephit Blooded:** The ifrit gains fast healing 2 as long as it is in contact with open flame. This racial trait replaces the elemental affinity racial characteristics.
+
+**Smoking Mirror:** The ifrit can cast [[[smoke cloud]]] once per day, with a caster level equal to the ifrit’s total Hit Dice. This racial trait replaces the spell-like ability racial characteristics.
+
 
 **Touch of Flame (Ex; fire):** The flame within cannot be contained in your body. Your unarmed attacks deal 1 additional point of fire damage. You are considered proficient with unarmed attacks.
 This replaces fire magic.
