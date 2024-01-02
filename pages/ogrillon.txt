@@ -16,3 +16,20 @@ Orgrillon player characters are defined by class levels—they do not possess ra
 * **Sprinter:** You gain a +10 ft. racial bonus to speed when using the charge, run or withdraw actions.
 * **Weapon Familiarity:** You are proficient with greataxes and any weapons with the word “orc” or “ogre” in its name as a martial weapon.
 * **Languages:** Ogrillons begin play speaking Common, Giant, and Orcish. Ogrillons with high intelligence scores can choose from the following: Abyssal, Infernal, Goblin, or Undercommon.
+-----
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing ogrillon traits. Consult your GM before selecting any of these new options.
+
+**Acute Senses (Ex):** The ogrillon has unusually sharp senses, attuned to hunting prey. The ogrillion gains a +2 racial bonus to [[[Survival]]] checks to track and the scent ability. This racial trait replaces the darkvision racial characteristic.
+
+**Ferocity (Ex):** The ogrillon’s orc blood makes it a natural savage, granting it the [[[ferocity]]] trait. This racial trait replaces the weapon familiarity racial characteristic.
+
+**Immovable (Ex):** The ogrillon gains a +4 to resist bull rush and trip attacks. This racial trait replaces the sprinter racial characteristic.
+
+**Haymaker (Ex):** The ogrillons fists have been hardened on the skulls of its foes, granting it the [[[Power Attack]]] feat. This racial trait replaces the weapon familiarity racial characteristic.
+
+**Joy of Battle (Ex):** Ogrillons are the most alive in the heart of a chaotic battle. Creatures flanking the ogrillion have their flanking bonus reduced by 1, and the ogrilion gains a +1 morale bonus to attack and damage rolls for every enemy flanking it that can attack. This racial trait replaces the combat ready racial characteristic.
+
+**Pit Fighter (Ex):** Ogrillons are frequently employed as pit fighters. The ogrillon adds its Charisma modifier as a morale bonus to its attack and damage rolls when in solo combat with an audience. This racial trait replaces the sprinter racial characteristic.
+
+**Thorny Hide (Ex):** The ogrillon’s hide is covered with sharp protrusions and bony knobs. The orgillon deals its Strength modifier as damage to creatures grappling or grappled by it. This racial trait replaces the dense hide racial characteristic.
