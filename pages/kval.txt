@@ -22,3 +22,20 @@ Kval player characters are defined by class levels—they do not possess racial 
 **Onset** 1 round.; **Track** Strength 
 **Effect** W(1-4); **Cure** 1 save
 **Special** This poison bypasses immunity to poison.
+-----
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing kval traits. Consult your GM before selecting any of these new options.
+
+**Against the Wall (Ex):** When the kval is facing a foe with at least 3 more Hit Dice than the kval, it gains a +2 morale bonus to its hit rolls, damage, and saves. This racial trait replaces the lost under foot racial characteristic.
+
+**Big Fist (feat):** The kval’s fists are unnaturally hard, granting it the [[[Improved Unarmed Strike]]] feat. This racial trait replaces the natural acrobat racial characteristic.
+
+**Impling (Ex):** The kval has a set of leathery wings, and gains a fly speed of 20 ft. for 1 minute per point of Constitution modifier (minimum 1). You may only fly in one minute intervals because it is physically taxing. This racial trait replaces the fast speed racial characteristic.
+
+**Sneaky (Ex):** The kval gains a +2 racial bonus to [[[Sleight of Hand]]] checks. This racial trait replaces the natural acrobat racial characteristic.
+
+**Spit Venom (Ex; poison; Con):** The kval has toxic saliva, in place of its blood. Once every 1d4 rounds the kval may spit a stream of venom into the eyes of a foe. The foe must make a Fortitude save or be blinded for 1d6 rounds, and take 1 point of Strength damage. This racial trait replaces the toxic racial characteristic.
+
+**Touched by the Planes (Su; teleport):** Traveling through the fabric of reality transformed the kval. It can cast [[[dimension door]]] once per day, with a caster level equal to its total Hit Dice. This racial trait replaces the fast movement racial characteristic.
+
+**Tunnel Fighter (Ex):** The kval takes no penalty when squeezing if it makes an [[[Escape Artist]]] check. This racial trait replaces the lost under foot racial characteristic.
