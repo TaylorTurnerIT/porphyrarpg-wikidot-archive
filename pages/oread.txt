@@ -24,20 +24,42 @@ Oread player characters are defined by class levels- they do not possess racial 
 **Alternative Racial Characteristic**
 The following alternate racial characteristics may be selected in place of one or more of the standard racial characteristics above.
 
+**Acid Tears (Sp; Cha):** The oread can cast [[[acid splash]]] three times per day at a caster level equal to the oread’s total Hit Dice. This racial trait replaces the spell-like ability racial characteristics.
+
+**Call the Earth:** The oread has fast healing 2 for two rounds per character level per day as long as it stands on natural earth or stone, filling in wounds with earth and stone. This racial trait replaces the stone in the blood racial characteristic.
+
 **Child of Dirt:** Descended from the court of Enor Ashlord, Emir of the Verdant Realm, you are one with the fertile soil. You have access to all spells with the plant descriptor and can cast [[[entangle]]] as a spell-like ability once per day (caster level equals your hit dice).
 This replaces stone magic and spell like ability.
+
+**Earthen Strength (Ex):** Once per day the oread can add a +4 morale bonus to Strength or Constitution for as long as it is standing on earth or stone. This bonus lasts a number of rounds equal to the oread’s Constitution modifier. This racial trait replaces the stone in the blood racial characteristic.
+
+**Granite Flesh (Ex):** The oread gains a +2 natural armor bonus. This racial trait replaces the elemental resistance racial characteristic.
 
 **Marunite Ancestor:** Your gem-like skin has reflective properties. You have a +2 racial bonus to AC vs. ray attacks, and can deflect a ray attack once per day as if you possessed the [[[Deflect Arrows]]] feat.
 This replaces stone magic.
 
+**Mind of Stone (Ex):** The oread gains a +2 racial bonus to Will saves. This racial trait replaces the elemental resistance racial characteristic.
+
 **Oread Gem Magic:** By sacrificing the perfection of gems, you can increase your magical power. You can use a 50 gp gem to increase the DC of a saving throw of an earth descriptor spell you cast by 1, or add 1d6 to the damage dealt by the spell.
 This replaces spell-like ability.
+
+**Rock Home (Sp; Cha):** Once per week the oread can use [[[stone fist]]] at a caster level equal to the oread’s total Hit Dice. This racial trait replaces the spell-like ability racial characteristic.
 
 **Sapper:** The skills of the war engineers are still passed down in your family. You gain a +1 racial bonus to [[[Disable Device]]] and [[[Knowledge]]] (engineering). Both skills are class skills for you.
 This replaces hatred of angels.
 
+**Shaitan-Kin (Su):** Once per day the oread can transform one pound of metal per point of Charisma modifier into any other metal. This transformation lasts one minute per Hit Die of the oread. This racial trait replaces the elemental affinity racial characteristic.
+
 **Stone-Warrior:** You shall not be moved, as the mountains are not moved. You gain a +2 bonus on combat maneuver checks made to bull rush or overrun an opponent.
 This replaces elemental resistance.
+
+**Stone Fisted (Ex):** The oread’s fists are so hard that they gain the [[[Improved Unarmed Strike]]] feat. This racial trait replaces the spell-like ability racial characteristic.
+
+**Stone Sight (Su):** The oread can create a special stone that allows her to see the environment around the stone as if using [[[distant sense]]]. The effect lasts for one minute per Hit Die. The stone
+weighs one pound, and requires one day to craft. The stone only works once before needing to be replaced. This racial trait replaces the [[[darkvision]]] racial characteristic.
+
+**Stone Kin (Ex):** When in a mountain or underground environment, the oread gains a +5 ft. to its movement rate, and a +4 racial bonus to [[[Stealth]]] checks to hide. This racial trait replaces the elemental affinity racial characteristic.
+
 
 -----
 **Race Traits**
