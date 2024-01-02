@@ -18,6 +18,7 @@ Grindylows as characters are defined by their class levels-they do not possess r
 * **Tangling Tentacles:** Your tentacles, constantly writhe and reach out to tug at and trip adjacent foes. During your turn, you may make a single trip attack against any foe that it flanks as a move action. It gains a +4 racial bonus on trip attacks made with your tangling tentacles, and if it fails to trip a foe, that creature can’t attempt to trip you in retaliation.
 * **Languages:** You speak Aquan and Goblin. Grindylows with high Intelligence scores can choose from the following: Aboleth, Aklo, Common, Draconic, Elven, Goblin, and Sahuagin.
 -----
+++ Alternate Racial Characteristics
 **Bleeding Bite:** The grindylow gains a primary bite attack that deals 1d3 points of damage and inflicts one point of bleed damage. This racial characteristic replaces the tangling tentacles racial characteristic.
 
 **Blending:** The grindylow’s skin changes color and texture to match the environment. It gains a +8 racial bonus to [[[Stealth]]] checks. This racial trait replaces the natural armor racial characteristic.
