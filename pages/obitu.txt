@@ -15,3 +15,20 @@ Obitu player characters are defined by class levels—they do not possess racial
 * **Obitu Immunities:** You are immune to magic sleep effects. In addition, obitu do not sleep, but rather enter a meditative state for 8 hours each night. They remain aware of their surroundings during this time, but take a -2 penalty on [[[Perception]]] checks and Initiative checks during this time.
 *  **Skeletal Frame:** Without the weight of muscular tissue or organs, obitu are naturally light of frame, making them innately adroit and graceful. [[[Acrobatics]]] and [[[Escape Artist]]] are always class skills for you.
 * **Languages:** You begin play speaking Common and Necril. Obitu with high Intelligence scores can choose from the following: Abyssal, Celestial, Dwarven, Elven, or Goblin.
+----
+**Alternate Racial Characteristics**
+The following racial traits might be selected instead of existing obitu traits. Consult your GM before selecting any of these new options.
+
+**Dead by Dawn (Ex):** The obitu gains a +1 temporary hit points per level at night. These hit points fade away at dawns first light. This racial trait replaces the deathless spirit racial characteristics.
+
+**Death’s Armor (Su):** The obitu gains DR 1/magic at first level. At fourth level and every 3 levels thereafter this damage reduction increases by 1 point. This damage reduction overrides equal or lesser amounts of damage reduction. This racial trait replaces the skeletal frame racial characteristics.
+
+**Necrotheft (Su; Cha):** As a full-round action the obitu may attack against an undead creature. If successful and the target possesses fewer Hit Dice than the obitu, the obitu may imitate one of the target’s supernatural abilities. It may use the stolen power once, and if not used within 24 hours it fades away. Any saves required for the ability use the obitu’s total Hit Dice + the obitu’s Charisma modifier to calculate the DC. The obitu takes 1d4 points of negative energy damage per Hit Die of the targeted undead when it uses its ability. This racial trait replaces the deathless spirit racial characteristics.
+
+**Nightwalker (Ex):** The obitu gains a +2 racial bonus to AC, and a +4 bonus to Stealth checks in areas of dim light or darker. This racial trait replaces the skeletal frame characteristics.
+
+**Pseudodead (Ex):** Unintelligent undead do not detect the obitu as alive, unless the character attacks them. The obitu gains a +4 racial bonus to [[[Deception]]] checks against intelligent undead to appear as a mindless undead. This racial trait replaces the fossil fortitude feat racial characteristics.
+
+**Solar Ally (Ex):** The obitu gains a +2 morale bonus to attacks and saves while in natural sunlight. This racial trait replaces the fossile fortitude racial characteristics.
+
+**Wraith’s Soul (Su):** The obitu can cause its natural attacks, and any weapon it holds in its hands to gain the [[[ghost touch]]] special ability for a number of rounds a day equal to its Charisma modifier. This racial trait replaces the deathless spirit racial characteristics.
