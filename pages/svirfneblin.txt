@@ -9,25 +9,25 @@ Svirfneblin as characters are defined by their class levels-they do not possess 
 * **–2 Strength, +2 Dexterity, +2 Wisdom, –4 Charisma:** You are fast and observant, but relatively weak and emotionally distant.
 * **Small:** You are a Small creature and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a –1 penalty to their CMB and CMD, and a +4 size bonus on [[[Stealth]]] checks.
 * **Humanoid:** You are a humanoid with the [[[gnomish]]] subtype.
-* **Darkvision:** You are able to see in area of low-light and darkness without penalty.
-* **Avoid the Biggins:** You gain a +2 dodge bonus to Armor Class against creatures larger than Medium.
-* **Fortunate:** You gain a +2 racial bonus on all saving throws.
-* **Power Resistance:** You have PR equal to your AC + your Cha modifier.
-* **Hatred:** You receive a +1 bonus on attack rolls against humanoid creatures of the [[[reptilian]]] and [[[dwarven]]] subtypes due to training against these hated foes.
-* **Naturally Psionic:** You gain the [[[Wild Talent]]] feat as a bonus feat at 1st level. If you take levels in a psionic class, you instead gain the [[[Psionic Talent]]] feat.
+* **Darkvision (Ex):** You are able to see in area of low-light and darkness without penalty.
+* **Avoid the Biggins (Ex):** You gain a +2 dodge bonus to Armor Class against creatures larger than Medium.
+* **Fortunate (Ex):** You gain a +2 racial bonus on all saving throws.
+* **Power Resistance (Su):** You have PR equal to your AC + your Cha modifier.
+* **Hatred (Ex):** You receive a +1 bonus on attack rolls against humanoid creatures of the [[[reptilian]]] and [[[dwarven]]] subtypes due to training against these hated foes.
+* **Naturally Psionic (Ex):** You gain the [[[Wild Talent]]] feat as a bonus feat at 1st level. If you take levels in a psionic class, you instead gain the [[[Psionic Talent]]] feat.
 * **Psi-Like Abilities (Ps; Cha):** You gain the following psi-like ability: 1/day—offensive prescience. The manifester level for this effect is equal to 1/2 your level (minimum 1st).
-* **Skilled:** You gain a +2 racial bonus on [[[Stealth]]] , [[[Profession]]] (Alchemist), and [[[Perception]]] checks. 
+* **Skilled (Ex):** You gain a +2 racial bonus on [[[Stealth]]] , [[[Profession]]] (Alchemist), and [[[Perception]]] checks. 
 * **Languages:** You begin play speaking Gnome and Undercommon.With a high Int score, you can choose from the following bonus languages: Aklo, Common, Draconic, Dwarven, Elven, Giant, Goblin, Orc, or Terran.
 -----
 **Alternate Racial Characteristics**
 The following racial traits might be selected instead of existing svirfneblin traits. Consult your GM before selecting any of these new options.
 
-**Aim Low:** You gain a +2 racial bonus to confirm critical hits against foes larger then themselves. This  replaces the hatred racial characteristic. This does not stack with Critical Focus.
+**Aim Low (Ex):** You gain a +2 racial bonus to confirm critical hits against foes larger then themselves. This  replaces the hatred racial characteristic. This does not stack with Critical Focus.
 
-**Extend Luck:** Three times per day, you may grant luck to an ally, giving a +2 luck bonus to all allies within 10 ft. for 1 minute. This replaces the fortunate racial characteristic.
+**Extend Luck (Ex):** Three times per day, you may grant luck to an ally, giving a +2 luck bonus to all allies within 10 ft. for 1 minute. This replaces the fortunate racial characteristic.
 
-**Fear of the Dark:** You has a deep hatred for the dark masters of the underworld, gaining +1 to attack rolls against creatures of the [[[derro]]] and [[[elven]]] subtypes. This replaces the hatred racial characteristic.
+**Fear of the Dark (Ex):** You has a deep hatred for the dark masters of the underworld, gaining +1 to attack rolls against creatures of the [[[derro]]] and [[[elven]]] subtypes. This replaces the hatred racial characteristic.
 
-**Expert Miner:** You are a veteran miner, gaining a +4 circumstance bonus to [[[Profession]]] (miner) checks and a +2 to damage when using a pick against an object. This replaces the skilled racial characteristic.
+**Expert Miner (Ex):** You are a veteran miner, gaining a +4 circumstance bonus to [[[Profession]]] (miner) checks and a +2 to damage when using a pick against an object. This replaces the skilled racial characteristic.
 
-**Misfortune:** Three times per day, you may inflict misfortune on an enemy, imposing a -2 penalty to all saves made by foes within 10 ft. The effect lasts for 1 minute. This replaces the fortunate racial characteristic.
+**Misfortune (Ex):** Three times per day, you may inflict misfortune on an enemy, imposing a -2 penalty to all saves made by foes within 10 ft. The effect lasts for 1 minute. This replaces the fortunate racial characteristic.
