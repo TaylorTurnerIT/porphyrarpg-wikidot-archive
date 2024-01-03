@@ -1,0 +1,13 @@
+title:Smoke Cloud
+**Smoke Cloud**
+Conjuration [air]
+**Level** 1 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M (piece of charcoal)
+**Range** medium (50 ft./lvl)
+**Effect** cloud spreads in a 10-ft. radius, 10 ft. high
+**Duration** 1 round/level
+**Saving Throw** Fortitude negates
+**Spell Resistance** no
+
+Smoke cloud creates a cloud of choking black smoke. Living creatures within the cloud must make a Fortitude save or be [[[sickened]]] for as long as they are within the cloud, and for 1d4+1 rounds afterwards. Any creature that succeeds on its save but remains within the cloud must continue to save each round on your turn. A smoke cloud obscures sight as per [[[fog cloud]]]. The stench of a smoke cloud carries for several yards in windless conditions, and may be smelled fifty yards away in light wind conditions. A smoke cloud resists winds of less than a strong wind (21+ mph), which will disperse the cloud in a single round.
