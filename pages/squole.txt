@@ -41,3 +41,24 @@ Squole can be found in a number of environments, their bodies formed of the very
 [[module ListPages category="*" order="title" perPage="150" +tag="squole" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+
+-----
+**Alternate Racial Traits**
+The following racial traits might be selected instead of existing squole traits. Consult your GM before selecting any of these new options.
+
+**Clarity (Ex):** You lack the coloration of others of its kind, and get a +8 racial bonus to [[[Stealth]]] checks based on sight and when carrying no equipment. This replaces the elemental composition racial characteristic.
+
+**Elemental Touch (Ex):** You can channel your elemental type into its touch, dealing 1d6 points of acid, cold, electricity, fire, radiant, or sonic damage once per day per point of Constitution modifier. This replaces the malleable form racial characteristic.
+
+**Elongation (Ex):** You can lengthen your limbs three times per day, granting it double your natural reach or height. This replaces the malleable form racial characteristic.
+
+**Engulf (Ex; acid):** You can attempt to engulf a creature smaller than yourself with a successful grapple check. You must be unclothed and unarmored to attempt this ability. The target suffers 1 point of acid damage per point of the your Constitution modifier for each round it is engulfed. The victim may make an opposed grapple check each round to exit your body. This replaces the elemental composition racial characteristic.
+
+**Expert Mimic (Ex):** You are especially good at mimicking others, gaining a +4 racial to [[[Diplomacy]]], [[[Deception]]], [[[Intimidate]]] and [[[Perception]]] checks. This replaces the half-ooze senses and malleable form  racial characteristics.
+
+**Painful Taste (Ex; acid):** Creatures damaging you with a bite attack suffers 1 point of acid damage per point of the yout Constitution modifier. This racial trait replaces the boneless racial trait.
+
+**Rubbery (Ex):** The squole gains DR 5/slashing or piercing, and takes half damage from falling. This  replaces the resistant racial characteristic.
+
+**Suction (Ex):** The squole gains a +2 racial bonus to grapple checks, and a +4 racial bonus to [[[Athletics]]] checks. This replaces the half-ooze senses racial characteristic.
