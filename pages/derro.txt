@@ -14,3 +14,9 @@ Derro player characters are defined by class levels—they do not possess racial
 * **Sneak Attack:** You deal an additional +1d6 points of damage to opponents that you flank or who are denied their Dexterity modifier. 
 * **Spell-Like Abilities (Cha):** You may use [[[ghost sound]]] and [[[darkness]]] once per day.
 * **Standard Languages:** You begin play speaking Aklo and Undercommon. With a high intelligence score you may choose from Common, Dwarven, Elven, Gnome, Orc, Ignan, and Terran.
+-----
+**Derro (Local)** 
+**DC 10** – Derro are dwarf-like creatures afflicted with delusions of grandeur
+**DC 15** – Derro are vulnerable to sunlight and weaken and die if exposed to it too long
+**DC 20** – All Derro are insane and are immune to effects that cause insanity or madness
+**DC 25** – Derro are proficient at sneak attacks and poison use
