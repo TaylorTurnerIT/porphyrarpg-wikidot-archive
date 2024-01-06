@@ -1,0 +1,7 @@
+title:Cautious Fighter
+**Cautious Fighter (Racial)**
+No halfling in history ever achieved fame by charging into battle…
+**Prerequisite:** [[[Halfling]]]
+**Benefit:** When fighting defensively or using total defense, your dodge bonus to AC increases by 2.
+-----
+**(BAB +3)** Whenever you fight defensively or use the total defense action, allies gain a luck bonus to AC and CMD equal to 1/2 the dodge bonus you gain. Allies only gain this bonus while they are adjacent to you.
