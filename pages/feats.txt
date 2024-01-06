@@ -126,7 +126,12 @@ An ability that follows this pattern and was dependent on the Constitution abili
 [[/module]]
 [[/tab]]
 [[tab Race]]
-[[module ListPages category="*" order="title" perPage="250" tags="race-feat" separate="no"]]
+**Halfling**
+[[module ListPages category="*" order="title" perPage="250" tags="race-feat +halfling" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+[[module ListPages category="*" order="title" perPage="250" tags="race-feat -halfling" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
