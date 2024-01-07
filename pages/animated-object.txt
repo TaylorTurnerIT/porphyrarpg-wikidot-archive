@@ -28,3 +28,9 @@ Animated objects have a number of Construction Points (CP) used to purchase abil
 [[module ListPages category="*" order="title" perPage="250" tags="animated-object" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Animated Object (Arcana)**
+**DC 10** – An Animated Object is a type of construct
+**DC 15** – Animated Objects are otherwise mundane items animated through spells
+**DC 20** – Animated Objects can have different abilities, depending on the type of object
+**DC 25** – Gargantuan and Colossal Animated Objects are extremely rare
