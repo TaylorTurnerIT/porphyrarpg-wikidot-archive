@@ -3,7 +3,7 @@ title:Devourer
 //This dry, hovering corpse's chest is a prison of jagged ribs, within which is trapped a small tormented ghostly form.//
 
 **Devourer (CR 11)**
-Large [[[undead]]]
+Large [[[undead]]] (planar)
 **Init** +7; **Senses** [[[darkvision]]] 60 ft.; Notice 30
 __Defense__
 **AC** 25,  flat-footed 22 
@@ -33,3 +33,9 @@ __Special Abilities__
 **Spell Deflection (Su)** If any of the following spells are cast at the devourer and overcome its spell resistance, they instead affect a devoured soul: [[[banishment]]], [[[confusion]]], [[[crushing despair]]], [[[detect thoughts]]], [[[dominate person]]], [[[fear]]], [[[hypnotism]]], [[[imprisonment]]], [[[maze]]], [[[possession]]], [[[suggestion]]], or any form of enchantment. While none of these effects harms the soul, the caster makes a DC 25 caster level check when a spell is deflected—success indicates that the trapped soul is released from its prison and the creature whose body it belonged to can now be restored to life as normal.
 
 Devourers are the undead remnants of fiends and evil spellcasters who became lost beyond the farthest reaches of the Shadow Plane. Returning with warped bodies, alien sentience, and a hunger for life, devourers threaten all souls with a terrifying, tormented annihilation. These withered corpses stand 10 feet tall but weigh a mere 200 pounds.
+-----
+**Devourer (Planes, Religion)**
+**DC 21** – Devourers are massive undead creatures from the Astral and Ethereal planes with a tiny creature trapped in its ribs
+**DC 26** – A Devourer can trap a foe’s life essence, slaying them instantly
+**DC 31** – A Devourer’s claw attack drains life energy
+**DC 36** – A Devourer is resistant to many spells and can deflect some spells to the life essence trapped in its ribs
