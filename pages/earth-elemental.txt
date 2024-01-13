@@ -16,3 +16,10 @@ __Special Abilities__
 [[module ListPages category="*" order="title" perPage="20" tags="monster +earth +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+
+**Elemental, Earth (Planes)**
+**DC 10** – Earth Elementals are strange creatures from the Elemental Plane of Earth
+**DC 15** – Earth Elementals appear to be vaguely humanoid-shaped mounds of rock and dirt
+**DC 20** – Earth Elementals do not like to enter water
+**DC 25** – Earth Elementals can move through the earth with ease
