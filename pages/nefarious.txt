@@ -1,0 +1,19 @@
+title:Nefarious
+**Nefarious**
+Evil psychic parasites that gain joy from others’ pain and power from their loss, nefarious psychic warriors are drawn to clerical support roles, particularly to Shade and his Evening assassins. Some act independently, but are regularly hunted down by altruists, paladins and other goodly warriors.
+
+**Aura of [[[The Horde]]] (Ex):** When under the effects of [[[detect creature]]] ([[[The Horde]]]), your aura strength is equal to your class level.
+
+**Detect [[[The Host]]] (Sp; Cha):** At will, a nefarious can use [[[detect creatures]]] ([[[The Host]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is associated with [[[The Host]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect an association with [[[The Host]]] in any other individual within range.
+
+**Sadistic Glee (Su):** At first level, you take great delight in the pain of others, especially those assiciated with [[[The Host]]]. Whenever a creature takes 50 or more points of damage from you or 50% of their hit points worth of damage, whichever is the lower number, you revel in it. You gain a +1 morale bonus to your saves, attack rolls, and gains 2 temporary hip points per hit die you have, these bonuses last until the end of combat. The morale bonuses increase by +1 at 5th level and every 5 levels thereafter. If the target is known by you to be of associated to the [[[The Host]]], you gain an additional bonus to your damage against this target. This starts out as +2 profane bonus to damage and increases by +1 at 5th level and every 5 levels thereafter. In addition she gains the nefarious path.
+
+This ability, aura of The Horde, and detect The Host replaces warrior’s path and the bonus feat gained at first level.
+
+**Empathic Transfer, Hostile (Su):** At 7th level, you learn [[[hostile empathic transfer]]]. You treat this as a path power. You can use this power at a reduced effect by expending your psionic focus. When you manifest in this fashion you can only transfer up to 10 hit points of damage and you take a point of Wisdom burn. When augmenting this power the maximum number of points of damage transferred increases to 85. When you spend 6 power points to affect all creatures in a 20-foot- radius spread centered on your. You may also expend your psionic focus to creature a force with it. This force has a chance to knock prone any creature hit by it. Each creature will need to make a Reflex save to not be knocked prone, this is independent of the Will save for half damage.
+
+**Perverse Presence (Su; Wis):** At 9th level, your perverseness distresses those who come within 20 feet of you. Any creature associated with [[[The Host]]] must make a Will save to avoid the effects. The save DC is equal to 10 + 1/2 the nefarious class levels + her Wisdom modifier. Those who fail become [[[exhausted]]] for 24 hours, [[[fatigued]]] if they make the save, and these effects can be dismissed if they hit you. The enemies status changes from [[[exhausted]]] to [[[fatigued]]] on a successful hit, and can lose the [[[fatigued]]] condition after a second successful attack against you. A creature that has resisted or broken the effect cannot be affected again for 24 hours.
+
+At 11th level this ability improves. You take perverse pleasure in the state of those around you. You are treated as if you have [[[endorphin surge]]] manifested on you. If there are those who are [[[fatigued]]] you gets a +2 morale bonus to Constitution and Strength, a +1 morale bonus on will saves, and a -2 penalty to AC. If there are any who exhausted, you instead gain + 4 bonus to Constitution and Strength, a +2 morale bonus on will saves, and a -2 penalty to AC.
+
+This ability replaces the secondary path.
