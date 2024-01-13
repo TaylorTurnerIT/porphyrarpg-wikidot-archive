@@ -17,3 +17,9 @@ __Special Abilities__
 [[module ListPages category="*" order="title" perPage="20" tags="monster +air +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Elemental, Air (Planes)**
+**DC 10** – Air Elementals are strange creatures from the Elemental Plane of Air
+**DC 15** – Air Elementals look like wispy, white clouds
+**DC 20** – An Air Elemental can transform into a powerful and dangerous whirlwind
+**DC 25** – Air Elementals get more powerful as they get larger, and some can only be damaged by porphyrite weapons
