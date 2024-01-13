@@ -39,3 +39,9 @@ Elves are defined by their class levels—they do not possess racial Hit Dice. A
 [[module ListPages category="*" order="title" perPage="150" +tag="elf" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Elf (Local)**
+**DC 10** – There are numerous subraces of elf
+**DC 15** – Aquatic Elves live under the seas, rivers and lakes
+**DC 20** – Wild Elves are barbaric and tribal
+**DC 25** – Drow may be descended from other types of elves
