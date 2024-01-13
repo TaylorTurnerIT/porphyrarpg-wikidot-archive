@@ -1,0 +1,32 @@
+title:Anarchist Path
+**Anarchist Path**
+**Powers:** [[[Chaos aura]]], [[[spatial strike]]]
+**Skills:** [[[Deception]]], [[[Perception]]], [[[Sense Motive]]]
+**Bonus Class Skill:** [[[Deception]]]
+**Trance:** Beginning at 3rd level, while maintaining psionic focus, you gain a new random competence bonus every minute. When you gain psionic focus, at the beginning of combat (even when got by surprise) and at the beginning of every minute roll a 1d6 get the bonus listed on the table. The bonus is increased by +1 every four psychic warrior levels thereafter.
+
+||||~ Table 1-1: Anarchist Path Trance||
+||~ Roll||~ Bonus||
+||1||+1 attack||
+||2||+2 damage||
+||3||+1 initiative||
+||4||+1 saves||
+||5||DR 2/—||
+||6||Roll twice ignoring any additional sixes||
+
+**Maneuver:** Beginning at 3rd level, you can expend your psionic focus as a standard action to cause your attack to affect your target with a random effect as determined by a 1d6 for 1 round. At 8th level the effect is determined by a 1d8, and lasts for 1d2 rounds. At 13th level the effect is determined by a 1d10, and lasts for 1d3 rounds, and at 18th level the effect is determined by a 1d12, and lasts for 1d4 rounds.
+
+||||~ Table 1-2: Anarchist Path Maneuver||
+||~ Roll||~ Effect||
+||1||[[[Confused]]]||
+||2||[[[Dazed]]]||
+||3||[[[Deafened]]]||
+||4||[[[Shaken]]]||
+||5||[[[Sickened]]]||
+||6||[[[Staggered]]]||
+||7||[[[Blinded]]]||
+||8||[[Nauseated]]]||
+||9||[[[Frightened]]]||
+||10||[[[Stunned]]]||
+||11||[[[Panicked]]]||
+||12||[[[Paralyzed]]]||
