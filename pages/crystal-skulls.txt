@@ -1,0 +1,51 @@
+title:Crystal Skulls
+**Spirit Crystal Skulls**
+Spirit crystal skulls are integral parts of the disciplines of soul keeper and spirit warrior psychic warriors.
+
+||||||||||||||~ Table 4-1: Spirit Crystal Skulls||
+||~ Owner Level||~ Natural Armor Adj.||~ Int, Wis, Cha Adj.||~ Will Save||~ Special||~ Ego||
+||1st – 2nd||+1||+0||+2||Enslaved or Freebound Spirit, Remembered talent, Remembrance of Life, Sighted, Speech||+0||
+||3rd – 4th||+2||+1||+3||--||+1||
+||5th - 6th||+3||+1||+4||Remembered Power 1, Spectral shielding||+4||
+||7th - 8th||+4||+2||+5||--||+7||
+||9th - 10th||+5||+2||+6||Class feature||+10||
+||11th - 12th||+6||+3||+7||Remembered Power 2||+12||
+||13th - 14th||+7||+3||+8||--||+14||
+||15th - 16th||+8||+4||+9||--||+17||
+||17th - 18th||+9||+4||+10||Remembered Power 3||+20||
+||19th - 20th||+10||+5||+11||--||+24||
+
+Spirit crystal skulls are the skulls of living individuals whose souls have been infused within them through a psionic ritual after death. Some are voluntarily infused as a way to mentor after death; others are forced into servitude. They all have personalities of their own and will try to influence the possessor into making actions that suite their way of thinking.
+
+Spirit crystal skulls are considered constructs for the purposes of all effects that depend on its type.
+
+Spirit crystal skulls gain special abilities based on the table above. These abilities are based on the owner’s levels in psionic classes with a class feature that is based around spirit crystal skulls. Levels from other classes do not count toward the owner’s level for purposes of spirit crystal skull abilities.
+
+**Basic Crystal Skull (CR —)**
+Diminutive [[[construct]]]
+**Init** +0; **Senses** sighted 40 ft., **Notice** 11 (minimum)
+__Defense__
+**AC** 14, flat-footed 14
+(+4 size)
+**HP** 1/2 master’s hit points
+**Fort** *, **Ref** *, **Will** * (as master’s saves)
+**Hardness** 10
+__Offense__
+**Speed** —
+**Melee** —
+**Space** 1 ft.; **Reach** 0 ft.
+__Statistics__
+**Str** —, **Dex** —, **Con** —, **Int** 12, Wis 12, Cha 12
+**BAB** +0; **CMB** -9; **CMD** -3
+**Feats** —
+**Skills** varies, depending on former life
+**Ego** 10
+__Special Abilities__
+**Enslaved or Freebound Soul (Su)** The soul of the being who the skull belonged to in life is encapsulated within. Some are forced, by means of a dark death ritual, while others are preserved in an honorable funerary sacrifice. As the strength of the soul increases, so too does its ego. Those enslaved may even try to find ways to bring about their possessor’s death. A freebound soul often may think the new generation is just not fully worthy, or needs an extra challenge to push the possessor to greater heights. At the start of each day the owner of the crystal skull needs to make a Will save versus the skulls Ego. If they fail the saving throw the skull will not cooperate for the day, and may even act in ways that are detrimental to the possessor.
+**Remembered Talent (Sp)** The spirit in the skull remembers a psionic talent, cantrip, or orison it knew in life. It can manifest this talent at will.
+**Remembrance of Life (Ex)** The spirit whom the skull belongs to remembers a bit of its life. It gains 2 skill points plus Intelligence modifier every other owner level. These skills are restricted to [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]], [[[Knowledge]]] (all), [[[Linguistics]]], [[[Perception]]], [[[Scrutiny]]], [[[Sense Motive]]], and [[[Spellcraft]]].
+**Sighted (Ex)** Although it has no physical sensory organs, a spirit crystal skull can telepathically sense its environment as well as a creature with normal vision and hearing. Darkness (even supernatural darkness) is irrelevant, as are areas of supernatural silence, though a spirit crystal skull still can’t discern invisible or ethereal beings. A spirit crystal skull’s sighted range is 40 feet.
+**Speech (Ex)** The spirit crystal skull can speak Common plus any languages it may know with [[[Linguistics]]]. If the skull is an enslaved one it may “speak” at times when you are trying to be stealthy, to get you killed. On the other hand, it may be able to negotiate or cow primitives in an effective manner.
+**Remembered Power (Sp)** Starting at 5th level the spirit crystal skull remembers a first level power or spell it knew in life and gains the ability to manifest it 3 times per day. At 11th level it remembers a 2nd level power or spell that it can use once per day, and at 17th level it gains the memory of a 3rd level power or spell that it can use once per day, and can now use its 2nd level power or spell 3 times per day.
+**Spectral Shielding (Su):** The spirit skull can temporarily make the possessor incorporeal for one round as an immediate action. The spirit skull can use this ability up to 3 times per day.
+**Class Feature (Su)** This is a special use that is determined by the class feature of the psionic class that has the spirit crystal skull ability. It is described in detail in the archetypes for the soul keeper and spirit warrior above.
