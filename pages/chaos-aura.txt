@@ -1,0 +1,29 @@
+title:Chaos Aura
+**Chaos Aura**
+**Discipline** telepathy [The Disorder]
+**Level** 1 (intricate)
+**Display** Au, Ma, Me, Ol, and Vi
+**Manifesting Time** 1 standard action
+**Range** personal
+**Area** a circle, centered on you, with a radius of 15 feet.
+**Target** you
+**Duration** 1 min. /level
+**Saving Throw** Will negates
+**Power Resistance** no
+
+An aura surrounds you that causes the perception of all within it to suffer from random interpretation. Each round all creatures in your aura need to make a Will save; once they succeed on a Will save they are immune to any further effect of this power. To those who fail their Will save, one or more things will happen to them as per the table below. The manifester of this power needs to make a Will save or suffer an effect every round even if he has made a Will save already. If he becomes antagonized he will become so against the last creature he attacked (regardless of if it was a friend or foe).
+
+||||~ Table 3-1: Chaos Aura Effects||
+||~ Roll||~ Effect||
+||1||[[[Confused]]]||
+||2||[[[Deluded]]]||
+||3||[[[Nauseated]]]||
+||4||[[[Antagonized]]]||
+||5||[[[Blind]]]||
+||6||Unaffected||
+
+The new condition of [[[deluded]]] makes a creature believe all allies are enemies and all enemies are allies. If a creature gets the [[[antagonized]]] condition, the creature can only target the manifester of this power with hostile actions. A hostile action is any attack or effect that causes direct harm to an opponent in the form of damage, negative conditions, or any other effect that penalizes or hinders a creature. Furthermore, an antagonized creature does not threaten any opponents except its antagonist: it cannot make attacks of opportunity or be used to determine flanking bonuses against other opponents.
+
+**Augment:** You can augment this power in one or more of the following ways.
+1. If you spend an additional 2 power points you can increase the radius of the area by 5 feet and increase the DC by 1.
+2. For every additional 4 power points you spend you give yourself and your allies a +1 competence bonus to your will saves against this power.
