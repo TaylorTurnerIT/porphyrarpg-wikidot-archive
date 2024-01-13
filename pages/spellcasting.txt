@@ -101,6 +101,7 @@ Anyone who casts spells can learn an exotic spell, add it to their spell list, a
 **World Building:** GMs may always adjust the complexity of spells within their campaign world. These levels are based on a number of presumptions about how magic works in the Lands of Porphyra Campaign Setting.
 + Spell Format
 Every spell in the next chapter is described using a standard format. This section discusses that format and some of the finer points of how spells work. Subsequent sections in this chapter elaborate on some of these spell parameters.
+
 **Name:** This is the name by which the spell is generally known.
 **School and Descriptors** Listed first is the school to which the spell belongs. “Universal” refers to a spell that belongs to no school. Any applicable descriptors are listed next [in brackets].
 **Schools:** There are eight traditional schools of magic (sometimes called arcane schools by old sages and academics) and six elemental schools. Spells are designated by their traditonal schools of magic which are: abjuration, conjuration, divination, enchantment, evocation, illusion, necromancy, and transmutation.
