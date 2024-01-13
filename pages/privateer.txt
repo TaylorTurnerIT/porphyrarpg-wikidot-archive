@@ -1,0 +1,35 @@
+title:Privateer
+**Privateer**
+Unlike dread pirates who are driven to seek and conquer, privateers live for the freedom of the sea, and adventure merely to provide the means to explore further, and to share their sea-joy with others. Oddly enough, many femanx become privateers, and many of them congregate around their sea-retreat of Ghlidra-Yaam. They are natural enemies of dread pirates.
+
+**Seamantle (Su):** You are one with the sea. You have the ability to influence the waters around your ship, and your ship itself, in ways others cannot fathom. For each power point you spend in this fashion you can reinforce your ship with 15 hit points. In addition, you increase its speed by increasing the currents by 10 ft for the first power point infused, and by an additional 5 ft per two power points thereafter, to a maximum nimber of power points equal to your level. When you use this ability the power points are infused into the ship and cannot be used for any other purposes. Infusing a ship with power points takes 5 minutes per power point infused. At the beginning of each day when you meditate for your daily power points you can keep the power points infused into your ship, this takes no additional time. You may as a full round action, un-infuse these power points, but the ship will start to sink at double the normal rate if this brings the ship below 0 hit points. You can infuse a ship with power points equal to your psychic warrior level.
+
+This ability replaces the warrior’s path.
+
+**At Home on the Sea (Su):** You are able to see through fog, smoke, and other obscuring vapors as if they did not exist. This ability works underwater as well, allowing you to see through thick silt and other aquatic precipitates. You does not treat a deck of a ship in a storm as difficult terrain. You gain the mariner path. You do not gain proficiencies with medium or heavy armor.
+
+This ability replaces and modifies armor proficiencies.
+
+**Control Air (Su):** At 4th level, you gain the power control air. You treat this as a path power, for the purpose of your manifester level. You can use this by expending your psionic focus but can only change the speed of the air by 5 miles per hour, and cannot change its direction by more than 45 degrees.
+
+This counts as the power known at fourth level.
+
+**Body Equilibrium (Su):** At 5th level, you gain the power [[[body equilibrium]]]. You treat this as a path power, for the purpose of your manifester level. You can use this power by expending your psionic focus but can only walk on water and the duration is decreased to 1 round per level.
+
+This counts as the power known at fifth level.
+
+**Captain’s Collective (Su):** At 9th level, you have learned how to inspire your shipmates. You gain the collective class feature. You learn to use psionic power to connect willing minds through an internal network that strengthens their psychic bonds. As a standard action, you can join any number of willing targets into your collective (up to his limit, see below). You must have line of sight to each target, each target must have a Wisdom score of at least 1, and all targets must be within Medium range (50 ft. per class level). The collective can contain up to your spellcasting modifier or half your privateer level, whichever is higher. You are always considered a member of your own collective, and does not count against this limit.
+
+You can choose to remove a member as a free action on your turn, and any member can voluntarily leave the collective as a free action on their turn. Any member whose Wisdom drops to zero or who moves out of range of the collective is automatically removed. If a member enters a [[[null psionics]]] field, the connection to the collective is suppressed until the member leaves the field. A member who leaves the collective for any reason immediately loses any and all benefits they may have gained from being a member. You are aware of the status of her collective and can, roughly, sense the presence of each member, although beyond telling if such a creature is still a member, this has no mechanical benefit.
+
+You can manifest certain powers through her collective. If your power specifies one or more willing targets (or is harmless) and has a range greater than personal, you can manifest this power on a member of your collective regardless of the range of the actual power. All other non-range restrictions still apply. You may manifest any power with the Network Descriptor this way, regardless of their actual ranges or targets. If you are capable of manifesting powers or casting spells from a different class (as is the case for a multiclass privateer), any compatible spell or power with a range greater than touch can also be used through the collective.
+
+If a member of the collective dies, the member is removed from the collective and you must make a Fortitude save (DC 15) or lose 1 power point for every Hit Die of the fallen member and be [[[sickened]]] for an equal number of rounds.
+
+You also gains access to the following powers as if they were on her class list, [[[battlesense]]], [[[coordinate as one]]], and [[[strike as one]]]. The power body equilibrium gains the Network descriptor.
+
+At 11th level this ability improves. A privateer gains special abilities when manifesting powers with the Network descriptor. She can manifest these powers on any member of her collective, even if they are out of the power’s range or would normally be immune to the power. Whenever a privateer manifests a power with the Network descriptor targeting only members of her collective, the power loses the mind-affecting descriptor (if it had it) and bypasses any power resistance, although it still provokes an attack of opportunity to manifest as normal. Network powers manifest only on members of the collective never allow saving throws -- their saving throw entry becomes “None,” although if the power specifies a subsequent saving throw, subjects attempt those saves normally. The privateer also adds the following augment to all powers with the Network descriptor:
+
+Augment: For every additional power point you spend, you can choose an additional target, so long as the target is a member of your collective.
+
+This ability replaces the secondary path.
