@@ -1,0 +1,26 @@
+title:Death Shade Template
+**Death Shade Template**
+Death shades are the product of a soul keeper’s foul psionic powers.
+
+**Challenge Rating:** +0 level
+
+**Type:** The creature’s type changes to undead. Do not recalculate the creature’s base attack bonus, saves, or skill points. It gains the [[[incorporeal]]] subtype.
+
+**Senses:** The death shade has [[[lifesense]]].
+
+**Armor Class:** A death shade’s AC is affected by the [[[incorporeal]]] subtype. 
+
+**Hit Dice:** Change the base creature’s racial Hit Dice to d8s. Its class Hit Dice are unaffected. As an undead, a death shade uses its Charisma modifier to determine its bonus hit points (instead of its Constitution modifier).
+
+**Defensive Abilities:** A death shade retains all of the defensive abilities of the the base creature except those that rely on a corporeal form to function. It gains channel resistance +1, an additional +1 at fifth level and every five levels thereafter, the incorporeal ability, and all immunities granted by its undead traits.
+
+**Speed:** A death shade loses its previous speeds and gains a fly speed of 30 feet, unless the base creature has a better fly speed.
+
+**Attacks:** A death shade retains all of the base creature’s natural and unarmed attacks but they become incorporeal touch attacks. If it wielded weapons in life, it wields [[[ghost touch]]] versions of those weapons as a death shade.
+
+**Special Attacks:** A death shade retains all special attacks of the original creature that do not rely on a corporeal body to function. In addition, it gains the following special attack.
+* **Siphon Psyche (Su; death; Cha):** A death shade attempts to wrench free the psyche of the target. The save DC is equal to 10 + 1/2 the death shade’s Hit Dice + the death shade’s Charisma modifier. If the target fails it’s saving throw it takes a number of d6s of damage equal to half the death shade’s Hit Dice (rounded up), as well as 1d6 points of Wisdom damage. Half of the damage dealt is transferred to the soul keeper in the form of temporary power points. These power points will be used first and last only for 1 minute or until the end of combat whichever occurs first.
+
+**Ability Scores:** Charisma +4. In addition, as an incorporeal creature, a death shade has no Strength or Constitution score.
+
+**Skills:** A death shade gains a +8 bonus on [[[Intimidate]]] and [[[Perception]]] checks (which stacks with any other racial bonuses it might have).
