@@ -22,3 +22,9 @@ Fire elementals vary in appearance—they usually manifest as coiling serpentine
 [[module ListPages category="*" order="title" perPage="20" tags="monster +fire +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Elemental, Fire (Plane)**
+DC 10 – Fire Elementals come from the Elemental Plane of Fire
+DC 15 - Fire Elementals can look like huge bonfires or humanoid-shaped flames
+DC 20 – Fire Elementals can burn anything and everything that touches them or that they touch
+DC 25 – Fire Elementals cannot enter water
