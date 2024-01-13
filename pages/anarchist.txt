@@ -1,2 +1,33 @@
 title:Anarchist (Halfling)
 **Anarchist:** As a South Polarian, no one can tell you what to do, not even a magician! You gain +2 to saving throws vs enchantment spells.
+-----
+or
+-----
+**Anarchist (Archetype)**
+A psychic warrior devoted to chaos seeks a quicker, more reckless path to power and his personal goals. Anarchist psychic warriors are very common on the Misty Isle of Erkusaa, among the Chaos-worshipping, degenerate erkunae. There they form a loose warrior’s cabal is known as the Lesser Symphony, and worship [[[Kekissendri]]], the Bladed Cadence in their fervent cult.
+
+**Aura of The Disorder (Ex):** When under the effects of [[[detect creature]]] ([[[The Disorder]]]), your aura strength is equal to your class level. 
+
+**Detect The Order (Sp; Cha):** At will, you can use [[[detect creature]]] ([[[The Order]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it associated with [[[The Order]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect any association with [[[The Order]]] in any other individual within range.
+
+**Chaotic Empowerment (Su):** You thrive on chaos both on and off the battlefield. As such at the beginning of each day when you meditate to regain your power points for the day, you roll a die equal to the highest power level you know from your psychic warrior class. You then roll a die equal to the number of powers he knows of that level (path powers are excluded). This will determine what power you give up for the day. You gain a morale bonus equal to the power level of the power forfeited for the day to your attack roll, AC, PP, and path skills. In addition you gain the anarchist path.
+
+This ability, aura of the Disorder, and detect creatures (The Order) replaces warrior’s path and the bonus feat gained at first level.
+
+**Chaos Blades (Ex):** At 4th level, you gain [[[chaos blades]]] as a power known. You treat this as a path power. If you manifest it by expending your psionic focus you take 3 ability damage to random stats. He rolls d6 for each point of ability damage to determine which stats are affected.
+
+||||~ Table 2-1: Chaos Blades Ability Burn||
+||~ Roll||~ Ability Affected||
+||1||Strength||
+||2||Dexterity||
+||3||Constitution||
+||4||Intelligence||
+||5||Wisdom||
+||6||Charisma||
+
+This counts as the power known at fourth level.
+**Chaotic Whirlpool (Su):** At 9th level, you can have any damage you receive redirected to a random target. When you take damage, as an immediate action you can spend up to your psychic warrior levels in power points. Each power point spend in this manner redirects 3 hit points of damage to a random target. To determine who is the recipient of this damage roll a d4 on a 1 or 2 it is an enemy target, on a 3 or 4 it is a friendly target. Then roll a die equal to the number of enemy or friendly targets as appropriate to determine what individual receives the damage. You can use this ability a number of times per day equal to 3 plus your Wisdom modifier.
+
+At 11th level this ability improves. You can expend your psionic focus and take 1d3 damage for each power point you spend to redirect the damage to make it so the damage is only able to randomly select an unfriendly target.
+
+This ability replaces the secondary path.
