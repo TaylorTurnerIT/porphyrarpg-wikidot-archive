@@ -33,3 +33,9 @@ __Special Abilities__
 [[module ListPages category="*" order="title" perPage="20" tags="monster +water +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Elemental, Water (Planes)**
+**DC 10** – Water Elementals come from the Elemental Plane of Water
+**DC 15** – Water Elementals appear to be huge waves or humanoids composed of water
+**DC 20** – Water Elementals can extinguish fires and flames
+**DC 25** – Water Elementals can transform into a vortex that drags foes to the bottom
