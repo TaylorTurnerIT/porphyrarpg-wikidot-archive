@@ -41,6 +41,9 @@ This is all the class features of the mystic theurge class.
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple) and one favoured by your faith. 
 
 **Spells (Int):** You have access to all simple, complex, and exotic spells. All spells make up spells make up your spell list. You must choose and prepare your spells ahead of time. Your spellcasting modifier is Intelligence. 
+
 To learn, prepare, or cast a spell, you must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your spellcasting modifier.
+
 You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on Table: Mystic Theurge. In addition, you can prepare bonus spells per day if you have a high Intelligence score (see Table: Ability Modifiers and Bonus Spells).
+
 You may know any number of spells. You must choose and prepare your spells ahead of time by getting 8 hours of sleep and spending 1 hour studying your [[[spellbook]]]. While studying, you decide which spells to prepare.
