@@ -10,7 +10,7 @@ Mystic theurges place no boundaries on their magical abilities and find no irrec
 ||||||||||||||||||||||||||||||||||~ **Table - Mystic Theurge**||
 ||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||||||||||||||||~ Spells Per Day||
 ||||||||||||~ ||~ 0th||~ 1st||~ 2nd||~ 3rd||~ 4th||~  5th||~ 6th||~ 7th||~ 8th||~ 9th||
-||1st|| +0|| +0|| +0|| +2|| Aura, cantrips & orisons, mystic ties||2|| 1 ||— ||— ||— ||— ||— ||— ||— ||—||
+||1st|| +0|| +0|| +0|| +2|| Aura, cantrips, mystic ties||2|| 1 ||— ||— ||— ||— ||— ||— ||— ||—||
 ||2nd ||+1|| +0 ||+0 ||+3|| || 3|| 1|| —|| — ||— ||— ||— ||— ||—|| —||
 ||3rd ||+1 ||+1 ||+1 ||+3|| || 4|| 2|| —|| — ||— ||— ||— ||— ||— ||—||
 ||4th|| +2|| +1|| +1|| +4|| || 4|| 2|| 1|| —|| —|| — ||— ||— ||—|| —||
@@ -40,6 +40,10 @@ This is all the class features of the mystic theurge class.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple) and one favoured by your faith. 
 
+**Cantrips (Int):** You can prepare a number of cantrips, or 0th level spells, each day, as noted on //Table: Mystic Theurge// under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again.
+
+**Bonus Languages:** Your bonus language options include Draconic, Celestial, Abyssal, and Infernal. These choices are in addition to the bonus languages available to you because of your race.
+
 **Spells (Int):** You have access to all simple, complex, and exotic spells. All spells make up spells make up your spell list. You must choose and prepare your spells ahead of time. Your spellcasting modifier is Intelligence. 
 
 To learn, prepare, or cast a spell, you must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your spellcasting modifier.
@@ -49,5 +53,3 @@ You can cast only a certain number of spells of each spell level per day. Your b
 You may know any number of spells. You must choose and prepare your spells ahead of time by getting 8 hours of sleep and spending 1 hour studying your [[[spellbook]]]. While studying, you decide which spells to prepare.
 
 **Spellbook:** You begin play with a spellbook containing any number of 0th level spells plus three 1st-level spells of yout choice. You also select a number of additional 1st-level spells equal to your Intelligence modifier to add to the spellbook. At each new mystic theurge level, you gain two new spells of any spell level or levels that you can cast (based on your new mystic theurge level) for your spellbook. At any time, you can also add spells found in other spellbooks to his own. Adding spells to your spell book costs a moderate sum (see [[[spellcasting]]]; Writing a new spell into a spellbook)
-
-**Bonus Languages:** Your bonus language options include Draconic, Celestial, Abyssal, and Infernal. These choices are in addition to the bonus languages available to you because of your race.
