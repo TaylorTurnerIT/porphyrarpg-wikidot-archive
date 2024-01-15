@@ -5,3 +5,13 @@ Some creatures have one or more subtypes. Subtypes add additional abilities and 
 [[module ListPages category="*" order="title" perPage="75" tags="subtype creature-subtype" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Humanoid Subtypes**
+[[module ListPages category="*" order="title" perPage="75" tags="subtype creature-subtype +humanoid" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Outsider Subtypes**
+[[module ListPages category="*" order="title" perPage="75" tags="subtype creature-subtype +outsider" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
