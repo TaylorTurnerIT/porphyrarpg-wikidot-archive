@@ -34,3 +34,14 @@ Nature wardens are guardians of the wild places of the world, hunters and explor
 **Class Skills**
 Your class skills are [[[Athletics]]] (Str), [[[Handle Animal]]] (Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (nature) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Spellcraft]]] (Int), [[[Stealth]]] (Dex), and [[[Survival]]].
 **Skill Ranks per Level:** 6 + Int modifier.
+
+**Class Features**
+All of the following are class features of the nature warden.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial) , armor (light, medium), and shield (any; except). You are prohibited from wearing metal armor or wield metal shields. Nature wardens are proficient with shields (except tower shields) but must use only wooden ones.
+
+If you wear prohibited armor or use a prohibited shield, you will be unable to cast spells or use any of your supernatural or spell-like class abilities while doing so and for 24 hours thereafter.
+
+**Favored Enemy (Ex):** At 1st level, each day you select a [[[monster-types|creature type]]] as a favoured enemy. You gain a +2 bonus on [[[Deception]]], [[[Knowledge]]], [[[Perception]]], [[[Sense Motive]]], and [[[Survival]]] checks against creatures of your selected type. Likewise, he gets a +2 bonus on weapon attack and damage rolls against them. You may change your selected creature type each morning as you prepare for the day of adventure.
+At 5th level and every five levels thereafter (10th, 15th, and 20th level), you may select an additional favored enemy each morning to a maximum of four favoured enemies at 20th level. In addition, at each such interval, the bonus against bonus against a favoured enemy increases by +2. At 10th level the first enemy will have a +4 bonus and the second chosen enemy will have a +2 bonus. At 15th level the bonuses are +6/+4/+2 respectively and at 20th level they are +8/+6/+4/+2.
+If you choose humanoids or outsiders as a favored enemy, he must also choose an associated [[[monster-subtypes|subtype]]].
