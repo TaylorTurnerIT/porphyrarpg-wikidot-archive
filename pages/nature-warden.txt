@@ -94,3 +94,7 @@ You must spend 1 hour per day in quiet meditation to regain your daily allotment
 **Survivalist (Ex):** At 9th level, you suffer no penalty for using an improvised weapon or improvised tool. You can spend 1 minute examining and adjusting an improvised weapon or tool; thereafter he treats it as a masterwork weapon or tool.
 
 **Companion Walk (Su):** At 10th level, your companion shares the benefits of travel spells (such as [[[tree stride]]] and [[[transport via plants]]]) and [[[polymorph]]] and similar spells cast by the warden. Your count either as part of the warden or as an object with no weight, whichever is more favorable.
+
+**Quarry (Ex):** At 11th level, you can, as a standard action, denote one target within your line of sight as your quarry. Whenever you are following the tracks of your quarry, you can take 10 on your [[[Survival]]] skill checks while moving at normal speed, without penalty. In addition, you receive a +2 insight bonus on attack rolls made against your quarry, and all critical threats are automatically confirmed. You can have no more than one quarry at a time and the creature’s type must correspond to one of your favored enemy types. You can dismiss this effect at any time as a free action, but you cannot select a new quarry for 24 hours. If you see proof that your quarry is dead, you can select a new quarry after waiting 1 hour.
+
+**Camouflage (Ex):** At 12th level, you can use the [[[Stealth]]] skill to hide in any of your favored terrains, even if the terrain doesn’t grant cover or concealment.
