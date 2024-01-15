@@ -73,7 +73,7 @@ If a specific terrain falls into more than one category of favored terrain, your
 
 **Spells (Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells as indicated on your class table. You must choose and prepare your spells in advance.
 
-Your spell list comprises all 1st through 4th level simple and complex spells with the animal, healing, plant, polymorph, and vermin descriptors. You may only learn exotic spells if they are associated with a faith with the Animal, Feline, Healing, Plant, Scalykind, or Vermin domains. 
+Your spell list comprises all 1st through 4th level simple and complex spells with the animal, healing, polymorph, vermin, and wood descriptors. You may only learn exotic spells if they are associated with a faith with the Animal, Feline, Healing, Plant, Scalykind, or Vermin domains. 
 
 To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Wisdom modifier.
 
