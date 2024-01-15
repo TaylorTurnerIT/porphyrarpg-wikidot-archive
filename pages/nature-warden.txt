@@ -84,3 +84,7 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
 
 **Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
+
+**Silverclaw (Su):** At 6th level, your animal companion and any creature you summon with summon nature’s ally gain DR/silver equal to the your class level. In addition, their natural weapons are considered silver for the purpose of overcoming damage reduction.
+
+**Wild Stride (Ex)** At 7th level, you and your animal companion gain the ability to move through natural hazards of your favored terrains (such as bogs, loose sand, snow, ice, rockslides, and so on) at your normal speed without taking damage or suffering any other impairment (in effect, this is the woodland stride ability applied to non-plant environmental hazards). Terrain hazards that have been magically manipulated to impede motion still affect you.
