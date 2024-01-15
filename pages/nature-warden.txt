@@ -47,3 +47,17 @@ If you wear prohibited armor or use a prohibited shield, you will be unable to c
 At 5th level and every five levels thereafter (10th, 15th, and 20th level), you may select an additional favored enemy each morning to a maximum of four favoured enemies at 20th level. In addition, at each such interval, the bonus against bonus against a favoured enemy increases by +2. At 10th level the first enemy will have a +4 bonus and the second chosen enemy will have a +2 bonus. At 15th level the bonuses are +6/+4/+2 respectively and at 20th level they are +8/+6/+4/+2.
 
 If you choose humanoids or outsiders as a favored enemy, he must also choose an associated [[[monster-subtypes|subtype]]].
+
+**Companion Bond (Ex):** You may select an [[[animal companion]]] at first level. This animal is a loyal companion that accompanies you on your adventures as appropriate for its kind. Your animal companion shares your favored enemy and favored terrain bonuses. You and your animal companion have an empathic link.
+
+> **Empathic Link (Su):** You have an empathic link with your animal companion to a 1 mile distance. You can communicate empathically with the animal companion, but cannot see through its eyes. Because of the link's limited nature, only general emotions can be shared. You have the same connection to an item or place that his familiar does.
+
+**Natural Empathy (Ex):** You can improve the initial attitude of an animal. This ability functions just like a [[[Diplomacy]]] check to improve the attitude of a person (see Using Skills). You check is equal to 1d20 + your level + your Cha modifier. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. 
+
+To use natural empathy, you and the animal must be within 30 feet of one another under normal visibility conditions. Generally, influencing an animal in this way takes 1 minute, but, as with influencing people, it might take more or less time.
+
+You can also use this ability to influence a magical beast with animal intelligence, but you take a –4 penalty on the check.
+
+When in your favored terrain, you add your favored terrain bonus to natural empathy checks. You may also choose to use natural empathy to demoralize an animal or magical beast rather than improving its attitude, as if using [[[Intimidate]]] rather than [[[Diplomacy]]].
+
+At 8th level, you no longer suffers a penalty when using natural empathy to influence or demoralize magical beasts. At 12th level, you may use natural empathy to affect vermin. At 16th level, you may use it to affect plant creatures.
