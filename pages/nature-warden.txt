@@ -73,7 +73,7 @@ If a specific terrain falls into more than one category of favored terrain, your
 
 **Spells (Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells as indicated on your class table. You must choose and prepare your spells in advance.
 
-Your spell list is comprised of all 1st through 4th level simple and complex spells with the animal, healing, plant, vermin descriptiors. You may only learn exotic spells if they are associated with a faith that has the Animal, Feline, Healing, Plant, Scalykind, or Vermin domains. 
+Your spell list comprises all 1st through 4th level simple and complex spells with the animal, healing, plant, polymorph, and vermin descriptors. You may only learn exotic spells if they are associated with a faith with the Animal, Feline, Healing, Plant, Scalykind, or Vermin domains. 
 
 To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Wisdom modifier.
 
@@ -92,3 +92,5 @@ You must spend 1 hour per day in quiet meditation to regain your daily allotment
 **Evasion (Ex):** When you reach 9th level, you can avoid even magical and unusual attacks with great agility. If you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead takes no damage. Evasion can be used only if you are wearing light armor, medium armor, or no armor. You cannot benefit from evasion when you are helpless. 
 
 **Survivalist (Ex):** At 9th level, you suffer no penalty for using an improvised weapon or improvised tool. You can spend 1 minute examining and adjusting an improvised weapon or tool; thereafter he treats it as a masterwork weapon or tool.
+
+**Companion Walk (Su):** At 10th level, your companion shares the benefits of travel spells (such as [[[tree stride]]] and [[[transport via plants]]]) and [[[polymorph]]] and similar spells cast by the warden. Your count either as part of the warden or as an object with no weight, whichever is more favorable.
