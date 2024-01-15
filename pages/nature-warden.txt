@@ -70,3 +70,15 @@ At 8th level and every five levels thereafter, you may select an additional favo
 If a specific terrain falls into more than one category of favored terrain, your bonuses do not stack; you simply use whichever bonus is higher.
 
 **Mystic Harmony (Su):** At 3rd level, when in your favored terrain, you gain an insight bonus to AC equal to half your favored terrain bonus. You lose this bonus when you are immobilized or helpless.
+
+**Spells (Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells as indicated on your class table. You must choose and prepare your spells in advance.
+
+Your spell list is comprised of all 1st through 4th level simple and complex spells with the animal, healing, plant, vermin descriptiors. You may only learn exotic spells if they are associated with a faith that has the Animal, Feline, Healing, Plant, Scalykind, or Vermin domains. 
+
+To prepare or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + your Wisdom modifier.
+
+> Your caster check is equal to: d20 + (nature warden level – 3) + Wisdom modifier.
+
+Like other spellcasters, you can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on your class table. In addition, you receive bonus spells per day if you have a high Wisdom score. When the class table indicates that you get 0 spells per day of a given spell level, you gain only the bonus spells you would be entitled to based on your Wisdom score for that spell level.
+
+You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
