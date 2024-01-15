@@ -61,3 +61,12 @@ You can also use this ability to influence a magical beast with animal intellige
 When in your favored terrain, you add your favored terrain bonus to natural empathy checks. You may also choose to use natural empathy to demoralize an animal or magical beast rather than improving its attitude, as if using [[[Intimidate]]] rather than [[[Diplomacy]]].
 
 At 8th level, you no longer suffers a penalty when using natural empathy to influence or demoralize magical beasts. At 12th level, you may use natural empathy to affect vermin. At 16th level, you may use it to affect plant creatures.
+
+**Animal Speech (Sp; Cha):** At 2nd level, you can [[[speak with animals]]] at will when in your favored terrain. Outside your favored terrain, you can use [[[speak with animals]]] once per day. 
+
+**Favored Terrain (Ex):** At 3rd level, a nature warden may select a type of [[[monsters-by-terrain|terrain]]] (except any). You gain a +2 bonus on initiative checks and [[[Knowledge]]] (geography), [[[Perception]]], [[[Stealth]]], and [[[Survival]]] skill checks when you are in this terrain. You leaves no trail and cannot be tracked (though he may leave a trail if he so chooses) when travelling in your favoured terrain.
+
+At 8th level and every five levels thereafter, you may select an additional favored terrain. In addition, at each such interval, the skill bonus and initiative bonus in any one favored terrain (including the one just selected, if so desired), increases by +2.
+If a specific terrain falls into more than one category of favored terrain, your bonuses do not stack; you simply use whichever bonus is higher.
+
+**Mystic Harmony (Su):** At 3rd level, when in your favored terrain, you gain an insight bonus to AC equal to half your favored terrain bonus. You lose this bonus when you are immobilized or helpless.
