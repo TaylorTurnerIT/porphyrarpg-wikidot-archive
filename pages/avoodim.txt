@@ -27,3 +27,14 @@ The following race traits may be selected by avoodim.
 * **Memories of Heaven:** Sometimes in your dreams you can recall the shining mountains of heaven, its people and lore. You gain +1 to Knowledge (planes) and that skill is a class skill for you.
 * **Shaor Avoodim:** Burn it all. Make them pay. Oblivion is the goal. You gain a +2 bonus to confirm critical hits against outsiders.
 * **The Pain and The Purpose:** Foolish, petty desires of mortals, I’ve no time for them. You gain a +1 bonus on Will saves vs. mind effects.
+
+----
+**Race Feats**
+The following racial feats may be selected by avoodim.
+
+* **Rise from Despair**
+"Condemn the Gods, and their petty whims!"
+**Prerequisite:** Avoodim, eternal despair
+**Benefit:** Once per day, if you fail a saving throw vs fear or despair or you have to reroll a d20 check as per the Eternal Despair trait, you may choose one of the following: gain fast healing 1 for 1 minute/level; gain +1 to hit and damage for 1 round/level, or negate the negative aspect of the racial characteristic.
+------
+**[HD 5/10/15/20]** Gain 1 additional use of this feat per day. You may choose to double the effect rather than increase the number of uses per day.
