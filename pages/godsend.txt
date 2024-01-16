@@ -36,3 +36,12 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 ||18th||+18||+6||+2||+6||Deliverer, mercy||4||4||4||3||
 ||19th||+19||+6||+3||+6||Secret smite +10d6||4||4||4||3||
 ||20th||+20||+6||+3||+6||Complete healing, instant death||4||4||4||4||
+
+**Class Features**
+All of the following are class features of the godsend.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (unarmed, simple, hand crossbow, rapier, truncheon, shortbow, short sword, and faith’s favoured weapon) and armor (light).
+
+**Aura of The Host (Ex):** When subject to a [[[detect creatures]]] (outsider), you will detect as a member of [[[The Host]]] with your aura strength defined by your class level. 
+
+**Detect [[[The Horde]]] (Sp; Cha): At will, you can use [[[detect creature]]] ([[[The Horde]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is associated with [[[The Horde]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect associations with [[[The Horde]]] in any other object or individual within range.
