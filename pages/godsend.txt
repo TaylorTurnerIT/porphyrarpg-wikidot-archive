@@ -44,4 +44,15 @@ All of the following are class features of the godsend.
 
 **Aura of The Host (Ex):** When subject to a [[[detect creature]]] (outsider), you will detect as a member of [[[The Host]]] with your aura strength defined by your class level. 
 
-**Detect [[[The Horde]]] (Sp; Cha): At will, you can use [[[detect creature]]] ([[[The Horde]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is associated with [[[The Horde]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect associations with [[[The Horde]]] in any other object or individual within range.
+**Detect [[[The Horde]]] (Sp; Cha):** At will, you can use [[[detect creature]]] ([[[The Horde]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is associated with [[[The Horde]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect associations with [[[The Horde]]] in any other object or individual within range.
+
+**Secret Smite (Ex; precise):** If you can catch an opponent when they are unable to defend himself effectively from your attack, you can strike a vital spot for extra damage.
+Your attack deals extra damage anytime your target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when you flank your target. This extra damage is 1d6 at 1st level, and increases by 1d6 every two godsend levels thereafter. The additional damage is precision damage and is not multiplied on a critical hit. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
+
+If the target of secret smite is associated with [[[The Horde]]], a chromatic dragon, or an undead creature, the bonus to damage on the first successful attack increases to 2 points of damage per class level you possess.
+
+With a weapon that deals nonlethal damage (like a sap, whip, or an unarmed strike), you can make a secret smite that deals nonlethal damage instead of lethal damage. You cannot use a weapon that deals lethal damage to deal nonlethal damage in a secret smite attack, not even with the usual –4 penalty.
+
+You must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. You cannot make a secret smite while striking a creature with concealment. If you use secret smite to deal lethal damage to a creature associated with [[[The Host]]], you lose all your godsend spells and supernatural abilities granted by this class for the next 24 hours. If the creature associated with [[[The Host]]] dies as a result of your secret smite, you lose all of these abilities permanently, and cannot regain them without properly atoning (see [[[atonement]]]).
+
+This ability counts as sneak attack for the purpose of feat requirements.
