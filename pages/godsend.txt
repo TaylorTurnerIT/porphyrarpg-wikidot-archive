@@ -19,7 +19,7 @@ Your class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex
 || 1st||+0||+0||+2||+0||Aura of The Host, detect creatures ([[[The Horde]]]), faith, secret smite +1d6||—||—||—||—||
 ||2nd||+1||+0||+3||+0||Healing touch, quiet death||—||—||—||—||
 ||3rd||+2||+1||+3||+1||Divine courage, secret smite +2d6||—||—||—||—||
-||4th||+3||+1||+4||+1||Death attack, uncanny dodge||0||—||—||—||
+||4th||+3||+1||+4||+1||Death attack, spellbook, uncanny dodge||0||—||—||—||
 ||5th||+3||+1||+4||+1||Secret smite +3d6||1||—||—||—||
 ||6th||+4||+2||+5||+2||Divine weapon bond, mercy||1||—||—||—||
 ||7th||+5||+2||+5||+2||Secret smite +4d6||2||0||—||—||
@@ -72,3 +72,17 @@ Alternatively, you can use this healing power to deal damage to [[[undead]]], de
 **Divine Courage (Su):** At 3rd level, you are immune to fear.
 
 **Death Attack (Ex; death; Cha):** At 4th level, If you study you victim for 3 rounds and then make a secret smite with a melee weapon that successfully deals damage, the secret smite has the additional effect of possibly either paralyzing or killing the target (your choice). Studying the victim is a standard action. Once you have completed the 3 rounds of study, you must make the death attack within the next 3 rounds. The death attack fails if the target detects you or recognize you as an enemy. If the victim of such a death attack fails a Fortitude save (DC 10 + ½ the godsend’s class level + the godsend’s Cha modifier) against the kill effect, they die. If the saving throw fails against the paralysis effect, the victim is rendered helpless and unable to act for 2d6 minutes. If the victim’s saving throw succeeds, the attack is just a normal sneak attack. If a death attack is attempted and fails or if you do not launch the attack within 3 rounds of completing the study, 3 new rounds of study are required before you can attempt another death attack.
+
+
+**Spells (Cha):** Beginning at 4th level, you gain the ability to cast a small number of spells. Your spell list consists of all 1st to 4th level simple spells, spells from your faith, positive-energy spells, healing spells, spells from your faiths domains, and archangel spells. You may not learn spells associated directly with [[[The Horde]]].
+
+You must choose and prepare your spells in advance. To prepare or cast a spell, a you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + the your Charisma modifier.
+
+> **Caster Check:** 1d20 + (class level – 3) + Cha modifier
+> **Caster Level:** Class level – 3
+
+Like other spellcasters, you can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on //Table: Godsend//. In addition, you receives bonus spells per day if you have a high Charisma score (see Table: Ability Modifiers and Bonus Spells). When //Table: Godsend// indicates that the godsend gets 0 spells per day of a given spell level, you gain only the bonus spells you would be entitled to based on your Charisma score for that spell level.
+
+You must spend 1 hour each day in quiet prayer and meditation to regain your daily allotment of spells. You may prepare and cast any spell on your spell list, provided that you can cast spells of that level, and you have added the spells to your spellbook. 
+
+**Spellbook:** At 4th level, you must acquire a spell book. This book contains three 1st-level spells from your spell list. You may also select a number of additional 1st level spells equal to your Charisma modifer to add to the spellbook. At each new level, you gain two new spells of any spell level that you can cast. Additionally, at each new spell level you may add one spell from your faith or from your faith’s domains. At any time, you can also add spells found in other spellbooks to his own (see [[[Magic]]]). You can only add a spell to your spellbook if it is on your spell list.
