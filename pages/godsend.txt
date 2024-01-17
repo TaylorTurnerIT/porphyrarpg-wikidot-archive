@@ -96,3 +96,51 @@ If you already have uncanny dodge from a different class, you automatically gain
 **Weapon of the Host (Sp):** Upon reaching 6th level, you form a divine bond with your faith. The bond allows you to enhance your weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per your class level. When called, the spirit causes the weapon to shed light as a torch. At 6th level, this spirit grants the weapon a +1 enhancement bonus. For every three levels beyond 6th, the weapon gains another +1 enhancement bonus, to a maximum of +5 at 20th level. These bonuses can be added to the weapon, stacking with existing weapon bonuses to a maximum of +5, or they can be used to add any of the following weapon properties: [[[bane]]] ([[[The Horde]]]) [[[brilliant energy]]], [[[defending]]], [[[disruption]]], [[[flaming]]], [[[flaming burst]]], [[[keen]]], [[[merciful]]], and [[[speed]]]. Adding these properties consumes an amount of bonus equal to the property’s cost (see [[[Magic Weapon]]]). These bonuses are added to any properties the weapon already has, but duplicate abilities do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the weapon is held by anyone other than you but it resume giving bonuses if returned to you. These bonuses apply to only one end of a double weapon. You can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 If a weapon bonded with a celestial spirit is destroyed, you lose the use of this ability for 30 days, or until you gain a level, whichever comes first. During this 30-day period, you take a –1 penalty on attack and weapon damage rolls.
+
+
+**Mercy (Su; healing)** At 6th level, and every four levels thereafter, you can select one mercy. Each mercy adds an effect to the your healing touch. Whenever you use healing touch to heal damage to one target, the target also receives the additional effects from all of the mercies possessed by you. A mercy can remove a condition caused by a curse, disease, or poison without curing the affliction. Such conditions return after 1 hour unless the mercy actually removes the affliction that causes the condition. 
+
+At 6th level, you can select from the following initial mercies.
+* [[[Fatigued]]]: The target is no longer fatigued.
+* [[[Shaken]]]: The target is no longer shaken.
+* [[[Sickened]]]: The target is no longer sickened.
+
+At 10th level, you add the following mercies to the list of those that can be selected.
+* [[[Dazed]]]: The target is no longer dazed.
+* [[[Diseased]]]: The your healing touch also acts as [[[remove disease]]], using your class level as the caster level.
+* [[[Staggered]]]: The target is no longer staggered, unless the target is at exactly 0 hit points.
+
+At 14th level, a godsend adds the following mercies to the list of those that can be selected.
+* [[[Confused]]]: The target is no longer confused.
+* [[[Cursed]]]: Your healing touch also acts as [[[remove curse]]], using the your class  level as the caster level.
+ * [[[Exhausted]]]: The target is no longer exhausted. You must have the fatigued mercy before selecting this mercy.
+* [[[Frightened]]]: The target is no longer frightened. You must have the shaken mercy before selecting this mercy.
+* [[[Nauseated]]]: The target is no longer nauseated. You must have the sickened mercy before selecting this mercy.
+* [[[Poisoned]]]: Your healing touch also acts as [[[neutralize poison]]], using your class level as the caster level.
+
+At 18th level, a godsend adds the following mercies to the list of those that can be selected.
+* [[[Blinded]]]: The target is no longer blinded.
+* [[[Deafened]]]: The target is no longer deafened.
+* [[[Paralyzed]]]: The target is no longer paralyzed.
+* [[[Stunned]]]: The target is no longer stunned.
+
+These abilities are cumulative. 
+
+> For example, a 14th-level godsend’s healing touch heals 7d6 points of damage and might also cure Fatigued and Exhausted conditions as well as removing diseases and neutralizing poisons. 
+
+Once a condition or spell effect is chosen, it can’t be changed.
+
+**Improved Uncanny Dodge (Ex):** At 8th level or higher, you can no longer be flanked.
+This defense also denies others the ability to sneak attack the character by flanking you, unless the attacker has at least four more class levels than the target does.
+
+If you already have uncanny dodge (see above) from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum class level required to flank the character.
+
+**Lingering Death (Ex; death; Cha)** At 8th level, you learn how to leave a sliver lodged in the victim’s vital organs, a sliver that kills again when someone tries to raise or resurrect the victim. This is a free action when you slay an enemy. You can also use lingering death on a corpse as a full-round action. This can be done surreptitiously with [[[Sleight of Hand]]] opposed by [[[Perception]]]. If a victim of lingering death is resurrected, it must pass a Fortitude saving throw (DC 10 + 1/2 your class level + your Cha modifier) or die again after 1 minute. A [[[heal]]] spell cast after [[[resurrection]]] and before death occurs removes lingering death. A 15-minute close inspection of the corpse can find and remove lingering death with a [[[Heal]]] check (DC equal to twice the save DC). It is possible to take 20 on this [[[Heal]]] check with a 5-hour operation. Burning or otherwise destroying the corpse also negates lingering death, but the dead creature then requires [[[resurrection]]] or more powerful magic to be revived. Lingering death also gives you the ability to use death attack to paralyze (but not slay) creatures that are normally immune to the effects of Fortitude saving throws, primarily constructs and undead. Such a creature that fails its Fortitude save against a death attack is paralyzed until the creature recovers at least one hit point.
+
+**Divine Resolve (Su)** At 9th level, a godsend is immune to mind spells and spell-like abilities.
+
+**Instruments of Faith (Su)** At 12th level, your weapon always bypass the damage reduction of [[[The Horde]]].
+
+**Swift Death (Ex; death; Cha)** At 12th level, you can make a death attack against a foe after only one round of study.
+
+**Root Out [[[The Horde]]] (Ex and Su)** At 14th level, you can now use your [[[detect creature]]] ([[[The Horde]]]) as a swift action instead of a move action.
