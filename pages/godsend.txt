@@ -144,3 +144,14 @@ If you already have uncanny dodge (see above) from another class, the levels fro
 **Swift Death (Ex; death; Cha)** At 12th level, you can make a death attack against a foe after only one round of study.
 
 **Root Out [[[The Horde]]] (Ex and Su)** At 14th level, you can now use your [[[detect creature]]] ([[[The Horde]]]) as a swift action instead of a move action.
+
+**Righteous Killing (Su)** At 15th level, when you use secret smite against a creature with an association to [[[The Horde]]], you add twice your Charisma bonus to damage. This fixed added damage multiplies on a critical hit. 
+
+**Deliverer (Sp):** At 18th level, once per week, you can cast [[[atonement]]] on yourself or another willing creature, using your class level as your caster level. You must still be supplied with the necessary components to cast the spell.
+
+**Instant Death (Ex; death):** At 20th level, each sneak attack you inflict counts as a death attack, with no study required and regardless of the target’s suspicions. You still need to inflict damage for this to be effective. A victim need only save against this ability once per round.
+
+**Complete Healing (Su; healing):** At 20th level, whenever you use healing touch to heal a creature, she heals the maximum possible amount.
+
+**Ex-Godsend**
+If you who grossly violate the code of conduct required by your faith (or accumulates 20 points of [[[disapproval]]]) loses all spells, spell-like abilities, and supernatural class features. You cannot thereafter gain levels as a godsend of your faith until you atone for your deeds (see the [[[atonement]]] spell description).
