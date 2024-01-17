@@ -1,4 +1,4 @@
-title:Esheep
+title:eSheep
 //“I sing the ovine electric!” This small herd of animals looks just like regular farm animals… except that their eyes glow blue, and their wool crackles with tiny sparks, and they can fly.//
 
 **eSheep (CR 1)**
@@ -9,4 +9,24 @@ __Defense__
 (+1 Dex, +2 natural)
 **HP** 13 (2d10+2)
 **Fort** +4, **Ref** +4, **Will** +1
-**Defensive Abilities** construct concord, sleep induction; **Resist** electricity 10
+**Defensive Abilities** construct concord, sleep induction; **Immune** electricity
+__Offense__
+**Speed** 30 ft., fly 10 ft.
+**Melee** bite +2 (1d6+1 electricity)
+**Special Attacks** flockstorm 
+__Statistics__
+**Str** 10, **Dex** 13, **Con** 12, **Int** 2, **Wis** 12, **Cha** 11
+**Base Atk** +2; **CMB** +2; **CMD** 13 (16 vs. trip)
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +5, [[[Perception]]] +9
+**SQ** [[[camouflage]]] 
+__Ecology__
+**Environment** hills, mountains, plains, Realms Within ([[[Atmospharia]]]), [[[Realms Between]]] (Dimension of Dreams)
+**Organization** flock (3-36 electric sheep plus 1 ram (+4 Str/Con/Natural armor) per 10 adults and (2–12 lambs)
+**Treasure Value** none (See below)
+__Special Abilities__
+**Construct Concord (Ex)** Constructs of any kind (including androids) will not attack or harm electric sheep, and cannot be forced or induced to do so.
+Flockstorm (Sp): Agitating a flock of electric sheep, such as grabbing or attacking them, or handling a lamb, will cause the flock to collectively discharge a blast of electric energy at a single target, using the origin point of one of the rams. This blast has a range of 30 ft., and does 1 point of electrical damage per sheep, 4 points per ram. The target gets a DC 13 Reflex save for half damage, but suffers a -3 penalty if they are wearing metal armor or carrying a metal weapon. The flock can use flockstorm once per day per ram, and they may do so while in flight.
+Sleep Induction (Sp): The act of contemplating electric sheep within 30 ft. in any manner other than casual can induce sleep in the heartiest soul. This ability overrides the racial immunity to sleep possessed by androids and furnace elves!  Victims can make a DC 12 Fortitude saving throw to avoid sleep, but will have to save again after 1 minute in contact with the same flock, and they will be dazed for a round even if the save is made. 
+
+Electric sheep, eSheep, are migratory beasts that are thought to be descended from normal sheep from the Prime Material Plane, taken to the Plane of Air as livestock. They are found in both planes, as well as the Dimension of Dreams- they obviously have some means to travel between the three planes, probably due to rams having some innate sense of portal locations. They have developed enough of these unusual abilities to be able to survive in the wild and evade or defend themselves from predators. As to their strange “immunity” to constructs, Sathax only knows, but the android race has an endearing fear and fondness of eSheep. They are nearly impossible to domesticate outside of the Plane of Air, due to their flight ability, but their fleece is held to be quite valuable, a well-shorn fleece being worth 101-200 gp, and holding electric or anti-electric properties when woven properly.
