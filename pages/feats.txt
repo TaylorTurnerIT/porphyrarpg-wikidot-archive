@@ -60,6 +60,11 @@ An ability that follows this pattern and was dependent on the Constitution abili
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 
+**Godsend**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +godsend" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+
 **Kineticist**
 [[module ListPages category="*" order="title" perPage="250" tags="class-feat +kineticist" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
@@ -81,7 +86,7 @@ An ability that follows this pattern and was dependent on the Constitution abili
 [[/module]]
 -----
 **Unsorted**
-[[module ListPages category="*" order="title" perPage="250" tags="class-feat -armjack -oracle -kineticist -warpriest -cleric -spellcaster" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat -armjack -oracle -kineticist -warpriest -cleric -spellcaster -godsend" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
