@@ -1,4 +1,12 @@
 title:Esheep
-**eSheep**
-“I sing the ovine electric!” This small herd of animals looks just like regular farm animals… except that their eyes glow blue, and their wool crackles with tiny sparks, and they can fly.
+//“I sing the ovine electric!” This small herd of animals looks just like regular farm animals… except that their eyes glow blue, and their wool crackles with tiny sparks, and they can fly.//
+
 **eSheep (CR 1)**
+Medium [[[magical beast]]] ([[[air]]]) 
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 19
+__Defense__
+**AC** 13, flat-footed 12 
+(+1 Dex, +2 natural)
+**HP** 13 (2d10+2)
+**Fort** +4, **Ref** +4, **Will** +1
+**Defensive Abilities** construct concord, sleep induction; **Resist** electricity 10
