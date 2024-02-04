@@ -114,3 +114,37 @@ out of the way, PCs can access the river leading to area 12 of Level 5 but they 
 
 **[[[Gemstone-Kapocinth|Kapocinth, Gemstone]]] (CR 6)**
 **HP** 52
+
+**Treasure:** A DC 15 [[[Perception]]] check (or the PC with the highest over that DC) will find a small set of decorations the kapoacinth made at the back of its cyst. A rusted iron circlet bears a series of rubies, five worth 50 gp each, a bronze-plated belt circling that worth 125 gp, and, in the center, a large, orange- red (fire) elemental gem. Smashing away at the walls of the cyst will generate 1 pound/50 gp worth of amethysts per round, to a maximum of 20 pounds/ 1,000 gp. This ‘mining’ will also attract labyrinth denizens, requiring a roll on the Wandering Monsters table for every five pounds collected.
+
+**Development:** With the kapoacinth removed, any surviving crysmals will move into this area to feed, and will eventually eat the gemstone being’s corpse! The crysmals will begin to lair here, and there will be 0-3 (1d4-1) more of them, likely to ignore PCs in their feeding frenzy.
+-----
+**3a. Crystal Passage**
+//This roughly 15’ wide passage is festooned with slender, spear-like crystals of deep violet, sprouting like glittering mushroom from the stone walls. The passage seems to take a right turn 40 feet ahead.//
+
+The weakly surging current adds +2 to the [[[Acrobatics]]] DC of the Hazard, several cluster of mnemonic crystals.
+
+**Hazard:** [[[Mnemonic Crystals]]] Identified with a DC 25 [[[Knowledge]]] (arcana) check, can drain a spell from a prepared spellcaster within 30 feet, DC 22 Will saves each round to avoid. Damaging crystals unleashes a burst of mental energy in a 10 foot radius, doing 1d6 Wisdom damage. Each move through the passage (probably a minimum of 2 moves) requires an DC 12 [[[Acrobatics]]] check to to avoid stepping on or brushing against the crystals and breaking them. Each 10 feet of the indicated area bears a cluster of crystals.
+
+**Treasure:** A successful Knowledge (arcana) check, as above, or a DC 20 Knowledge (psionics) check reveals that a carefully preserved mnemonic crystal can be used to make psionic shards at -1 Manifester Level (6th) and without the gp cost. A number of shards can be gathered equal to the Skill check result -20.
+-----
+**4. Hunting Grounds of the Dark Folk**
+//You are entering a large, high cavern interrupted by reefs of stone and ancient fused stalactites and stalagmites, creating a maze-like terrain. A few tiny fish dart here and there, pursuing motes of minerals that drift from the ceiling.//
+
+**Trap:** The marked line indicates a trap that also doubles as a food gathering device, created by the aquatic folk’s dark slayer. It has found a way to enclose a sound burst in a bubble of spittle, and then hang the bubbles from fine lines of fiber from underweed. The burst stuns fish large enough or in enough quantity to pop the bubble, and the sound wave alerts the dark folk of the tasty, stunned bounty.
+
+**Sound Burst Trap (CR 3)**
+**Type** magic; **[[[Perception]]] DC** 18; **[[[Disable Device]]] DC** 23
+__Effects__
+**Trigger** proximity (5 feet, [[[alarm]]]); **Reset** none
+**Effect** spell effect ([[[sound burst]]], 1d8 sonic damage plus stunned for 1 round, F-DC 17 negates stunned effect); **multiple targets** (all targets in a 10-foot-radius spread centered on the snowman)
+
+**Creatures:** Five aquatic dark creepers prowl this area (marked by ‘D’), staying a good distance from each other to make a cordon to chase down any prey or intruders. They know about the trap and avoid it, but do not know its area of effect. If one dark creeper remains and its fellows are dead, it will try to flee back to the lair, but otherwise the little runts will fight fiercely to defeat the intruders; for meat, for treasure, and for the reward they may receive from their skum overlords.
+
+**[[[Dark Creepers]]], Aquatic (CR 2)**
+**HP** 19
+
+**Treasure:** All dark creepers carry masterwork shortspears tipped with crystal ooze toxin. Each also has a pouch that holds a serrated shell for cutting food, 1d3 10 gp amethysts, and a congealed glob of aboleth mucus in case of a breathing emergency.
+
+**Development:** The hunting creepers will not pursue into Area 3, fearing the [[[[gemstone kapoacinth]]], and know the dangers of the [[[mnemonic crystals]]]. If a survivor makes it back to the den at 5, the cave community will send a messenger to Area 7 to alert their leaders, and then will prepare for war. The later occupancy of this area depends on what happens in areas 6 and 7, and will likely be re-occupied by a dark stalker, the dark slayer, and three more creepers at D2, waiting for word of what happened at the other end of the labyrinth. If the tribe is cleaned out, it will be empty.
+-----
