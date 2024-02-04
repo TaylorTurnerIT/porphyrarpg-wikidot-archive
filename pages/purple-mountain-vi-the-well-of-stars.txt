@@ -48,17 +48,17 @@ The cavern is roughly 50 feet in diameter, with the central pool being 30 feet i
 
 **Creatures:** The aggressors are a band of derro, venturing from their guard station to the east. They are led by K’zbitrel, a psionic kineticist. They are followed by four derro, two of which wield masterwork light crossbows, and one who carries two flasks of alchemist’s fire. None have used their mental disruption ability, but all will have used energy ray by the time battle is joined. The doomed defenders are a group of undines, five of which are male clerics and their leader, Princess Glubela. Glubela will have erected a psionic force screen upon being attacked, gaining +4 to her armor class for the next 5 rounds. 
 
-**4 [[[Derro]]] (CR 3; XP 800)**
+**4 [[[Derro]]] (CR 3)**
 **HP** 25
 **Melee** mwk light crossbow +6 (1d6/19-20)
 
-**K’zbitrel (CR 5; XP 1,600)**
+**K’zbitrel (CR 5)**
 **HP** 53
 
-**5 [[[Undine-cleric|Undine clerics]]] (CR 1/2; XP 200)**
+**5 [[[Undine-cleric|Undine clerics]]] (CR 1/2)**
 **HP** 4/8;
 
-**[[[Princess Glubela]]] (CR 4; XP 1,200)**
+**[[[Princess Glubela]]] (CR 4)**
 **HP** 30
 
 **Development:** Each of Glubela’s party has taken 4 damage from a sonic burst, and her aides are all stunned. One of them is dead from crossbow bolts already; another will take 1d6+1 damage from the psionic’s energy attack, likely putting him down, as well. On the next round, the party will roll initiative, as will the derro party, at +6. All of the lesser derro will fire sound bursts at the standing undines, likely killing Glubela’s aides and injuring her. The psionic will focus his attention on the PCs; K’zbitrel will scream “Do you serve the Hidden God?” in Undercommon, manifesting energy ray at the biggest target. On subsequent rounds K’zibitrel will use his psionic powers on the most threatening targets, and his minions will fire their crossbows, taking up short swords if melee begins. The derro will neither retreat nor surrender.
@@ -92,10 +92,25 @@ The GM should refer to the ‘Adventuring in the Well’ section and familiarize
 
 **Creatures:** A total of eight psionic crysmals inhabit the Well, due its rich food source. Though the crysmals will be desirous of the party’s gems (being processed and delicious) they will also be defending their home and breeding ground, and are not as docile as most wild crysmals. If a facet of crysmals left the water to attack the party, subtract any killed from the total number of crysmals. See Map 2 for initial placement of the elemental creatures. Note that crysmals can fold space to attack PCs that are carrying gems, and can use mind thrust to drive away PCs that are invading their  erritory.
 
-**[[[Crymal]]], Psionic [8] (CR 3; XP 800)**
+**[[[Crymal]]], Psionic [8] (CR 3)**
 **HP** 39
 
 **Treasure:** Each crysmal keeps the gems it has harvested like a brood sac under their bodies. Roll 1d6+1 for the number of gems, (2d6x10) +5 for the gp value of each. Mining the Well of Stars is outside the purview of this adventure, but a DC 25 [[[Knowledge]]] (Dungeoneering) check would estimate that up to 100 pounds of gemstones could be mined here, a location that could be sold to an enterprising clan of dwarves.
 
 **Development:** The crysmals will pursue as far as the bottom of the Well, Area 2b), but will not enter Area 3 at all unless the monster there is eliminated. Any surviving crysmals will reproduce themselves up to ½ their number, to a maximum of 8.
 -----
+**2b. Bottom of the Well**
+//The source of the ‘starlight’ for the shaft above is revealed to you- a tiny prism in the hand of the stony form of a female of the race you killed above. An incongruously realistic flame sprouts from the stone, and is immediately reflected in the geodes upward to the funneling Well. This starshaped chamber is a sparkling geode of quartz, the northern arm piled with loose crystals- blocking what looks like a narrow passage- and the western arm seems to be seething with a weak tide. The crystals shift to a deep violet in that direction, and the passage seems to be wide enough to traverse. 
+
+The figure is that of a derro female, petrified by a long-dead medusa in this place, when it was dry, many years ago. The light, a simple ioun torch, has become something of a landmark, even after the water came. Crysmals will not pursue PCs past this chamber, as they fear and revere the denizen of Area 3. By spending a few turns moving crystals
+out of the way, PCs can access the river leading to area 12 of Level 5 but they would have to fight against the current, risking exhaustion over the hour it would take to get there. (See rules)
+
+**Treasure:** The [[[ioun torch]]] can easily be claimed, but the gemstone kapoacinth on Area 3 will attack its new possessor immediately upon their coming within 15 feet of it.
+-----
+**3. Glittering Guardian**
+//The jagged passage widens as it progresses west, helping to reduce the claustrophobia of existing in a world without air. It opens further into a crossroads, of sorts. To your left is a very regular passage, festooned with clusters of beautiful purple crystal rods along its length. To your left is another geode-room, this one a large, perfect sphere with what appears to be a lesser, irregular bubble or cyst just south of its center, looking like two halves of a coconut. Some distance beyond that is a narrow passage that leads down into darkness.//
+
+**Creature:** The ‘cyst’ is a semi-dormant gemstone kapoacinth, an aquatic form of the surface gargoyle. It has folded its large water-propellant wings. In its ‘frozen’ state it has a 38 Stealth check to appear as a natural crystalline structure. A DC 10 [[[Knowledge]]] (dungeoneering) check will identify the ‘stone’ as composed of amethyst. This particular gemstone kapoacinth has resist 10 cold, better suited to these lightless depths.
+
+**[[[Gemstone-Kapocinth|Kapocinth, Gemstone]]] (CR 6)**
+**HP** 52
