@@ -35,7 +35,7 @@ With the exception of area 1, all of the areas that follow are completely underw
 **Wandering Monsters** – Roll d20 every hour the party is underwater. If you roll 1-6, there is an encounter as shown on the next table. A roll of 7 or higher means no encounter. Each entry can be encountered once only. If the list is exhausted, use any suitable “visitors” that are appropriate.
 
 ||~ d6||~  Encounter||
-||1 Dark Folk:|| 1d6+1 aquatic [[[dark creepers]]], 1 aquatic [[[dark stalker]]]. The creepers are subtracted from the number in area 5 but the stalker is not.||
+||1 ||Dark Folk: 1d6+1 aquatic [[[dark creepers]]], 1 aquatic [[[dark stalker]]]. The creepers are subtracted from the number in area 5 but the stalker is not.||
 ||2 ||2d4 [[[Skum]]]: not subtracted from the total amount.||
 ||3|| 1 [[[cloaker]]]/ray halfbreed (from 12b) / 50% 1d6+5 [[[cave-ray|cave rays]]] 50%.||
 ||4 ||1d6 [[[cave squid]]]: These are adapted to the underground depths and have dimly glowing bodies. Their ‘ink cloud’ is a bright yellow fluid that blocks all darkvision in the 5-foot-radius cloud.||
