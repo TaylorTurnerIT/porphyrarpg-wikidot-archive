@@ -148,3 +148,75 @@ __Effects__
 
 **Development:** The hunting creepers will not pursue into Area 3, fearing the [[[[gemstone kapoacinth]]], and know the dangers of the [[[mnemonic crystals]]]. If a survivor makes it back to the den at 5, the cave community will send a messenger to Area 7 to alert their leaders, and then will prepare for war. The later occupancy of this area depends on what happens in areas 6 and 7, and will likely be re-occupied by a dark stalker, the dark slayer, and three more creepers at D2, waiting for word of what happened at the other end of the labyrinth. If the tribe is cleaned out, it will be empty.
 -----
+**5. Warrens of the Dark Creepers**
+//The entrance of this side-passage is littered with broken stalactites- the walls seem jagged and irregular, the floor festooned with crumbled bits. It is very dark within. The passage is tubular, twisty and jagged, and counts as difficult terrain even when swimming within, doubling movement cost. There are even bits of old metal jammed into cracks so creepers can hang like watery bats to rest. The side-cave at the east end slopes downward considerably.//
+
+**Creatures:** This is the living quarters of a tribe of aquatically-adapted dark creepers conquered and converted by the aboleth and its minions. They spend their time in shifts to hunt (in area 4), groveling for crystal ooze poison (wandering monsters), and making weed-armor and weapons. There are 20 dark folk here at any given time; 15 adults and 5 young. Eight adults, with poisoned spears nearby, are sleeping in the tunnel, 30 feet past the entrance, crammed into nooks and crannies or hanging from makeshift hooks. Seven adults are working on weed-armor and weapons in the large open cavern at the east end of the passage, and while they have three masterwork spears apiece, none of
+them are poisoned. Five young creepers are left to their own devices.
+
+**[[[Dark Creepers]]], Aquatic [15] (CR 2)**
+**HP** 19
+
+**[[[Dark Creeper]]], [[[Young-creature|Young]]] [5] (CR 1)**
+As aquatic dark creeper; **Quick Rules:** +2 to all Dex-based rolls, –2 to all other rolls, –2 hp/HD.
+
+**Treasure:** In the work area there is a special, ornate container, a low tray, into which the creepers scrape the crystal ooze poison they use. There is one dose within, and a crude scraping implement. Idly touching the ‘clear gel’ has the same result as being struck by the crystal ooze toxin. There are a total of 26 masterwork shortspears in the lair, 8 of them already envenomed (see appendix II). Another, larger container made out of a large crab-shell holds two dozen greenish nodules, coalesced mucus of the aboleth. Ingesting one is identical to being adjacent to an aboleth, DC 20 Fortitude save or lose the ability to breathe air. A third container holds a pair of blue, jellylike containers that each holds a form of [[[potion of cure light wounds]]]. Each adult has 1d3 10 gp amethysts in its possession, and the elder carries a [[[lance feather token]]] on a thong around its neck.
+
+**Development:** If the dark folk are alerted by a retreating hunter, none of the creepers will be asleep if intruders come, and they will be spaced out in such a way as to not blind one another upon death. The elder will prepare a [[[silent image]]] of a water naga with the head of a manta ray, surging out of the cave. One of the young will have been sent to area 7 to warn the leaders. If surprised, the dark folk will fight until half of their number have been killed, and then try to flee to the caverns of the skum. The elder will try to facilitate the escape of the dark folk young.
+
+-----
+**6. Lair of the Dark Ones**
+//This narrow rift leads to a twisting passage down into the heart of the mountain. The walls are jagged but polished by water or design.//
+
+If they proceed past the halfway point...
+
+//The passage opens up somewhat, to an irregular cavern dominated by three pillars of stone, conjoined stalactites and stalagmites. Strange glyphs and sigils cover the pillars, circling around from the top.//
+
+The marks on the pillar are in the tongue of the Dark Folk, recording the names of the dark slayers and dark stalkers that have led the colony.
+
+**Creatures:** The sullen leaders of the aquatic dark folk spend much of their time here, brooding over what might have been, trying to think of some way to escape their bondage. The dark stalkers will be in their own spartan quarters, but will immediately come out to investigate a disturbance, casting deeper darkness on themselves. They will question the intruders in Undercommon, while their dark slayer servant probes them for magic items. The stalkers are not completely opposed to diplomacy, but negotiations would be extremely delicate. The dark slayer however, will be unable to resist attempting to rob the intruders, as their magic items alone will intrigue it greatly. The slayer will attack the intruder with the most magic items, unless first detected and driven away, or frustrated in its first attack and wounded in return. Should the slayer be repulsed, it will retreat and sulk, but should combat be joined, the stalkers will attack ferociously. If one of the stalkers is killed, the other will use slipstream in an attempt to escape to the cave of its minions.
+
+**[[[Dark Stalkers]]], Aquatic [2] (CR 4)**
+**HP** 39
+
+**[[[Dark Slayer]]], Aquatic (CR 3)**
+**HP** 22
+
+**Treasure:** Scattered about the larger cavern and in the slayer’s quarters are many damaged and ruined magic items and ordinary tools scavenged by their followers, and subsequently ‘repaired’ by the slayer. These include: two 10’ pieces of spider silk rope, a bent trident, a [[[girdle of opposite gender]]], 2 blocks of [[[incense of obsession]]], a [[[tree feather token]]], a golden icon of Linium (5 gp), a [[[wand of prestidigitation]]], a cursed [[[wand of sound burst]]] (5 charges, cursed to work only in the 12 hours after midnight, d%), a [[[porphyrite]]] light hammer, and a half-bottle of [[[wax of defiance]]].
+
+**Development:** It may be possible to negotiate with the dark folk leaders, ([[[Diplomacy]]] DC 25) but the dark slayer will refuse, challenging the leader of the party to a duel. The stalkers will respect this request and stand back to watch, insisting on noninterference. Should the PC fall, they will fight to the death, and should the slayer fall, they will render the following aid.
+
+* Guide them to the kelpie in the Glittering Gallery. Mention the vortex at area 7a), how something beyond it is rumored to have ‘power beyond death’
+* Describe the numbers of skum and give the statistics of Blib-Doloth,
+
+The stalkers will lead them to Area 9, the Glittering Gallery, whereupon the kelpies will hide, and they will then turn back. They will subsequently rally their people together to destroy the upstarts upon their return. Should the leaders of the dark folk be destroyed, the creepers will hide in their cave until they are sure that the murderers of their leaders have left the labyrinth. 
+
+-----
+**7. Underweed Garden**
+//Though the strange,spongy weed is found here and there all over these drowned cave, subsisting on who-knowswhat, this passage seems to be a prime bed of the  “underweed”, and they sway in some tiny current nearly 6 feet from the cavern floor, leaving barely 4 feet clear above their tapered tops. The passage seems fairly straight and regular.
+
+The ‘weeds’ are a species of modified sponge that sift the water for food. They grow best here because the dark folk dump their wastes here on a regular basis, the weeds absorbing the offal quickly. Creatures in these thick weeds gain 20% concealment, and +8 to their [[[Stealth]]] checks.
+
+**Creatures:** Roll a d12 on the wandering monster table to see if any denizen is visiting the garden. If the skum is indicated they will have 1 fewer members, and the dark stalker will not be found here.
+-----
+**7a. Water Vortex**
+//You come to a clear, sandy space in the elbow of the smooth-angled tunnel, where there is none of the spongy weed, and a narrow fissure splits the tunnel wall.//
+
+A DC 20 [[[Survival]]] check will indicate the presence of a dangerously strong current in this area; PCs with more than one rank in [[[Survival]]] should get an an automatic check. A PC that ‘prepares’ for the current can make a DC 20 [[[Athletics]]] check to avoid damage from being dragged through the fissure.
+
+**Hazard:** Any character coming within 20 feet of the fissure will quickly feel the suction of the flushing current described in Area 7. It is not a trigger effect, but a regular surge of tides and currents within the watery cave system. After reading the description, there are three courses of action for those in the vicinity, and apply the appropriate one regarding the players’ declared action:
+
+* **Move past the fissure:** If they are at least 10 feet past the marked suction radius, the Reflex save DC is 12, modified as shown, damage taken as below.
+* **Investigate the general area:** Without entering the fissure, the Reflex save is 17, but they will take an automatic 2d8 damage from being dragged through the fissure.
+* **Enter the fissure:** The Reflex save is 22, but no automatic damage is taken.
+
+**Modifiers:** 
+||~ Weighing more than 200 lbs. ||+2||
+||~ Weighing less than 150 lbs. ||-2||
+||~ Weighing less than 100 lbs.|| -4||
+
+After being into the fissure (and/or down the passage), the PCs will be bumped and thrown down the deserted tunnel, making a modified DC 15 save every 10 feet until they reach 7a. Failing a save results in taking 2d4 damage from being slammed against a surface; defenses that mimic feather fall would be useful here.
+
+**Development:** A faint light will be discernible from even 10 feet east of the fissure; the glow of the [[[Trident of the Sea Elves]]]. Returning to areas with a normal current
+requires a [[[Athletics]]] check of 15; failure inflicts 1d8 points of nonlethal damage from being banged about the passageway, and failing to return. When the [[[Athletics]]] check is passed, a Fortitude 15 save must be made or the PC is fatigued for 1d4 hours.
+-----
