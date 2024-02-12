@@ -312,3 +312,32 @@ concealed there. A clue to the bypass is in the bottle of messages in Area 9.
 
 **[[[Moray Eel, Giant]]] (CR 5)**
 **HP** 52
+-----
+**11a. Chamber of the Stone**
+//The wide, cylindrical passage seems smoother than most in this complex, pitted though it may be. You emerge around a spur of rock, and come upon a roughly triangular chamber, with a large pyramidal stalagmite glistening in its center. The glister is emphasized by a small, glowing stone at the apex of the rock formation.//
+
+**Creature:** The glistening surface of the stalagmite is a crystal id ooze, a variant crossbreed of crystal and gray id oozes. It stays where it is intended due to the power stone atop the stalagmite, from which it receives minimal nourishment. It will attempt to consume any being that touches it or the power stone, and even a [[[Perception]]] check will trigger an attack.
+
+**[[[Crystal Id Ooze]]] (CR 6)**
+**HP** 54
+
+**Treasure:** The glowing stone is a [[[major power stone]]] (ML 11th), a receptacle of stored psionic power kept here by the aboleth and its minions for future use, most likely a surprise incursion when the tunnel is finished. 
+
+The power stone currently holds the following powers: [[[astral construct]]], [[[battlesense]]], [[[null psionics field]]].
+
+**Development:** If a band of skum is met as wandering monsters, one of their number will fight for one round, and then flee to this area to retrieve the stone, using the underweed whip that all skum carry to dislodge the stone out of the ooze’s reach.
+-----
+**12. Domain of the Winged Ones**
+//As you leave the central gallery, you enter deeper, warmer caverns, slowly descending into the earth, and the water. The floor is sandier, and small insects and crustaceans crawl here and there in it. There seems to be a light, colored lights, ahead...//
+
+The increased warmth of this area and those beyond will alleviate the effects of cold water felt in area 2. [[[Survival]]] checks to acquire food can be made in all of area 11.
+
+**Hazard:** This area of the caverns, and occasionally further east, is the domain of a mutated species of stingray, adapted for the cavern depths. They produce a natural coruscation of colors that acts as a [[[hypnotic pattern]]] for those they pass by. Those that fail a DC 13 Will save will be fascinated for 2 rounds, whereupon the school will turn upon the torpid victim and attempt to sting it to death.
+
+**Creatures:** Completely blind, these cave rays follow the school leader with electrolocation, but cannot sense creatures more than 30 feet away. The school of these blind, bio-luminescent rays constantly swims this area, in a looping circle around the reefs and pillars of stone. If the lead cave ray is slain, the rest will dive down into the sand, gaining the indicated [[[Stealth]]] bonus in the silt.
+
+**[[[Stingray]]] [11] (CR ½)**
+**HP** 13
+
+**Development:** It is 50% likely that a cloaker halfbreed from area 12b) will be watching the school of cave rays, which enthrall the weird creatures. If more than 2 are killed in combat, the halfbreed will rush in and attack. If the cave rays are scattered or flee to the bottom, the halfbreed will retreat to b) and inform its partner.
+-----
