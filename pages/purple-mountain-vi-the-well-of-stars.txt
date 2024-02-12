@@ -341,3 +341,61 @@ The increased warmth of this area and those beyond will alleviate the effects of
 
 **Development:** It is 50% likely that a cloaker halfbreed from area 12b) will be watching the school of cave rays, which enthrall the weird creatures. If more than 2 are killed in combat, the halfbreed will rush in and attack. If the cave rays are scattered or flee to the bottom, the halfbreed will retreat to b) and inform its partner.
 -----
+**12a. Cave of Glyphs**
+//This wide-mouthed chamber, seemingly connected to another by a narrow fissure, is littered with fish-bones on the floor, and scratchings of some sort of language on the walls. A round, plant-like structure sits on a large, stalagmite with the top cut off, and a large cloak hangs on a spur of rock on the west wall.//
+
+The glyphs on the wall are written in Undercommon, and seem to be in three sets. The first set poses a set of questions: Will the aboleth succeed? Will the skum be loyal- they worship the one of slime, in their secret cave. Will their plan be discovered? The second set disguises a glyphic trap, detailed below. The third set poses some statements or decisions. Given an alternate plan, we should not join the foreign slave-master, but nothing seems better to fight the surface dwellers. Why do they keep the hostages? May we become like them, as well? These questions and statements will help prepare the party, or allow them leverage in negotiations with the cloakers, if possible.
+
+**Trap:** A glyphic trap has been incorporated into the glyphs written on the cave wall. As there are three sets of glyphs, the readers will have to declare that they are reading the second set to activate it. 
+
+**Symbol of Pain Trap (CR 6)**
+**Type** magic; [[[Perception]]] DC 30; [[[Disable Device]]] DC 30
+**Trigger** location; **Duration** 90 minutes; **Reset** none
+**Effect** spell effect ([[[symbol of pain]]], CL 9th; F-DC 19 save negates); multiple targets, (all targets in a 60 foot radius burst)
+
+**Creatures:** The ‘cloak’ is actually an amphibious cloaker, resting and thinking its alien thoughts, as part of the cloaker embassy to the aboleth’s project. The writings belong to it, and it is agitating for leaving, to its leader, as it does not trust the skum. That being said, it will attack any who disturb its lair, waiting to see whether they will read the runes, first. If a PC searches the ‘cloak’ it will gain surprise, and find its victim flat-footed.
+
+**[[[Cloaker]]], amphibious (CR 5)**
+Large aberration [amphibious]
+**HP** 51
+
+**Treasure:** The cloaker wears a [[[bracelet of resistance]]] +2 (as a [[[cloak of resistance]]] +2) on its tail, which will easily fit on a humanoid’s wrist. The plant-thing is a fungus container of a [[[potion of greater magic fang]]].
+
+**Development:** The fissure in the west wall leads to 12b), requiring a DC 20 [[[Escape Artist]]] check to navigate it. If the cloaker from the Wandering Monster list is still alive, it will have been alerted (and possibly affected) by the symbol trap, and will come and investigate, through the fissure or the open entryway (60/40 chance)
+-----
+**12b. Cave of Potions**
+//This deep cave has narrow fissures in each side wall, and proceeds at least another 40 feet into the cavern wall. The floor is littered with small, bulbous, mushroom-like objects, some covered lightly with sand.//
+
+The eastern fissure leads to 12b), and requires a DC 20 [[[Escape Artist]]] check to pass through. The sand is a foot deep and fairly fine.
+
+**Creatures:** Another amphibious cloaker sleeps in the fissure to the west, quite heavily, as it has ingested one of the many strange substances it has brought to the aboleth’s caves. It will wake if anything touches it, like a PC trying to crawl into the fissure, if the glyph in 12) is triggered, or if the potion fungi containing [[[liquid ice]]] is
+opened.
+
+**[[[Cloaker]]], amphibious (CR 5)**
+Large aberration [amphibious]
+**HP** 51
+
+**Treasure:** The many containers on the floor are fungi containers for substances the amphibious cloakers have brought with them. A woven seaweed net, used to transport them, can be found buried in the sand with a DC 15 [[[Perception]]] check. The 20 containers are identical, with a faint mark on it in the Undercommon tongue, indicating a number. Only the cave’s resident cloaker knows which substance applies to which number, but identical substances have identical numbers. Though a [[[detect magic]]] followed by an [[[identify]]] spell can indicate the magic potions, only a DC 15  [[[Knowledge]]] (dungeoneering) followed by a [[[Profession]]] (alchemist) check of 15 by the same examiner can identify the sealed containers of alchemical substances. A single DC 10 [[[Profession]]] (alchemist) check can identify opened containers, whether they are in usable form or not. The substances usable after opening  are marked with *. Without [[[detect magic]]], PCs taking a container will get one randomly. (Roll d20)
+
+||~ Roll||~  Description||
+||1 ||[[[Alkali flask]]]||
+||2|| [[[Marker dye]]]||
+||3 ||[[[Alkali salt]]]||
+||4 ||[[[Ooze grease]]]||
+||5 ||[[[Shadowcloy]]]||
+||6 ||[[[Stonechipper salve]]]||
+||7 ||[[[philter of love]]]||
+||8 ||[[[potion of gaseous form]]]-causes the user to resemble an oil slick.||
+||9||[[[oil of daylight]]]||
+||10-12 ||3 containers of a cloaker intoxicant identical to [[[shiver]]], appearing as a green gel.||
+||13-14|| 2 containers [[[warpaint of the terrible visage]]]||
+||15-16 ||2 [[[potion of cure moderate wounds]]]||
+||17-18 ||2 [[[vial of liquid ice]]]-slightly cold to the touch. When opened, this material will create a 5’ diameter sphere of ice, in addition to the listed effects.||
+||19-20 ||2 [[[potion of magic fang]]]||
+
+**Development:** The party could conceivably hole up here for a while, as the other cloakers and half-breeds were extremely reluctant to bother the resident aberration, who was unpredictable even by cloaker standards. No wandering monster rolls will made while the party stays here.
+-----
+**12c. Half-breed Hideout**
+//The southwest end of the huge cave complex splits into two low-ceilinged spurs; the leftmost seems to have a humming or growling sound coming from it, the rightmost bears a flickering light, as though from a campfire, here in the lightless depths underwater, under the earth.//
+
+Even if there is only one cloaker/ray halfbreed in the cave, it will be grumbling and complaining, making quite a racket, giving a +1 bonus to [[[Stealth]]] attempts to enter its or the ambassador’s cave.
