@@ -399,3 +399,138 @@ Large aberration [amphibious]
 //The southwest end of the huge cave complex splits into two low-ceilinged spurs; the leftmost seems to have a humming or growling sound coming from it, the rightmost bears a flickering light, as though from a campfire, here in the lightless depths underwater, under the earth.//
 
 Even if there is only one cloaker/ray halfbreed in the cave, it will be grumbling and complaining, making quite a racket, giving a +1 bonus to [[[Stealth]]] attempts to enter its or the ambassador’s cave.
+
+**Creatures:** This nondescript cave will have one (or two, if the other was not encountered as a wandering monster, or met in Area 11) cloaker/ray halfbreeds, bodyguards to the cloaker ambassador. They are less than attentive, and rather bored, as evidenced by their presence in area 11 and on the wandering monster table. One will rush to physically attack, while the other will moan a fear effect.
+
+**[[[Cloaker, Halfbreeds]]] (CR 5)**
+**HP** 51
+
+**Development:** The only other thing in the cave is a underweed-woven basket of crabs, eaten down to the shells. The basket is obviously of humanoid manufacture, made and supplied by dark creepers at their overlords’ behest.
+-----
+**12d. Cloaker Ambassador’s Cave**
+//A short distance into this winding passage, you come across two steel tridents, with decorative brass points, stuck haft first into the stony floor. Between them is a small fire, burning at the bottom of a subterranean, submerged passage.//
+
+The ‘fire’ is an application of a [[[continuous flame]]] spell, from the ambassador’s wand. The tridents are symbols of protection from the skum, who are trying to woo the cloakers to their cause. There is a second set of tridents and a flame just before the end chamber, creating dim illumination, ideal for the ambassador to practice shadow shifting.
+
+**Creatures:** The cloaker ambassador, a wily old cloaker (Wis 18) is ensconced here, considering the skum/aboleth position. It will use its shadow shift powers if intruded upon, starting with mirror image of multiple cloakers, and then a silent image of a stone sealing the cave. It will moan to unnerve, and try to keep and kill them all, knowing that humanoids carry interesting magic.
+
+**[[[Cloaker]]], Amphibious (CR 5)**
+Large aberration [amphibious]
+**HP** 51
+**Wis** 18
+
+**Treasure:** The ambassador has [[[adamantine]]] claw-tips that can serve as arrow- or bolt-heads (10 for 60 gp each) and, at the southern end of its sleeping area, a strange
+crystalline device which stores messages as a [[[magic mouth]]] spell, each facet of the 2-foot high hourglass-shaped object holding a message, up to 250 words. Touching the facet plays the message, all recorded in Undercommon. (See Development) In a heap in the corner beside it are a pile of crudely carved idols, each about a foot tall; “gifts” from the aboleth’s minions. All are about 3 pounds; 4 are of pure [[[porphyrite]]] (counting as clubs with the broken condition), 5 are of crudely shaped obsidian cloakers (50 gp each), and another 3 are human-made, gold and silver statues of noble humans,
+recognizable with a DC 15 [[[Knowledge]]] (nobility) check as members of a surface court of the GM’s choice; worth 250 gp each.
+
+**Development:** The messages, nearly 1 hundred of them and 1 minute long each, are in harshly accented Undercommon, the observations and musings of the cloaker ambassador. The following relevant information can be learned, randomly, by touching various facets, roll d12:
+
+||~ Roll||~  Information||
+||1 ||An aboleth has taken over these caverns, a very ambitious creature who wants to unite the underworld. Its powers of persuasion and control are almost irresistible. Full monster knowledge on aboleth.||
+||2 ||The ‘slimy one’ is served by the ‘skum’, ulatkini servitors; nearly 30 of them. Full monster knowledge on skum.||
+||3 ||The skum have a secret shrine for some kind of religious worship, in the NW corner of this cavern.||
+||4 ||The aboleth is digging into the earth, for some unknown reason.||
+||5 ||The skum keep surface slaves in a prison to the north.||
+||6 ||A description (map) of Areas 1, 2 and 3 on level 7 of Purple Mountain.||
+||7 ||A full monster knowledge check of skum and aboleth.||
+||8-12|| The listener, whether they understand Undercommon or not, must make a DC 15 Will save or take 1 point of Wis damage due to the disturbing mutterings of the cloaker.||
+
+If an information point is rolled twice, the facet contains innocuous commentary on the cloaker’s environment and companions.
+-----
+**13. Vaults of Emptiness**
+//As you enter this seemingly deserted section of the underwater caverns, you find that it is dark, cold and devoid of inhabitants, even the ever-present cave fish.//
+
+As you enter this section of the underwater caverns, [you can hear a faint thrumming noise (DC 15 [[[Perception]]] check) coming from the far corner and] [notice a few odd claw-tracks in the sand; (DC 15 [[[Survival]]]).
+
+If the party is searching the cavern areas on the north side of the larger cavern, one of the following will be found by the highest Perception roll:
+
+* A pile of rusty daggers, remnant of the final surrender of the dark folk.
+* An inscription in Dark Folk reading, “The Hidden God Awaits”
+* An ulat-kini [[[slime-herder whistle]]].
+* A crude, tiny statue of a duergar, one of the kelpie’s, worth 10 gp.
+* An empty potion bottle with the head of a medusa engraved on it.
+* The small skull of a human baby with fish-like features...
+-----
+**13a. The Crystal Geode**
+//In the center of this uncanny, boxlike cavern is a huge, egglike geode resting in the sand.//
+
+[If light sources are present]
+//Part of the southern end glistens like a crystal globe.//
+
+Examining the geode from a distance requires a DC 15 [[[Perception]]] to notice that the ‘crystal end’ is some sort of gelid creature, a [[[crystal ooze]]]. In 1d12 hours, another ulat-kini will arrive and replace the occupant from 13b). A DC 18 [[[Survival]]] (tracking) check can note scanty, covered tracks made by aquatic beings touching the cave floor at different points here.
+
+**Creature:** The flattened ooze covers the entrance to the shrine proper, and is normally accessed by blowing a slime-herder whistle. The ooze is well conditioned and fed, so it is as obedient as a mindless glob can be- though it will attack and eat any who do not follow procedure.
+
+**[[[Crystal Ooze]]] (CR 4)
+**HP** 50
+-----
+**13b. Shrine of the Ulat-Kini**
+//You enter a roughly cubical chamber dominated by a conical platform made of a stalactite thrust into the floor. Upon it, rocking back and forth and chanting in a burbling tongue, is a green humanoid, both fishlike and froglike, eyes closed and wearing several necklaces with strange pendants.//
+
+A curtain of underweed hangs in the natural opening into the next chamber.
+
+**Creatures:** The chanting humanoid is, of course, a skum warrior, part of the secret cult that is attempting to worship The Hidden God. The skum will offer no resistance, being effectively helpless, and in a trance. If the PCs used a [[[slime-herder whistle]]] to enter, the crystal ooze will cover the opening again, as the chamber is occupied
+in 24-hour shifts. 
+
+**[[[Skum]]] (CR 2)**
+**HP** 20
+
+**Treasure:** The necklaces worn by the cultist are handed off every ‘shift’ and include: a [[[juju necklace]]] (blindness), a [[[slime-herder whistle]]], and a capsule of [[[green slime]]] on a wire.
+
+**Development:** As noted above, another ulat-kini cultist will arrive from Area 15 in 1d12 hours to take a new ‘shift’ of chanting in a trance. If, for some reason, Blib-Doloth discovers this place, it is likely to start a civil war in the small skum colony.
+-----
+**13c. Altar to the Hidden God**
+//The chamber beyond the week curtain is dominated by a stone platform, dragged here from elsewhere, doubtless, upon which stands a curious figure. It resembles a vague humanoid, bright green, three feet high, with arms straight out from its sides. It wears a rough crown that looks like gold. These colors can be seen even by darkvision users, as many tiny, fluorescent fish swim about. Many of them lazily take bites from object on the chamber floor, evidently pieces of rotting meat. Broken bits of metal and stone are also among this litter, which forms a ring around the statue’s base.//
+
+The fish are harmless, attracted by the offerings of meat and brought here by the strange whims of the ulat-kini. The offerings are part of the skum’s primitive ritual, based on the origin of the statue (see Development) that many in the skum colony are attempting to worship. A DC 30 check of [[[Knowledge]]] (religion) will identify the
+figure as a representation of a being called ‘The Hidden God’, but will likely just leave an uneasy feeling...
+
+**Hazard:** The ‘green statue’ is actually a glass container for a quantity of green slime, what is left of the discoverer of the gold crown. Close examination and a DC 20 [[[Knowledge]]] (dungeoneering) check will reveal that it is, indeed, [[[green slime]]]. Failing that check by more than five will result in the statue/container being disturbed. Molesting the statue in any way could have the following effects:
+
+* **Disturbing the statue by touch:** Dexterity check -2.
+* **Trying to take the crown from the statue:** DC 16 [[[Sleight of Hand]]] check.
+* **Firing a missile weapon at the statue:** Spray green slime in a 15’ radius.
+* **Hitting the statue with a melee weapon:** Striker automatically covered in green slime, armor takes 2d6 damage, see below.
+
+If a Dex or [[[Sleight of Hand]]] check fails, the statue will topple, green slime will be released into the water, floating about. Those in the vicinity will be ‘attacked’ as a melee attack +8. If the container is destroyed, the attack bonus becomes +12. Those who come into contact with the slime deal with it as a hazard.
+
+**Creatures:** The fish, obviously, are harmless, and could be used as a food source, in a pinch. If the slime is released, they will all be consumed, along with the offerings, and the slime will double in size. 
+
+**Treasure:** The destroyed offerings are of small statuettes, weapons, food and the like, all worthless. The crown on the statue’s head is a [[[minor crown of blasting]]], stolen from the Domain of the Hidden God and subsequently cursed. The curses attached to it are as follows: for it to function, its user must destroy 100 gp worth of treasure a day; it cannot work in direct sunlight; and there is a 5% chance per day, non-cumulative, that the owner will turn into green slime. The crown itself is immune to the effects of green slime, as is its wearer.
+
+**Development:** The destruction of the statue will arouse the cultist in 13b from his trance, and, upon discovering his prospective deity destroyed, will attack with tooth and claw with a +2 morale bonus. The curse of the crown can be lifted by returning the item to Area 4; [[[Remove curse]]] and similar magic works, too.
+-----
+**14. Stockade of the Miserable**
+//You can taste, or perhaps smell a cloudy miasma in the water, a tinge of filth, pain and desperation, at the mouth of this tunnel. A wavering but visible light comes from ahead.//
+
+This is a prison area, lit by a continual flame in the far corner, dank and dim. The prisoners are kept in two areas of air (marked ‘A’ in the map) which is the bottom of a vent-tunnel from Outside Area 7 on Level 7 of Purple Mountain. The chamber rises up sharply here to meet the small pocket of breathable air. The food supply for the prisoners is a cluster of barnacle-like growths that grow around a semi-volcanic vent near the cave-prison entrance (V) which gives of a trickle of mineral-laden ‘smoke’. As such, the ‘prison’ is not visible until the cloud is cleared, even to darkvision.
+
+**Creatures:** This is where the aboleth keeps interesting prisoners gathered by sorties to the dry level, and breeding stock for the small colony. The prisoners were mostly curious attenders of the Well of Stars. They are guarded at the moment by the sergeant of the skum forces, Blib-Doloth, a deadly soulknife, and two of his minions. The minions wield wands of daze (20 charges each, Will DC 11) of a set of 4 that hang in a rack on the east wall. These are used to pacify the ‘mothers of the race’ if they attempt any escape or self-harm. If one is very recalcitrant, she is given a mucus-pellet and taken to the Master in Area 16.
+
+**[[[Blib-Doloth]]] (CR 4)**
+**HP** 47
+
+**[[[Skum]] [2] (CR 2)**
+**HP** 20
+**[[[Duergar]]] [4] (CR 1/3)**
+**HP** 8
+
+**Human, NPCs [Prisoners] (CR varies)**
+**HP** varies
+
+The prisoners consist of: 6 female humans (1 Acolyte of Linium [Circula], 4 pilgrims under her guidance [Wend, Jula, Merel, Dorothea], 1 Wanderer minstrel, [Jocoby] .
+
+All of these prisoners are pregnant with the progeny of the ulat-kini, and are watched very carefully as a result. 
+
+and
+
+**4 female duergar (psionic type):** So far, these dour dwarves have not become pregnant, and they realize that this may mean their deaths. They desperately want to return to their band deeper in the mountain. 
+
+Also kept here is a hostage of the pech workers at Area 16, their child, Xklerb. It has stats as an adult, but cannot use any of their spell-like abilities. None of the prisoners have any possessions.
+
+* Note that if Blib-Doloth has been alerted by the kelpie sentries, he will be in Area 15.
+
+**Treasure: Apart from the possessions of the guards, there will be at least [[[wand-of-daze|wands of daze]]] [2] on the wall-rack, along with 50 feet of spider-silk rope looped
+around the storage pegs, used to tie prisoners. 
+
+**Development:** If the kelpies alert Blib-Doloth to the party’s presence, they will meet an ambush within 4d4 turns. This will be 5 skum, subtracted from Area 15, just like a wandering monster group. Any survivors will report back to Blib-Doloth, who will gain a +2 circumstance bonus on initiative when they do finally meet. If the prisoners are freed, the skum-carrying humans will fatalistically volunteer to join in the final attack. They can give full Bestiary information about the skum and aboleth, due to Jocoby’s bardic knowledge and their group experience. The duergar and the immature pech are another story. They will have to be convinced (DC 22 [[[Diplomacy]]] or [[[Intimidate]]]) to join in any subsequent attack rather than just fleeing. If convinced, they will offer their services (access to their stats and abilities) for the next hour of game-time.
