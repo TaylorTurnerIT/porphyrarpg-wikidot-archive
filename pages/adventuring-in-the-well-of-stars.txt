@@ -1,0 +1,32 @@
+title:Adventuring In The Well Of Stars
+**Appendix I: Adventuring In the Well of Stars**
+Land-based creatures can have considerable difficulty when fighting in water. Water affects a creature’s attack rolls, damage, and movement. In some cases a creature’s opponents might get a bonus on attacks. The effects are summarized on the table below. They apply whenever a character is swimming, walking in chest-deep water, or walking along the bottom of a body of water.
+
+**Ranged Attacks:** Thrown weapons are ineffective underwater, unless the weapon is specially constructed and the user is trained specially in their use. Attacks with other ranged weapons suffer a -2 penalty for every 5 feet of distance underwater- though underwater crossbows are an exception.
+
+||~ Condition||||~ Attack/Damage|||~  ||
+||Condition ||S or B|| P ||Movement ||Off Balance^^1^^||
+||[[[Freedom of movement]]]|| normal/normal ||normal/normal|| normal ||no||
+||Has a swim speed ||–2/half|| normal|| normal|| no||
+||Successful [[[Athletics]]] check|| –2/half^^2^^|| normal ||quarter or half^^3^^|| no||
+||Firm footing^^4^^|| –2/half^^2^^|| normal|| half|| no||
+||None of the above ||–2/half^^2^^ ||–2/half ||normal|| yes||
+||||||||||^^1^^ Creatures flailing about in the water (usually because they failed their [[[Athletics]]] checks) have a hard time fighting effectively. An off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it.||
+||||||||||^^2^^ A creature without freedom of movement effects or a swim speed makes grapple checks underwater at a –2 penalty, but deals damage normally when grappling.||
+||||||||||^^3^^ A successful [[[Athletics]]] check lets a creature move one-quarter its speed as a move action or one-half its speed as a full-round action.||
+||||||||||^^4^^ Creatures have firm footing when walking along the bottom, braced against a ship’s hull, or the like. A creature can only walk along the bottom if it wears or carries enough gear to weigh itself down: at least 16 pounds for Medium creatures, twice that for each size category larger than Medium, and half that for each size category smaller than Medium.||
+
+**Threatened Areas:** Note that combat while swimming is in a three-dimensional environment, effectively putting a combatant in the center of a 26-zone cube. This can increase the number of threatened areas a character or monster controls, and thus, attacks of opportunity. Swimming characters and monsters also many ‘stack up’ vertically, so that a 10 ft. square tunnel can hold 4 combatants ‘swimming on top of each other’ rather than 2, with another behind them, out of combat.
+
+**Unusual Maneuvers:** In a three-dimensional, mobile arena, certain unusual combat maneuvers can be attempted, and certain others would not work. Trip, for example, only works on combatants in a ‘Firm Footing’ situation. The Sunder maneuver would only be effective on a shield or suit of armor, as not momentum could be built up to shatter a smaller weapon. New maneuvers may include the Dive maneuver, similar to a Charge; a DC 20 [[[Acrobatics]]] check will result in -2 AC, but +2 to hit, damage and initiative. A Swim Under maneuver may also be applicable, whereby drawing an Attack of Opportunity and passing a DC 20 [[[Athletics]]] check allows the performer to attack from behind, at a flat-footed target with no shield bonus, if applicable. For the GM, a player should ASK to perform these maneuvers, or observe them being done by an aquatic opponent, before they know that they can be performed.
+
+**Affecting Items:** Most weapons will not be submerged long enough to be damaged, but many will not work anyway, like bows or slings. Potions can be consumed due to the mechanics of the magic helms the PCs have, and most other magic items (that do not use fire) work much the same. Wondrous Items will have to be examined on a case-by-case basis; magic dusts, for example, would not function under water. Material components for spellcasters may be another story. The GM will have to decide, perhaps by examining the material components listed, whether the spell will work under water or not- and may decide to ignore the issue.
+
+**Elemental Effects:** Fire magic creates steam; the caster takes 1 pt of damage per spell level, no save. Electrical attacks increase the area of effect by +1/2, affecting the caster for ½ damage, ¼ on saves. . Sonic attacks also increase area of effect, but do not damage the caster. Acid attacks are ineffective, unless “swallowed” or grappled. Cold attacks may create ice structures that obscure movement or vision, at the GM’s discretion
+
+**Further Conditions:** These conditions may apply in The Well of Stars, as well.
+* No ‘prone’ condition, now are ‘disoriented’; -4 to attacks, no ranged attacks, +4 AC vs. ranged, -4 AC to melee attacks. To right oneself takes a move action, provoking attacks of opportunity.
+* A [[[Acrobatics]]] speed adds +1/4 to your swim speed, with a DC 15 [[[Acrobatics]]] check. 
+• [[[Perception]]] checks are +2/+5 to DC in murky or dark water.
+• **Stealth:** You can ‘scuttle from sight’ as a full-round action -5 [[[Stealth]]] check, disappearing from plain view.
+• **Survival:** Tracking a wake is a +5 penalty.
