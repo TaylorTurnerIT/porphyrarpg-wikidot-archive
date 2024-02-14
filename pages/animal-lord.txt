@@ -10,10 +10,7 @@ Animal lords are a kind of lesser god or pow­erful spirit, a totemic incarnatio
 **Class Skills**
 The animal lord’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Handle Animal]]] (Wis/Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (nature) (Int), [[[Perception]]] (Wis), [[[Ride]]] (Dex), [[[Sap]]] (Str), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis). 
 **Skill Ranks per Level:** 6 + Int modifier. 
-
 -----
-**Class Features**
-These are all the class features of the animal lord. 
 **Table: Animal Lord**
 ||~ Level||~ BAB||~  Fort||~ Ref||~ Will||~ AC Bonus||~ Special ||
 || 1st || +1 || +2 || +2 || +0 || +0 || Animal family, animal senses ||
@@ -36,6 +33,9 @@ These are all the class features of the animal lord.
 ||18th || +18|| +11 || +11 || +6 || +4 || 4th native terrain, combat style feat ||
 ||19th || +19|| +11 || +11 || +6 || +4 || Natural attack boost (adamantine) ||
 ||20th || +20|| +12 || +12 || +6 || +5 || Animal gift (at will)||
+
+**Class Features**
+These are all the class features of the animal lord. 
  
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial, and natural). 
 
