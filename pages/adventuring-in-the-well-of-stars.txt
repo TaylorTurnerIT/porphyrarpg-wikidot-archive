@@ -4,7 +4,7 @@ Land-based creatures can have considerable difficulty when fighting in water. Wa
 
 **Ranged Attacks:** Thrown weapons are ineffective underwater, unless the weapon is specially constructed and the user is trained specially in their use. Attacks with other ranged weapons suffer a -2 penalty for every 5 feet of distance underwater- though underwater crossbows are an exception.
 
-||~ Condition||||~ Attack/Damage|||~  ||
+||~ Condition||||~ Attack/Damage||||~  ||
 ||Condition ||S or B|| P ||Movement ||Off Balance^^1^^||
 ||[[[Freedom of movement]]]|| normal/normal ||normal/normal|| normal ||no||
 ||Has a swim speed ||–2/half|| normal|| normal|| no||
