@@ -27,6 +27,6 @@ Land-based creatures can have considerable difficulty when fighting in water. Wa
 **Further Conditions:** These conditions may apply in The Well of Stars, as well.
 * No ‘prone’ condition, now are ‘disoriented’; -4 to attacks, no ranged attacks, +4 AC vs. ranged, -4 AC to melee attacks. To right oneself takes a move action, provoking attacks of opportunity.
 * A [[[Acrobatics]]] speed adds +1/4 to your swim speed, with a DC 15 [[[Acrobatics]]] check. 
-• [[[Perception]]] checks are +2/+5 to DC in murky or dark water.
-• **Stealth:** You can ‘scuttle from sight’ as a full-round action -5 [[[Stealth]]] check, disappearing from plain view.
-• **Survival:** Tracking a wake is a +5 penalty.
+* [[[Perception]]] checks are +2/+5 to DC in murky or dark water.
+* **Stealth:** You can ‘scuttle from sight’ as a full-round action -5 [[[Stealth]]] check, disappearing from plain view.
+* **Survival:** Tracking a wake is a +5 penalty.
