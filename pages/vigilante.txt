@@ -65,3 +65,11 @@ darkness, as if the target were invalid or did not exist.
 > **(Precision)** A **stalker** gains an ability called hidden strike, which allows him to deal an extra 1d8 points of precision damage on melee attacks (or ranged attacks from within 30 feet) against foes who are unaware of your presence, who consider him an ally, or who are made flat-footed by startling appearance. This extra damage increases by 1d8 at 3rd level and every 2 vigilante levels thereafter. A stalker vigilante can also deal hidden strike damage to a target that he is flanking or that is denied its Dexterity bonus to AC, but in these cases, the damage dice are reduced to d4s. A stalker can deal hidden strike damage against targets with concealment (but not total concealment).
 
 Once this choice is made, it can’t be changed. While many vigilante talents are usable by both specializations, some are unique to each specialization. A stalker vigilante can apply only one talent to a given hidden strike, and only when that hidden strike is dealt against a foe that is unaware of the stalker vigilante’s presence (or who considers him an ally), unless otherwise noted.
+
+**Vigilante Talent (Cha):** Starting at 2nd level and every 2 levels thereafter, you gain a  vigilante talent. Unless otherwise noted, a talent can be selected only once. Some talents require you to meet prerequisites before they can be chosen, such as possessing another vigilante talent, possessing a particular specialization, or attaining a minimum level. Once a talent has been selected, it can’t be changed.
+
+If you use any of these talents while in your social identity, you must succeed at a [[[Deception]]] check against the [[[Perception]]] checks of all onlookers (without the +20 circumstance bonus from seamless guise) or the onlookers will realize that you are more than your social identity appears to be and perhaps discover the social and vigilante identities are one and the same. If a talent calls for a saving throw, the DC for that save is equal to 10 + 1/2 your class level + the vigilante’s Charisma modifier, unless stated otherwise.
+
+[[module ListPages category="*" order="title" perPage="250" tag="vigilante-talent" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
