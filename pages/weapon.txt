@@ -11,6 +11,8 @@ Weapons are grouped into several interlocking sets of categories. These categori
 
 **Gaining Proficiency:** If you are not proficient in a weapon, you may spend 2 skill points to gain proficiency in an unarmed attack or single simple weapon of your choice, 4 points for a martial weapon, and 6 points for an exotic weapon.
 
+* **Banking Skill Points:** If a PC wants to gain proficiency in a weapon and cannot afford the skill point expenditure, they can "bank" skill points over the course of a level until they can afford the skill point expenditure to gain proficiency.
+
 **Melee and Ranged Weapons:** Melee weapons are used for making melee attacks, though some of them can be thrown as well. Ranged weapons are thrown weapons or projectile weapons that are not effective in melee.
 
 **Reach Weapons:** A reach weapon is a melee weapon that allows its wielder to strike at targets that aren’t adjacent to you. Most reach weapons double the wielder’s natural reach, meaning that a typical Medium wielder of such a weapon can attack a creature 10 feet away, but not a creature in an adjacent square.
