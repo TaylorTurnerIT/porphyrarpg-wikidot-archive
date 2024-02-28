@@ -2,3 +2,7 @@ title:Hide In Plain Sight
 **Hide in Plain Sight (Ex)**You can select a single terrain from the ranger’s favored terrain list. You are a master at hiding in that terrain, and while within that terrain, you can use the [[[Stealth]]] skill to hide, even while being observed.
 
 **Special:** You may take this advanced talent more than once, each time selecting a different terrain from the favored terrain list.
+-----
+**Vigilante Talent**
+
+**Hide in Plain Sight (Ex; stalker):** You can use [[[Stealth]]] to hide even when being observed. As long as you are within 10 feet of dim light (your own shadow doesn’t count), you can hide without anything to actually hide behind. Only a stalker vigilante of at least 8th level can select this talent.
