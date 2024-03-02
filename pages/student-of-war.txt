@@ -1,0 +1,40 @@
+title:Student Of War
+**Student of War**
+To hear most warriors talk, battles are won by heart and grit, by sharp iron and mighty thews. Yet the student of war knows that the key to victory is the mind behind the mettle, the training that guides the blade, and the knowledge of when and where to strike.
+**Role:** Armed with knowledge and hardened by constant drill and practice, the student of war fills her repertoire with tricks and techniques designed to exploit every weakness and negate every advantage of her studied foes.
+
+**Hit Die:** d10.
+**Starting Gold:** 175 gp average
+
+**Class Skills**
+The student of war’s class skills (and the key ability for each) are [[[Athletics]]] (Str), [[[Disable Device]]] (Dex), [[[Handle Animal]]] (Cha), [[[Intimidate]]] (Cha), [[[Knowledge]]] (all) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), and [[[Survival]]] (Wis).
+**Skill Ranks Per Level:** 4 + Int modifier.
+
+**Table - Student of War**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||
+||1st||+1||+2||+0||+0||Bonus feat, student of battle||
+||2nd||+2||+3||+0||+0||Bonus feat, mind over metal||
+||3rd||+3||+3||+1||+1||Armor training||
+||4th||+4||+4||+1||+1||Anticipate||
+||5th||+5||+4||+1||+1||Know your enemy +1||
+||6th||+6||+5||+2||+2||Bonus feat||
+||7th||+7||+5||+2||+2||Armor training||
+||8th||+8||+6||+2||+2||Telling blow||
+||9th||+9||+6||+3||+3||Know your enemy +2 (swift stance)||
+||10th||+10||+7||+3||+3||Bonus feat||
+||11th||+11||+7||+3||+3||Armor training||
+||12th||+12||+8||+4||+4||Nemesis||
+||13th||+13||+8||+4||+4||Know your enemy +3 (swift identify)||
+||14th||+14||+9||+4||+4||Bonus feat||
+||15th||+15||+9||+5||+5||Armor training||
+||16th||+16||+10||+5||+5||Deadly blow||
+||17th||+17||+10||+5||+5||Know your enemy +4||
+||18th||+18||+11||+6||+6||Bonus feat||
+||19th||+19||+11||+6||+6||Armor mastery||
+||20th||+20||+12||+6||+6||Target Mastery||
+
+**Class Features**
+The following are class features of the student of war.
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martials), armor (heavy, light, and medium), and shields (not including tower shields).
+**Bonus Feats:** At 1st level, 2nd level, and every four levels thereafter, you gain a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat or Teamwork feats. You may count your class level as fighter class levels for the purpose of meeting the prerequisites for feat selection. 
+Upon reaching 6th level, and every eight levels thereafter (14th, 18th), you can choose to learn a new bonus feat in place of a bonus feat you have already learned. In effect, you lose the bonus feat in exchange for the new one. The old feat cannot be one that was used as a prerequisite for another feat, prestige class, or other ability. You can only change one feat at any given level and must choose whether or not to swap the feat at the time you gain a new bonus feat for the level.
