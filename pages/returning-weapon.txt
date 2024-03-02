@@ -12,3 +12,5 @@ Conjuration [teleportation]
 
 For the duration of the spell, the target weapon acts as if it had the [[[returning]]] weapon special ability. This spell can be used as the prerequisite for the [[[returning]]] weapon
 special ability.
+------------------------------------------
+**Returning Weapon (Ex):** You have a signature type of thrown weapon that returns to him. Choose a type of thrown weapon, such as throwing axes. Whenever you use that type of weapon, it automatically returns as if it had the [[[returning]]] property. At 14th level, if you chose a type of thrown weapon that is treated as ammunition, such as shuriken, and buys a set of 50 magic ammunition of that type, you automatically replenishes them at no cost and never runs out. If he chose a non-ammunition thrown weapon instead, you can apply the magical properties of the first weapon you throw in a round to any nonmagical thrown weapons of that type you throw that round. This allows you to make a full attack with the benefits of your magical thrown weapon, even though it only returns next round.
