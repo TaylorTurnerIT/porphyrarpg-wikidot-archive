@@ -1,0 +1,15 @@
+title:Otyugh Bloodline
+**Otyugh Bloodline**
+To merely have survived a plague is one thing, but certain lucky (or unlucky) individuals have survived the dreaded filth fever of the aberrant and horrid otyugh, the infamous scavengers of the underworld. Their understandable ability to carry disease and stay immune to it in all forms, letting it fester and grow within its cells, has been known to produce long-term effects in those humanoids who recover from its contagion naturally. Some individuals spontaneously begin to emulate the vile creatures, and become sickeningly powerful as a result.
+
+**Class Skill:** [[[Survival]]]
+**Bonus Spells:** [[[ray of sickening]]] (3rd), [[[pox pustules]]] (5th), [[[contagion]]] (7th), [[[black tentacles]]] (9th), [[[greater contagion]]] (11th), [[[epidemic]]] (13th), [[[plague storm]]] (15th), [[[antipathy]]] (17th), [[[regenerate]]] (19th)
+**Bonus Feats:** [[[Great Fortitude]]], [[[Improved Grapple]]], [[[Spell Focus]]] (necromancy), [[[Toughness]]], [[[Weapon Focus]]], [[[Sickening Spell]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]).
+**Bloodline Arcana:** Whenever you cast a spell of the necromancy [disease] school, you can increase the save DC by +1.
+**Bloodline Powers:** As you grow in power, so does your attraction for the filthy, disgusting, and stenchful. To your altered senses, they offer experiences that you find irresistible.
+* **Offal Touch (Ex):** Starting at 1st level, you can make a melee touch attack as a standard action that causes a living creature to become sickened for a number of rounds equal to ½ your sorcerer level (minimum 1). If you touch a sickened creature with this ability, it may contract filth fever. You can use this ability a number of times a day equal to 3+ your Charisma modifier.
+ * **Disease (Ex):** //Filth fever:// Touch a sickened creature; save Fortitude DC 10 + Cha + ½ sorcerer level; onset 1 day; frequency 1/day; effect 1 Dex damage and 1 Con damage; cure 1 save.
+* **At Home in Filth (Ex):** At 3rd level, you become completely immune to all diseases, except magical ones, for which you gain a bonus to your saving throw equal to your level.
+* **Otyugh Senses (Ex):** At 9th level you begin to physically change to resemble an otyugh. Large, inhuman eyes appear at odd locations on your head and body, as well as pores for detecting scents. You gain the [[[scent]]] and [[[all-around vision]]] ability.
+* **Aberrant Mutation (Ex):** At 15th level, the changes in your physiology become even more apparent; you gain an extra limb, your choice of arm or leg. An extra leg increases speed by 10 feet and CMD by +2. An extra arm permits a further magic ring slot, reach +5 ft. and possible use of the [[[Multiattack]]] monster feat.
+* **Carrion-Prince (Ex):** At 20th level, you are a complete amalgam of humanoid and horror. All of your attacks, magic or otherwise, are infused with disease as above, with an onset period of 1d3 rounds. You are immune to magical disease or acid, and you attract a court of otyughs to your lair equal to your Charisma modifier.
