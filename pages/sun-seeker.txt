@@ -1,0 +1,37 @@
+title:Sun Seeker (Dwarf only)
+**Sun Seeker**
+Dwarf heroes of old were called sun seekers after the greatest epic quest they every undertook. Today, a hero taking up the title of sun seeker is calling out his intent to restore the lost glories of the dwarves.
+
+**Role:** Sun seekers are tunnel warriors and questers, leading parties of explorers to find and liberate the dwarf citadels of old.
+**Race:** Dwarf or Adopted social trait for dwarfs.
+
+**Hit Die:** d10.
+**Starting Gold:** 175 gp average
+
+**Class Skills**
+The sun seeker’s class skills (and the key ability for each skill) are [[[Athletics]]] (Str), [[[Handle Animal]]] (Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (nobility) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Scrutiny]]] (Int/Wis), [[[Spellcraft]]] (Int), [[[Stealth]]] (Dex), and [[[Survival]]] (Wis).
+**Skill Ranks at Each Level:** 6 + Int modifier.
+
+**Table - Sun Seeker**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||~ Spells per Day||
+||||||||||||~ ||~ 1||~ 2||~ 3||~ 4||
+||1st||+1||+2||+2||+0||1st favored enemy, track, wild empathy||—||—||—||—||
+||2nd||+2||+3||+3||+0||Find citadel||—||—||—||—||
+||3rd||+3||+3||+3||+1||Ancestral allies , Endurance||—||—||—||—||
+||4th||+4||+4||+4||+1||Rune-carved armor||0||—||—||—||
+|| 5th||+5||+4||+4||+1||2nd favored enemy, ancestral weapon +1d6|| 1||—||—||—||
+||6th||+6||+5||+5||+2||Commune 1/week||1||—||—||—||
+||7th||+7||+5||+5||+2||Dwarven armor training||1||0||—||—||
+||8th||+8||+6||+6||+2||Swift tracker||1||1||—||—||
+||9th||+9||+6||+6||+3||Darkvision||2||1||—||—||
+||10th||+10||+7||+7||+3||3rd favored enemy, ancestral weapon +2d6||2||1||0||—||
+||11th||+11||+7||+7||+3||Quarry||2||1||1||—||
+||12th||+12||+8||+8||+4||Camouflage, commune (2/week)||2||2||1||—||
+||13th||+13||+8||+8||+4||3rd favored terrain, Runes of resistance||3||2||1||0||
+||14th||+14||+9||+9||+4||See in Blackness||3|| 2||1||1||
+||15th||+15||+9||+9||+5||4th favored enemy, ancestral weapon +3d6||3||2||2||1||
+||16th||+16||+10||+10||+5||Paths of the ancients||3||3||2||1||
+||17th||+17||+10||+10||+5||Stalwart||4||3||2||1||
+||18th||+18||+11||+11||+6||Call to arms, commune (3/week)||4||3||2||2||
+||19th||+19||+11||+11||+6||Improved quarry||4||3||3||2||
+||20th||+20||+12||+12||+6||5th favored enemy, ancestral weapon +4d6, master hunter||4||4||3||3||
