@@ -41,6 +41,10 @@ These are all the class features of the assassin.
 
 **Secret Training (Ex):** At 1st level, an assassin must select a secret in which he is being trained. Each secret has a number of class skills, a skill bonus, and often adds to the utility of a skill. At higher levels, secrets also confer special class features on their members, (see the [[[assassin-secrets|assassin’s secrets]]] class feature). 
 
+[[module ListPages category="*" order="title" perPage="250" tag="assassin-secret" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Sneak Attack (Ex, precision damage):** If a assassin can catch an opponent who is unable to defend himself effectively from his attack, he can strike a vital spot for extra damage. 
 
 The assassin’s attack deals extra damage anytime his target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the assassin flanks his target. This extra damage is 1d6 at 1st level, and increases by 1d6 every two assassin levels thereafter. Should the assassin score a critical hit with a sneak attack, this extra damage is not multiplied. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
