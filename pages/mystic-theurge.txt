@@ -58,8 +58,7 @@ You may know any number of spells. You must choose and prepare your spells ahead
 **Mystic Ties:** At first level, you must choose one mystic tie. Each choice confers certain class abilities of the cleric or wizard class. You use these abilities as if they were clerics and wizards of your mystic theurge level.
 * **Mystic Bond:** You gain the magic bond class ability of the [[[wizard]]]. If choosing a bonded object, the object can be a [[[icon of faith]]] (in addition to the normal options).
 * **Mystic Channel:** You gain the channel energy and spontaneous casting class abilities of the cleric.You must select a faith to pick this mystic tie. If you decide to channel positive energy, you may never learn spells with the negative energy descriptor and vice versa. 
-* **Mystic Domain:** You gain the domains class ability of the cleric. He has one domain spell slot per level of spells he can cast that are strictly for domain
-spells. You must select a faith to pick this mystic tie.
+* **Mystic Domain:** You gain the domains class ability of the cleric. He has one domain spell slot per level of spells he can cast that are strictly for domain spells. You must select a faith to pick this mystic tie.
 * **Mystic School:** You gain the magic school ability of the wizard. You may never learn exotic spells from your opposition schools.
  
 **Spell Synthesis (Su):** At 5th level, you can cast two spells in a single round, the first spell is cast a swift action and the second spell as a standard action. Any target affected by both of the spells takes a –2 penalty on saves made against each spell. You receive a +2 bonus on caster level checks made to overcome spell resistance with these two spells. At 5th level, you may use this ability once per day. This increases to 2/day at 10th level, 3/day at 15th level, and 4/day at 20th level.
