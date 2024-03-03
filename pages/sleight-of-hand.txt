@@ -21,3 +21,10 @@ You can also use [[[Sleight of Hand]]] to entertain an audience as though you we
 **Action:** Any [[[Sleight of Hand]]] check is normally a standard action. However, you may perform a [[[Sleight of Hand]]] check as a move action by taking a –20 penalty on the check.
 
 **Try Again:** Yes, but after an initial failure, a second [[[Sleight of Hand]]] attempt against the same target (or while you are being watched by the same observer who noticed your previous attempt) increases the DC for the task by 10.
+-----
+**Sleight of Hand:** Innocuous Spellcasting
+Disguising spellcasting as innocuous actions requires a [[[Sleight of Hand]]] check with a penalty equal to the level of the spell and an additional penalty of –1 per type of component being hidden (verbal, somatic, material, and focus). Each observer is allowed one opposed [[[Perception]]] check per round to realize a spell is being cast. Remember range and distraction penalties on [[[Perception]]] checks. It is not possible to hide the components of a spell cast defensively.
+
+Spells with a casting time longer than one round require one roll per round of casting. Casting a spell without being noticed still creates an opening in combat and thus provokes attacks of opportunity, even if the attacker does not understand why. It is not possible to use [[[Spellcraft]]] to identify a spell cast innocuously.
+
+If the spell has any sensory effect (which includes any spell that deals damage), observers become aware you have cast the spell once you are finished, even if they fail their [[[Perception]]] check. A creature that successfully saves against a spell that has no obvious physical effects feels a hostile force or a tingle, but cannot deduce the exact nature of the attack.
