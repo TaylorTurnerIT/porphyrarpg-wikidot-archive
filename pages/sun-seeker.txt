@@ -90,3 +90,11 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 You must spend 1 hour per day in quiet meditation to regain your daily allotment of spells. You may prepare and cast spells from your spellbook.
 
 **Spellbook:** At 4th level, you begin to record spells in your spellbook (which must be purchased). You begin play with two, first level spells from your spell list plus one additional spell equal to your Wisdom modifier. At each additional level after 4th, you may add an additional spell of your spellbook equal to any spell level you can cast. At any time, you can also add spells found in other spellbooks to your own. You can only add a spell to your spellbook if it is on your spell list.
+
+
+**Ancestral Weapon (Su):** At 5th level, you gain the ancestral weapon ability. By inscribing ancient dwarven runes upon your weapon, you forge it into a reflection of the legendary weapons your ancestors once bore. When wielded against a favored enemy, the weapon deals an additional 1d6 points of damage on a successful hit. As a free action, you may also identify the weapon by name when making an [[[Intimidate]]] check against such creatures, granting you a competence bonus on your [[[Intimidate]]] check equal to 1/2 your class level.
+At 10th level and every five levels thereafter, the extra damage dealt by the ancestral weapon increases by 1d6, to a maximum of 4d6 at 20th level. Forging a link between a weapon and the legendary weapons of old requires a 24-hour-long ritual, and only one weapon can be designated as an ancestral weapon at a time.
+
+**Commune (Sp; Wis):** At 6th level, your bond with the spirits of your ancestors grows stronger, allowing you to use the spell [[[commune]]] once per week as a spell-like ability (caster level equal to the your class level). You gain another weekly use of the ability at level 12 and again at level 18.
+
+**Dwarven Armor Training (Ex):** By studying the arts of his ancestors, the sun seeker learns the secret techniques of his forebears’ forges and fighting styles. At 7th level, the sun seeker gain proficiency in  heavy armor, if you already have proficiency in heavy armor, you instead gain a combat feat you fulfill the prerequisites for as a bonus feat.
