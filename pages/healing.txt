@@ -31,3 +31,16 @@ A creature wounded by a spike growth or spike stones spell must succeed on a Ref
 **Action:** Providing first aid, treating a wound, or treating poison is a standard action. Treating a disease or tending a creature wounded by a spike growth or spike stones spell takes 10 minutes of work. Treating deadly wounds takes 1 hour of work. Providing long-term care requires 8 hours of light activity.
 
 **Try Again:** Varies. Generally speaking, you can’t try a Heal check again without witnessing proof of the original check’s failure. You can always retry a check to provide first aid, assuming the target of the previous attempt is still alive.
+------
+
+**Heal: Torture**
+The [[[Heal]]] skill can be used to inflict pain on a helpless creature with minimal damage. Torture is a fear effect. 
+Targets immune to nonlethal damage cannot be tortured. Performing or ordering the use of torture is an evil action.
+
+The DC of a torture attempt is 10 + twice the target’s Will save bonus against fear. Each torture attempt takes a number of hours equal to the target’s hit dice (minimum 1 hour) and inflicts 1d6 points of Constitution damage and nonlethal damage equal to ten times the target’s hit dice. The torturer can cut this time short but takes a –1 penalty on the [[[Heal]]] check for each missing hour.
+A failed attempt at torture allows the victim to present a lie as if it was the truth. Each successful use of torture extracts some information from the target. The accuracy of information gained under torture is highly unreliable. The torturer makes a Wisdom check (DC 11, a die roll of 1 always fails). If this check fails the victim leads the torturer on who receives the answer he expected or hoped for, or what the victim thinks the torturer is looking for, rather than the truth. Repeated torture might yield new information which is just as unreliable.
+
+The GM makes all die rolls for torture, and there is no way to separate true and false information. Not even supernatural means can separate truth and falsehood under torture, the victim has convinced himself what he says is the truth.
+Torture can also be used as punishment, or as a vile type of performance, in which case a successful Heal check means the victim reacts appropriately.
+
+Heavy-handed but fast interrogation tactics, even ones that hurt, are not truly torture and instead covered by the influence attitude part of the [[[Intimidate]]] skill.
