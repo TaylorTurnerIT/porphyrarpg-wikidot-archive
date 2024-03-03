@@ -54,3 +54,6 @@ Creating a disguise requires 1d3 × 10 minutes of work. Using magic (such as the
 You can attempt to feint against someone again if you fail. Secret messages can be relayed again if the first attempt fails.
 
 You may try to redo a failed disguise, but once others know that a disguise was attempted, they’ll be more suspicious.
+-----
+**Deception: Hide in Crowds**
+By assuming a generic appearance, one that fits with a crowd of people, a character can use the [[[Deception]]] skill as if it was [[[Stealth]]] as long as he is a place where the assumed disguise would be ubiquitous. This works even to pass security checkpoints, as long as people of the disguise’s general description would be allowed through. All normal [[[Deception]]] modifiers apply.
