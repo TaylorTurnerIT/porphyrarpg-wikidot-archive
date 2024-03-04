@@ -47,13 +47,16 @@ The following race traits may be selected by avoodim.
 * **Shaor Avoodim:** Burn it all. Make them pay. Oblivion is the goal. You gain a +2 bonus to confirm critical hits against outsiders.
 * **The Pain and The Purpose:** Foolish, petty desires of mortals, I’ve no time for them. You gain a +1 bonus on Will saves vs. mind effects.
 
-----
-**Race Feats**
-The following racial feats may be selected by avoodim.
+-----
+**Vital Statistics – Starting Age**
+||~ Adulthood||~  Martial Classes||~ Spontaneous Casters/Psionics||~ Studied Casters||
+||1 ||+1d6 ||+1d4 ||+2d6||
 
-**Rise from Despair**
-"Condemn the Gods, and their petty whims!"
-**Prerequisite:** Avoodim, eternal despair
-**Benefit:** Once per day, if you fail a saving throw vs fear or despair or you have to reroll a d20 check as per the Eternal Despair trait, you may choose one of the following: gain fast healing 1 for 1 minute/level; gain +1 to hit and damage for 1 round/level, or negate the negative aspect of the racial characteristic.
-------
-**[HD 5/10/15/20]** Gain 1 additional use of this feat per day. You may choose to double the effect rather than increase the number of uses per day.
+**Vital Statistics – Age Categories in Years**
+||~ Venerable||~ Maximum ||~ Avood do not progress through age categories. For a time they do exist, then they do not exist.||
+||100 ||100 + 1d20||
+
+**Vital Statistics – Height and Weight**
+||~ Gender ||~ Base Height||~ Base Weight||~ Modifier Weight ||~ Multiplier||
+||Male|| 5 ft. 11 in.||160 lbs. ||2d6 ||x7 lbs.||
+||Female ||5 ft. 8 in.||110 lbs.|| 2d6 x7 lbs.||
