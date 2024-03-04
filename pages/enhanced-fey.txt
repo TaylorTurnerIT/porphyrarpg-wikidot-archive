@@ -1,0 +1,29 @@
+title:Enhanced Fey
+**Author’s Introduction**
+When I think of fey creatures, they should be one or more of the following: wondrous, enigmatic, creepy, dangerous, or (sometimes) funny. They should make for great encounters, whether that involves combat or not. Compared to other types of intelligent creatures in the Bestiaries, there are surprisingly few, especially at higher Challenge Ratings. Disappointingly, many need to match the expected values for their CR. Fey is defined as “...a creature with supernatural abilities and connections to nature or to some other force or place. Fey are usually human-shaped.” In other words, they do not have to be nature spirits, but they do (or should have) supernatural abilities. Potentially, they can be anything that can be imagined. 
+
+As with Enhanced Undead, this book aims to give fey creatures a boost to make encounters more memorable and (hopefully) challenging. As a side note, it’s important to realize that the descriptive elements (“fluff”) of the creatures in the Bestiaries can be changed if you want to use particular fey differently.
+
+The book presents the enhanced fey creature template, and follows with a brief discussion on applying it. Finally, several stat blocks are provided with notes to demonstrate how the stat blocks match the CR.
+-----
+**Knowledge Checks**
+Personally, I am not a fan of allowing players to have their characters look at a creature, make a [[[Knowledge]]] check and tell them all about the creature. This should especially be the case for creatures with this template. An enhanced fey could have any special quality and be fundamentally different to the base creature, especially if it also has class levels or other templates. Player characters should discover the creature’s capabilities the hard way... But one way to enhance an adventure is through research. If a particular creature has been encountered by others before, then information about them might be discovered through rumours (whether true or false) if the encounters are recent, or through library research, if the encounters happened in the past and survivors recorded the information. Alternatively, if a particular creature or group of creatures has never been encountered, then there should be zero chance of PCs discovering information about them.
+-----
+
+**Enhanced Fey Creature Template**
+“Enhanced Fey creature” is a template that can be added to any fey creature with a minimum CR of 2 (before applying this template) and an Intelligence score of 4 or more.
+
+**CR:** Base CR 9 or less, as base CR +1, Base CR 11 or more, as base CR +2. For creatures with a base CR of 10, GMs can choose to increase the CR by +1 (3 qualities gained) or +2 (4 qualities gained), to 11 or 12.
+
+**Defensive Ability:** The fey creature gains DR or better DR, depending on the base creature. The sidebar explains what these improvements are. DR can be further enhanced with the improved DR and greater DR special qualities below.
+
+> **Enhanced DR**
+> Fey with DR add “and [factor]” to their DR (at CR 8 or lower) or +5 and “and [factor]” (if CR 9 or higher). The factor can be alignment-based, epic*, magic, material-based (eg, adamantine*, cold iron, silver, wood**), or weapon damage type (eg. slashing). For example, a satyr could add “and magic” and have DR 5/cold iron and magic at CR 8 or lower, and DR 10/cold iron and magic at CR 9 or higher.
+> * Do not add adamantine or epic as a factor unless the fey creature is CR 12 or higher.
+> ** “Wood” includes all wood-shafted weapons such as arrows, crossbow bolts, spears, and javelins, even if the weapon’s actual head is made of another material.
+> 
+> Bogeymen and other fey with DR 15/x, add “and [factor]” at a CR 3 higher than their base CR.
+> 
+> Fey creatures without DR gain DR 5/[factor] (if CR 8 or lower) or DR 10/[factor] (if CR 9 or higher).
+> 
+> If a particular fey creature does not fit the guidelines above, the GM should use their discretion to enhance DR appropriately. Note also that GMs can change existing DR types, from cold iron to something else if they wish.
