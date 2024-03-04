@@ -24,6 +24,8 @@ title:Monsters By Type
 [[module ListPages category="*" order="title" perPage="250" tags="monster +fey" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
+-----
+* [[[Enhanced Fey]]]
 [[/tab]]
 [[tab Humanoid]]
 [[module ListPages category="*" order="title" perPage="250" tags="monster +humanoid" separate="no"]]
