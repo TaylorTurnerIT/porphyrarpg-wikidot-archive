@@ -18,7 +18,7 @@ Personally, I am not a fan of allowing players to have their characters look at 
 **Defensive Ability:** The fey creature gains DR or better DR, depending on the base creature. The sidebar explains what these improvements are. DR can be further enhanced with the improved DR and greater DR special qualities below.
 
 > **Enhanced DR**
-> Fey with DR add “and [factor]” to their DR (at CR 8 or lower) or +5 and “and [factor]” (if CR 9 or higher). The factor can be alignment-based, epic*, magic, material-based (eg, adamantine*, cold iron, silver, wood**), or weapon damage type (eg. slashing). For example, a satyr could add “and magic” and have DR 5/cold iron and magic at CR 8 or lower, and DR 10/cold iron and magic at CR 9 or higher.
+> Fey with DR add “and [factor]” to their DR (at CR 8 or lower) or +5 and “and [factor]” (if CR 9 or higher). The factor can be alignment-based, epic*, magic, material-based (eg, adamantine@@*@@, cold iron, silver, wood@@**@@), or weapon damage type (eg. slashing). For example, a satyr could add “and magic” and have DR 5/cold iron and magic at CR 8 or lower, and DR 10/cold iron and magic at CR 9 or higher.
 > @@*@@ Do not add adamantine or epic as a factor unless the fey creature is CR 12 or higher.
 > ** “Wood” includes all wood-shafted weapons such as arrows, crossbow bolts, spears, and javelins, even if the weapon’s actual head is made of another material.
 > 
