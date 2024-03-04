@@ -56,6 +56,7 @@ This special quality can be taken multiple times, granting an additional aura ty
 ||Colossal||70 ft.||
 
  * **Elemental Energy:** This cone of energy deals damage of one type of damage – acid, cold, electricity, fire– chosen when this special quality is taken. It deals damage as indicated in the accompanying table (Ref save half). A fey creature with the positive energy aura can instead choose to breathe positive energy, which damages undead creatures and does no harm to others, while a fey creature with the negative energy aura can choose to breathe negative energy, which damages living creatures and does no harm to others.
+
 **Breath Weapon Damage**
 ||~ CR||~ Smoothed||~ Swingy||~ Average||
 ||3||4+2d6||3d6||11||
@@ -76,6 +77,7 @@ This special quality can be taken multiple times, granting an additional aura ty
 ||18||56+9d6||25d6||87.5||
 ||19||61+10d6||28d6-2||96||
 ||20||70+10d6||30d6||105||
+
 @@*@@ The values given produce results that are close to the mean (smoothed column) or produce a wide range of results (swingy column). Both give the same average damage. Use one column and stick with it as best fits your game. The “Average” column gives the mid-point of damage between high and low damage from the “Monster Statistics By CR” table.
 
  * **Euphoric:** This gaseous cone causes euphoria for 1d6 rounds (Fort negates). Creatures affected by euphoria are staggered, sickened, and immune to fear effects for the duration.
