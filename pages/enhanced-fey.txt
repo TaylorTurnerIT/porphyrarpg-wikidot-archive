@@ -40,4 +40,64 @@ Personally, I am not a fan of allowing players to have their characters look at 
  * **Positive Energy Aura:** The fey creature radiates an aura of intense good and positive energy in a 30-foot radius. This aura functions as the spell [[[consecrate]]]. If the fey creature is CR 12 or higher, it is powerful enough that the aura acts as though an altar were present, doubling the effects granted. In addition to the consecrate effects, undead within the aura are treated as having 1 less hit point per HD while in the aura, or double that if the fey creature is CR 12 or higher. This means that undead are easier to destroy within the aura. Undead creatures are aware of this effect.
  * **Stymie Channelling:** Some fey creatures interfere with divine energies. Any creatures channelling energy – such as through a cleric’s channel energy ability or a paladin’s lay on hands – within 20 feet of the fey creature must succeed at a Will save or be unable to channel for that round. The use is not lost, but the action is wasted. At CR 12 or higher, a failed Will save results in the use being wasted.
  * **Unluck (mind):** The fey creature radiates an aura of unluck to a radius of 20 feet. Any creature in this area must roll two d20s whenever a situation calls for a d20 roll (such as an attack roll, a skill check, or a saving throw) and must use the lower of the two results generated. This does not work on animals, gremlins, or allies of the fey creature. Any character who gains any sort of luck bonus (such as that granted by a luckstone or divine favour) is immune to the unluck aura.
+
 This special quality can be taken multiple times, granting an additional aura type each time.
+
+* **Bind Spirit (Su)** The fey creature can seal pacts with pact spirits. Its binder level equals its CR, and it binds pact spirits as an occultist of the same level, but can only bind one such spirit at a time. It can bind spirits from three constellations that are in line with its alignment. The fey creature cannot have this ability if it already has levels in the occultist class and vice versa. To use this special quality you need to have Pact Magic Unbound, Volume 1 (which will be replaced by Pact Magic Unbound: Grimoire of Lost Souls later in 2015.)
+* **Blinding Beauty (Su)** This ability affects all humanoids within 30 feet of the fey creature. Those who look directly at it must succeed on a Fortitude save or be blinded permanently. The fey creature can suppress or resume this ability as a free action. The fey creature must be physically attractive and Medium or Large size to select this special quality. Minimum CR of 9.
+* **Breath Weapon (Su; Con)** Upon gaining this ability, the fey creature chooses one of three attack forms: elemental energy, euphoric, or weakening breath (assuming that the minimum CR criteria are met). These attack forms are discussed below. Once chosen the type of breath weapon cannot be changed. Using a breath weapon is a standard action. A fey creature can use its breath weapon once every 1d4 rounds, even if it possesses more than one breath weapon. A breath weapon always starts at an intersection adjacent to the fey creature and extends in a direction of the fey creature’s choice. Breath weapons have a cone form, whose areas vary with the fey creature’s size. A fey creature can use its breath weapon when it is grappling or being grappled.
+||~ Creature Size||~ Cone Size||
+||Tiny||15 ft.||
+||Small||20 ft.||
+||Medium||30 ft.||
+||Large||40 ft.||
+||Huge||50 ft.||
+||Gargantuan||60 ft.||
+||Colossal||70 ft.||
+
+ * **Elemental Energy:** This cone of energy deals damage of one type of damage – acid, cold, electricity, fire– chosen when this special quality is taken. It deals damage as indicated in the accompanying table (Ref save half). A fey creature with the positive energy aura can instead choose to breathe positive energy, which damages undead creatures and does no harm to others, while a fey creature with the negative energy aura can choose to breathe negative energy, which damages living creatures and does no harm to others.
+**Breath Weapon Damage**
+||~ CR||~ Smoothed||~ Swingy||~ Average||
+||3||4+2d6||3d6||11||
+||4||7+2d6||4d6||14||
+||5||7+3d6||5d6||17.5||
+||6||11+3d6||7d6-3||21.5||
+||7||15+3d6||8d6-2||26||
+||8||20+3d6||9d6-1||30.5||
+||9||21+4d6||10d6||35||
+||10||25+4d6||12d6-3||39||
+||11||26+5d6||13d6-2||43.5||
+||12||27+6d6||14d6-1||48||
+||13||28+7d6||15d6||52.5||
+||14||32+7d6||17d6-3||56.5||
+||15||33+8d6||18d6-2||61||
+||16||42+8d6||20d6||70||
+||17||47+9d6||23d6-3||78.5||
+||18||56+9d6||25d6||87.5||
+||19||61+10d6||28d6-2||96||
+||20||70+10d6||30d6||105||
+@@*@@ The values given produce results that are close to the mean (smoothed column) or produce a wide range of results (swingy column). Both give the same average damage. Use one column and stick with it as best fits your game. The “Average” column gives the mid-point of damage between high and low damage from the “Monster Statistics By CR” table.
+
+ * **Euphoric:** This gaseous cone causes euphoria for 1d6 rounds (Fort negates). Creatures affected by euphoria are staggered, sickened, and immune to fear effects for the duration.
+ * **Weakening:** The gaseous cone weakens creatures. Creatures within the cone take a number of points of Strength damage equal to half the fey creature’s CR (Fort save half). Minimum CR of 9.
+This special quality can be taken up to three times, granting an additional breath weapon type each time. (Breath Weapon Damage on p.6)
+* **Call Fey (Sp)** Once per day, the fey creature can summon (as the universal monster ability) one or more fey creatures (100% chance) whose total CR is one less than the fey creature using this ability.
+* **Confusion Command (Su)** As an immediate action, the fey creature can issue a verbal command (or telepathic, if it has telepathy) to a confused creature within 30 feet. This allows the fey creature to pick a result from the confusion behaviour table, rather than the confused creature rolling randomly for its actions that round. This special quality requires the Madness aura. Minimum CR of 9.
+* **Curse (Su)** As a standard action, the fey can bestow a curse (as the spell [[[bestow curse]]]) to one foe within 60 ft. The target must have injured the fey in some way first. Minimum CR of 6.
+* **Death Curse (Su)** When a creature slays the fey with weapons, they are targeted with a bestow curse spell that decreases the killer’s highest physical ability by -6. Calculate the DC as a supernatural ability, not as a spell. Minimum CR of 6.
+* **Domains (Su)** The fey creature picks two clerical domains. The domains represent the fey creature’s inner nature, and the creature does not have to be tied to a deity. If the fey creature is a servant of a deity, then the two domains must be chosen from those available to that deity. Each domain grants a number of domain powers, depending on the CR of the fey creature. The fey creature does not gain the bonus spells listed for each domain, nor does it gain bonus spell slots. The fey creature uses its CR as its effective cleric level when determining the power and effect of her domain powers, and Charisma in place of Wisdom. If the creature has cleric or inquisitor levels, the domain selections must match, and uses per day and so on must be tracked separately.
+* **Discordant Noise (Su; sonic; Cha)** Three times per day, as a full action, the fey can emit a horrid cacophony of sound. All creatues (non-fey) within 20 feet must make a Fortitude save or take 1d6 points of sonic damage/2 HD of the fey, are [[[deafened]]] for 1d6 rounds, and [[[stunned]]] for 1d4 rounds; those who make the save take half sonic damage and are stunned for one round.
+* **Enhance Armour (Su)** The fey creature can enhance a suit of armour or a shield in the same way that a champion can enhance a weapon with Call or Imbue Weapon, as though it were a champion of a level equal to its CR. However, the armour or shield is enhanced by the fey creature’s innate magic. The fey creature can select any special armour or shield properties (as appropriate to the type of equipment), as well as choosing to improve the item’s enhancement bonus if it wishes.
+* **Enhance Weapon (Su)** The fey creature can enhance a weapon or natural weapon like a champion can enhance a weapon with Call or Imbue weapon, as though it were a champion of a level equal to its CR. However, the weapon is enhanced by the creature’s innate magic. The fey creature can select any special weapon properties, not those merely listed in the champion class feature, as well as choosing to improve the weapon’s enhancement bonus if it wishes.
+* **Evasion (Ex)** The fey creature gains evasion, as the rogue ability of the same name. At CR 12, this becomes improved evasion.
+* **Fast Healing (Ex)** The fey creature gains fast healing at a value equal to half its CR.
+* **Flight (Ex or Su)** The fey creature gains a fly speed at 1-1/2 the fey creature’s land speed. This is (Ex) if the creature gains wings of any type, or (Su) if the creature has no wings.
+* **Gaze Attack (Su; Cha)** Upon gaining this ability, the fey creature chooses one of five gaze attacks: charming gaze, corrupting gaze, dominate, frightening gaze, or slow gaze (assuming that the minimum CR criteria are met). These gaze attacks are discussed below. Once chosen the type of gaze attack cannot be changed. A fey creature can use only one type of gaze attack at a time, even if it possesses more than one type.
+ * **Charming Gaze:** The fey creature has a gaze attack with a range of 30 ft. that acts as a [[[charm monster]]] spell (caster level 7). Only one creature many be under the fey’s influence at a time.
+ * **Corrupting Gaze:** The fey creature has a gaze attack with a range of 30 feet that deals 2d10 damage and 1d4 Charisma damage (Fortitude save negates Charisma damage but not physical damage). Minimum CR of 6.
+ * **Dominate:** The fey creature can crush a humanoid opponent’s will as a standard action. Anyone the fey creature targets must succeed on a Will save or fall instantly under the fey creature’s influence, as though by a dominate person spell (caster level 12th). The ability has a range of 30 feet. At the GM’s discretion, some fey creatures might be able to affect different creature types with this power. Minimum CR of 6.
+ * **Frightening Gaze:** Any creature within a 10-ft. radius upon whom the fey creature’s gaze falls is panicked for 1d6 rounds (Will negates).
+ * **Slow Gaze:** The fey creature has a gaze attack with a range of 30 feet that slows creatures (as the spell, [[[slow]]]) for 1 round; Will save negates. Minimum CR of 9.
+This special quality can be taken up to three times, granting an additional gaze attack type each time.
+* **Greater Damage Reduction (Ex)** The fey creature’s DR becomes 15/— at CR 15-17, and DR 20/- at CR 18 and higher. Fey creatures that begin with DR 15/x instead gain DR 20/— at CR 15-17, and DR 25/— at CR 18 and higher. This special quality requires Improved Damage Reduction. Minimum CR of 15.
+* **Greater Master of Animals (Su)** All commanded animals within 100 feet of one another share the same senses. Thus, if one individual perceives something (for example, with a successful [[[Perception]]] check), all others within range are immediately aware of it. Senses are instantly relayed from one commanded animals to the next, allowing for the senses of a single commanded animals to potentially spread through and inform an entire group instantly. It is still possible for a commanded animals to be flat-footed for other reasons even if other commanded animals nearby are not. This special quality requires Improved Master of Animals.
