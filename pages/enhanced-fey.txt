@@ -19,7 +19,7 @@ Personally, I am not a fan of allowing players to have their characters look at 
 
 > **Enhanced DR**
 > Fey with DR add “and [factor]” to their DR (at CR 8 or lower) or +5 and “and [factor]” (if CR 9 or higher). The factor can be alignment-based, epic*, magic, material-based (eg, adamantine*, cold iron, silver, wood**), or weapon damage type (eg. slashing). For example, a satyr could add “and magic” and have DR 5/cold iron and magic at CR 8 or lower, and DR 10/cold iron and magic at CR 9 or higher.
-> * Do not add adamantine or epic as a factor unless the fey creature is CR 12 or higher.
+> @@*@@ Do not add adamantine or epic as a factor unless the fey creature is CR 12 or higher.
 > ** “Wood” includes all wood-shafted weapons such as arrows, crossbow bolts, spears, and javelins, even if the weapon’s actual head is made of another material.
 > 
 > Bogeymen and other fey with DR 15/x, add “and [factor]” at a CR 3 higher than their base CR.
