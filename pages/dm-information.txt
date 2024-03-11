@@ -9,21 +9,10 @@ This is a page to organize rules content needed for the DM.
 * [[[Purple Mountain VI - The Well of Stars]]]
 * [[[Purple Mountain VIII - Bastion of Entropy]]]
 -----
-**Rules**
-* [[[Common Game Terms]]]
-* [[[Rule Conventions]]]
-* [[[Wrapping Up]]]
------
-* [[[Chase]]]
-* [[[Combat]]]
-* [[[Crafting]]]
-* [[[Environmental Rules]]]
-* [[[Exploration]]]
-* [[[Movement]]]
-* [[[Spellcasting]]]
- * [[[Spellblight]]]
------
-* [[[Damage Reduction]]]
+**Campaigns**
+* [[[Kingdoms]]]
+* [[[Lands of Porphyra]]]
+* [[[Settlements]]]
 -----
 **Gamemaster Tools**
 * [[[Awarding Experience]]]
@@ -32,21 +21,14 @@ This is a page to organize rules content needed for the DM.
 * [[[Hazards]]]
 * [[[Placing Treasure]]]
  * [[[Random Treasure]]]
+* [[[Random Encounter Tables]]]
 * [[[Traps]]]
 * [[[Urban Adventures]]]
 * [[[Wilderness]]]
  * [[[Weather]]]
------
-**Campaigns**
-* [[[Kingdoms]]]
-* [[[Lands of Porphyra]]]
-* [[[Settlements]]]
-----
-**Treasure**
-* [[[Magic Items]]]
-* [[[Magic Item Creation]]]
 ----
 **Monsters**
+* [[[Damage Reduction]]]
 * [[[Monsters by Alphabetical]]]
 * [[[Monsters by CR]]]
 * [[[Monsters by Region]]]
@@ -65,6 +47,23 @@ This is a page to organize rules content needed for the DM.
 * [[[Planes]]]
  * [[[Planar Gates]]]
 * [[[Planets]]]
+-----
+**Rules**
+* [[[Common Game Terms]]]
+ * [[[Rule Conventions]]]
+ * [[[Wrapping Up]]]
+* [[[Chase]]]
+* [[[Combat]]]
+* [[[Crafting]]]
+* [[[Environmental Rules]]]
+* [[[Exploration]]]
+* [[[Movement]]]
+* [[[Spellcasting]]]
+ * [[[Spellblight]]]
+----
+**Treasure**
+* [[[Magic Items]]]
+* [[[Magic Item Creation]]]
 -----
 **World-Building**
 * [[[Lands of Porphyra]]]
