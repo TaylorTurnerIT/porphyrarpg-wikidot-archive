@@ -2,35 +2,24 @@ title:Sphinx, Androsphinx
 **Sphinx, Androsphinx**
 //This regal, bird-winged lion has a human's head, clad in the golden raiment of a powerful pharaoh.//
 
-**Sphinx, Androsphinx (CR 9)*
+**Sphinx, Androsphinx (CR 9)**
 Large [[[magical beast]]]
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 33
 __Defense__
 **AC** 23, flat-footed 23 
 (+14 natural, –1 size)
 **HP** 123 (13d10+52)
-
-Fort +12, Ref +8, Will +7
-
-OFFENSE
-
-Speed 40 ft., fly 60 ft. (poor)
-
-Melee 2 claws +20 (2d6+8/19–20 plus grab)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks pounce, rake (2 claws +20, 2d6+8), roar
-
-Spells Prepared (CL 6th; concentration +9)
-
-3rd—bestow curse (DC 16), searing light, speak with dead
-
-2nd—bull's strength, calm emotions (DC 15), cure moderate wounds, resist energy
-
-1st—comprehend languages, divine favor, remove fear, shield of faith
-
-0—detect magic, guidance, purify food and drink, stabilize
+**Fort** +12, **Ref** +8, **Will**+7
+__Offense__
+**Speed** 40 ft., fly 60 ft.
+**Melee** 2 claws +20 (2d6+8/19–20 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +20, 2d6+8), [[[roar]]]
+**Spells Prepared** (CL 13th; caster check +16)
+3rd—[[[bestow curse]]] (W-DC 16), [[[searing light]]], [[[speak with dead]]]
+2nd—[[[bull's strength]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[resist energy]]]
+1st—[[[comprehend languages]]], [[[divine favor]]], [[[remove fear]]], [[[shield of faith]]]
+0th—[[[detect magic]]], [[[guidance]]], [[[purify food and drink]]], [[[stabilize]]]
 
 STATISTICS
 
