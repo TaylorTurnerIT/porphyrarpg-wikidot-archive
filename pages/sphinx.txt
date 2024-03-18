@@ -15,13 +15,18 @@ __Offense__
 **Melee** 2 claws +20 (2d6+8/19–20 plus [[[grab]]])
 **Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +20, 2d6+8), [[[roar]]]
+**Spell-Like Abilities** (CL 13th; caster check +16)
+(at-will)-lore keeper
+(6/day)-artificer's touch
+(2/day)-dancing weapon (4 rounds)
+(13 rounds/day)-remote viewing
 **Spells Prepared** (CL 13th; caster check +16)
-6th(2)
-5th(3)
-4th-(4)
+6th-[[[animate objects]]], [[[true seeing]]]
+5th(3)-[[[cleanse]]], [[[rapid repair]]], [[[wall of stone]]]
+4th-(4) [[[combat power]]], [[[death ward]]], [[[forgetful slumber]]] (W-DC 17), [[[guardian of faith]]]
 3rd—[[[bestow curse]]] (W-DC 16), [[[dispel magic]]], [[[searing light]]], [[[sand whirlwind]]] (W-DC 16), [[[speak with dead]]]
-2nd—[[[bulls-strength|bull's strength]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[manticore tail]]], [[[resist energy]]]
-1st—[[[comprehend languages]]], [[[moment of greatness]]], [[[rally]]], [[[remove fear]]], [[[shield of faith]]]
+2nd—[[[bestow insight]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[manticore tail]]], [[[resist energy]]]
+1st—[[[comprehend languages]]], [[[deflection aura]]], [[[moment of greatness]]], [[[rally]]], [[[remove fear]]]
 0th—[[[detect magic]]], [[[guidance]]], [[[purify food and drink]]], [[[stabilize]]]
 **Domains:** [[[artifice-domain|Artifice]]], [[[knowledge-domain|Knowledge]]]
 
