@@ -2,9 +2,9 @@ title:Sphinx, Androsphinx
 **Sphinx, Androsphinx**
 //This regal, bird-winged lion has a human's head, clad in the golden raiment of a powerful pharaoh.//
 
-**Sphinx, Androsphinx (CR 9)**
+**Sphinx, Androsphinx (CR 10)**
 Large [[[magical beast]]]
-**Init** 10; **Senses** [[[darkvision]]]; **Notice** 33
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 32
 __Defense__
 **AC** 23, flat-footed 23 
 (+14 natural, –1 size)
@@ -29,38 +29,21 @@ __Offense__
 1st—[[[comprehend languages]]], [[[deflection aura]]], [[[moment of greatness]]], [[[rally]]], [[[remove fear]]]
 0th—[[[detect magic]]], [[[guidance]]], [[[purify food and drink]]], [[[stabilize]]]
 **Domains:** [[[artifice-domain|Artifice]]], [[[knowledge-domain|Knowledge]]]
-
-
-
-STATISTICS
-
-Str 27, Dex 10, Con 18, Int 16, Wis 17, Cha 17
-
-Base Atk +13; CMB +22; CMD 32 (36 vs. trip)
-
-Feats Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack
-
-Skills Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23, Sense Motive +13, Survival +16
-
-Languages Common, Draconic, Sphinx
-
-ECOLOGY
-
-Environment warm deserts or hills
-
-Organization solitary
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Roar (Su) An androsphinx can roar up to three times per day as a standard action. Each progressive roar has a different effect, depending upon whether it is the first, second, or third of the androsphinx's roars for that day. All of these roars are sonic effects that fill a 60-foot-radius burst, centered on the androsphinx; the save DCs are Charisma-based. Sphinxes are immune to all of the effects of an androsphinx's roars.
-
-First Roar: Affected creatures become frightened for 2d6 rounds (DC 19 Will negates). This is a mind-affecting fear effect in addition to being a sonic effect.
-
-Second Roar: Affected creatures are paralyzed with fear and deafened for 1d4 rounds (DC 19 Will negates). This is a mind-affecting fear effect in addition to being a sonic effect.
-
-Third Roar: Affected creatures take a 2d4 penalty to Strength for 2d4 rounds and take 2d8 points of sonic damage. Creatures smaller than the androsphinx are knocked prone. A DC 19 Fortitude save negates the Strength penalty and being knocked prone.
+__Statistics__
+**Str** 27, **Dex** 10, **Con** 18, **Int** 16, **Wis** 17, **Cha** 17
+**Base Atk** +13; **CMB** +22; **CMD** 32 (36 vs. trip)
+**Feats** [[[Cleave]]], [[[Flyby Attack]]], [[[Hover]]], [[[Improved Critical]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +16, [[[Intimidate]]] +21, [[[Knowledge]]] (any one) +19, [[[Perception]]] +22, [[[Survival]]] +19
+**Languages** Common, Draconic, Sphinx
+__Ecology__
+**Environment** desert, hills
+**Organization** solitary
+**Treasure Value** 5,450 gp
+__Special Abilities__
+**Roar (Su; fear, sonic; Cha)** An androsphinx can roar up to three times per day as a standard action. Each progressive roar has a different effect, depending upon whether it is the first, second, or third of the androsphinx's roars for that day. All of these roars are sonic effects that fill a 60-foot-radius burst, centered on the androsphinx; the save DCs are Charisma-based. Sphinxes are immune to all of the effects of an androsphinx's roars.
+* **First Roar:** Affected creatures become frightened for 2d6 rounds (DC 19 Will negates).
+* **Second Roar:** Affected creatures are paralyzed with fear and deafened for 1d4 rounds (DC 19 Will negates). 
+* **Third Roar:** Affected creatures take a 2d4 penalty to Strength for 2d4 rounds and take 2d8 points of sonic damage. Creatures smaller than the androsphinx are knocked prone. A DC 19 Fortitude save negates the Strength penalty and being knocked prone.
 
 **Spells:** An androsphinx casts spells as a 13th-level cleric. They follow the faith of [[[Atum]]]. They may select two of the following domains: [[[animal-domain|Animal]]], [[[artifice-domain|Artifice]]], [[[creation-domain|Creation]]], [[[knowledge-domain|Knowledge]]] 
 
