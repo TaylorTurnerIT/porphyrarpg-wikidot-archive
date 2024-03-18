@@ -7,8 +7,6 @@ Necromancy [positive energy]
 **Range** touch
 **Target** living creature touched
 **Duration** 1 min./level
-**Saving Throw** Will negates (harmless)
-**Spell Resistance** yes (harmless)
 
 The subject gains a +4 morale bonus on saves against the death descriptor. The subject is granted a save to negate such effects even if one is not normally allowed. The subject is immune to energy drain and any negative energy effects, including channeled negative energy.
 
