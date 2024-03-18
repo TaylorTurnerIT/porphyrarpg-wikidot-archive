@@ -16,10 +16,16 @@ __Offense__
 **Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +20, 2d6+8), [[[roar]]]
 **Spells Prepared** (CL 13th; caster check +16)
-3rd—[[[bestow curse]]] (W-DC 16), [[[searing light]]], [[[speak with dead]]]
-2nd—[[[bull's strength]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[resist energy]]]
-1st—[[[comprehend languages]]], [[[divine favor]]], [[[remove fear]]], [[[shield of faith]]]
+6th(2)
+5th(3)
+4th-(4)
+3rd—[[[bestow curse]]] (W-DC 16), [[[dispel magic]]], [[[searing light]]], [[[sand whirlwind]]] (W-DC 16), [[[speak with dead]]]
+2nd—[[[bulls-strength|bull's strength]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[manticore tail]]], [[[resist energy]]]
+1st—[[[comprehend languages]]], [[[moment of greatness]]], [[[rally]]], [[[remove fear]]], [[[shield of faith]]]
 0th—[[[detect magic]]], [[[guidance]]], [[[purify food and drink]]], [[[stabilize]]]
+**Domains:** [[[artifice-domain|Artifice]]], [[[knowledge-domain|Knowledge]]]
+
+
 
 STATISTICS
 
