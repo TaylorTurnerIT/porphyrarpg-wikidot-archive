@@ -14,7 +14,7 @@ All lycanthropes share the following characteristics.
 * **CR:** The CR of a lycanthrope is equal to the total character level of the humanoid afflicted with lycanthropy.
 
 __Humanoid Form__
-The humanoid form of a lycanthrope is created like any [[[able companion]]] NPC.
+The humanoid form of a lycanthrope is created like any [[[non-player-characters|able companion]]] NPC.
 
 __Animal Form__
 For the [[[animal]]] form select one [[[animal]]] type that it within one size level of your humanoid. Animals are usually within 1 CR of the humanoid form. If the chosen [[[animal]]] is more than 1 CR away from the humanoid form make the following modificications.
