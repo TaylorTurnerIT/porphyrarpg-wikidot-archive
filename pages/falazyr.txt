@@ -6,13 +6,13 @@ __Defense__
 **AC** 19, flat-footed 15
 (+4 Dex, +6 natural, –1 size)
 **HP** 84 (8d10+40)
-****Fort**** +5, **Ref** +10, **Will** +7
+**Fort** +5, **Ref** +10, **Will** +7
 **Immune** sonic; **Resist** fire 5
 ____Offense____
-****Speed**** 30 ft., climb 30 ft.
-****Melee**** 2 slams +12 (1d10+5/19-20)
-****Space**** 10 ft.; ****Reach**** 10 ft.
-**Special Attacks** [[[adaptive strikes]]] (slam), [[[metal mastery]]]
+**Speed** 30 ft., climb 30 ft.
+**Melee** 2 slams +12 (1d10+5/19-20)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[adaptive strike]]] (slam), [[[metal mastery]]]
 **Spell-Like Abilities** (CL 8th; caster check +11)
 At will—[[[make whole]]], [[[plane shift]]] (not to the Realms Beyond), [[[shatter]]] (F-DC 15)
 3/day—[[[chill metal]]], [[[glitterdust]]] (W-DC 15), [[[heat metal]]], [[[rusting grasp]]]
