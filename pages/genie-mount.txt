@@ -33,7 +33,7 @@ A mount’s abilities are determined by the genie rider’s level and its animal
 
 **Fort/Ref/Will:** These are the mount’s base saving throw bonuses. A mount has good Fortitude and Reflex saves.
 
-**Skills:** This lists the animal’s total skill ranks. Mounts can assign skill ranks to any skill listed under [[[Animal Skills]]]. If an mount increases its Intelligence to 10 or higher, it gains bonus skill ranks as normal. Mounts with an Intelligence of 3 or higher can purchase ranks in any skill. A mount cannot have more ranks in a skill than it has Hit Dice.
+**Skills:** This lists the animal’s total skill ranks. Mounts can assign skill ranks to any skill listed under [[[animal|Animal Skills]]]. If an mount increases its Intelligence to 10 or higher, it gains bonus skill ranks as normal. Mounts with an Intelligence of 3 or higher can purchase ranks in any skill. A mount cannot have more ranks in a skill than it has Hit Dice.
 
 **Feats:** This is the total number of feats possessed by an mount. Mounts should select their feats from those listed under Animal Feats.
 
