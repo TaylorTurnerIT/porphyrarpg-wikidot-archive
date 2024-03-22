@@ -11,7 +11,7 @@ __Offense__
 **Speed** 40 ft., swim 20 ft.
 **Melee** 2 claws +12 (1d6+6 plus [[[grab]]]), bite +12 (1d8+6)
 **Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** [[[bear hug]]], [[[pounce]]]
+**Special Attacks** bear hug, [[[pounce]]]
 __Statistics__
 **Str** 23, **Dex** 13, **Con** 21, **Int** 2, **Wis** 13, **Cha** 10
 **Base Atk** +7; **CMB** +14; **CMD** 25 (29 vs. [[[trip]]])
