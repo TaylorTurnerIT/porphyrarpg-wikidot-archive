@@ -40,7 +40,7 @@ The following are class features of the genie rider.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial), armor (light, medium, heavy), and shields (not tower).
 
-**Camaraderie (Ex; language; sonic):** You are skilled at forging those who battle by your side into a loyal and well-coordinated team and exhorting them to fight bravely. You can use the [[[aid other]]] action to help any ally within 30 feet and the bonus you gives (normally +2) increases by 1. At 7th level, the bonus instead increases to 2, and at 14th level, it increases to 3.
+**Camaraderie (Ex; language; sonic):** You are skilled at forging those who battle by your side into a loyal and well-coordinated team and exhorting them to fight bravely. You can use the [[[aid another]]] action to help any ally within 30 feet and the bonus you gives (normally +2) increases by 1. At 7th level, the bonus instead increases to 2, and at 14th level, it increases to 3.
 
 **Challenge (Ex)** Once per day, you can challenge a foe to combat. As a swift action, you choose one target within sight to challenge. Your attacks deal extra damage whenever the attacks are made against the target of your challenge. This extra damage is equal to the your class level. You can use this ability once per day at 1st level, plus one additional time per day for every three levels beyond 1st, to a maximum of seven times per day at 19th level. The challenge remains in effect until the target is dead or unconscious or until the next day.
 
@@ -69,4 +69,5 @@ The following are class features of the genie rider.
 **Inspiring Leader (Su; emotion, language, sonic):** At 13th level, you can call out encouragement to your allies as a move action, bolstering their courage. Until the end of your next turn allies within 60 feet receive a morale bonus equal to ½ your class level on attack and damage rolls with weapons for 1 round. You can use this ability three times per day, gaining an additional daily use for each class level after 13.
 
 **All Eyes on Me (Su; mind, vision; Cha)** At 15th level, three times per day as a swift action, you can call attention to yourself. Each opponent within 30 feet must succeed at a Will save or be distracted by the display until the beginning of your next turn. Any creature that fails is considered to be flat-footed and take a –2 penalty to AC against attacks from the genie rider’s allies. 
+
 **Trampling Trot (Ex):** At 18th level, your mount always has the [[[trample]]] universal monster ability and does not require you to use a full-round action to activate. It is now a full-round action for your mount. The trample deals 2d6 (1d8 for a Medium mount) plus 1-1/2 times its Strength modifier.
