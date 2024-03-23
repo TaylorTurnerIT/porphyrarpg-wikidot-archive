@@ -10,7 +10,7 @@ Divination [qaritat, rune]
 
 Armed with a tome of astrological alignments, this spell enables a spellcaster to perform a horoscope on a willing target who has told them their birth sign. A horoscope can only be cast on an individual once per day. When the horoscope is performed, roll on the table below. {*Note that the text of these can be changed to suit the GM’s whim, but should remain with 1 negative and 1 ineffectual horoscope}
 
-||~ d%||~ Sign||~ Horoscope||
+||~ d%||~ [[[orphyran-astrology|Horoscope]]]||
 ||01-08||Your forceful personality will grant you respect and romance. (+2 to one Charisma-based skill or ability check)||
 ||09-16||Taking the advice of those around you will advance your agenda (+2 to one Wisdom-based skill or ability check)||
 ||17-24||Seeking the knowledge of the Sphinx is the highest avocation that will call you today. (+2 to one Intelligence-based skill or ability check)||
