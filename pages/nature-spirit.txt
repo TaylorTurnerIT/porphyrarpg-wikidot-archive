@@ -58,7 +58,7 @@ __Statistics__
 -----
 **Large Nature Spirit (CR 5)**
 Large [[[undead]]] ([[[spirit]]])
-**Init** 16; **Senses** [[[life sense]]]; **Notice** 28
+**Init** 16; **Senses** [[[lifesense]]]; **Notice** 28
 __Defenses__
 **AC** 20, touch 20, flat-footed 14; **SR** 25
 (+5 deflection, +4 **Dex**, -1 size)
@@ -82,7 +82,7 @@ __Statistics__
 -----
 **Huge Nature Spirit (CR 8)**
 Huge [[[undead]]] ([[[spirit]]])
-**Init** 17; **Senses** [[[life sense]]]; **Notice** 36
+**Init** 17; **Senses** [[[lifesense]]]; **Notice** 36
 __Defenses__
 **AC** 21, flat-footed 14; **SR** 27
 (+6 deflection, +5 Dex, -2 size)
