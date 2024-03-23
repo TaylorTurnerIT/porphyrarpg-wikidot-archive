@@ -47,6 +47,7 @@ All of the following are class features of the godsend.
 **Detect [[[The Horde]]] (Sp; Cha):** At will, you can use [[[detect creature]]] ([[[The Horde]]]), as the spell. You can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is associated with [[[The Horde]]], learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, you do not detect associations with [[[The Horde]]] in any other object or individual within range.
 
 **Secret Smite (Ex; precise):** If you can catch an opponent when they are unable to defend himself effectively from your attack, you can strike a vital spot for extra damage.
+
 Your attack deals extra damage anytime your target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when you flank your target. This extra damage is 1d6 at 1st level, and increases by 1d6 every two godsend levels thereafter. The additional damage is precision damage and is not multiplied on a critical hit. Ranged attacks can count as sneak attacks only if the target is within 30 feet. 
 
 If the target of secret smite is associated with [[[The Horde]]], a chromatic dragon, or an undead creature, the bonus to damage on the first successful attack increases to 2 points of damage per class level you possess.
@@ -73,7 +74,6 @@ Alternatively, you can use this healing power to deal damage to [[[undead]]], de
 
 **Death Attack (Ex; death; Cha):** At 4th level, If you study you victim for 3 rounds and then make a secret smite with a melee weapon that successfully deals damage, the secret smite has the additional effect of possibly either paralyzing or killing the target (your choice). Studying the victim is a standard action. Once you have completed the 3 rounds of study, you must make the death attack within the next 3 rounds. The death attack fails if the target detects you or recognize you as an enemy. If the victim of such a death attack fails a Fortitude save (DC 10 + ½ the godsend’s class level + the godsend’s Cha modifier) against the kill effect, they die. If the saving throw fails against the paralysis effect, the victim is rendered helpless and unable to act for 2d6 minutes. If the victim’s saving throw succeeds, the attack is just a normal sneak attack. If a death attack is attempted and fails or if you do not launch the attack within 3 rounds of completing the study, 3 new rounds of study are required before you can attempt another death attack.
 
-
 **Spells (Cha):** Beginning at 4th level, you gain the ability to cast a small number of spells. Your spell list consists of all 1st to 4th level simple spells, spells from your faith, positive-energy spells, healing spells, spells from your faiths domains, and archangel spells. You may not learn spells associated directly with [[[The Horde]]].
 
 You must choose and prepare your spells in advance. To prepare or cast a spell, a you must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spell is 10 + the spell level + the your Charisma modifier.
@@ -85,7 +85,7 @@ Like other spellcasters, you can cast only a certain number of spells of each sp
 
 You must spend 1 hour each day in quiet prayer and meditation to regain your daily allotment of spells. You may prepare and cast any spell on your spell list, provided that you can cast spells of that level, and you have added the spells to your spellbook. 
 
-**Spellbook:** At 4th level, you must acquire a spell book. This book contains three 1st-level spells from your spell list. You may also select a number of additional 1st level spells equal to your Charisma modifer to add to the spellbook. At each new level, you gain two new spells of any spell level that you can cast. Additionally, at each new spell level you may add one spell from your faith or from your faith’s domains. At any time, you can also add spells found in other spellbooks to his own (see [[[Magic]]]). You can only add a spell to your spellbook if it is on your spell list.
+**Spellbook:** At 4th level, you must acquire a spell book. This book contains three 1st-level spells from your spell list. You may also select a number of additional 1st level spells equal to your Charisma modifer to add to the spellbook. At each new level, you gain two new spells of any spell level that you can cast. Additionally, at each new spell level you may add one spell from your faith or from your faith’s domains. At any time, you can also add spells found in other spellbooks to his own (see [[[spellcasting]]]). You can only add a spell to your spellbook if it is on your spell list.
 
 **Uncanny Dodge (Ex)** Starting at 4th level, you can react to danger before your senses would normally allow you to do so. You cannot be caught flat-footed, nor does you lose your Dex bonus to AC if the attacker is invisible. 
 
