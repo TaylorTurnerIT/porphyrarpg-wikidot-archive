@@ -4,52 +4,48 @@ title:Kadeg Spells
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 
-* 1st level
-[[tab 1st level]]
+* 1st Level
 [[module ListPages category="*" order="title" perPage="250" tags="level1 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 
-* 2nd level
-[[tab 2nd level]]
+* 2nd Level
 [[module ListPages category="*" order="title" perPage="250" tags="level2 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 
 **3rd Level**
-[[tab 3rd level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level3 +exotic" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="level3 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 4th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level4 +exotic" separate="no"]]
+
+
+**4th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level4 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 5th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level5 +exotic" separate="no"]]
+
+**5th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level5 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 6th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level6 +exotic" separate="no"]]
+
+**6th Level** 
+[[module ListPages category="*" order="title" perPage="250" tags="level6 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 7th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level7 +exotic" separate="no"]]
+
+**7th Level** 
+[[module ListPages category="*" order="title" perPage="250" tags="level7 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 8th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level8 +exotic" separate="no"]]
+
+**8th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level8 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[tab 9th level]]
-[[module ListPages category="*" order="title" perPage="250" tags="level9 +exotic" separate="no"]]
+
+**9th Level** 
+[[module ListPages category="*" order="title" perPage="250" tags="level9 +Kadeg" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-[[/tab]]
-[[/tabview]]
