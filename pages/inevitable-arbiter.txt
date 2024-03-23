@@ -12,10 +12,10 @@ __Offense__
 **Speed** 20 ft., fly 50 ft.
 **Melee** short sword +7 (1d3/19–20)
 **Space** 2-1/2 ft.; **Reach** 0 ft.
-**Special Attacks** [[[attune attacks]]], [[[electrical burst]]]
+**Special Attacks** [[[attune attacks]]], electrical burst
 **Spell-Like Abilities (CL 2nd; caster check +4)**
 Constant—[[[know creature]]]
-3/day—[[[command]]] (W-DC 13), [[[make whole]]], [[[protection outsiders]]]
+3/day—[[[command]]] (W-DC 13), [[[make whole]]], [[[protection from outsiders]]]
 1/week—[[[commune]]] (CL 12th, 6 questions)
 __Statistics__
 **Str** 11, **Dex** 16, **Con** 14, **Int** 11, **Wis** 11, **Cha** 14
