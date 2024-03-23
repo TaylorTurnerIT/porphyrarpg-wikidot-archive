@@ -22,7 +22,7 @@ __Offense__
 __Statistics__
 **Str** 18, **Dex** 14, **Con** 14, **Int** 17, **Wis** 16, **Cha** 18
 **Base Atk** +14; **CMB** +19; **CMD** 31 (35 vs. trip)
-**Feats** [[[Arcane Strike]]], [[[Combat Casting]]], [[[Enlarge Spell]]], [[[Eschew Materials]]], [[[Extent Spell]]], [[[Improved Initiative]]], [[[Iron Will]]]
+**Feats** [[[Arcane Strike]]], [[[Combat Casting]]], [[[Enlarge Spell]]], [[[Eschew Materials]]], [[[Extend Spell]]], [[[Improved Initiative]]], [[[Iron Will]]]
 **Skills** [[[Acrobatics]]] +19, [[[Athletics]]] +21, [[[Knowledge]]] (planes) +17, [[[Knowledge]]] (religion) +17, [[[Survival]]] +20
 **Languages** Celestial, Common, Elven, Orcish
 **SQ** [[[camouflage]]]
