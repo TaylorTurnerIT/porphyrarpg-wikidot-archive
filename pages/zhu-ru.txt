@@ -19,7 +19,7 @@ __Statistics__
 **Str** 9, **Dex** 7, **Con** 10, **Int** 20, **Wis** 13, **Cha** 16
 **Base Atk** +1; **CMB** +2; **CMD** 10
 **Feats** [[[Skill Focus]]] ([[[Sense Motive]]]), [[[Toughness]]]
-**Skills** [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Handle Animals]]] +9, [[[Linguistics]]] +8, [[[Knowledge]]] (geography) +11, [[[Knowledge]]] (history) +11, [[[Profession]]] (historian) +7, [[[Sense Motive]]] +10, [[[Scrutiny]]] +11, [[[Spellcraft]]] +11, [[[Use Magic Device]]] +9
+**Skills** [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Handle Animal]]] +9, [[[Linguistics]]] +8, [[[Knowledge]]] (geography) +11, [[[Knowledge]]] (history) +11, [[[Profession]]] (historian) +7, [[[Sense Motive]]] +10, [[[Scrutiny]]] +11, [[[Spellcraft]]] +11, [[[Use Magic Device]]] +9
 **Languages** Sylvan, up to 8 others
 **SQ** grace, immortal
 __Ecology__
