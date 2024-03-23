@@ -18,7 +18,7 @@ __Statistics__
 **Str** 42, **Dex** 8, **Con** —, **Int** —, **Wis** 10, **Cha** 1
 **Base Atk** +48; **CMB** +62; **CMD** 71
 **Combat Maneuvers** +4 grapple
-**SQ** [[[alternate form]]] (pool of blood), blood link
+**SQ** alternate form (pool of blood), blood link
 __Ecology__
 **Environment** urban
 **Organization** solitary
