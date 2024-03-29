@@ -6,7 +6,7 @@ title:Realms Beyond
 + Creatures of the Realms Beyond
 -----
 **Abyss**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +abyss" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +abyss" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
@@ -22,5 +22,10 @@ title:Realms Beyond
 -----
 **Foothills of Wrath**
 [[module ListPages category="*" order="title" perPage="20" tags="race monster +foothills-of-wrath" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Isle of Fortune**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +isle-of-fortune" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
