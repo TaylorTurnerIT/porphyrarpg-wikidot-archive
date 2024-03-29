@@ -12,26 +12,26 @@ title:Realms Within
 [[/module]]
 -----
 **Atmosphaira**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +Atmosphaira" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +Atmosphaira" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Ignatius**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +ignatius" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +ignatius" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Lithanos**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +Lithanos" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +Lithanos" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **Oceanus**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +Oceanus" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +Oceanus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
 **The Forge**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +The-Forge" separate="no"]]
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +The-Forge" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
