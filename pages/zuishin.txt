@@ -13,8 +13,8 @@ __Defense__
 **DR**10/cold iron; **Immune** bleed, mind effects, petrification, polymorph; **Resist** acid 10, electricity 10, fire 10
 __Offense__
 **Speed** fly 30 ft. (40 ft. without armor)
-**Melee** +1 demonbane halberd +18/+18/+13 (1d10+7/×3)
-**Ranged** +1 devilbane composite longbow +20/+20/+15 (1d8+5/×3)
+**Melee** +1 [[[bane|demonbane]]] halberd +18/+18/+13 (1d10+7/×3)
+**Ranged** +1 [[[bane|devilbane]]] composite longbow +20/+20/+15 (1d8+5/×3)
 **Special Attacks** healing arrow, bane weapons
 **Spell-Like Abilities** (CL 13th; caster check +18)
 Constant—[[[detect creature]]], [[[see invisible]]]
@@ -24,10 +24,7 @@ At will—[[[cure light wounds]]], [[[dimension door]]]
 __Statistics__
 **Str** 18, **Dex** 21, **Con** 18, **Int** 11, **Wis** 18, **Cha** 21
 **Base Atk** +13; **CMB** +17; **CMD** 32 (can't be tripped)
-
-
-
-Feats Improved Initiative, Improved Precise Shot, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow)
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Ranged Disarm]]], [[[Rapid Shot]]], [[[Weapon Focus]]] (longbow)
 
 Skills Fly +10, Heal +20, Intimidate +18, Knowledge (nature) +16, Perception +20, Sense Motive +20, Stealth +18
 
