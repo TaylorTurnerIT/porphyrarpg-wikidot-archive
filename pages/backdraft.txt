@@ -16,7 +16,7 @@ __Offense__
 __Statistics__
 **Str** 10, **Dex** 22, **Con** 25, **Int** 12, **Wis** 14, **Cha** 19
 **Base Atk** +22; **CMB** +29; **CMD** 39
-**Feats** [[[Agile Maneuvers]]], [[[Blind-Flight]]], [[[Combat Reflexes]]], [[[Counter Missile]]], [[[Great Fortitude]]], [[[Quick Flight]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Step Up]]], [[[Weapon Finesse]]]
+**Feats** [[[Agile Maneuvers]]], [[[Blind-Fight]]], [[[Combat Reflexes]]], [[[Counter Missile]]], [[[Great Fortitude]]], [[[Quick Flight]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Step Up]]], [[[Weapon Finesse]]]
 **Skills** [[[Acrobatics]]] +31, [[[Diplomacy]]] +29, [[[Intimidate]]] +29, [[[Knowledge]]] (nature) +26, [[[Knowledge]]] (planes) +26, [[[Perception]]] +33, [[[Stealth]]] +33
 **SQ** [[[luminous]]] (daylight; 60 ft.)
 **Languages** Auran, Ignan
