@@ -1,4 +1,8 @@
 title:Realms Beyond
++ The Realms Beyond
+[[module ListPages category="*" order="title" perPage="20" tags="realms-beyond -monster" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
 + Creatures of the Realms Beyond
 -----
 **Celestial Towers**
