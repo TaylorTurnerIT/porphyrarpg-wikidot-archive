@@ -7,7 +7,7 @@ __Defense__
 (+8 natural, -1 size)
 **HP** 37 (6d8+24)
 **Fort** +9, **Ref** +2, **Will** 2
-**DR** 5/—; **Defensive Abilities** [[[death throes]]] (R-DC 17), [[[hive mind]]] (1 mile); **Immune** fire, flat-footed, flanking, mind
+**DR** 5/—; **Defensive Abilities** death throes (R-DC 17), [[[hive mind]]] (1 mile); **Immune** fire, flat-footed, flanking, mind
 __Offense__
 **Speed** 30 ft., climb 20 ft.
 **Melee** gore +9 (1d8+6), bite +9 (1d8+6 plus 1d6 fire plus [[[grab]]])
