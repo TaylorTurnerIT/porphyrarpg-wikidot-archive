@@ -24,21 +24,16 @@ At will—[[[cure light wounds]]], [[[dimension door]]]
 __Statistics__
 **Str** 18, **Dex** 21, **Con** 18, **Int** 11, **Wis** 18, **Cha** 21
 **Base Atk** +13; **CMB** +17; **CMD** 32 (can't be tripped)
-**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Ranged Disarm]]], [[[Rapid Shot]]], [[[Weapon Focus]]] (longbow)
+**Feats** [[[Deadly Aim]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Ranged Disarm]]],  [[[Weapon Focus]]] (longbow)
+**Skills** [[[Heal]]] +20, [[[Intimidate]]] +21, [[[Knowledge]]] (nature) +16, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +21
+**Languages** Common; [[[telepathy]]]
+**SQ** merge with ward, ward (gate, doorway, or shrine)
+__Ecology__
+**Environment** any, [[[Realms Beyond]]] ([[[Celestial Towers]]]])
+**Organization** solitary, pair, or warband (3–8)
+**Treasure Value** 
 
-Skills Fly +10, Heal +20, Intimidate +18, Knowledge (nature) +16, Perception +20, Sense Motive +20, Stealth +18
-
-Languages Common; telepathy 100 ft.
-
-SQ merge with ward, ward (gate, doorway, or shrine)
-
-ECOLOGY
-
-Environment any
-
-Organization solitary, pair, or warband (3–8)
-
-Treasure double (+1 composite longbow [+4 Str], +1 halberd, masterwork breastplate, other treasure)
+double (+1 composite longbow [+4 Str], +1 halberd, masterwork breastplate, other treasure)
 
 SPECIAL ABILITIES
 
