@@ -20,8 +20,3 @@ title:Realms Between
 [[module ListPages category="*" order="title" perPage="50" tags="race monster +shadow-plane" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
------
-**Lithanos**
-[[module ListPages category="*" order="title" perPage="50" tags="race monster +Lithanos" separate="no"]]
-# [[[%%name%%|%%title%%]]]
-[[/module]]
