@@ -4,7 +4,7 @@ title:Kama, Zuishin
 
 **Kama, Zuishin (CR 10)**
 Medium [[[outsider]]] ([[[kami]]], [[[native]]])
-**Init** 19; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[the Horde]]]), [[[see invisible]]]; **Notice** 30
+**Init** 19; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[the Horde]]]), [[[see invisible]]]; **Notice** 30
 __Defense__
 **AC** 23, flat-footed 20; **SR** 28 
 (+6 armor, +3 Dex, +4 natural)
@@ -17,7 +17,7 @@ __Offense__
 **Ranged** +1 devilbane composite longbow +20/+20/+15 (1d8+5/×3)
 **Special Attacks** healing arrow, bane weapons
 **Spell-Like Abilities** (CL 13th; caster check +18)
-Constant—[[[detect creatures]]], [[[see invisible]]]
+Constant—[[[detect creature]]], [[[see invisible]]]
 At will—[[[cure light wounds]]], [[[dimension door]]]
 3/day—[[[alarm]]], [[[breath of life]]], [[[dispel magic]]], [[[neutralize poison]]], [[[remove curse]]], [[[remove disease]]], [[[restoration]]]
 1/day—[[[dispel outsider]]] (DC 20), heal, true seeing
