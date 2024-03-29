@@ -20,13 +20,12 @@ __Offense__
 Constant—[[[detect creature]]], [[[see invisible]]]
 At will—[[[cure light wounds]]], [[[dimension door]]]
 3/day—[[[alarm]]], [[[breath of life]]], [[[dispel magic]]], [[[neutralize poison]]], [[[remove curse]]], [[[remove disease]]], [[[restoration]]]
-1/day—[[[dispel outsider]]] (DC 20), heal, true seeing
+1/day—[[[dispel outsider]]] (W-DC 20), [[[heal]]], [[[true seeing]]]
+__Statistics__
+**Str** 18, **Dex** 21, **Con** 18, **Int** 11, **Wis** 18, **Cha** 21
+**Base Atk** +13; **CMB** +17; **CMD** 32 (can't be tripped)
 
-STATISTICS
 
-Str 18, Dex 21, Con 18, Int 11, Wis 18, Cha 21
-
-Base Atk +13; CMB +17; CMD 32 (can't be tripped)
 
 Feats Improved Initiative, Improved Precise Shot, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow)
 
