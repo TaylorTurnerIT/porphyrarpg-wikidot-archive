@@ -1,0 +1,39 @@
+title:Metamorphosis
+**Metamorphosis**
+Psychometabolism
+**Level:** 3 (exotic)
+**Display** Material
+**Manifesting Time** 1 standard action
+**Range** Personal
+**Target** You
+**Duration** 1 min/level (D)
+
+As [[[minor metamorphosis]]], except you instead gain one option from enhancement menu B or one option from abilities menu B. Choices that give similar benefits to those from enhancement menu B or abilities menu B do not stack. For example, you cannot pick to gain two natural attacks from abilities menu B and also to gain a natural attack from abilities menu A to get three attacks.
+
+__Enhancement Menu B__
+* +4 enhancement bonus to Strength
+* +4 enhancement bonus to Dexterity
+* +4 enhancement bonus to Constitution
+* Increase your size by two size categories (+4 size bonus to Strength, -4 size penalty to Dexterity, appropriate size modifiers to AC, CMB, attack rolls, etc). This effect does not stack with other effects that increase your size. 
+* Decrease your size by two size categories (+4 size bonus to Dexterity, -4 size penalty to Strength, appropriate size modifiers to AC, CMB, attack rolls, etc). This effect does not stack with other effects that decrease your size.
+* Pick 3 choices from Enhancement Menu A. You may not choose the same option twice.
+* Increase your base land speed by 20 feet.
+
+__Abilities Menu B__
+* You gain two natural slam/bite/claw attacks that deal 1d8 damage (1d10 if Large).
+* You gain Fast Healing 2.
+* You gain a +3 natural armor bonus.
+* You gain 20 temporary hit points.
+* You gain the [[[Improved Critical]]] feat with any natural attacks you have.
+* You gain damage reduction 5/magic.
+* You gain a fly speed of 20 feet.
+* You gain a poison attack. When you hit with a natural melee attack, the target must make a Fortitude save (DC 10 + ½ your manifester level + your key ability modifier) or take 1 point of Constitution damage.
+* You can spit poison as a ranged touch attack (30 feet) as a standard action. If it hits, it deals 3d6 acid damage and the target must make a Fortitude save (DC10 + ½ your manifester level + your key ability score modifier) or take 1 point of Constitution damage.
+* You gain a swim speed of 40 feet.
+* You gain a climb speed of 40 feet.
+* You gain a burrow speed of 30 feet.
+* You gain 3 choices from Abilities Menu A from [[[minor metamorphosis]]]. You may not choose the same option twice. 
+-----
+**Augment:** You can augment this power in the following ways.
+1. For every 4 power points you spend, you gain one choice from Enhancement Menu B and one choice from Abilities Menu B. You may not choose the same option twice.
+2. For every 2 power points you spend, you gain one choice from Enhancement Menu A and one choice from Abilities Menu A from minor metamorphosis. You may not choose the same option twice.
