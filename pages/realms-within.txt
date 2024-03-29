@@ -6,52 +6,32 @@ title:Realms Within
 
 + Creatures of the Realms Within
 -----
-**Abyss**
-[[module ListPages category="*" order="title" perPage="50" tags="race monster +abyss" separate="no"]]
+**Arboria**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +arboria" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Celestial Towers**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +celestial-towers" separate="no"]]
+**Atmosphaira**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +atmoshaira" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Golden Alaka**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +golden-alaka" separate="no"]]
+**Ignatius**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +ignatius" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Foothills of Wrath**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +foothills-of-wrath" separate="no"]]
+**Lithanos**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +Lithanos" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Isle of Fortune**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +isle-of-fortune" separate="no"]]
+**Oceanus**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +Oceanus" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
-**Savage Rumpus**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +Savage-Rumpus" separate="no"]]
-# [[[%%name%%|%%title%%]]]
-[[/module]]
------
-**Seven Heavens**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +Seven-Heavens" separate="no"]]
-# [[[%%name%%|%%title%%]]]
-[[/module]]
------
-**The Expanse**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +the-expanse" separate="no"]]
-# [[[%%name%%|%%title%%]]]
-[[/module]]
------
-**The Nine Hells**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +nine-hells" separate="no"]]
-# [[[%%name%%|%%title%%]]]
-[[/module]]
------
-**Wilderlands**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +wilderlands" separate="no"]]
+**The Forge**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +The-Forge" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
