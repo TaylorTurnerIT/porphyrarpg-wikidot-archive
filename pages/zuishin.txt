@@ -9,7 +9,7 @@ __Defense__
 **AC** 23, flat-footed 20; **SR** 28 
 (+6 armor, +3 Dex, +4 natural)
 **HP** 123 (13d10+52); [[[fast healing]]] 5
-**Fort** +8, **Ref** +13, **Will** +14
+**Fort** +8, **Ref** +12, **Will** +14; **ACP** -1
 **DR**10/cold iron; **Immune** bleed, mind effects, petrification, polymorph; **Resist** acid 10, electricity 10, fire 10
 __Offense__
 **Speed** fly 30 ft. (40 ft. without armor)
@@ -25,20 +25,16 @@ __Statistics__
 **Str** 18, **Dex** 21, **Con** 18, **Int** 11, **Wis** 18, **Cha** 21
 **Base Atk** +13; **CMB** +17; **CMD** 32 (can't be tripped)
 **Feats** [[[Deadly Aim]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Ranged Disarm]]],  [[[Weapon Focus]]] (longbow)
-**Skills** [[[Heal]]] +20, [[[Intimidate]]] +21, [[[Knowledge]]] (nature) +16, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +21
+**Skills** [[[Heal]]] +20, [[[Intimidate]]] +21, [[[Knowledge]]] (nature) +16, [[[Perception]]] +20, [[[Sense Motive]]] +20, [[[Stealth]]] +17; **ACP** -4
 **Languages** Common; [[[telepathy]]]
 **SQ** merge with ward, ward (gate, doorway, or shrine)
 __Ecology__
 **Environment** any, [[[Realms Beyond]]] ([[[Celestial Towers]]]])
 **Organization** solitary, pair, or warband (3–8)
 **Treasure Value** 6,150 (+1 composite longbow, +1 halberd, masterwork breastplate; other treasure)
-
-
-SPECIAL ABILITIES
-
-Healing Arrow (Su) As a swift action, a zuishin can infuse an arrow it fires to carry any of the following effects: breath of life, cure light wounds, heal, neutralize poison, remove curse, remove disease, or restoration. Using one of these effects consumes a use of the same spell-like ability. The zuishin must make a touch attack to deliver the effect to the target—the target takes no damage from the arrow.
-
-Holy Weapons (Su) Any weapon wielded by a zuishin is treated as if it had the holy special ability. A zuishin creates arrows out of nothing as part of its attacks with any bow it wields.
+__Special Abilities**
+**Healing Arrow (Su)** As a swift action, a zuishin can infuse an arrow it fires to carry any of the following effects: [[[breath of life]]], [[[cure light wounds]]], [[[heal]]], [[[neutralize poison]]], [[[remove curse]]], [[[remove disease]]], or [[[restoration]]]. Using one of these effects consumes a use of the same spell-like ability. The zuishin must make an attack roll to deliver the effect to the target—the target takes no damage from the arrow.
+**Bane Weapons (Su)** Any weapon wielded by a zuishin is treated as if it had the [[[bane]]] special ability that is tied to one of the members of [[[The Horde]]]. A zuishin creates arrows out of nothing as part of its attacks with any bow it wields.
 
 While all kami are enemies of oni, none are so fervent as the zuishin. Known also as shrine kami, zuishin take as their wards gates, doorways, religious places, and the spiritual archways known as torii, ensuring that the gates are respected. Zuishin can use many weapons, but tend to favor the bow. A zuishin treats its equipment with utmost care, viewing weapons as extensions of itself. It never discards its bow voluntarily; if the weapon is ever lost or destroyed, a zuishin can craft a new one in a month.
 
