@@ -1,0 +1,57 @@
+title:Realms Within
++ The Realms Within
+[[module ListPages category="*" order="title" perPage="20" tags="realms-within -monster" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
++ Creatures of the Realms Within
+-----
+**Abyss**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +abyss" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Celestial Towers**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +celestial-towers" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Golden Alaka**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +golden-alaka" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Foothills of Wrath**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +foothills-of-wrath" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Isle of Fortune**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +isle-of-fortune" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Savage Rumpus**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +Savage-Rumpus" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Seven Heavens**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +Seven-Heavens" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**The Expanse**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +the-expanse" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**The Nine Hells**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +nine-hells" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Wilderlands**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +wilderlands" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
