@@ -17,7 +17,7 @@ __Statistics__
 **Str** 31, **Dex** 13, **Con** 23, **Int** 1, **Wis** 13, **Cha** 10
 **Base Atk** +18; **CMB** +30; **CMD** 41
 **Combat Maneuvers** +4 [[[bull rush]]], [[[overrun]]]
-**Feats** [[[Bleeding Critical]]], [[[Charge Through]]], [[[Combat Manuevers]]], [[[Dodge]]], [[[Critical Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Overrun]]], [[[Power Attack]]], [[[Spring Attack]]], [[[Toughness]]], [[[Vital Strike]]]
+**Feats** [[[Agile Manuevers]]], [[[Bleeding Critical]]], [[[Charge Through]]], [[[Dodge]]], [[[Critical Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Overrun]]], [[[Power Attack]]], [[[Spring Attack]]], [[[Toughness]]], [[[Vital Strike]]]
 **Skills** [[[Perception]]] +28, [[[Survival]]] +28
 **SQ** [[[camouflage]]]
 __Ecology__
