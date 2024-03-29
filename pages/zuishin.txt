@@ -6,34 +6,21 @@ title:Kama, Zuishin
 Medium [[[outsider]]] ([[[kami]]], [[[native]]])
 **Init** 19; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[the Horde]]]), [[[see invisible]]]; **Notice** 30
 __Defense__
-**AC** 23, flat-footed 20 
+**AC** 23, flat-footed 20; **SR** 28 
 (+6 armor, +3 Dex, +4 natural)
 **HP** 123 (13d10+52); [[[fast healing]]] 5
 **Fort** +8, **Ref** +13, **Will** +14
-
-
-
-DR 10/cold iron; Immune bleed, mind-affecting effects, petrification, polymorph; Resist acid 10, electricity 10, fire 10; SR 21
-
-OFFENSE
-
-Speed fly 30 ft. (perfect, 40 ft. without armor)
-
-Melee +1 holy halberd +18/+13/+8 (1d10+7/×3)
-
-Ranged +1 holy composite longbow +20/+15/+10 (1d8+5/×3)
-
-Special Attacks healing arrow, holy weapons
-
-Spell-Like Abilities (CL 13th; concentration +18)
-
-Constant—detect evil, see invisibility
-
-At will—cure light wounds, dimension door
-
-3/day—alarm, breath of life, dispel magic, neutralize poison, remove curse, remove disease, restoration
-
-1/day—dispel evil (DC 20), heal, true seeing
+**DR**10/cold iron; **Immune** bleed, mind effects, petrification, polymorph; **Resist** acid 10, electricity 10, fire 10
+__Offense__
+**Speed** fly 30 ft. (40 ft. without armor)
+**Melee** +1 demonbane halberd +18/+18/+13 (1d10+7/×3)
+**Ranged** +1 devilbane composite longbow +20/+20/+15 (1d8+5/×3)
+**Special Attacks** healing arrow, bane weapons
+**Spell-Like Abilities** (CL 13th; caster check +18)
+Constant—[[[detect creatures]]], [[[see invisible]]]
+At will—[[[cure light wounds]]], [[[dimension door]]]
+3/day—[[[alarm]]], [[[breath of life]]], [[[dispel magic]]], [[[neutralize poison]]], [[[remove curse]]], [[[remove disease]]], [[[restoration]]]
+1/day—[[[dispel outsider]]] (DC 20), heal, true seeing
 
 STATISTICS
 
