@@ -29,7 +29,7 @@ __Defense__
 __Offense__
 **Speed** 20 ft.
 **Melee** 2 slams +5 (1d8+3 plus 1d4 glerp)
-**Special Attacks** [[[death throes]]] (W-DC 19), leaping charge
+**Special Attacks** death throes (W-DC 19), leaping charge
 __Statistics__
 **Str** 14, **Dex** 4, **Con** 24, **Int** 10, **Wis** 14, **Cha** 10
 **Base Atk** +3; **CMB** +5; **CMD** 12 (can’t be tripped)
@@ -48,7 +48,7 @@ __Offense__
 **Speed** 30 ft.
 **Melee** 2 slams +11 (2d6+9 plus 1d6 glerp)
 **Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** [[[death throes]]] (W-DC 23), leaping charge
+**Special Attacks** death throes (W-DC 23), leaping charge
 __Statistics__
 **Str** 22, **Dex** 4, **Con** 28, **Int** 10, **Wis** 14, **Cha** 10
 **Base Atk** +6; **CMB** +13; **CMD** 20 (can’t be tripped)
@@ -67,7 +67,7 @@ __Offense__
 **Speed** 30 ft.
 **Melee** 2 slams +17 (2d8+15 plus 2d4 glerp)
 **Space** 15 ft.; **Reach** 10 ft.
-**Special Attacks** [[[death throes]]] (W-DC 27), leaping charge
+**Special Attacks** death throes (W-DC 27), leaping charge
 __Statistics__
 **Str** 30, **Dex** 4, **Con** 32, **Int** 10, **Wis** 14, **Cha** 10
 **Base Atk** +9; **CMB** +21; **CMD** 28 (can’t be tripped)
