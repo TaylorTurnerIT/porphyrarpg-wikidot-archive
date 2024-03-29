@@ -107,16 +107,16 @@ At 6th level, you can select from the following initial mercies.
 
 At 10th level, you add the following mercies to the list of those that can be selected.
 * [[[Dazed]]]: The target is no longer dazed.
-* [[[Diseased]]]: The your healing touch also acts as [[[remove disease]]], using your class level as the caster level.
+* **Diseased:** The your healing touch also acts as [[[remove disease]]], using your class level as the caster level.
 * [[[Staggered]]]: The target is no longer staggered, unless the target is at exactly 0 hit points.
 
 At 14th level, a godsend adds the following mercies to the list of those that can be selected.
 * [[[Confused]]]: The target is no longer confused.
-* [[[Cursed]]]: Your healing touch also acts as [[[remove curse]]], using the your class  level as the caster level.
+* **Cursed:** Your healing touch also acts as [[[remove curse]]], using the your class  level as the caster level.
  * [[[Exhausted]]]: The target is no longer exhausted. You must have the fatigued mercy before selecting this mercy.
 * [[[Frightened]]]: The target is no longer frightened. You must have the shaken mercy before selecting this mercy.
 * [[[Nauseated]]]: The target is no longer nauseated. You must have the sickened mercy before selecting this mercy.
-* [[[Poisoned]]]: Your healing touch also acts as [[[neutralize poison]]], using your class level as the caster level.
+* **Poisoned:** Your healing touch also acts as [[[neutralize poison]]], using your class level as the caster level.
 
 At 18th level, a godsend adds the following mercies to the list of those that can be selected.
 * [[[Blinded]]]: The target is no longer blinded.
