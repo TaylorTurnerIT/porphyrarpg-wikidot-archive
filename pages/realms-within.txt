@@ -1,6 +1,6 @@
 title:Realms Within
 + The Realms Within
-[[module ListPages category="*" order="title" perPage="20" tags="realms-within -monster" separate="no"]]
+[[module ListPages category="*" order="title" perPage="20" tags="realms-within -monster -elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 
