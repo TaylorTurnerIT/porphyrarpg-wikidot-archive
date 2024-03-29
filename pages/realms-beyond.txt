@@ -1,0 +1,12 @@
+title:Realms Beyond
++ Creatures of the Realms Beyond
+-----
+**Celestial Towers**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +celestial-towers" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Foothills of Wrath**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +foothills-of-wrath" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
