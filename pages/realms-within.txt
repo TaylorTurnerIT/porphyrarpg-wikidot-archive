@@ -12,7 +12,7 @@ title:Realms Within
 [[/module]]
 -----
 **Atmosphaira**
-[[module ListPages category="*" order="title" perPage="20" tags="race monster +atmoshaira" separate="no"]]
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +Atmosphaira" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
