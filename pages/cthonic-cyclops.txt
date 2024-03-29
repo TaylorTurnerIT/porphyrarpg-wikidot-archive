@@ -21,7 +21,7 @@ __Statistics__
 **Str** 32, **Dex** 14, **Con** 24, **Int** 12, **Wis** 16, **Cha** 10
 **Base Atk** +20; **CMB** +33; **CMD** 45
 **Combat Manuevers** +4 [[[awesome blow]]], +4 [[[bull rush]]], +4 [[[overrun]]]
-**Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] ([[[great club]]]), [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
+**Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Great Fortitude]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] ([[[greatclub]]]), [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
 **Skills** [[[Athletics]]] +34, [[[Intimidate]]] +34, [[[Perception]]] +26, [[[Sap]]] +34, [[[Survival]]] +26
 **Languages** Giant
 __Ecology__
@@ -29,7 +29,7 @@ __Ecology__
 **Organization** solitary or tribe (one plus 10-50 normal cyclops)
 **Treasure Value** 25,000 gp
 __Special Abilities__
-**Dimensional Vision (Su)** The single eye of the great cyclops penetrates into realms invisible to most other creatures. It gains permanent [[[true seeing]]] and [[[death watch]]] spell effects. 
+**Dimensional Vision (Su)** The single eye of the great cyclops penetrates into realms invisible to most other creatures. It gains permanent [[[true seeing]]] and [[[deathwatch]]] spell effects. 
 **Trample (Ex)** The great cyclops’s hooves deal double its Strength modifier damage on a trample attack.
 
 The chthonic cyclops occupies the step between mortals and the forces of the underworld. In ancient times they were the war beasts of the cyclops empire, bred to fight and slay dragons and giants. Some say it was the presence of the chthonic cyclops in their armies that convinced the cyclops race a war against the god was possible. Others claim the chthonic cyclopses were merely the dupes their more intelligent brethren used to assault the heavens.
