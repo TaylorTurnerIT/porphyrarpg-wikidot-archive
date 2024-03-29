@@ -5,8 +5,18 @@ title:Realms Beyond
 [[/module]]
 + Creatures of the Realms Beyond
 -----
+**Abyss**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +abyss" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
 **Celestial Towers**
 [[module ListPages category="*" order="title" perPage="20" tags="race monster +celestial-towers" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Golden Alaka**
+[[module ListPages category="*" order="title" perPage="20" tags="race monster +golden-alaka" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 -----
