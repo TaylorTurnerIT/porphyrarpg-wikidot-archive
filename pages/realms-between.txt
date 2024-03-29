@@ -1,0 +1,27 @@
+title:Realms Between
++ The Realms Between
+[[module ListPages category="*" order="title" perPage="20" tags="realms-between -monster" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
++ Creatures of the Realms Within
+-----
+**Astral Plane**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +astral-plane" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Ethereal Plane**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +ethereal-plane" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Shadow Plane**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +shadow-plane" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Lithanos**
+[[module ListPages category="*" order="title" perPage="50" tags="race monster +Lithanos" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
