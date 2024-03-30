@@ -604,9 +604,9 @@ The environment is tropical and slightly misty, the floor of the maze is covered
 
 **At (X):** At these locations are placed proximity traps that cast [[[summon nature’s ally V]]], from the following list, roll d6:
 
-1. [[[dire boar]]]
-2. [[[dire wolf]]] (1d3)
-3. [[[giant wasp]]] (1d3)
+1. [[[boar-dire|dire boar]]]
+2. [[[wolf-dire|dire wolf]]] (1d3)
+3. [[[wasp-giant|giant wasp]]] (1d3)
 4. [[[owlbear]]]
 5. [[[rhinoceros]]]
 6. [[[satyr]]]
