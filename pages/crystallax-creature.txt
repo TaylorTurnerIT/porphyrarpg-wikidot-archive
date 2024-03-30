@@ -42,7 +42,7 @@ __Defense__
 (+1 Dex, +10 natural, –1 size)
 **HP** 63 (6d10+30)
 **Fort** +9, **Ref** +6, **Will** +4
-**DR** 5/bludgeoning; **Defensive Abilities** [[[natural cunning]]]; **Immune** acid, critical hits, disease, petrification, poison, sleep; **Resist** acid 10, electricity 10, fire 10
+**DR** 5/bludgeoning; **Defensive Abilities** natural cunning; **Immune** acid, critical hits, disease, petrification, poison, sleep; **Resist** acid 10, electricity 10, fire 10
 **Vulnerable** sonic
 __Offense__
 **Speed** 30 ft.
