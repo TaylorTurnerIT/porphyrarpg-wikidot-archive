@@ -12,7 +12,7 @@ All bringer swords are +2 bastard swords and have the built-in purpose of slayin
 **Waves:** [[[hydraulic push]]]
 **Wildfire:** [[[burning hands]]]
 
-Hidden bringer swords grant a constant blurred movement effect (as the spell [[[blur]]]), and grant +4 to [[[Stealth]] checks, even without cover or concealment. They gain 20% concealment when within 10 ft. of a significant amount of their sword-element ie. wind blowing over 10 mph, an outcrop of unworked stone, a large body of water, or a fire of over 5 ft. diameter.
+Hidden bringer swords grant a constant blurred movement effect (as the spell [[[blur]]]), and grant +4 to [[[Stealth]]] checks, even without cover or concealment. They gain 20% concealment when within 10 ft. of a significant amount of their sword-element ie. wind blowing over 10 mph, an outcrop of unworked stone, a large body of water, or a fire of over 5 ft. diameter.
 
 Lesser bringer swords grant the wielder +4 to monster knowledge checks, and grants a pact to summon 3 creatures, depending on the element, per week, all at once or one at a time, for 1 hour or until killed:
 
@@ -21,6 +21,6 @@ Lesser bringer swords grant the wielder +4 to monster knowledge checks, and gran
 **Waves:** [[[devilfish]]] or [[[yeti]]]
 **Wildfire:** [[[primal]]] [[[magma dragon wyrmling]]] or [[[janni]]]
 
-Bringer swords of the highest calibre are +3 and grant the wielder +4 to [[[Knowledge]]] (planes) and allows the wielder to transform into a humanoid composed of the sword’s element, as though under an [[[elemental body]]] spell once per day, transforming as a swift action.
+Bringer swords of the highest calibre are +3 and grant the wielder +4 to [[[Knowledge]]] (planes) and allows the wielder to transform into a humanoid composed of the sword’s element, as though under an [[[elemental body II]]] spell once per day, transforming as a swift action.
 __Construction__
 [[[Craft Magic Arms and Armor]]], [[[Augment Summoning]]], 4th level conjuration spell; **Cost** n/a
