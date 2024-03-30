@@ -11,14 +11,14 @@ __Defense__
 **DR** 15/[[[porphyrite]]]; **Immune** cold, fire, magic
 __Offense__
 **Speed** 30 ft.
-**Melee** +4 [[[adamantine]]] earthbreaker +41/+41/+36/+36 (4d6+25/17-20, x3 plus 2d6 fire)
+**Melee** +4 [[[adamantine]]] earth breaker +41/+41/+36/+36 (4d6+25/17-20, x3 plus 2d6 fire)
 **Space** 10 ft.; **Reach** 10 ft.
 **Special Attacks** [[[earthquake]]], [[[heat]]] (2d6 fire), jet of magma
 __Statistics__
 **Str** 38, **Dex** 17, **Con** —, **Int** 10, **Wis** 14, **Cha** 11
 **Base Atk** +28; **CMB** +43; **CMD** 56
 **Combat Maneuvers** +4 [[[bull rush]]], [[[sunder]]]
-**Feats** [[[Charge Through]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] ([[[earthbreaker]]]), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Run]]], [[[Shield of Swings]]], [[[Toughness]]]
+**Feats** [[[Charge Through]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] ([[[earth breaker]]]), [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Pushing Assault]]], [[[Run]]], [[[Shield of Swings]]], [[[Toughness]]]
 **Skills** [[[Intimidate]]] +42, [[[Perception]]] +30
 __Ecology__
 **Environment** mountains
