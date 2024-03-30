@@ -22,7 +22,7 @@ An aura surrounds you that causes the perception of all within it to suffer from
 ||5||[[[Blind]]]||
 ||6||Unaffected||
 
-The new condition of [[[deluded]]] makes a creature believe all allies are enemies and all enemies are allies. If a creature gets the [[[antagonized]]] condition, the creature can only target the manifester of this power with hostile actions. A hostile action is any attack or effect that causes direct harm to an opponent in the form of damage, negative conditions, or any other effect that penalizes or hinders a creature. Furthermore, an antagonized creature does not threaten any opponents except its antagonist: it cannot make attacks of opportunity or be used to determine flanking bonuses against other opponents.
+The new condition of deluded makes a creature believe all allies are enemies and all enemies are allies. If a creature gets the antagonized condition, the creature can only target the manifester of this power with hostile actions. A hostile action is any attack or effect that causes direct harm to an opponent in the form of damage, negative conditions, or any other effect that penalizes or hinders a creature. Furthermore, an antagonized creature does not threaten any opponents except its antagonist: it cannot make attacks of opportunity or be used to determine flanking bonuses against other opponents.
 
 **Augment:** You can augment this power in one or more of the following ways.
 1. If you spend an additional 2 power points you can increase the radius of the area by 5 feet and increase the DC by 1.
