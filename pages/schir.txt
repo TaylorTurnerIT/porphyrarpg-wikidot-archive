@@ -4,12 +4,12 @@ title:Demon, Schir
 
 **Demon, Schir (CR 4)**
 Medium [[[outsider]]] ([[[demon]]])
-**Init** 12; **Senses** [[[darkvision]]], [[[see invisible]]]; **Notice** 23
+**Init** 12; **Senses** [[[darkvision]]], [[[see invisible]]]; **Notice** 15
 __Defense__
 **AC** 19, flat-footed 17 
 (+2 Dex, +7 natural)
 **HP** 37 (5d10+10)
-**Fort** +3, Ref +6, Will +1
+**Fort** +3, Ref +6, Will +3
 **DR** 5/cold iron; **Immune** disease, electricity, poison; **Resist** acid 10, cold 10, fire 10
 __Offense__
 **Speed** 30 ft.
@@ -17,32 +17,22 @@ __Offense__
 **Special Attacks** [[[powerful charge]]] (gore, 3d6+4)
 **Spell-Like Abilities** (CL 6th; caster check +4)
 Constant—[[[see invisible]]], [[[tongues]]]
-3/day—[[[arcane lock]]], [[[expeditious retreat]]], [[[protection from outsider]]]
+3/day—[[[arcane lock]]], [[[expeditious retreat]]], [[[protection from outsiders]]]
 1/day—[[[summon]]] (level 2, 1d3 schirs 20%)
 __Statistics__
-Str 17, Dex 14, Con 15, Int 8, Wis 5, Cha 6
+**Str** 17, **Dex** 14, **Con** 15, **Int** 8, **Wis** 5, **Cha** 6
+**Base Atk** +5; **CMB** +8; **CMD** 20
+**Feats** [[[[Iron Will]]], [[[Power Attack]]], [[[Weapon Focus]]] ([[[halberd]]])
+**Skills** [[[Acrobatics]]] +10, [[[Athletics]]] +11, [[[Intimidate]]] +11, [[[Perception]]] +5, [[[Survival]]] +5
+**Languages** Abyssal; telepathy 100 ft., tongues
+__Ecology__
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary, pair, or pack (2–8)
+**Treasure Value** 825 hp (masterwork halberd, other treasure)
+__Special Abilities__
+**Disease (Ex; disease; Con)** A schir gnaws constantly at the ends of its halberd. This infuses the blades with disease from the demon's filthy spittle. Any creature struck by a schir's halberd must succeed at a DC 14 Fortitude save or contract gray pox—a frightening disease that causes weakness, gray splotches on the skin, and eventual catatonia.
 
-Base Atk +5; CMB +8; CMD 20
-
-Feats Iron Will, Power Attack, Weapon Focus (halberd)
-
-Skills Acrobatics +10 (+18 jumping), Climb +11, Intimidate +6, Perception +13, Survival +2; Racial Modifiers +8 Acrobatics when jumping, +8 Perception
-
-Languages Abyssal; telepathy 100 ft., tongues
-
-ECOLOGY
-
-Environment any (Abyss)
-
-Organization solitary, pair, or pack (2–8)
-
-Treasure standard (masterwork halberd, other treasure)
-
-SPECIAL ABILITIES
-
-Disease (Ex) A schir gnaws constantly at the ends of its halberd. This infuses the blades with disease from the demon's filthy spittle. Any creature struck by a schir's halberd must succeed at a DC 14 Fortitude save or contract gray pox—a frightening disease that causes weakness, gray splotches on the skin, and eventual catatonia. The save DC is Constitution-based.
-
-Gray Pox: Halberd—injury; save Fort DC 15; onset 1 day; frequency 1/day; effect 1d6 Str damage; cure 2 consecutive saves.
+> **Gray Pox:** Halberd—injury; save Fort DC 15; onset 1 day; frequency 1/day; effect 1d6 Str damage; cure 2 consecutive saves.
 
 A schir resembles a tall, muscular humanoid with the head and hooves of a demonic goat. A ragged hide covers patches of a schir's body, usually around the forearms and lower legs, with a crestlike patch running down from the creature's crown to the nape of its neck. Schir demons are 7 feet tall, though they usually stoop and so appear shorter, and weigh 300 pounds.
 
