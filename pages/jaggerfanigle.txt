@@ -11,7 +11,7 @@ __Defense__
 __Offense__
 **Speed** 30 ft
 **Melee** bite +5 (1d6+2), 2 claws +5 (1d3+2)
-**Special Attacks** [[[bounding charge]]] (80 ft.), [[[rake]]] (2 claws +5, 1d3+2)
+**Special Attacks** bounding charge (80 ft.), [[[rake]]] (2 claws +5, 1d3+2)
 __Statistics__
 **Str** 15, **Dex** 14, **Con** 15, **Int** 5, **Wis** 12, **Cha** 6
 **Base Atk** +3; **CMB** +5; **CMD** 17
