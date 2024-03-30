@@ -52,7 +52,7 @@ __Offense__
 **Special Attacks** [[[slick]]], [[[swallow whole]]] (2d4+7 bludgeoning plus 1d6 acid, **AC** 15, 6 hp)
 __Statistics__
 **Str** 21, **Dex** 1, **Con** 21, **Int** 2, **Wis** 10, **Cha** 6
-**Base Atk** +4; **CMB** +10; **CMD** 15 (can’t be [[[tripped]]])
+**Base Atk** +4; **CMB** +10; **CMD** 15 (can’t be tripped)
 **Combat Maneuvers** +4 [[[grapple]]]
 **Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite)
 **Skills** [[[Perception]]] +9, [[[Survival]]] +6
