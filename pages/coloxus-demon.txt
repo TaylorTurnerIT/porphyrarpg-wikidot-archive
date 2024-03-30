@@ -3,7 +3,7 @@ title:Demon, Coloxus
 Medium [[[outsider]]] ([[[demon]]])
 **Init** 23; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 33
 __Defense__
-**AC** 26, flat-footed 17; [[[all-around vision]]]; **SR* 32 
+**AC** 26, flat-footed 17; [[[all-around vision]]]; **SR** 32 
 (+9 Dex, +7 natural)
 **HP** 168 (16d10+80)
 **Fort** +10, **Ref** +19, **Will** +14
@@ -20,7 +20,7 @@ At will—[[[contagion]]] (F-DC 20), [[[invisibility]]], [[[suggestion]]] (W-DC 
 __Statistics__
 **Str** 19, **Dex** 28, **Con** 20, **Int** 17, **Wis** 18, **Cha** 23
 **Base Atk** +16; **CMB** +25; **CMD** 39
-**Feats** [[[Agile Maneuvers]]], [[[Combat Reflexes]]], [[[Deceitful]]], [[[Flyby Attack]]], [[[Hover]]], [[[Improved Initiative]]], [[[Quicken Spell-Like Ability]]] ([[[invisibility]]]), [[[Weapon Finesse]]]
+**Feats** [[[Agile Maneuvers]]], [[[Combat Reflexes]]], [[[Flyby Attack]]], [[[Hover]]], [[[Improved Initiative]]], [[[Quicken Spell-Like Ability]]] ([[[invisibility]]]), [[[Skill Focus]]] ([[[Deception]]]), [[[Weapon Finesse]]]
 **Skills** [[[Acrobatics]]] +28, [[[Deception]]] +25, [[[Knowledge]]] (arcana) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (local) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +23. [[[Sleight of Hand]]] +28, [[[Stealth]]] +28; **
 **Languages** Abyssal, Celestial, Common, Infernal; [[[telepathy]]], [[[tongues]]]
 __Ecology__
