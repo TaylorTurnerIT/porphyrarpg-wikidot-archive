@@ -1,12 +1,12 @@
 title:Satyr
 **Satyr (CR 4)**
 Medium [[[fey]]]
-**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 28
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 12
 __Defense__
-**AC** 18, flat-footed 15 
+**AC** 18, flat-footed 15; +4 vs. AoO
 (+2 Dex, +1 dodge, +5 natural)
 **HP** 76 (8d6+16)
-**Fort** +4, **Ref** +8, **Will** +8
+**Fort** +6, **Ref** +8, **Will** +8
 **DR** 5/cold iron
 **Special Defenses** immortal
 __Offense__
@@ -16,32 +16,20 @@ __Offense__
 **Special Attacks** pipes
 **Spell-Like Abilities (CL 8th; caster check +12)**
 At will—[[[charm person]]] (W-DC 15), [[[dancing lights]]], [[[ghost sound]]] (Wd-DC 14), [[[sleep]]] (F-DC 15), [[[suggestion]]] (W DC 17)
-1/day—[[[fear]]] (W-DC 18), [[[summon nature's ally III]]]
-
-STATISTICS
-
-Str 14, Dex 15, Con 15, Int 12, Wis 14, Cha 19
-
-Base Atk +4; CMB +6; CMD 18
-
-Feats Dodge, Mobility, Skill Focus (Perception), Weapon Finesse
-
-Skills Bluff +15, Diplomacy +15, Disguise +9, Intimidate +9, Knowledge (nature) +10, Perception +18, Perform (wind instruments) +19, Stealth +17, Survival +7; Racial Modifiers +4 Perception, +4 Perform, +4 Stealth
+1/day—[[[fear]]] (W-DC 18), [[[summon-natures-ally-III|summon nature's ally III]]]
+__Statistics__
+**Str** 14, **Dex** 15, **Con** 15, **Int** 12, **Wis** 14, **Cha** 19
+**Base Atk** +4; **CMB** +6; **CMD** 18
+**Feats** [[[Dodge]]], [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Deception]]] +15, [[[Diplomacy]]] +15, [[[Intimidate]]] +15, [[[Knowledge]]] (nature) +12, [[[Profession]]] (musician) +13, [[[Stealth]]] +13, [[[Survival]]] +13
 **SQ** grace
-Languages Common, Sylvan
-
-
-ECOLOGY
-
-Environment temperate forests
-
-Organization solitary, pair, band (3–6), or orgy (7–11)
-
-Treasure standard (dagger, short bow plus 20 arrows, masterwork panpipes, other treasure)
-
-SPECIAL ABILITIES
-
-Pipes (Su) A satyr can focus and empower his magic by playing haunting melodies on his panpipes. When he plays, all creatures within a 60-foot radius must make a DC 18 Will save or be affected by charm person, fear, sleep, or suggestion, depending on what tune the satyr chooses. A creature that successfully saves against any of the pipes' effects cannot be affected by the same set of pipes for 24 hours, but can still be affected by the satyr's other spell-like abilities as normal. The satyr's use of his pipes does not count toward his uses per day of his spell-like abilities, and if separated from them he may continue to use his standard abilities. The pipes themselves are masterwork, and a satyr can craft a replacement with 1 week of labor. The save DC is Charisma-based.
+**Languages** Common, Sylvan
+__Ecology__
+**Environment** forests
+**Organization** solitary, pair, band (3–6), or orgy (7–11)
+**Treasure Value** 1010 gp (dagger, short bow plus 20 arrows, masterwork panpipes, other treasure)
+__Special Abilities__
+**Pipes (Su; mind; Cha)** A satyr can focus and empower his magic by playing haunting melodies on his panpipes. When he plays, all creatures within a 60-foot radius must make a DC 18 Will save or be affected by charm person, fear, sleep, or suggestion, depending on what tune the satyr chooses. A creature that successfully saves against any of the pipes' effects cannot be affected by the same set of pipes for 24 hours, but can still be affected by the satyr's other spell-like abilities as normal. The satyr's use of his pipes does not count toward his uses per day of his spell-like abilities, and if separated from them he may continue to use his standard abilities. The pipes themselves are masterwork, and a satyr can craft a replacement with 1 week of labor. 
 
 Satyrs, known in some regions as fauns, are debauched and hedonistic creatures of the deepest, most primeval parts of the woods. They adore wine, music, and carnal delights, and are renowned as rakes and smooth-talkers, wooing unwary maidens and shepherd boys and leaving a trail of awkward explanations and unplanned pregnancies in their wakes.
 
