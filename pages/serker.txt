@@ -10,6 +10,7 @@ Serkers, unlike animal lords, are made not born. Barbaric societies with animist
 The serker has all the class features of the barbarian, except as noted below.
 
 **Weapon and Armor Proficiency:** You are proficient with all melee weapons (simple, martial). 
+
 **Way of the Body Armor Bonus (Ex):** As long as you are not wearing any armor or use a shield, you gains a circumstance bonus to natural armor equal to your Constitution bonus. The bonus stacks with both natural armor and with enchantment bonuses to natural armor. In addition, this bonus increases by +1 at 4th level, and at every four serker levels after level 4, to a maximum of +5 at 20th.
 Note that temporary Constitution modifiers do not increase the armor class bonus of this ability.
 
@@ -21,7 +22,7 @@ Note that temporary Constitution modifiers do not increase the armor class bonus
 
 **Animal Senses (Ex):** Gained at level 6, this is the same as the [[[animal lord]]] ability of the same name. This replaces the level 6 rage power.
 
-**Shapeshifter (Su):** At 7th level, you gain the [[[shapeshifter]]] subtype. This also makes your natural attacks count as magical for the purpose of penetrating damage reduction. You gain damage reduction 2/magic or cold iron. At 10th level, and every 3 levels thereafter, this damage reduction increases by 2 points. This replaces damage reduction.
+**Shapeshifter (Su):** At 7th level, you gain the [[[shapechanger]]] subtype. This also makes your natural attacks count as magical for the purpose of penetrating damage reduction. You gain damage reduction 2/magic or cold iron. At 10th level, and every 3 levels thereafter, this damage reduction increases by 2 points. This replaces damage reduction.
 
 **Animal Special Attacks (Su):** Gained at level 8, this is the same as the [[[animal lord]]] ability of the same name. This replaces the level 8 rage power.
 
