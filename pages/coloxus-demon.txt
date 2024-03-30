@@ -21,7 +21,7 @@ __Statistics__
 **Str** 19, **Dex** 28, **Con** 20, **Int** 17, **Wis** 18, **Cha** 23
 **Base Atk** +16; **CMB** +25; **CMD** 39
 **Feats** [[[Agile Maneuvers]]], [[[Combat Reflexes]]], [[[Flyby Attack]]], [[[Hover]]], [[[Improved Initiative]]], [[[Quicken Spell-Like Ability]]] ([[[invisibility]]]), [[[Skill Focus]]] ([[[Deception]]]), [[[Weapon Finesse]]]
-**Skills** [[[Acrobatics]]] +28, [[[Deception]]] +25, [[[Knowledge]]] (arcana) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (local) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +23. [[[Sleight of Hand]]] +28, [[[Stealth]]] +28; **
+**Skills** [[[Acrobatics]]] +28, [[[Deception]]] +25, [[[Knowledge]]] (arcana) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (local) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +23. [[[Sleight of Hand]]] +28, [[[Stealth]]] +28
 **Languages** Abyssal, Celestial, Common, Infernal; [[[telepathy]]], [[[tongues]]]
 __Ecology__
 **Environment** urban ([[[Abyss]]])
