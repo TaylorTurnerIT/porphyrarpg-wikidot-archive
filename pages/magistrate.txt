@@ -17,6 +17,7 @@ This ability, aura of The Order, and detect creature (The Disorder) replaces war
 **Dispatch (Su):** At 7th level, you learn the power [[[dispatch]]]. You treat this as a path power, for the purpose of your class level. You can use this power against a target of your castigate chaos by expending your psionic focus, but cannot augment it if used in this fashion.
 
 This counts as the power known at seventh level.
+
 **Aura of [[[The Order]]] (Su; Wis):** At 9th level, you become a beacon of The Order. Any hostile creature within a 20- foot radius of you must succeed on a Will save to resist its effects. The save DC is equal to 10 + 1/2 the magistrate class levels + her wisdom modifier. Those who fail take a -2 penalty on attacks, AC, and saves for 24 hours or until they successfully hit the magistrate that generated the aura. A creature that has resisted or broken the effect cannot be affected again for 24 hours. This stacks with any penalty from castigate chaos.
 
 At 11th level this ability improves. Any allies not associated with The Disorder within the radius of the aura, gain a +2 morale bonus to their attacks, AC and saves.
