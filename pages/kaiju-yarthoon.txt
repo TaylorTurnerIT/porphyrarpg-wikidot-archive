@@ -10,7 +10,7 @@ __Defense__
 (+9 Dex, +1 dodge, +32 natural, –8 size)
 **HP** 565 (29d10+406); [[[fast healing]]] 30
 **Fort** +30, **Ref** +25, **Will** +19
-**DR** 20/epic; **Defensive Abilities** [[[ferocity]]], [[[kaiju|recovery]]]; **Immune** ability damage, ability drain, cold, death, disease, energy drain, fear; **Resist** acid 30, electricity 30, fire 30, negative energy 30, sonic 30
+**DR** 20/epic; **Defensive Abilities** [[[ferocity]]], [[[kaiju|recovery]]]; **Immune** ability damage, ability drain, cold, death, disease, electricity, energy drain, fear; **Resist** acid 30, fire 30, negative energy 30, sonic 30
 __Offense__
 **Speed** 60 ft., burrow 100 ft., fly 100 ft., swim 100 ft.
 **Melee** 2 bites +39 (4d6+27/17-20 plus [[[chill]]] and [[[grab]]]), slam +39 (4d8+27/17–20 plus [[[chill]]] and staggering strike)
@@ -21,3 +21,4 @@ __Statistics__
 **Base Atk** +29; **CMB** +55; **CMD** 74 (can’t be tripped)
 **Combat Maneuvers** +4 overrun
 **Feats** [[[Bleeding Critical]]], [[[Blinding Critical]]], [[[Critical Focus]]], [[[Deadly Finish]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Critical]]] (bite, slam), [[[Improved Initiative]]],  [[[Improved Overrun]]], [[[Iron Will]]], [[[Power Attack]]], [[[Staggering Critical]]], [[[Vital Strike]]], [[[Wingover]]]
+**Skills** [[[Athletics]]] +50, [[[Perception]]] +40
