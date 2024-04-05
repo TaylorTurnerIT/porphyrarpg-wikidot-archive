@@ -19,7 +19,7 @@ __Offense__
 __Statistics__
 **Str** 46, **Dex** 29, **Con** 38, **Int** 3, **Wis** 26, **Cha** 21
 **Base Atk** +29; **CMB** +55; **CMD** 74 (can’t be tripped)
-**Combat Maneuvers** +4 overrun
+**Combat Maneuvers** +4 grapple, overrun
 **Feats** [[[Bleeding Critical]]], [[[Blinding Critical]]], [[[Critical Focus]]], [[[Deadly Finish]]], [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Critical]]] (bite, slam), [[[Improved Initiative]]],  [[[Improved Overrun]]], [[[Iron Will]]], [[[Power Attack]]], [[[Staggering Critical]]], [[[Vital Strike]]], [[[Wingover]]]
 **Skills** [[[Athletics]]] +50, [[[Perception]]] +40
 **Languages** Auran (can’t speak)
