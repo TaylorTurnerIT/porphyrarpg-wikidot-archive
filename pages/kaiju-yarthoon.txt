@@ -6,7 +6,7 @@ title:Kaiju, Yarthoon
 Colossal [[[magical beast]]] ([[[air]]], [[[kaiju]]])
 **Init** 23; **Senses** [[[mistsight]]], [[[see in blackness]]], [[[tremorsense]]] 300 ft.; **Notice** 38
 __Defense__
-**AC** 44, flat-footed 34 
+**AC** 44, flat-footed 34; +4 vs. AoO 
 (+9 Dex, +1 dodge, +32 natural, –8 size)
 **HP** 565 (29d10+406); [[[fast healing]]] 30
 **Fort** +30, **Ref** +25, **Will** +19
