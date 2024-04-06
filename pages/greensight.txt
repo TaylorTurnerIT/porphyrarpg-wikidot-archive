@@ -3,3 +3,7 @@ title:Greensight
 **Element** wood; **Type** utility (Su); **Level** 4; **Burn** —
 
 You can see through plant material as if you possessed the greensight universal monster ability with a range of 60 feet.
+-----
+**Greensight (Su)** The monster can see through thick plant matter as though it were transparent, usually with a range of 60 feet. Greenery, leaves, undergrowth, and vines offer no concealment to the monster’s sight, though solid wood still blocks its line of sight.
+
+**Format:** greensight 60 ft.; **Location:** Senses.
