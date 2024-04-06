@@ -13,12 +13,12 @@ Some fey, humanoids, monstrous humanoids, and outsiders do not have natural atta
 ||||||||||||||||||||~ Base Damage by Size* ||~ Damage ||~ Attack||
 ||~ Natural Attack ||~ Fine ||~ Dim.||~  Tiny||~  Small||~  Med.||~  Large||~ Huge||~  Garg.||~  Col.||~  Type||~  Type||
 ||Bite ||1 ||1d2 ||1d3 ||1d4 ||1d6 ||1d8 ||2d6 ||2d8 ||4d6 ||B, P, and S|| Primary||
-Claw — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B and S Primary
-Gore 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 P Primary
-Hoof, tentacle, wing — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B Secondary
-Pincers, tail slap 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 B Secondary
-Slam — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B Primary
-Sting — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 P Primary
-Talons — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 S Primary
-Other — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B, P, or S Secondary
-* Individual creatures vary from this value as appropriate.
+||Claw ||— ||1 ||1d2 ||1d3|| 1d4|| 1d6|| 1d8|| 2d6|| 2d8|| B and S ||Primary||
+||Gore ||1 ||1d2 ||1d3 ||1d4 ||1d6 ||1d8 ||2d6|| 2d8|| 4d6 ||P|| Primary||
+||Hoof, tentacle, wing ||— ||1 ||1d2 ||1d3 ||1d4 ||1d6|| 1d8|| 2d6|| 2d8|| B|| Secondary||
+||Pincers, tail slap 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 B Secondary||
+||Slam — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B Primary||
+||Sting — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 P Primary||
+||Talons — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 S Primary||
+||Other — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B, P, or S Secondary||
+@@*@@ Individual creatures vary from this value as appropriate.
