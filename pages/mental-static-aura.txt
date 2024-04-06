@@ -1,0 +1,4 @@
+title:Mental Static Aura
+**Mental Static Aura (Su; Cha)** A creature with this ability creates a field around itself that makes concentrating difficult for those without this ability. Living creatures within 30 feet must succeed at a caster check (DC = 10 + 1/2 the HD of the creature with the mental static aura + that creature’s Charisma modifier) to cast a spell with a **thought** component or manifest psionic powers. Failing this check causes the spell to be lost with no effect. In addition, characters must attempt this check at the start of their turns if they are maintaining an active spell or psionic power. Failing it means that they cease concentrating on the spell or effect. Creatures with this ability are immune to its effects and can cast spells normally.
+
+**Format:** mental static (W-DC 18); **Location:** Aura.
