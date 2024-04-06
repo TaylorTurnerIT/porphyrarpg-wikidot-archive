@@ -8,3 +8,17 @@ The Damage Type column refers to the sort of damage that the natural attack typi
 Some fey, humanoids, monstrous humanoids, and outsiders do not have natural attacks. These creatures can make unarmed strikes, but treat them as weapons for the purpose of determining attack bonuses, and they must use the twoweapon fighting rules when making attacks with both hands. See Table 3–1 for typical damage values for natural attacks by creature size.
 
 **Format:** bite +5 (1d6+1), 2 claws +5 (1d4+2), 4 tentacles +0 (1d4+1); **Location:** Melee and Ranged.
+-----
+**Table 3–1: Natural Attacks by Size**
+||||||||||||||||||||~ Base Damage by Size* ||~ Damage ||~ Attack||
+||~ Natural Attack ||~ Fine ||~ Dim.||~  Tiny||~  Small||~  Med.||~  Large||~ Huge||~  Garg.||~  Col.||~  Type||~  Type||
+||Bite ||1 ||1d2 ||1d3 ||1d4 ||1d6 ||1d8 ||2d6 ||2d8 ||4d6 ||B, P, and S|| Primary||
+Claw — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B and S Primary
+Gore 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 P Primary
+Hoof, tentacle, wing — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B Secondary
+Pincers, tail slap 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 B Secondary
+Slam — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B Primary
+Sting — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 P Primary
+Talons — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 S Primary
+Other — 1 1d2 1d3 1d4 1d6 1d8 2d6 2d8 B, P, or S Secondary
+* Individual creatures vary from this value as appropriate.
