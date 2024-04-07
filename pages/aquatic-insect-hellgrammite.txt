@@ -1,0 +1,31 @@
+title:Aquatic, Insect Hellgrammite
+**Aquatic Insect, Hellgrammite**
+//This long, insectile creature has massive mandibles and dozens of segmented legs extend from its sides.//
+
+**Hellgrammite, Giant (CR 5)**
+Large [[[vermin]]] ([[[amphibious]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 9
+__Defense__
+**AC** 18, flat-footed 16 
+(+2 Dex, +7 natural, –1 size)
+**HP** 52 (7d8+21)
+**Fort** +8, **Ref** +4, **Will** +1
+**Immune** emotion, mind
+__Offense__
+**Speed** 30 ft., swim 20 ft.
+**Melee** bite +8 (2d6+4 plus [[[grab]]]), tail slap +3 (1d8+2)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** death grip, [[[constrict]]] (2d6+4)
+__Statistics__
+**Str** 19, **Dex** 15, **Con** 16, **Int** —, **Wis** 9, **Cha** 2
+**Base Atk** +5; **CMB** +10; **CMD** 22 (can’t be tripped)
+**Combat Maneuvers** +4 grapple
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary or pair
+**Treasure Value** 5d6 gp
+__Special Abilities__
+**Death Grip (Ex)** A creature that is grappled by a giant hellgrammite continues to be grappled when the giant hellgrammite is killed and takes 1d6+4 points of damage each round at the start of its turn unless it succeeds at a DC 22 [[[Escape Artist]]] check or a DC 20 [[[Sap]]] check, or until the hellgrammite’s corpse takes an additional 10 points of damage. 
+
+While these giant insects have a reputation for being highly ferocious predators, they are actually just the larval form of large but mostly harmless dragonfly-like insects.
