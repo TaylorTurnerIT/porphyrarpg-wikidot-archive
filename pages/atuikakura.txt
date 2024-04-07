@@ -1,0 +1,38 @@
+title:Atuikakura
+**Atuikakura**
+//This enormous red wormlike creature has several rows of white spines and a circular mouth filled with hooked teeth.//
+
+**Atuikakura (CR 14)**
+Gargantuan [[[magical beast]]] ([[[aquatic]]])
+**Init** 21; **Senses** [[[darkvision]]], [[[tremorsense]]] 120 ft.; **Notice** 35
+__Defense__
+**AC** 29, flat-footed 22 
+(+7 Dex, +16 natural, –4 size)
+**HP** 207 (18d10+108); [[[fast healing]]] 20
+**Fort** +17, **Ref** +18, **Will** +12
+**Defensive Abilities** collapse
+__Offense__
+**Speed** 10 ft., swim 120 ft.
+**Melee** bite +27 (3d6+13 plus poison), slam +27 (2d8+13/18–20 plus poison), tentacles +27 (2d6+13 plus [[[grab]]] and poison)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[capsize]]], self-evisceration, spiny slam, [[[swallow whole]]] (6d6+19 bludgeoning damage, AC 18, 20 hp), tentacle grip
+__Statistics__
+**Str** 36, **Dex** 25, **Con** 22, **Int** 3, **Wis** 18, **Cha** 13
+**Base Atk** +18; **CMB** +35; **CMD** 52 (can’t be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Bleeding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Improved Critical]]] (slam), [[[Improved Initiative]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Staggering Critical]]]
+**Skills** [[[Athletics]]] +34, [[[Perception]]] +25
+**Languages** Aquan (can't speak)
+**SQ** [[[camouflage]]]
+__Ecology__
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 18d6 gp
+__Special Abilities__
+**Collapse (Ex)** An atuikakura can collapse the collagen that forms its body wall as an immediate action, essentially liquefying itself. If it does so, it ignores its size penalty on Stealth checks (–12 for a typical atuikakura) and gains the [[[amorphous]]] and [[[compression]]] abilities, and immunity to bludgeoning attacks. While collapsed, an atuikakura cannot use its natural attacks—often, an atuikakura will collapse after swallowing a victim whole so it can digest its meal. A collapsed atuikakura can reconstitute its body wall as a free action at the beginning of its turn.
+**Poison (Su; poison; Con)** Bite, slam, or tentacles—injury; save Fort DC 25 (15 poison damage); frequency 1/round for 6 rounds; effect 1d6 Con and assaulted by visions of the past and blinded for 1 round; cure 2 consecutive saves. The blindness side effect is a mind effect. 
+**Self-Evisceration (Ex; Con)** When an atuikakura takes damage, it can reflexively expel extraneous respiratory organs from its body as an immediate action, poisoning and entangling a nearby foe. A creature up to 20 feet away (or up to 10 feet away if the atuikakura or the other creature is not underwater) becomes entangled for 1d4 rounds (Reflex DC 25 negates). Whether or not it becomes entangled, the creature is also exposed to the atuikakura’s poison unless it has the evasion ability.
+**Spiny Slam (Ex)** An atuikakura’s slam attack deals bludgeoning and piercing damage.
+**Tentacle Grip (Ex)** An atuikakura that grabs a Large or smaller creature with its tentacles does not gain the grappled condition, can maintain its grapple as a free action (though if it does, it can’t attempt any additional checks to maintain the grapple that round), and can move itself and its target at full speed without attempting additional grapple checks.
+
+Atuikakuras are typically content to dwell placidly at the bottom of deep bays or oceans. They are easily startled by large objects and creatures, and enjoy entwining themselves around driftwood and other solid objects and resting there beneath the waterline, which can lead to rare attacks on ships or other surface dwellers.
