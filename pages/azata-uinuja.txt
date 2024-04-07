@@ -24,43 +24,20 @@ Ranged //+3 starknife// +25 (1d6+10/19–20/×3)
 Constant— [[[deflection aura]]], [[[see invisible]]]
 At will—[[[deep slumber]]] (F-DC 18), [[[invisibility]]]
 __Statistics__
+**Str** 24, **Dex** 21, **Con** 22, **Int** 17, **Wis** 22, **Cha** 21
+**Base Atk** +18; **CMB** +26; **CMD** 41
+**Feats** [[[Critical Focus]]], [[[Deadly Aim]]], [[[Flyby Attack]]], [[[Improved Critical]]] (starknife), [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Spell Penetration]]], [[[Tiring Critical]]]
+**Skills** [[[Acrobatics]]] +26, [[[Deception]]] +26, [[[Diplomacy]]] +26, [[[Knowledge]]] (geography, planes, religion) +24, [[[Perception]]] +27, [[[Sense Motive]]] +27, [[[Stealth]]] +22
+**Languages** Celestial, Draconic, Infernal; truespeech
+**SQ** dreamwalker
+__Ecology__
+**Environment** Realms Beyond ([[[Isle of Fortune]]])
+**Organization** solitary, pair, or collective (3–12)
+**Treasure Value** 1,500 gp (//+3 starknife//, other treasure)
+__Special Abilities__
+**Dreamwalker (Su)** An uinuja can travel between the [[[Isle of Fortune]]] and the Dimension of Dreams at will, as per [[[dream travel]]], except it cannot enter any other planes or take other creatures with it.
+**Psychic Starknife (Su)** After being used in a ranged attack, a uinuja’s starknife turns into a [[[weapon of force]]]; caster level equal to the uinuja’s Hit Dice) and immediately continues to attack the same target. An uinuja can teleport its starknife back to its hand as a move action, which ends this effect and negates the starknife’s status as a spiritual weapon.
 
+Born on the [[[Isle of Fortune]]] from planar energies charged by pleasant dreams, these azatas watch over and study dreaming mortal minds. Uinujas live in collective mindscapes, which are often moonlit islands where rock spires rise to great heights, topped by large cocoons of dark blue silk. Uinujas enjoy stories about the stars and planes, particularly Porphyra, which they can usually see only through mortals’ dreams. When uinujas are happy, their wings take on an iridescent glow, while at other times their wings take on a calmer blue or a sullen gray hue. 
 
-
-
-
-Str 24, Dex 21, Con 22, Int 17, Wis 22, Cha 21
-Base Atk +18; CMB +26; CMD 46
-Feats Critical Focus, Deadly Aim, Flyby Attack, Improved Critical
-(starknife), Improved Initiative, Iron Will, Power Attack, Spell
-Penetration, Tiring Critical
-Skills Bluff +26, Diplomacy +26, Fly +32, Knowledge (geography,
-planes, religion) +24, Perception +27, Sense Motive +27,
-Stealth +22
-Languages Celestial, Draconic, Infernal; truespeech
-SQ dreamwalker
-ECOLOGY
-Environment any (Elysium)
-Organization solitary, pair, or collective (3–12)
-Treasure standard (+3 starknife, other treasure)
-SPECIAL ABILITIES
-Dreamwalker (Su) An uinuja can travel between Elysium and the
-Dimension of Dreams at will, as per dream travelOA, except it
-cannot enter any other planes or take other creatures with it.
-Psychic Starknife (Su) After being used in a ranged attack, a
-uinuja’s starknife turns into a spiritual weapon (as per the spell;
-caster level equal to the uinuja’s Hit Dice) and immediately
-continues to attack the same target. An uinuja can teleport its
-starknife back to its hand as a move action, which ends this
-effect and negates the starknife’s status as a spiritual weapon.
-Born in Elysium from planar energies charged by pleasant
-dreams, these azatas watch over and study dreaming
-mortal minds. Uinujas live in collective mindscapes, which
-are often moonlit islands where rock spires rise to great
-heights, topped by large cocoons of dark blue silk.
-Uinujas enjoy stories about the stars and planes,
-particularly the Material Plane, which they can usually see
-only through mortals’ dreams. When uinujas are happy,
-their wings take on an iridescent glow, while at other times
-their wings take on a calmer blue or a sullen gray hue.
 An uinuja stands 9 feet tall and weighs 500 pounds.
