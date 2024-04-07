@@ -5,31 +5,30 @@ title:Azata, Uinuja
 **Azata, Uinuja (CR 15)**
 Large [[[outsider]]] ([[[azata]]])
 **Init** 19; **Senses** [[[darkvision]]], [[[see invisible]]]; **Notice** 37
-Aura emotion (DC 24)
-DEFENSE
-AC 30, touch 19, flat-footed 25 (+5 deflection, +5 Dex, +11 natural,
-–1 size)
-hp 207 (18d10+108)
-Fort +12, Ref +16, Will +19
-DR 10/cold iron and evil; Immune electricity, petrification, sleep;
-Resist cold 10, fire 10; SR 26
-OFFENSE
-Speed 30 ft., fly 60 ft. (perfect)
-Melee +3 starknife +27/+22/+17/+12 (1d6+10/19–20/×3)
-Ranged +3 starknife +25 (1d6+10/19–20/×3)
-Space 10 ft.; Reach 10 ft.
-Special Attacks psychic starknife
-Psychic Magic (CL 18th; concentration +23)
-24 PE—cure serious wounds (3 PE), dancing lights
-(0 PE), detect mindscapeOA (2 PE), dream councilOA
-(5 PE), etheric shardsOA (5 PE, DC 20), greater create
-mindscapeOA (6 PE), lesser restoration (2 PE), message
-(0 PE), mindscape doorOA (3 PE), mindwipeOA (4 PE, DC 19),
-symbol of sleep (5 PE, DC 20), thought shield IVOA (5 PE)
-Spell-Like Abilities (CL 18th; concentration +23)
-Constant—see invisibility, shield of faith
-At will—deep slumber (DC 18), invisibility
-STATISTICS
+**Aura** emotion (W-DC 24)
+__Defense__
+**AC** 30, flat-footed 25; **SR** 35
+(+5 deflection, +5 Dex, +11 natural, –1 size)
+**HP** 207 (18d10+108)
+**Fort** +12, Ref +16, Will +19
+**DR** 10/cold iron; **Immune** electricity, petrification, sleep; **Resist** cold 10, fire 10
+__Offense__
+**Speed** 30 ft., fly 60 ft.
+**Melee** //+3 starknife// +27/+27/+22/+22 (1d6+10/19–20/×3)
+Ranged //+3 starknife// +25 (1d6+10/19–20/×3)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** psychic starknife
+**Psychic Magic** (CL 18th; caster check +23)
+24 PE—[[[cure serious wounds]]] (3 PE), [[[dancing lights]]] (0 PE), [[[detect mindscape]]] (2 PE), [[[dream council]]] (5 PE), [[[etheric shards]]] (5 PE, DC 20), [[[greater create mindscape]]] (6 PE), [[[lesser restoration]]] (2 PE), [[[message]]] (0 PE), [[[mindscape door]]] (3 PE), [[[mindwipe]]] (4 PE, W-DC 19), [[[symbol of sleep]]] (5 PE, F-DC 20), [[[thought shield IV]]] (5 PE)
+**Spell-Like Abilities** (CL 18th; caster check +23)
+Constant— [[[deflection aura]]], [[[see invisible]]]
+At will—[[[deep slumber]]] (F-DC 18), [[[invisibility]]]
+__Statistics__
+
+
+
+
+
 Str 24, Dex 21, Con 22, Int 17, Wis 22, Cha 21
 Base Atk +18; CMB +26; CMD 46
 Feats Critical Focus, Deadly Aim, Flyby Attack, Improved Critical
