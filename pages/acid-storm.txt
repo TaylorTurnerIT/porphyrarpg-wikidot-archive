@@ -1,0 +1,20 @@
+title:Acid Storm
+**Acid Storm**
+Evocation [acid]
+**Level** 7 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (a few drops of acid)
+**Range** medium (50 ft./level)
+**Area** 20-ft.-radius circle
+**Duration** 1 round/level
+**Saving Throw** Reflex half
+**Spell Resistance** yes
+
+This spell brings a caustic downpour of acid into the area of effect.  Creatures within the area are coated with acid and take damage each  round as shown on the table below.
+
+||~ Round||~  Damage||
+||1–3|| 1d12||
+||4–6 ||1d10||
+||7+ ||1d8||
+
+A creature receives a Reflex save on the first round. If successful, that creature takes only half damage each round for the duration of  the spell. A creature affected can take a full round action to rinse the acid off using water or another liquid. This action provokes an  attack  of opportunity.
