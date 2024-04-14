@@ -1,0 +1,11 @@
+title:Adamantine Bones
+**Adamantine Bones**
+Necromancy [metal]
+**Level** 6 (complex)
+**Casting Time** 1 round
+**Components** V, S, M (1 lb. of adamantine per skeleton)
+**Range** close (10 ft./level)
+**Target** skeletons with total HD equal to 1 HD/level
+**Duration** permanent
+
+One or more skeletons within range with total HD equal to 1 HD per  caster level gain DR 10/adamantine. This DR stacks with the skeleton’s normal DR.
