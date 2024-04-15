@@ -1,0 +1,13 @@
+title:Alter Scent
+**Alter Scent**
+Transmutation
+**Level** 0 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, F (handkerchief or letter scented in  perfume)
+**Range** touch
+**Target** object touched or any one creature
+**Duration** 1 hour/level
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+The target’s scent is changed to any other of the caster’s choice. The scent lasts for the duration of the spell and can be removed only with a successful [[[dispel magic]]]. The scent can be anything that the caster wishes, either pleasant or offensive. This effectively gives a –1 or +1 enhancement modifier to the target’s Charisma score. A creature whose scent is changed by this spell is harder to track with the [[[scent]]] ability, adding +5 to the tracking DC.
