@@ -1,0 +1,11 @@
+title:Alter Normal Fires
+**Alter Normal Fires**
+Transmutation [fire]
+**Level** 0 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+**Area** one Medium size or smaller fire
+**Duration** 1 round/level
+
+You cause an existing fire of Medium or smaller size to reduce in size  and light to that of a [[[tindertwig]]] or to increase in brightness (but not size) to that of a light spell. Reducing a fire cuts fuel consumption in half (therefore a torch or lantern affected by this spell burns twice as long), and increasing a fire doubles the fuel consumption (a torch or lantern burns half as long as normal). Heat output is not affected by this spell, only the brightness and light intensity.
