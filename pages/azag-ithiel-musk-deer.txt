@@ -1,0 +1,28 @@
+title:Azag-Ithiel, Musk Deer
+**Azag-Ithiel, Musk Deer**
+//The small deer, move gracefully through the rocky terrain. Their fangs glisten with the blood of their victims.//
+
+**Azag-Ithiel, Musk Deer (CR 1)**
+Small animal
+**Init** 10; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 11
+__Defense__
+**AC** 13, flat-footed 12
+(+1 Dex, +1 natural, +1 size)
+**HP** 9 (2d8)
+**Fort** +3, **Ref** +4, **Will** +1
+__Offense__
+**Speed** 40 ft.
+**Melee** bite +3 (1d4 plus [[[bleed]]])
+**Special Attacks** [[[bleed]]] (1d2)
+__Statistics__
+**Str** 10, **Dex** 13, **Con** 11, **Int** 2, **Wis** 12, **Cha** 8
+**Base Atk** +1, **CMB** +0; **CMD** 11
+**Feats** [[[Nimble Moves]]]
+**Skills**  [[[Athletics]]] +5, [[[Perception]]] +6
+**SQ** [[[acclimated]]], [[[camouflage]]]
+__Ecology__
+**Environment** cold, mountains
+**Organization** solitary
+**Treasure Value** none
+
+The musk deer of [[[Azag-Itiel]]] are unique to the lands of Porphyra. This small deer-like creature is found throughout the mountains of [[[Azag-Itheil]]] and surrounding islands. Their small size allows them to hide from predators. Despite using their fangs for defense, musk deer are typically herbivorous. Their fangs and musk are used to attract mates.
