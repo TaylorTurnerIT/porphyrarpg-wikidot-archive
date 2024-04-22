@@ -1,0 +1,29 @@
+title:Azag-Ithiel, Dire Musk Deer
+**Azag-Ithiel, Dire Musk Deer**
+//This intimidating deer moves gracefully through the rocky terrain. Its fangs glisten with the blood of its victims.//
+
+**Azag-Ithiel, Dire Musk Deer (CR 3)**
+Medium animal
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 21
+__Defense__
+**AC** 17, flat-footed 16
+(+2 Dex, +6 natural)
+**HP** 42 (5d8+20)
+**Fort** +8, **Ref** +6, **Will** +4
+__Offense__
+**Speed** 50 ft.
+**Melee** bite +7 (1d6+4 plus [[[bleed]]]), hooves +2 (1d6+2)
+**Special Attacks** [[[bleed]]] (1d3)
+__Statistics__
+**Str** 18, **Dex** 15, **Con** 19, **Int** 2, **Wis** 16, **Cha** 12
+**Base Atk** +3, **CMB** +8; **CMD** 20
+**Combat Maneuvers** +2 overrun
+**Feats** [[[Improved Overrun]]], [[[Nimble Moves]]], [[[Power Attack]]]
+**Skills**  [[[Athletics]]] +16, [[[Perception]]] +11
+**SQ** [[[acclimated]]], [[[camouflage]]]
+__Ecology__
+**Environment** cold, mountains
+**Organization** solitary
+**Treasure Value** none
+
+The musk deer of [[[Azag-Ithiel]]] are unique to the lands of Porphyra. This small deer-like creature is found throughout the mountains of [[[Azag-Ithiel]]] and surrounding islands. Their small size allows them to hide from predators. Despite using their fangs for defense, musk deer are typically herbivorous. Their fangs and musk are used to attract mates.
