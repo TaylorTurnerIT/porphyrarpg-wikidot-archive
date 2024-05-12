@@ -1,0 +1,18 @@
+title:Deploy Nanites
+**Deploy Nanites**
+Transmutation [android]
+**Level** 1 (exotic)
+**Casting Time** 1 immediate action or 1 standard action
+**Components** S [use of nanite surge] or S, M [ use of a nanite canister]
+**Range** close (10 ft./level) or touch
+**Target** 1 creature 
+**Duration** varies (see description)
+
+This spell facilitates an android’s use of their internal nanites to leave the body and perform specific tasks. It cannot be cast without using the casting android’s personal nanites, though if one were to somehow obtain off-world tech like a nanite canister (typically 500 gp, 10 uses) and possess the [[[Technologist]]] feat, they could cast the spell. 
+
+If the caster uses their own nanites to cast the spell, they are [[[sickened]]] for the duration of the spell. This condition cannot be alleviated by any other method than the spell ending. 
+
+There are three applications of this spell:
+* **Assembly (1 minute/level):** The nanites can join together with surrounding material to create a tool, weapon, or simple device weighing 1 lb. per caster level. This assembled item is mundane but is considered masterwork if the caster is 5th level or higher. 
+* **Repairing Infusion (instantaneous):** The nanites repair the intended target, healing 1d4 hp per caster level. This can repair constructs, undead, and the living alike, and alleviates bleeding. 
+* **Disassemble (1 round/level):** The nanites can be injected by melee touch or ranged caster check against a target, doing 1d4 damage per round and being [[[sickened]]].
