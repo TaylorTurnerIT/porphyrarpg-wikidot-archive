@@ -84,37 +84,22 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||194-195|| 1d3+1 [[[sahratan]]]s ||7 ||MoP||
 ||196-197 ||1d4+4 [[[sahuagin]]]|| 7|| B1||
 ||198 ||3 [[[sea hag]]]s ||7 ||B1||
-199-200 1d4+2 sharks, hammerhead 
-(variant)
-7 B1
-201-202 1 carousing champion (cleric) 
-and 1d4+7 veteran buccaneers 
-(warriors) in a keelboat
-8 NPC, 
-UC
-203 2 drakes, sea 8 B2
-204 1 dragon, young sea (imperial) 8 B3
-205-206 1 draugr captain and 1d4+7 
-draugrs in a keelboat
-8 B2, 
-UC
-207-208 1d3+1 globsters 8 B3
-209-210 1d4+2 kapoacinths (gargoyle 
-variant)
-8 B1
-211-212 1 octopus, giant 8 B1
-213 1 sea dragon 8 MoP
-214-215 1d3+1 sahratans with the giant 
-creature template
-8 MoP, 
-B1
-216 1d4+4 sarrenels 8 MoP
-217-218 1d4+2 sharks, great white 8 B4
-219-220 1d3+1 wraiths 8 B1
-221-222 1 dragon turtle 9 B1
-223-224 1 dragon, young bronze (metallic)
-9 B1
-225-226 1d4+2 eels, giant moray 9 B2
+||199-200|| 1d4+2 [[[shark, hammerhead]]] (variant)||7|| B1||
+||201-202|| 1 carousing champion (cleric) and 1d4+7 veteran buccaneers (warriors) in a keelboat||8|| NPC, UC||
+||203 ||2 [[[drake, sea]]]|| 8|| B2||
+||204 ||1 [[[young-sea-dragon|dragon, young sea]]] (imperial) ||8 ||B3||
+||205-206 ||1 [[[draugr captain]]] and 1d4+7 [[[draugr]]]s in a keelboat ||8 B2, UC||
+||207-208 ||1d3+1 [[[globster]]]s ||8 ||B3||
+||209-210 ||1d4+2 [[[kapoacinth]]]s (gargoyle variant)||8 ||B1||
+||211-212 ||1 [[[octopus, giant]]]|| 8|| B1||
+||213 ||1 [[[sea dragon]]]|| 8|| MoP||
+||214-215 ||1d3+1 [[[sahratan]]]s with the [[[giant creature]]] template||8 ||MoP, B1||
+||216 ||1d4+4 [[[sarrenel]]]s ||8 ||MoP||
+||217-218|| 1d4+2 [[[shark, great white]]]|| 8|| B4||
+||219-220 ||1d3+1 [[[wraith]]]s|| 8|| B1||
+||221-222|| 1 [[[dragon turtle]]]|| 9|| B1||
+||223-224 ||1 [[[young-bronze-dragon|dragon, young bronze]]] (metallic)||9 ||B1||
+||225-226 ||1d4+2 [[[eel, giant moray]]]|| 9|| B2||
 227-228 1d3+1 merrows, saltwater 9 B2
 229-231 1 sargassum fiend 9 B3
 232-234 1 shark, dire 9 B1
