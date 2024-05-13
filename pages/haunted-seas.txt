@@ -1,5 +1,4 @@
 title:Haunted Seas
-+ Haunted Sea 
 This encounter table can represent any temperate or cold ocean or coastal area, but it is primarily meant to represent the Haunted Sea, a cursed stretch of water that drifts across the oceans of Porphyra. Because the Haunted Sea can overlap with other geographical areas, 
 encounters for the Haunted Sea and the surrounding water or coast should be rolled separately.
 
@@ -43,60 +42,45 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||110-112 ||1 [[[necrocraft]]] ||3 ||B4||
 ||113-115 ||1 [[[shark, hammerhead]]] (variant)|| 3|| B1||
 ||116-117 ||1 [[[shark, tiger (variant)]]] ||3|| B1||
-118-120 2 squids 3 B1
-121-122 1 devilfish 4 B2
-123-124 1d6+3 grindylows 4 B2
-125-126 1 kelpie 4 B2
-127-128 1d3+1 lacedons (ghoul variant) 4 B1
-129-130 2 sahuagin 4 B1
-131-132 1 sahratan 4 MoP
-133-135 1 sea hag 4 B1
-136-137 2 sharks 4 B1
-138 1 shark, great white 4 B4
-139-140 2 shredskins 4 B4
-141-142 1 eel, giant moray 5 B1
-22
-143-144 1 globster 5 B3
-145-146 1d2 kapoacinths (gargoyle variant)
-5 B1
-147-159 2 necrocrafts 5 B4
-150-151 1 sahratan with the giant creature template
-5 MoP, 
-B1
-152-154 1 satyrine and 1d4+7 shipmates 
-in a keelboat
-5 MoP, 
-GMG, 
-UC
-155 2 sharks, hammerhead (variant) 5 B1
-156-157 2 sharks, tiger (variant) 5 B1
-158 1d4+1 tritons 5 B2
-159-160 1 wraith 5 B1
-161-162 1 dolphin, orca and 1d4+2 
-orcams
-6 B1, 
-MoP
-163-164 1 drake, sea 6 B2
-165-166 2d4 draugrs in a keelboat 6 B2, 
-UC
-167-168 1 jellyfish swarm 6 B2
-169-170 1 merrow, saltwater 6 B2
-171 3d4-1 reefclaws 6 B2
-172-173 1d3+1 sarrenels 6 MoP
-174 1d4+2 sharks 6 B1
-175 2 sharks, great white 6 B4
-176-177 1d4+2 shredskins 6 B4
-178-179 1 slaver (or traveling merchant) 
-and 1d6+6 shipmates in a keelboat
-6 GMG, 
-UC
-180 3d4 squids 6 B1
-181-182 1 aboleth 7 B1
-183-184 2 eels, giant moray 7 B1
-185-186 1 iron crab 7 MoP
-187-188 1 jellyfish, giant 7 B2
-189 1d4+1 kelpies 7 B2
-190-193 1d4+2 necrocrafts 7 B4
+||118-120 ||2 [[[squid]]]s|| 3|| B1||
+||121-122 ||1 [[[devilfish]]]|| 4|| B2||
+||123-124 ||1d6+3 [[[grindylow]]]|| 4|| B2||
+||125-126 ||1 [[[kelpie]]] ||4 ||B2||
+||127-128 ||1d3+1 [[[lacedon]]]s (ghoul variant) ||4 ||B1||
+||129-130 ||2 [[[sahuagin]]]|| 4|| B1||
+||131-132 ||1 [[[sahratan]]]|| 4|| MoP||
+||133-135 ||1 [[[sea hag]]]|| 4|| B1||
+||136-137 ||2 [[[shark]]]s ||4 ||B1||
+||138 ||1 [[[shark, great white]]]|| 4|| B4||
+||139-140 ||2 [[[shredskin]]]s ||4 ||B4||
+||141-142 ||1 [[[eel, giant moray]]]|| 5|| B1||
+||143-144 ||1 [[[globster]]] ||5 ||B3||
+||145-146 ||1d2 [[[kapoacinth]]]s (gargoyle variant)||5 ||B1||
+||147-159 ||2 [[[necrocraft]]]s ||5 ||B4||
+||150-151 ||1 [[[sahratan]]] with the [[[giant creature]]] template||5 ||MoP, B1||
+||152-154 ||1 [[[satyrine]]] and 1d4+7 shipmates in a keelboat||5 MoP, GMG, UC||
+||155 ||2 [[[shark, hammerhead]]] (variant) ||5 ||B1||
+||156-157 ||2 [[[shark, tiger]]] (variant) ||5 ||B1||
+||158 ||1d4+1 [[[triton]]]s|| 5|| B2||
+||159-160 ||1 [[[wraith]]] ||5 ||B1||
+||161-162|| 1 [[[dolphin, orca]]] and 1d4+2 [[[orcam]]]s ||6 ||B1, MoP||
+||163-164 ||1 [[[drake, sea]]]|| 6 ||B2||
+||165-166 ||2d4 [[[draugr]]]s in a keelboat ||6 ||B2, UC||
+||167-168 ||1 [[[jellyfish swarm]]]|| 6|| B2||
+||169-170 ||1 [[[merrow]]], saltwater ||6|| B2||
+||171 ||3d4-1 [[[reefclaw]]]s|| 6|| B2||
+||172-173 ||1d3+1 [[[sarrenel]]]s ||6 ||MoP||
+||174 ||1d4+2 [[[shark]]]s ||6 ||B1||
+||175 ||2 [[[shark, great white]]]|| 6|| B4||
+||176-177 ||1d4+2 [[[shredskin]]]s ||6 ||B4||
+||178-179|| 1 slaver (or traveling merchant) and 1d6+6 shipmates in a keelboat ||6 ||GMG, UC||
+||180 ||3d4 [[[squid]]]s ||6 ||B1||
+||181-182 ||1 [[[aboleth]]]|| 7|| B1||
+||183-184 ||2 [[[eel, giant moray]]]|| 7|| B1||
+||185-186 ||1 [[[iron crab]]]|| 7|| MoP||
+||187-188 ||1 [[[jellyfish, giant]]]|| 7|| B2||
+||189 ||1d4+1 ||[[[kelpie]]]s ||7 ||B2||
+||190-193 ||1d4+2 [[[necrocraft]]]s|| 7|| B4||
 194-195 1d3+1 sahratans 7 MoP
 196-197 1d4+4 sahuagin 7 B1
 198 3 sea hags 7 B1
