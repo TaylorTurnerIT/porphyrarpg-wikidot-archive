@@ -85,62 +85,55 @@ The primeval woodland is hilly and temperate. The trees are ancient and widely-s
 ||160 ||1 [[[wereotyugh]]] (lycanthrope, monstrous)||5|| MoP||
 ||161 ||1 [[[asnae]]] ||6 ||MoP||
 ||162 ||2 [[[decapus]]]es ||6 ||B2||
-163 2 drakes, forest 6 B2
-164-165 1 giant, wood 6 B2
-166 2 korreds 6 B2
-167-168 1d3+1 ogres 6 B1
-169-170 2d3 ogrekin 6 B2
-171 2 phantom armors, giant 6 B4
-172 2d3 sasquatches 6 B3
-173 2 werebears (lycanthropes) 6 B2
-174 1d3+1 spriggans 6 B2
-175 1d3+1 tatzlwyrm 6 B3
-176-177 1d3+1 trolls, moss 6 B3
-178-179 2 tumble oxen 6 MoP
-180 2d6 wolves 6 B1
-181-182 1d4 boars and 1d4+3 wereboars 
-(lycanthropes)
-7 B1, 
-B2
-183 1d4+2 dryads 7 B1
-184 1d4+2 greenfeeders 7 MoP
-185 1 kahrn 7 MoP
-186 1d6+4 leprechauns 7 B2
-187 1d3+1 mawgriffs 7 MoP
-188-189 1d4+1 megaloceros (megafauna) 7 B2
-190-191 1d6+6 oakstumps 7 MoP
-192 1d3+1 painshriekers 7 MoP
-193 1d3+1 quickgrass 7 MoP
-195 1d3+1 satyrs 7 B1
-196 1d3+1 troggles (ogre) 7 MC
-197 1d4+2 unicorns 7 B1
-198 2 wereotyughs (lycanthropes, 
-monstrous)
-7 MoP
-199-200 2d4 wolves, dire 7 B1
-201 2 asnae 8 MoP
-202-203 1 buggane 8 MoP
-204-205 1 dragon, young green (chromatic)
-8 B1
-206-207 1d4+2 ettercaps and 2d4 spiders, 
-giant
-8 B1
-208 1 giant tarantula (spider) 8 B2
-209 1d4+2 korreds 8 B2
-210 1 the savage hunt (spirit creature) 8 MoP
-211-212 1 tiger, dire 8 B1
-211 1 treant 8 B1
-212-213 1 troll, mimic 8 MoP
-214-215 1d4+4 trolls, moss 8 B3
-216-217 1d4+2 tumble oxen 8 MoP
-218 1d4+2 werebears (lycanthropes) 8 B2
-219-220 1 wolf-in-sheep's-clothing 8 B3
-221 1 baykok 9 B3
-222-223 3d4 drakes, forest 9 B2
-224-225 1d3+1 giants, wood 9 B2
-226-227 1 ijiraq 9 B4
-228 1 mastodon (elephant) 9 B1
-28
+||163 ||2 [[[drake, forest]]]|| 6|| B2||
+||164-165 ||1 [[[giant, wood]]]||6|| B2||
+||166 ||2 [[[korred]]]s ||6 ||B2||
+||167-168 ||1d3+1 [[[ogre]]]s ||6 ||B1||
+||169-170 ||2d3 [[[ogrekin]]]|| 6|| B2||
+||171|| 2 [[[phantom armor, giant]]]|| 6|| B4||
+||172 ||2d3 [[[sasquatche]]]s ||6 ||B3||
+||173 ||2 [[[werebear]]]s (lycanthropes)|| 6|| B2||
+||174 ||1d3+1 [[[spriggan]]]s ||6 ||B2||
+||175 ||1d3+1 [[[tatzlwyrm]]]|| 6|| B3||
+||176-177|| 1d3+1 [[[troll, moss]]]|| 6|| B3||
+||178-179 ||2 [[[tumble oxen]]]|| 6|| MoP||
+||180 ||2d6 [[[wolf|wolves]]]|| 6|| B1||
+||181-182 ||1d4 [[[boar]]]s and 1d4+3 [[[wereboar]]]s (lycanthropes)||7 ||B1, B2||
+||183 ||1d4+2 [[[dryad]]]s ||7 ||B1||
+||184 ||1d4+2 [[[greenfeeder]]]s ||7 ||MoP||
+||185 ||1 [[[kahrn]]] ||7 ||MoP||
+||186 ||1d6+4 [[[leprechaun]]]s ||7 ||B2||
+||187 ||1d3+1 [[[mawgriff]]]s ||7 ||MoP||
+||188-189 ||1d4+1 [[[megaloceros]]] (megafauna) ||7 ||B2||
+||190-191 ||1d6+6 [[[oakstump]]]s ||7 ||MoP||
+||192 ||1d3+1 [[[painshrieker]]]s ||7 ||MoP||
+||193 ||1d3+1 [[[quickgrass]]] ||7 ||MoP||
+||195 ||1d3+1 [[[satyr]]]s ||7 ||B1||
+||196 ||1d3+1 [[[troggle]]]s (ogre) ||7 ||MC||
+||197 ||1d4+2 [[[unicorn]]]s ||7 ||B1||
+||198 ||2 [[[wereotyugh]]]s (lycanthropes, monstrous)||7 ||MoP||
+||199-200|| 2d4 [[[wolf-dire|wolves, dire]]] ||7 ||B1||
+||201 ||2 [[[asnae]]]|| 8|| MoP||
+||202-203 ||1 [[[buggane]]] ||8 ||MoP||
+||204-205 ||1 [[[young-green-dragon|dragon, young green]]] (chromatic) ||8 ||B1||
+||206-207|| 1d4+2 [[[ettercap]]]s and 2d4 [[[spiders, giant]]] ||8|| B1||
+||208|| 1 [[[giant tarantula]]] (spider) ||8 ||B2||
+||209 ||1d4+2 [[[korred]]]s ||8 ||B2||
+||210 ||1 [[[the savage hunt]]] (spirit creature) ||8 ||MoP||
+||211-212 ||1 [[[tiger, dire]]]|| 8|| B1||
+||211 ||1 [[[treant]]] ||8 ||B1||
+||212-213 ||1 [[[troll, mimic]]]|| 8|| MoP||
+||214-215 ||1d4+4 [[[trolls, moss]]] ||8|| B3||
+||216-217 ||1d4+2 [[[tumble oxen]]]|| 8|| MoP||
+||218 ||1d4+2 [[[werebear]]]s (lycanthropes)|| 8|| B2||
+||219-220 ||1 [[[wolf-in-sheep's-clothing]]]|| 8|| B3||
+||221 ||1 [[[baykok]]] ||9 ||B3||
+||222-223 ||3d4 [[[drake, forest]]]|| 9|| B2||
+||224-225 ||1d3+1 [[[giant, wood]]]|| 9|| B2||
+||226-227 ||1 [[[ijiraq]]]|| 9|| B4||
+||228 ||1 [[[[mastodon]]] (elephant) ||9 ||B1||
+
+
 229-230 1d4+4 mawgriffs 9 MoP
 231-232 1 nependis 9 B4
 233-234 1d4+2 ogres, 1 ogre priest, 1 ogre 
