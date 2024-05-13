@@ -17,20 +17,20 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||31-40 ||1 [[[dolphin]]]||1/2|| B1||
 ||41-45 ||1 [[[grindylow]]]|| 1/2|| B2||
 ||46-50 ||1 [[[isitoq]]]|| 1/2|| B4||
-||51-55 ||1 [[[locathah]]] 1/2|| B2||
+||51-55 ||1 [[[locathah]]]|| 1/2|| B2||
 ||56-60 ||1 [[[orcam]]]|| 1/2|| MoP||
 ||61-62 ||2 [[[grindylow]]]|| 1 ||B2||
-63-64 1d3+1 merfolk 1 B1
-65-66 1 hippocampus 1 B2
-67-70 1 lacedon (ghoul variant) 1 B1
-71-72 Mirage (Hazard see p.16) 1 —
-73-74 1 octopus 1 B1
-75-76 1 ray, manta 1 B2
-77-78 1 reefclaw 1 B2
-79-80 1 squid 1 B1
-81-83 1 draugr 2 B2
-84-86 1 incutilis 2 B4
-87-89 1d3+1 orcams 2 MoP
+||63-64 ||1d3+1 [[[merfolk]]]|| 1|| B1||
+||65-66 ||1 [[[hippocampus]]] ||1 ||B2||
+||67-70 ||1 [[[lacedon]]] (ghoul variant)|| 1|| B1||
+||71-72 ||[[[Mirage]]] (Hazard) ||1 ||—||
+||73-74 ||1 [[[octopus]]] ||1 ||B1||
+||75-76 ||1 [[[ray, manta]]] ||1|| B2||
+||77-78 ||1 [[[reefclaw]]] ||1|| B2||
+||79-80 ||1 [[[squid]]]|| 1|| B1||
+||81-83 ||1 [[[draugr]]]|| 2|| B2||
+||84-86 ||1 [[[incutilis]]]|| 2|| B4||
+||87-89 ||1d3+1 [[[orcam]]]s ||2|| MoP||
 90-91 1 sahuagin 2 B1
 92-94 1 shark 2 B1
 94-95 1 shark, bull 2 B4
