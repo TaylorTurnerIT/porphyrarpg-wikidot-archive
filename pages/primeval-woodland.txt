@@ -132,41 +132,23 @@ The primeval woodland is hilly and temperate. The trees are ancient and widely-s
 ||224-225 ||1d3+1 [[[giant, wood]]]|| 9|| B2||
 ||226-227 ||1 [[[ijiraq]]]|| 9|| B4||
 ||228 ||1 [[[[mastodon]]] (elephant) ||9 ||B1||
-
-
-229-230 1d4+4 mawgriffs 9 MoP
-231-232 1 nependis 9 B4
-233-234 1d4+2 ogres, 1 ogre priest, 1 ogre 
-stalker, and 1 troggle
-9 B1, 
-MC
-235-236 1d4+4 quickgrass 9 MoP
-237 1d8+4 spriggans 9 B2
-238 1d4+2 werebears (lycanthropes) 
-and 1d4 bears, grizzly
-9 B2, 
-B1
-239-240 1d4+2 wereotyughs (lycanthropes, monstrous)
-9 MoP
-241-242 1d4+4 border guards (rangers), 1 
-tribal seer (wizard), and 1 wrath 
-priest (cleric)
-10 NPC
-243-244 1 dragon, young forest (imperial) 10 B3
-245-246 1d10+5 megaloceros (megafauna)
-10 B2
-247-248 1d3+1 orc gorthek riders and 1 
-orc warlord with mounts (gortheks)
-10 MC
-249-251 1 osilath geminion 10 MoP
-252-253 2d4+3 satyrs 10 B1
-254-256 2 tigers, dire 10 B1
-257-258 1d6+6 tumble oxen 10 MoP
-261-262 1d3+1 giants, stone 11 B1
-263-264 1d4+4 giants, wood and 1d4 
-wolves, dire
-11 B2, 
-B1
+||229-230|| 1d4+4 [[[mawgriff]]]s ||9 ||MoP||
+||231-232 ||1 [[[nependis]]] ||9|| B4||
+||233-234|| 1d4+2 [[[ogre]]]s, 1 ogre priest, 1 ogre stalker, and 1 [[[troggle]]]||9|| B1, MC||
+||235-236|| 1d4+4 [[[quickgrass]]] ||9 ||MoP||
+||237 ||1d8+4 [[[spriggan]]]s|| 9|| B2||
+||238 ||1d4+2 [[[werebear]]]s (lycanthropes) and 1d4 [[[bear, grizzly]]]||9|| B2, B1||
+||239-240|| 1d4+2 [[[wereotyugh]]]s (lycanthropes, monstrous)||9 ||MoP||
+||241-242 ||1d4+4 border guards (rangers), 1 tribal seer (wizard), and 1 wrath priest (cleric)||10|| NPC||
+||243-244|| 1 [[[young-forest-dragon|dragon, young forest]]] (imperial) ||10|| B3||
+||245-246 ||1d10+5 [[[megaloceros]]] (megafauna)||10 ||B2||
+||247-248 ||1d3+1 [[[orc]]] gorthek riders and 1 [[[orc]]] warlord with mounts ([[[gortheks]]])||10 ||MC||
+||249-251 ||1 [[[osilath geminion]]]|| 10|| MoP||
+||252-253 ||2d4+3 ||[[[satyr]]]s ||10|| B1||
+||254-256|| 2 [[[tiger, dire]]] ||10|| B1||
+||257-258 ||1d6+6 [[[tumble ox]]]en|| 10|| MoP||
+||261-262 ||1d3+1 [[[giant, stone]]]|| 11|| B1||
+||263-264|| 1d4+4 [[[giant, wood]]] and 1d4 [[[wolf, dire]]]||11 ||B2, B1||
 265-266 1d3+1 giant tarantulas (spiders) 11 B2
 267-268 1 mezadevs 11 MoP
 269-270 2 nependises 11 B4
@@ -328,51 +310,45 @@ giant lieutenants with mounts
 magmablades, and 1d4+2 lieutenants with mounts
 23 MC
 480 1 jabberwock 23 B2
-Primeval Woodland Encounter Elements
-Dispositions: The creatures of the primeval woodland 
-respect strength above all else, but many are willing to 
-talk. Even when a show of force is called for, it rarely 
-ends in death, but rather a cowed forest denizen retreats 
-or defers to the stronger party. Fey creatures are largely 
-something of an exception; many are open to trades or 
-bargaining, if perhaps at a steep price in favors or magic 
+-----
++ Primeval Woodland Encounter Elements
+
+**Dispositions:** The creatures of the primeval woodland respect strength above all else, but many are willing to talk. Even when a show of force is called for, it rarely ends in death, but rather a cowed forest denizen retreats or defers to the stronger party. Fey creatures are largely something of an exception; many are open to trades or bargaining, if perhaps at a steep price in favors or magic 
 items.
-30
-Table 4-2: Primeval Woodland Dispositions
-d20 Encounter Elements
-1 Disguise
-2 Enchanted
-3-4 Flight
-5-6 Injured
-7-12 Preparedness, prepared
-13-15 Preparedness, unready
-16 Recruiting
-17-18 Scheming
-19-20 Secretive
-Terrain Features: Hardy plant life grows readily upon 
-the grand slopes and valleys of the primeval woodland. 
-The tall trees are relatively widely spaced because gigantic 
-creatures routinely knock down medium-sized trees as 
-they move about the forest. Most areas are dim illumination, however, since the remaining trees are massive and 
-wide-reaching. As a result, the undergrowth is spotty. 
+
+||||~ Table 4-2: Primeval Woodland Dispositions||
+||~ d20||~ Encounter Elements||
+||1 ||Disguise||
+||2 ||Enchanted||
+||3-4 ||Flight||
+||5-6 ||Injured||
+||7-12|| Preparedness, prepared||
+||13-15|| Preparedness, unready||
+||16|| Recruiting||
+||17-18|| Scheming||
+||19-20 ||Secretive||
+
+**Terrain Features:** Hardy plant life grows readily upon the grand slopes and valleys of the primeval woodland.  The tall trees are relatively widely spaced because gigantic creatures routinely knock down medium-sized trees as they move about the forest. Most areas are dim illumination, however, since the remaining trees are massive and wide-reaching. As a result, the undergrowth is spotty. 
+
 Most areas also include some slopes.
-Building Blocks: Copse, dim illumination, gentle hills, 
-plateau, slopes, and valley mouth.
-Table 4-3: Primeval Woodland Terrain Features
-d20 Encounter Elements
-1 Cliff
-2-4 Copse
-5-6 Dim illumination
-7 Fog
-8 Footpath
-9 Gentle hills
-10 Glade
-11 Monument
-12 Plateau
-13 Pond
-14 River
-15-16 Slopes
-17 Stream
-18 Thicket
-19 Trench
-20 Valley mouth
+
+**Building Blocks:** Copse, dim illumination, gentle hills, plateau, slopes, and valley mouth.
+
+||||~ Table 4-3: Primeval Woodland Terrain Features||
+||~ d20||~ Encounter Elements||
+||1|| Cliff||
+||2-4 ||Copse||
+||5-6 ||Dim illumination||
+||7 ||Fog||
+||8 ||Footpath||
+||9 ||Gentle hills||
+||10 ||Glade||
+||11 ||Monument||
+||12 ||Plateau||
+||13 ||Pond||
+||14 ||River||
+||15-16|| Slopes||
+||17 ||Stream||
+||18 ||Thicket||
+||19 ||Trench||
+||20 ||Valley mouth||
