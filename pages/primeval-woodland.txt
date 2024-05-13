@@ -25,7 +25,7 @@ The primeval woodland is hilly and temperate. The trees are ancient and widely-s
 ||63-64 ||1 [[[faun]]]|| 1|| B3||
 ||65-66 ||1 [[[glaistig]]]|| 1|| MoP||
 ||67-68 ||1 [[[hymele]]]|| 1|| MoP||
-||69-70 ||2 [[[knük]]] 1|| MoP||
+||69-70 ||2 [[[knük]]]|| 1|| MoP||
 ||71-72 ||1 [[[oakstump]]] ||1 ||MoP||
 ||73-74 ||1 seasoned trapper (expert) ||1 ||NPC||
 ||75-76 ||1d3+1 [[[sprite]]]s ||1 ||B3||
@@ -43,54 +43,48 @@ The primeval woodland is hilly and temperate. The trees are ancient and widely-s
 ||97-98|| 1 [[[wereboar]]] (lycanthrope) ||2 ||B2||
 ||99-100 ||1 [[[woodsong]]]|| 2|| MoP||
 ||101-102 ||1 [[[bear, black]]] ([[[grizzly]]] with the [[[young template]]])||3 ||B1||
-103 1 ettercap 3 B1
-104-105 1 dryad 3 B1
-106-107 1 greenfeeder 3 MoP
-108-109 2 oakstumps 3 MoP
-110 1 ogre 3 B1
-111-112 1d3+1 orcs and 1 orc mystic 3 B1, 
-MC
-113 1 savage plant sage (druid) 3 NPC
-114-115 1 snallygaster 3 B4
-116 1 spriggan 3 B2
-117 2d3+3 sprites 3 B3
-118 1 troll, moss 3 B3
-119 1 unicorn 3 B1
-120 1 wolf, dire 3 B1
-121 1 decapus 4 B2
-122 1 drake, forest 4 B2
-123-124 1d3+1 glaistigs 4 MoP
-125-126 1d3+1 hymeles 4 MoP
-127-128 1 korred 4 B2
-129-130 1 megaloceros (megafauna) 4 B2
-131 1 mawgriff 4 MoP
-132 1 painshrieker 4 MoP
-133 1 phantom armor, giant 4 B4
-134-135 1 quickgrass 4 MoP
-136 1 satyr 4 B1
-137 1 troggle (ogre) 4 MC
-138-139 1 tumble ox 4 MoP
-140 1 werebear (lycanthrope) 4 B2
-141 2 bears, black (grizzly with the 
-young template)
-5 B1
-142 2d4 carbuncles 5 B3
-143 2 dryads 5 B1
-27
-144-145 2 ettercaps 5 B1
-146 2d4 fauns 5 B3
-147-148 1d4+1 garden oozes 5 B3
-149-150 2 greenfeeders 5 MoP
-151-152 1d3+1 leprechauns 5 B2
-153-154 1d4+2 oakstumps 5 MoP
-155-156 2 snallygasters 5 B4
-157 2 unicorns 5 B1
-158-159 1d3+1 wereboars (lycanthropes) 5 B2
-160 1 wereotyugh (lycanthrope, 
-monstrous)
-5 MoP
-161 1 asnae 6 MoP
-162 2 decapuses 6 B2
+||103 ||1 [[[ettercap]]]|| 3 ||B1||
+||104-105 ||1 [[[dryad]]]|| 3|| B1||
+||106-107 ||1 [[[greenfeeder]]]|| 3 ||MoP||
+||108-109 ||2 [[[oakstump]]]s|| 3|| MoP||
+||110 ||1 [[[ogre]]] ||3 ||B1||
+||111-112 ||1d3+1 [[[orc]]]s and 1 orc mystic ||3 ||B1, MC||
+||113 ||1 savage plant sage (druid) ||3|| NPC||
+||114-115 ||1 [[[snallygaster]]] ||3 ||B4||
+||116 ||1 [[[spriggan]]]|| 3|| B2||
+||117 ||2d3+3 [[[sprite]]]s ||3 ||B3||
+||118 ||1 [[[troll, moss]]]|| 3|| B3||
+||119 ||1 [[[unicorn]]]|| 3|| B1||
+||120 ||1 [[[wolf, dire]]] ||3 ||B1||
+||121 ||1 [[[decapus]]]|| 4|| B2||
+||122 ||1 [[[drake, forest]]]|| 4|| B2||
+||123-124 ||1d3+1 [[[glaistig]]]s|| 4|| MoP||
+||125-126|| 1d3+1 [[[hymele]]]s ||4 ||MoP||
+||127-128 ||1 [[[korred]]]|| 4|| B2||
+||129-130 ||1 [[[megaloceros]]] (megafauna) ||4|| B2||
+||131 ||1 [[[mawgriff]]]|| 4|| MoP||
+||132 ||1 [[[painshrieker]]]|| 4|| MoP||
+||133 ||1 [[[phantom armor, giant]]]|| 4|| B4||
+||134-135 ||1 [[[quickgrass]]]|| 4|| MoP||
+||136 ||1 [[[satyr]]]|| 4|| B1||
+||137 ||1 [[[troggle]]] (ogre) ||4 ||MC||
+||138-139 ||1 [[[tumble ox]]]|| 4|| MoP||
+||140 ||1 [[[werebear]]] (lycanthrope) ||4|| B2||
+||141 ||2 [[[bear, black]]] ([[[grizzly]]] with the [[[young template]]])||5 ||B1||
+||142 ||2d4 [[[carbuncle]]]s ||5 ||B3||
+||143 ||2 [[[dryad]]]s|| 5|| B1||
+||144-145 ||2 [[[ettercap]]]s ||5 ||B1||
+||146 ||2d4 [[[faun]]]s ||5 ||B3||
+||147-148 ||1d4+1 [[[garden ooze]]]s ||5 ||B3||
+||149-150 ||2 [[[greenfeeder]]]s ||5 ||MoP||
+||151-152 ||1d3+1 [[[leprechaun]]]s ||5 ||B2||
+||153-154 ||1d4+2 [[[oakstump]]]s ||5 ||MoP||
+||155-156 ||2 [[[snallygaster]]]s ||5 ||B4||
+||157 ||2 [[[unicorn]]]s|| 5|| B1||
+||158-159 ||1d3+1 [[[wereboar]]]s (lycanthropes) ||5 ||B2||
+||160 ||1 [[[wereotyugh]]] (lycanthrope, monstrous)||5|| MoP||
+||161 ||1 [[[asnae]]] ||6 ||MoP||
+||162 ||2 [[[decapus]]]es ||6 ||B2||
 163 2 drakes, forest 6 B2
 164-165 1 giant, wood 6 B2
 166 2 korreds 6 B2
