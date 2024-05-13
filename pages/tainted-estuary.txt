@@ -1,0 +1,426 @@
+title:Tainted Estuary
+Tainted Estuary
+The tainted estuary encounter table incorporates elements of warm marshes, forest, and sea coast environments, including scattered beaches, dense tree cover in 
+most places, and beaches and mangroves near shallow 
+surf. Bamboo grows wherever mangrove trees have not 
+already taken its place. This coast is the site of many 
+ruins hiding ancient evils and polluted by the waste of 
+forgotten wonders and construct guardians. Monsters 
+include constructs, fiends, aberrations, dragons, and 
+dinosaurs. The settlements near the estuary are often 
+human or goblin.
+On Porphyra: Tainted estuaries are found in areas of the 
+Clockwork Lands, the Pygmy Nations, the Pyynian Coast, and darker corners of Californ, Jengu-Na, Rainbow 
+Isles, and the Seven Principalities.
+Minimum Average CR: 1 (d% +20)
+Maximum Average CR: 19 (d% + 380)
+Typical Encounter Frequency: 12% (01-12)
+Table 6-1: Tainted Estuary Encounters
+d% Encounter
+Avg. 
+CR Source
+21-22 1 archaeopteryx (familiar) 1/4 B4
+23-24 1 monkey (familiar) 1/4 B1
+25-26 1 spider, scarlet 1/4 B4
+27-31 1 acolyte (adept) 1/3 NPC
+32-36 1d4 lizards 1/3 B1
+35-40 1d4 sloths (familiars) 1/3 B4
+41-42 2 archaeopteryx (familiars) 1/2 B4
+43 1 dhampir 1/2 B2
+44 1 frog, poison 1/2 B1
+45-46 1 grippli 1/2 B2
+47-49 1 maggot, giant 1/2 B2
+50-51 1 satyrine 1/2 MoP
+52 1 spider, giant crab 1/2 B3
+53 2 spiders, scarlet 1/2 B4
+54-55 1 stirge 1/2 B1
+56-57 1 tiefling 1/2 B1
+58 1 wyrwood 1/2 B4
+59-60 1 xtabay 1/2 B2
+61-62 1 amoeba, giant 1 B2
+63-64 1d3 centipedes, giant 1 B1
+65-66 2 compsognathuses (dinosaurs) 1 B2
+67-68 1 dimorphodon (dinosaur) 1 B4
+69-70 1 fly, giant 1 B1
+71 1 giant gecko (lizard) 1 B3
+72-73 1 lizardfolk 1 B1
+74 1 orangutan (ape with the 
+young template)
+1 B1
+75-76 1 snake, venomous 1 B1
+77-78 2 spiders, giant crab 1 B3
+79-80 2 xtabays 1 B2
+81-82 1 leopard (cat) 2 B1
+83-84 1 crocodile 2 B1
+85-86 1d6+3 monkeys 2 B1
+87 1 njuzu 2 MoP
+88 1 raktavarna (rakshasa) 2 B3
+89-90 1 snake, constrictor 2 B1
+91-92 1 tatzlwyrm 2 B3
+93-94 1 transforming construct, blade 
+sphere
+2 MoP
+95-96 1 velociraptor (dinosaur) 2 B4
+97-98 1 weedwhip 2 B4
+99-100 1 werestirge (lycanthrope, 
+monstrous)
+2 MoP
+101-102 1 centipede, giant whiptail 3 B2
+103-104 2 giant geckos 3 B3
+105-107 1d4+4 goblins 3 B1
+108-109 1d4+2 gripplis 3 B2
+110-111 2 leaf rays 3 B4
+112 1 mosquito swarm 3 B2
+113 1 shadow 3 B1
+114 1 shiko-me 3 MoP
+115-116 2 shipmates and 1 vagabond in 
+a rowboat
+3 GMG, 
+UC
+117 1 striga 3 MoP
+118 1 trapper 3 GMG
+119-120 1 yellow musk creeper plus 1d6 
+yellow musk zombies
+3 B1
+121-122 1d3+1 amoeba swarms 4 B2
+123-124 1d3+1 dimorphodons (dinosaurs)
+4 B4
+125-126 1 drake, forest 4 B2
+127 1 golem, junk 4 B4
+128-129 1 harpy 4 B1
+37
+130-131 1d3+1 lizardfolk 4 B1
+132 2 raktavarnas (rakshasas) 4 B3
+133-135 1d4+4 stirges 4 B1
+136-137 1 tiger 4 B1
+138-140 2 weedwhips 4 B4
+141-142 2d4 amoebas, giant 5 B2
+143-144 1d3+3 cannibals 5 GMG
+145 1 cuestodaemon, lesser (daemon)
+5 B2
+146-147 1 dandasuka rakshasa 5 B3
+148-149 Ear seekers 5 GMG
+150-151 1d4+2 giant geckos (lizards) 5 B3
+152 1d6+5 gripplis 5 B2
+153-154 2 kechs 5 MoP
+155 1 rokurokubi 5 MoP
+156 1 sapper (expert) and 1 wizard, 
+investigator
+5 NPC
+157 2 striga 5 MoP
+158-159 1d3+1 tatzlwyrm 5 B3
+160 1d3+1 werestirges (lycanthropes, monstrous)
+5 MoP
+161-162 1 beast master 6 GMG
+163 5d4 compsognathuses (dinosaurs)
+6 B2
+164-165 1 dragonnel dinosaur 6 MoP
+166-167 2 drakes, forest 6 B2
+168 1 cuestodaemon (daemon) 6 B2
+169-170 1 girallon 6 B1
+171-172 1 slaver (or traveling merchant) 
+and 1d6+6 shipmates in a 
+keelboat
+6 GMG, 
+UC
+173-174 1d4+4 snakes, venomous 6 B1
+175-176 1 tendriculos 6 B2
+177-178 1d4+2 weedwhips 6 B4
+179-180 1 will-o’-wisp 6 B1
+181 1 cuestodaemon, greater (daemon)
+7 B2
+182-183 1d4+2 deinonychuses (dinosaur)
+7 B1
+184-185 1 dragon, black (young) 7 B1
+186-187 1 elasmosaurus (dinosaur) 7 B1
+188-189 1 goblin frog-talkers and 
+1d4+2 goblin sneaks
+7 MC
+190 1d3+1 golems, junk 7 B4
+191-192 1d3+1 harpies 7 B1
+193 1d8+4 lizardfolk 7 B1
+194 1d4 lizards, giant frilled 7 B1
+195 2 monster hunters 7 GMG
+196-197 1d3+1 ooze swallowers 7 MoP
+198-199 1 traveling merchant and 
+1d6+6 shipmates in a keelboat
+7 GMG, 
+UC
+200 1d4+4 werestirges (lycanthropes, monstrous)
+7 MoP
+201-202 1 arboreal nemesis 8 MoP
+203-204 1 carousing champion (cleric) 
+and 1d4+7 veteran buccaneers 
+(warriors) in a keelboat
+8 NPC, 
+UC
+205-206 2 dragonnel dinosaurs 8 MoP
+207-208 1 goblin stickylord and 3 goblin vulture pilots
+8 MC
+209 1 golem, sapphire (jewel) 8 MoP
+210 1 hydrodaemon (daemon) 8 B2
+211-212 1 ironwife 8 MoP
+213 1 kapre 8 B4
+214-215 1 marai rakshasa 8 B3
+216-217 1 tiger, dire 8 B1
+38
+218-219 1 treant 8 B1
+220 1d8+4 velociraptors (dinosaurs)
+8 B4
+221-222 1 centipede, titan 9 B2
+223-224 1 clockwork mage 9 B4
+225-226 2 clockwork steeds ridden by 1 
+enforcer (adept) and 1 grizzled 
+mercenary (warrior)
+9 B4, 
+NPC
+227-228 1 crocodile, dire 9 B1
+229-230 2 elasmosauruses (dinosaur) 9 B1
+231 1 dinosaur, tyrannosaurus 9 B2
+232-233 1 drake, lava 9 B4
+234-235 1 golem, alchemical 9 B2
+236-237 1d4+4 harpies 9 B1
+238-239 1 tikbalang 9 B4
+240 1d4+10 werestirges (lycanthropes, monstrous)
+9 MoP
+241 1 alaihar 10 MoP
+242-243 3d4 drakes, forest 10 B2
+244 1 giant, jungle 10 B3
+245-246 1 giant anaconda (snake) 10 B2
+247-248 1 golem, porphyrite 10 MoP
+249 1 nue 10 B3
+250-251 1 piscodaemon (daemon) 10 B2
+252-253 1 rakshasa 10 B1
+254 1d3+1 soulbound mannequins 10 B4
+255-256 1 stirge swarm, jungle 10 MoP
+257-258 1d4+2 tendriculoses 10 B2
+259-260 2 treants 10 B1
+261-262 1d3+1 arboreal nemeses 11 MoP
+263 2 centipedes, titan 11 B2
+264-265 2 crocodiles, dire 11 B1
+266 1d4+2 elasmosauruses (dinosaurs)
+11 B1
+267-268 2 dinosaurs, tyrannosauruses 11 B1
+269-270 1 dragon, adult black (chromatic)
+11 B1
+271-272 1 first mate, 1 watch captain, 
+1d4+8 shipmates, 1d10+30 
+foot soldiers, and 1d6+6 
+grizzled mercenaries (warriors) 
+in a keelboat
+11 GMG, 
+NPC, 
+UC
+273-274 1 goblin chief, 1 goblin frog-talker, and 1d3+1 grizzled 
+riders (goblins) with mounts 
+(lizards, giant geckos)
+11 MC
+275 1 kakodaimon 11 MoP
+276 1 spider, goliath 11 B4
+277-278 1 spinosaurus (dinosaur) 11 B3
+279-280 1 transforming construct, 
+longship
+11 MoP
+281-282 1 aloof scholar (pathfinder 
+chronicler), 1 blackstrike (shadowdancer), and 2 pod-spawned guard captains
+12 NPC, 
+B4
+283-284 1d3+1 drakes, lava 12 B4
+285-286 2 giant anacondas (snake) 12 B2
+287-288 1d3+1 golem, alchemical 12 B2
+289-290 1 golem, clockwork 12 B2
+291 1 hydrodaemon (daemon) 12 B2
+292-293 3d4 mosquito, giant 12 B2
+294-295 2 nues 12 B4
+296 1 Pattern of Suffering (ironclad 
+lich)
+12 MoP
+297-298 1 pirate queen (ranger), 1 first 
+mate, and 1d6+4 raiders in a 
+keelboat
+12 NPC, 
+GMG, 
+UC
+299-300 1d3+1 tikbalangs 12 B4
+301-302 1 acid terror (dragon disciple) 
+(or bard, tribal leader) and 
+1d4+4 raiders in a keelboat
+13 NPC, 
+GMG, 
+UC
+303 1d4+2 centipedes, titan 13 B2
+304-305 1d4+2 crocodiles, dire 13 B1
+306-307 1 froghemoth 13 B1
+308 1 golem, iron 13 B1
+309 1d3+1 golems, porphyrite 13 MoP
+310 1d4+2 hydrodaemons (daemons) and 1 piscodaemon 
+(daemon)
+13 B2
+311 1 mother of beasts (cleric) and 
+1d4+1 tikbalangs
+13 NPC, 
+B4
+312 1d3+1 marai rakshasas, 1d3+1 
+dandasukas rakshasas, and 1 
+rakshasa
+13 B1
+313 2 spiders, goliath 13 B4
+314-315 2 spinosauruses (dinosaurs) 13 B3
+316-317 1d3+1 stirge swarms, jungle 13 MoP
+39
+318 1d4+2 tyrannosauruses (dinosaurs)
+13 B1
+319-320 1 viper vine 13 B2
+321-323 1 bodythief 14 B4
+324-326 1 captain, 1 first mate, 20d10 
+shipmates, 1 traveling merchant, and 1d4+4 sellswords in 
+a galley
+14 GMG, 
+UC
+327 1 faery regal 14 MoP
+328-329 1d4+1 giants, jungle and 1d3 
+girallons
+14 B3, B1
+330-331 1 golem, brass 14 B3
+332-333 1d4+2 hydrodaemons (daemons)
+14 B2
+334-335 1d3+1 kakodaimons 14 MoP
+336-337 1d4+2 nues 14 B3
+338-339 2 nosferatu (vampires) and 1 
+vampire, enlightened
+14 B4, 
+MC
+340 1d4+4 souldbound mannequins and 1 soulbound shell
+14 B4
+341-343 1 bandit lord, 1d3+1 bounty 
+hunters, 1d6+6 first mates, and 
+20d10 shipmates in a galley
+15 GMG, 
+UC
+344-345 1d8+4 drakes, lava 15 B4
+346-347 1 golem, cannon 15 B3
+348-349 1d3+1 golems, clockwork 15 B2
+350-352 1 kongamato 15 B3
+353 1 manitou 15 B4
+354-356 1 popobala 15 B3
+357 1d4+2 spiders, goliath 15 B4
+358 1d4+2 spinosauruses (dinosaurs)
+15 B3
+359-360 1 tataka rakshasa 15 B3
+361-363 1 clockwork dragon 16 B4
+364-366 1 bounty hunter (ranger), 1 
+chain mauler (rogue), and 1 
+diabolical charmer (sorcerer) 
+with mounts (clockwork steeds) or keelboat and crew
+16 NPC, 
+B4/UC
+367-369 1 dragon, ancient black (chomatic)
+16 B1
+370 1d3+6 giants, jungle and 1d3 
+girallons
+16 B3, B1
+371-373 1d3+1 golems, iron 16 B1
+374-376 1 golem, mithral 16 B2
+377-378 1d8+4 rakshasas 16 B1
+379-380 1d6+6 stirge swarms, jungle 16 MoP
+381-383 1d3+1 golems, brass 17 B3
+384-386 2 golems, cannon 17 B3
+387-390 2 kongamatos 17 B3
+391-393 2 tataka rakshasas 17 B3
+394-397 1 tunche 17 B4
+398-400 1 vampire lord and 1d3+1 
+vampires, enlightened
+17 MC
+401-403 1d4+2 faery regals 18 MoP
+404-406 1 faery regal and 1 tunche 18 MoP, 
+B4
+407-410 1 golem, mithral and 1 mage 
+spy (wizard)
+18 B2, 
+NPC
+411-414 1 metal bandersnatch (magical 
+construct)
+18 MoP
+415-416 1 purrodaemon (daemon) 18 B2
+417-420 1 taniniver 18 B4
+421-423 1 colossus, stone 19 B4
+424-426 1d3+1 golems, mithral 19 B2
+427-431 1 humbaba 19 B3
+432-436 1 sard 19 B2
+40
+437-440 1d4+2 tataka rakshasas 19 B3
+441-445 1 demonologist (loremaster) 
+and 1d4+2 glabrezu (demons)
+20 NPC, 
+B1
+446-450 1d6+6 faery regals 20 MoP
+451-455 1 rakshasa maharaja 20 B3
+456-460 1 refined reaver (barbarian) 
+and 1 supreme hunter (ranger)
+20 NPC
+461-464 1 colossus, iron 21 B4
+465-469 1 doomsayer (bard), 1 priest 
+of oblivion (cleric), and 1d3+1 
+shadowdancers, black ice with 
+ship and crew or mounts and 
+servants
+21 NPC
+470-472 1d3+1 purrodaemons (daemons)
+21 B2
+473-476 1 rakshasa maharaja with 
+1d4+2 tataka rakshasas
+21 B3
+477-478 1 jabberwock 23 B2
+479-480 1d4+4 purrodaemons (daemons)
+23 B2
+Tainted Estuary Encounter Elements
+Dispositions: The inhabitants and many visitors of this 
+region are beset on all sides by evil spirits, dangerous 
+constructs, and the hazards of a densely-populated jungle. As a result, they tend to be extremely cautious of any 
+unplanned encounter. Some parley only once they have 
+the upper hand tactically. Others know the relics of the 
+past and new inventions present an opportunity to profit 
+if they play their cards right and get on the good side of 
+powerful strangers.
+Table 6-2: Tainted Estuary Dispositions
+d20 Encounter Elements
+1 Disguised
+2 Enchanted
+3-5 Flight
+6-8 Injured
+9-10 Mayday, watery
+11-16 Readiness, prepared
+17 Readiness, unready
+18-20 Scheming
+Terrain Features: Tainted estuary terrain is very densely covered in plant life, ill-lit undergrowth, and water. 
+Because the tainted estuary is the edge of a forest, the 
+broken canopy allows a great deal of undergrowth to 
+thrive in many areas. In general, any stretch is either underwater, largely beshadowed, or largely overgrown with 
+difficult terrain of some kind.
+Building Blocks: Beach, copse, dim illumination, mire, 
+shallows, thicket, and massive trees.
+Table 6-3: Tainted Estuary Terrain Features
+d20 Encounter Elements
+1 Beach
+2-4 Copse
+5 Dim illumination
+6-7 Deep water (see below)
+8 Fog
+9 Footpath
+10-11 Mire
+12 Quicksand
+13 Scrub
+14-17 Shallows (see below)
+18 Stream
+19-20 Thicket
+Deep Water: Deep water is 1d4 x 10 feet deep, 2d4 x 10 
+feet across, and extends off the map to connect with the 
+sea. Sunlight is reduced to normal illumination below 10 
+feet and reduced to dim illumination below 30 feet.
+Shallows: This area of water slopes only gradually into 
+the sea, rarely exceeding 5 feet in depth. It extends to the 
+sea, at least eventually, and could connect to a river as 
+well. It is at least 1d4 x 10 feet wide and extends at least 
+2d4 x 10 feet into the battle map from an edge. Trees 
+can grow in shallows, but they are generally mangroves, 
+seeming to stand on stilted roots above the waterline.
