@@ -58,7 +58,7 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||145-146 ||1d2 [[[kapoacinth]]]s (gargoyle variant)||5 ||B1||
 ||147-159 ||2 [[[necrocraft]]]s ||5 ||B4||
 ||150-151 ||1 [[[sahratan]]] with the [[[giant creature]]] template||5 ||MoP, B1||
-||152-154 ||1 [[[satyrine]]] and 1d4+7 shipmates in a keelboat||5 MoP, GMG, UC||
+||152-154 ||1 [[[satyrine]]] and 1d4+7 shipmates in a keelboat||5 ||MoP, GMG, UC||
 ||155 ||2 [[[shark, hammerhead]]] (variant) ||5 ||B1||
 ||156-157 ||2 [[[shark, tiger]]] (variant) ||5 ||B1||
 ||158 ||1d4+1 [[[triton]]]s|| 5|| B2||
@@ -79,11 +79,11 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||183-184 ||2 [[[eel, giant moray]]]|| 7|| B1||
 ||185-186 ||1 [[[iron crab]]]|| 7|| MoP||
 ||187-188 ||1 [[[jellyfish, giant]]]|| 7|| B2||
-||189 ||1d4+1 ||[[[kelpie]]]s ||7 ||B2||
+||189 ||1d4+1 [[[kelpie]]]s ||7 ||B2||
 ||190-193 ||1d4+2 [[[necrocraft]]]s|| 7|| B4||
-194-195 1d3+1 sahratans 7 MoP
-196-197 1d4+4 sahuagin 7 B1
-198 3 sea hags 7 B1
+||194-195|| 1d3+1 [[[sahratan]]]s ||7 ||MoP||
+||196-197 ||1d4+4 [[[sahuagin]]]|| 7|| B1||
+||198 ||3 [[[sea hag]]]s ||7 ||B1||
 199-200 1d4+2 sharks, hammerhead 
 (variant)
 7 B1
