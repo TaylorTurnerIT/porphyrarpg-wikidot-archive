@@ -21,32 +21,28 @@ The primeval woodland is hilly and temperate. The trees are ancient and widely-s
 ||54-56 ||2 [[[orc]]]s ||1/2|| B1||
 ||57-58 ||1 [[[sagari]]]|| 1/2|| B3||
 ||59-60 ||1 shaman (adept) ||1/2 ||NPC||
-61-62 1 carbuncle 1 B3
-63-64 1 faun 1 B3
-65-66 1 glaistig 1 MoP
-67-68 1 hymele 1 MoP
-69-70 2 knük 1 MoP
-71-72 1 oakstump 1 MoP
-73-74 1 seasoned trapper (expert) 1 NPC
-75-76 1d3+1 sprites 1 B3
-77-78 1 wolf 1 B1
-79-80 1 zoog 1 B3
-81-82 1 boar 2 B1
-83-84 1 garden ooze 2 B3
-85-86 1 leprechaun 2 B2
-87-88 1 mountain lion (cat, leopard) 2 B1
-89-90 1 ogrekin 2 B2
-91 1d3+1 sagaris 2 B3
-92-93 1 sasquatch 2 B3
-94-95 1 shaman (adept) and 1 skulking 
-brute (rogue)
-2 NPC
-96 1 tatzlwyrm 2 B3
-97-98 1 wereboar (lycanthrope) 2 B2
-99-100 1 woodsong 2 MoP
-101-102 1 bear, black (grizzly with the 
-young template)
-3 B1
+||61-62 ||1 [[[carbuncle]]]|| 1|| B3||
+||63-64 ||1 [[[faun]]]|| 1|| B3||
+||65-66 ||1 [[[glaistig]]]|| 1|| MoP||
+||67-68 ||1 [[[hymele]]]|| 1|| MoP||
+||69-70 ||2 [[[knük]]] 1|| MoP||
+||71-72 ||1 [[[oakstump]]] ||1 ||MoP||
+||73-74 ||1 seasoned trapper (expert) ||1 ||NPC||
+||75-76 ||1d3+1 [[[sprite]]]s ||1 ||B3||
+||77-78 ||1 [[[wolf]]] ||1 ||B1||
+||79-80 ||1 [[[zoog]]] ||1 ||B3||
+||81-82 ||1 [[[boar]]]|| 2|| B1||
+||83-84 ||1 [[[garden ooze]]]|| 2|| B3||
+||85-86 ||1 [[[leprechaun]]]|| 2|| B2||
+||87-88 ||1 mountain lion ([[[cat, leopard]]]) ||2 ||B1||
+||89-90 ||1 [[[ogrekin]]]|| 2|| B2||
+||91 ||1d3+1 [[[sagari]]]s ||2 ||B3||
+||92-93 ||1 [[[sasquatch]]]|| 2|| B3||
+||94-95 ||1 shaman (adept) and 1 [[[skulking]]] brute (rogue) ||2 ||NPC||
+||96 ||1 [[[tatzlwyrm]]]|| 2|| B3||
+||97-98|| 1 [[[wereboar]]] (lycanthrope) ||2 ||B2||
+||99-100 ||1 [[[woodsong]]]|| 2|| MoP||
+||101-102 ||1 [[[bear, black]]] ([[[grizzly]]] with the [[[young template]]])||3 ||B1||
 103 1 ettercap 3 B1
 104-105 1 dryad 3 B1
 106-107 1 greenfeeder 3 MoP
