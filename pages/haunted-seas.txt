@@ -1,0 +1,394 @@
+title:Haunted Seas
++ Haunted Sea 
+This encounter table can represent any temperate or cold ocean or coastal area, but it is primarily meant to represent the Haunted Sea, a cursed stretch of water that drifts across the oceans of Porphyra. Because the Haunted Sea can overlap with other geographical areas, 
+encounters for the Haunted Sea and the surrounding water or coast should be rolled separately.
+
+Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed of 30 feet).
+
+**On Porphyra:** In addition to the Haunted Sea itself, this encounter table might represent coastal waters that it drifts near, such as those near the Clockwork Lands, Dunmark, the Empire of the Dead, the Eternal Ice, Hesteria, the Holdfast of the Celestial Parishes, the Jotun Forest, the Northlands, the Oncoming Wave of Mâl, and the Pinnacle Lands.
+
+**Minimum Average CR:** 1 (d% + 20)
+**Maximum Average CR:** 21 (d% + 420)
+**Typical Encounter Frequency:** 11% (01-11)
+-----
+**Table 3-1: Haunted Sea Encounters**
+||~ d%||~  Encounter ||~ Avg. CR||~ Source||
+||21-30 ||1 [[[merfolk]]] ||1/3 ||B1||
+||31-40 ||1 [[[dolphin]]]||1/2|| B1||
+||41-45 ||1 [[[grindylow]]]|| 1/2|| B2||
+||46-50 ||1 [[[isitoq]]]|| 1/2|| B4||
+||51-55 ||1 [[[locathah]]] 1/2|| B2||
+||56-60 ||1 [[[orcam]]]|| 1/2|| MoP||
+||61-62 ||2 [[[grindylow]]]|| 1 ||B2||
+63-64 1d3+1 merfolk 1 B1
+65-66 1 hippocampus 1 B2
+67-70 1 lacedon (ghoul variant) 1 B1
+71-72 Mirage (Hazard see p.16) 1 —
+73-74 1 octopus 1 B1
+75-76 1 ray, manta 1 B2
+77-78 1 reefclaw 1 B2
+79-80 1 squid 1 B1
+81-83 1 draugr 2 B2
+84-86 1 incutilis 2 B4
+87-89 1d3+1 orcams 2 MoP
+90-91 1 sahuagin 2 B1
+92-94 1 shark 2 B1
+94-95 1 shark, bull 2 B4
+96-98 1 shredskin 2 B4
+99-100 1 triton 2 B2
+101-102 1 bunyip 3 B2
+103-105 1 draugr captain 3 B2
+106-107 2 hippocampi 3 B2
+108-109 1d8+1 locathahs 3 B2
+110-112 1 necrocraft 3 B4
+113-115 1 shark, hammerhead (variant) 3 B1
+116-117 1 shark, tiger (variant) 3 B1
+118-120 2 squids 3 B1
+121-122 1 devilfish 4 B2
+123-124 1d6+3 grindylows 4 B2
+125-126 1 kelpie 4 B2
+127-128 1d3+1 lacedons (ghoul variant) 4 B1
+129-130 2 sahuagin 4 B1
+131-132 1 sahratan 4 MoP
+133-135 1 sea hag 4 B1
+136-137 2 sharks 4 B1
+138 1 shark, great white 4 B4
+139-140 2 shredskins 4 B4
+141-142 1 eel, giant moray 5 B1
+22
+143-144 1 globster 5 B3
+145-146 1d2 kapoacinths (gargoyle variant)
+5 B1
+147-159 2 necrocrafts 5 B4
+150-151 1 sahratan with the giant creature template
+5 MoP, 
+B1
+152-154 1 satyrine and 1d4+7 shipmates 
+in a keelboat
+5 MoP, 
+GMG, 
+UC
+155 2 sharks, hammerhead (variant) 5 B1
+156-157 2 sharks, tiger (variant) 5 B1
+158 1d4+1 tritons 5 B2
+159-160 1 wraith 5 B1
+161-162 1 dolphin, orca and 1d4+2 
+orcams
+6 B1, 
+MoP
+163-164 1 drake, sea 6 B2
+165-166 2d4 draugrs in a keelboat 6 B2, 
+UC
+167-168 1 jellyfish swarm 6 B2
+169-170 1 merrow, saltwater 6 B2
+171 3d4-1 reefclaws 6 B2
+172-173 1d3+1 sarrenels 6 MoP
+174 1d4+2 sharks 6 B1
+175 2 sharks, great white 6 B4
+176-177 1d4+2 shredskins 6 B4
+178-179 1 slaver (or traveling merchant) 
+and 1d6+6 shipmates in a keelboat
+6 GMG, 
+UC
+180 3d4 squids 6 B1
+181-182 1 aboleth 7 B1
+183-184 2 eels, giant moray 7 B1
+185-186 1 iron crab 7 MoP
+187-188 1 jellyfish, giant 7 B2
+189 1d4+1 kelpies 7 B2
+190-193 1d4+2 necrocrafts 7 B4
+194-195 1d3+1 sahratans 7 MoP
+196-197 1d4+4 sahuagin 7 B1
+198 3 sea hags 7 B1
+199-200 1d4+2 sharks, hammerhead 
+(variant)
+7 B1
+201-202 1 carousing champion (cleric) 
+and 1d4+7 veteran buccaneers 
+(warriors) in a keelboat
+8 NPC, 
+UC
+203 2 drakes, sea 8 B2
+204 1 dragon, young sea (imperial) 8 B3
+205-206 1 draugr captain and 1d4+7 
+draugrs in a keelboat
+8 B2, 
+UC
+207-208 1d3+1 globsters 8 B3
+209-210 1d4+2 kapoacinths (gargoyle 
+variant)
+8 B1
+211-212 1 octopus, giant 8 B1
+213 1 sea dragon 8 MoP
+214-215 1d3+1 sahratans with the giant 
+creature template
+8 MoP, 
+B1
+216 1d4+4 sarrenels 8 MoP
+217-218 1d4+2 sharks, great white 8 B4
+219-220 1d3+1 wraiths 8 B1
+221-222 1 dragon turtle 9 B1
+223-224 1 dragon, young bronze (metallic)
+9 B1
+225-226 1d4+2 eels, giant moray 9 B2
+227-228 1d3+1 merrows, saltwater 9 B2
+229-231 1 sargassum fiend 9 B3
+232-234 1 shark, dire 9 B1
+235-236 1 sea captain (druid), 2 raiders, 
+and 1d10+20 shipmates in a 
+sailing ship
+9 NPC, 
+GMG, 
+UC
+237-238 1 squid, giant 9 B1
+239-240 1 witchfire 9 B2
+241-243 1d10+20 draugrs and 1d4+4 
+draugr captains in a sailing ship
+10 B2, 
+UC
+244-245 1d4+4 globsters 10 B3
+246-247 1d4+1 jellyfish, giant 10 B2
+248-249 2d4 jellyfish swarms 10 B2
+250-251 1 nereid 10 B2
+252-253 1d8+8 sarrenels 10 MoP
+254-255 1 siyokoy 10 B3
+256-257 1 whale 10 B2
+258-260 1d4+4 wraiths 10 B1
+261-265 1 medusa with the cleric creature template, 2 medusas with 
+the rogue creature template, and 
+1d10+20 slaves (shipmates) in a 
+sailing ship
+11 B1, 
+MC, 
+GMG, 
+UC
+266-267 3d4 drakes, sea 11 B2
+268-270 1 jellyfish, sapphire 11 B3
+271-273 1 harionago 11 B4
+23
+274-277 1 pirate queen (ranger), 1 cleric, 
+shoreline, 1 sorcerer, bloodfire, 
+1d10+20 veteran buccaneers 
+(warriors), and 1 first mate in a 
+sailing ship
+11 NPC, 
+GMG, 
+UC
+278-280 1 transforming construct, longship
+11 MoP
+281-282 1 aquatic worm (purple worm 
+variant)
+12 B1
+283-284 1 dragon, adult sea (imperial) 12 B3
+285-286 1 basilosaurus (megafauna) 12 B3
+287-288 4d4 merrows, saltwater 12 B2
+289-291 1d3+1 sargassum fiends 12 B3
+292-294 1 sea serpent 12 B1
+295-298 1 ghoul, masked murderer, 1 
+ghoul huntsmaster, 1d4+2 ghoul 
+stalkers, and 1d10+20 draugr in 
+a sailing ship
+12 MC, 
+B2, 
+UC
+299-300 2 whales 12 B2
+301-304 1 charybdis 13 B2
+305-307 1 trickster priest (cleric), 2 
+raging swimmers (barbarians), 
+1 scheming fencer (fighter), and 
+1d10+20 veteran buccaneers 
+(warriors) in a sailing ship
+13 NPC, 
+UC
+308 1 crab, shipwrecker 13 B3
+24
+309 1 dragon, adult bronze (metallic)
+13 B1
+310-311 1 dragon turtle with the advanced creature, giant creature, and 
+sorcerer creature templates
+13 B1, 
+MC
+312-313 2 jellyfish, sapphire 13 B3
+314-317 1d4+2 mohrgs, 1 pale stranger, 
+and 1d10+20 draugr in a sailing 
+ship
+13 B1, B3, 
+B2, 
+UC
+318 1 seaweed siren 13 B4
+319-320 1d3+1 siyokoys 13 B3
+321-324 1d4+4 baykoks and 1d20+10 
+draugr in a sailing ship
+14 B3, B2, 
+UC
+325-328 1 captain, 1 first mate, 
+2d10+100 shipmates, 1 traveling merchant, and 1d4+4 
+sellswords in a galley
+14 GMG, 
+UC
+329-332 1 ghoul monarch, 1 masked 
+murderer (ghoul), and 1d4+7 
+ghoul creepers in a keelboat
+14 MC, 
+UC
+333-336 1d4+4 sargassum fiends 14 B3
+337-340 1 whale, great white 14 B2
+341-343 1 captain, 1 first mate, 1d20+60 
+shipmates, 1 general, 1 knight, 
+1 priest, 2 battle mages, 3 watch 
+captains, and 1d10+10 guards in 
+a warship
+15 GMG, 
+UC
+344-346 1 dybbuk 15 B3
+347-349 1d4+2 jellyfish, sapphire 15 B3
+350-352 1d3+1basilosaurus (megafauna) 15 B3
+353-354 1d4+4 siyokoys 15 B3
+355-357 1 sea bonze 15 B3
+358-360 1 pirate king (fighter), 1 pyromaniac mage (wizard), 1 tribal 
+leader (bard), 1 trickster priest 
+(cleric), and 1d10+20 vikings in 
+a sailing ship
+15 GMG, 
+NPC, 
+UC
+361-363 1d3+1 crabs, shipwrecker 16 B3
+364-367 1 fighter, pirate king, 1 bard, 
+tribal leader, 1 cleric, trickster 
+priest, 1 wizard, pyromaniac 
+mage, and 1d10+20 vikings in a 
+sailing ship
+16 NPC, 
+GMG, 
+UC
+368-370 1d4+2 rusalkas 16 B3
+371-374 1 scylla 16 B2
+375-377 1 warsworn 16 B4
+378-380 4d4 whales 16 B2
+381-386 1 bakekujira 17 B4
+387-390 1d4+4 basilosaurus (megafauna) 17 B3
+391-394 1 dragon, ancient sea (imperial) 17 B3
+395-397 1 lich, 1d4+7 pale strangers, 1 
+ghoul monarch, and 1d20+10 
+ghoul stalkers in a sailing ship
+17 B1, B3, 
+MC, 
+UC
+398-400 1d3+1 whales, great white 17 B2
+401-405 1d4+4 crabs, shipwrecker 18 B3
+406-410 1 dragon, ancient bronze (metallic)
+18 B1
+411-415 1 kraken 18 B1
+416-420 1 mage sniper (wizard), 1 pirate 
+king (fighter), 1 tribal leader 
+(bard), 1 trickster priest (cleric), 
+and 1d10+20 vikings in a sailing 
+ship
+18 NPC, 
+GMG, 
+UC
+421-425 1 ecorche, 1 gallowdead, 3 sayonas, and 1d20+10 ghoul stalkers 
+in a sailing ship
+19 B3, B4, 
+MC, 
+UC
+426-430 1 sea serpent, deep 19 B3
+431-435 1 tzitzimitl 19 B3
+436-440 1d4+4 whales, great white 19 B2
+441-446 1 refined reaver (barbarian), 1 
+elemental priest (cleric), 1d4+2 
+pirate kings (fighters), and 
+1d10+20 vikings in a sailing 
+ship
+20 NPC, 
+GMG, 
+UC
+447-452 1 behemoth, thalassic 20 B3
+453-460 1 nightshade, nightwave 20 B2
+461-465 1 julunggali 21 B4
+466-470 1d4+4 gallowdead and 1d10+20 
+ghoul stalkers in a sailing ship
+21 B4, 
+MC, 
+UC
+471-475 1 battle skald (pathfinder 
+chronicler), 2 elemental priests 
+(clerics), 2 refined reavers (barbarians), and 1d10+20 vikings 
+in a sailing ship
+21 NPC, 
+GMG, 
+UC
+476-480 1d8+8 whales, great white 21 B2
+481-487 2 behemoths, thalassic 22 B3
+488-494 1 behemoth, tempest 22 B3
+495-500 1 winterwight with the advanced template, 1d4+4 gallowdead, and 1d10+20 ghoul 
+stalkers in a sailing ship
+22 B2, B1, 
+B4, 
+MC, 
+UC
+25
+501-505 1d8+8 gallowdead in a keelboat 23 B4, 
+UC
+506-510 1 battle skald (pathfinder 
+chronicler), 1 elemental priest 
+(cleric), 1 ice maiden (dragon 
+disciple), and 1d6+8 pirate kings (fighters) in a keelboat
+23 NPC, 
+UC
+511-515 1d4+7 winterwights in a keelboat
+23 B2, 
+UC
+516-517 2 behemoths, tempest 24 B3
+518-519 1 battle skald (pathfinder chronicler), 1 elemental priest (cleric), 1 fate-bound mage (sorcerer), and 1d4+7 refined reavers 
+(barbarians) in a keelboat
+24 NPC, 
+UC
+520 Mogaru (kaiju) 28 B4
+Haunted Sea Encounter Elements
+Disposition: Because the Haunted Sea routinely drifts through other waters, dispositions are exceptionally 
+mixed among encounters here. Encountered groups who 
+have wandered into the Sea (or whom the Sea has surrounded) are often confused or defensive, since the Haunted Sea is known in many parts of Porphyra for bringing 
+dangerous pirates and even more dangerous undead.
+Table 3-2: Haunted Sea Dispositions
+d20 Encounter Elements
+1 Disguise
+2-4 Flight
+5-8 Mayday, watery
+9 Mistaken identity
+10-12 Readiness, prepared
+13-14 Readiness, unready
+15-16 Recruiting
+17-20 Windblown (severe storm or hurricane)
+Terrain Features: Most of the encounters on the table 
+are appropriate only in the water, so coasts should appear 
+only at the periphery of an encounter map, if at all. 
+Encounter maps should have at most one or two large 
+terrain features and often none. Remember to roll on 
+the weather effects table in the Environment chapter of 
+the Pathfinder RPG Core Rulebook to determine the 
+prevailing weather on the seas during an encounter in 
+the Haunted Sea.
+ Some of the encounter elements rolled might appear in 
+an unexpected spot. For example, shifting dunes obviously cannot settle on the surf, but they appear underwater as sandbars. Most coastlines are made largely of 
+gradual slopes descending into the sea, though in rockier 
+regions cliffs can make up large parts of the coastline 
+both above and below the water’s surface.
+Building Blocks: Water over beach, cliff, reef, shifting 
+dunes, and slopes.
+Table 3-3: Haunted Sea Terrain Features
+d20 Encounter Elements
+1 Island
+2 Reef
+3 Rough water (see below)
+4-5 Ruined building or shipwreck
+14-15 Scree
+16-17 Shifting dunes
+18-20 Slopes
+Rough Water: Generally caused by strong or stronger 
+winds, rough water makes sailing and swimming more 
+hazardous. The DC of any Swim check is increased by 5 
+in a region of rough water. Rough water affects an entire 
+encounter map for tens or hundreds of miles around.
+26
+Primeval Woodland
