@@ -88,7 +88,7 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||201-202|| 1 carousing champion (cleric) and 1d4+7 veteran buccaneers (warriors) in a keelboat||8|| NPC, UC||
 ||203 ||2 [[[drake, sea]]]|| 8|| B2||
 ||204 ||1 [[[young-sea-dragon|dragon, young sea]]] (imperial) ||8 ||B3||
-||205-206 ||1 [[[draugr captain]]] and 1d4+7 [[[draugr]]]s in a keelboat ||8 B2, UC||
+||205-206 ||1 [[[draugr captain]]] and 1d4+7 [[[draugr]]]s in a keelboat ||8 ||B2, UC||
 ||207-208 ||1d3+1 [[[globster]]]s ||8 ||B3||
 ||209-210 ||1d4+2 [[[kapoacinth]]]s (gargoyle variant)||8 ||B1||
 ||211-212 ||1 [[[octopus, giant]]]|| 8|| B1||
@@ -115,8 +115,7 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||254-255 ||1 [[[siyokoy]]]|| 10|| B3||
 ||256-257 ||1 [[[whale]]] ||10|| B2||
 ||258-260 ||1d4+4 [[[wraith]]]s ||10|| B1||
-||261-265 ||1 [[[medusa]]] with the [[[cleric creature]]] template, 2 [[[medusa]]]s with the [[[rogue creature]]] template, and 
-1d10+20 slaves (shipmates) in a sailing ship||11 ||B1, MC, GMG, UC||
+||261-265 ||1 [[[medusa]]] with the [[[cleric creature]]] template, 2 [[[medusa]]]s with the [[[rogue creature]]] template, and 1d10+20 slaves (shipmates) in a sailing ship||11 ||B1, MC, GMG, UC||
 ||266-267 ||3d4 [[[drakes, sea]]] ||11|| B2||
 ||268-270 ||1 [[[jellyfish, sapphire]]] ||11|| B3||
 ||271-273 ||1 [[[harionago]]]|| 11|| B4||
