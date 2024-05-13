@@ -100,21 +100,13 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||221-222|| 1 [[[dragon turtle]]]|| 9|| B1||
 ||223-224 ||1 [[[young-bronze-dragon|dragon, young bronze]]] (metallic)||9 ||B1||
 ||225-226 ||1d4+2 [[[eel, giant moray]]]|| 9|| B2||
-227-228 1d3+1 merrows, saltwater 9 B2
-229-231 1 sargassum fiend 9 B3
-232-234 1 shark, dire 9 B1
-235-236 1 sea captain (druid), 2 raiders, 
-and 1d10+20 shipmates in a 
-sailing ship
-9 NPC, 
-GMG, 
-UC
-237-238 1 squid, giant 9 B1
-239-240 1 witchfire 9 B2
-241-243 1d10+20 draugrs and 1d4+4 
-draugr captains in a sailing ship
-10 B2, 
-UC
+||227-228|| 1d3+1 [[[merrow]]]s, saltwater|| 9|| B2||
+||229-231|| 1 [[[sargassum fiend]]]|| 9|| B3||
+||232-234 ||1 [[[shark, dire]]] ||9 ||B1||
+||235-236 ||1 sea captain (druid), 2 raiders, and 1d10+20 shipmates in a sailing ship|| 9|| NPC, GMG, UC||
+||237-238 ||1 [[[squid, giant]]] ||9 ||B1||
+||239-240 ||1 [[[witchfire]]] ||9 ||B2||
+||241-243 ||1d10+20 [[[draugr]]]s and 1d4+4 [[[draugr]]] captains in a sailing ship||10|| B2, UC||
 244-245 1d4+4 globsters 10 B3
 246-247 1d4+1 jellyfish, giant 10 B2
 248-249 2d4 jellyfish swarms 10 B2
