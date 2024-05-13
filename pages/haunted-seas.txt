@@ -255,50 +255,35 @@ UC
 24 NPC, 
 UC
 520 Mogaru (kaiju) 28 B4
-Haunted Sea Encounter Elements
-Disposition: Because the Haunted Sea routinely drifts through other waters, dispositions are exceptionally 
-mixed among encounters here. Encountered groups who 
-have wandered into the Sea (or whom the Sea has surrounded) are often confused or defensive, since the Haunted Sea is known in many parts of Porphyra for bringing 
-dangerous pirates and even more dangerous undead.
-Table 3-2: Haunted Sea Dispositions
-d20 Encounter Elements
-1 Disguise
-2-4 Flight
-5-8 Mayday, watery
-9 Mistaken identity
-10-12 Readiness, prepared
-13-14 Readiness, unready
-15-16 Recruiting
-17-20 Windblown (severe storm or hurricane)
-Terrain Features: Most of the encounters on the table 
-are appropriate only in the water, so coasts should appear 
-only at the periphery of an encounter map, if at all. 
-Encounter maps should have at most one or two large 
-terrain features and often none. Remember to roll on 
-the weather effects table in the Environment chapter of 
-the Pathfinder RPG Core Rulebook to determine the 
-prevailing weather on the seas during an encounter in 
-the Haunted Sea.
- Some of the encounter elements rolled might appear in 
-an unexpected spot. For example, shifting dunes obviously cannot settle on the surf, but they appear underwater as sandbars. Most coastlines are made largely of 
-gradual slopes descending into the sea, though in rockier 
-regions cliffs can make up large parts of the coastline 
-both above and below the water’s surface.
-Building Blocks: Water over beach, cliff, reef, shifting 
-dunes, and slopes.
-Table 3-3: Haunted Sea Terrain Features
-d20 Encounter Elements
-1 Island
-2 Reef
-3 Rough water (see below)
-4-5 Ruined building or shipwreck
-14-15 Scree
-16-17 Shifting dunes
-18-20 Slopes
-Rough Water: Generally caused by strong or stronger 
-winds, rough water makes sailing and swimming more 
-hazardous. The DC of any Swim check is increased by 5 
-in a region of rough water. Rough water affects an entire 
-encounter map for tens or hundreds of miles around.
-26
-Primeval Woodland
+
++ Haunted Sea Encounter Elements
+**Disposition:** Because the Haunted Sea routinely drifts through other waters, dispositions are exceptionally mixed among encounters here. Encountered groups who have wandered into the Sea (or whom the Sea has surrounded) are often confused or defensive, since the Haunted Sea is known in many parts of Porphyra for bringing dangerous pirates and even more dangerous undead.
+
+||||~ Table 3-2: Haunted Sea Dispositions||
+||~ d20||~ Encounter Elements||
+||1|| Disguise||
+||2-4|| Flight||
+||5-8 ||Mayday, watery||
+||9 ||Mistaken identity||
+||10-12 ||Readiness, prepared||
+||13-14 ||Readiness, unready||
+||15-16 ||Recruiting||
+||17-20 ||Windblown (severe storm or hurricane)||
+
+**Terrain Features:** Most of the encounters on the table are appropriate only in the water, so coasts should appear only at the periphery of an encounter map, if at all. Encounter maps should have at most one or two large terrain features and often none. Remember to roll on the weather effects table in the [[[Environment]]] to determine the prevailing weather on the seas during an encounter in the Haunted Sea.
+
+Some of the encounter elements rolled might appear in an unexpected spot. For example, shifting dunes obviously cannot settle on the surf, but they appear underwater as sandbars. Most coastlines are made largely of gradual slopes descending into the sea, though in rockier regions cliffs can make up large parts of the coastline both above and below the water’s surface.
+
+**Building Blocks:** Water over beach, cliff, reef, shifting  dunes, and slopes.
+
+||||~ Table 3-3: Haunted Sea Terrain Features||
+||~ d20 ||~ Encounter Elements||
+||1 ||Island||
+||2 ||Reef||
+||3 ||Rough water (see below)||
+||4-5 ||Ruined building or shipwreck||
+||14-15 ||Scree||
+||16-17 ||Shifting dunes||
+||18-20 ||Slopes||
+
+**Rough Water:** Generally caused by strong or stronger winds, rough water makes sailing and swimming more hazardous. The DC of any [[[Athletics]]] check is increased by 5 in a region of rough water. Rough water affects an entire encounter map for tens or hundreds of miles around.
