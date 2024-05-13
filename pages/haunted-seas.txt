@@ -142,39 +142,21 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||325-328 ||1 captain, 1 first mate, 2d10+100 shipmates, 1 traveling merchant, and 1d4+4 sellswords in a galley ||14|| GMG, UC||
 ||329-332 ||1 [[[ghoul]]] monarch, 1 masked murderer ([[[ghoul]]]), and 1d4+7 [[[ghoul]]] creepers in a keelboat||14|| MC, UC||
 ||333-336 ||1d4+4 [[[sargassum fiend]]]s ||14|| B3||
-337-340 1 whale, great white 14 B2
-341-343 1 captain, 1 first mate, 1d20+60 
-shipmates, 1 general, 1 knight, 
-1 priest, 2 battle mages, 3 watch 
-captains, and 1d10+10 guards in 
-a warship
-15 GMG, 
-UC
-344-346 1 dybbuk 15 B3
-347-349 1d4+2 jellyfish, sapphire 15 B3
-350-352 1d3+1basilosaurus (megafauna) 15 B3
-353-354 1d4+4 siyokoys 15 B3
-355-357 1 sea bonze 15 B3
-358-360 1 pirate king (fighter), 1 pyromaniac mage (wizard), 1 tribal 
-leader (bard), 1 trickster priest 
-(cleric), and 1d10+20 vikings in 
-a sailing ship
-15 GMG, 
-NPC, 
-UC
-361-363 1d3+1 crabs, shipwrecker 16 B3
-364-367 1 fighter, pirate king, 1 bard, 
-tribal leader, 1 cleric, trickster 
-priest, 1 wizard, pyromaniac 
-mage, and 1d10+20 vikings in a 
-sailing ship
-16 NPC, 
-GMG, 
-UC
-368-370 1d4+2 rusalkas 16 B3
-371-374 1 scylla 16 B2
-375-377 1 warsworn 16 B4
-378-380 4d4 whales 16 B2
+||337-340|| 1 [[[whale, great white]]] ||14 ||B2||
+||341-343 ||1 captain, 1 first mate, 1d20+60 shipmates, 1 general, 1 knight, 1 priest, 2 battle mages, 3 watch captains, and 1d10+10 guards in a warship||15|| GMG, UC||
+||344-346 ||1 [[[dybbuk]]]|| 15|| B3||
+||347-349 ||1d4+2 [[[jellyfish, sapphire]]]|| 15|| B3||
+||350-352 ||1d3+1 [[[basilosaurus]]] (megafauna) ||15|| B3||
+||353-354 ||1d4+4 [[[siyokoy]]]s ||15|| B3||
+||355-357 ||1 [[[sea bonze]]]|| 15|| B3||
+||358-360 ||1 pirate king (fighter), 1 pyromaniac mage (wizard), 1 tribal leader (bard), 1 trickster priest (cleric), and 1d10+20 vikings in a sailing ship||15||GMG, NPC, UC||
+||361-363 ||1d3+1 [[[crab, shipwrecker]]] ||16|| B3||
+||364-367 ||1 fighter, pirate king, 1 bard, tribal leader, 1 cleric, trickster priest, 1 wizard, pyromaniac mage, and 1d10+20 vikings in a 
+sailing ship ||16|| NPC, GMG, UC||
+||368-370 ||1d4+2 [[[rusalka]]]s ||16|| B3||
+||371-374 ||1 [[[scylla]]] ||16|| B2||
+||375-377 ||1 [[[warsworn]]]|| 16|| B4||
+||378-380 ||4d4 [[[whale]]]s ||16|| B2||
 381-386 1 bakekujira 17 B4
 387-390 1d4+4 basilosaurus (megafauna) 17 B3
 391-394 1 dragon, ancient sea (imperial) 17 B3
@@ -254,7 +236,7 @@ UC
 (barbarians) in a keelboat
 24 NPC, 
 UC
-520 Mogaru (kaiju) 28 B4
+||520 ||[[[Mogaru]]] (kaiju) ||28 ||B4||
 
 + Haunted Sea Encounter Elements
 **Disposition:** Because the Haunted Sea routinely drifts through other waters, dispositions are exceptionally mixed among encounters here. Encountered groups who have wandered into the Sea (or whom the Sea has surrounded) are often confused or defensive, since the Haunted Sea is known in many parts of Porphyra for bringing dangerous pirates and even more dangerous undead.
