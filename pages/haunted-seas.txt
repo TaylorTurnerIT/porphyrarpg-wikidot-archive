@@ -124,25 +124,14 @@ Most ghouls encountered in the Haunted Sea are lacedons (they have a swim speed 
 ||281-282 ||1 [[[aquatic worm]]] (purple worm variant)||12 ||B1||
 ||283-284 ||1 [[[adult-sea-dragon|dragon, adult sea]]] (imperial) ||12 ||B3||
 ||285-286 ||1 [[[basilosaurus]]] (megafauna) ||12 ||B3||
-287-288 4d4 merrows, saltwater 12 B2
-289-291 1d3+1 sargassum fiends 12 B3
-292-294 1 sea serpent 12 B1
-295-298 1 ghoul, masked murderer, 1 
-ghoul huntsmaster, 1d4+2 ghoul 
-stalkers, and 1d10+20 draugr in 
-a sailing ship
-12 MC, 
-B2, 
-UC
-299-300 2 whales 12 B2
-301-304 1 charybdis 13 B2
-305-307 1 trickster priest (cleric), 2 
-raging swimmers (barbarians), 
-1 scheming fencer (fighter), and 
-1d10+20 veteran buccaneers 
-(warriors) in a sailing ship
-13 NPC, 
-UC
+||287-288 ||4d4 [[[merrow]]]s, saltwater ||12|| B2||
+||289-291 ||1d3+1 [[[sargassum fiend]]]s|| 12|| B3||
+||292-294 ||1 [[[sea serpent]]]|| 12|| B1||
+||295-298 ||1 [[[ghoul]]], masked murderer, 1 [[[ghoul]]] huntsmaster, 1d4+2 [[[ghoul]]] stalkers, and 1d10+20 [[[draugr]]] in 
+a sailing ship||12 ||MC, B2, UC||
+||299-300 ||2 [[[whale]]]s ||12|| B2||
+||301-304 ||1 [[[charybdis]]]|| 13|| B2||
+||305-307|| 1 trickster priest (cleric), 2 raging swimmers (barbarians), 1 scheming fencer (fighter), and 1d10+20 veteran buccaneers (warriors) in a sailing ship||13 ||NPC, UC||
 308 1 crab, shipwrecker 13 B3
 24
 309 1 dragon, adult bronze (metallic)
