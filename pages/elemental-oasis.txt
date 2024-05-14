@@ -1,0 +1,407 @@
+title:Elemental Oasis
+ELEMENTAL OASIS
+An elemental oasis is a desert oasis where elemental 
+spirits and mortals meet to do business for magical 
+wares of all sorts. The place is hard to reach for mortals, perhaps moving from place to place or lying in 
+a far corner of the desert, but the extreme elements 
+make many elemental beings feel right at home. Other 
+outsiders are attracted by such a concentrated number 
+of potential mortal pawns in their timeless conflicts. 
+An elemental oasis might also be located in an unusually hospitable pocket of the Plane of Fire, Plane of Air, 
+or another plane of existence as well as in a place of 
+primeval power in a plane within the mortal world.
+Minimum Average CR: 2 (d% + 40)
+Maximum Average CR: 18 (d% + 360)
+Typical Encounter Frequency: 25% (01-25)
+Table 3-1: Elemental Oasis Encounters
+d% Encounter Avg. 
+CR
+Source
+41-43 1 clockwork spy 1/2 PB3
+44-46 1 ifrit 1/2 PB2
+47-49 1 oread 1/2 PB2
+50-51 1 aristocrat, princess 1/2 NPC
+52-54 1 suli 1/2 PB3
+55-57 1 sylph 1/2 PB2
+58-60 1 undine 1/2 PB2
+61-62 1 elemental, Small* 1 PB/
+PB2
+63-65 2 ifrits 1 PB2
+66-68 2 oreads 1 PB2
+69-71 1 sorcerer, gem 1 NPC
+72-74 2 suli 1 PB3
+75-77 2 sylphs 1 PB2
+78-80 2 undines 1 PB2
+81-83 1 azer 2 PB2
+84-86 1 div, doru 2 PB3
+87-88 1d3+2 ifrits 2 PB2
+89-90 1 inevitable, arbiter 2 PB2
+91-92 1 oni, spirit 2 PB3
+93-94 1d3+2 oreads 2 PB2
+95-96 1 rakshasa, raktavarna 2 PB3
+97-98 1d3+2 sylphs 2 PB2
+99-100 1d3+2 undines 2 PB2
+101-102 1 drake, river 3 PB3
+103-104 Duststorm 3 CRB
+105 1 elemental, Medium* 3 PB/
+PB2
+106 1 magmin 3 PB3
+107-109 1 mephit** 3 PB
+110-112 1 sandman 3 PB2
+113-114 1 sorcerer, gem and 1 
+wizard, battle mage with 
+mounts
+3 NPC
+115-117 1 storyteller and 1 vagabond with mounts
+3 GMG
+118-120 1d4+2 suli 3 PB3
+121-124 2 azers 4 PB2
+125-128 1 div, agash 4 PB3
+129-132 1 genie, janni 4 PB
+133-135 1 oni, kuwa with mount 4 PB3
+136-137 2 oni, spirit 4 PB3
+138-140 2 rakshasa, raktavarna 4 PB3
+141-142 1 ant lion, giant 5 PB3
+143-144 1 cleric, carousing champion with mount
+5 NPC
+145-146 2 drakes, river 5 PB3
+147-148 1 elemental, Large* 5 PB/
+PB2
+149 2d4 elementals, Small* 5 PB/
+PB2
+150-151 1 genie, djinni 5 PB
+152-154 1 ghul 5 PB3
+155-157 2 mephits** 5 PB
+158-160 1 mercane with mount 5 PB2
+161-163 1 ant lion, giant adult 6 PB3
+164-166 1d4+2 azers 6 PB2
+167-168 1 demon, incubus 6 PB3
+169-171 1 elemental, lightning 
+(Medium) and 1 sorcerer, 
+storm
+6 PB2, 
+NPC
+172-174 2 genies, jann 6 PB
+175-177 1 salamander 6 PB
+178-180 1d3+1 sandmen 6 PB2
+181 1 aeon, theletos 7 PB2
+182-183 1 div, pairaka 7 PB3
+21
+184 1 elemental, Huge*
+7 PB/
+PB2
+185 2d4 elementals, Medium*
+7 PB/
+PB2
+186-187 1 expert, successful 
+merchant and 1 war
+-
+rior, expert bodyguard 
+in a carriage pulled by 2 
+horses driven by 1 war
+-
+rior, guard accompanied 
+by 2 warriors, guards 
+with mounts
+7 NPC, 
+UC
+188-189 2 genies, djinn
+7 PB
+190-191 1 genie, shaitan
+7 PB
+192 1 invisible stalker
+7 PB
+193 2d4 magmins
+7 PB3
+194-195 1d4+2 mephits**
+7 PB
+196 1d8+2 rakshasas, rakta
+-
+varna
+7 PB3
+197-198 1 sorcerer, trickster mage 
+with mount
+7 NPC
+199-200 1 totenmaske
+7 PB2
+201-202 1d3+1 ant lions, giant
+8 PB3
+203-204 2 ant lions, giant adult
+8 PB3
+205-206 1 bard, gambler and 1 
+wizard, thunder with 
+mounts
+8 NPC
+207-208 2 demons, incubi
+8 PB3
+209-210 1 drake, desert
+8 PB3
+211-212 1 eidolon, unfettered
+8 PB3
+213-214 1 genie, efreeti
+8 PB
+215-216 1d4+2 genies, jann
+8 PB
+217-218 3d4 oni, spirit
+8 PB3
+219-220 2 salamanders
+8 PB
+221 2 aeons, theletos
+9 PB2
+222-223 3d4 azers and 1d4 mer
+-
+cane
+9 PB2
+224 3d4 drakes, river
+9 PB3
+225 1 druid, water merchant
+9 NPC
+226-227 1 elemental, greater*
+9 PB/
+PB2
+228 2d4 elementals, Large*
+9 PB/
+PB2
+229-230 1d4+2 genies, djinn
+9 PB
+231-232 1 genie, marid
+9 PB
+233-234 2 genies, shaitans
+9 PB
+235-236 1 giant, desert
+9 PB3
+237-238 1d6+6 mephits**
+9 PB
+239 2 totenmaskes
+9 PB2
+240 1 wizard, prankster il
+-
+lusionist with mount
+9 NPC
+241-242 1 div, ghawwas 10 PB3
+243-244 2 drakes, desert 10 PB3
+245-246 1 dragon disciple, storm 
+prophet and 1 eldritch 
+knight, queen of staves 
+with mounts
+10 NPC
+247-248 2 genies, efreet 10 PB
+249-250 1 genie, efreeti and 2 
+sorcerers, bloodfire with 
+mounts
+10 PB, 
+NPC
+251-252 1d6+6 genies, jann 10 PB
+253-254 1 merchant prince and 
+1 sellsword in a carriage 
+pulled by 2 horses driven 
+by 1 guard 
+10 GMG, 
+UC
+255-256 1 monk, poisonous per
+-
+former
+10 NPC
+257-258 1 protean, imentesh 10 PB2
+259-560 1d3+2 salamanders 10 PB
+261-264 1 elemental, elder* 11 PB/
+PB2
+265-266 2d4 elementals, Huge* 11 PB/
+PB2
+267-270 1d6+6 genies, djinn 11 PB
+271-274 2 genies, marids 11 PB
+275-278 1d4+2 genies, shaitans 11 PB
+279-280 1d4+2 paladins, desert 
+protectors with mounts
+11 NPC
+281-282 3d4 aeons, theletos 12 PB2
+283-284 1 angel, monadic deva 12 PB2
+285-286 3d4 ant lions, giant 
+adults
+12 PB3
+287-288 1 bounty hunter, 1 sells
+-
+word, 1 torturer, and 1d3 
+slavers with mounts and 
+1 light wagon pulled by 4 
+ponies
+12 GMG, 
+UC
+289-290 1 demon, coloxus 12 PB3
+22
+291-292 1d4+2 genies, efreet 12 PB
+293-294 1d3+1 giants, desert 12 PB3
+295-296 1 merchant prince in 
+a carriage driven by 1 
+sellsword and pulled by 
+2 horses, accompanied 
+by 1d4+2 sellswords with 
+mounts
+12 NPC, 
+UC
+297-298 1 monk, monastic sniper 12 NPC
+299-300 2 proteans, imenteshes 12 PB2
+301-302 1 barbarian, arcane ex
+-
+perimenter with mount
+13 NPC
+303-304 1 cleric, trickster priest 
+and 1 fighter, scheming 
+fencer, and 1 warrior, 
+gladiator champion with 
+mounts
+13 NPC
+305-307 2 elementals, elder* 13 PB/
+PB2
+308-310 2d4 elementals, greater* 13 PB/
+PB2
+311-313 1d4+2 genies, marids 13 PB
+314-316 1d6+6 genies, shaitans 13 PB
+317-318 1 monk, little fist 13 NPC
+319-320 1 ranger, desert stalker 13 NPC
+321-323 2 angels, monadic devas 14 PB2
+324-326 2 demons, coloxus 14 PB3
+327-329 3d4 drakes, desert 14 PB3
+330-333 1d6+6 genies, efreet 14 PB
+334-336 1 golem, brass 14 PB3
+337-340 1 peri 14 PB3
+341-344 1 cleric, elemental priest 
+with mount
+15 NPC
+345-347 1 fighter, arcane pretend
+-
+er and 1 sorcerer, diaboli
+-
+cal charmer with mounts
+15 NPC
+348-352 1d6+6 genies, marids 15 PB
+353-357 1d4+8 giants, desert 15 PB3
+358-360 1d8+2 proteans, iment
+-
+eshes
+15 PB2
+361-364 1 aeon, bythos 16 PB2
+365-368 1d4+2 angels, monadic 
+devas
+16 PB2
+369-372 1d4+4 elementals, elder* 16 PB/
+PB2
+373-376 2 peris 16 PB3
+377-380 1d6+6 genies, efreet and 
+1 wizard, cruel conjurer
+16 PB, 
+NPC
+381-385 1 cleric, elemental priest 
+and 1d4+4 elementals, air 
+(elder)
+17 NPC, 
+PB
+386-388 1d4+4 demons, coloxus 17 PB3
+389-392 1 fighter, dwarven arbal
+-
+ester and 1d4+2 rangers, 
+bounty hunters with 
+mounts and a medium 
+wagon of slaves pulled by 
+4 ponies
+17 NPC, 
+UC
+393-396 1d3+1 golems, brass 17 PB3
+397-400 1 fighter, arcane pre
+-
+tender, 1 wizard, cruel 
+conjurer, and 2 wizards, 
+pyromaniac mages with 
+mounts
+17 NPC
+401-405 2 aeons, bythos 18 PB2
+406-410 1 cleric, elemental priest, 
+1 fighter, dwarven arbal
+-
+ester, 1 rogue, mage 
+slayer, and 1 wizard, cruel 
+conjurer with mounts
+18 NPC
+411-415 1 druid, fury of flame, 
+1d4+2 rangers, desert 
+stalkers, and 1 sorcerer, 
+natural arcanist with 
+mounts and caravan
+18 NPC
+416-420 1 eldritch knight, spirit 
+avenger with mount and 
+2 peris
+18 NPC, 
+PB3
+421-424 3 aeons, bythos 19 PB2
+425-428 1 bard, rival explorer and 
+1 monk, sword savant 
+with mounts
+19 NPC
+429-432 1 bard, spellsword, 1 
+monk, improvised hurler, 
+1 Pathfinder chronicler, 
+master storycrafter, and 1 
+rogue, masked lord with 
+mounts
+19 NPC
+433-436 1 monk, ageless master 19 NPC
+437-440 1 wizard, master univer
+-
+salist
+19 NPC
+23
+441-446 1 bard, rival explorer and 
+1 wizard, master universalist with mounts
+20 NPC
+447-452 1 div, akvan 20 PB3
+453-456 1 inevitable, lhaksharut 20 PB2
+457-460 1 titan, elysian 21 PB2
+* To determine elemental type, roll 1d8 (1=airPB, 
+earthPB, firePB, icePB2, lightningPB2, magmaPB2, mudPB2, 
+waterPB2).
+** To determine mephit type, roll 1d10 (1=air, 2=dust, 
+3=earth, 4=fire, 5=ice, 6=magma, 7=ooze, 8=salt, 
+9=steam, 10=water).
+ELEMENTAL OASIS
+ENCOUNTER ELEMENTS
+ Dispositions: Visitors and residents of the elemental oasis vary widely in their dispositions, but it is a 
+popular nexus in the interplanar slave trade, so there 
+is always the risk that someone is a potential slaver. 
+Elementals and genies of opposed interests sometimes 
+break into fights in this neutral area, but in the interest of trade and diplomacy powerful visitors sometimes 
+police the behavior of less disciplined visitors and keep 
+the overall atmosphere from becoming openly hostile.
+Table 3-2: Elemental Oasis Dispositions
+d20 Encounter Elements
+1-2 Disarmed
+3-4 Disguise
+5-6 Flight
+7 Mistaken identity
+8-10 Negotiating
+11-13 Preparedness, prepared
+14-15 Preparedness, unready
+16-17 Rivalry
+18-19 Scheming
+20 Windblown
+Terrain Features: An elemental oasis is always surrounded by elemental extremes of one variety or another, but which one it is varies from place to place.
+ Building Blocks: Oasis and shifting dunes.
+Table 3-3: Elemental Oasis Terrain Features
+d20 Encounter Elements
+1-2 Copse
+3-5 Oasis
+6 Quicksand
+7 Planar vortex to an Elemental Plane. To determine plane, roll 1d4 (1=Plane of Air, 2=Plane 
+of Earth, 3=Plane of Fire, 4=Plane of Water).
+8 River
+9-10 Rubble, dense
+11-
+12
+Rubble, light
+13-
+16
+Shifting dunes
+17-
+20
+Undergrowth, heavy
+24
