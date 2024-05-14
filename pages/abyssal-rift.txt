@@ -10,21 +10,11 @@ If the rift has not completely eradicated all traces of what the region used to 
 **Typical Encounter Frequency:** 10% (01-10)
 
 ||||||~ Table 1-1: Abyssal Rift Encounters||
-||~ d% ||~ Encounter ||~ Avg.CR
-Source
-21-30 1 dog with the entropic 
-template
-1/3 PB, 
-PB2
-31-40 1 rat, dire with the fiendish template
-1/3 PB
-41-50 1 cockroach, giant with 
-the fiendish template
-1/2 PB2, 
-PB
-51-60 1 maggot, giant with the 
-entropic template
-1/2 PB2
+||~ d% ||~ Encounter ||~ Avg.CR||~ Source||
+||21-30 ||1 [[[dog]]] with the [[[entropic template]]]||1/3 ||PB, PB2||
+||31-40 ||1 [[[rat, dire]]] with the [[[fiendish template]]]||1/3|| PB||
+||41-50 ||1 [[[cockroach, giant]]] with the [[[fiendish template]]]||1/2 ||PB2, PB||
+||51-60 ||1 [[[maggot, giant]]] with the [[[entropic template]]]||1/2 ||PB2||
 61-62 1 dog, riding with the 
 fiendish template
 1 PB
