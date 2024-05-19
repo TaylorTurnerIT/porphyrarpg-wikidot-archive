@@ -1,0 +1,52 @@
+title:Eyebeast Spawn
+Eyebeast-spawn appear as weird, water-snakelike creatures with a rudimentary mouth on one end, and a functioning eye-weapon on the other. These spawn are often indicators that an adult eyebeast is nearby.
+
+##purple|**Eyebeast (CR 2)**##
+Medium [[[aberration]]]
+**Init** 11; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]]; **Notice** 11
+
+
+##purple|**Statistics**##
+**Str** 12, **Dex** 13, **Con** 14, **Int** 3, **Wis** 13, **Cha** 10
+
+
+N Medium aberration
+Init +5; senses blindsense 30 ft., darkvision 60 ft.; Perception +6
+defense
+aC 14, touch 11, fl at-footed 13
+(+1 Dex, +3 natural)
+hp 13 (2d8+4); fast healing 2
+fort +2, ref +1, will +4
+offense
+speed 10 ft., swim 20 ft.
+Melee bite +2 (1d6+1) and ranged eye ray +2 (see 
+below)
+sTaTIsTICs 
+
+base atk +1, CMb +2, CMd 13 (can’t be tripped)
+feats Improved Initiative
+skills Perception +6, Swim +9
+sQ reverse regenerate
+eColoGy
+environment marsh, underground
+organization solitary
+Treasure none
+speC. abIlITIes
+eye rays (su) An eyebeast spawn can produce a single magical ray with a range of 30 
+ft. Each ray acts as the spell cast by a 4th 
+level caster and with a save DC of 11. Th e 
+save DC is Charisma-based.
+Charm monster (Will negates)
+Disintegrate 8d6 (Fortitude partial)
+Electricity 4d6 electricity (Relfex half)
+Fear one target (Will partial)
+Finger of Death 40 points of damage (Fortitude partial)
+Flesh to Stone (Fortitude negates)
+Infl ict Moderate Wounds 2d8+4 (Will half)
+Sleep (Will negates)
+Slow (Will negates)
+Telekinesis (Will negates)
+reverse regeneration (ex) An eyebeast spawn will 
+regenerate into a dread eyebeast over a period of nine 
+weeks. Each week it gains a Hit Die, an additional eyestalk, and an additional point of fast healing. At 6 HD is 
+it Large in size and it reaches it full size at 11 HD.
