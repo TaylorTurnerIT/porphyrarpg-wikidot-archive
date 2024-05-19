@@ -17,7 +17,7 @@ Medium [[[monstrous humanoid]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 18, **Con** 14, **Int** 16, **Wis** 16, **Cha** 13
 **Base Atk** +2; **CMB** +3; **CMD** 17
-**Feats** [[[Gang Up]]], [[[Weapon Finesse]]]
+**Feats** [[[Combat Expertise]]], [[[Weapon Finesse]]]
 **Skills** [[[Athletics]]] +7, [[[Acrobatics]]] +7, [[[Intimidate]]] +7, [[[Perception]]] +9, [[[Profession]]] (weaponsmith) +4, [[[Stealth]]] +10, [[[Survival]]] +9
 **Languages** Common, Infernal, Sign Language
 ##purple|**__Ecology__**##
