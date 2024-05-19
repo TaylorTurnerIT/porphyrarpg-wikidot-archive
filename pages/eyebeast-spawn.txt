@@ -3,7 +3,7 @@ Eyebeast-spawn appear as weird, water-snakelike creatures with a rudimentary mou
 
 ##purple|**Eyebeast (CR 2)**##
 Medium [[[aberration]]]
-**Init** 11; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]]; **Notice** 11
+**Init** 15; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]]; **Notice** 16
 ##purple|**Defense**##
 **AC** 14, flat-footed 13
 (+1 Dex, +3 natural)
@@ -11,38 +11,27 @@ Medium [[[aberration]]]
 **Fort** +2, **Ref** +1; **Will** +4
 ##purple|**Offense**##
 **Speed** 10 ft., swim 20 ft.
-**Melee** bite +2 (1d6+1) and ranged eye ray +2 (see below)
+**Melee** bite +2 (1d6+1) and ranged eye ray +4 (see below)
 ##purple|**Statistics**##
 **Str** 12, **Dex** 13, **Con** 14, **Int** 3, **Wis** 13, **Cha** 10
 **Base Atk** +1; **CMB** +2; **CMD** 13
-
-
+**Feats** [[[Improved Initiative]]]
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +6
+**SQ** reverse regenerate
 ##purple|**Ecology**##
-
-
-feats Improved Initiative
-skills Perception +6, Swim +9
-sQ reverse regenerate
-eColoGy
-environment marsh, underground
-organization solitary
-Treasure none
-speC. abIlITIes
-eye rays (su) An eyebeast spawn can produce a single magical ray with a range of 30 
-ft. Each ray acts as the spell cast by a 4th 
-level caster and with a save DC of 11. Th e 
-save DC is Charisma-based.
-Charm monster (Will negates)
-Disintegrate 8d6 (Fortitude partial)
-Electricity 4d6 electricity (Relfex half)
-Fear one target (Will partial)
-Finger of Death 40 points of damage (Fortitude partial)
-Flesh to Stone (Fortitude negates)
-Infl ict Moderate Wounds 2d8+4 (Will half)
-Sleep (Will negates)
-Slow (Will negates)
-Telekinesis (Will negates)
-reverse regeneration (ex) An eyebeast spawn will 
-regenerate into a dread eyebeast over a period of nine 
-weeks. Each week it gains a Hit Die, an additional eyestalk, and an additional point of fast healing. At 6 HD is 
-it Large in size and it reaches it full size at 11 HD.
+**Environment** marsh, underground
+**Organization** solitary
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Eye Rays (Su; Cha)** An eyebeast spawn can produce a single magical ray with a range of 30 ft. Each ray acts as the spell cast by a 4th level caster and with a save DC of 11.
+* [[[Charm monster]]] (Will negates)
+* [[[Disintegrate]]] 8d6 (Fortitude partial)
+* [[[Electricity]]] 4d6 electricity (Reflex half)
+* [[[Fear]]] one target (Will partial)
+* [[[Finger of Death]]] 40 points of damage (Fort partial)
+* [[[Flesh to Stone]]] (Fort negates)
+* [[[Inflict Moderate Wounds]]] 2d8+4 (Will half)
+* [[[Sleep]]] (Fort negates)
+* [[[Slow]]] (Will negates)
+* [[[Telekinesis]]] (Will negates)
+**Reverse Regeneration (Ex)** An eyebeast spawn will regenerate into a dread eyebeast over a period of nine weeks. Each week it gains a Hit Die, an additional eyestalk, and an additional point of fast healing. At 6 HD is it Large in size and it reaches it full size at 11 HD.
