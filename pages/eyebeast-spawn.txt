@@ -4,26 +4,22 @@ Eyebeast-spawn appear as weird, water-snakelike creatures with a rudimentary mou
 ##purple|**Eyebeast (CR 2)**##
 Medium [[[aberration]]]
 **Init** 11; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]]; **Notice** 11
-
-
+##purple|**Defense**##
+**AC** 14, flat-footed 13
+(+1 Dex, +3 natural)
+**HP** 13 (2d8+4); **fast healing** 2
+**Fort** +2, **Ref** +1; **Will** +4
+##purple|**Offense**##
+**Speed** 10 ft., swim 20 ft.
+**Melee** bite +2 (1d6+1) and ranged eye ray +2 (see below)
 ##purple|**Statistics**##
 **Str** 12, **Dex** 13, **Con** 14, **Int** 3, **Wis** 13, **Cha** 10
+**Base Atk** +1; **CMB** +2; **CMD** 13
 
 
-N Medium aberration
-Init +5; senses blindsense 30 ft., darkvision 60 ft.; Perception +6
-defense
-aC 14, touch 11, fl at-footed 13
-(+1 Dex, +3 natural)
-hp 13 (2d8+4); fast healing 2
-fort +2, ref +1, will +4
-offense
-speed 10 ft., swim 20 ft.
-Melee bite +2 (1d6+1) and ranged eye ray +2 (see 
-below)
-sTaTIsTICs 
+##purple|**Ecology**##
 
-base atk +1, CMb +2, CMd 13 (can’t be tripped)
+
 feats Improved Initiative
 skills Perception +6, Swim +9
 sQ reverse regenerate
