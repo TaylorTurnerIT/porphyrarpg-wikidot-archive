@@ -5,68 +5,32 @@ title:Njuzu
 Small [[[outsider]]] ([[[elemental]]], [[[native]]], [[[water]]])
 **Init** 10; **Senses** [[[darkness]]]; **Notice** 12
 ##purple|**__Defense__**##
-**AC* 16, flat-footed 15
+**AC** 16, flat-footed 15
 (+5 natural, +1 size)
 **HP** 19 (3d10+3)
-**Immune** cold
+**Fort** +2; **Ref** +3; **Will** +5
+**DR** 5/porphyrite; **Immune** bleed, cold, critical hits, flanking, paralysis, precision damage, poison, sleep
+**Vulnerable** sonic
 ##purple|**__Offense__**##
+**Speed** 20 ft., swim 90 ft. 
+**Melee** slam +4 (1d4+1)
+**Special Attacks** [[[drench]]], [[[water mastery]]], [[[whirlwind]]] (1/day; 5-15 ft. high; 1d4+1; R-DC 12)
+**Spell-Like Abilities (CL 3rd; caster check +5)**
+* At-will—[[[speak with animal]]]
+* 2/day—[[[summon nature’s ally II]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 10, **Con** 13, **Int** 6, **Wis** 14, **Cha** 15
-**Languages** Aquan
+**Base Atk** +3; **CMB** +3; **CMD** 13
+**Feats** [[[Skill Focus]]] ([[[Deception]]], [[[Stealth]]])
+**Skills** [[[Deception]]] +11, [[[Knowledge]]] (nature) +4, [[[Perception]]] +8, [[[Stealth]]] +13
+**Languages** Aquan, Common
+**SQ** [[[change shape]]] (reptiles only, [[[beast shape I]]]) 
 ##purple|**__Ecology__**##
-##purple|**__Special Attacks__**##
+**Environment** jungle, marine, marsh, planes (Realms Within)
+**Organization** solitary or pod (2-5)
+**Treasure Value** 550 gp
 
+Njuzu are enigmatic water spirits that are given watch over rivers and waterholes, and the animals that dwell there. They appear as beautiful women composed of flowing water, swimming or sitting watching the ebb and flow of life at their particularly chosen area. If 
+strangers approach her area, a njuzu will often take an animal form, to observe their intentions. As they most prefer reptiles, especially crocodilians, they are generally appeased rather than venerated by nearby humanoid communities. Th ough not possessed of great martial ability, their connection to the water and the local fauna is strong, and their will is difficult to oppose, should one cross an njuzu. Though these elementals can summon animals to fight for them, it is often just as likely that the common animals of the area will defend them, as well. The most common interaction between njuzu and humanoid is a simple ritual for appeasement to use the water in her area, but sometimes a humanoid will ask for knowledge from an njuzu. Though they are not particularly smart, what an njuzu does know is often very old and valuable, as long as it pertains to the area the njuzu frequents. 
 
-fort +2, ref +3, will +5
-dr 5/—; Immune elemental traits
-Vulnerable sonic
-offense
-speed 20 ft., swim 90 ft.
-Melee slam +4 (1d4+1)
-special attacks drench, water mastery, whirlwind (1/
-week, 5 – 15 ft. high, 1d4+1, R-DC 12)
-spell-like abilities (CL 3rd; concentration +5)
- At-will—speak with animal
- 2/day—summon nature’s ally II
-sTaTIsTICs
-
-base atk +3; CMb +3; CMd 13
-feats Skill Focus (Bluff , Stealth)
-skills Bluff +11, Knowledge (local) +4, Perception +11, 
-Stealth +6, Swim +9
-languages Aquan, Common
-sQ change shape (reptiles only, beast shape I) 
-eColoGy
-environment aquatic, marsh, jungle, planes (inner)
-organization solitary
-Treasure standard
-Njuzu are enigmatic water spirits that are given watch 
-over rivers and waterholes, and the animals that dwell 
-there. Th ey appear as beautiful women composed of 
-fl owing water, swimming or sitting watching the ebb 
-and fl ow of life at their particularly chosen area. If 
-strangers approach her area, a njuzu will often take an 
-animal form, to observe their intentions. As they most 
-prefer reptiles, especially crocodilians, they are generally 
-appeased rather than venerated by nearby humanoid 
-communities. Th ough not possessed of great martial 
-ability, their connection to the water and the local fauna 
-is strong, and their will is diffi cult to oppose, should one 
-cross an njuzu. Th ough these elementals can summon 
-animals to fi ght for them, it is often just as likely that 
-the common animals of the area will defend them, as 
-well. Th e most common interaction between njuzu and 
-humanoid is a simple ritual for appeasement to use the 
-water in her area, but sometimes a humanoid will ask for 
-knowledge from an njuzu. Th ough they are not particularly smart, what an njuzu does know is often very old 
-and valuable, as long as it pertains to the area the njuzu 
-frequents. 
-on porphyra
-Th e njuzu on Porphyra are very primal spirits, and tied 
-closely to the land and living things-they defi ed and still 
-defy domination by Elementalism, though they are more 
-inclined to aid those of the Old Way more than religious 
-upstarts. As elemental spirits they can occupy any place 
-that suits their fancy, but seem to be drawn to oases, 
-and are honored as protectors of such in the harsh 
-Ghadab.
+The njuzu on Porphyra are very primal spirits, and tied closely to the land and living things-they defied and still defy domination by Elementalism, though they are more inclined to aid those of the Old Way more than religious upstarts. As elemental spirits they can occupy any place that suits their fancy, but seem to be drawn to oases, and are honored as protectors of such in the harsh Ghadab.
