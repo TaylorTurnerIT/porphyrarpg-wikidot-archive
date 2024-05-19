@@ -1,0 +1,30 @@
+title:Transforming Blade Sphere
+##purple|**Transforming Blade Sphere (CR 2)**##
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistic__**##
+##purple|**__Ecology__**##
+##purple|**__Special Attacks__**##
+
+N Large construct
+Init +0; Senses darkvision 60 ft., low-light vision; Perception +0
+Defense
+AC 15, touch 9, flat-footed 15
+(+6 natural, -1 size)
+hp 40 (1 HD)
+Fort +0, Ref +0, Will +0
+Defensive Abilities spikey form (1d4); Immune construct traits
+Vulnerable cold (x2)
+Offense
+Speed 40 ft.
+Melee slam +6 (1d8+10)
+Space 10 ft.; Reach 5 ft.
+Special Attacks trample (1d8+10; R-DC 17) 
+Statistics
+Str 24, Dex 10, Con —, Int —, Wis 11, Cha 1
+Base Atk +1; CMB +9; CMD 19 (can’t be tripped)
+Feat RunB
+Ecology
+Environment any
+Organization solitary
+Treasure none
