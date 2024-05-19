@@ -1,22 +1,21 @@
 title:Dragon Cuckoo
 //This small reptile is draconic in form with powerful legs, long tail, and horned head. Unlike true dragons it lacks wings and front arms.//
 
-**Dragon Cuckoo (CR 2)**
+##purple|**Dragon Cuckoo (CR 2)**##
 Small [[[dragon]]]
-
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+##purple|__Defense__##
+**AC** 14, flat-footed 12
+(+1 Dex, +2 natural, +1 size)
+**HP** 25 (3d12+6)
+**Fort** +5, **Ref** +4, **Will** +3
+**Immune** paralysis, sleep
+##purple|__Offense__##
 
 ##purple|__Statistics__##
 **Str** 14, **Dex** 12, **Con** 15, **Int** 3, **Wis** 10, **Cha** 10
 
 
-CE Small dragon
-Init +5; senses darkvision 60 ft., low-light vision; Perception +6
-defense
-aC 14, touch 12, fl at-footed 12
-(+1 Dex, +2 natural, +1 size)
-hp 25 (3d12+6)
-fort +5, ref +4, will +3
-Immune paralysis, sleep
 offense
 speed 30 ft.
 Melee bite +6 (1d6+2 plus grab), 2 claws +6 (1d4+1)
