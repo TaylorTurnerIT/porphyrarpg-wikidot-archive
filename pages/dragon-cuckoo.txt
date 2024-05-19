@@ -3,7 +3,7 @@ title:Dragon Cuckoo
 
 ##purple|**Dragon Cuckoo (CR 2)**##
 Small [[[dragon]]]
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 16
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 16
 ##purple|__Defense__##
 **AC** 14, flat-footed 12
 (+1 Dex, +2 natural, +1 size)
