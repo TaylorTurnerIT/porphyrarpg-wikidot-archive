@@ -3,7 +3,7 @@ title:Dragon Cuckoo
 
 ##purple|**Dragon Cuckoo (CR 2)**##
 Small [[[dragon]]]
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 16
 ##purple|__Defense__##
 **AC** 14, flat-footed 12
 (+1 Dex, +2 natural, +1 size)
@@ -11,62 +11,31 @@ Small [[[dragon]]]
 **Fort** +5, **Ref** +4, **Will** +3
 **Immune** paralysis, sleep
 ##purple|__Offense__##
-
+**Speed** 30 ft.
+**Melee** bite +6 (1d6+2 plus [[[grab]]]), 2 claws +6 (1d4+1)
+**Special Attacks** chew, exploding attack
 ##purple|__Statistics__##
 **Str** 14, **Dex** 12, **Con** 15, **Int** 3, **Wis** 10, **Cha** 10
+**Base Atk** +3; **CMB** +4; **CMD** 15
+**Combat Manuevers** +4 [[[grapple]]]
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Acrobatics]]] +7, [[[Perception]]] +6, [[[Stealth]]] +14
+**SQ** cocoon
+##purple|__Ecology__##
+**Environment** underground 
+**Organization** solitary or clutch (2-4)
+**Treasure Value** none
+##purple|__Special Abilities__##
+**Chew (Ex)** Dragon cuckoos are little dragons with big mouths. On a bite attack, they can attempt to grapple as a free action any creature of size Large or smaller. This often leaves the cuckoo hanging onto their foes by their teeth. 
+**Cocoon (Ex)** Dragon cuckoos can create a false eggshell cocoon around themselves. A [[[Perception]]] check (DC 15) reveals that the egg is not a true one. 
+**Exploding Attack (Ex)** Dragon cuckoos hide in their shell-like cocoon waiting for potential meals. If they are able to surprise foes they can explode out of their shells with a +4 circumstance bonus on their first attack. They leap to bite taller prey in the face.
 
+These ghastly creatures resemble a dragon hatchling, if half the mass of a hatchling was its jaws and teeth. Dragon cuckoos have thick, knotted muscles in their legs, adapted for quick, brutal jumps. Like wyverns, they lack forearms. The breathing of the cuckoo is shallow 
+and desperate, as their small lungs struggle to support their activity.
 
-offense
-speed 30 ft.
-Melee bite +6 (1d6+2 plus grab), 2 claws +6 (1d4+1)
-special attacks chew, exploding attack
-sTaTIsTICs
+Despite their name, these creatures are valued by true dragons—in fact, they were created by true dragons. Dragon cuckoos are the last line of defense for a nest of dragon eggs. They weave leathery cocoons around themselves, which appear identical to an egg. Inside 
+its cocoon, the cuckoo hibernates for months on end, waiting for something unfamiliar to disturb its false egg. When an intruder comes near it explodes outward, its massive jaws maiming and tearing away chunks of flesh until the nest is safe again. 
 
-base atk +3; CMb +4 (+8 grapple), CMd 15
-feats Improved Initiative, Skill Focus (Stealth)
-skills Acrobatics +4 (+10 to jump), Perception +6, 
-Stealth +14; racial Modifi ers +6 Acrobatics to jump
-sQ cocoon
-eColoGy
-environment underground 
-organization solitary or clutch (2-4)
-Treasure none
-speCIal abIlITIes
-Chew (ex) Dragon cuckoos are little dragons with big 
-mouths. On a bite attack, they can attempt to grapple 
-as a free action any creature of size Large or smaller. Th is 
-often leaves the cuckoo hanging onto their foes by their 
-teeth. 
-Cocoon (ex) Dragon cuckoos can create a false eggshell 
-cocoon around themselves. A Perception check (DC 15) 
-reveals that the egg is not a true one. 
-exploding attack (ex) Dragon cuckoos hide in their 
-shell-like cocoon waiting for potential meals. If they are 
-able to surprise foes they can explode out of their shells 
-with a +4 circumstance bonus on their fi rst attack. Th ey 
-leap to bite taller prey in the face.
-Th ese ghastly creatures resemble a dragon hatchling, 
-if half the mass of a hatchling was its jaws and teeth. 
-Dragon cuckoos have thick, knotted muscles in their 
-legs, adapted for quick, brutal jumps. Like wyverns, they 
-lack forearms. Th e breathing of the cuckoo is shallow 
-and desperate, as their small lungs struggle to support 
-their activity.
- Despite their name, these creatures are valued by true 
-dragons—in fact, they were created by true dragons. 
-Dragon cuckoos are the last line of defense for a nest 
-of dragon eggs. Th ey weave leathery cocoons around 
-themselves, which appear identical to an egg. Inside 
-its cocoon, the cuckoo hibernates for months on end, 
-waiting for something unfamiliar to disturb its false egg. 
-When an intruder comes near it explodes outward, its 
-massive jaws maiming and tearing away chunks of fl esh 
-until the nest is safe again. 
- When the true dragons hatch, the cuckoo slinks away 
-into the depths of the lair to lay its own sickly clutch of 
-eggs to safeguard the next generation of true dragons.
-on porphyra
-Dragon cuckoos are used extensively by the dragons 
-that lair within Purple Mountain. Th ey guard the lairs 
-of dragons long after their original habitants have been 
-slain.
+When the true dragons hatch, the cuckoo slinks away into the depths of the lair to lay its own sickly clutch of eggs to safeguard the next generation of true dragons.
+
+Dragon cuckoos are used extensively by the dragons that lair within Purple Mountain. They guard the lairs of dragons long after their original habitants have been slain.
