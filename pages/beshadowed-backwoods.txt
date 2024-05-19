@@ -109,7 +109,7 @@ The beshadowed backwoods are a region of semi-cold, densely wooded hills that se
 ||258 ||1 protean, imentesh ||10 ||PB2||
 ||259-260 ||1d6+5 worgs, winter wolves ||10|| PB||
 ||261-262 ||1d4+1 allips, 1 cleric, death priest, and 1 monk, cautious hunter||11|| PB3, NPC||
-||263 2d4 ||demons, shadow ||11|| PB||
+||263 ||2d4 demons, shadow ||11|| PB||
 ||264 ||1d4+1 denizens of Leng ||11|| PB2||
 ||265-267 ||1 devourer|| 11|| PB||
 ||268-269 ||1 graveknight ||11|| PB3||
@@ -139,36 +139,36 @@ The beshadowed backwoods are a region of semi-cold, densely wooded hills that se
 ||314-315 ||3 night hags riding 3 nightmares ||13|| PB||
 ||316-317 ||2d3 tick swarms ||13|| PB2||
 ||318-320 ||1 viper vine ||13 ||PB2||
-321-323 4d4 adepts, heretics and 1 chronicler, mad prophet 14 NPC||
-324-325 1d10+5 denizens of Leng 14 PB2||
-326-327 1 dragon, adult forest 14 PB3||
-328-329 1 dragon, adult umbral 14 PB2||
-330-331 1d4+1 moon-beasts 14 PB3||
-333-335 1 nightshade, nightwing 14 PB2||
-336-338 1 worm that walks 14 PB2||
-339-340 3d3 yithians 14 PB3||
-341-343 1d3+1 athaches 15 PB2||
-344-346 1d6+6 baykoks 15 PB3||
-347-348 1 cleric, master of undeath and 1d8+12 shadows 15 NPC, PB||
-349-350 1 dybbuk 15 PB3 ||
-351-353 1 gorynych 15 PB3 ||
-354-355 1d4+1 kytons, interlocutors 15 PB3||
-356-357 1d8+2 proteans, imenteshes 15 PB2||
-358-359 1d4 devils, bone and 1 sorcerer, diabolical charmer 15 PB, NPC||
-360 1 sorcerer, natural arcanist 15 NPC||
-361-362 1 devil, belier 16 PB2||
-363-365 1 ecorche 16 PB3||
-366-367 1 fighter, elven recluse 16 NPC||
-368-370 1d6+1 giants, taiga 16 PB2||
-371-373 1 nightshade, nightwalker 16 PB2||
-374-375 1 plasma ooze 16 PB3||
-376-378 1 shadowdancer, black ice 16 NPC||
-379-380 1d8+1 shining children 16 PB2||
-381-382 1 arcane archer, undead bane and 1 ranger, undead slayer 17 NPC||
-383-385 2 assassins, death initiates and 1 mystic theurge, death master 17 NPC||
-386-388 3 cult leaders and 1 cleric, herald of armageddon 17 GMG, NPC||
-389-390 1 eldritch knight, spirit avenger and 2 rangers, fiendslayers 17 NPC||
-391-393 1 shinigami 17 PB3 ||
+||321-323 ||4d4 adepts, heretics and 1 chronicler, mad prophet ||14|| NPC||
+||324-325 ||1d10+5 denizens of Leng ||14|| PB2||
+||326-327 ||1 dragon, adult forest ||14 ||PB3||
+||328-329 ||1 dragon, adult umbral ||14 ||PB2||
+||330-331 ||1d4+1 moon-beasts ||14|| PB3||
+||333-335 ||1 nightshade, nightwing ||14|| PB2||
+||336-338 ||1 worm that walks ||14 ||PB2||
+||339-340|| 3d3 yithians ||14|| PB3||
+||341-343 ||1d3+1 athaches|| 15|| PB2||
+||344-346 ||1d6+6 baykoks|| 15 ||PB3||
+||347-348 ||1 cleric, master of undeath and 1d8+12 shadows|| 15|| NPC, PB||
+||349-350 ||1 dybbuk|| 15|| PB3 ||
+||351-353 ||1 gorynych ||15 ||PB3 ||
+||354-355 ||1d4+1 kytons, interlocutors ||15|| PB3||
+||356-357 ||1d8+2 proteans, imenteshes ||15 ||PB2||
+||358-359|| 1d4 devils, bone and 1 sorcerer, diabolical charmer ||15|| PB, NPC||
+||360 ||1 sorcerer, natural arcanist ||15|| NPC||
+||361-362 ||1 devil, belier|| 16|| PB2||
+||363-365 ||1 ecorche ||16|| PB3||
+||366-367 ||1 fighter, elven recluse ||16|| NPC||
+||368-370 ||1d6+1 giants, taiga|| 16|| PB2||
+||371-373 ||1 nightshade, nightwalker|| 16|| PB2||
+||374-375 ||1 plasma ooze ||16 ||PB3||
+||376-378 ||1 shadowdancer, black ice|| 16|| NPC||
+||379-380 ||1d8+1 shining children ||16|| PB2||
+||381-382 ||1 arcane archer, undead bane and 1 ranger, undead slayer|| 17|| NPC||
+||383-385 ||2 assassins, death initiates and 1 mystic theurge, death master|| 17|| NPC||
+||386-388 ||3 cult leaders and 1 cleric, herald of armageddon ||17|| GMG, NPC||
+||389-390 ||1 eldritch knight, spirit avenger and 2 rangers, fiendslayers|| 17|| NPC||
+||391-393 ||1 shinigami ||17|| PB3 ||
 392-394 1d8+1 shining children and 1 wizard, cruel conjurer 17 PB2, NC||
 395-397 1 winterwight 17 PB2||
 398-400 1d12+10 yithians 17 PB3||
@@ -195,14 +195,14 @@ The beshadowed backwoods are a region of semi-cold, densely wooded hills that se
 458-460 1 nightshade, nightwave 20 PB2||
 461-464 1 cleric, priest of oblivion and 1 kyton, eremite 21 NPC, PB3||
 465-468 1 demon, vrolikai and 1 loremaster, demonologist 21 PB2, NPC||
-469-472 2 devils, immolation 21 PB2||
-473-476 1d4+1 ecorches and 1 sorcerer, arisen 21 PB3, NPC||
-477-480 1d4+2 winterwights 21 PB2||
-481-486 1 arcane archer, chaos arrow, 1 arcane trickster, god stealer, and 1 dragon disciple, ice maiden 22 NPC||
-487-493 1d8+5 devils, ice, 1 devil, immolation, and 1 fighter, infernal champion 22 PB, PB2, NPC||
-494-500 2 kytons, eremites 22 PB3||
-501-510 1d4+2 devils, immolation 23 PB2||
-511-520 1d3+2 kytons, eremites 23 PB3||
+||469-472 ||2 devils, immolation ||21|| PB2||
+||473-476 ||1d4+1 ecorches and 1 sorcerer, arisen ||21|| PB3, NPC||
+||477-480|| 1d4+2 winterwights ||21|| PB2||
+||481-486|| 1 arcane archer, chaos arrow, 1 arcane trickster, god stealer, and 1 dragon disciple, ice maiden|| 22|| NPC||
+||487-493 ||1d8+5 devils, ice, 1 devil, immolation, and 1 fighter, infernal champion ||22|| PB, PB2, NPC||
+||494-500 ||2 kytons, eremites|| 22|| PB3||
+||501-510|| 1d4+2 devils, immolation|| 23 ||PB2||
+||511-520 ||1d3+2 kytons, eremites ||23|| PB3||
 
 + BESHADOWED BACKWOODS ENCOUNTER ELEMENTS
 **Dispositions:** The creatures of the beshadowed backwoods vary widely in their dispositions, but their intentions are rarely good and they have learned that humans can be useful pawns or annoying nuisances.  The humanoid residents, on the other hand, have 
