@@ -3,7 +3,7 @@ title:Reaper Falcon
 
 ##purple|**Reaper Falcon (CR 2)**##
 Tiny [[[animal]]]
-**Init** 13; **Senses** low-light vision; **Notice** 12
+**Init** 13; **Senses** low-light vision; **Notice** 19
 ##purple|__**Defense**__##
 **AC** 15, flat-footed 12
 (+3 Dex, +2 size)
@@ -11,55 +11,23 @@ Tiny [[[animal]]]
 **Fort** +4, **Ref** +7, **Wis** +3
 ##purple|__**Offense**__##
 **Speed** 20 ft., fly 60 ft. 
-**Melee** 2 claws +8 (1d2-2), wing bone +8 (1d3-2/18-20)
-
+**Melee** 2 claws +8 (1d2-2), wing bone +8 (1d3-2/18-20 plus bleeding strike)
+**Special Attacks** bleeding strike (+1d4 bleed)
 ##purple|__**Statistics**__##
 **Str** 6, **Dex** 17, **Con** 10, **Int** 2, **Wis** 14, **Cha** 6
+**Base Atk** +3; **CMB** +4; **CMD** 15
+**Feat** [[[Flyby Attack]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +10, [[[Perception]]] +9
 ##purple|__**Ecology**__##
+**Environment** any
+**Organization** solitary, pair or family (1-2 plus 2-5 offspring)
+**Treasure Value** none
 ##purple|__**Special Attacks**__##
+**Augmented Criticals (Ex)** The wing bones of the reaper falcon are razor sharp and threaten a critical hit on a roll of 18-20.
+**Bleeding Strike (Ex)** When a reaper falcon deals a critical hit with its wing bones it deals an additional 1d4 points of bleed damage.
 
+Reaper falcons are fearless hunters. They are known for their razor sharp wing bones that can slice through any foe in their path. They know that virtually any creature can offer them a meal, though they are rarely interested in fighting for the sake of fighting. Fiercely loyal to their mates, one will always fight to the death if their mate is killed. They also make stalwart animal companions.
 
-special attacks bleeding strike (+1d4 bleed)
-sTaTIsTICs
+Reaper falcons can be found throughout Porphyra. The civilized harpies of the Birdman Mountains are known to raise and train reaper falcon both for sale to other and to assist in their own hunting. The birds are never sold to urisks as they are often mistreated to killed for sport
 
-base atk +3; CMb +4; CMd 17
-feats Flyby Attack, Weapon Finesse
-skills Fly +9, Perception +9
-eColoGy
-environment any
-organization solitary, pair or family (1-2 plus 2-5 off -
-spring)
-Treasure none
-speCIal abIlITIes
-augmented Criticals (ex) Th e wing bones of the reaper 
-falcon are razor sharp and threaten a critical hit on a roll 
-of 18-20.
-bleeding strike (ex) When a reaper falcon deals a critical hit with its wing bones it deals an additional 1d4 
-points of bleed damage.
-Reaper falcons are fearless hunters. Th ey are known for 
-their razor sharp wing bones that can slice through any 
-foe in their path. Th ey know that virtually any creature 
-can off er them a meal, though they are rarely interested 
-in fi ghting for the sake of fi ghting. Fiercely loyal to their 
-mates, one will always fi ght to the death if their mate is 
-killed. Th ey also make stalwart animal companions.
-Variant reaper falcons: Some reaper falcons possess the 
-ability to dismember an opponent on a critical hit. Mechanically any creature dealt a critical hit by the reaper 
-falcon would immediately lose 25% of their maximum 
-hit points and one limb. If the damage reduces the creature to 0 hit points or less, it is decapitated and dies instantly. Reaper falcons with the dismemberment special 
-ability cannot be trained as animal companions.
- At 5th arcane caster level, the reaper falcon can be 
-selected as an Improved Familiar.
-reaper falCon CoMpanIons
-starting statistics: size Tiny; speed 20 ft., fl y 40 ft 
-(average); attacks 2 claws (1d2); ability scores Str 6, 
-Dex 17, Con 10, Int 2, Wis 14, Cha 6; special Qualities darkvision 60 ft., low-light vision
-7th level advancement: size Small; speed fl y 60 ft 
-(average); attacks 2 claws (1d3), wing bone (1d4); ability scores Str +4, Dex -2, Con +2; special Qualities 
-augmented critical, bleeding strike
-on porphyra
-Reaper falcons can be found throughout Porphyra. Th e 
-civilized harpies of the Birdman Mountains are known 
-to raise and train reaper falcon both for sale to other and 
-to assist in their own hunting. Th e birds are never sold to 
-urisks as they are often mistreated to killed for sport
+**Variant Reaper Falcons:** Some reaper falcons possess the ability to dismember an opponent on a critical hit. Mechanically any creature dealt a critical hit by the reaper falcon would immediately lose 25% of their maximum hit points and one limb. If the damage reduces the creature to 0 hit points or less, it is decapitated and dies instantly.
