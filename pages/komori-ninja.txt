@@ -3,7 +3,7 @@ title:Komori Ninja
 
 ##purple|**Komori-ninja (CR 2)**##
 Medium [[[monstrous humanoid]]]
-**Init** 14; **Senses** [[[darkvision]]]; **Notice** 13
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 11
 (+4 Dex, +1 natural)
@@ -11,32 +11,29 @@ Medium [[[monstrous humanoid]]]
 **Fort** +3, **Ref** +7, **Will** +6
 ##purple|**__Offense__**##
 **Speed** 30 ft., fly 20 ft, glide 40 ft.
-**Melee ** wakizashi +7 (1d6+1)
-
-
+**Melee** wakizashi +7 (1d6+1/18-20)
+**Ranged** shuriken +7 (1d2+1)
+**Special Attacks** death attack (F-DC 16)
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 18, **Con** 14, **Int** 16, **Wis** 16, **Cha** 13
-
-
+**Base Atk** +2; **CMB** +3; **CMD** 17
+**Feats** [[[pack attack]]], [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +7, [[[Acrobatics]]] +7, [[[Intimidate]]] +7, [[[Perception]]] +9, [[[Profession]]] (weaponsmith) +4, [[[Stealth]]] +10, [[[Survival]]] +9
+**Languages** Common, Infernal, Sign Language
 ##purple|**__Ecology__**##
+**Environment** hills, mountains, plains
+**Organization** solitary, or clan (2-16)
+**Treasure Value**
+
 ##purple|**__Special Abilities__**##
 
 
-speed 30 ft., fl y 20 ft. (poor), glide 40 ft.
-Melee wakizashi +6 (1d6+1/19-20)
-ranged shuriken +6 (1d2+1)
-special attacks death attack (F-DC 16)
-sTaTIsTICs
 
-base atk +2; CMb +3; CMd 17 
-feats Pack Attack, Weapon Finesse
-skills Climb +7, Craft (weapons) +9, Fly +6, Intimidate 
-+7, Perception +9, Stealth +10, Survival +9
-languages Common, Infernal, Sign Language
-eColoGy
+
 environment hills, mountains, plains
 organization solitary, or clan (2-16)
 Treasure standard
+
 speCIal abIlITIes
 death attack (ex) Komori-ninja can perform a death 
 attack as if they possessed assassin prestige class levels 
