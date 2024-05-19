@@ -55,44 +55,38 @@ In addition to representing the ruins of cities that were ancient and lost befor
 ||145 ||1 cloaker ||5 ||PB||
 ||146-147 ||1d10+10 drow, common ||5|| PB||
 ||148 ||Falling block trap ||5 ||CRB||
-149-150 2 fungal crawlers 5 PB2
-151-152 1 gibbering mouther 5 PB
-153-154 1 ochre jelly 5 PB
-155-156 1d4+1 skum 5 PB
-157-158 2d4 spiders, giant 5 PB
-159 2 urdefhans 5 PB2
-160 2 violet fungi 5 PB
-161-162 1d3+2 blindheims 6 PB2
-163 1d4+2 cave fishers 6 PB
-164 2d4 chokers 6 PB
-165-166 1d4+2 dark creepers 6 PB
-167-168 1d3+1 derros 6 PB
-169-170 1 dragon, crystal (young) 6 PB2
-171-172 2 faceless stalkers 6 PB2
-173-174 1d3+1 pechs 6 PB2
-175 Russet mold, 1 patch 6 PB
-176-177 1 seugathi 6 PB2
-178-179 1 troll, rock 6 PB2
-180 Yellow mold, 1 patch 6 CRB
-181-182 1 aboleth (aquatic only) 7 PB
-183 2d4 bats, mobats 7 PB2
-184-185 1 black pudding 7 PB
-186-187 1d4+2 centipedes, giant 
-whiptail
-7 PB2
-188-189 1 charda 7 PB2
-190-192 2 cloakers 7 PB
-193-195 1d4+1 dark creepers and 
-1 dark stalker
-7 PB
-196-197 1 drider 7 PB
-198-200 1d12+8 mites and 2d3 
-cave fishers
-7 PB2, PB
-201-202 Cave-in 8 CRB
-203 1 destrachan 8 PB2
-204-205 3d4 fungal crawlers 8 PB2
-206-207 1 intellect devourer 8 PB
+||149-150 ||2 fungal crawlers ||5 ||PB2||
+||151-152 ||1 gibbering mouther ||5|| PB||
+||153-154 ||1 ochre jelly ||5 ||PB||
+||155-156 ||1d4+1 skum ||5 ||PB||
+||157-158 ||2d4 spiders, giant|| 5 ||PB||
+||159 ||2 urdefhans ||5 ||PB2||
+||160 ||2 violet fungi ||5 ||PB||
+||161-162|| 1d3+2 blindheims ||6 ||PB2||
+||163 ||1d4+2 cave fishers ||6 ||PB||
+||164 ||2d4 chokers ||6|| PB||
+||165-166 ||1d4+2 dark creepers ||6|| PB||
+||167-168 ||1d3+1 derros ||6|| PB||
+||169-170|| 1 dragon, crystal (young)|| 6|| PB2||
+||171-172 ||2 faceless stalkers ||6 ||PB2||
+||173-174 ||1d3+1 pechs ||6|| PB2||
+||175 ||Russet mold, 1 patch|| 6|| PB||
+||176-177|| 1 seugathi ||6|| PB2||
+||178-179 ||1 troll, rock ||6|| PB2||
+||180 ||Yellow mold, 1 patch ||6|| CRB||
+||181-182 ||1 aboleth (aquatic only) ||7|| PB||
+||183 ||2d4 bats, mobats ||7 ||PB2||
+||184-185 ||1 black pudding ||7 ||PB||
+||186-187 ||1d4+2 centipedes, giant whiptail||7|| PB2||
+||188-189 ||1 charda ||7 ||PB2||
+||190-192 ||2 cloakers ||7 ||PB||
+||193-195 ||1d4+1 dark creepers and 1 dark stalker||7|| PB||
+||196-197 ||1 drider ||7 ||PB||
+||198-200 ||1d12+8 mites and 2d3 cave fishers||7 ||PB2, PB||
+||201-202 ||Cave-in ||8 ||CRB||
+||203 ||1 destrachan ||8 ||PB2||
+||204-205 ||3d4 fungal crawlers ||8 ||PB2||
+||206-207 ||1 intellect devourer ||8 ||PB||
 208-209 1 naga, dark 8 PB
 210-211 1d6+4 pechs 8 PB2
 212-213 1d6+5 skum 8 PB
