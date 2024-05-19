@@ -13,21 +13,20 @@ An elemental oasis might also be located in an unusually hospitable pocket of th
 ||44-46 ||1 ifrit ||1/2 ||PB2||
 ||47-49 ||1 oread ||1/2 ||PB2||
 ||50-51 ||1 aristocrat, princess|| 1/2|| NPC||
-52-54 1 suli 1/2 PB3
-55-57 1 sylph 1/2 PB2
-58-60 1 undine 1/2 PB2
-61-62 1 elemental, Small* 1 PB/
-PB2
-63-65 2 ifrits 1 PB2
-66-68 2 oreads 1 PB2
-69-71 1 sorcerer, gem 1 NPC
-72-74 2 suli 1 PB3
-75-77 2 sylphs 1 PB2
-78-80 2 undines 1 PB2
-81-83 1 azer 2 PB2
-84-86 1 div, doru 2 PB3
-87-88 1d3+2 ifrits 2 PB2
-89-90 1 inevitable, arbiter 2 PB2
+||52-54|| 1 suli ||1/2 ||PB3||
+||55-57 ||1 sylph ||1/2 ||PB2||
+||58-60 ||1 undine ||1/2 ||PB2||
+||61-62 ||1 elemental, Small* ||1 ||PB/PB2||
+||63-65 ||2 ifrits ||1 ||PB2||
+||66-68|| 2 oreads ||1 ||PB2||
+||69-71 ||1 sorcerer, gem ||1 ||NPC||
+||72-74 ||2 suli ||1 ||PB3||
+||75-77 ||2 sylphs ||1|| PB2||
+||78-80 ||2 undines ||1 ||PB2||
+||81-83 ||1 azer ||2 ||PB2||
+||84-86 ||1 div, doru ||2 ||PB3||
+||87-88 ||1d3+2 ifrits ||2|| PB2||
+||89-90 ||1 inevitable, arbiter|| 2|| PB2||
 91-92 1 oni, spirit 2 PB3
 93-94 1d3+2 oreads 2 PB2
 95-96 1 rakshasa, raktavarna 2 PB3
