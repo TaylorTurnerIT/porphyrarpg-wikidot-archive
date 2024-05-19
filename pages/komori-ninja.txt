@@ -1,23 +1,27 @@
 title:Komori Ninja
 //Gliding on membrances between shoulder, wrist and foot, the human-like creature bears vicious eastern weapons, face concealed with a dark hood.//
 
-##purple|Komori-ninja (CR 2)##
+##purple|**Komori-ninja (CR 2)**##
 Medium [[[monstrous humanoid]]]
 **Init** 14; **Senses** [[[darkvision]]]; **Notice** 13
-##purple|__Defense__##
-
-##purple|__Offense__##
-##purple|__Statistics__##
-**Str** 12, **Dex** 18, **Con** 14, **Int** 16, **Wis** 16, **Cha** 13
-##purple|__Ecology__##
-##purple|__Special Abilities__##
-
-
-aC 15, touch 14, fl at-footed 11
+##purple|**__Defense__**##
+**AC** 15, flat-footed 11
 (+4 Dex, +1 natural)
-hp 22 (3d10+6)
-fort +3, ref +7, will +6
-offense
+**HP** 22 (3d10+6)
+**Fort** +3, **Ref** +7, **Will** +6
+##purple|**__Offense__**##
+**Speed** 30 ft., fly 20 ft, glide 40 ft.
+**Melee ** wakizashi +7 (1d6+1)
+
+
+##purple|**__Statistics__**##
+**Str** 12, **Dex** 18, **Con** 14, **Int** 16, **Wis** 16, **Cha** 13
+
+
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
+
+
 speed 30 ft., fl y 20 ft. (poor), glide 40 ft.
 Melee wakizashi +6 (1d6+1/19-20)
 ranged shuriken +6 (1d2+1)
