@@ -13,16 +13,11 @@ Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
 **Skills** [[[Intimidate]]] +2, [[[Perception]]] +2
 **SQ** bestial and intimidating, born of the land (hills), chain fighter, sacred tattoo
 **Languages** Common, Orcish
+**Combat Gear** [[[potion of cure light wounds]]], [[[potion of lesser restoration]]], [[[potion of protection from outsiders]]]; **Other Gear** mwk [[[chainmail]]], mwk [[[greataxe]]], mwk [[[sling]]] with 10 bullets, [[[climbing kit]]], 250 gp
 
-Standard Languages: Half-humans begin play speaking Common and Orcish. Half-humans with high Intelligence scores can choose from the following: Abyssal, Draconic, Giant, Gnoll, and Goblin.
-
-
-
-DEFENSE
-
-AC 15, touch 9, flat-footed 14 (+6 armor, +1 Dex, –2 rage)
-
-hp 40 (3d12+15)
+**AC** 17, flat-footed 16
+(+6 armor, +1 Dex)
+**HP** 40 (3d12+15)
 
 Fort +7, Ref +2, Will +3
 
@@ -57,5 +52,3 @@ Skills Climb +7, Intimidate +14, Perception +6, Survival +4, Swim +5
 Languages Common, Orc
 
 SQ fast movement, orc blood, weapon familiarity
-
-Combat Gearpotion of cure light wounds, potion of lesser restoration, potion of protection from good; Other Gear mwk chainmail, mwk greataxe, mwk sling with 10 bullets, climber's kit, 250 gp
