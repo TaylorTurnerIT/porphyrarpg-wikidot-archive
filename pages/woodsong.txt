@@ -21,14 +21,15 @@ Small [[[fey]]]
  At-will—[[[ghost sound]]] (W-DC 13)
 ##purple|**__Statistics__**##
 **Str** 9, **Dex** 16, **Con** 12, **Int** 10, **Wis** 16, **Cha** 16
+**Base Atk** +1; **CMB** -1; **CMD** 12
+**Feats** [[[Great Fortitude]]], [[[Skill Focus]]] (Profession [musician])
 
 **SQ** grace, immortal
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-base atk +1; CMb -1; CMd 12
-feats Skill Focus (Perform [string, wind])
+
 skills Craft (instrument) +12, Perform (string) +12, 
 Perform (wind) +12, Perception +9, Sense Motive +9, 
 Stealth +13; racial Modifi ers +6 Craft (instrument)
