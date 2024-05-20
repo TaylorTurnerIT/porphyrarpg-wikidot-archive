@@ -4,51 +4,21 @@ Female half-human barbarian 3
 Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 16
 ##purple|**__Defense__**##
-
-+1 all saves
+**AC** 17, flat-footed 16; uncanny dodge
+(+6 armor, +1 Dex)
+**HP** 40 (3d12+15)
+**Fort** +8, **Ref** -1, **Will** +3; **ACP** -4
+**Defensive Abilities** danger sense +1  (traps/surprise)
 ##purple|**__Offense__**##
-**Speed** 30 ft.
+**Speed** 30 ft.; fast movement
+**Melee** mwk greataxe +9 (1d12+7/×3)
+**Ranged** mwk sling +5 (1d4+5)
+**Special Attacks** rage (12 rounds/day), rage powers ([[[intimidating glare]]])
 ##purple|**__Statistics__**##
 **Str** 21, **Dex** 13, **Con** 18, **Int** 8, **Wis** 10, **Cha** 12
-**Skills** [[[Intimidate]]] +2, [[[Perception]]] +2
+**Base Atk** +3; **CMB** +8; **CMD** 17
+**Feats** [[[Cleave]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +7, [[[Intimidate]]] +13, [[[Perception]]] +6; **ACP** -4
 **SQ** bestial and intimidating, born of the land (hills), chain fighter, sacred tattoo
 **Languages** Common, Orcish
 **Combat Gear** [[[potion of cure light wounds]]], [[[potion of lesser restoration]]], [[[potion of protection from outsiders]]]; **Other Gear** mwk [[[chainmail]]], mwk [[[greataxe]]], mwk [[[sling]]] with 10 bullets, [[[climbing kit]]], 250 gp
-
-**AC** 17, flat-footed 16
-(+6 armor, +1 Dex)
-**HP** 40 (3d12+15)
-
-Fort +7, Ref +2, Will +3
-
-Defensive Abilities orc ferocity, trap sense +1, uncanny dodge
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk greataxe +9 (1d12+7/×3)
-
-Ranged mwk sling +5 (1d4+5)
-
-Special Attacks rage (10 rounds/day), rage powers (intimidating glare)
-
-TACTICS
-
-During Combat The barbarian uses intimidating glare each round, attacking first, then focusing her glare upon the uninjured.
-
-Base Statistics When not raging, the barbarian's statistics are AC 17, touch 11, flat-footed 16; hp 34; Fort +5, Will+1; Melee mwk greataxe +7 (1d12+4/×3); Ranged mwk sling +5 (1d4+3); Str 17, Con 14; CMB +6; Skills Climb +5, Intimidate +12, Swim +3.
-
-STATISTICS
-
-
-
-Base Atk +3; CMB +8; CMD 17
-
-Feats Intimidating Prowess, Power Attack
-
-Skills Climb +7, Intimidate +14, Perception +6, Survival +4, Swim +5
-
-Languages Common, Orc
-
-SQ fast movement, orc blood, weapon familiarity
