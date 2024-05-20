@@ -5,40 +5,26 @@ title:Asura, Tripurasuras
 Tiny [[[outsider]]] ([[[asura]]])
 **Init** 12; **Senses** [[[darkvision]]], [[[detect magic]]]; **Notice** 20
 ##purple|**__Defense__**##
+**AC** 16, flat-footed 13 
+(+2 Dex, +1 dodge, +1 insight, +2 size)
+**HP** 19 (3d10+3); [[[fast healing]]] 2
+**Fort** +4, **Ref** +5, **Will** +2, +2 vs. enchantments
+**DR** 5/[[[mawine]]]; **Immune** curse effects, disease, poison; **Resist** acid 10, electricity 10
 ##purple|**__Offense__**##
+**Speed** 20 ft.
+**Melee** sting +7 (1d4–1 plus poison)
+**Spell-Like Abilities (CL 3rd; caster check +4)
+//Constant//—[[[detect magic]]]
+//At will//—[[[feather fall]]]
+//3/day//—[[[levitate]]], [[[locate object]]], [[[spider climb]]]
+//1/week//—[[[commune]]] (6 questions, CL 12th)
 ##purple|**__Statistics__**##
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
 
-DEFENSE
-
-AC 16, touch 16, flat-footed 13 (+2 Dex, +1 dodge, +1 insight, +2 size)
-
-hp 19 (3d10+3); fast healing 2
-
-Fort +4, Ref +3, Will +5, +2 vs. enchantments
-
-DR 5/cold iron or good; Immune curse effects, disease, poison; Resist acid 10, electricity 10
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee sting +7 (1d4–1 plus poison)
-
-Spell-Like Abilities (CL 6th; concentration +7)
-
-Constant—detect magic
-
-At will—feather fall
-
-3/day—levitate, locate object, spider climb
-
-1/week—commune (6 questions, CL 12th)
-
-STATISTICS
 
 Str 8, Dex 14, Con 12, Int 13, Wis 15, Cha 13
 
