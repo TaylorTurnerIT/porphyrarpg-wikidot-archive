@@ -1,39 +1,29 @@
 title:Vampiric Thrall Giant Frog
-Vmp Thrl GIANT FROG (CR 2; XP 600)
-N Medium animal
-Init +2; Senses darkvision 60 ft., low-light vision, scent; 
-Perception +4
-DEFENSE
-AC 13, touch 12, flat-footed 11 
+##purple|**Vampiric Thrall Giant Frog (CR 2)**##
+Medium [[[animal]]]
+**Init** 2; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 14
+##purple|**__Defense__**##
+**AC** 13, flat-footed 11 
 (+2 Dex, +1 natural)
-hp 15 (2d10+4)
-Fort +5, Ref +7, Will +0
-Weakness thirst, undead essence
-OFFENSE
-Speed 30 ft., swim 30 ft.
-Melee bite +4 (1d6+3 plus grab) or tongue +4 touch 
-(grab)
-Space 5 ft.; Reach 5 ft. (15 ft. with tongue)
-Special Attacks blood drain (1d3 Con), pull (tongue, 5 
-feet), swallow whole (1d4 bludgeoning damage, AC 10, 
-1 hp), tongue
-STATISTICS
-Str 17, Dex 15, Con 14, Int 3, Wis 10, Cha 8
-Base Atk +1; CMB +3 (+7 grapple); CMD 14 (18 vs. 
-trip)
-Feats Lightning Reflexes
-Skills Acrobatics +10 (+14 jumping), Perception +4, 
-Stealth +6, Swim +11; Racial Modifiers +4 Acrobatics 
-(+8 jumping), +4 Stealth
-SQ ageless
-ECOLOGY
-Environment aquatic, marsh, underground
-Organization solitary
-Treasure none
-SPECIAL ABILITIES
-Tongue (Ex) A vampiric thrall giant frog’s tongue is a 
-primary attack with reach equal to three times the frog’s 
-normal reach. The tongue deals no damage on a hit, but 
-can be used to grab. A vampiric thrall giant frog does not 
-gain the grappled condition while using its tongue in 
-this manner.
+**HP** 15 (2d10+4)
+**Fort** +5, **Ref** +7, **Will** +0
+**Weakness** thirst, undead essence
+##purple|**__Offense__**##
+**Speed** 30 ft., swim 30 ft.
+**Melee** bite +4 (1d6+3 plus [[[grab]]]) or tongue +4 touch ([[[grab]]])
+**Space** 5 ft.; **Reach** 5 ft. (15 ft. with tongue)
+**Special Attacks** [[[blood drain]]] (1d3 Con), [[[pull]]] (tongue, 5 feet), [[[swallow whole]]] (1d4 bludgeoning damage, AC 10, 
+1 hp), [[[tongue]]]
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 15, **Con** 14, **Int** 3, **Wis** 10, **Cha** 8
+**Base Atk** +1; **CMB** +3; **CMD** 14
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Lightning Reflexes]]]
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +5
+**SQ** ageless, [[[camouflage]]]
+##purple|**__Ecology__**##
+**Environment** marine, marsh, underground
+**Organization** solitary
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Tongue (Ex)** A vampiric thrall giant frog’s tongue is a primary attack with reach equal to three times the frog’s normal reach. The tongue deals no damage on a hit, but can be used to grab. A vampiric thrall giant frog does not gain the grappled condition while using its tongue in this manner.
