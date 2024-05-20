@@ -5,19 +5,17 @@ title:Angel, Cassisian
 Small [[[outsider]]] ([[[angel]]])
 **Init** +0; **Senses** [[[darkvision]]], [[[detect creature]]] (The Horde); **Notice** 15
 **Aura** lesser protective aura
-##purple|**__Defense__**
-##purple|**__Offense__**
-##purple|**__Statistics__**
-##purple|**__Ecology__**
-##purple|**__Special Abilities__**
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
-
-AC 14, touch 11, flat-footed 14 (+3 natural, +1 size) (+2 deflection vs. evil)
-
-hp 13 (2d10+2)
-
-Fort +4, Ref +3, Will +2; +4 vs. poison; +2 resistance vs. evil
+**AC** 14, flat-footed 14; +2 deflection vs. The Horde
+(+3 natural, +1 size) 
+**HP** 13 (2d10+2)
+**Fort** +4, **Ref** +3, Will +2; +4 vs. poison; +2 resistance vs. evil
 
 DR 5/cold iron or evil; Immune acid, cold, petrification; Resist electricity 10, fire 10
 
