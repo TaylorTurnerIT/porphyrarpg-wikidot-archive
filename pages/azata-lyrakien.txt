@@ -5,62 +5,41 @@ title:Azata Lyrakien
 Tiny [[[outsider]]] ([[[azata]]])
 **Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Horde]]]), [[[detect magic]]]; **Notice**19
 ##purple|__**Defense**__##
-
-##purple|__**Offense**__##
-##purple|__**Statistics**__##
-##purple|__**Ecology**__##
-##purple|__**Special Abilities**__##
-
-
-
 **AC** 16, flat-footed 12 
 (+4 Dex, +2 size)
 **HP** 19 (3d10+3)
 **Fort** +2, **Ref** +7, **Will** +6
+**DR** 5/[[[geranite]]]; **Immune** electricity, petrification; **Resist** cold 10, fire 10
+##purple|__**Offense**__##
+**Speed** 30 ft., fly 80 ft.
+**Melee** slam +2 (1d2–3)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** starlight blast
+**Spell-Like Abilities** (CL 3rd; caster check +8)
+//Constant//—[[[detect creature]]], [[[detect magic]]], [[[freedom of movement]]]
+//At will//—[[[dancing lights]]], [[[daze]]] (W-DC 15), [[[summon instrument]]], [[[ventriloquism]]] (Wd-DC 16)
+//1/day//—[[[cure light wounds]]], [[[lesser confusion]]] (W-DC 16), silent image (Wd-DC 16)
+//1/week//—[[[commune]]] (6 questions, CL 12th)
+##purple|__**Statistics**__##
 
-DR 5/evil; Immune electricity, petrification; Resist cold 10, fire 10
+##purple|__**Ecology**__##
+**Environment** Realms Beyond ([[[Isle of Fortune]]])
+**Organization** solitary, band (2–5), or company (6–24)
+**Treasure Value** none
+##purple|__**Special Abilities**__##
 
-OFFENSE
-
-Speed 30 ft., fly 80 ft. (perfect)
-
-Melee slam +2 (1d2–3)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Special Attacks starlight blast
-
-Spell-Like Abilities (CL 3rd; concentration +8)
-
-Constant—detect evil, detect magic, freedom of movement
-
-At will—dancing lights, daze (DC 15), summon instrument, ventriloquism (DC 16)
-
-1/day—cure light wounds, lesser confusion (DC 16), silent image (DC 16)
-
-1/week—commune (6 questions, CL 12th)
-
-STATISTICS
 
 Str 5, Dex 19, Con 12, Int 14, Wis 17, Cha 20
-
 Base Atk +3; CMB +5; CMD 12
-
 Feats Agile Maneuvers, Improved Initiative
-
 Skills Acrobatics +10, Bluff +11, Diplomacy +11, Fly +16, Knowledge (any one) +8, Perception +9, Perform (any one) +11, Spellcraft +5, Stealth +18
 
 Languages Celestial, Draconic, Infernal; truespeech
 
 SQ traveler's friend
 
-ECOLOGY
 
-Environment any (Elysium)
 
-Organization solitary, band (2–5), or company (6–24)
-
-Treasure none
 
 SPECIAL ABILITIES
 
