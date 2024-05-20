@@ -1,0 +1,69 @@
+title:Woodsong
+//This is a small humanoid with green-blue skin, shaggy lavender hair and green eyes. Its every movement produces a pleasing sound.//
+
+##purple|**Woodsong (CR 2)**##
+Small [[[fey]]]
+**Init** 13; **Senses** [[[greensight]]] 60 ft., [[[low-light vision]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 16, flat-footed 13
+(+2 armor, +3 Dex, +1 size)
+**HP** 22 (3d6+12)
+**Fort** +2, **Ref** +6, **Will** +6
+**Immune** sonic
+##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** shortsword +4 (1d4-1/19-20)
+**Ranged** sling +8 (1d3)
+**Special Attacks** discordant noise (3/day; F-DC 14)
+**Spell-Like Abilities (CL 3rd; caster check +6)
+ 1/day—[[[comprehend languages]]]
+ 3/day—[[[lullaby]]] (W-DC 13), [[[summon instrument]]]
+ At-will—[[[ghost sound]]] (W-DC 13)
+##purple|**__Statistics__**##
+**Str** 9, **Dex** 16, **Con** 12, **Int** 10, **Wis** 16, **Cha** 16
+
+**SQ** grace, immortal
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
+
+
+base atk +1; CMb -1; CMd 12
+feats Skill Focus (Perform [string, wind])
+skills Craft (instrument) +12, Perform (string) +12, 
+Perform (wind) +12, Perception +9, Sense Motive +9, 
+Stealth +13; racial Modifi ers +6 Craft (instrument)
+languages Common, Sylvan
+sQ bardic attunement, never silent
+eColoGy
+environment forest, plains
+organization solitary
+Treasure standard
+speCIal abIlITIes
+bardic attunment (su) A woodsong that chooses to become a travelling companion of a bard grants that bard 
+a +2 bonus to its caster level to determine spell eff ects 
+an a +4 competence bonus on Perform checks when the 
+woodsong is within 60 ft.
+discordant noise (su: Th ree times per day, as a full 
+action, a woodsong can emit a horrid cacophony of 
+sound. All creatues (non-woodsongs) within 20 feet 
+must make a Fortitude save (DC 14) or take 3d6 points 
+of sonic damage, are deafened for 1d6 rounds, and 
+stunned for 1d4 rounds; those who make the save take 
+1d6 points of sonic damage and are stunned for one 
+round. Th e save DC is Charisma-based.
+never silent (su) Th e woodsong cannot move silently 
+(magical silence will negate this ability). Any Perception check to hear a woodsong gains a +6 circumstance 
+bonus. 
+Woodsongs are fey with a particular affi nity for music 
+of all types. Th ey cannot move without making noise; 
+the simplest fl ick of a fi nger or shake of a head gives off 
+a short refrain. Th ey enjoy making music among themselves and are masters of instrument manufacture. Many 
+of them spend some time away from their own kind, 
+wandering the woods nearer to human and elven settlements, in order to learn of new types of music or to fi nd 
+a musician to patronise. Th ey will welcome visitors who 
+come in peace, especially those who have any musical talent. Woodsongs generally get on very well; with, 
+humans, elves, gnomes and halfl ings. Th ey consider 
+dwarves to be tolerable and strongly distrust half-orcs.
+on porphyra
+Woodsongs are found to the north in the Great Green in 
+considerable numbers, and several colonies have emigrated to Rotwald in Th e Middle Kingdoms
