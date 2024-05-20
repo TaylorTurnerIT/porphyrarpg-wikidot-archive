@@ -7,6 +7,11 @@ If an NPC is intended to be a longstanding able companion to the heroes or a sig
 
 • Able companions always use the default array for their statistics.
 • Able companions start with 1/3 the wealth as PCs for levels above 1st level.
+**Sample Able Companion NPCs**
+[[module ListPages category="*" order="title" perPage="250" tags="competent-npc" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 -----
 **2) Transitory Characters**
 If an NPC is intended to only support or interact with characters for a short period of time then you do not need to develop a full statistics block for the NPC. Instead we focus instead on the key role of the NPC and concentrate on those important aspects.
