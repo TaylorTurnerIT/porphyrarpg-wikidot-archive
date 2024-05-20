@@ -1,8 +1,9 @@
 title:Azata
 **Azata Subtype:** Azatas are a race of celestials native to the Isle of Fortune. An azata possesses the following traits (unless otherwise noted in a creature's entry):
 
+* **Saves:** Good Ref/Will
 * **DR:** [[[geranite]]]
-* **Immune:** electricity, petrification
+* **Immune:** electricity, certification
 * **Resist:** cold 10, fire 10
 * **Languages:** Celestial, Draconic, Infernal; truespeech
 * **Spells (Cha):** Azatas often cast spells as a cleric of their Hit Dice. Their spell list includes all simple, positive energy, healing, enchantment, conjuration, and transmutations spells.
