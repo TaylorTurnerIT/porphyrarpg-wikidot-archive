@@ -5,21 +5,18 @@ title:Archon, Harbinger
 Tiny [[[outsider]]] ([[[archon]]])
 **Init** 16; **Senses** [[[darkvision]]], [[[detect creature]]] (The Disorder); **Notice** 17
 ##purple|**__Defense__**##
+**AC** 16, flat-footed 13 
+(+2 Dex, +1 dodge, +1 natural, +2 size)
+**HP** 16 (3d10)
+**Fort** +3, Ref +3, **Will** +4; +4 vs. poison
+**DR** 5/[[[mawine]]]; **Immune** electricity, petrification
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-DEFENSE
 
-AC 16, touch 15, flat-footed 13 (+2 Dex, +1 dodge, +1 natural, +2 size)
-
-hp 16 (3d10)
-
-Fort +1, Ref +5, Will +4; +4 vs. poison
-
-DR 5/evil; Immune electricity, petrification
 
 OFFENSE
 
