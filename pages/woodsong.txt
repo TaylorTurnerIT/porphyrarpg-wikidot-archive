@@ -8,7 +8,7 @@ Small [[[fey]]]
 **AC** 16, flat-footed 13
 (+2 armor, +3 Dex, +1 size)
 **HP** 22 (3d6+12)
-**Fort** +2, **Ref** +6, **Will** +6
+**Fort** +4, **Ref** +6, **Will** +6
 **Immune** sonic
 ##purple|**__Offense__**##
 **Speed** 30 ft.
@@ -23,22 +23,16 @@ Small [[[fey]]]
 **Str** 9, **Dex** 16, **Con** 12, **Int** 10, **Wis** 16, **Cha** 16
 **Base Atk** +1; **CMB** -1; **CMD** 12
 **Feats** [[[Great Fortitude]]], [[[Skill Focus]]] (Profession [musician])
-
-**SQ** grace, immortal
+**Skills** [[[Diplomacy]]] +9, [[[Knowledge]]] (nature) +6, [[[Profession]]] (musician) +12, [[[Perception]]] +9, [[[Sense Motive]]] +9, [[[Stealth]]] +13
+**Languages** Common, Sylvan
+**SQ** bardic attunement, grace, immortal, never silent
 ##purple|**__Ecology__**##
+**Environment** forest, plains
+**Organization** solitary
+**Treasure Value** 550 gp
 ##purple|**__Special Abilities__**##
 
 
-
-skills Craft (instrument) +12, Perform (string) +12, 
-Perform (wind) +12, Perception +9, Sense Motive +9, 
-Stealth +13; racial Modifi ers +6 Craft (instrument)
-languages Common, Sylvan
-sQ bardic attunement, never silent
-eColoGy
-environment forest, plains
-organization solitary
-Treasure standard
 speCIal abIlITIes
 bardic attunment (su) A woodsong that chooses to become a travelling companion of a bard grants that bard 
 a +2 bonus to its caster level to determine spell eff ects 
