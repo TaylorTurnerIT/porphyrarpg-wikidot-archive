@@ -13,22 +13,19 @@ Tiny [[[outsider]]] ([[[asura]]])
 ##purple|**__Offense__**##
 **Speed** 20 ft.
 **Melee** sting +7 (1d4–1 plus poison)
-**Spell-Like Abilities (CL 3rd; caster check +4)
+**Spell-Like Abilities (CL 3rd; caster check +4)**
 //Constant//—[[[detect magic]]]
 //At will//—[[[feather fall]]]
 //3/day//—[[[levitate]]], [[[locate object]]], [[[spider climb]]]
 //1/week//—[[[commune]]] (6 questions, CL 12th)
 ##purple|**__Statistics__**##
-
+**Str** 8, **Dex** 14, **Con** 12, **Int** 13, **Wis** 15, **Cha** 13
+**Base Atk** +3; **CMB** +3; **CMD** 14
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
 
-
-Str 8, Dex 14, Con 12, Int 13, Wis 15, Cha 13
-
-Base Atk +3; CMB +3; CMD 14
 
 Feats Dodge, Weapon Finesse
 
