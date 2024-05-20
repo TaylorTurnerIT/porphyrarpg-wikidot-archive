@@ -5,34 +5,21 @@ Large [[[construct]]]
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 15
 (+6 natural, -1 size)
-
-
+**HP** 65 (1d10+60)
+**Fort** +0; **Ref** +0, **Will** +0
+**Defensive Abilities** spikey form (1d4); **Immune** construct traits
+**Vulnerable** cold (x2)
 ##purple|**__Offense__**##
+**Speed** 40 ft.
+**Melee** slam +6 (1d8+10)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** trample (1d8+10; R-DC 17) 
 ##purple|**__Statistic__**##
 **Str** 24, **Dex** 10, **Con** —, **Int** —, **Wis** 11, **Cha** 1
-
+**Base Atk** +1; **CMB** +9; **CMD** 19 (can’t be tripped)
+**Feat** [[[Run]]]^^B^^
 **SQ** hardy
 ##purple|**__Ecology__**##
-##purple|**__Special Attacks__**##
-
-
-Init +0; Senses darkvision 60 ft., low-light vision; Perception +0
-Defense
-AC 15, touch 9, flat-footed 15
-(+6 natural, -1 size)
-hp 40 (1 HD)
-Fort +0, Ref +0, Will +0
-Defensive Abilities spikey form (1d4); Immune construct traits
-Vulnerable cold (x2)
-Offense
-Speed 40 ft.
-Melee slam +6 (1d8+10)
-Space 10 ft.; Reach 5 ft.
-Special Attacks trample (1d8+10; R-DC 17) 
-Statistics
-Base Atk +1; CMB +9; CMD 19 (can’t be tripped)
-Feat RunB
-Ecology
-Environment any
-Organization solitary
-Treasure none
+**Environment** any
+**Organization** solitary
+**Treasure Value** none
