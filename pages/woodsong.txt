@@ -31,34 +31,10 @@ Small [[[fey]]]
 **Organization** solitary
 **Treasure Value** 550 gp
 ##purple|**__Special Abilities__**##
+**Bardic Attunment (Su)** A woodsong that chooses to become a travelling companion of a bard grants that bard a +2 bonus to its caster level to determine music effects an a +4 competence bonus on [[[Profession]]] (musician) checks when the woodsong is within 60 ft.
+**Discordant Noise (Su; sonic; Cha)** Three times per day, as a full action, a woodsong can emit a horrid cacophony of sound. All creatues (non-woodsongs) within 20 feet must make a Fortitude save (DC 14) or take 3d6 points of sonic damage, are deafened for 1d6 rounds, and stunned for 1d4 rounds; those who make the save take 1d6 points of sonic damage and are stunned for one round.
+**Never Silent (Su)** The woodsong cannot move silently (magical silence will negate this ability). Any [[[Perception]]] check to hear a woodsong gains a +6 circumstance bonus. 
 
+Woodsongs are fey with a particular affinity for music of all types. They cannot move without making noise; the simplest flick of a finger or shake of a head gives off a short refrain. They enjoy making music among themselves and are masters of instrument manufacture. Many of them spend some time away from their own kind, wandering the woods nearer to human and elven settlements, in order to learn of new types of music or to find a musician to patronise. They will welcome visitors who come in peace, especially those who have any musical talent. Woodsongs generally get on very well; with, humans, elves, gnomes and halfl ngs. They consider dwarves to be tolerable and strongly distrust half-orcs.
 
-speCIal abIlITIes
-bardic attunment (su) A woodsong that chooses to become a travelling companion of a bard grants that bard 
-a +2 bonus to its caster level to determine spell eff ects 
-an a +4 competence bonus on Perform checks when the 
-woodsong is within 60 ft.
-discordant noise (su: Th ree times per day, as a full 
-action, a woodsong can emit a horrid cacophony of 
-sound. All creatues (non-woodsongs) within 20 feet 
-must make a Fortitude save (DC 14) or take 3d6 points 
-of sonic damage, are deafened for 1d6 rounds, and 
-stunned for 1d4 rounds; those who make the save take 
-1d6 points of sonic damage and are stunned for one 
-round. Th e save DC is Charisma-based.
-never silent (su) Th e woodsong cannot move silently 
-(magical silence will negate this ability). Any Perception check to hear a woodsong gains a +6 circumstance 
-bonus. 
-Woodsongs are fey with a particular affi nity for music 
-of all types. Th ey cannot move without making noise; 
-the simplest fl ick of a fi nger or shake of a head gives off 
-a short refrain. Th ey enjoy making music among themselves and are masters of instrument manufacture. Many 
-of them spend some time away from their own kind, 
-wandering the woods nearer to human and elven settlements, in order to learn of new types of music or to fi nd 
-a musician to patronise. Th ey will welcome visitors who 
-come in peace, especially those who have any musical talent. Woodsongs generally get on very well; with, 
-humans, elves, gnomes and halfl ings. Th ey consider 
-dwarves to be tolerable and strongly distrust half-orcs.
-on porphyra
-Woodsongs are found to the north in the Great Green in 
-considerable numbers, and several colonies have emigrated to Rotwald in Th e Middle Kingdoms
+Woodsongs are found to the north in the Great Green in considerable numbers, and several colonies have emigrated to Rotwald in Th e Middle Kingdoms
