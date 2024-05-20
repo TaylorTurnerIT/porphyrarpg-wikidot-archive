@@ -2,34 +2,28 @@ title:Battle Mage, Elf Wizard 3
 ##purple|**Battle Mage, Elf Wizard 3 (CR 2)**##
 Male elf wizard generalist 3
 Medium humanoid (elf)
-**Senses** [[[low-light vision]]]
-
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 12
 ##purple|**__Defense__**##
+
+
+
+
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-**Spells Prepared (CL 3rd; caster check +8)
+**Spells Prepared (CL 3rd; caster check +8)**
 
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 12, **Int** 17, **Wis** 10, **Cha** 8
+**Skills** +1 [[[Knowledge]]] (arcana), +2 [[[Perception]]], +1 [[[Spellcraft]]]
+**SQ** keen senses, magic focus, magical training, sociable, weapon training
+**Languages** Common, Draconic, Elven, Orc, Sylvan
+**Combat Gear** [[[potion of cure moderate wounds]]], [[[scroll of glitterdust]]], [[[scroll of invisibility]]], [[[scroll of magic weapon]]], [[[scrolls of mirror image]]] (2), [[[scroll of obscuring mist]]], [[[scroll of protection from outsiders]]], [[[scroll of scorching ray]]], [[[wand of mage armor]]] (20 charges); **Other Gear** masterwork longbow with 20 arrows, masterwork rapier, [[[spellbook]]], 113 gp
 
-**SQ** magic focus
-
-
-Dreamspeaker: A few elves have the ability to tap into the power of sleep, dreams, and prescient reverie. Elves with this racial trait add +1 to the saving throw DCs of spells of the divination school and sleep effects they cast. In addition, elves with Charisma scores of 15 or higher may use dream once per day as a spell-like ability (caster level is equal to the elf ’s character level).
-Keen Senses: Elves receive a +2 racial bonus on Perception checks.
-Magical Training: Elves receive a +1 racial bonus on Knowledge (arcana) checks and Spellcraft checks.
-Sociable: When elves attempt to change a creature’s attitude with a Diplomacy check and fail by 5 or more, they can try to influence the creature a second time even if 24 hours have not passed.
-Weapon Training: Elves are proficienct with all bow and treat any weapon with the word “elven” in its name as a martial weapon.
-Standard Languages: Elves begin play speaking Common and Elven. Elves with high Intelligence scores can choose from the following: Celestial, Draconic, Gnoll, Goblin, Orc, Orcam, and Sylvan.
+These mercenary wizards are able to fill many roles, and demand a high fee for their versatility.
 
 
-BATTLE MAGECR 2
 
-XP 600
 
-Elf wizard 3
-
-NE Medium humanoid (elf)
 
 Init +2; Senses low-light vision; Perception +5
 
@@ -79,10 +73,6 @@ Feats Combat Casting, Point-Blank Shot, Scribe Scroll
 
 Skills Acrobatics +4, Climb +2, Knowledge (arcana) +9, Knowledge (history) +7, Perception +5, Spellcraft +9 (+11 to identify magic item properties), Stealth +4
 
-Languages Common, Draconic, Elven, Orc, Sylvan
+
 
 SQ arcane bond (rapier), elven magic, weapon familiarity
-
-Combat Gearpotion of cure moderate wounds, scroll of glitterdust, scroll of invisibility, scroll of magic weapon, scrolls of mirror image (2), scroll of obscuring mist, scroll of protection from evil, scroll of scorching ray, wand of mage armor (20 charges); Other Gear masterwork longbow with 20 arrows, masterwork rapier, spellbook, 113 gp
-
-These mercenary wizards are able to fill many roles, and demand a high fee for their versatility.
