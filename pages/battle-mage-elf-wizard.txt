@@ -2,23 +2,19 @@ title:Battle Mage, Elf Wizard 3
 ##purple|**Battle Mage, Elf Wizard 3 (CR 2)**##
 Male elf wizard generalist 3
 Medium humanoid (elf)
+**Senses** [[[low-light vision]]]
 
 ##purple|**__Defense__**##
 ##purple|**__Offense__**##
+**Speed** 30 ft. 
+**Spells Prepared (CL 3rd; caster check +8)
+
 ##purple|**__Statistics__**##
+**Str** 12, **Dex** 15, **Con** 12, **Int** 17, **Wis** 10, **Cha** 8
+
+**SQ** magic focus
 
 
-
-
-Elf Racial Characteristics
-Elves are defined by their class levels—they do not possess racial Hit Dice. All elves have the following racial characteristics.
-
-+2 Dexterity, +2 Intelligence, –2 Constitution: Elves are nimble, both in body and mind, but their form is frail.
-Elf Blood: Elves are humanoids with the elf subtype.
-Medium: Elves are Medium creatures and receive no bonuses or penalties due to their size.
-Normal Speed: Elves have a base speed of 30 feet.
-Low-Light Vision: Elves can see twice as far as humans in conditions of dim light.
-Magic Focus: Elven families have long traditions for producing spellcasters that they raise their children with the assumption that each is destined to be a powerful magic-user. Elves gain a +2 racial bonus on caster checks and add spells with the elven descriptor to their spell list.
 Dreamspeaker: A few elves have the ability to tap into the power of sleep, dreams, and prescient reverie. Elves with this racial trait add +1 to the saving throw DCs of spells of the divination school and sleep effects they cast. In addition, elves with Charisma scores of 15 or higher may use dream once per day as a spell-like ability (caster level is equal to the elf ’s character level).
 Keen Senses: Elves receive a +2 racial bonus on Perception checks.
 Magical Training: Elves receive a +1 racial bonus on Knowledge (arcana) checks and Spellcraft checks.
@@ -75,7 +71,7 @@ Base Statistics Without mage armor, the wizard's statistics are AC 12, touch 12,
 
 STATISTICS
 
-Str 12, Dex 15, Con 12, Int 17, Wis 10, Cha 8
+
 
 Base Atk +1; CMB +2; CMD 14
 
