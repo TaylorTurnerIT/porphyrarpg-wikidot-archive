@@ -2,22 +2,20 @@ title:Agathion, Silvanshee
 //This black cat has gray stripes, violet eyes, and an unusual white blaze on its chest.//
 
 ##purple|**Agathion, Silvanshee (CR 2)**##
+Tiny [[[outsider]]] ([[[agathion]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 20
+##purple|**__Defense__**##
+**AC** 15, flat-footed 13; **SR** 16 
+(+2 Dex, +1 natural, +2 size)
+**HP** 13 (2d10+2)
+**Fort** +5, **Ref** +6, **Will** +2; +4 vs. poison
+**DR** 5/hellstone; **Immune** electricity, petrification; **Resist** cold 10, sonic 10
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
-
-NG Tiny outsider (agathion, extraplanar, good)
-
-Init +6; Senses darkvision 60 ft., low-light vision; Perception +10
-
-DEFENSE
-
-AC 15, touch 14, flat-footed 13 (+2 Dex, +1 natural, +2 size)
-
-hp 13 (2d10+2)
-
-Fort +5, Ref +6, Will +2; +4 vs. poison
-
-DR 5/evil or silver; Immune electricity, petrification; Resist cold 10, sonic 10; SR 13
 
 OFFENSE
 
