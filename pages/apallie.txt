@@ -9,7 +9,7 @@ Small [[[ooze]]]
 (+2 Dex, +2 natural, +1 size)
 **HP** 22 (4d8+4)
 **Fort** +5, **Ref** +3, **Will** +2
-**Defensive Abilities** [[[[amorphous]]]; **Immune** ooze traits
+**Defensive Abilities** [[[amorphous]]]; **Immune** ooze traits
 **Weaknesses** sun allergy
 ##purple|**__Offense__**##
 **Speed** 20 ft., climb 20 ft.
@@ -23,21 +23,11 @@ Small [[[ooze]]]
 **Skills** [[[Deception]]] +7, [[[Perception]]] +5, [[[Stealth]]] +10
 **Languages** Common, Sylvan
 ##purple|**__Ecology__**##
-
+**Environment** any 
+**Organization** solitary, pair, or colony (4-12)
+**Treasure Value** 4d6 gp
 ##purple|**__Special Abilities__**##
-
-
-ECOLOGY
-
-Environment any temperate
-
-Organization solitary, pair, or colony (4-12)
-
-Treasure incidental
-
-SPECIAL ABILITIES
-
-Sun Allergy (Su) The sun's light automatically dispels an apallie's alter self spell-like ability.
+**Sun Allergy (Su)** The sun's light automatically dispels an apallie's [[[alter self]]] spell-like ability.
 
 Most oozes are mindless, existing only to consume. Even those rare oozes that do possess intelligence still tend to prefer the consumption of other creatures over their company. Occasionally, however, an ooze in the presence of a powerful psychic spellcaster becomes infused with some measure of both sentience and personhood, and yearns to join the company of civilized beings. When a spellcaster completes a particularly stressful ritual or powerful mental feat in close proximity to the right mixture of primordial slimes that make up a nascent ooze, a piece of the spellcaster's mind breaks off and infuses the ooze, creating a being called an apallie.
 
