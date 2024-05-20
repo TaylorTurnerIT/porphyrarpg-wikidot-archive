@@ -5,13 +5,16 @@ Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 16
 ##purple|**__Defense__**##
 
++1 all saves
 ##purple|**__Offense__**##
+**Speed** 30 ft.
 ##purple|**__Statistics__**##
 **Str** 21, **Dex** 13, **Con** 18, **Int** 8, **Wis** 10, **Cha** 12
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
+**Skills** [[[Intimidate]]] +2, [[[Perception]]] +2
+**SQ** bestial and intimidating, born of the land (hills), chain fighter, sacred tattoo
+**Languages** Common, Orcish
 
-
+Standard Languages: Half-humans begin play speaking Common and Orcish. Half-humans with high Intelligence scores can choose from the following: Abyssal, Draconic, Giant, Gnoll, and Goblin.
 
 
 
