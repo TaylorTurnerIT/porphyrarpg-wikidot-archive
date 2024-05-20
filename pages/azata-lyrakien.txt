@@ -3,8 +3,9 @@ title:Azata Lyrakien
 
 ##purple|**Azata, Lyrakien (CR 2)**##
 Tiny [[[outsider]]] ([[[azata]]])
-**Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]] (The Horder), [[[detect magic]]]; **Notice**19
+**Init** 18; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Horde]]]), [[[detect magic]]]; **Notice**19
 ##purple|__**Defense**__##
+
 ##purple|__**Offense**__##
 ##purple|__**Statistics**__##
 ##purple|__**Ecology**__##
@@ -12,13 +13,10 @@ Tiny [[[outsider]]] ([[[azata]]])
 
 
 
-DEFENSE
-
-AC 16, touch 16, flat-footed 12 (+4 Dex, +2 size)
-
-hp 19 (3d10+3)
-
-Fort +2, Ref +7, Will +6
+**AC** 16, flat-footed 12 
+(+4 Dex, +2 size)
+**HP** 19 (3d10+3)
+**Fort** +2, **Ref** +7, **Will** +6
 
 DR 5/evil; Immune electricity, petrification; Resist cold 10, fire 10
 
