@@ -6,36 +6,24 @@ Small [[[outsider]]] ([[[angel]]])
 **Init** +0; **Senses** [[[darkvision]]], [[[detect creature]]] (The Horde); **Notice** 15
 **Aura** lesser protective aura
 ##purple|**__Defense__**##
-##purple|**__Offense__**##
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
 **AC** 14, flat-footed 14; +2 deflection vs. The Horde
 (+3 natural, +1 size) 
 **HP** 13 (2d10+2)
-**Fort** +4, **Ref** +3, Will +2; +4 vs. poison; +2 resistance vs. evil
+**Fort** +4, **Ref** +3, **Will** +2; +4 vs. poison; +2 resistance vs. The Horde
+**DR** 5/[[[hellstone]]]; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
+##purple|**__Offense__**##
+**Speed** fly 60 ft.
+**Melee** slam –1 (1d3–4)
+**Special Attacks** [[[breath weapon]]] (15-ft. line, 1d6 cold or 1d6 radiant, R-DC 12 half, usable every 1d4 rounds)
+**Spell-Like Abilities** (CL 3rd; caster check +3)
+Constant—[[[detect creature]]] (The Horde), [[[know direction]]]
+1/day—[[[aid]]], [[[daylight]]]
+1/week—[[[commune]]] (six questions, CL 12th)
+##purple|**__Statistics__**##
 
-DR 5/cold iron or evil; Immune acid, cold, petrification; Resist electricity 10, fire 10
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-OFFENSE
-
-Speed fly 60 ft. (perfect)
-
-Melee slam –1 (1d3–4)
-
-Special Attacks breath weapon (15-ft. line, 1d6 cold or 1d6 fire, Reflex DC 12 half, usable every 1d4 rounds)
-
-Spell-Like Abilities (CL 3rd; concentration +3)
-
-Constant—detect evil, know direction
-
-1/day—aid, daylight
-
-1/week—commune (six questions, CL 12th)
-
-STATISTICS
 
 Str 3, Dex 11, Con 12, Int 6, Wis 11, Cha 10
 
