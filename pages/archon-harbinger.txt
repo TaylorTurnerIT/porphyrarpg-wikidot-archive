@@ -11,6 +11,16 @@ Tiny [[[outsider]]] ([[[archon]]])
 **Fort** +3, Ref +3, **Will** +4; +4 vs. poison
 **DR** 5/[[[mawine]]]; **Immune** electricity, petrification
 ##purple|**__Offense__**##
+**Speed** fly 50 ft.
+**Melee** 3 blades +4 (1d4–1)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** wrath
+**Spell-Like Abilities** (CL 3th; caster check +4)
+//Constant//—[[[detect creature]]] ([[[The Disorder]]])
+//At will//—[[[dancing lights]]] (duration lasts until dismissed)
+//3/day//—[[[cure light wounds]]], [[[protection from outsiders]]]
+//1/week//—[[[commune]]] (CL 12th, 6 questions)
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
@@ -18,25 +28,6 @@ Tiny [[[outsider]]] ([[[archon]]])
 
 
 
-OFFENSE
-
-Speed fly 50 ft. (perfect)
-
-Melee 3 blades +4 (1d4–1)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Special Attacks wrath
-
-Spell-Like Abilities (CL 6th; concentration +7)
-
-Constant—detect evil
-
-At will—dancing lights (duration lasts until dismissed)
-
-3/day—cure light wounds, protection from evil
-
-1/week—commune (CL 12th, 6 questions)
 
 STATISTICS
 
