@@ -2,7 +2,7 @@ title:Burglar, Human Rogue 3
 ##purple|**Burglar (CR 2)**##
 Male human (Skandari) rogue 3
 Medium [[[humanoid]]] ([[[human]]])
-**Init** 13; **Notice** 19
+**Init** 13; **Notice** 19 (20 traps)
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 12 
 (+2 armor, +3 Dex)
@@ -17,27 +17,16 @@ Medium [[[humanoid]]] ([[[human]]])
 ##purple|**__Statistics__**##
 **Str** 13, **Dex** 17, **Con** 12, **Int** 14, **Wis** 10, **Cha** 8
 **Base Atk** +2; **CMB** +3; **CMD** 16
-**Feats** [[[Lookout]]]
-**Skills** [[[Knowledge]]] (history) +2, [[[Knowledge]]] (religion) +2
-**SQ** faith and duty, member of the legion, part of the wall, salary
+**Feats** [[[Lookout]]], [[[Skill Focus]]] ([[[Disable Device]]]), [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +9, [[[Athletics]]]] +7, [[[Deception]]] +5, [[[Disable Device]]] +13, [[[Escape Artist]]] +9, [[[Knowledge]]] (history) +2, [[[Knowledge]]] (local) +8, [[[Knowledge]]] (religion) +2, [[[Perception]]] +9 (+10 traps), [[[Sleight of Hand]]] +9, [[[Stealth]]] +9
+**SQ** faith and duty, member of the legion, part of the wall, rogue talent ([[[quick disable]]]), salary, trapfinding +1
+**Languages** Common, Elven, Halfling
+**Combat Gear** [[[potion of feather fall]]], [[[potion of jump]]], [[[tanglefoot bag]]]; **Other Gear** leather armor, dagger, truncheon, masterwork composite shortbow (+1 Str) with 20 arrows, [[[universal solvent]]], [[[climbing kit]]], 50-ft. silk rope with grappling hook, masterwork thief tools
 
-
-
-
-Feats Deft Hands, Skill Focus (Perception), Stealthy
-
-Skills Acrobatics +9, Appraise +8, Bluff +5, Climb +9, Disable Device +13, Disguise +5, Escape Artist +11, Knowledge (local) +8, Perception +9 (+10 to find traps), Sleight of Hand +11, Stealth +11, Swim +7
-
-Languages Common, Elven, Halfling
-
-SQ rogue talent (quick disable), trapfinding +1
-
-Combat Gear potion of feather fall, potion of jump, tanglefoot bag; Other Gear leather armor, dagger, sap, masterwork composite shortbow (+1 Str) with 20 arrows, universal solvent, climber's kit, 50-ft. silk rope with grappling hook, masterwork thieves' tools
-
-Boon A burglar can open a trapped item for PCs or search a building for traps. She might break into a house to recover an item for the PCs or break a PC out of jail.
+**Boon** A burglar can open a trapped item for PCs or search a building for traps. She might break into a house to recover an item for the PCs or break a PC out of jail.
 
 Burglars are prowlers of cities and towns, dancing cat-like along rooftops and slipping quietly into homes and shops by night.
 
-Changing Skill Focus (Perception) to Skill Focus (Disable Device) turns a burglar into an expert safecracker, while replacing Deft Hands and Skill Focus (Perception) with Point Blank Shot and Weapon Focus (shortbow) makes a skulking sniper. Replacing Skill Focus (Perception) with Skill Focus (Acrobatics), and changing the quick disable rogue talent to ledge walker or stand up creates a thief-acrobat. Changing a burglar's rogue talent is a good way to customize further.
+Replacing [[[Skill Focus]]] ([[[Disable Device]]]) and [[[Skill Focus]]] ([[[Perception]]]) with [[[Point Blank Shot]]] and [[[Weapon Focus]]] (shortbow) makes a skulking sniper. Replacing [[[Skill Focus]]] ([[[Perception]]]) with [[[Skill Focus]]] ([[[Acrobatics]]]), and changing the [[[quick disable]]] rogue talent to [[[ledge walker]]] or [[[stand up]]] creates a thief-acrobat. Changing a burglar's rogue talent is a good way to customize further.
 
 Burglars usually work alone but will sometimes hire a pickpocket as a lookout (CR 3). A trio of burglars might cooperate to rob a large house or bank, with three street thugs for muscle and a pickpocket lookout (CR 7). A burglar may also work in concert with a barkeep and barmaid (CR 5) to rob patrons' rooms of valuables.
