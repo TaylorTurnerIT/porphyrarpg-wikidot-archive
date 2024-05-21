@@ -6,40 +6,21 @@ Medium [[[humanoid]]] ([[[human]]])
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 12 
 (+2 armor, +3 Dex)
-
+**HP** 20 (3d8+3)
+**Fort** +2, **Ref** +6, **Will** +1
+**Defensive Abilities** evasion, trap sense +1
 ##purple|**__Offense__**##
 **Speed** 30 ft.
-
-**Special Attacks** [[[hatred]]] (giants, goblins, orc)
+**Melee** truncheon +3 (1d6+1 nonlethal) or dagger +3 (1d4+1/19–20)
+**Ranged** mwk composite shortbow +6 (1d6+1/×3) or dagger +5 (1d4+1/19–20)
+**Special Attacks** [[[hatred]]] (giants, goblins, orc), sneak attack +2d6
 ##purple|**__Statistics__**##
 **Str** 13, **Dex** 17, **Con** 12, **Int** 14, **Wis** 10, **Cha** 8
 **Base Atk** +2; **CMB** +3; **CMD** 16
-
 **Feats** [[[Lookout]]]
 **Skills** [[[Knowledge]]] (history) +2, [[[Knowledge]]] (religion) +2
 **SQ** faith and duty, member of the legion, part of the wall, salary
 
-
-
-
-
-hp 16 (3d8+3)
-
-Fort +2, Ref +6, Will +1
-
-Defensive Abilities evasion, trap sense +1
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee sap +3 (1d6+1 nonlethal) or dagger +3 (1d4+1/19–20)
-
-Ranged mwk composite shortbow +6 (1d6+1/×3) or dagger +5 (1d4+1/19–20)
-
-Special Attacks sneak attack +2d6
-
-STATISTICS
 
 
 
