@@ -2,24 +2,26 @@ title:Burglar, Human Rogue 3
 ##purple|**Burglar (CR 2)**##
 Male human (Skandari) rogue 3
 Medium [[[humanoid]]] ([[[human]]])
-
+**Init** 13; **Notice** 19
 ##purple|**__Defense__**##
+**AC** 15, flat-footed 12 
+(+2 armor, +3 Dex)
+
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 
 **Special Attacks** [[[hatred]]] (giants, goblins, orc)
 ##purple|**__Statistics__**##
+**Str** 13, **Dex** 17, **Con** 12, **Int** 14, **Wis** 10, **Cha** 8
+**Base Atk** +2; **CMB** +3; **CMD** 16
+
 **Feats** [[[Lookout]]]
 **Skills** [[[Knowledge]]] (history) +2, [[[Knowledge]]] (religion) +2
 **SQ** faith and duty, member of the legion, part of the wall, salary
 
 
 
-Init +3; Senses Perception +9
 
-DEFENSE
-
-AC 15, touch 13, flat-footed 12 (+2 armor, +3 Dex)
 
 hp 16 (3d8+3)
 
@@ -39,9 +41,7 @@ Special Attacks sneak attack +2d6
 
 STATISTICS
 
-Str 13, Dex 17, Con 12, Int 14, Wis 10, Cha 8
 
-Base Atk +2; CMB +3; CMD 16
 
 Feats Deft Hands, Skill Focus (Perception), Stealthy
 
