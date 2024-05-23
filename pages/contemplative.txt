@@ -18,29 +18,15 @@ Medium [[[monstrous humanoid]]]
 //At will//—[[[daze]]] (F-DC 15), [[[detect thoughts]]] (W-DC 17), [[[ghost sound]]] (Wd-DC 15), [[[magic missile]]]
 //1/day//—[[[telekinesis]]] (W-DC 20)
 ##purple|**__Statistics__**##
-
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
 **Str** 6, **Dex** 13, **Con** 8, **Int** 24, **Wis** 17, **Cha** 21
 **Base Atk** +4; **CMB** +2; **CMD** 14
 **Feats** [[[Combat Casting]]], [[[Dodge]]]
-**Skills** [[[Acrobatics]]] +5, [[[Deception]]] +9, [[[Diplomacy]]] +9
-
-8
-
-  Fly +9, Handle Animal +9, Knowledge (arcana, history, planes) +11, Linguistics +11, Perception +10, Sense Motive +7, Spellcraft +11, Use Magic Device +9
-
-Languages telepathy 100 ft.; tongues
-
-ECOLOGY
-
-Environment any urban
-
-Organization solitary, trio, or band (4–7)
-
-Treasure standard
+**Skills** [[[Acrobatics]]] +5, [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Handle Animal]]] +7, [[[Knowledge]]] (arcana) +11, [[[Knowledge]]] (history) +11, [[[Knowledge]]] (planes) +11, [[[Linguistics]]] +11, [[[Perception]]] +10, [[[Sense Motive]]] +7, [[[Use Magic Device]]] +9
+**Languages** [[[telepathy]]]; [[[tongues]]]
+##purple|**__Ecology__**##
+**Environment** urban
+**Organization** solitary, trio, or band (4–7)
+**Treasure Value** 550 gp
 
 Once, the entities that would become known as contemplatives were relatively normal humanoids, notable only for their extreme intelligence. At some point in the distant past, however, their race discovered a great secret within itself, unlocking the mind's potential for such sought-after mental powers as telekinesis. Evolution—whether natural or forced by the contemplatives themselves—made their incredible brains the sole focus of their advancement, and as the contemplatives grew to rely more and more on their psychic abilities, their limbs withered and shrank.
 
