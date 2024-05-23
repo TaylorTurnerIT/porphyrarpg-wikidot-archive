@@ -2,32 +2,23 @@ title:Cockroach Swarm
 //Like a pestilent black tide, a ravenous horde of thousands of tiny, clacking cockroaches washes over everything in its path.//
 
 ##purple|**Cockroach Swarm (CR 2)**##
+Diminutive [[[vermin]]] ([[[swarm]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 10
 ##purple|**__Defense__**##
+**AC** 16, flat-footed 14 
+(+2 Dex, +4 size)
+**HP** 26 (4d8+8)
+**Fort** +6, **Ref** +3, **Will** +1
+**Defensive Abilities** swarm traits, **Immune** weapon damage
+**Weaknesses** [[[light sensitivity]]], swarm traits
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-COCKROACH SWARMCR 2
 
-XP 600
 
-N Diminutive vermin (swarm)
-
-Init +2; Senses darkvision 60 ft., tremorsense 30 ft.; Perception +4
-
-DEFENSE
-
-AC 16, touch 16, flat-footed 14 (+2 Dex, +4 size)
-
-hp 26 (4d8+8)
-
-Fort +6, Ref +3, Will +1
-
-Defensive Abilities swarm traits, Immune weapon damage
-
-Weaknesses light sensitivity, swarm traits
 
 OFFENSE
 
