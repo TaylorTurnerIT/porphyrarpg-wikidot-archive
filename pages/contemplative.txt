@@ -5,7 +5,7 @@ title:Contemplative
 Medium [[[monstrous humanoid]]]
 **Init** 11; **Senses** [[[blindsight]]] 60 ft., [[[darkvision]]]; **Notice** 20
 ##purple|**__Defense__**##
-**AC** 12, flat-footed 10 
+**AC** 12, flat-footed 10; +4 vs. AoO 
 (+1 Dex, +1 dodge)
 **HP** 18 (4d10–4)
 **Fort** +0, **Ref** +5, **Will** +7
@@ -23,13 +23,14 @@ Medium [[[monstrous humanoid]]]
 ##purple|**__Special Abilities__**##
 
 
-Str 6, Dex 13, Con 8, Int 24, Wis 17, Cha 21
+**Str** 6, **Dex** 13, **Con** 8, **Int** 24, **Wis** 17, **Cha** 21
+**Base Atk** +4; **CMB** +2; **CMD** 14
+**Feats** [[[Combat Casting]]], [[[Dodge]]]
+**Skills** [[[Acrobatics]]] +5, [[[Deception]]] +9, [[[Diplomacy]]] +9
 
-Base Atk +4; CMB +2; CMD 14
+8
 
-Feats Combat Casting, Dodge
-
-Skills Bluff +9, Diplomacy +9, Fly +9, Handle Animal +9, Knowledge (arcana, history, planes) +11, Linguistics +11, Perception +10, Sense Motive +7, Spellcraft +11, Use Magic Device +9
+  Fly +9, Handle Animal +9, Knowledge (arcana, history, planes) +11, Linguistics +11, Perception +10, Sense Motive +7, Spellcraft +11, Use Magic Device +9
 
 Languages telepathy 100 ft.; tongues
 
