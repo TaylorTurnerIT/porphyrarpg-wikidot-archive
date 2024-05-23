@@ -12,23 +12,16 @@ Diminutive [[[vermin]]] ([[[swarm]]])
 **Defensive Abilities** swarm traits, **Immune** weapon damage
 **Weaknesses** [[[light sensitivity]]], swarm traits
 ##purple|**__Offense__**##
+**Speed** 20 ft., climb 20 ft., fly 30 ft.
+**Melee** swarm (1d6)
+**Space** 10 ft.; **Reach** 0 ft.
+**Special Attacks** [[[distraction]]] (DC 14)
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
 
-
-
-OFFENSE
-
-Speed 20 ft., climb 20 ft., fly 30 ft. (poor)
-
-Melee swarm (1d6)
-
-Space 10 ft.; Reach 0 ft.
-
-Special Attacks distraction (DC 14)
 
 STATISTICS
 
