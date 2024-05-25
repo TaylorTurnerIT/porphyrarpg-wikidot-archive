@@ -33,3 +33,9 @@ Orcs are defined by their class levels—they do not possess racial Hit Dice. Al
 * **Hatred:** Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
 * **Weapon Familiarity:** Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
 * **Standard Languages:** Orcs begin play speaking Common and Orcish. Orcs with high Intelligence scores can chose from the following: Elf, Giant, Gnoll, Goblin, Undercommon.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="orc" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
