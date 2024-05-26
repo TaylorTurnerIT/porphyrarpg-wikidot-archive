@@ -16,33 +16,19 @@ Medium [[[outsider]]] ([[[demon]]])
 ##purple|**__Special Abilities__**##
 
 
-
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk scimitar +6 (1d6+2/18-20), claw +0 (1d4+1/19-20) or
-
+**Speed** 30 ft.
+**Melee** mwk scimitar +6 (1d6+2/18-20), claw +0 (1d4+1/19-20) or
 2 claws +5 (1d4+2/19-20)
+**Ranged** mwk composite longbow +5 (1d8+2/×3)
+**Special Attacks** sadistic strike, sinfrenzy
+**Spell-Like Abilities (CL 3rd; caster check +5)
+//3/day//—[[[command]]] (W-DC 13)
+//1/day//—[[[charm person]]] (W-DC 13), [[[death knell]]] (W-DC 14), [[[enthrall]]] (W-DC 14)
+__Statistics__
+**Str** 15, **Dex** 13, **Con** 14, **Int** 13, **Wis** 12, **Cha** 14
+**Base Atk** +3; **CMB** +5; **CMD** 16
+**Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]])
 
-Ranged mwk composite longbow +5 (1d8+2/×3)
-
-Special Attacks sadistic strike, sinfrenzy
-
-Spell-Like Abilities (CL 3rd; concentration +5)
-
-3/day—command (DC 13)
-
-1/day—charm person (DC 13), death knell (DC 14), enthrall (DC 14)
-
-STATISTICS
-
-Str 15, Dex 13, Con 14, Int 13, Wis 12, Cha 14
-
-Base Atk +3; CMB +5; CMD 16
-
-Feats Deceitful, Power Attack
 
 Skills Acrobatics +7, Bluff +10, Disguise +10, Intimidate +8, Perception +7, Sense Motive +7, Stealth +7
 
