@@ -1,25 +1,22 @@
-title:Demon Cambion
+title:Demon, Cambion
 //This red-skinned, demonic humanoid has a forked tongue, and a pair of black horns sprout from its brow.//
 
+##purple|**Demon, Cambion(CR 2)**##
+Medium [[[outsider]]] ([[[demon]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 17
+##purple|**__Defense__**##
+**AC** 15, flat-footed 14; **SR** 17 
+(+3 armor, +1 Dex, +1 natural)
+**HP** 22 (3d10+6)
+**Fort** +5, **Ref** +3, **Will** +2
+**Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+##purple|**__Offense__**##
+##purple|**__Statitistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
-CAMBIONCR 2
 
-XP 600
-
-CE Medium outsider (chaotic, demon, evil, extraplanar)
-
-Init +1; Senses darkvision 60 ft.; Perception +7
-
-DEFENSE
-
-AC 15, touch 11, flat-footed 14 (+3 armor, +1 Dex, +1 natural)
-
-hp 22 (3d10+6)
-
-Fort +5, Ref +2, Will +4
-
-Immune electricity, poison; Resist acid 10, cold 10, fire 10; SR 13
 
 OFFENSE
 
