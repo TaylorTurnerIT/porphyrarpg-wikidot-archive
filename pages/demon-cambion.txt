@@ -8,7 +8,7 @@ Medium [[[outsider]]] ([[[demon]]])
 **AC** 15, flat-footed 14; **SR** 17 
 (+3 armor, +1 Dex, +1 natural)
 **HP** 22 (3d10+6)
-**Fort** +5, **Ref** +3, **Will** +2
+**Fort** +5, **Ref** +2, **Will** +2; **ACP** -1
 **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
 ##purple|**__Offense__**##
 **Speed** 30 ft.
@@ -23,22 +23,16 @@ Medium [[[outsider]]] ([[[demon]]])
 **Str** 15, **Dex** 13, **Con** 14, **Int** 13, **Wis** 12, **Cha** 14
 **Base Atk** +3; **CMB** +5; **CMD** 16
 **Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Deception]]])
-
+**Skills** [[[Acrobatics]]] +6, [[[Deception]]] +11, [[[Intimidate]]] +8, [[[Perception]]] +7, [[[Sense Motive]]] +7, [[[Stealth]]] +7; **ACP** -1
+**Languages** Abyssal, Common; [[[telepathy]]] 30 ft.
 ##purple|**__Ecology__**##
+
+
 ##purple|**__Special Abilities__**##
 
-
-Skills Acrobatics +7, Bluff +10, Disguise +10, Intimidate +8, Perception +7, Sense Motive +7, Stealth +7
-
-Languages Abyssal, Common; telepathy 30 ft.
-
-ECOLOGY
-
-Environment any (Abyss)
-
-Organization solitary, pair, gang (3-7), or cult (8-13)
-
-Treasure NPC gear (studded leather, mwk scimitar, mwk composite longbow [+2 Str] with 20 arrows, other treasure)
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary, pair, gang (3-7), or cult (8-13)
+**Treasure** NPC gear (studded leather, mwk scimitar, mwk composite longbow [+2 Str] with 20 arrows, other treasure)
 
 SPECIAL ABILITIES
 
