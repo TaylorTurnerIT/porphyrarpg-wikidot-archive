@@ -13,11 +13,14 @@ As a flaw of their spiritual reshaping, each type of div has a strange weakness 
 **Div Subtype**
 Divs are outsiders that sow misfortune and ruin from the plane of [[[Perdition]]]. They have the following traits unless otherwise noted.
 
+* **Saves:** Good Ref/Will
 * **Senses** [[[see in blackness]]]
+* **Damage Reduction:** [[[orichalcum]]]
 * **Immune:** fire, poison
 * **Resist:** acid 10, electricity
 * **Summon (Sp)** Some divs share the ability to summon others of their kind. Each entry describes the success chance and type of divs summoned.
 * **Languages:** Abyssal, Celestial, Infernal; [[[telepathy]]]
+* **Environment** [[[Realms Beyond]]] ([[[Perdition]]])
 -----
 **Sample Divs**
 [[module ListPages category="*" order="title" perPage="20" tags="monster +div" separate="no"]]
