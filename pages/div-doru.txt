@@ -1,46 +1,30 @@
-title:Div Doru
+title:Div, Doru
 //This disembodied and bestial head covered in lashing hair and curling horns flies through the air.//
 
 ##purple|**Div, Doru (CR 2)**##
 Tiny [[[outsider]]] ([[[div]]])
 **Init** 13; **Senses** [[[detect creature]]] (The Host), [[[detect magic]]], [[[see in blackness]]]; **Notice** 17
 ##purple|**__Defense__**##
-
+**AC** 18, flat-footed 15; **SR** 20 
+(+3 Dex, +3 natural, +2 size)
+**HP** 16 (3d10)
+**Fort** +1, **Ref** +6, **Will** +4
+**DR** 10/[[[orichalcum]]]; **Immune** fire, poison; **Resist** acid 10, electricity 10
 ##purple|**__Offense__**##
+**Speed** 20 ft., fly 40 ft.
+**Melee** bite +9 (1d4–1 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Spell-Like Abilities** (CL 3rd; caster check +5)
+//Constant//—[[[detect creature]]] (The Host), [[[detect magic]]]
+//At will//—[[[invisibility]]] (self only)
+//3/day//—[[[charm person]]] (W-DC 13), [[[minor image]]] (W-DC 14)
+//1/day//—[[[suggestion]]] (W-DC 15)
+//1/week//—[[[commune]]] (CL 12th, 6 questions)
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-
-AC 18, touch 15, flat-footed 15 (+3 Dex, +3 natural, +2 size)
-
-hp 16 (3d10)
-
-Fort +3, Ref +4, Will +4
-
-DR 10/cold iron or good; Immune fire, poison; Resist acid 10, electricity 10; SR 13
-
-OFFENSE
-
-Speed 20 ft., fly 40 ft. (perfect)
-
-Melee bite +9 (1d4–1 plus poison)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Spell-Like Abilities (CL 6th; concentration +8)
-
-Constant—detect good, detect magic
-
-At will—invisibility (self only)
-
-3/day—charm person (DC 13), minor image (DC 14)
-
-1/day—suggestion (DC 15)
-
-1/week—commune (CL 12th, 6 questions)
 
 STATISTICS
 
