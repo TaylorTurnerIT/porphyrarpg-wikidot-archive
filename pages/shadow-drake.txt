@@ -12,19 +12,20 @@ Shadow drakes are mischievous and greedy. They often use their whiplike tails as
 **Treasure Value** standard
 
 
-
-
-##purple|**Shadow Drake (CR 2)**
+##purple|**Shadow Drake (CR 2)**##
 Tiny [[[dragon]]]
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 17
+##purple|**__Defense__**##
+**AC** 18, ff 13 
+(+5 Dex, +1 natural, +2 size)
+
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Special Abilities__**##
 
 
 
 
-Init +5; Senses darkvision 60 ft., low-light vision; Perception +7
-
-DEFENSE
-
-AC 18, touch 17, flat-footed 13 (+5 Dex, +1 natural, +2 size)
 
 hp 22 (3d12+3)
 
