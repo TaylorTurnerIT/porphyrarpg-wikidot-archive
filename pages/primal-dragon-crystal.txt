@@ -4,12 +4,12 @@ title:Primal Dragon, Crystal
 
 ##purple|**Crystal Dragon**##
 [[[dragon]]] ([[[earth]]])
-##purple||**__Base Statistics__**##
+##purple|**__Base Statistics__**##
 **CR** 2; **Size** Tiny; **Hit Dice** 3d12
 **Speed** 60 ft., burrow 30 ft., climb 30 ft.
 **Natural Armor** +2; **Breath Weapon** cone, 2d4 sonic
 **Str** 9, **Dex** 16, **Con** 13, **Int** 10, **Wis** 11, **Cha** 16
-##purple||**__Ecology__**##
+##purple|**__Ecology__**##
 **Environment** [[[Realms Within]]] ([[[Lithanos]]]), underground
 **Organization** solitary
 **Treasure Value** 1,650 gp
