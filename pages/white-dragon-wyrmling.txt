@@ -3,52 +3,28 @@ title:White Dragon Wyrmling
 
 ##purple|**White Dragon, Wyrmling (CR 2)**##
 Small [[[dragon]]]
-**Init** 13; **Senses** dragon senses; **Notice** 9
+**Init** 17; **Senses** dragon senses; **Notice** 9
 ##purple|**__Defense__**##
-
-
+**AC** 16, ff 13
+(+3 Dex, +2 natural, +1 size)
+**HP** 22 (3d12+3)
+**Fort** +4, **Ref** +6, **Will** +2
+**Immune** cold
 ##purple|**__Offense__**##
+**Speed** 60 ft., burrow 30 ft., swim 60 ft., fly 150 ft.
+**Melee** bite +4 (1d6), 2 claws +4 (1d4)
+**Special Attacks** breath weapon (15 ft. cone; 2d4 cold; R-DC 12; 1/day)
 ##purple|**__Statistics__**##
 **Str** 11, **Dex** 16, **Con** 13, **Int** 6, **Wis** 9, **Cha** 6
-
+**Base Atk** +3; **CMB** +3; **CMD** 16
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]]
+**Skills** [[[Acrobatics]]] +9, [[[Stealth]]] +13
+**Languages** draconic
 ##purple|**__Ecology__**##
 **Environment** arctic, mountains
 **Organization** solitary
 **Treasure Values** 1650 gp
 ##purple|**__Special Abilities__**##
+**Icewalking (Ex)** This ability works like the [[[spider climb]]] spell, but the surfaces the dragon climbs must be icy. The dragon can move across icy surfaces without penalty and does not need to make [[[Acrobatics]]] checks to run or charge on ice.
 
-
-
-White Dragon
-dragon
-Base Statistics
-CR 2; Hit Dice 3d12
-Speed 60 ft., burrow 30 ft., swim 60 ft.
-Natural Armor +2; Breath Weapon cone, 2d4 cold
-
-Special Abilities
-
-Blizzard (Su) An ancient white dragon can use its breath weapon to create a blizzard in the area around it as a standard action. This creates heavy snow conditions in a 50-foot radius for 1 minute, centered on the dragon. This snow slows movement (4 squares of movement per square entered) and limits vision as fog does.
-
-Cold Aura (Su) An adult white dragon radiates an aura of cold. All creatures within 5 feet of the dragon take 1d6 points of cold damage at the beginning of the dragon's turn. An old dragon's aura extends to 10 feet. An ancient dragon's damage increases to 2d6.
-
-Freezing Fog (Sp; cold; Cha) An old white dragon can use this ability three times per day. It is similar to an acid fog spell but deals cold damage instead of acid damage. It also causes a rime of slippery ice to form on any surface the fog touches, creating the effect of a grease spell. The dragon is immune to the grease effect because of its icewalking ability. This ability is the equivalent of a 6th-level spell.
-
-Ice Shape (Su) A young white dragon can shape ice and snow at will. This ability functions as stone shape, but only targeting ice and snow, not stone. A white dragon's caster level for this effect is equal to its Hit Dice.
-
-Ice Tomb (Sp; Cha) A great wyrm can, as a standard action, cause a creature to sink into ice. This works as imprisonment, but only while the target is touching an icy surface. A white dragon can use this ability once per day (CL equals dragon's HD). Targets entombed by this ability can be freed by casting freedom or by physically freeing the creature from the ice (Hardness 0, 360 hit points).
-
-Icewalking (Ex) This ability works like the spider climb spell, but the surfaces the dragon climbs must be icy. The dragon can move across icy surfaces without penalty and does not need to make Acrobatics checks to run or charge on ice.
-
-Snow Vision (Ex) A young white dragon learns to see perfectly well in snowy conditions. A white dragon does not suffer any penalties to Perception checks while in snow.
-
-Spell-Like Abilities (Sp; Cha) A white dragon gains the following spell-like abilities usable at will upon reaching the listed age category. young—fog cloud; adult—gust of wind; Ancient—wall of ice; Great wyrm—control weather.
-
-Age Category	Special Abilities	Caster Level
-Wyrmling	Icewalking, cold immunity	—
-Young	Ice shape, fog cloud, snow vision	—
-Adult	Cold aura, DR/5 magic, frightful presence, gust of wind, spell resistance	1st
-Old	DR 10/magic, freezing fog	5th
-Ancient	Blizzard, DR 15/magic, wall of ice	9th
-Great Wyrm	DR 20/magic, ice tomb, control weather	13th
-Draco Invictus		17th
+Although most consider it to be the weakest and most feral of the chromatic dragons, the white dragon makes up for its lack of cunning with sheer ferocity. White dragons dwell on remote, frozen mountaintops and in arctic lowlands, making their home in glittering caves full of ice and snow. They prefer their meals completely frozen.
