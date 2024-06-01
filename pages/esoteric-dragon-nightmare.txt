@@ -1,56 +1,38 @@
-title:Esoteric Dragon Nightmare
-Esoteric Dragon, Nightmare
-This ebony dragon with red frills appears terribly contorted and trails shadows.
+title:Esoteric Dragon, Nightmare
+**Esoteric Dragon, Nightmare**
+//This ebony dragon with red frills appears terribly contorted and trails shadows.//
 
-NIGHTMARE DRAGON
+##purple|**Nightmare Dragon**##
+[[[dragon]]] ([[[extraplanar]]])
+##purple|**__Base Statistics__**##
+**CR** 2; **HD** 3d12
+**Speed** 60 ft.
+**Natural Armor** +2; **Breath Weapon** cone, 2d6 acid
+**Str** 15, **Dex** 15, **Con** 16, **Int** 10, **Wis** 12, **Cha** 13
+##purple|**__Ecology__**##
+**Environment** [[[Realms Between]]] ([[[The Dreamlands]]])
+**Organization** solitary
+**Treasure Value** triple
+##purple|**__Special Abilities__**
+**Change Shape (Su)** An adult or older nightmare dragon can assume any humanoid form of its size or smaller three times per day as if using [[[polymorph]]].
+**Dreamsight (Su)** A  nightmare dragon can see the dreams of sleeping creatures.
+**Dream Terror (Su)** A great wyrm nightmare dragon can utterly control any dreamscape it enters, shaping it to its will. When a creature's lucid body dies in a dreamscape under the great wyrm's control, that creature's material body also dies.
+**Nightmare Talons (Su)** The claw attacks of adult or older nightmare dragons are considered keen weapons.
+**Psychic Magic (Sp)** A nightmare dragon gains the following psychic spells upon reaching the listed age category: adult—ghost sound (0 PE), true strike (1 PE); old—dimension door (4 PE), nightmare (5 PE).
+**Rising Nightmare (Su)** Three times per day, when an old or older nightmare dragon kills a living creature, it can cast phantasmal killer as a free action.
+**Terrifying Presence (Su)** A creature that fails its Will save against the frightful presence of an ancient or older nightmare dragon is panicked if it has fewer Hit Dice than the dragon.
 
-NE dragon (extraplanar)
-
-BASE STATISTICS
-
-CR 2; Size Tiny; HD 3d12
-
-Speed 60 ft.
-
-Natural Armor +2; Breath Weapon cone, 2d6 acid
-
-Str 15, Dex 15, Con 16, Int 10, Wis 12, Cha 13
-
-ECOLOGY
-
-Environment any (Dimension of Dreams)
-
-Organization solitary
-
-Treasure triple
-
-SPECIAL ABILITIES
-
-Change Shape (Su) A young adult or older nightmare dragon can assume any humanoid form of its size or smaller three times per day as if using polymorph.
-
-Dreamsight (Su) A very young or older nightmare dragon can see the dreams of sleeping creatures.
-
-Dream Terror (Su) A great wyrm nightmare dragon can utterly control any dreamscape it enters, shaping it to its will. When a creature's lucid body dies in a dreamscape under the great wyrm's control, that creature's material body also dies.
-
-Nightmare Talons (Su) The claw attacks of adult or older nightmare dragons are considered keen weapons.
-
-Psychic Magic (Sp) A nightmare dragon gains the following psychic spells upon reaching the listed age category: Juvenile—ghost sound (0 PE), true strike (1 PE); old—dimension door (4 PE), nightmare (5 PE).
-
-Rising Nightmare (Su) Three times per day, when an old or older nightmare dragon kills a living creature, it can cast phantasmal killer as a free action.
-
-Terrifying Presence (Su) A creature that fails its Will save against the frightful presence of an ancient or older nightmare dragon is panicked if it has fewer Hit Dice than the dragon.
-
-Age Category	Special Abilities	Caster Level
-Wyrmling	See in darkness	—
-    Dreamsight	—
-Young	Immune to mind-affecting effects	—
-Frightful presence, psychic magic	1st
-    Change shape, DR 5/magic	3rd
-Adult	Nightmare talons	5th
-    DR 10/magic	7th
-Old	Psychic magic, rising nightmare	9th
-    DR 15/magic	11th
-Ancient	Terrifying presence	13th
-    DR 20/magic	15th
-Great Wyrm	Dream terror	17th
+||~ Age Category||~ 	Special Abilities	||~ Caster Level||
+||Wyrmling||Dreamsight, [[[see in blackness]]]||	—||
+||Young||DR 5/magic, immune to mind effects||	—||
+||Adult|| Change shape, frightful presence, nightmare talons, psychic magic||3rd||
+||Old||DR 10/magic, rising nightmare, psychic magic||7th||
+||Ancient||DR 15/magic, terrifying presence||11th||
+||Great Wyrm||Dream terror||15th||
 ||Draco Invictus|| || ||
+
+-----
+**Nightmare Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="nightmare-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
