@@ -2,11 +2,15 @@ title:Eel, Electric
 //This six-foot-long, snake-like fish moves slowly. A strange popping and snapping sound occasionally emits from the creature's body.//
 
 ##purple|**Eel, Electric (CR 2)**##
-Small [[[animal]]] ([[[aquatic]]])
+Small [[[animal]]]
+
 ##purple|**__Defense__**##
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
+**Environment** marine, marsh
+**Organization** solitary
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
 
 
@@ -41,11 +45,7 @@ Skills Escape Artist +10, Perception +4, Stealth +10, Swim +9; Racial Modifiers 
 
 ECOLOGY
 
-Environment warm fresh water
 
-Organization solitary
-
-Treasure none
 
 SPECIAL ABILITIES
 
