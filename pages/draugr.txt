@@ -23,16 +23,8 @@ Medium [[[undead]]] ([[[water]]])
 **Environment** marine, marsh
 **Organization** solitary or crew (2–8)
 **Treasure** 520 gp (greataxe, leather armor)
-
-##purple|**__Defense__**##
-
-
-
-
-
-SPECIAL ABILITIES
-
-Nausea (Su) A creature that is damaged by a draugr must make a DC 12 Fortitude save or be nauseated for 1 round. The save DC is Charisma-based.
+##purple|**__Special Abilities__**##
+**Nausea (Su; disease; Cha)** A creature that is damaged by a draugr must make a DC 12 Fortitude save or be nauseated for 1 round. 
 
 Draugr smell of decay and the sea, and drip water wherever they go. These foul beings are usually created when humanoid creatures are lost at sea in regions haunted by evil spirits or necromantic effects. The corpses of these drowned sailors cling fiercely to unlife, attacking any living creatures that intrude upon them. Their attacks smear rancid flesh, rotting seaweed, and swaths of vermin on whatever they hit.
 
