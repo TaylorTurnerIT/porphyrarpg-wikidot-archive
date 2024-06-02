@@ -1,5 +1,5 @@
 title:Combat Style
-**Combat Style Feat:** You select a combat style from the list below and gain a combat feat from the first feat list of that style. You can choose feats from your selected combat style, even if you do not have the normal prerequisites. The number of feat choices expands at 6th and again at 10th level. 
+**Combat Style Feat:** You select a combat style from the list below and gain a combat feat from the first feat list of that style. You can choose feats from your selected combat style, even if you do not have the normal prerequisites. Additionally, your ranger level is treated as fighter levels for combat style feat upgrades. The number of feat choices expands at 6th and again at 10th level. 
 
 [[module ListPages category="*" order="title" perPage="250" tag="combat-style" separate="no"]]
 * [[[%%name%%|%%title%%]]]
