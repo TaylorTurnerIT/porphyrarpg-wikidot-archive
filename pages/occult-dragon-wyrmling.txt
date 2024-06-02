@@ -1,0 +1,46 @@
+title:Occult Dragon Wyrmling
+//Its parchment-colored scales rustling like dry leaves, this dragon seems unusually attentive, as if always on the lookout.//
+
+##purple|**Occult Dragon Wyrmling (CR 2)**##
+Small dragon
+**Init** 13; **Senses** dragon senses; **Notice** 11
+##purple|**__Defense__**##
+
+
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+**Str** 10, **Dex** 16, **Con** 13, **Int** 14, **Wis** 12, **Cha** 11
+
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary
+**Treasure Value** 1,650 gp
+##purple|**__Special Abilities__**##
+
+
+##purple|**Occult Dragon**##
+dragon
+##purple|**__Base Statistics__**##
+**CR** 2; **HD** 2d12
+**Speed** 40 ft.
+**Natural Armor** +3; **Breath Weapon** cone, 2d6 cold or fire
+
+##purple|**__Ecology__**##
+
+##purple|**__Special Abilities__**##
+**Appraising Sight (Ex)** An occult dragon can appraise items by sight as a free action.
+**Aura Sight (Su)** An old or older occult dragon sees all objects within 30 feet as per the [[[analyze aura]]] spell.
+**Change Shape (Su)** A young or older occult dragon can assume any humanoid form of its size or smaller an unlimited number of times per day as if using [[[polymorph]]].
+**Item Mastery (Su)** An ancient or older occult dragon automatically emulates any required class or spellcasting ability when using magic items.
+**Protective Aura (Su)** An occult dragon has an aura that acts as a [[[magic circle against outsiders]]] (The Horde, The Disorder, or The Order; may be changed as a standard action) as a 20-foot emanation.
+**Psychic Magic (Sp)** A dream dragon gains the following psychic spells upon reaching the listed age category: Young—[[[forbid action]]] (1 PE), [[[mending]]] (0 PE); adult—[[[augury]]] (2 PE), [[[blood biography]]] (3 PE), [[[invisibility]]] (2 PE); adult—[[[cognitive block]]] (3 PE), [[[speak with dead]]] (3 PE); old—[[[debilitating portent]]] (4 PE), [[[divination]]] (4 PE); great wyrm—[[[dimensional lock]]] (8 PE).
+**Undetectable Essence** (Su) A great wyrm occult dragon can choose to be immune to all divination spells and effects.
+
+||~ Age Category||~ Special Abilities||~ Caster Level||
+||Wyrmling|| Appraising sight, protective aura|| —||
+||Young|| Psychic magic, change shape|| 1st||
+|| Adult|| DR 5/magic, frightful presence ||5th||
+|| Old|| Aura sight, DR 10/magic|| 9th||
+||Ancient||Item mastery|| 13th||
+||Great Wyrm|| DR 15/magic, undetectable essence|| 17th||
+||Draco Invictus|| || ||
