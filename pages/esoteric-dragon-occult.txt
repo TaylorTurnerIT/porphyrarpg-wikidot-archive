@@ -1,4 +1,4 @@
-title:Esoteric Dragon Occult
+title:Esoteric Dragon, Occult
 **Esoteric Dragon, Occult**
 //Its parchment-colored scales rustling like dry leaves, this dragon seems unusually attentive, as if always on the lookout.//
 
@@ -33,14 +33,9 @@ Undetectable Essence (Su) A great wyrm occult dragon can choose to be immune to 
 
 ||~ Age Category||~ 	Special Abilities||~ 	Caster Level||
 ||Wyrmling||	Appraising sight, protective aura||	—||
-
-Young	Psychic magic	1st
-Juvenile	Change shape	3rd
-Young adult	DR 5/magic, psychic magic	5th
-Adult	Frightful presence	7th
-Mature adult	DR 10/magic, psychic magic	9th
-Old	Aura sight	11th
-Very old	DR 15/magic, psychic magic	13th
-Ancient	Item mastery	15th
-Wyrm	DR 20/magic, psychic magic	17th
-Great Wyrm	Undetectable essence	19th
+||Young||	Psychic magic, change shape||	1st||
+|| Adult|| DR 5/magic, frightful presence	||5th||
+|| Old||	Aura sight, DR 10/magic||	9th||
+||Ancient||Item mastery||	13th||
+||Great Wyrm|| DR 15/magic, undetectable essence||	17th||
+||Draco Invictus|| || ||
