@@ -3,24 +3,22 @@ title:Nightmare Dragon Wyrmling
 
 ##purple|**Nightmare Dragon Wyrmling (CR 2)**##
 Small [[[dragon]]] ([[[extraplanar]]])
-**Init** 12; **Senses** dragon senses; **Notice** 11
+**Init** 12; **Senses** dragon senses, dreamsight, [[[see in blackness]]]; **Notice** 11
 ##purple|**__Defense__**##
 **AC** 15, ff 13
 (+2 Dex, +2 natural, +1 size)
 **HP** 28 (3d12+9)
 **Fort** +6, **Ref** +5, **Will** +4
 **Immune** acid
-##purple|**__Defense__**##
+##purple|**__Offense__**##
+**Speed** 60 ft., fly 150 ft.
+**Melee** bite +6 (1d6+2), 2 claws +6 (1d4+2)
+**Special Attacks** breath weapon (15 ft. cone; 2d6 acid; R-DC 14; 1/day)
 ##purple|**__Statistics__**##
-##purple|**__Defense__**##
-
-
-
-##purple|**__Base Statistics__**##
-**HD** 3d12
-**Speed** 60 ft.
-**Natural Armor** +2; **Breath Weapon** cone, 2d6 acid
 **Str** 15, **Dex** 15, **Con** 16, **Int** 10, **Wis** 12, **Cha** 13
+**Base Atk** +3; **CMB** +4; **CMD** 16
+
+
 ##purple|**__Ecology__**##
 **Environment** [[[Realms Between]]] ([[[Dreamlands]]])
 **Organization** solitary
