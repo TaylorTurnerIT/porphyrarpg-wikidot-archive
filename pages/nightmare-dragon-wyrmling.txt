@@ -7,8 +7,9 @@ Small [[[dragon]]] ([[[extraplanar]]])
 ##purple|**__Defense__**##
 **AC** 15, ff 13
 (+2 Dex, +2 natural, +1 size)
-
-
+**HP** 28 (3d12+9)
+**Fort** +6, **Ref** +5, **Will** +4
+**Immune** acid
 ##purple|**__Defense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Defense__**##
