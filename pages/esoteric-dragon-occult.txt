@@ -14,22 +14,14 @@ dragon
 **Environment** any
 **Organization** solitary
 **Treasure Value** triple
-
-SPECIAL ABILITIES
-
-Appraising Sight (Ex) An occult dragon can appraise items by sight as a free action.
-
-Aura Sight (Su) An old or older occult dragon sees all objects within 30 feet as per the analyze aura spell.
-
-Change Shape (Su) A juvenile or older occult dragon can assume any humanoid form of its size or smaller an unlimited number of times per day as if using polymorph.
-
-Item Mastery (Su) An ancient or older occult dragon automatically emulates any required class or spellcasting ability when using magic items.
-
-Protective Aura (Su) A very young or older occult dragon has an aura that acts as a magic circle against evil, law, or chaos as a 20-foot emanation.
-
-Psychic Magic (Sp) A dream dragon gains the following psychic spells upon reaching the listed age category: Young—forbid action (1 PE), mending (0 PE); young adult—augury (2 PE), blood biography (3 PE), invisibility (2 PE); mature adult—cognitive block (3 PE), speak with dead (3 PE); very old—debilitating portentUC (4 PE), divination (4 PE); wyrm—dimensional lock (8 PE).
-
-Undetectable Essence (Su) A great wyrm occult dragon can choose to be immune to all divination spells and effects.
+##purple|**__Special Abilities__**##
+**Appraising Sight (Ex)** An occult dragon can appraise items by sight as a free action.
+**Aura Sight (Su)** An old or older occult dragon sees all objects within 30 feet as per the [[[analyze aura]]] spell.
+**Change Shape (Su)** A young or older occult dragon can assume any humanoid form of its size or smaller an unlimited number of times per day as if using [[[polymorph]]].
+**Item Mastery (Su)** An ancient or older occult dragon automatically emulates any required class or spellcasting ability when using magic items.
+**Protective Aura (Su)** An occult dragon has an aura that acts as a [[[magic circle against outsiders]]] (The Horde, The Disorder, or The Order; may be changed as a standard action) as a 20-foot emanation.
+**Psychic Magic (Sp)** A dream dragon gains the following psychic spells upon reaching the listed age category: Young—[[[forbid action]]] (1 PE), [[[mending]]] (0 PE); adult—[[[augury]]] (2 PE), [[[blood biography]]] (3 PE), [[[invisibility]]] (2 PE); adult—[[[cognitive block]]] (3 PE), [[[speak with dead]]] (3 PE); old—[[[debilitating portent]]] (4 PE), [[[divination]]] (4 PE); great wyrm—[[[dimensional lock]]] (8 PE).
+**Undetectable Essence** (Su) A great wyrm occult dragon can choose to be immune to all divination spells and effects.
 
 ||~ Age Category||~ 	Special Abilities||~ 	Caster Level||
 ||Wyrmling||	Appraising sight, protective aura||	—||
