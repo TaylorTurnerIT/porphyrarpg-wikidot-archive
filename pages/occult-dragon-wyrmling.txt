@@ -5,9 +5,15 @@ title:Occult Dragon Wyrmling
 Small dragon
 **Init** 13; **Senses** dragon senses; **Notice** 11
 ##purple|**__Defense__**##
-
-
+**AC** 17, ff 14
+(+3 Dex, +3 natural, +1 size)
+**HP** 15 (2d12+2)
+**Fort** +4, **Ref** +6, **Will** +4
+**Imnune** cold, fire
 ##purple|**__Offense__**##
+**Speed** 40 ft., fly 150 ft.
+
+
 ##purple|**__Statistics__**##
 **Str** 10, **Dex** 16, **Con** 13, **Int** 14, **Wis** 12, **Cha** 11
 
@@ -17,13 +23,7 @@ Small dragon
 **Treasure Value** 1,650 gp
 ##purple|**__Special Abilities__**##
 
-
-##purple|**Occult Dragon**##
-dragon
-##purple|**__Base Statistics__**##
-**CR** 2; **HD** 2d12
-**Speed** 40 ft.
-**Natural Armor** +3; **Breath Weapon** cone, 2d6 cold or fire
+**Breath Weapon** cone, 2d6 cold or fire
 
 ##purple|**__Ecology__**##
 
