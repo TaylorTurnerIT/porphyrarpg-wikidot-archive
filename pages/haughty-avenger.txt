@@ -27,11 +27,7 @@ Medium [[[humanoid]]] ([[[elf]]], [[[human]]])
 
 
 
-Init +2; Senses low-light vision; Perception +4
 
-Aura courage (10 ft.)
-
-DEFENSE
 
 AC 18, touch 12, flat-footed 16 (+5 armor, +2 Dex, +1 shield)
 
