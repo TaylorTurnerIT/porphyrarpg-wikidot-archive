@@ -3,47 +3,32 @@ title:Foo Dog
 
 ##purple|**Foo Dog (CR 2)**##
 Medium [[[outsider]]] (animal)
-**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 18
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 15, ff 13 
 (+2 Dex, +3 natural)
 **HP** 17 (2d10+6)
 **Fort** +6, **Ref** +5, **Will** +3
-**DR 5/bludgeoning; **Defensive Abilities** paired protectors, stony defense 2/day; **Immune** poison, disease, paralysis, sleep
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
+**DR** 5/bludgeoning; **Defensive Abilities** paired protectors, stony defense 2/day; **Immune** poison, disease, paralysis, sleep
+##purple|**__Offense__**##
+**Speed** 40 ft.
+**Melee** bite +4 (1d6+4 plus [[[trip]]])
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 15, **Con** 17, **Int** 6, **Wis** 12, **Cha** 6
+**Base Atk** +1; **CMB** +4; **CMD** 16
+**Feats** [[[Iron Will]]]^^B^^, [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +7, [[[Perception]]] +9
+**Languages** Celestial, Common
+**SQ** camouflage, freeze
+##purple|**__Ecology__**##
+**Environment** [[[Realms Beyond]]] ([[[Wilderlands]]])
+**Organization** solitary or pair
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Paired Protectors (Su)** When two or more foo creatures are within 30 feet of one another, they both gain the benefit of a [[[protection from outsiders]]] (The Horde) spell. The caster level of this [[[protection from outsiders]]] effect is equal to the highest Hit Dice of the affected foo creatures. This effect can be dispelled, but if it is, a foo creature can reactivate it as a swift action.
+**Stony Defense (Su)** A number of times per day equal to its Hit Dice, a foo creature can harden its skin to unyielding stone as an immediate action. It gains hardness 8 until the end of its next turn, but its speed is reduced by 10 feet for the same duration.
 
 
-
-OFFENSE
-
-Speed 40 ft.
-
-Melee bite +4 (1d6+4 plus trip)
-
-STATISTICS
-
-Str 17, Dex 15, Con 17, Int 6, Wis 12, Cha 6
-
-Base Atk +1; CMB +4; CMD 16 (20 vs. trip)
-
-Feats Iron WillB, Skill Focus (Perception)
-
-Skills Acrobatics +6 (+14 when jumping), Perception +8; Racial Modifiers Acrobatics (+4 when jumping), +4 Survival when tracking by scent
-
-Languages Celestial, Common
-
-SQ freeze
-
-ECOLOGY
-
-Environment any (Nirvana)
-
-Organization solitary or pair
-
-Treasure none
 
 Foo creatures are benevolent guardian spirits that hail originally from the [[[Wilderlands]]], where they spend their days cavorting in the idyllic wilds or aiding that realm's inhabitants, particularly the agathions, in their work. Yet while they come from the [[[Wilderlands]]], foo creatures are often encountered on Porphyra as well, for they are favorite conjurations of many cultures and religions.
 
