@@ -2,47 +2,25 @@ title:Haughty Avenger
 ##purple|**Haunty Avenger, Half-Elf Champion (CR 2)**##
 Male half-elf [[[champion]]] of justice 3
 Medium [[[humanoid]]] ([[[elf]]], [[[human]]])
-**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 11
+**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 13
 ##purple|**__Offense__**##
-**AC** 12, ff 10
+**AC** 17, ff 15; -1 ACP 
+(+5 armor, +2 Dex)
 **HP** 21 (3d10)
-
-
+**Fort** +3, **Ref** +2, **Will** +4; +2 vs. enchantment
+**Immune** magical sleep
+##purple|**__Defense__**##
+**Speed** 30 ft. 
 
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 15, **Con** 10, **Int** 8, **Wis** 12, **Cha** 14
+**Feat** [[[Skill Focus]]] ([[[Acrobatics]]])
+**Skills** [[[Perception]]] +3;-1 ACP
+**SQ** keen senses
+**Language** Common, Elven
+**Combat Gear** [[[holy water]]]; **Other Gear** //+1 chain shirt//, dagger, masterwork rapier, 53 gp
 
 
-
-
-Medium: Half-elves are Medium creatures and have no bonuses or penalties due to their size.
-
-Normal Speed: Half-elves have a base speed of 30 feet.
-
-Low-Light Vision: Half-elves can see twice as far as humans in conditions of dim light. See Additional Rules.
-
-Adaptability: Half-elves receive Skill Focus as a bonus feat at 1st level.
-
-Elf Blood: Half-elves count as both elves and humans for any effect related to race.
-
-Elven Immunities: Half-elves are immune to magic sleep effects and get a +2 racial saving throw bonus against enchantment spells and effects.
-
-Keen Senses: Half-elves receive a +2 racial bonus on Perception skill checks.
-
-Multitalented: Half-elves choose two favored classes at first level and gain +1 hit point or +1 skill point whenever they take a level in either one of those classes. See Classes for more information about favored classes.
-
-Languages: Half-elves begin play speaking Common and Elven. Half-elves with high Intelligence scores can choose any languages they want (except secret languages, such as Druidic).
-
-
-
-
-HAUGHTY AVENGERCR 2
-
-XP 600
-
-Half-elf paladin 3
-
-LG Medium humanoid (elf, human)
 
 Init +2; Senses low-light vision; Perception +4
 
@@ -87,7 +65,6 @@ Languages Common, Elven
 
 SQ aura, code of conduct, elf blood, lay on hands (1d6, 3/day), mercy (shaken)
 
-Combat Gear holy water; Other Gear +1 chain shirt, dagger, masterwork rapier, 53 gp
 
 Haughty avengers often serve as diplomats and bodyguards.
 
