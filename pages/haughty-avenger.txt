@@ -11,9 +11,14 @@ Medium [[[humanoid]]] ([[[elf]]], [[[human]]])
 **Immune** magical sleep
 ##purple|**__Defense__**##
 **Speed** 30 ft. 
+**Melee** mwk rapier +4 (1d6+2/18–20), dagger +3 (1d4+1/19–20) or mwk rapier +6 (1d6+2/18–20)
+**Ranged** dagger +5 (1d4+2/19–20)
+
+
 
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 15, **Con** 10, **Int** 8, **Wis** 12, **Cha** 14
+**Base Atk** +3; **CMB** +5; **CMD** 17
 **Feat** [[[Skill Focus]]] ([[[Acrobatics]]])
 **Skills** [[[Perception]]] +3;-1 ACP
 **SQ** keen senses
@@ -38,9 +43,6 @@ OFFENSE
 
 Speed 30 ft.
 
-Melee mwk rapier +4 (1d6+2/18–20), dagger +3 (1d4+1/19–20) or mwk rapier +6 (1d6+2/18–20)
-
-Ranged dagger +5 (1d4+2/19–20)
 
 Special Attacks smite evil 1/day (+2 attack and AC, +3 damage)
 
