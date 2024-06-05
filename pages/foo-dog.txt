@@ -1,0 +1,52 @@
+title:Foo Dog
+//There can be no mistaking this animal-like creature for a mere beast, for its face has an almost supernaturally human look to it.//
+
+##purple|**Foo Dog (CR 2)**##
+Medium [[[outsider]]] (animal)
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 18
+##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +3 natural)
+**HP** 17 (2d10+6)
+**Fort** +6, **Ref** +5, **Will** +3
+**DR 5/bludgeoning; **Defensive Abilities** paired protectors, stony defense 2/day; **Immune** poison, disease, paralysis, sleep
+##purple|**__Defense__**##
+##purple|**__Defense__**##
+##purple|**__Defense__**##
+##purple|**__Defense__**##
+
+
+
+OFFENSE
+
+Speed 40 ft.
+
+Melee bite +4 (1d6+4 plus trip)
+
+STATISTICS
+
+Str 17, Dex 15, Con 17, Int 6, Wis 12, Cha 6
+
+Base Atk +1; CMB +4; CMD 16 (20 vs. trip)
+
+Feats Iron WillB, Skill Focus (Perception)
+
+Skills Acrobatics +6 (+14 when jumping), Perception +8; Racial Modifiers Acrobatics (+4 when jumping), +4 Survival when tracking by scent
+
+Languages Celestial, Common
+
+SQ freeze
+
+ECOLOGY
+
+Environment any (Nirvana)
+
+Organization solitary or pair
+
+Treasure none
+
+Foo creatures are benevolent guardian spirits that hail originally from the [[[Wilderlands]]], where they spend their days cavorting in the idyllic wilds or aiding that realm's inhabitants, particularly the agathions, in their work. Yet while they come from the [[[Wilderlands]]], foo creatures are often encountered on Porphyra as well, for they are favorite conjurations of many cultures and religions.
+
+Countless species of foo creatures exist—for if an animal dwells upon Porphyra, it is certain that somewhere in the vast wilds of the [[[Wilderlands]]] its spiritual double frolics and plays. Nonetheless, certain foo creatures are more common than others, and the most often encountered of all are dogs and lions.
+
+A foo creature can be called to Porphyra for any reason a conjurer can imagine—these monsters are generally much more intelligent than their mundane counterparts, and can not only follow complex orders but can speak and converse as well. Typically, a foo creature is contacted to serve for a time as a guardian—by adopting its statue form using its freeze ability, a foo creature can appear as little more than an ornate decoration astride the facade of a building or standing guard over a fountain in a city plaza. They are not as often called upon to serve as soldiers in armies, for foo creatures detest war. They generally dislike serving as mounts as well, although for particularly pious and kindly folk, they have been known to make exceptions.
