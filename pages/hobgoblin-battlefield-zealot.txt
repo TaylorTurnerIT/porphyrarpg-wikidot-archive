@@ -7,64 +7,25 @@ Medium humanoid (goblin)
 **AC** 14, ff 14; +4 dodge humans
 (+3 armor, +1 shield)
 **HP** 24 (2d8+1d10+6)
-**Fort** +5, **Refl** +0, **Will** +6
+**Fort** +7, **Refl** +0, **Will** +8
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Melee** longsword +5 (1d8+2/19-20)
-**Special Attacks** channel negative energy (1d6; W-DC 13, 5/day), relentless
+**Special Attacks** channel negative energy (1d6; W-DC 14, 5/day), relentless, stamina (3)
 **Spell-Like Abilities (CL 2nd, caster check +2)**
 //5/day//-battle rage
 **Spells Prepared (CL 2nd; caster check +6)**
 //1st//-[[[cause fear]]] (W-DC 13), [[[inflict light wounds]]] (W-DC 13), [[[magic weapon]]], [[[silver weapon]]]
-//0th (at-will)//-4 
+//0th (at-will)//-[[[bleed]]] (W-DC 12), [[[detect magic]]], [[[read magic]]], [[[touch of fatigue]]] (F-DC 12)
 **Domains** [[[metal-domain|metal]]], [[[war-domain|war]]]; **Faith** [[[Thurin’Waethil]]]
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
 **Base Atk** +2; **CMB** +4; **CMD** 14
 **Combat Maneuvers** +2 [[[bull rush]]], +2 [[[overrun]]]
 **Feats**  [[[Channel Smite]]], [[[Combat Casting]]], [[[Improved Channel]]], [[[Power Attack]]], [[[Weapon Focus]]] (longsword)
-
-
-**Skills** [[[Perception]]] +1, [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1
+**Skills** [[[Autohypnosis]]] +8, [[[Knowledge]]] (religion) +6, [[[Heal]]] +8, [[[Perception]]] +1, [[[Spellcraft]]] +6, [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1
 **Language** Common, Goblin, Infernal
-**SQ** adherent of the forge, defensive training (humans), hill stalker, terrain stride, weapon familiarity (hobgoblin weapons)
-
-
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee bastard sword +4 (1d10+2/19–20)
-
-Ranged light crossbow +4 (1d8/19–20)
-
-Special Attacks channel negative energy 3/day (DC 13, 1d6)
-
-Domain Spell-Like Abilities (CL 2nd; concentration +4)
-
-5/day—battle rage (+1), strength surge (+1)
-
-Cleric Spells Prepared (CL 2nd; concentration +4)
-
-1st—cure light wounds, magic weapon D, sanctuary (DC 13), shield of faith
-
-0 (at will)—guidance, light, stabilize, virtue
-
-D domain spell; Domains Strength, War
-
-STATISTICS
-
-Str 14, Dex 14, Con 15, Int 8, Wis 15, Cha 10
-
-Base Atk +2; CMB +4; CMD 16
-
-Feats Combat Casting, Improved Channel, Power Attack
-
-Skills Craft (alchemy) +3, Heal +10, Spellcraft +3, Stealth +5
-
-
-
-Combat Gear potion of cure moderate wounds, scrolls of cause fear (3), wand of cure light wounds (35 charges), alchemist's fire (4), tanglefoot bags (2); Other Gear mwk studded leather, buckler, bastard sword, light crossbow with 20 bolts, healer's kit, silver unholy symbol, spell component pouch, 228 gp
+**SQ** adherent of the forge, defensive training (humans), hill stalker, martial training, terrain stride, weapon familiarity (hobgoblin weapons)
+**Combat Gear** [[[potion of cure moderate wounds]]], [[[scroll of cause fear]]] (3), [[[wand of cure light wounds]]], [[[alchemist fire]]] (4), [[[tanglefoot bags]]] (2); **Other Gear** mwk studded leather, buckler, longsword, light crossbow with 20 bolts, healer's kit, silver icon of Thurin’Waethil, spell component pouch, 228 gp
 
 Zealots generally use their magic to aid their allies and provide healing, knowing that keeping their tougher allies in good health makes for a stronger army.
