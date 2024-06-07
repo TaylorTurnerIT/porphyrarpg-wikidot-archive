@@ -11,12 +11,11 @@ Medium humanoid (goblin)
 **Special Attacks** relentless
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
-**Skills** [[[Perception]]] +1, [[[Survival]]] +1
-**SQ** defensive training (humans), hill stalker
+**Base Atk** +2; **CMB** +4; **CMD** 14
+**Combat Maneuvers** +2 [[[bull rush]]], +2 [[[overrun]]]
+**Skills** [[[Perception]]] +1, [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1
+**SQ** defensive training (humans), hill stalker, terrain stride
 
 
-
-Relentless: You gain a +2 racial bonus on combat maneuver checks made to bull rush or overrun an opponent.
-Terrain Stride: While in hills, you gain a +4 racial bonus on Stealth checks and can move through natural difficult terrain.
 Weapon Familiarity: You are proficient with man-catchers, nets, and spiked chains, and treat any weapon with the word “hobgoblin” in its name as a martial weapon.
 Languages: You begin play speaking Common and Goblin. Hobgoblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Giant, Infernal, and Orc.
