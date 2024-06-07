@@ -10,16 +10,24 @@ Medium humanoid (goblin)
 **Fort** +5, **Refl** +0, **Will** +6
 ##purple|**__Offense__**##
 **Speed** 30 ft.
-**Melee** bastard sword +4 (1d10+2/19-20)
-
-**Special Attacks** relentless
+**Melee** longsword +5 (1d8+2/19-20)
+**Special Attacks** channel negative energy (1d6; W-DC 13, 5/day), relentless
+**Spell-Like Abilities (CL 2nd, caster check +2)**
+//5/day//--battle rage
+**Spells Prepared (CL 2nd; caster check +6)
+//1st//--1 [[[cause light wounds]]], [[[magic weapon]]], [[[silver weapon]]]
+//0th (at-will)//--4 
+**Domains** [[[metal-domain|metal]]], [[[war-domain|war]]]; **Faith** [[[Thurin’Waethil]]]
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
 **Base Atk** +2; **CMB** +4; **CMD** 14
 **Combat Maneuvers** +2 [[[bull rush]]], +2 [[[overrun]]]
+**Feats**  [[[Channel Smite]]], [[[Combat Casting]]], [[[Power Attack]]], [[[Weapon Focus]]] (longsword)
+
+
 **Skills** [[[Perception]]] +1, [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1
 **Language** Common, Goblin, Infernal
-**SQ** defensive training (humans), hill stalker, terrain stride, weapon familiarity (hobgoblin weapons)
+**SQ** adherent of the forge, defensive training (humans), hill stalker, terrain stride, weapon familiarity (hobgoblin weapons)
 
 
 
