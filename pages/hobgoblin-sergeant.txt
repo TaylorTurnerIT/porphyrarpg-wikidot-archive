@@ -3,6 +3,14 @@ title:Hobgoblin Sergeant, Fighter 3
 Hobgoblin fighter 3
 Medium [[[humanoid]]] ([[[goblinoid]]])
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+##purple|**__Defense__**##
+**AC** 17, ff 15 
+(+4 armor, +2 Dex, +1 shield)
+
+
+##purple|**__Offense__**##
+##purple|**__Offense__**##
+##purple|**__Offense__**##
 
 **Speed** 30 ft. 
 
@@ -31,7 +39,7 @@ Init +2; Senses darkvision 60 ft.; Perception +2
 
 DEFENSE
 
-AC 17, touch 12, flat-footed 15 (+4 armor, +2 Dex, +1 shield)
+
 
 hp 33 (3d10+12)
 
