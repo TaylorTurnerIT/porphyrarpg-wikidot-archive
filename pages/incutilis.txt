@@ -15,37 +15,18 @@ Tiny [[[aberration]]] ([[[amphibious]]])
 **Space** 2-1/2 ft.; **Reach** 0 ft.
 **Special Attacks** puppetmaster
 ##purple|**__Statistics__**##
+**Str** 15, **Dex** 15, **Con** 11, **Int** 12, **Wis** 13, **Cha** 8
+**Base Atk** +3; **CMB** +3; **CMD** 15 (can't be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Step Up]]]
+**Skills** [[[Athletics]]] +9, [[[Deception]]] +3, [[[Perception]]] +8, [[[Stealth]]] +17, [[[Survival]]] +8
+**Languages** Aklo, Aquan; [[[telepathy]]] 30 ft.
 ##purple|**__Ecology__**##
+**Environment** marine
+**Organization** solitary, pair, or colony (3–12 plus enslaved puppets)
+**Treasure Value** 550 gp
 ##purple|**__Special Abilities__**##
-
-
-
-
-STATISTICS
-
-Str 15, Dex 15, Con 11, Int 12, Wis 13, Cha 8
-
-Base Atk +3; CMB +3 (+7 grapple); CMD 15 (can't be tripped)
-
-Feats Improved Initiative, Step Up
-
-Skills Bluff +3, Climb +10, Disguise +3, Perception +8, Stealth +17, Swim +17
-
-Languages Aklo, Aquan; telepathy 30 ft.
-
-SQ amphibious
-
-ECOLOGY
-
-Environment any oceans
-
-Organization solitary, pair, or colony (3–12 plus enslaved puppets)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Puppetmaster (Su) As a full-round action, an incutilis can drive its lesser tendrils into any helpless Small or Medium creature occupying the same square and pump the victim full of poison and chemicals. The victim is killed instantly, and becomes a zombie-like creature under the incutilis's control. This zombie isn't treated as being undead, and is immune to spells and effects that affect only undead (including damage from positive energy). The incutilis is attached to this zombie—typically by the head—occupying the same square and moving along with it. The incutilis can make attacks with its tentacles independently of the zombie's slam. It can also retract its tendrils as a move action, but doing so causes the zombie to collapse and revert to a normal corpse. The incutilis must retract its tendrils before it can move away from a zombie it's attached to. Any attack that deals damage to the zombie also deals 1 point of damage to the incutilis, regardless of how much damage is dealt to the zombie. Area-affecting spells affect both the puppeteer and zombie. A character can attempt to attack just the incutilis, but takes a –4 penalty on the attack roll. Killing the incutilis destroys the zombie.
+**Puppetmaster (Su)** As a full-round action, an incutilis can drive its lesser tendrils into any helpless Small or Medium creature occupying the same square and pump the victim full of poison and chemicals. The victim is killed instantly, and becomes a zombie-like creature under the incutilis's control. This zombie isn't treated as being undead, and is immune to spells and effects that affect only undead (including damage from positive energy). The incutilis is attached to this zombie—typically by the head—occupying the same square and moving along with it. The incutilis can make attacks with its tentacles independently of the zombie's slam. It can also retract its tendrils as a move action, but doing so causes the zombie to collapse and revert to a normal corpse. The incutilis must retract its tendrils before it can move away from a zombie it's attached to. Any attack that deals damage to the zombie also deals 1 point of damage to the incutilis, regardless of how much damage is dealt to the zombie. Area-affecting spells affect both the puppeteer and zombie. A character can attempt to attack just the incutilis, but takes a –4 penalty on the attack roll. Killing the incutilis destroys the zombie.
 
 A strange sort of sea creature that appears to be an oversized cephalopod, an incutilis hides a significant intelligence behind its unassuming appearance. Though most incutilises live their entire lives within the deepest trenches of the darkest seas, some venture to the border between water and land, taking terrible control over land-dwelling flesh with an alien disregard for sentient life. Because of their aquatic physiologies, their ability to cross this border and travel on land is limited. These aberrations overcome this hurdle with a lethal solution, slaying land dwellers and commandeering their flesh to bear the incutilis on shore.
 
