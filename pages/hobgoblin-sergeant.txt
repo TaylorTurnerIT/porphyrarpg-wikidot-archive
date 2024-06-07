@@ -2,57 +2,28 @@ title:Hobgoblin Sergeant, Fighter 3
 ##purple|**Hobgoblin Sergeant (CR 2)**##
 Hobgoblin fighter 3
 Medium [[[humanoid]]] ([[[goblinoid]]])
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
 **AC** 17, ff 15; +4 AC vs. human 
 (+4 armor, +2 Dex, +1 shield)
 **HP** 30 (3d10+9)
-
-**Defensive Abilities** defensive training (humans)
+**Fort** +5, **Ref** +5; **Will** +3; +1 vs. fear
+**Defensive Abilities** bravery +1, defensive training (humans), stamina (6)
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
+**Melee** mwk longsword +6 (1d8+2/19–20) or flail +5 (1d8+2)
+**Ranged** mwk longbow +6 (1d8/×3)
 **Special Attacks** hill stalker
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 14, **Con** 16, **Int** 13, **Wis** 10, **Cha** 8
-
-**Skills** [[[Perception]]] +1 (+2 hills), [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1 (+2 hills)
+**Base Atk** +3; **CMB** +5; **CMD** 17
+**Feats** [[[Cleave]]], [[[Lightning Reflexes]]], [[[Motivated March]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +7 (+8 hills), [[[Ride]]] +8, [[[Stealth]]] +8 (+4 natural terrain), [[[Survival]]] +7 (+8 hills)
 **Languages** Common, Goblin, Giant
-**SQ** hill stalker, terrain, weapon familiarity
+**SQ** armor training 1, hill stalker, terrain, martial training, weapon familiarity
 
 
 
-HOBGOBLIN SERGEANTCR 2
-
-XP 600
-
-Hobgoblin fighter 3
-
-LE Medium humanoid (goblinoid)
-
-Init +2; Senses darkvision 60 ft.; Perception +2
-
-DEFENSE
-
-
-
-hp 33 (3d10+12)
-
-Fort +6, Ref +3, Will +3 (+1 vs. fear)
-
-Defensive Abilities bravery +1
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk longsword +6 (1d8+2/19–20) or flail +5 (1d8+2)
-
-Ranged mwk longbow +6 (1d8/×3)
-
-STATISTICS
-
-
-Base Atk +3; CMB +5; CMD 17
 
 Feats Cleave, Iron Will, Motivated March*, Power Attack
 
