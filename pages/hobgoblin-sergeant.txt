@@ -4,27 +4,21 @@ Hobgoblin fighter 3
 Medium [[[humanoid]]] ([[[goblinoid]]])
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
 ##purple|**__Defense__**##
-**AC** 17, ff 15 
+**AC** 17, ff 15; +4 AC vs. human 
 (+4 armor, +2 Dex, +1 shield)
+**HP** 30 (3d10+9)
 
-
+**Defensive Abilities** defensive training (humans)
 ##purple|**__Offense__**##
-##purple|**__Offense__**##
-##purple|**__Offense__**##
-
 **Speed** 30 ft. 
-
+**Special Attacks** hill stalker
+##purple|**__Statistics__**##
 **Str** 15, **Dex** 14, **Con** 16, **Int** 13, **Wis** 10, **Cha** 8
 
+**Skills** [[[Perception]]] +1 (+2 hills), [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1 (+2 hills)
+**Languages** Common, Goblin, Giant
+**SQ** hill stalker, terrain, weapon familiarity
 
-Normal Speed: You have a base speed of 30 ft.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Defensive Training: You gain a +4 dodge bonus to AC against humans.
-Hill Stalker: You gain a +1 racial bonus on Perception and Survival checks. These bonuses increase to +2 while in hills.
-Relentless: You gain a +2 racial bonus on combat maneuver checks made to bull rush or overrun an opponent.
-Terrain Stride: While in hills, you gain a +4 racial bonus on Stealth checks and can move through natural difficult terrain.
-Weapon Familiarity: You are proficient with man-catchers, nets, and spiked chains, and treat any weapon with the word “hobgoblin” in its name as a martial weapon.
-Languages: You begin play speaking Common and Goblin. Hobgoblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Giant, Infernal, and Orc.
 
 
 HOBGOBLIN SERGEANTCR 2
