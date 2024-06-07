@@ -1,13 +1,17 @@
 title:Hobgoblin Battlefield Zealot
 ##purple|**Hobgoblin Battlefield Zealot (CR 2)**##
-[[[Hobgoblin]]] [[[cleric]]] 2/[[[fighter]]] 1
+[[[Hobgoblin]]] [[[cleric]]] of [[[Thurin'Waethi]]] 2/[[[fighter]]] 1
 Medium humanoid (goblin)
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 13
 ##purple|**__Defense__**##
-**AC** 10, ff 10; +4 dodge humans
-
+**AC** 14, ff 14; +4 dodge humans
+(+3 armor, +1 shield)
+**HP** 24 (2d8+1d10+6)
+**Fort** +5, **Refl** +0, **Will** +6
 ##purple|**__Offense__**##
 **Speed** 30 ft.
+**Melee** bastard sword +4 (1d10+2/19-20)
+
 **Special Attacks** relentless
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
@@ -19,4 +23,40 @@ Medium humanoid (goblin)
 
 
 
-Languages: You begin play speaking Common and Goblin. Hobgoblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Giant, Infernal, and Orc.
+OFFENSE
+
+Speed 30 ft.
+
+Melee bastard sword +4 (1d10+2/19–20)
+
+Ranged light crossbow +4 (1d8/19–20)
+
+Special Attacks channel negative energy 3/day (DC 13, 1d6)
+
+Domain Spell-Like Abilities (CL 2nd; concentration +4)
+
+5/day—battle rage (+1), strength surge (+1)
+
+Cleric Spells Prepared (CL 2nd; concentration +4)
+
+1st—cure light wounds, magic weapon D, sanctuary (DC 13), shield of faith
+
+0 (at will)—guidance, light, stabilize, virtue
+
+D domain spell; Domains Strength, War
+
+STATISTICS
+
+Str 14, Dex 14, Con 15, Int 8, Wis 15, Cha 10
+
+Base Atk +2; CMB +4; CMD 16
+
+Feats Combat Casting, Improved Channel, Power Attack
+
+Skills Craft (alchemy) +3, Heal +10, Spellcraft +3, Stealth +5
+
+
+
+Combat Gear potion of cure moderate wounds, scrolls of cause fear (3), wand of cure light wounds (35 charges), alchemist's fire (4), tanglefoot bags (2); Other Gear mwk studded leather, buckler, bastard sword, light crossbow with 20 bolts, healer's kit, silver unholy symbol, spell component pouch, 228 gp
+
+Zealots generally use their magic to aid their allies and provide healing, knowing that keeping their tougher allies in good health makes for a stronger army.
