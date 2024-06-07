@@ -15,14 +15,14 @@ Medium humanoid (goblin)
 **Spell-Like Abilities (CL 2nd, caster check +2)**
 //5/day//-battle rage
 **Spells Prepared (CL 2nd; caster check +6)**
-//1st//-1 [[[Inflict light wounds]]], [[[magic weapon]]], [[[silver weapon]]]
+//1st//-[[[cause fear]]] (W-DC 13), [[[inflict light wounds]]] (W-DC 13), [[[magic weapon]]], [[[silver weapon]]]
 //0th (at-will)//-4 
 **Domains** [[[metal-domain|metal]]], [[[war-domain|war]]]; **Faith** [[[Thurin’Waethil]]]
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
 **Base Atk** +2; **CMB** +4; **CMD** 14
 **Combat Maneuvers** +2 [[[bull rush]]], +2 [[[overrun]]]
-**Feats**  [[[Channel Smite]]], [[[Combat Casting]]], [[[Power Attack]]], [[[Weapon Focus]]] (longsword)
+**Feats**  [[[Channel Smite]]], [[[Combat Casting]]], [[[Improved Channel]]], [[[Power Attack]]], [[[Weapon Focus]]] (longsword)
 
 
 **Skills** [[[Perception]]] +1, [[[Stealth]]] (+4 natural terrain), [[[Survival]]] +1
