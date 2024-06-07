@@ -1,0 +1,22 @@
+title:Hobgoblin Battlefield Zealot
+##purple|**Hobgoblin Battlefield Zealot (CR 2)**##
+[[[Hobgoblin]]] [[[cleric]]] 2/[[[fighter]]] 1
+Medium humanoid (goblin)
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 13
+##purple|**__Defense__**##
+**AC** 10, ff 10; +4 dodge humans
+
+##purple|**__Offense__**##
+**Speed** 30 ft.
+**Special Attacks** relentless
+##purple|**__Statistics__**##
+**Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
+**Skills** [[[Perception]]] +1, [[[Survival]]] +1
+**SQ** defensive training (humans), hill stalker
+
+
+
+Relentless: You gain a +2 racial bonus on combat maneuver checks made to bull rush or overrun an opponent.
+Terrain Stride: While in hills, you gain a +4 racial bonus on Stealth checks and can move through natural difficult terrain.
+Weapon Familiarity: You are proficient with man-catchers, nets, and spiked chains, and treat any weapon with the word “hobgoblin” in its name as a martial weapon.
+Languages: You begin play speaking Common and Goblin. Hobgoblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Giant, Infernal, and Orc.
