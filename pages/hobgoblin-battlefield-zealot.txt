@@ -13,10 +13,10 @@ Medium humanoid (goblin)
 **Melee** longsword +5 (1d8+2/19-20)
 **Special Attacks** channel negative energy (1d6; W-DC 13, 5/day), relentless
 **Spell-Like Abilities (CL 2nd, caster check +2)**
-//5/day//--battle rage
+//5/day//-battle rage
 **Spells Prepared (CL 2nd; caster check +6)
-//1st//--1 [[[cause light wounds]]], [[[magic weapon]]], [[[silver weapon]]]
-//0th (at-will)//--4 
+//1st//-1 [[[cause light wounds]]], [[[magic weapon]]], [[[silver weapon]]]
+//0th (at-will)//-4 
 **Domains** [[[metal-domain|metal]]], [[[war-domain|war]]]; **Faith** [[[Thurin’Waethil]]]
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 10, **Con** 15, **Int** 12, **Wis** 16, **Cha** 8
