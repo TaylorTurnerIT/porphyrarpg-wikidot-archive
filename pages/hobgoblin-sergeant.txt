@@ -1,13 +1,14 @@
 title:Hobgoblin Sergeant, Fighter 3
 ##purple|**Hobgoblin Sergeant (CR 2)**##
 Hobgoblin fighter 3
+Medium [[[humanoid]]] ([[[goblinoid]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+
+**Speed** 30 ft. 
+
+**Str** 15, **Dex** 14, **Con** 16, **Int** 13, **Wis** 10, **Cha** 8
 
 
-
-
-+2 Constitution, +2 Wisdom: You are both hearty and cunning creatures.
-Goblinoid: You are a humanoid with the goblinoid subtype.
-Medium: You are a Medium creature with no penalties or bonuses due to size.
 Normal Speed: You have a base speed of 30 ft.
 Darkvision: You can see in areas of low-light and darkness without penalty.
 Defensive Training: You gain a +4 dodge bonus to AC against humans.
@@ -48,7 +49,6 @@ Ranged mwk longbow +6 (1d8/×3)
 
 STATISTICS
 
-Str 15, Dex 14, Con 16, Int 13, Wis 10, Cha 8
 
 Base Atk +3; CMB +5; CMD 17
 
