@@ -1,0 +1,59 @@
+title:Hobgoblin Sergeant
++2 Constitution, +2 Wisdom: You are both hearty and cunning creatures.
+Goblinoid: You are a humanoid with the goblinoid subtype.
+Medium: You are a Medium creature with no penalties or bonuses due to size.
+Normal Speed: You have a base speed of 30 ft.
+Darkvision: You can see in areas of low-light and darkness without penalty.
+Defensive Training: You gain a +4 dodge bonus to AC against humans.
+Hill Stalker: You gain a +1 racial bonus on Perception and Survival checks. These bonuses increase to +2 while in hills.
+Relentless: You gain a +2 racial bonus on combat maneuver checks made to bull rush or overrun an opponent.
+Terrain Stride: While in hills, you gain a +4 racial bonus on Stealth checks and can move through natural difficult terrain.
+Weapon Familiarity: You are proficient with man-catchers, nets, and spiked chains, and treat any weapon with the word “hobgoblin” in its name as a martial weapon.
+Languages: You begin play speaking Common and Goblin. Hobgoblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Giant, Infernal, and Orc.
+
+
+HOBGOBLIN SERGEANTCR 2
+
+XP 600
+
+Hobgoblin fighter 3
+
+LE Medium humanoid (goblinoid)
+
+Init +2; Senses darkvision 60 ft.; Perception +2
+
+DEFENSE
+
+AC 17, touch 12, flat-footed 15 (+4 armor, +2 Dex, +1 shield)
+
+hp 33 (3d10+12)
+
+Fort +6, Ref +3, Will +3 (+1 vs. fear)
+
+Defensive Abilities bravery +1
+
+OFFENSE
+
+Speed 30 ft.
+
+Melee mwk longsword +6 (1d8+2/19–20) or flail +5 (1d8+2)
+
+Ranged mwk longbow +6 (1d8/×3)
+
+STATISTICS
+
+Str 15, Dex 14, Con 16, Int 13, Wis 10, Cha 8
+
+Base Atk +3; CMB +5; CMD 17
+
+Feats Cleave, Iron Will, Motivated March*, Power Attack
+
+Skills Climb +7, Intimidate +4, Perception +2, Ride +7, Stealth +7
+
+Languages Common, Giant, Goblin
+
+SQ armor training 1
+
+Combat Gear potion of bull's strength, alchemist's fire (2), caltrops, smokestick; Other Gear mwk chain shirt, mwk light wooden shield, flail, mwk longbow with 20 arrows, mwk longsword, 187 gp
+
+Sergeants are versatile warriors; they're capable of engaging in battle up close or at range, and smart and tough enough to lead the army's rank-and-file troops.
