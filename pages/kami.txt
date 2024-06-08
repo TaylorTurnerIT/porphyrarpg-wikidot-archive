@@ -20,6 +20,7 @@ The most powerful kami are known as kami lords. These mysterious and unique crea
 -----
 **Kami Subtype:** Kami are a race of native outsiders who serve to protect what they refer to as “wards”—animals, plants, objects, and even locations—from being harmed or dishonored. All kami are outsiders with the native subtype. A kami possesses the following traits unless otherwise noted in a creature’s entry.
 
+* **Saves:** Good Fort/Will
 * **Immune:** bleed, fear, mind, petrification, polymorph
 * **Resist:** acid 10, electricity 10, fire 10
 * **Fast Healing (Ex):** While within 120 ft. of their ward
