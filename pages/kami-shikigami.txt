@@ -3,16 +3,14 @@ title:Kami, Shikigami
 
 ##purple|**Kami, Shikigami (CR 2)**##
 Tiny [[[outsider]]] ([[[kami]]], [[[native]]])
-**Init** 11; **Senses** [[[darkvision]]]; **Notice** 21
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 14 
 (+1 Dex, +2 natural, +2 size)
-**HP** 19 (3d10+3); [[[fast healing]]] 2
-**Fort** +4, **Ref** +2, **Will** +8
+**HP** 25 (3d10+9); [[[fast healing]]] 2
+**Fort** +4, **Ref** +2, **Will** +6
 **DR** 5/cold iron; **Immune** bleed, mind effects, petrification, polymorph; **Resist** acid 10, electricity 10, fire 10
 ##purple|**__Offense__**##
-
-
 **Speed** 30 ft.
 **Melee** improvised weapon +4 (1d4+2/×3)
 **Ranged** improvised weapon +6 (1d3+2/×3)
@@ -22,35 +20,18 @@ At will—[[[invisibility]]] (self only), [[[statue]]] (self only)
 3/day—[[[hide from animals]]], [[[purify food and drink]]]
 1/week—[[[commune with nature]]] (CL 12th)
 ##purple|**__Statistics__**##
+**Str** 8, **Dex** 13, **Con** 12, **Int** 11, **Wis** 17, **Cha** 14
+**Base Atk** +3; **CMB** +2; **CMD** 11
+**Feats** [[[Catch-Off Guard]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Throw Anything]]], [[[Toughness]]]
+**Skills** [[[Heal]]] +9, [[[Knowledge]]] (nature, planes) +6, [[[Perception]]] +9, [[[Sense Motive]]] +9, [[[Survival]]] +9
+**Languages** Common
+**SQ** improvised weapon mastery, merge with ward, ward (minor works of civilization)
 ##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** 550 gp
 ##purple|**__Special Abilities__**##
-
-
-STATISTICS
-
-Str 8, Dex 13, Con 12, Int 11, Wis 17, Cha 14
-
-Base Atk +3; CMB +2; CMD 11
-
-Feats Alertness, Catch Off-GuardB, Iron Will, Throw AnythingB
-
-Skills Heal +9, Knowledge (nature) +6, Perception +11, Sense Motive +11, Stealth +15, Survival +9
-
-Languages Common
-
-SQ improvised weapon mastery, merge with ward, ward (minor works of civilization)
-
-ECOLOGY
-
-Environment any
-
-Organization solitary, pair, or gang (3–8)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Improvised Weapon Mastery (Ex) A shikigami gains Catch Off-Guard and Throw Anything as bonus feats, and adds its Charisma modifier instead of its Strength modifier to damage done with any improvised weapon, as attacks it makes with such weapons seem supernaturally lucky in landing damaging blows. Although a shikigami is Tiny, it never provokes attacks of opportunity when it attacks an adjacent foe with a melee weapon. If a shikigami critically hits an opponent with an improvised weapon, it deals ×3 damage. A shikigami is proficient with improvised weapons.
+**Improvised Weapon Mastery (Ex)** A shikigami gains [[[Catch Off-Guard]]] and [[[Throw Anything]]] as bonus feats, and adds its Charisma modifier instead of its Strength modifier to damage done with any improvised weapon, as attacks it makes with such weapons seem supernaturally lucky in landing damaging blows. Although a shikigami is Tiny, it never provokes attacks of opportunity when it attacks an adjacent foe with a melee weapon. If a shikigami critically hits an opponent with an improvised weapon, it deals ×3 damage. A shikigami is proficient with improvised weapons.
 
 Shikigami are the least of the kami, yet they make up for their lowly status with their loyalty and bravery. Unlike most other well-known types of kami, shikigami are more often associated with rural and urban regions than with natural settings. These kami are the protectors of the minor works of civilization—things like milestones, waymarkers, tiny garden statues, and other relatively mundane works of art crafted by humanoid hands.
 
