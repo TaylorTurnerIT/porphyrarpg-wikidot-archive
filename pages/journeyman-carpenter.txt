@@ -1,15 +1,7 @@
 title:Journeyman Carpenter (4 HD; CR 2)
 ##purple|**Journeyman Carpenter (4 HD; CR 2)**:## **Init** 10; **AC** 10; **HP** 16 (orc ferocity); **Saves** +2; **Melee** 
 light hammer +2 (1d4); **CMB** +2; **CMD** 12; **Feats** [[[Skill Focus]]] ([[[Knowledge]]] (local), [[[Profession]]] (carpenter)); 
-**Skills** [[[Athletics]]] +9, [[[Diplomacy]]] +9, [[[Disable Device]]] +9
-
-Skills Acrobatics +6, Bluff +5, Climb +6, Craft (carpentry) +11, Diplomacy +5, Disable Device +6, Escape Artist +2, Intimidate +9, Knowledge (engineering, local) +8, Perception +4
-
-Languages Common, Orc
-
-SQ orc blood, weapon familiarity
-
-Combat Gear oil of mending (5), potions of cure light wounds (2), potions of spider climb (2); Other Gear light hammer, block and tackle, chain (20 ft.), crowbars (2), everburning torch, hammers (2), ladder, masterwork artisan's tools, bits and bridles (2), mules (2), pack saddles (2), wagon, 561 gp
+**Skills** [[[Athletics]]] +9, [[[Diplomacy]]] +9, [[[Disable Device]]] +9, [[[Knowledge]]] (engineering, local) +9; **Languages** Common, Orc; **Combat Gear** [[[oil of mending]]] (5), [[[potions of cure light wound]]] (2), [[[potion of spider climb]]] (2); **Other Gear** light hammer, block and tackle, chain (20 ft.), crowbars (2), everburning torch, hammers (2), ladder, masterwork artisan's tools, bits and bridles (2), mules (2), pack saddles (2), wagon, 561 gp
 
 A journeyman carpenter is skilled with a hammer, but tries to avoid violence except to defend himself and his family. Tools can be rebuilt or replaced, and he will not waste his life protecting mere objects.
 
