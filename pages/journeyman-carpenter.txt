@@ -1,45 +1,7 @@
-title:Journeyman Carpenter
-##purple|**Journeyman Carpenter**:##
-
-JOURNEYMAN CARPENTERCR 2
-
-XP 600
-
-Half-orc expert 4
-
-N Medium humanoid (human, orc)
-
-Init +0; Senses darkvision 60 ft.; Perception +4
-
-DEFENSE
-
-AC 10, touch 10, flat-footed 10
-
-hp 22 (4d8+4)
-
-Fort +2, Ref +1, Will +3
-
-Defensive Abilities orc ferocity
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee light hammer +4 (1d4+1)
-
-Ranged light hammer +3 (1d4+1)
-
-TACTICS
-
-During Combat The expert uses the terrain to his advantage, including ladders and narrow ledges.
-
-STATISTICS
-
-Str 13, Dex 10, Con 12, Int 12, Wis 8, Cha 11
-
-Base Atk +3; CMB +4; CMD 14
-
-Feats Power Attack, Skill Focus (Craft [carpentry])
+title:Journeyman Carpenter (4 HD; CR 2)
+##purple|**Journeyman Carpenter (4 HD; CR 2)**:## **Init** 10; **AC** 10; **HP** 16 (orc ferocity); **Saves** +2; **Melee** 
+light hammer +2 (1d4); **CMB** +2; **CMD** 12; **Feats** [[[Skill Focus]]] ([[[Knowledge]]] (local), [[[Profession]]] (carpenter)); 
+**Skills** [[[Athletics]]] +9, [[[Diplomacy]]] +9, [[[Disable Device]]] +9
 
 Skills Acrobatics +6, Bluff +5, Climb +6, Craft (carpentry) +11, Diplomacy +5, Disable Device +6, Escape Artist +2, Intimidate +9, Knowledge (engineering, local) +8, Perception +4
 
