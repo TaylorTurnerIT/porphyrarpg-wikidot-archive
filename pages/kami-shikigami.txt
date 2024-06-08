@@ -1,13 +1,10 @@
-title:Kami Shikigami
-This tiny, crudely carved statue of a robed man has glowing runes running across its surface.
+title:Kami, Shikigami
+//This tiny, crudely carved statue of a robed man has glowing runes running across its surface.//
 
-SHIKIGAMICR 2
+##purple|**Kami, Shikigami (CR 2)**##
+Tiny [[[outsider]]] ([[[kami]]], [[[native]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 21
 
-XP 600
-
-LN Tiny outsider (kami, native)
-
-Init +1; Senses darkvision 60 ft.; Perception +11
 
 DEFENSE
 
