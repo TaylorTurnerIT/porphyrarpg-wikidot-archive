@@ -1,7 +1,7 @@
 title:Ammunition
 ||~ Item||~ Price||~ Weight||
 ||[[[Arrows]]] (20) ||1 gp|| 3 lbs.||
-||> [[[Arrows, Bleeding]]] (1)||35 gp||—||
+||= [[[Arrows, Bleeding]]] (1)||35 gp||—||
 ||> [[[Arrows, Blunt]]] (20)||2 gp||3 lbs.||
 ||> [[[Arrows, Broad]]] (20)||1 gp, 5 sp||4 lbs.||
 ||> [[[Arrows, Distance]]] (iron-tipped) (20)|| 1 gp || 4 lbs.||
@@ -16,6 +16,7 @@ title:Ammunition
 ||> [[[Arrows, Splintercloud]]]||25 gp||—||
 ||> [[[Arrows, Tangleshot]]]||20 gp||—||
 ||> [[[Arrows, Thistle]]]||1 gp||—||
+||> [[[Arrows, Trip]]]||20 gp||—||
 ||> [[[Arrows, Whistling]]] (20)||2 gp||3 lbs.||
 ||[[[Atlatl dart]]]|| 1 gp ||2 lbs.||
 ||[[[Bamboo shaft arrows]]] (10) ||1 gp|| 1/2 lb.||
