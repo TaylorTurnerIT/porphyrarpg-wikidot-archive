@@ -5,23 +5,17 @@ title:Kami, Shikigami
 Tiny [[[outsider]]] ([[[kami]]], [[[native]]])
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 21
 ##purple|**__Defense__**##
+**AC** 15, flat-footed 14 
+(+1 Dex, +2 natural, +2 size)
+**HP** 19 (3d10+3); [[[fast healing]]] 2
+**Fort** +4, **Ref** +2, **Will** +8
+**DR** 5/cold iron; **Immune** bleed, mind effects, petrification, polymorph; **Resist** acid 10, electricity 10, fire 10
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-DEFENSE
-
-AC 15, touch 13, flat-footed 14 (+1 Dex, +2 natural, +2 size)
-
-hp 19 (3d10+3); fast healing 2
-
-Fort +4, Ref +2, Will +8
-
-DR 5/cold iron; Immune bleed, mind-affecting effects, petrification, polymorph; Resist acid 10, electricity 10, fire 10
-
-OFFENSE
 
 Speed 30 ft.
 
