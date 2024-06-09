@@ -3,36 +3,24 @@ title:Kappa
 
 ##purple|**Kappa (CR 2)**##
 Small [[[monstrous humanoid]]] ([[[amphibious]]])
-**Init** 13; **Senses** [[[darkvision]]]; **Notice**12
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 12
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
+**AC** 15, ff 12 
+(+3 Dex, +1 natural, +1 size)
+**HP** 19 (3d10+3)
+**Fort** +4, **Ref** +6, **Will** +5
+**Resist** acid 5, cold 5
+**Weaknesses** head bowl
+##purple|**__Offense__**##
+**Speed** 20 ft., swim 40 ft.
+**Melee** 2 claws +4 (1d3+1 plus [[[grab]]])
+**Special Attacks** [[[grab]]] (Medium), [[[rake]]] (2 claws +5, 1d3+1)
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
 
-
-
-DEFENSE
-
-AC 15, touch 14, flat-footed 12 (+3 Dex, +1 natural, +1 size)
-
-hp 19 (3d10+3)
-
-Fort +4, Ref +6, Will +5
-
-Resist acid 5, cold 5
-
-Weaknesses head bowl
-
-OFFENSE
-
-Speed 20 ft., swim 40 ft.
-
-Melee 2 claws +5 (1d3+1 plus grab)
-
-Special Attacks grab (Medium), rake (2 claws +5, 1d3+1)
 
 STATISTICS
 
