@@ -1,0 +1,30 @@
+title:Leech, Giant
+//A parasite ballooned to monstrous proportions undulates in the muck, its circular maw a spiral of teeth.//
+
+##purple|**Leech, Giant (CR 2)**## 
+Medium [[[vermin]]] ([[[amphibious]]])
+**Init** 11; **Senses** [[[blindsight]]] 30 ft., [[[scent]]]; **Notice** 10
+##purple|**__Defense__**##
+**AC** 11, ff 10 
+(+1 Dex)
+**HP** 19 (3d8+6)
+**Fort** +5, **Ref** +2, **Will** +1
+**Immune** emotion, mind
+**Weaknesses** susceptible to salt
+##purple|**__Offense__**##
+**Speed** 5 ft., swim 20 ft.
+**Melee** bite +2 (1d6 plus [[[attach]]])
+**Special Attacks** [[[blood drain]]]
+##purple|**__Statistics__**##
+**Str** 11, **Dex** 12, **Con** 14, **Int** —, **Wis** 10, **Cha** 1
+**Base Atk** +2; **CMB** +2 (+10 when attached); **CMD** 13 (can't be tripped)
+##purple|**__Ecology__**##
+**Environment** marshes
+**Organization** cluster, pair, or brood (3–6)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Attach (Ex)** When a giant leech hits with a bite attack, it latches onto its target and automatically grapples. The giant leech loses its Dexterity bonus to AC and has an AC of 10, but holds on with great tenacity and automatically inflicts bite damage each round. A giant leech has a +8 racial bonus to maintain its grapple on a foe once it is attached. An attached giant leech can be struck with a weapon or grappled itself—if its prey manages to win a grapple check or [[[Escape Artist]]] check against it, the giant leech is removed.
+**Blood Drain (Ex)** A giant leech drains blood at the end of each turn it is attached, inflicting 1 point of Strength and Constitution damage.
+**Susceptible to Salt (Ex)** A handful of salt burns a giant leech as if it were a flask of acid, causing 1d6 points of damage per use.
+
+These invertebrate parasitic relatives of the worm lurk in stagnant or slow-moving water, waiting for a suitable host.
