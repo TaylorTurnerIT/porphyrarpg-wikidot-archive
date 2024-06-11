@@ -2,26 +2,25 @@ title:Lizardfolk, Vanguard [Lizardfolk barbarian 3]
 ##purple|**Lizardfolk, Vanguard (CR 2)**##
 Lizardfolk barbarian 3
 Medium [[[humanoid]]] ([[[reptilian]]])
+**Init** 12; **Notice** 11
 ##purple|**__Defense__**##
-
+**AC** 14, ff 12
 (+2 Dex, +2 natural)
+**HP** 31 (3d12+6)
+**Fort** +5, **Ref** +3, **Will** +2
+**Defensive Abilities** danger sense (+1 vs. traps), uncanny dodge
 ##purple|**__Offense__**##
-**Speed** 30 ft., swim 30 ft. 
+**Speed** 40 ft., swim 30 ft. 
 **Melee** bite +5 (1d4+2), 2 claws +5 (1d3+2)
-
+**Special Attacks** rage (10 rounds), rage power ([[[accurate stance]]])
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 14, **Con** 15, **Int** 10, **Wis** 12, **Cha** 8
+**Base Atk** +3; **CMB** +5; **CMD** 17
+**Feats** 2
 [[[Acrobatics]]] +4
-**SQ** [[[hold breath]]] (60 rounds), tail balance
+**SQ** [[[fast movement]]], [[[hold breath]]] (60 rounds), tail balance
+**Languages** Common, Draconic
 
-
-Tail Balance: You receive a +4 racial bonus on Acrobatics checks.
-Thick Scales: You have a +2 natural armor bonus.
-Languages: Lizardfolk begin play speaking Common and Draconic. Lizardfolk with high Intelligence scores can choose from the following: Aquan, Boggard, Goblin, Partatingi, or Sylvan.
-
-LIZARDFOLK VANGUARDCR 2
-
-XP 600
 
 Lizardfolk barbarian 1
 
