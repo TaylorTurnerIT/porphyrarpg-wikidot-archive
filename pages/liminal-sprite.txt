@@ -22,30 +22,16 @@ At will—[[[daze]]] (W-DC 12), [[[prestidigitation]]]
 **Str** 8, **Dex** 17, **Con** 14, **Int** 15, **Wis** 12, **Cha** 15
 **Base Atk** +1; **CMB** +0; **CMD** 11
 **Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +9, [[[Diplomacy]]] +8, [[[Escape Artist]]] +9, [[[Knowledge]]] (local) +8, [[[Perception]]] +7, [[[Profession]]] (actor) +7, [[[Sense Motive]]] +7, [[[Stealth]]] +17
+**Languages** Elven, Common, Sylvan
+**SQ** grace, immortal, versatile performance
 ##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
-
-Skills Diplomacy +8, Escape Artist +9, Fly +17, Knowledge (local) +8, Perception +7, Perform (comedy) +8, Sense Motive +7, Stealth +17
-
-Languages Elven, Common, Sylvan
-
-SQ versatile performance
-
-ECOLOGY
-
 **Environment** urban
-
-Organization solitary, pair, or court (3-6)
-
-Treasure standard (rapier, other treasure)
-
-SPECIAL ABILITIES
-
-Repartee (Su) Three times per day, when a liminal sprite successfully aids another creature's Charisma-based skill check, the creature gains a +2d4 bonus on the skill check instead of the normal +2 bonus. A creature can receive this bonus from only one liminal sprite per skill check.
-
-Versatile Performance (Ex) A liminal sprite can use its bonus for Perform (comedy) in place of its bonus for Bluff and Intimidate. When substituting in this way, the liminal sprite uses its total bonus for Perform (comedy), including any class skill bonus, in place of the associated skill's total bonus, whether or not it has ranks in Perform (comedy) or Perform (comedy) is a class skill for the sprite.
+**Organization** solitary, pair, or court (3-6)
+**Treasure Value** 535 gp (rapier, other treasure)
+##purple|**__Special Abilities__**##
+**Repartee (Su)** Three times per day, when a liminal sprite successfully aids another creature's Charisma-based skill check, the creature gains a +2d4 bonus on the skill check instead of the normal +2 bonus. A creature can receive this bonus from only one liminal sprite per skill check.
+**Versatile Performance (Ex)** A liminal sprite can use its bonus for [[[Profession]]] (actor)  in place of its bonus for [[[Deception]]]. 
 
 An ancestral curse hangs over liminal sprites that prevents them from sleeping either inside a building or outside in the open. Fortunately for these sprites, a loophole exists that allows them to find rest within the external features of a building. As a result, liminal sprites make their homes under eaves, porches, and staircases.
 
