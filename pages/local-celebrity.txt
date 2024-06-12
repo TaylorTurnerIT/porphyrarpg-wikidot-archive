@@ -18,6 +18,8 @@ Notes (5/day)-9
 **Str** 8, **Dex** 13, **Con** 12, **Int** 14, **Wis** 10, **Cha** 17
 **Base Atk** +3; **CMB** +2; **CMD** 13
 **Feats** [[[Artful Dodge]]], [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Profession]]] (singer)), 
+**Skills** [[[Deception]]] +9, [[[Diplomacy]]] +9, 
+Skill Ranks per Level: 6 + Int modifier (minimum 2).
 [[[Profession]]] (singer) +1, [[[Sense Motive]]] +2
 **SQ** bardic knowledge and skill (+1), eye for talent, heart of the fields, magic of music, skilled
 **Languages** Common, Elven, Old Porphyran
@@ -28,7 +30,6 @@ Celebrity bards love the spotlight and their throngs of admiring fan
 
 
 
-Feats Skill Focus (Bluff), Spell Focus (enchantment), Weapon Finesse
 
 Skills Appraise +6, Bluff +11, Diplomacy +8, Disguise +8, Intimidate +6, Knowledge (arcana, nobility) +7, Knowledge (local) +9, Perception +4, Perform (act, dance) +8, Perform (sing) +7, Sense Motive +5, Spellcraft +8
 
