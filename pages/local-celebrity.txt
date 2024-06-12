@@ -11,13 +11,15 @@ Medium [[[humanoid]]] ([[[human]]])
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Melee** mwk dagger +3 (1d4-1/19-20)
+**Special Attacks** everyday hero (3/day)
 **Music Known (PL 3rd; performer check +6)**
 Notes (5/day)-9
 ##purple|**__Statistics__**##
 **Str** 8, **Dex** 13, **Con** 12, **Int** 14, **Wis** 10, **Cha** 17
 **Base Atk** +3; **CMB** +2; **CMD** 13
+**Feats** [[[Artful Dodge]]], [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Profession]]] (singer)), 
 [[[Profession]]] (singer) +1, [[[Sense Motive]]] +2
-**SQ** bardic knowledge and skill (+1), eye for talent, heart of the fields, skilled
+**SQ** bardic knowledge and skill (+1), eye for talent, heart of the fields, magic of music, skilled
 **Languages** Common, Elven, Old Porphyran
 **Combat Gear** [[[potion of invisibility]]]; **Other Gear** masterwork dagger, [[[bracers of armor +1]]], songbook (9 notes), 48 gp
 
