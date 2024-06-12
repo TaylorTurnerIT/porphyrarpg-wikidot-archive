@@ -6,14 +6,14 @@ Medium [[[humanoid]]] ([[[human]]])
 ##purple|**__Defense__**##
 **AC** 12, ff 11
 (+1 armor, +2 Dex)
-
-
+**HP** 20 (3d8+3)
+**Fort** +2, **Ref** +4, **Will** +3
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 
 ##purple|**__Statistics__**##
 **Str** 8, **Dex** 13, **Con** 12, **Int** 14, **Wis** 10, **Cha** 17
-
+**Base Atk** +3; **CMB** +2; **CMD** 13
 [[[Profession]]] (singer) +1, [[[Sense Motive]]] +2
 **SQ* eye for talent, heart of the fields, skilled
 **Languages** Common, Elven, Old Porphyran
@@ -23,48 +23,6 @@ Celebrity bards love the spotlight and their throngs of admiring fan
 
 
 
-LOCAL CELEBRITYCR 2
-
-XP 600
-
-Human bard 3
-
-LE Medium humanoid (human)
-
-Init +1; Senses Perception +4
-
-DEFENSE
-
-AC 12, touch 11, flat-footed 11 (+1 armor, +1 Dex)
-
-hp 20 (3d8+3)
-
-Fort +2, Ref +4, Will +3; +4 vs. bardic performance, language-dependent, and sonic
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk dagger +4 (1d4–1/19–20)
-
-Ranged dagger +3 (1d4–1/19–20)
-
-Special Attacks bardic performance 10 rounds/day (countersong, distraction, fascinate, inspire competence +2, inspire courage +1)
-
-Bard Spells Known (CL 3rd; concentration +5)
-
-1st (4/day)—charm person (DC 14),cure light wounds (DC 13), hypnotism (DC 14), sleep (DC 14)
-
-0 (at will)—daze (DC 13), detect magic, light, lullaby (DC 13), mage hand, resistance
-
-TACTICS
-
-During Combat The bard uses bardic performance to bolster his entourage, and spells to impede enemies.
-
-STATISTICS
-
-
-Base Atk +2; CMB +1; CMD 12
 
 Feats Skill Focus (Bluff), Spell Focus (enchantment), Weapon Finesse
 
