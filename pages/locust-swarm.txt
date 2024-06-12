@@ -1,0 +1,30 @@
+title:Locust Swarm
+//Thousands upon thousands of locusts dance and drone in a dark and ravenous cloud.//
+
+##purple|**Locust Swarm (CR 2)**##
+Fine [[[vermin]]] ([[[swarm]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 10
+##purple|**__Defense__**##
+**AC** 20, flat-footed 18 
+(+2 Dex, +8 size)
+**HP** 18 (4d8)
+**Fort** +4, **Ref** +3, **Will** +1
+**Defensive Abilities** swarm traits; **Immune** emotion, half-damage from slashing and piercing weapons, mind
+##purple|**__Offense__**##
+**Speed** 10 ft., climb 10 ft., fly 30 ft.
+**Melee** swarm (1d6)
+**Space** 10 ft.; **Reach** 0 ft.
+**Special Attacks** devour, distraction (F-DC 12), voracious (see [[[giant locust]]])
+##purple|**__Statistics__**##
+**Str** 1, **Dex** 15, **Con** 10, **Int** —, **Wis** 11, **Cha** 2
+**Base Atk** +3; **CMB** —; **CMD** —
+##purple|**__Ecology__**##
+**Environment** deserts, plains
+**Organization** solitary, pair, cloud (3–20), or plague (21–100 or more)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Devour (Ex)** A locust swarm causes damage to unattended objects in its space each round as though they were creatures. It even damages inedible objects.
+
+Under crowded conditions, these normally inoffensive relatives of the grasshopper change color, breed uncontrollably, ravenously consume any available vegetation, and wreak vast destruction to farms and settlements.
+
+The largest swarms, known as plagues, can include billions of locusts and cover hundreds of square miles. Locusts in these swarms are larger and more aggressive than common ones, making the swarm a true danger to everything edible in their path and even to inedible objects as well.
