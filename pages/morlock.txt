@@ -6,24 +6,18 @@ title:Morlock
 Medium [[[monstrous humanoid]]]
 **Init** 18; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 12
 ##purple|**__Defense__**##
+**AC** 15, ff 11 
+(+4 Dex, +1 natural)
+**HP** 22 (3d10+6)
+**Fort** +3, **Ref** +9, **Will** +5
+**Immune** disease, poison
+**Weaknesses** light blindness
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-DEFENSE
-
-AC 15, touch 14, flat-footed 11 (+4 Dex, +1 natural)
-
-hp 22 (3d10+6)
-
-Fort +3, Ref +9, Will +5
-
-Immune disease, poison
-
-Weaknesses light blindness
 
 OFFENSE
 
