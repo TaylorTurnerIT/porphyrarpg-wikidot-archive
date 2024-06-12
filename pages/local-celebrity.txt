@@ -2,7 +2,7 @@ title:Local Celebrity, Atheling Bard 3
 ##purple|**Local Celebrity (CR 2)**##
 Atheling bard 3
 Medium [[[humanoid]]] ([[[human]]])
-**Init** 11; **Notice** 10
+**Init** 11; **Notice** 16
 ##purple|**__Defense__**##
 **AC** 12, ff 11
 (+1 armor, +2 Dex)
@@ -18,21 +18,9 @@ Notes (5/day)-9
 **Str** 8, **Dex** 13, **Con** 12, **Int** 14, **Wis** 10, **Cha** 17
 **Base Atk** +3; **CMB** +2; **CMD** 13
 **Feats** [[[Artful Dodge]]], [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Profession]]] (singer)), 
-**Skills** [[[Deception]]] +9, [[[Diplomacy]]] +9, 
-Skill Ranks per Level: 6 + Int modifier (minimum 2).
-[[[Profession]]] (singer) +1, [[[Sense Motive]]] +2
+**Skills** [[[Autohypnosis]]] +6, [[[Deception]]] +9, [[[Diplomacy]]] +9, [[[Intimidate]]] +9, [[[Knowledge]]] (local) +9, [[[Knowledge]]] (nobility) +9, [[[Perception]]] +6, [[[Profession]]] (singer) +11, [[[Sense Motive]]] +8
 **SQ** bardic knowledge and skill (+1), eye for talent, heart of the fields, magic of music, skilled
 **Languages** Common, Elven, Old Porphyran
 **Combat Gear** [[[potion of invisibility]]]; **Other Gear** masterwork dagger, [[[bracers of armor +1]]], songbook (9 notes), 48 gp
 
 Celebrity bards love the spotlight and their throngs of admiring fan
-
-
-
-
-
-Skills Appraise +6, Bluff +11, Diplomacy +8, Disguise +8, Intimidate +6, Knowledge (arcana, nobility) +7, Knowledge (local) +9, Perception +4, Perform (act, dance) +8, Perform (sing) +7, Sense Motive +5, Spellcraft +8
-
-Languages Common, Elven, Infernal
-
-SQ bardic knowledge +1, versatile performance (act)
