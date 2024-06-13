@@ -2,45 +2,31 @@ title:Muckdweller, Giant
 //This massive lizard has pale, spotted flesh and spines around its face that form a spiky frill.//
 
 ##purple|**Muckdweller, Giant (CR 2)**##
+Large [[[magical beast]]]
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 20
 ##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +4 natural, -1 size)
+**HP** 22 (3d10+6)
+**Fort** +5, **Ref** +5, **Will** +4
 ##purple|**__Offense__**##
+**Speed** 20 ft., swim 60 ft.
+**Melee** bite +5 (2d6+4)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** blinding spray
 ##purple|**__Statistics__**##
+**Str** 16, **Dex** 14, **Con** 15, **Int** 9, **Wis** 12, **Cha** 7
+**Base Atk** +3; **CMB** +7; **CMD** 19
+**Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]])
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
-GIANT MUCKDWELLERCR 2
 
-XP 600
 
-N Large magical beast
-
-Init +2; Senses darkvision 60 ft., low-light vision; Perception +10
-
-DEFENSE
-
-AC 15, touch 11, flat-footed 13 (+2 Dex, +4 natural, -1 size)
-
-hp 22 (3d10+6)
-
-Fort +5, Ref +5, Will +4
-
-OFFENSE
-
-Speed 20 ft., swim 60 ft.
-
-Melee bite +5 (2d6+4)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks blinding spray
 
 STATISTICS
 
-Str 16, Dex 14, Con 15, Int 9, Wis 12, Cha 7
 
-Base Atk +3; CMB +7; CMD 19 (23 vs. trip)
-
-Feats Iron Will, Skill Focus (Perception)
 
 Skills Acrobatics +6, Perception +10, Swim +15; Racial Modifiers +4 Acrobatics, +4 Swim
 
