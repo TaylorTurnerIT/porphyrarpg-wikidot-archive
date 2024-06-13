@@ -18,28 +18,13 @@ Large [[[magical beast]]]
 **Str** 16, **Dex** 14, **Con** 15, **Int** 9, **Wis** 12, **Cha** 7
 **Base Atk** +3; **CMB** +7; **CMD** 19
 **Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Acrobatics]]] +8, [[[Perception]]] +10
+**Languages** Draconic
 ##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
-
-
-STATISTICS
-
-
-
-Skills Acrobatics +6, Perception +10, Swim +15; Racial Modifiers +4 Acrobatics, +4 Swim
-
-Languages Draconic
-
-ECOLOGY
-
 **Environment** marshes
 **Organization** solitary, pack (3-7), or swarm (8-17)
 **Treasure Value** 550 gp
-
-SPECIAL ABILITIES
-
-Blinding Spray (Ex) By filling its mouth with muddy water, a muckdweller can fire a concentrated stream of muck in a 10-foot line. A creature in the area must succeed at a DC 13 Reflex save or be blinded for 1d2 rounds. A muckdweller must spend a move action to refill its mouth with muddy water to use its spray again. The save DC is Constitution-based.
+##purple|**__Special Abilities__**##
+**Blinding Spray (Ex; Con)** By filling its mouth with muddy water, a muckdweller can fire a concentrated stream of muck in a 10-foot line. A creature in the area must succeed at a DC 13 Reflex save or be blinded for 1d2 rounds. A muckdweller must spend a move action to refill its mouth with muddy water to use its spray again.
 
 Giant muckdwellers are quadrupedal cousins of the common muckdweller. They sometimes socialize with their smaller kin, forming simple societies in which the largest rule. Occasionally they serve lizardfolk as allies and mounts. Giant muckdwellers measure up to 10 feet long and weigh around 900 pounds.
