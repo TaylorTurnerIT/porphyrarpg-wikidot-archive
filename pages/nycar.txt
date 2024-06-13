@@ -1,25 +1,22 @@
 title:Nycar
-This cruel-looking serpent is about the size of a housecat, with two forearms and dangerous-looking fangs.
+//This cruel-looking serpent is about the size of a housecat, with two forearms and dangerous-looking fangs.//
 
-NYCARCR 2
+##purple|**Nycar (CR 2)**##
+Tiny [[[dragon]]] ([[[amphibious]]])
+**Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 15
+##purple|**__Defense__**##
+**AC** 16, ff 13 
+(+3 Dex, +1 natural, +2 size)
+**HP** 22 (3d12+3); [[[regeneration]]] 1 (cold iron)
+**Fort** +4, **Ref** +6, **Will** +3
+**DR 5/[[[cold iron]]]; **Defensive Abilities** ferocity, **Immune** paralysis, sleep; **Resist** acid 5
+##purple|**__Offense__**##
 
-XP 600
 
-CN Tiny dragon (aquatic)
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-Init +3; Senses darkvision 60 ft., low-light vision, scent; Perception +5
-
-DEFENSE
-
-AC 16, touch 15, flat-footed 13 (+3 Dex, +1 natural, +2 size)
-
-hp 22 (3d12+3); regeneration 1 (cold iron)
-
-Fort +4, Ref +6, Will +3
-
-Defensive Abilities ferocity, DR 5/cold iron; Immune paralysis, sleep; Resist acid 5
-
-OFFENSE
 
 Speed 30 ft., swim 30 ft.
 
