@@ -2,28 +2,21 @@ title:Oni, Spirit
 //This evil-looking animated mask shows the face of a horned fiend, its eyes popping and its leering smile full of fangs.//
 
 ##purple|**Oni, Spirit (CR 2)**##
+Tiny [[[outsider]]] ([[[native]]], [[[oni]]])
+**Init** 18; **Senses** [[[darkvision]]], [[[detect magic]]]; **Notice** 17
 ##purple|**__Defense__**##
+**AC** 17, ff 13 
+(+4 Dex, +1 natural, +2 size)
+**HP** 19 (3d10+3); [[[fast healing]]] 2
+**Fort** +4, **Ref** +7, **Will** +2
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-SPIRIT ONICR 2
 
-XP 600
 
-LE Tiny outsider (native, oni)
-
-Init +8; Senses darkvision 60 ft., detect magic; Perception +7
-
-DEFENSE
-
-AC 17, touch 16, flat-footed 13 (+4 Dex, +1 natural, +2 size)
-
-hp 19 (3d10+3); fast healing 2
-
-Fort +2, Ref +7, Will +4
 
 OFFENSE
 
