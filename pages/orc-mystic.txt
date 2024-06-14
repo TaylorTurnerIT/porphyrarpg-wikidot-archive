@@ -1,23 +1,21 @@
-title:Orc Mystic
-Orc Racial Characteristics
-Orcs are defined by their class levels—they do not possess racial Hit Dice. All orcs have the following racial characteristics.
+title:Orc Mystic, Orc Cleric of Neria 3
+##purple|**Orc Mystic (CR 2)**##
+Orc cleric of [[[Neria]]] 3
+Medium [[[humanoid]]] ([[[orc]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 11
+**purple||**__Defense__**##
+**AC** ; +2 dodge in forest
+; +2 vs. fear
+**Defensive Abilities** [[[ferocity]]]
+**Weakness** [[[light sensitivity]]]
+**purple||**__Offense__**##
+**Speed** 30 ft. 
+**Special Attacks** hatred (+1 elementals, human)
+**purple||**__Statistics__**##
+**Str** 17, **Dex** 14, **Con** 12, **Int** 8, **Wis** 13, **Cha** 6
+**SQ** born of the land (forest), fearless, weapon familiarity (greataxes, falchions, orc)
+**Languages** Common, Orcish
 
-+4 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma: Orcs are brutal and savage.
-Orc Blood: Orcs are humanoids with the orc subtype.
-Medium: Orcs are Medium creatures and have no bonuses or penalties due to their size.
-Normal Speed: Orcs have a base speed of 30 feet.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Light Sensitivity: Orcs are dazzled in as long as they remain in areas of bright light.
-Born to the Land: Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (arctic, desert, forest, hills, jungle, marsh, mountains, underground, urban). Once selected this cannot be changed.
-Fearless: Orcs gain a +2 racial bonus on all saving throws against the fear descriptor.
-Ferocity: Orcs can remain conscious and continue fighting even if their hit point totals fall below 0. Orcs are still staggered at 0 hit points or lower and lose 1 hit point each round as normal.
-Hatred: Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
-Weapon Familiarity: Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
-Standard Languages: Orcs begin play speaking Common and Orcish. Orcs with high Intelligence scores can chose from the following: Elf, Giant, Gnoll, Goblin, Undercommon.
-
-ORC MYSTICCR 2
-
-XP 600
 
 Orc cleric 3
 
