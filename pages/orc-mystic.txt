@@ -3,15 +3,15 @@ title:Orc Mystic, Orc Cleric of Neria 3
 Orc cleric of [[[Neria]]] 3
 Medium [[[humanoid]]] ([[[orc]]])
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 11
-##purple||**__Defense__**##
+##purple|**__Defense__**##
 **AC** ; +2 dodge in forest
 ; +2 vs. fear
 **Defensive Abilities** [[[ferocity]]]
 **Weakness** [[[light sensitivity]]]
-##purple||**__Offense__**##
+##purple|**__Offense__**##
 **Speed** 30 ft. 
 **Special Attacks** hatred (+1 elementals, human)
-##purple||**__Statistics__**##
+##purple|**__Statistics__**##
 **Str** 17, **Dex** 14, **Con** 12, **Int** 8, **Wis** 13, **Cha** 6
 **SQ** born of the land (forest), fearless, weapon familiarity (greataxes, falchions, orc)
 **Languages** Common, Orcish
