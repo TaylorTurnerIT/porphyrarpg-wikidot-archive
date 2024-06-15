@@ -5,37 +5,31 @@ Medium [[[humanoid]]] ([[[orc]]])
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
 **AC** ; +2 dodge in forest
-; +2 vs. fear
+**HP** 20 (3d8+3)
+**Fort** +6, **Ref** +3, **Will** +4; +2 vs. fear
 **Defensive Abilities** [[[ferocity]]]
 **Weakness** [[[light sensitivity]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-**Special Attacks** hatred (+1 elementals, human)
+**Melee** battleaxe +6 (1d8+3/x3)
+**Ranged** sling +5 (1d3+3)
+**Special Attacks** channel positive energy (4/day; 2d6; W-DC 12), hatred (+1 elementals, human)
+**Spells Prepared (CL 3rd; caster check +4)
+2/day - 2
+1/day - 4
+0th (at-will) - 4
+**Domains** [[[Art-domain|Art]]], [[[dream-domain|Dream]]]
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 14, **Con** 12, **Int** 8, **Wis** 13, **Cha** 6
+**Base Atk** +3; **CMB** +6; **CMD** 18
+**Feats** 3
+**Skills** [[[Heal]]] +7, [[[Knowledge]]] (religion) +5, [[[Spellcraft]]] +7
 **SQ** born of the land (forest), fearless, weapon familiarity (greataxes, falchions, orc)
 **Languages** Common, Orcish
 
 
-Orc cleric 3
 
-CE Medium humanoid (orc)
 
-Init –1; Senses darkvision 60 ft.; Perception +2
-
-DEFENSE
-
-AC 15, touch 9, flat-footed 15 (+6 armor, –1 Dex)
-
-hp 20 (3d8+3)
-
-Fort +5, Ref +1, Will +5
-
-Defensive Abilities ferocity
-
-Weaknesses light sensitivity
-
-OFFENSE
 
 Speed 20 ft.
 
