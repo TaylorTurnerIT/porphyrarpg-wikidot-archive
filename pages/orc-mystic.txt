@@ -6,75 +6,32 @@ Medium [[[humanoid]]] ([[[orc]]])
 ##purple|**__Defense__**##
 **AC** ; +2 dodge in forest
 **HP** 20 (3d8+3)
-**Fort** +6, **Ref** +3, **Will** +4; +2 vs. fear
+**Fort** +7, **Ref** +1, **Will** +5; +2 vs. fear; -3 ACP
 **Defensive Abilities** [[[ferocity]]]
 **Weakness** [[[light sensitivity]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-**Melee** battleaxe +6 (1d8+3/x3)
+**Melee** battleaxe +7 (1d8+3/x3)
 **Ranged** sling +5 (1d3+3)
 **Special Attacks** channel positive energy (4/day; 2d6; W-DC 12), hatred (+1 elementals, human)
-**Spells Prepared (CL 3rd; caster check +4)
-2/day - 2
-1/day - 4
-0th (at-will) - 4
+**Spells Prepared (CL 3rd; caster check +6)**
+2/day - [[[eagle's splendor]]], [[[enthral]]] (W-DC 13)
+1/day - [[[attention jolt]]], [[[combat favor]]], [[[obscuring mist]]], [[[librum sanctus]]]
+0th (at-will) - [[[alleviate]]], [[[alter scent]]] (W-DC 11), [[[detect magic]]], [[[detect poison]]]
+**Spell-Like Abilities (CL 3rd; caster check +4)**
+6/day - dodging danger, masterwork
 **Domains** [[[Art-domain|Art]]], [[[dream-domain|Dream]]]
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 14, **Con** 12, **Int** 8, **Wis** 13, **Cha** 6
 **Base Atk** +3; **CMB** +6; **CMD** 18
-**Feats** 3
+**Feats** [[[Armor Focus]]] (breastplate), [[[Combat Casting]]], [[[Weapon Focus]]] (battle axe)
 **Skills** [[[Heal]]] +7, [[[Knowledge]]] (religion) +5, [[[Spellcraft]]] +7
 **SQ** born of the land (forest), fearless, weapon familiarity (greataxes, falchions, orc)
 **Languages** Common, Orcish
-
-
-
-
-
-Speed 20 ft.
-
-Melee battleaxe +5 (1d8+3/×3)
-
-Ranged javelin +1 (1d6+3)
-
-Special Attacks channel negative energy 4/day (DC 12, 2d6)
-
-Domain Spell-Like Abilities (CL 3rd; concentration +4)
-
-4/day—copycat (3 rounds), touch of evil (1 rounds)
-
-Cleric Spells Prepared (CL 3rd; concentration +4)
-
-2nd—bull's strength, invisibility D
-
-1st—bane (DC 12), magic weapon, murderous command (DC 12), protection from good D
-
-0 (at will)—bleed (DC 11), detect magic, guidance, read magic
-
-D domain spell; Domains Evil, Trickery
-
-TACTICS
-
-Before Combat The mystic casts bull's strength on one ally and magic weapon on one ally's weapon.
-
-During Combat After casting invisibility on himself, the mystic gets into an advantageous position while his allies battle the enemy. He typically casts bane first, followed by murderous command, targeting whichever opponent looks the strongest.
-
-STATISTICS
-
-Str 17, Dex 8, Con 12, Int 8, Wis 13, Cha 12
-
-Base Atk +2; CMB +5; CMD 14
-
-Feats Combat Casting, Skill Focus (Stealth)
-
-Skills Knowledge (religion) +4, Perception +2, Stealth +4
-
-Languages Common, Orc
-
-SQ weapon familiarity
-
-Combat Gear scroll of sound burst, scroll of summon monster II ; Other Gear breastplate, battleaxe, javelins (4), cloak of resistance +1, wooden holy symbol, 135 gp
+**Combat Gear** [[[scroll of sound burst]]], [[[scroll of summon monster II]]]; **Other Gear** breastplate, battleaxe, sling, cloak of resistance +1, wooden holy symbol, 135 gp
 
 Orcs worship in a different way from many other races, adhering to a polytheistic tradition that varies by tribe. These gods speak to the orcs' love of fire, destruction, slavery, and the like, but the particular offerings and prayers one tribe uses for the Blood God might be the same ones a different tribe gives to the Destroyer. Orcs take little notice of these distinctions. There's no point in religious squabbling when there are villages to raid and people to slaughter.
 
 There's seldom more than one full mystic in a tribe, though the mystic may teach the ways of divine magic to multiple apprentices. These apprentices are practically slaves to the mystic, and face beatings and starvation during their tutelage. It's not uncommon for a mystic to murder overly ambitious apprentices who seek to usurp his position in the tribe.
+
+> This orc worships Neria the Dreamer and acts as an oracle of destiny.
