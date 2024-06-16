@@ -1,40 +1,24 @@
 title:Poacher, Half-Medusa Ranger 3
 ##purple|**Poacher (CR 2)**##
-Half-Medusa [[[ranger]]] 3
+Half-medusa [[[ranger]]] 3
 Medium [[[humanoid]]] ([[[medusan]]])
 **Init** 12; **Senses** [[[low-light vision]]]; **Notice** 11
 ##purple|**__Defense__**##
-**AC** 12, ff 10; +2 AC vs. flanking opponents
+**AC** 15, ff 13; +2 AC vs. flanking opponents
+(+3 armor, +2 Dex)
 **HP** 27 (3d10+6)
 ; +2 Will saves
 ##purple|**__Offense__**##
+**Special Abilities** favour enemy (1; +2)
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 12, **Cha** 10
 **Skills** [[[Perception]]] +2
 **SQ** dual-minded, hypnotic, snake hair
 **Languages** Common
 
-Snake Hair: You possess a nest of living snakes in place of hair, gaining a +2 racial bonus on Perception checks and a +2 racial bonus to 
-AC against flanking opponents.
-Languages: You begin play speaking Common and the Medusa dialect. Half-medusa with high Intelligence scores can choose from the following: Aklo, Draconic, Giant, and Cyclops.
 
 
 
-POACHERCR 2
-
-XP 600
-
-Human ranger 3
-
-CE Medium humanoid (human)
-
-Init +1; Senses Perception +7
-
-DEFENSE
-
-AC 14, touch 11, flat-footed 13 (+3 armor, +1 Dex)
-
-hp 30 (3d10+9)
 
 Fort +5, Ref +4, Will +2
 
