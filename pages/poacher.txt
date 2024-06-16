@@ -1,19 +1,21 @@
 title:Poacher, Half-Medusa Ranger 3
 ##purple|**Poacher (CR 2)**##
-Half-Medusa ranger 3
+Half-Medusa [[[ranger]]] 3
 Medium [[[humanoid]]] ([[[medusan]]])
 **Init** 12; **Senses** [[[low-light vision]]]; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 12, ff 10; +2 AC vs. flanking opponents
+**HP** 27 (3d10+6)
+; +2 Will saves
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 12, **Cha** 10
+**Skills** [[[Perception]]] +2
+**SQ** dual-minded, hypnotic, snake hair
+**Languages** Common
 
-
-
-Dual Minded: You gain a +2 racial bonus on all Will saving throws.
-Hypnotic: You add +1 to the DC for all saving throws against spells or effects with the mind descriptor. Once per day, when a creature rolls a saving throw against such as an effect from you, you may force that creature to reroll the saving throw and use the second result, even if it is worse.
-Snake Eyes: You stare with an implacable intensity. They gain a +2 racial bonus on Intimidate checks.
-Snake Hair: You possess a nest of living snakes in place of hair, gaining a +2 racial bonus on Perception checks and a +2 racial bonus to AC against flanking opponents.
+Snake Hair: You possess a nest of living snakes in place of hair, gaining a +2 racial bonus on Perception checks and a +2 racial bonus to 
+AC against flanking opponents.
 Languages: You begin play speaking Common and the Medusa dialect. Half-medusa with high Intelligence scores can choose from the following: Aklo, Draconic, Giant, and Cyclops.
 
 
