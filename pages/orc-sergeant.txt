@@ -1,77 +1,25 @@
-title:Orc Sergeant
+title:Orc Sergeant, orc fighter 3
 ##purple|**Orc Sergeant (CR 2)**##
 Orc sergeant, [[[orc]]] [[[fighter]]] 3
 Medium [[[humanoid]]] ([[[orc]]])
-
-
-Orc Racial Characteristics
-Orcs are defined by their class levels—they do not possess racial Hit Dice. All orcs have the following racial characteristics.
-
-+4 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma: Orcs are brutal and savage.
-Orc Blood: Orcs are humanoids with the orc subtype.
-Medium: Orcs are Medium creatures and have no bonuses or penalties due to their size.
-Normal Speed: Orcs have a base speed of 30 feet.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Light Sensitivity: Orcs are dazzled in as long as they remain in areas of bright light.
-Born to the Land: Orcs gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (arctic, desert, forest, hills, jungle, marsh, mountains, underground, urban). Once selected this cannot be changed.
-Fearless: Orcs gain a +2 racial bonus on all saving throws against the fear descriptor.
-Ferocity: Orcs can remain conscious and continue fighting even if their hit point totals fall below 0. Orcs are still staggered at 0 hit points or lower and lose 1 hit point each round as normal.
-Hatred: Orcs gain a +1 racial bonus to attack rolls against humans and elementals.
-Weapon Familiarity: Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
-Standard Languages: Orcs begin play speaking Common and Orcish. Orcs with high Intelligence scores can chose from the following: Elf, Giant, Gnoll, Goblin, Undercommon.
-
-
-
-Str 23, Dex 8, Con 14, Int 8, Wis 11, Cha 10
-
-
-
-ORC SERGEANTCR 2
-XP 600
-
-Orc fighter 3
-
-CE Medium humanoid (orc)
-
-Init –1; Senses darkvision 60 ft.; Perception +0
-
-DEFENSE
-
-AC 13, touch 9, flat-footed 13 (+4 armor, –1 Dex)
-
-hp 30 (3d10+9)
-
-Fort +5, Ref +0, Will +1 (+1 vs. fear)
-
-Defensive Abilities bravery +1, ferocity
-
-Weaknesses light sensitivity
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk spear +10 (1d8+9/×3) or falchion +9 (2d4+9/18–20)
-
-Ranged javelin +2 (1d6+6)
-
-TACTICS
-
-Before Combat The sergeant drinks a potion of bull's strength .
-
-Base Statistics Without bull's strength, the sergeant's statistics are Melee mwk spear +8 (1d8+6/×3), or falchion +7 (2d4+6/18–20); Ranged javelin +2 (1d6+4); Str 19; CMB +7; CMD 16; Skills Intimidate +10.
-
-STATISTICS
-
-
-Base Atk +3; CMB +9; CMD 18
-
-Feats Bullying Blow, Intimidating Prowess, Power Attack, Scarred Legion*
-
-Skills Intimidate +12
-
-Languages Common, Orc
-
-SQ armor training 1, weapon familiarity
-
-Combat Gear potion of bull's strength, potion of cure moderate wounds ; Other Gear mwk hide armor, falchion, javelins (5), mwk spear, 203 gp
+**Init** 11; **Sense** [[[darkvision]]]; **Notice** 9
+##purple|**__Defense__**##
+**AC** 15, ff 14; +2 in forest
+(+4 armor, +1 Dex)
+**HP** 27 (3d10+6)
+**Fort** +5, **Ref** +2, **Will** +2; +3 vs. fear; (-1 ACP)
+**Defensive Abilities** bravery +1
+**Weakness** [[[light sensitivity]]]
+##purple|**__Offense__**##
+**Speed** 30 ft. 
+**Melee** mwk spear +9 (1d8+6/x3) or falchion +8 (2d4+6/18-20)
+**Ranged** javelin +4 (1d6+6)
+**Special Abilities** ferocity, hatred (+1 elemental, human)
+##purple|**__Statistics__**##
+**Str** 19, **Dex** 12, **Con** 14, **Int** 10, **Wis** 8, **Cha** 6
+**Base Atk** +3; **CMB** +7; **CMD** 18
+**Feats** [[[Bullying Blow]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Scarred Legion]]]]
+**Skills** [[[Athletics]]] +8, [[[Autohypnosis]]] +5, [[[Intimidate]]] +13, [[[Survival]]] +5 ; -2 ACP
+**SQ** armor training 1, born to the land (forest), martial training, weapon famility (greataxes, falchions, orc)
+**Languages** Common, Orcish
+**Combat Gear** [[[potion of bull's strength]]], [[[potion of cure moderate wounds]]]; **Other Gear** mwk hide armor, falchion, javelins (5), mwk spear, 203 gp
