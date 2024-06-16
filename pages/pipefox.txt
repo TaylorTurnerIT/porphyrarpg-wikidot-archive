@@ -3,7 +3,7 @@ title:Pipefox
 
 ##purple|**Pipefox (CR 2)**##
 Diminutive [[[magical beast]]]
-**Init** 17; **Senses** [[[darkvision]]]; **Notice** 15
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 16
 ##purple|**__Defense__**##
 **AC** 17, ff 13 
 (+3 Dex, +4 size)
@@ -18,30 +18,16 @@ Constant—[[[comprehend languages]]]
 3/day—[[[augury]]], [[[vanish]]]
 1/day—[[[detect thoughts]]] (W-DC 14), [[[divination]]], [[[greater invisibility]]]
 ##purple|**__Statistics__**##
-
+**Str** 1, **Dex** 16, **Con** 9, **Int** 14, **Wis** 11, **Cha** 14
+**Base Atk** +3; **CMB** -2; **CMD** 8
+**Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Knowledge]]] (arcana) +5, [[[Knowledge]]] (religion) +5, [[[Perception]]] +6, [[[Sense Motvie]]] +6
+**Languages** Common, Draconic; [[[comprehend languages]]]
+**SQ** [[[compression]]]
 ##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
-Str 1, Dex 16, Con 9, Int 14, Wis 11, Cha 14
-
-Base Atk +3; CMB +2; CMD 8
-
-Feats Improved Initiative, Weapon Finesse
-
-Skills Climb +7, Knowledge (arcana) +5, Knowledge (religion) +5, Perception +5, Sense Motive +2, Stealth +19
-
-Languages Common, Draconic; comprehend languages
-
-SQ compression
-
-ECOLOGY
-
-Environment any
-
-Organization solitary
-
-Treasure standard
+**Environment** any
+**Organization** solitary
+**Treasure Value** 550 gp
 
 A pipefox is a foot-long, furry, magical snake with the head of a fox. Often found either climbing in trees or snaking around pipes, these curious and stealthy creatures prefer to skulk about to observe and learn. Neither malicious nor particularly beneficial, pipefoxes love to gather knowledge and sometimes disseminate what they've acquired to those they find worthy.
 
