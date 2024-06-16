@@ -2,46 +2,26 @@ title:Pipefox
 //This furry, minute serpent has a foxlike head and tiny eyes that glitter with intelligence.//
 
 ##purple|**Pipefox (CR 2)**##
+Diminutive [[[magical beast]]]
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 15
 ##purple|**__Defense__**##
+**AC** 17, ff 13 
+(+3 Dex, +4 size)
+**HP** 13 (3d10–3)
+**Fort** +2, **Ref** +6, **Will** +1
 ##purple|**__Offense__**##
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +10 (1d2–5)
+**Space** 1 ft.; **Reach** 0 ft.
+**Spell-Like Abilities (CL 3rd; caster check +5)**
+Constant—[[[comprehend languages]]]
+3/day—[[[augury]]], [[[vanish]]]
+1/day—[[[detect thoughts]]] (W-DC 14), [[[divination]]], [[[greater invisibility]]]
 ##purple|**__Statistics__**##
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
-
-PIPEFOXCR 2
-
-XP 600
-
-N Diminutive magical beast
-
-Init +7; Senses darkvision 60 ft., low-light vision; Perception +5
-
-DEFENSE
-
-AC 17, touch 17, flat-footed 13 (+3 Dex, +4 size)
-
-hp 13 (3d10–3)
-
-Fort +2, Ref +6, Will +1
-
-OFFENSE
-
-Speed 30 ft., climb 20 ft.
-
-Melee bite +10 (1d2–5)
-
-Space 1 ft.; Reach 0 ft.
-
-Spell-Like Abilities (CL 3rd; concentration +5)
-
-Constant—comprehend languages
-
-3/day—augury, vanish
-
-1/day—detect thoughts (DC 14), divination, greater invisibility (self only)
-
-STATISTICS
 
 Str 1, Dex 16, Con 9, Int 14, Wis 11, Cha 14
 
