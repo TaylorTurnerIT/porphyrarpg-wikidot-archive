@@ -2,8 +2,16 @@ title:Psychopomp Nosoi
 //This strange black bird wears a leather long-nosed mask like a plague doctor.//
 
 ##purple|**Pyschopomp, Nosoi (CR 2)**##
+Tiny [[[outsider]]] ([[[psychopomp]]])
+**Init** 13; **Senses** [[[darkvision]]], [[[spiritsense]]]; **Notice** 19
 ##purple|**__Defense__**##
+**AC** 15, ff 12 
+(+3 Dex, +2 size)
+**HP** 19 (3d10+3)
+**Fort** +2, **Ref** +6, **Will** +4
+**DR** 2/adamantine; **Immune** death, disease, poison; **Resist** cold 10, electricity 10
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
@@ -11,21 +19,6 @@ title:Psychopomp Nosoi
 
 
 
-N Tiny outsider (extraplanar, psychopomp)
-
-Init +3; Senses darkvision 60 ft., low-light vision, spiritsense; Perception +9
-
-DEFENSE
-
-AC 15, touch 15, flat-footed 12 (+3 Dex, +2 size)
-
-hp 19 (3d10+3)
-
-Fort +2, Ref +6, Will +4
-
-DR 2/adamantine; Immune death effects, disease, poison; Resist cold 10, electricity 10
-
-OFFENSE
 
 Speed 20 ft., fly 50 ft. (good)
 
