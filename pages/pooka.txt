@@ -5,36 +5,26 @@ title:Pooka
 Tiny [[[fey]]]
 **Init** 17; **Senses** [[[darkvision]]]; **Notice** 18
 ##purple|**__Defense____**##
-##purple|**__Offense____**##
-##purple|**__Statistics____**##
-##purple|**__Ecology____**##
-##purple|**__Special Abilities____**##
-
-**AC** 16, ff 13 
+**AC** 16, ff 13; **SR** 17 
 (+3 Dex, +1 natural, +2 size)
 **HP** 22 (4d6+8); [[[fast healing]]] 2
+**Fort** +2, **Ref** +7, **Will** +5
+**DR** 5/cold iron or silver
+##purple|**__Offense____**##
+**Speed** 30 ft., fly 60 ft.
+**Melee** dagger +7 (1d2/19–20)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** poison
+**Spell-Like Abilities (CL 4th; caster check +5)**
+At will—[[[detect magic]]], [[[invisibility]]] (self only)
+3/day—[[[minor image]]] (Wd-DC 13), [[[sleep]]] (F-DC 12)
+1/day—[[[suggestion]]] (W-DC 13)
+##purple|**__Statistics____**##
 
-Fort +2, Ref +7, Will +5
+##purple|**__Ecology____**##
+##purple|**__Special Abilities__**##
 
-DR 5/cold iron or silver; SR 13
 
-OFFENSE
-
-Speed 30 ft., fly 60 ft. (good)
-
-Melee dagger +7 (1d2/19–20)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Special Attacks poison
-
-Spell-Like Abilities (CL 6th; concentration +7)
-
-At will—detect magic, invisibility (self only)
-
-3/day—minor image (DC 13), sleep (DC 12)
-
-1/day—suggestion (DC 13)
 
 STATISTICS
 
