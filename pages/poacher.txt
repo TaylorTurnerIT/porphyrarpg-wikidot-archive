@@ -2,59 +2,24 @@ title:Poacher, Half-Medusa Ranger 3
 ##purple|**Poacher (CR 2)**##
 Half-medusa [[[ranger]]] 3
 Medium [[[humanoid]]] ([[[medusan]]])
-**Init** 12; **Senses** [[[low-light vision]]]; **Notice** 11
+**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 15, ff 13; +2 AC vs. flanking opponents
 (+3 armor, +2 Dex)
 **HP** 27 (3d10+6)
-; +2 Will saves
+**Fort** +5, **Ref** +5, **Will** +4
 ##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** 2 mwk handaxes +5 (1d6+1/×3)
+**Ranged** mwk heavy crossbow +6 (1d10/19–20)
 **Special Abilities** favour enemy (1 enemy; +2), scuffle (+2d4, +1 AC)
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 12, **Cha** 10
-**Feats** [[[Two-Weapon Fighting]]]
-**Skills** [[[Perception]]] +2
-**SQ** combat style (two-weapon fighting), dual-minded, hypnotic, snake hair, track
+**Base Atk** +3; **CMB** +4; **CMD** 16
+**Feats** [[[Improved Initiative]]], [[[Two-Weapon Fighting]]], [[[Weapon Finesse]]], [[[Weapon Focus]]] (handaxe)
+**Skills** [[[Acrobatics]]] +8, [[[Handle Animal]]] +7, [[[Knowledge]]] (nature) +5, [[[Perception]]] +9, [[[Survival]]] +7
+**SQ** combat style (two-weapon fighting), dual-minded, favoured terrain (forest), hypnotic, snake hair, track +1
 **Languages** Common
-
-Combat Feat Feat
-
-
-
-
-
-Fort +5, Ref +4, Will +2
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee 2 mwk handaxes +6 (1d6+3/×3)
-
-Ranged mwk heavy crossbow +5 (1d10/19–20)
-
-Special Attacks favored enemy (animals +2)
-
-TACTICS
-
-Before Combat If hunting an animal, the ranger drinks his potion of hide from animals.
-
-During Combat The ranger sneaks close, then charges into melee. If his target is more powerful than expected, he retreats and drinks his potion of bull's strength.
-
-STATISTICS
-
-Str 17, Dex 12, Con 14, Int 10, Wis 13, Cha 8
-
-Base Atk +3; CMB +6; CMD 17
-
-Feats Double Slice, Endurance, Quick Draw, Two-Weapon Fighting, Weapon Focus (handaxe)
-
-Skills Climb +9, Intimidate +4, Knowledge (geography) +5, Knowledge (local) +2, Knowledge (nature) +6, Perception +7, Stealth +7, Survival +7
-
-Languages Common
-
-SQ favored terrain (forest +2), track +1, wild empathy +2
-
-Combat Gearpotion of bull's strength, potions of cure light wounds (2), potion of hide from animals; Other Gear masterwork studded leather, masterwork handaxes (2), masterwork heavy crossbow with 20 bolts, 63 gp
+**Combat Gear** [[[potion of bull's strength]]], [[[potion of cure light wounds]]] (2), [[[potion of hide from animals]]]; **Other Gear** masterwork studded leather, masterwork handaxes (2), masterwork heavy crossbow with 20 bolts, 63 gp
 
 Poachers hunt animals for meat or trophies in areas where hunting is forbidden.
