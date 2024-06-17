@@ -9,12 +9,15 @@ Medium [[[humanoid]]] ([[[medusan]]])
 **HP** 27 (3d10+6)
 ; +2 Will saves
 ##purple|**__Offense__**##
-**Special Abilities** favour enemy (1; +2)
+**Special Abilities** favour enemy (1 enemy; +2), scuffle (+2d4, +1 AC)
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 12, **Cha** 10
+**Feats** [[[Two-Weapon Fighting]]]
 **Skills** [[[Perception]]] +2
-**SQ** dual-minded, hypnotic, snake hair
+**SQ** combat style (two-weapon fighting), dual-minded, hypnotic, snake hair, track
 **Languages** Common
+
+Combat Feat Feat
 
 
 
