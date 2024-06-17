@@ -3,7 +3,7 @@ title:Psychopomp Nosoi
 
 ##purple|**Pyschopomp, Nosoi (CR 2)**##
 Tiny [[[outsider]]] ([[[psychopomp]]])
-**Init** 13; **Senses** [[[darkvision]]], [[[spiritsense]]]; **Notice** 19
+**Init** 13; **Senses** [[[darkvision]]], [[[spiritsense]]]; **Notice** 20
 ##purple|**__Defense__**##
 **AC** 15, ff 12 
 (+3 Dex, +2 size)
@@ -11,44 +11,26 @@ Tiny [[[outsider]]] ([[[psychopomp]]])
 **Fort** +2, **Ref** +6, **Will** +4
 **DR** 2/adamantine; **Immune** death, disease, poison; **Resist** cold 10, electricity 10
 ##purple|**__Offense__**##
-
+**Speed** 20 ft., fly 50 ft.
+**Melee** bite +8 (1d3–1)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** haunting melody
+**Spell-Like Abilities (CL 3rd; caster check +6)**
+At will—[[[invisibility]]]
+3/day—[[[speak with dead]]] (6 questions, CL 12th)
+1/day—[[[hide from undead]]] (W-DC 14), [[[sound burst]]] (F-DC 15)
 ##purple|**__Statistics__**##
+**Str** 8, **Dex** 16, **Con** 12, **Int** 11, **Wis** 13, **Cha** 16
+**Base Atk** +3; **CMB** +4; **CMD** 13
+**Feats** [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +6, [[[Knowledge]]] (history) +6, [[[Knowledge]]] (planes) +6, [[[Perception]]] +10, [[[Profession]]] (scribe) +7, [[[Sense Motive]]] +7
+**Languages** Abyssal, Celestial, Infernal
+**SQ** change shape (raven or songbird [same statistics], [[[beast shape II]]]), spirit touch
 ##purple|**__Ecology__**##
+
 ##purple|**__Special Abilities__**##
 
 
-
-
-
-Speed 20 ft., fly 50 ft. (good)
-
-Melee bite +8 (1d3–1)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Special Attacks haunting melody
-
-Spell-Like Abilities (CL 3rd; concentration +6)
-
-At will—invisibility (self only)
-
-3/day—speak with dead (6 questions, CL 12th)
-
-1/day—hide from undead (DC 14), sound burst (DC 15)
-
-STATISTICS
-
-Str 8, Dex 16, Con 12, Int 11, Wis 13, Cha 16
-
-Base Atk +3; CMB +4; CMD 13
-
-Feats Alertness, Weapon Finesse
-
-Skills Fly +17, Knowledge (history) +6, Knowledge (planes) +6, Perception +9, Profession (scribe) +7, Sense Motive +3, Stealth +17
-
-Languages Abyssal, Celestial, Infernal
-
-SQ change shape (raven or songbird [same statistics], beast shape II), spirit touch
 
 ECOLOGY
 
