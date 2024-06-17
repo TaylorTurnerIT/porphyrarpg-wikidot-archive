@@ -1,21 +1,18 @@
 title:Pooka
+//This creature combines the features of a sprightly girl and a black rabbit. A wicked, whimsical grin gleams on her face.//
+
 ##purple|**Pooka**##
+Tiny [[[fey]]]
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 18
+##purple|**__Defense____**##
+##purple|**__Offense____**##
+##purple|**__Statistics____**##
+##purple|**__Ecology____**##
+##purple|**__Special Abilities____**##
 
-This creature combines the features of a sprightly girl and a black rabbit. A wicked, whimsical grin gleams on her face.
-
-POOKACR 2
-
-XP 600
-
-CN Tiny fey
-
-Init +7; Senses darkvision 60 ft., low-light vision; Perception +8
-
-DEFENSE
-
-AC 16, touch 15, flat-footed 13 (+3 Dex, +1 natural, +2 size)
-
-hp 18 (4d6+4); fast healing 2
+**AC** 16, ff 13 
+(+3 Dex, +1 natural, +2 size)
+**HP** 22 (4d6+8); [[[fast healing]]] 2
 
 Fort +2, Ref +7, Will +5
 
