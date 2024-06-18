@@ -46,19 +46,21 @@ Upon reaching 6th level, and every eight levels thereafter (14th, 18th), you can
 
 **Mind Over Metal (Ex):** A 2nd-level, you are skilled at taking blows such that your armor or shield deflects them harmlessly. When using armor or a shield, you can use your Intelligence modifier in place of your Dexterity modifier for determining your Armor Class. Your armor check penalty limits how much of your Intelligence bonus you add to your AC and you lose this bonus if flat-footed or would be denied your Dexterity bonus to armor class.
 
-**Know Your Enemy (Ex):** A 4th level as a free action, you can study your foes to gain insight into their weaknesses. When you make a [[[Knowledge]]] check appropriate to the creature’s type (DC 10 + the target’s CR, but might vary for certain monsters, see the [[[Knowledge]]] skill). You may retry a check to identify enemies by taking a move action to do so. At 13th level, the student can reroll a failed identification roll as a swift action.
-
-Success grants you a +1 insight bonus against your enemy. This is in addition to the normal results of a knowledge roll. The bonus increases to +2 at 9th level, +3 at 13th level, and +4 at 17th level and applies against all enemies the student has identified.
-
-This insight bonus may be applied to one of the following stances, chosen when the first check is made. If you have simultaneously identified several creatures has the same stance against all of them. You may change your stance as a move action. At 9th level, the student can change stance as a swift action.
-* **Martial Stance:** Attack and damage rolls against the target. At 4th level, you are treated as having the [[[Critical Focus]]] feat for the purpose of attacks against a studied foe.
-* **Defensive Stance:** Armor Class and saving throws against the target’s attacks. At 6th level, the student is treated as having the Mobility feat when provoking attacks of opportunity from a studied foe.
-* **Tactical Stance:** CMB and CMD when initiating or defending against [[[bull rush]]], [[[disarm]]], [[[grapple]]], [[[overrun]]], and [[[trip]]] combat maneuvers. At 8th level, you gain the ability to react to danger from studied enemies before your senses would normally allow you to do so. You cannot be caught flat-footed, nor do you lose your Dex bonus to AC if the attacker is invisible. You still lose your Dexterity bonus to Armor Class if immobilized. You can still lose your Dexterity bonus to Armor Class if an opponent successfully uses the feint action against you.
-
 **Armor Training (Ex):** Starting at 3rd level, you learn to be more maneuverable while wearing armor. Whenever you are wearing armor, you reduce the armor check penalty by 1 (to a minimum of 0) and increases the maximum Dexterity (or Intelligence) bonus allowed by your armor by 1. Every four levels thereafter (7th, 11th, and 15th), these bonuses increase by +1 each time, to a maximum –4 reduction of the armor check penalty and a +4 increase of the maximum Dexterity bonus allowed.
 In addition, you can also move at your normal speed while wearing medium armor. At 7th level, you can move at your normal speed while wearing heavy armor.
 
 **Anticipate (Ex):** A 4th-level, you can anticipate your enemy’s moves. You can ignore any damage and effects of a spell or ability your successfully saved against, such as the entangling effect of a [[[web]]] spell or the half damage from an [[[inflict serious wounds]]] spell. This ability has no effect against effects that do not allow saving throws (such as darkness, Difficulty Class (DC), etc.).
+
+
+**Know Your Enemy (Ex):** A 5th level as a free action, you can study your foes to gain insight into their weaknesses. When you make a [[[Knowledge]]] check appropriate to the creature’s type (DC 10 + the target’s CR, but might vary for certain monsters, see the [[[Knowledge]]] skill). You may retry a check to identify enemies by taking a move action to do so. At 13th level, the student can reroll a failed identification roll as a swift action.
+
+Success grants you a +1 insight bonus against your enemy. This is in addition to the normal results of a knowledge roll. The bonus increases to +2 at 9th level, +3 at 13th level, and +4 at 17th level and applies against all enemies the student has identified.
+
+This insight bonus may be applied to one of the following stances, chosen when the first check is made. If you have simultaneously identified several creatures has the same stance against all of them. You may change your stance as a move action. At 9th level, the student can change stance as a swift action.
+
+* **Martial Stance:** Attack and damage rolls against the target. At 4th level, you are treated as having the [[[Critical Focus]]] feat for the purpose of attacks against a studied foe.
+* **Defensive Stance:** Armor Class and saving throws against the target’s attacks. At 6th level, the student is treated as having the Mobility feat when provoking attacks of opportunity from a studied foe.
+* **Tactical Stance:** CMB and CMD when initiating or defending against [[[bull rush]]], [[[disarm]]], [[[grapple]]], [[[overrun]]], and [[[trip]]] combat maneuvers. At 8th level, you gain the ability to react to danger from studied enemies before your senses would normally allow you to do so. You cannot be caught flat-footed, nor do you lose your Dex bonus to AC if the attacker is invisible. You still lose your Dexterity bonus to Armor Class if immobilized. You can still lose your Dexterity bonus to Armor Class if an opponent successfully uses the feint action against you.
 
 **Telling Blow (Ex):** At 8th level, you can aim your blows at the weakest point in a studied foe’s defense, ignoring up to 3 points of damage reduction. This does not apply to damage reduction without a type (such as DR 10/—). This ability cannot be used against creatures that are immune to critical hits or otherwise lack discernible weak points. This ability stacks with the [[[Penetrating Strike]]] feat.
 
