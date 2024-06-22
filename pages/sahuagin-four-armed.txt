@@ -7,18 +7,18 @@ Medium [[[monstrous humanoid]]] ([[[aquatic]]])
 ##purple|**__Defense__**##
 **AC** 16, ff 15
 (+1 Dex, +5 natural)
-**HP** 15 (2d10+4)
+**HP** 19 (2d10+8)
 **Fort** +5, **Ref** +4, **Will** +4
 **Weaknesses** [[[light blindness]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft., swim 60 ft.
-**Melee** mwk trident +5 (1d8+3), bite –1 (1d4+1) or 2 claws +4 (1d4+2), bite +4 (1d4+2)
+**Melee** mwk trident +5 (1d8+3), bite +2 (1d4+1) or 4 claws +4 (1d4+2), bite +4 (1d4+2)
 **Ranged** underwater heavy crossbow +3 (1d10/19–20)
 **Special Attacks** blood frenzy
 ##purple|**__Statistics__**##
 **Str** 14, **Dex** 13, **Con** 14, **Int** 14, **Wis** 13, **Cha** 9
 **Base Atk** +2; **CMB** +4; **CMD** 15
-**Feats** [[[Great Fortitude]]]
+**Feats** [[[Great Fortitude]]], [[[Multiattack]]]^^b^^, [[[Toughness]]]^b
 **Skills** [[[Athletics]]] +7, [[[Handle Animal]]] +3, [[[Perception]]] +6, [[[Ride]]] +6, [[[Stealth]]] +6, [[[Survival]]] +6
 **Languages** Aquan, Common; [[[speak with sharks]]]
 ##purple|**__Ecology__**##
