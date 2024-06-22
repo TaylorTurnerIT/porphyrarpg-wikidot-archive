@@ -1,41 +1,27 @@
 title:Rakshasa, Raktavarna
 What at first appears to be a bejeweled blade shimmers and writhes, transforming into a hideous, red-eyed serpent.
 
-RAKTAVARNACR 2
+##purple|**Rakshasa, Raktavarna (CR 2)**##
+Tiny [[[outsider]]] ([[[native]]], [[[rakshasa]]], [[[shapechanger]]])
+**Init** 13; **Senses** [[[darkvision]]], [[[detect magic]]]; **Notice** 17
+##purple|**__Defense__**##
+**AC** 17, flat-footed 14; **SR** 19 
+(+3 Dex, +2 natural, +2 size)
+**HP** 22 (3d10+6)
+**Fort** +3, **Ref** +6, **Will** +4
+**DR** 5/platinum or piercing
+##purple|**__Offense__**##
+**Speed** 20 ft., climb 20 ft., swim 20 ft.
+**Melee** bite +8 (1d4–2 plus poison)
+**Special Attacks** [[[detect thoughts]]] (W-DC 13)
+**Spell-Like Abilities** (CL 3rd; caster check +5)
+Constant—[[[comprehend languages]]]
+1/day—[[[charm person]]] (W-DC 13), [[[suggestion]]] (W-DC 15)
+1/week—[[[commune]]] (CL 12th, 6 questions)
+##purple|**__Statistics__**##
 
-XP 600
-
-LE Tiny outsider (native, rakshasa, shapechanger)
-
-Init +3; Senses darkvision 60 ft., detect magic; Perception +9
-
-DEFENSE
-
-AC 17, touch 15, flat-footed 14 (+3 Dex, +2 natural, +2 size)
-
-hp 22 (3d10+6)
-
-Fort +3, Ref +6, Will +4
-
-DR 5/good or piercing; SR 17
-
-OFFENSE
-
-Speed 20 ft., climb 20 ft., swim 20 ft.
-
-Melee bite +8 (1d4–2 plus poison)
-
-Special Attacks detect thoughts (DC 13)
-
-Spell-Like Abilities (CL 6th; concentration +8)
-
-Constant—comprehend languages
-
-1/day—charm person (DC 13), suggestion (DC 15)
-
-1/week—commune (CL 12th, 6 questions)
-
-STATISTICS
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 Str 7, Dex 16, Con 15, Int 12, Wis 13, Cha 14
 
