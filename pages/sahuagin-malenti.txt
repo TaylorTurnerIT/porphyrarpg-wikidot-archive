@@ -17,6 +17,8 @@ Medium [[[monstrous humanoid]]] ([[[aquatic]]])
 **Melee** mwk trident +5 (1d8+3)
 **Ranged** underwater heavy crossbow +5 (1d10/19–20)
 **Special Attacks** blood frenzy
+**Spell-Like Abilities (CL 2nd; caster check +3)**
+3/day-[[[command]]] (aquatic subtype only) (W-DC 12)
 ##purple|**__Statistics__**##
 **Str** 14, **Dex** 17, **Con** 14, **Int** 14, **Wis** 13, **Cha** 13
 **Base Atk** +2; **CMB** +4; **CMD** 15
