@@ -5,31 +5,22 @@ title:Qlippoth, Cythnigot
 Tiny [[[outsider]]] ([[[qlippoth]]])
 **Init** 11; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Order]]]), [[[detect magic]]]; **Notice** 15
 ##purple|**__Defense__**##
+**AC** 14, flat-footed 13 
+(+1 Dex, +1 natural, +2 size)
+**HP** 16 (3d10)
+**Fort** +3, **Ref** +6, **Will** +0
+**DR** 5/dreamstone; **Immune** cold, mind, poison; **Resist** acid 10, electricity 10, fire 10
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-AC 14, touch 13, flat-footed 13 (+1 Dex, +1 natural, +2 size)
-
-hp 16 (3d10)
-
-Fort +1, Ref +6, Will +2
-
-DR 5/cold iron or lawful; Immune cold, poison, mind-affecting effects; Resist acid 10, electricity 10, fire 10
-
-OFFENSE
-
-Speed 40 ft., fly 60 ft. (good)
-
-Melee bite +6 (1d6+1 plus spores)
-
-Space 2-1/2 ft.; Reach 0 ft.
-
-Special Attacks horrific appearance (10 feet, DC 9)
-
-Spell-Like Abilities (CL 6th, concentration +4)
+**Speed** 40 ft., fly 60 ft.
+**Melee** bite +6 (1d6+1 plus spores)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** horrific appearance (10 feet, W-DC 9)
+**Spell-Like Abilities (CL 3rd, caster check +2)**
 
 Constant—detect law, detect magic, fly
 
