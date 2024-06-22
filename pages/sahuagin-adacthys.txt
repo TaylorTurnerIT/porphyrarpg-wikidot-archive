@@ -12,14 +12,13 @@ Large [[[monstrous humanoid]]] ([[[aquatic]]])
 **Weaknesses** [[[light blindness]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft., swim 60 ft.
-**Melee** mwk trident +5 (1d8+3), bite –1 (1d4+1) or 2 claws +4 (1d4+2), bite +4 (1d4+2)
-**Ranged** underwater heavy crossbow +3 (1d10/19–20)
+**Melee** 2 claws +7 (1d6+3), bite +7 (1d6+3)
 **Special Attacks** blood frenzy
 ##purple|**__Statistics__**##
 **Str** 22, **Dex** 11, **Con** 18, **Int** 14, **Wis** 13, **Cha** 9
 **Base Atk** +2; **CMB** +4; **CMD** 15
 **Feats** [[[Great Fortitude]]]
-**Skills** [[[Athletics]]] +7, [[[Handle Animal]]] +3, [[[Perception]]] +6, [[[Ride]]] +6, [[[Stealth]]] +6, [[[Survival]]] +6
+**Skills** [[[Athletics]]] +11, [[[Handle Animal]]] +3, [[[Perception]]] +6, [[[Ride]]] +5, [[[Stealth]]] +1, [[[Survival]]] +6
 **Languages** Aquan, Common; [[[speak with aquatic marine megafauna]]]
 ##purple|**__Ecology__**##
 **Environment** marine
