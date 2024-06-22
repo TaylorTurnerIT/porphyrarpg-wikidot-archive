@@ -1,7 +1,12 @@
 title:Ratling
-This ratlike creature has tiny human hands in place of its front paws, and an unnerving human face with a toothy mouth.
+//This ratlike creature has tiny human hands in place of its front paws, and an unnerving human face with a toothy mouth.//
 
-RATLINGCR 2
+##purple|**Ratling (CR 2)**##
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 XP 600
 
