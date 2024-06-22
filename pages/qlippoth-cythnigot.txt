@@ -1,11 +1,15 @@
 title:Qlippoth, Cythnigot
 //This six-legged horror has a spider's face and a fibrous stalk growing out of its back—a stalk ending in a snapping mouth.//
 
-**Qlippoth, Cythnigot (CR 2)**
+##purple|**Qlippoth, Cythnigot (CR 2)**##
 Tiny [[[outsider]]] ([[[qlippoth]]])
-**Init** 11; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[The order]]]), [[[detect magic]]]; **Notice** 15
+**Init** 11; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Order]]]), [[[detect magic]]]; **Notice** 15
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-DEFENSE
 
 AC 14, touch 13, flat-footed 13 (+1 Dex, +1 natural, +2 size)
 
