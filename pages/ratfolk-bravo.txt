@@ -12,13 +12,13 @@ Small [[[humanoid]]] ([[[rodentia]]])
 **Speed** 20 ft.
 Melee mwk handaxe +5 (1d4/×3)
 Ranged mwk musket +8 (1d10/×4)
-Special Attacks grit (2)
+Special Attacks grit (4), swarming
 ##purple|**__Statistics__**##
 **Str** 11, **Dex** 17, **Con** 12, **Int** 12, **Wis** 14, **Cha** 8
 **Base Atk** +3; **CMB** +3; **CMD** 16
 **Feats** [[[Gunsmithing]]], [[[Point-Blank Shot]]], [[[Rapid Reload]]] (musket)
 **Skills** [[[Disable Device]]] +5, [[[Profesion]]] (alchemist) +3, [[[Perception]]] +4
-**SQ** kit-basher, poison use, rodent empathy, swarming, weapon familiarity
+**SQ** gunsmith, kit-basher, poison use, rodent empathy, weapon familiarity
 **Language** Aklo, Common
 **Combat Gear** [[[oil of silence]]], [[[potion of cure light wounds]]], [[[alchemist fire]]], [[[black powder horn]]] (2) with 20 doses of [[[black powder]]], [[[flare cartridge]]] (5), [[[paper cartridge]]] (10); **Other Gear** mwk studded leather, mwk handaxe, mwk musket with 20 bullets, gunsmith's kit, 211 gp
 
