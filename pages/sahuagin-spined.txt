@@ -1,9 +1,9 @@
 title:Sahuagin, Spined
-Spined Sahuagin: Covered in hundreds of needlelike spines, spined sahuagin can raise their piercing protrusions to impale creatures that touch them. Any creature that successfully grapples or is grappled by a spined sahuagin, or hits one with an unarmed strike or natural weapon, takes 1d4 points of piercing damage. Additionally, these mutants gain Defensive Combat Training and Improved Grapple as bonus feats. Spined sahuagin most commonly appear in depths that also serve as the hunting grounds of sea serpents, thalassic behemoths, or other massive aquatic predators.
+**Spined Sahuagin:** Covered in hundreds of needlelike spines, spined sahuagin can raise their piercing protrusions to impale creatures that touch them. Any creature that successfully grapples or is grappled by a spined sahuagin, or hits one with an unarmed strike or natural weapon, takes 1d4 points of piercing damage. Additionally, these mutants gain Defensive Combat Training and Improved Grapple as bonus feats. Spined sahuagin most commonly appear in depths that also serve as the hunting grounds of sea serpents, thalassic behemoths, or other massive aquatic predators.
 
 //This scaly humanoid has a long, fish-like tail. Its arms and legs end in webbed claws, and its piscine head features a toothy maw.//
 
-##purple|**Sahuagin (CR 2)**##
+##purple|**Sahuagin, Spined (CR 2)**##
 Medium [[[monstrous humanoid]]] ([[[aquatic]]])
 **Init** 11; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]]; **Notice** 16
 ##purple|**__Defense__**##
