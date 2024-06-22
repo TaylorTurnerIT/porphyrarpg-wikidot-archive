@@ -1,25 +1,21 @@
 title:Sahkil Esipil
-This creature's stout canine torso tops a slimy mass resembling an earthworm. Disgusting veins dangle from its face.
+//This creature's stout canine torso tops a slimy mass resembling an earthworm. Disgusting veins dangle from its face.//
 
-ESIPILCR 2
+##purple|**Sahkil, Esipil (CR 2)**##
+Tiny [[[outsider]]] ([[[sahkil]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 17
+##purple|**__Defense__**##
+**AC** 16, ff 13 
+(+3 Dex, +1 natural, +2 size)
+**HP** 19 (3d10+3)
+**Fort** +2, **Ref** +6, **Will** +4
+**DR** 5/adamantine; **Immune** death, disease, fear, poison; **Resist** cold 10, electricity 10, sonic 10
+##purple|**__Offense__**##
 
-XP 600
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-NE Tiny outsider (evil, extraplanar, sahkil)
-
-Init +7; Senses darkvision 60 ft., low-light vision; Perception +7
-
-DEFENSE
-
-AC 16, touch 15, flat-footed 13 (+3 Dex, +1 natural, +2 size)
-
-hp 19 (3d10+3)
-
-Fort +4, Ref +4, Will +4
-
-DR 5/good; Immune death effects, disease, fear effects, poison; Resist cold 10, electricity 10, sonic 10
-
-OFFENSE
 
 Speed 30 ft.
 
