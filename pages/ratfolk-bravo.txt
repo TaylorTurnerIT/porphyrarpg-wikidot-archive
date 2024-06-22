@@ -1,0 +1,35 @@
+title:Ratfolk Bravo (CR 2)
+##purple|**Ratfolk Bravo (CR 2)**##
+Ratfolk (Last Kingdom) [[[gunslinger]]] 3
+Small [[[humanoid]]] ([[[rodentia]]])
+**Init** 13; **Senses** [[[carrion sense]]], [[[darkvision]]]; **Notice** 12
+##purple|**__Defense__**##
+**AC** 17, ff 14
+(+3 armor, +3 Dex, +1 size)
+**HP** 24 (3d10+3)
+**Fort** +2, **Ref** +6, **Will** +5 
+##purple|**__Offense__**##
+**Speed** 20 ft.
+Melee mwk handaxe +5 (1d4/×3)
+Ranged mwk musket +8 (1d10/×4)
+Special Attacks grit (2)
+##purple|**__Statistics__**##
+**Str** 11, **Dex** 17, **Con** 12, **Int** 12, **Wis** 14, **Cha** 8
+**Base Atk** +3; **CMB** +3; **CMD** 16
+**Feats** [[[Gunsmithing]]], [[[Point-Blank Shot]]], [[[Rapid Reload]]] (musket)
+**Skills** [[[Disable Device]]] +5, [[[Profesion]]] (alchemist) +3, [[[Perception]]] +4
+**SQ** kit-basher, poison use, rodent empathy, swarming, weapon familiarity
+**Language** Aklo, Common
+**Combat Gear** [[[oil of silence]]], [[[potion of cure light wounds]]], [[[alchemist fire]]], [[[black powder horn]]] (2) with 20 doses of [[[black powder]]], [[[flare cartridge]]] (5), [[[paper cartridge]]] (10); **Other Gear** mwk studded leather, mwk handaxe, mwk musket with 20 bullets, gunsmith's kit, 211 gp
+
+
+
+
+
+
+
+Skills Acrobatics +9 (+5 when jumping), Climb +5, Craft (alchemy) +9, Knowledge (local) +6, Perception +10, Sleight of Hand +9, Swim +5
+
+Languages Common, Undercommon
+
+SQ deeds (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), gunsmith
