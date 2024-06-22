@@ -1,13 +1,9 @@
 title:Qlippoth, Cythnigot
-This six-legged horror has a spider's face and a fibrous stalk growing out of its back—a stalk ending in a snapping mouth.
+//This six-legged horror has a spider's face and a fibrous stalk growing out of its back—a stalk ending in a snapping mouth.//
 
-CYTHNIGOTCR 2
-
-XP 600
-
-CE Tiny outsider (chaotic, evil, extraplanar, qlippoth)
-
-Init +1; Senses darkvision 60 ft., detect law, detect magic; Perception +5
+**Qlippoth, Cythnigot (CR 2)**
+Tiny [[[outsider]]] ([[[qlippoth]]])
+**Init** 11; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[The order]]]), [[[detect magic]]]; **Notice** 15
 
 DEFENSE
 
