@@ -1,0 +1,87 @@
+title:Sylvan Protector, forest gnome druid 3
+##purple|**Sylvan Protector (CR 2)**##
+Forest gnome druid 3
+##purple||**__Defense__**##
+##purple||**__Offense__**##
+##purple||**__Statistics__**##
+**Str** 6, **Dex** 14, **Con** 17, **Int** 10, **Wis** 15, **Cha** 13
+
+
++2 Constitution, +2 Wisdom, –2 Strength: You are physically weak but surprisingly hardy and in touch with their natural surroundings.
+Humanoid: You are a humanoid with the gnomish subtype.
+Small: You are a Small creature and gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a –1 penalty to their Combat Maneuver Bonus and Combat Maneuver Defense, and a +4 size bonus on Stealth checks.
+Normal Speed: You have a base speed of 30 feet.
+Low-Light Vision: You can see in areas of low-light without penalty.
+Bond to the Land (Forest or Jungle): You have strong ties to specific kind of terrain, as a holdover from your fey origins. You gain a +2 dodge bonus to AC when in a specific terrain type selected. This choice is made at character creation, and cannot be changed.
+Enchantment Resistance: You gain a +2 racial saving throw bonus against enchantment spells and effects.
+Gnome Magic (Sp; Cha): You add +1 to the DC of any saving throws against illusion spells that they cast. You also gain the following spell-like abilities: 1/day—dancing lights, ghost sound, prestidigitation, and speak with animals. The caster level for these effects is equal to the gnome's level.
+Keen Senses: You receive a +2 racial bonus on Perception checks.
+Obsessive: You receive a +2 racial bonus on a Profession skill of your choice.
+Warden of Nature: You must often protect their homes against unnatural or pestilential infestations. You gain a +2 dodge bonus to AC against aberrations, oozes, and vermin, and a +1 racial bonus on attack rolls against them because of their special training.
+Languages: You begin play speaking Common, Gnome, and Old Porphyran. Gnomes with high Intelligence scores can choose from the following: Dwarven, Elven, Giant, Goblin, Ignan, and Orc.
+
+SYLVAN PROTECTORCR 2
+
+XP 600
+
+Gnome druid 3
+
+CN Small humanoid (gnome)
+
+Init +2; Senses low-light vision; Perception +8
+
+DEFENSE
+
+AC 18, touch 13, flat-footed 16 (+3 armor, +2 Dex, +2 shield, +1 size)
+
+hp 24 (3d8+7)
+
+Fort +5, Ref +3, Will +5; +2 vs. illusions
+
+Defensive Abilities defensive training (+4 dodge bonus to AC vs. giants)
+
+OFFENSE
+
+Speed 20 ft.
+
+Melee sickle +1 (1d4–2)
+
+Special Attacks +1 on attack rolls against goblinoid and reptilian humanoids
+
+Domain Spell-Like Abilities (CL 3rd; concentration +5)
+
+5/day—lightning arc
+
+Gnome Spell-Like Abilities (CL 3rd; concentration +5)
+
+1/day—dancing lights, ghost sound, prestidigitation, speak with animals
+
+Druid Spells Prepared (CL 3rd; concentration +5)
+
+2nd—flaming sphere (DC 14), summon swarm, wind wal lD
+
+1st—cure light wounds (2), obscuring mis tD, speak with animals
+
+0 (at will)—flare (DC 12), light, stabilize, virtue
+
+D Domain spell; Domain Air
+
+TACTICS
+
+During Combat The druid casts spider climb and hides, then casts obscuring mist.
+
+STATISTICS
+
+
+
+Base Atk +2; CMB –1; CMD 11
+
+Feats Augment Summoning, Spell Focus (conjuration)
+
+Skills Handle Animal +7, Heal +6, Knowledge (nature) +6, Perception +8, Spellcraft +6, Stealth +8, Survival +10
+
+Languages Common, Druidic, Gnome
+
+SQ nature bond (Air domain), nature sense, wild empathy +5, woodland stride, trackless step
+
+Combat Gearscrolls of cure light wounds (3), scroll of spider climb, tanglefoot bags (2); Other Gear+1 leather armor, masterwork heavy wooden shield, sickle, holly and mistletoe, spell component pouch, 95 gp
