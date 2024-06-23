@@ -11,12 +11,13 @@ Medium [[[outsider]]] ([[[native]]])
 **Defensive Abilities** memories of war (human); **Resist** sonic 5
 ##purple|**__Offense__**##
 **Speed** 30 ft.
-**Melee** 
+**Melee** heavy flail +4 (1d10+3/19-20)
+**Ranged** light crossbow +1 (1d8/19-20)
 **Special Attacks** channel positive energy (W-DC 13; 7/day; 3d6)), hatred of angels
 **Spells Prepared (CL 3rd; caster check +5)
-2nd-3 [[[bestow insight]]], [[[detect thoughts]]] (W-DC 14)
-1st-4 [[[comprehend languages]]], [[[expeditious construction]]]
-0th (at-will)-4
+2nd-[[[bestow insight]]], [[[detect thoughts]]] (W-DC 14), [[[hold person]]] (W-DC 14)
+1st-[[[command]]], [[[comprehend languages]]], [[[erase]]], [[[expeditious construction]]]
+0th (at-will)-[[[detect magic]]], [[[detect poison]]], [[[purify food and drink]]], [[[stabilize]]]
 **Domains** [[[artifice-domain|Artifice]]], [[[Knowledge-domain|Knowledge]]]
 **Class Spell-Like Abilities (CL 3rd; caster check +5)**
 At-will - [[[mending]]], lore keeper
@@ -31,59 +32,5 @@ At-will - [[[mending]]], lore keeper
 **SQ** metal magic
 **Languages** Common, Koinkin, Old Porphyran
 **Combat Gear** [[[potion of invisibility]]], [[[scroll of comprehend languages]]], [[[scroll of cure moderate wounds]]], [[[scroll of darkness]]], [[[scroll of find traps]]], [[[alchemist fire]]] (2), [[[everburning torch]]], [[[smokestick]]] (2); **Other Gear** mwk breastplate, light crossbow with 20 bolts, quarterstaff, silver holy symbol of [[[Atum]]], 537 gp
-
-
-
-
-
-
-AC 15, touch 9, flat-footed 15 (+6 armor, –1 Dex)
-
-hp 23 (3d8+6)
-
-Fort +4, Ref +0, Will +6
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee quarterstaff +3 (1d6+1)
-
-Ranged light crossbow +1 (1d8/19–20)
-
-Special Attacks channel negative energy 7/day (DC 13, 2d6), hand of the acolyte (6/day)
-
-Domain Spell-Like Abilities (CL 3rd; concentration +6)
-
-6/day—blast rune (1d6+1 energy damage, 3 rounds)
-
-Cleric Spells Prepared (CL 3rd; concentration +6)
-
-2nd—hold person (DC 16), magic mouthD, spiritual weapon
-
-1st—command (2, DC 15), eraseD, obscuring mist
-
-0 (at will)—detect magic, detect poison, purify food and drink, stabilize
-
-D Domain spell; Domains Magic, Rune
-
-TACTICS
-
-During Combat The cleric uses his scroll of darkness, then follows with ranged spells.
-
-STATISTICS
-
-
-Base Atk +2; CMB +3; CMD 12
-
-Feats Extra Channel, Scribe Scroll, Selective Channeling, Spell Focus (enchantment)
-
-Skills Knowledge (arcana) +7, Perception +6, Sense Motive +9, Spellcraft +7
-
-Languages Common
-
-SQ aura
-
-
 
 The scholar priest is a devotee of magical knowledge, securing it from the unworthy at all costs.
