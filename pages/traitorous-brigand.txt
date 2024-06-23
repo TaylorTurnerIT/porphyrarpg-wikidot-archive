@@ -2,54 +2,25 @@ title:Traitorous Brigand, Half-Human Fighter 3
 ##purple|**Traitorous Brigand (CR 2)**##
 Half-human fighter 3
 Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
-**Init** 11; **Senses** [[[darkvision]]]; **Notice** 11
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
 **AC** 17, ff 16 
 (+6 armor)
 **HP** 27 (3d10+6)
-**Fort** +6, **Ref** +0, **Will** +3; **ACP** -3
-**Defensive Abilities** sacred tattoo
+**Fort** +6, **Ref** +2, **Will** +4; **ACP** -1
+**Defensive Abilities** bravery +1, sacred tattoo
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
+**Melee** mwk greataxe +7 (1d12+4/×3) or truncheon +6 (1d6+3 nonlethal)
+**Ranged** javelin +4 (1d6+3)
+**Special Attacks** martial training, stamina (5)
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 12, **Con** 14, **Int** 10, **Wis** 8, **Cha** 13
-**Skills** [[[Intimidate]]] +5, [[[Perception]]] +1
-**SQ** bestial and intimidating, born to the land (mountains), chain fighter
+**Base Atk** +3; **CMB** +6; **CMD** 17
+**Feats** [[[Cleave]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +9, [[[Intimidate]]] +11, [[[Perception]]] +7, [[[Survival]]] +7
+**SQ** armor training 1, bestial and intimidating, born to the land (mountains), chain fighter
 **Languages** Common, Orcish
-
-
-hp 30 (3d10+9)
-
-Fort +5, Ref +2, Will +2; +1 vs. fear
-
-Defensive Abilities bravery +1, orc ferocity
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk greataxe +7 (1d12+4/×3) or sap +6 (1d6+3 nonlethal)
-
-Ranged javelin +4 (1d6+3)
-
-TACTICS
-
-During Combat The fighter opens with an Intimidate check to demoralize the nearest enemy, then wades in with his axe using Cleave when possible.
-
-STATISTICS
-
-
-
-Base Atk +3; CMB +6; CMD 17
-
-Feats Cleave, Improved Initiative, Iron Will, Power Attack
-
-Skills Climb +5, Intimidate +9, Survival +3, Swim +5
-
-Languages Common, Orc
-
-SQ armor training 1, orc blood, weapon familiarity
-
-Combat Gearpotion of bull's strength, potion of cure moderate wounds, potion of enlarge person (CL 3rd); Other Gear masterwork breastplate, javelins (4), masterwork greataxe, sap, sack, gold necklace (worth 100 gp), 124 gp
+**Combat Gear** [[[potion of bull's strength]]], [[[potion of cure moderate wounds]]], [[[potion of enlarge person]]] (CL 3rd); **Other Gear** mwk breastplate, javelins (4), mwk greataxe, sap, sack, gold necklace (worth 100 gp), 124 gp
 
 Brigands are hard as nails and always look out for themselves first.
