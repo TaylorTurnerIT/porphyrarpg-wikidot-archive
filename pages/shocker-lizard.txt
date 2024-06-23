@@ -5,33 +5,24 @@ title:Shocker Lizard
 Small [[[magical beast]]]
 **Init** 16; **Senses** [[[darkvision]]], electricity sense; **Notice** 18
 ##purple|**__Defense__**##
-
+**AC** 16, ff 14 
+(+2 Dex, +3 natural, +1 size)
+**HP** 19 (3d10+3)
+**Fort** +4, **Ref** +5, **Will** +2
+**Immune** electricity
+##purple|**__Defense__**##
+**Speed** 40 ft., climb 20 ft., swim 20 ft.
+**Melee** bite +4 (1d4)
+**Special Attacks** shock
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
 
 
 
 
 
 
-
-AC 16, touch 13, flat-footed 14 (+2 Dex, +3 natural, +1 size)
-
-hp 19 (3d10+3)
-
-Fort +4, Ref +5, Will +2
-
-Immune electricity
-
-OFFENSE
-
-Speed 40 ft., climb 20 ft., swim 20 ft.
-
-Melee bite +4 (1d4)
-
-Special Attacks shock
 
 STATISTICS
 
