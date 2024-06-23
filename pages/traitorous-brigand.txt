@@ -10,7 +10,7 @@ Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
 **Fort** +6, **Ref** +2, **Will** +4; **ACP** -1
 **Defensive Abilities** bravery +1, sacred tattoo
 ##purple|**__Offense__**##
-**Speed** 30 ft. 
+**Speed** 20 ft. 
 **Melee** mwk greataxe +7 (1d12+4/×3) or truncheon +6 (1d6+3 nonlethal)
 **Ranged** javelin +4 (1d6+3)
 **Special Attacks** martial training, stamina (5)
