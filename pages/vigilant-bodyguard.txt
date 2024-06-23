@@ -20,7 +20,7 @@ Medium [[[humanoid]]] ([[[planar]]])
 **Str** 14, **Dex** 15, **Con** 12, **Int** 10, **Wis** 15, **Cha** 10
 **Base Atk** +3; **CMB** +5, **CMD** 19
 **Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Snake Style]]], [[[Weapon Focus]]] (unarmed) 
-**Skills** [[[Acrobaticsl]]] +8, [[[Deception]]] +5,  [[[Knowledge]]] (religion) +6, [[[Sense Motive]]] +10
+**Skills** [[[Acrobatics]]] +8, [[[Deception]]] +5,  [[[Knowledge]]] (religion) +6, [[[Sense Motive]]] +10
 **SQ** fast movement, faithful ([[[Thurin’Waethil]]]]), skilled ([[[Deception]]], [[[Sense Motive]]])
 **Languages** Abyssal, Common
 **Combat Gear** [[[potion of cure light wounds]]] (3), [[[potion of mage armor]]], [[[potion of magic weapon]]], [[[potion of owl's wisdom]]], [[[smokestick]]] (3); **Other Gear** dagger, nunchaku, shuriken (20), [[[bracers of armor +1]]], 30 gp
