@@ -2,9 +2,10 @@ title:Soulsliver
 //This smooth-featured, humanoid creature appears to have skin made entirely of mirrored glass.//
 
 ##purple|**Soulsliver (CR 2)**##
-Medium [[[outsider]] ([[[shapechanger]]])
+Medium [[[outsider]]] ([[[shapechanger]]])
 **Init** 17; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
+
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
@@ -12,11 +13,9 @@ Medium [[[outsider]] ([[[shapechanger]]])
 
 
 
-DEFENSE
-
-AC 15, touch 14, flat-footed 11 (+3 Dex, +1 dodge, +1 natural)
-
-hp 19 (3d10+3); fast healing 1
+**AC** 15, ff 11 
+(+3 Dex, +1 dodge, +1 natural)
+**HP** 19 (3d10+3); [[[fast healing]]] 1
 
 Fort +4, Ref +6, Will +2
 
