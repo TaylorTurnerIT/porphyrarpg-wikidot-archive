@@ -1,0 +1,53 @@
+title:Sinspawn, Envyspawn
+//This hairless humanoid lurches on back-bent, dog-like legs, its hideous mouth flanked by tiny arms with three-fingered hands.//
+
+##purple|**Sinspawn, Envyspawn (CR 2)**##
+Medium [[[aberration]]]
+**Init** 15; **Senses** [[[darkvision]]], sin-scent; **Notice** 17
+##purple|**__Defense__**##
+**AC** 14, ff 12; **SR** 14 
+(+1 Dex, +1 dodge, +2 natural)
+**HP** 19 (3d8+6)
+**Fort** +3, **Ref** +2, **Will** +4
+**Immune** mind
+##purple|**__Offense__**##
+**Speed** 40 ft.
+**Melee** ranseur +4 (2d4+3/×3), bite –1 (1d6+1 plus sinful bite) or bite +4 (1d6+2 plus sinful bite), 2 claws +4 (1d4+2)
+##purple|**__Statistics__**##
+**Str** 15, **Dex** 13, **Con** 14, **Int** 10, **Wis** 13, **Cha** 10
+**Base Atk** +2; **CMB** +3; **CMD** 15
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]
+
+##purple|**__Ecology__**##
+##purple|**__Statistics__**##
+
+
+
+Skills Intimidate +7, Perception +7, Stealth +7, Survival +7
+
+Languages Aklo
+
+SQ martial proficiency
+
+ECOLOGY
+
+Environment any ruins
+
+Organization solitary, pair, or cult (3–8)
+
+Treasure standard (ranseur, other treasure)
+
+SPECIAL ABILITIES
+
+Martial Proficiency (Ex) Sinspawn are proficient in all simple and martial weapons, armor, and shields (except tower shields).
+
+Sin-Scent (Su) Sinspawn have scent against creatures whose nature reflects the sinspawn's sin. For example, wrathful sinspawn can scent creatures using rage effects. The GM should adjudicate what creatures a particular sinspawn can scent.
+
+Sinful Bite (Su) A creature bitten by a sinspawn is overwhelmed with sinful thoughts (DC 12 Will save negates). These emotions are so powerful that the target becomes sickened for 1d6 minutes. An affected target that is bitten a second time is staggered for 1 round if it fails its saving throw. Calm emotions, remove curse, or break enchantment negates the effects of sinful bite. The save DC is Charisma-based. This is a mind-affecting effect.
+
+Sinspawn are corrupted products of magic used by spellcasters in a past era as shock troops for their armies. Literally the embodiment of a sin made flesh, they are sentient abominations of distilled ectoplasm imprinted with the soul-image of slain creatures that possessed an abundance of a particular sin.
+
+Seven Types of Sinspawn
+The above stats represent a wrathspawn, the most common type of this creature. Each type possesses unique ability modifiers, which are listed after their name.
+
+Envyspawn (+2 Str, –2 Cha): Short and thin, envyspawn often become rangers.
