@@ -26,7 +26,7 @@ Medium [[[outsider]]] ([[[shapechanger]]])
 **Str** 14, **Dex** 17, **Con** 12, **Int** 11, **Wis** 12, **Cha** 13
 **Base Atk** +3; **CMB** +5; **CMD** 19
 **Feats** [[[Dodge]]], [[[Improved Initiative]]]
-**Skills**
+**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +7, [[[Perception]]] +7, [[[Sense Motive]]] +7, 
 
  Acrobatics +9 (+13 when jumping), Bluff +7, Disguise +7 (+11 when using change shape), Perception +7, Sense Motive +7, Stealth +9; Racial Modifiers +4 Acrobatics when jumping, +4 Disguise when using change shape
 
