@@ -7,47 +7,24 @@ Small [[[humanoid]]] ([[[gnomish]]])
 **AC** 18, ff 16; +2 dodge in forest
 (+3 armor, +2 Dex, +2 shield, +1 size)
 **HP** 26 (3d8+9)
-; +2 vs. enchantment
+**Fort** +6, **Ref** +3, **Will** +5; +2 vs. enchantment
 ##purple|**__Offense__**##
+**Speed** 20 ft.
+
 **Spell-Like Abilities (CL 3rd; caster check +4)**
 1/day-[[[dancing lights]]], [[[ghost sound]]] (Wd-DC 11), [[[prestidigitation]]], [[[speak with animals]]]
 ##purple|**__Statistics__**##
 **Str** 6, **Dex** 14, **Con** 17, **Int** 10, **Wis** 15, **Cha** 13
+**Base Atk** +2; **CMB** -1; **CMD** 11
 **Skills** [[[Perception]]] +4, [[[Profession]]] (woodworker) +4
-**SQ** born to the land (forest), gnome magic, keen senses, obsessive
-**Combat Gear** [[[scrolls of cure light wounds]]] (3), [[[scroll of spider climb]]], [[[tanglefoot bag]]] (2); **Other Gear** //+1 leather armor//, mwk heavy wooden shield, sickle, holly and mistletoe, spell component pouch, 95 gp
-
-
-Warden of Nature: You must often protect their homes against unnatural or pestilential infestations. You gain a +2 dodge bonus to AC against aberrations, oozes, and vermin, and a +1 racial bonus on attack rolls against them because of their special training.
-Languages: You begin play speaking Common, Gnome, and Old Porphyran. Gnomes with high Intelligence scores can choose from the following: Dwarven, Elven, Giant, Goblin, Ignan, and Orc.
-
-SYLVAN PROTECTORCR 2
-
-XP 600
-
-Gnome druid 3
-
-CN Small humanoid (gnome)
-
-Init +2; Senses low-light vision; Perception +8
-
-DEFENSE
+**SQ** born to the land (forest), gnome magic, keen senses, obsessive, warden of nature (aberrations, oozes, vermins)
+**Languages** Common, Gnome, Old Porphyran
+**Combat Gear** [[[scroll of cure light wounds]]] (3), [[[scroll of spider climb]]], [[[tanglefoot bag]]] (2); **Other Gear** //+1 leather armor//, mwk heavy wooden shield, sickle, holly and mistletoe, spell component pouch, 95 gp
 
 
 
-hp 24 (3d8+7)
-
-Fort +5, Ref +3, Will +5; +2 vs. illusions
-
-Defensive Abilities defensive training (+4 dodge bonus to AC vs. giants)
-
-OFFENSE
-
-Speed 20 ft.
 
 Melee sickle +1 (1d4–2)
-
-Special Attacks +1 on attack rolls against goblinoid and reptilian humanoids
 
 Domain Spell-Like Abilities (CL 3rd; concentration +5)
 
