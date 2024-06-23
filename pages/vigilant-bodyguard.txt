@@ -1,13 +1,17 @@
 title:Vigilant Bodyguard, Tiefling Monk 3
 ##purple|**Vigilant Bodyguard (CR 3)**##
-##purple|
+Tiefling (beastbrood) monk 3
+Medium [[[humanoid]]] ([[[planar]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 12
+##purple|**__Defense__**##
 
-Tiefling Racial Characteristics (Beastbrood)
-Beastbrood player characters are defined by class levels—they do not possess racial hit dice. As a beastbrood, you possess the following racial characteristics.
+##purple|**__Offense__**##
+**Speed** 30 ft. 
+##purple|**__Statistics__**##
+**Str** 14, **Dex** 15, **Con** 12, **Int** 10, **Wis** 15, **Cha** 10
 
-+2 Dexterity, +2 Charisma, –2 Wisdom: You are agile and charming, but you are not always perceptive of the world around you.
-Medium: You are a Medium creature and receive no bonuses or penalties due to their size.
-Devilish Heritage: You are a humanoid creature with the planar subtype.
+
+
 Normal Speed: You have a base speed of 30 feet.
 Darkvision: You can see in areas of low-light and darkness without penalty.
 Skilled: You gain a +2 racial bonus on Deception and Sense Motive checks.
@@ -56,7 +60,7 @@ Base Statistics Without owl's wisdom and mage armor, the monk's statistics are S
 
 STATISTICS
 
-Str 14, Dex 13, Con 12, Int 10, Wis 19, Cha 8
+
 
 Base Atk +2; CMB +5; CMD 20
 
