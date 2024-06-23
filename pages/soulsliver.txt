@@ -5,47 +5,30 @@ title:Soulsliver
 Medium [[[outsider]]] ([[[shapechanger]]])
 **Init** 17; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
-
-##purple|**__Offense__**##
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
-
 **AC** 15, ff 11 
 (+3 Dex, +1 dodge, +1 natural)
 **HP** 19 (3d10+3); [[[fast healing]]] 1
+**Fort** +2, **Ref** +6, Will +4
+**Resist** acid 5, fire 5
+**Vulnerable** sonic
+##purple|**__Offense__**##
+**Speed** 40 ft.
+**Melee** 2 slams +5 (1d4+2)
+**Special Attacks** death throes
+**Spell-Like Abilities (CL 3rd; caster check +4)**
+3/day—[[[mage hand]]], open/close, silent image
+1/day—[[[mirror image]]]
+##purple|**__Statistics__**##
 
-Fort +4, Ref +6, Will +2
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-Resist acid 5, fire 5
+**Str** 14, **Dex** 17, **Con** 12, **Int** 11, **Wis** 12, **Cha** 13
+**Base Atk** +3; **CMB** +5; **CMD** 19
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]
+**Skills**
 
-Weaknesses vulnerable to sonic
-
-OFFENSE
-
-Speed 40 ft.
-
-Melee 2 slams +5 (1d4+2)
-
-Special Attacks death throes
-
-Spell-Like Abilities (CL 3rd; concentration +4)
-
-3/day—mage hand, open/close, silent image
-
-1/day—mirror image
-
-STATISTICS
-
-Str 14, Dex 17, Con 12, Int 11, Wis 12, Cha 13
-
-Base Atk +3; CMB +5; CMD 19
-
-Feats Dodge, Improved Initiative
-
-Skills Acrobatics +9 (+13 when jumping), Bluff +7, Disguise +7 (+11 when using change shape), Perception +7, Sense Motive +7, Stealth +9; Racial Modifiers +4 Acrobatics when jumping, +4 Disguise when using change shape
+ Acrobatics +9 (+13 when jumping), Bluff +7, Disguise +7 (+11 when using change shape), Perception +7, Sense Motive +7, Stealth +9; Racial Modifiers +4 Acrobatics when jumping, +4 Disguise when using change shape
 
 Languages Aklo, Common
 
