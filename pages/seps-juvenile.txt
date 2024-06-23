@@ -14,25 +14,16 @@ Medium [[[magical beast]]]
 **Melee** bite +4 (1d6–1 plus [[[poison]]])
 **Special Attacks** acid blood (2d6, R-DC 13; see [[[seps]]]), poison
 ##purple|**__Statistics__**##
-
+**Str** 8, **Dex** 13, **Con** 14, **Int** 1, **Wis** 13, **Cha** 6
+**Base Atk** +3; **CMB** +2; **CMD** 13 (can't be tripped)
+**Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Perception]]] +7, [[[Stealth]]] +7
+**SQ** liquefaction (see [[[seps]]])
 ##purple|**__Ecology__**##
+**Environment** desert, forest
+**Organization** solitary or nest (2–5)
+**Treasure Value** 3d6 gp (acid-proof items)
 ##purple|**__Special Abilities__**##
-
-
-
-
-Str 8, Dex 13, Con 14, Int 1, Wis 13, Cha 6
-
-Base Atk +3; CMB +2; CMD 13 (can't be tripped)
-
-Feats Improved Initiative, Weapon Finesse
-
-Skills Perception +9, Stealth +10; Racial Modifiers +4 Perception, +4 Stealth
-
-SQ liquefaction (see seps)
-
-SPECIAL ABILITIES
-
-Poison (Ex) Bite—injury; save Fort DC 13; frequency 1/round for 10 rounds; effect 1d4 acid and 1d2 Con damage; cure 2 consecutive saves.
+**Poison (Ex; poison; Con)** Bite—injury; save Fort DC 13; frequency 1/round for 10 rounds; effect 1d4 acid and 1d2 Con damage; cure 2 consecutive saves.
 
 Sepses are born live. A hatchling soon grows up to 7 feet long and weighs 10 pounds.
