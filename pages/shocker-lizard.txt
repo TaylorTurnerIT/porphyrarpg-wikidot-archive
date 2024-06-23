@@ -2,22 +2,20 @@ title:Shocker Lizard
 //This dog-sized lizard has two horns, one on either side of its head, and green scales that crackle with sparks of lightning.//
 
 ##purple|**Shocker Lizard (CR 2)**##
+Small [[[magical beast]]]
+**Init** 16; **Senses** [[[darkvision]]], electricity sense; **Notice** 18
+##purple|**__Defense__**##
+
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
 
 
-SHOCKER LIZARDCR 2
 
-XP 600
 
-N Small magical beast
 
-Init +6; Senses darkvision 60 ft., electricity sense, low-light vision; Perception +8
 
-DEFENSE
 
 AC 16, touch 13, flat-footed 14 (+2 Dex, +3 natural, +1 size)
 
