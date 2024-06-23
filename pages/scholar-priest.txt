@@ -1,8 +1,8 @@
 title:Scholar Priest, Vithr Cleric 3
 ##purple|**Scholar Priest (CR 2)**##
-Vithr Cleric of Atum 3
+Vithr Cleric of [[[Atum]]] 3
 Medium [[[outsider]]] ([[[native]]])
-**Init** 9; **Senses** [[[darkvision]]]; **Notice** 12
+**Init** 9; **Senses** [[[darkvision]]]; **Notice** 18
 ##purple|**__Defense__**##
 **AC** 15, ff 15; +4 AC vs. human
 (+6 armor, -1 Dex)
@@ -12,14 +12,22 @@ Medium [[[outsider]]] ([[[native]]])
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Melee** 
-**Special Attacks** hatred of angels
-**Spell-Like Abilities (CL 3rd; caster check +4)**
+**Special Attacks** channel positive energy (W-DC 13; 7/day; 3d6)), hatred of angels
+**Spells Prepared (CL 3rd; caster check +5)
+2nd-3 [[[bestow insight]]], [[[detect thoughts]]] (W-DC 14)
+1st-4 [[[comprehend languages]]], [[[expeditious construction]]]
+0th (at-will)-4
+**Domains** [[[artifice-domain|Artifice]]], [[[Knowledge-domain|Knowledge]]]
+**Class Spell-Like Abilities (CL 3rd; caster check +5)**
+At-will - [[[mending]]], lore keeper
+5/day-artificer's touch
+**Racial Spell-Like Abilities (CL 3rd; caster check +4)**
 1/day-[[[ironskin]]]
 ##purple|**__Statistics__**##
 **Str** 14, **Dex** 8, **Con** 13, **Int** 13, **Wis** 14, **Cha** 12
 **Base Atk** +2; **CMB** +4; **CMD** 13
 **Feats** [[[Extra Channel]]], [[[Selective Channel]]], [[[Scribe Scroll]]]
-**Skills**
+**Skills** [[[Knowledge]]] (arcana, history, planes, religion) +7, [[[Perception]]] +8
 **SQ** metal magic
 **Languages** Common, Koinkin, Old Porphyran
 **Combat Gear** [[[potion of invisibility]]], [[[scroll of comprehend languages]]], [[[scroll of cure moderate wounds]]], [[[scroll of darkness]]], [[[scroll of find traps]]], [[[alchemist fire]]] (2), [[[everburning torch]]], [[[smokestick]]] (2); **Other Gear** mwk breastplate, light crossbow with 20 bolts, quarterstaff, silver holy symbol of [[[Atum]]], 537 gp
@@ -28,11 +36,6 @@ Medium [[[outsider]]] ([[[native]]])
 
 
 
-CN Medium humanoid (human)
-
-Init –1; Senses Perception +3
-
-DEFENSE
 
 AC 15, touch 9, flat-footed 15 (+6 armor, –1 Dex)
 
