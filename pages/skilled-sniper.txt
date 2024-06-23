@@ -1,4 +1,25 @@
-title:Skilled Sniper
+title:Skilled Sniper, Half-Elf Rogue 3
+##purple|**Skilled Sniper (CR 2)**##
+Half-elf rogue 3
+Medium [[[humanoid]]] ([[[elven]]], [[[human]]])
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+**Str** 12, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 8
+
+
++2 to One Ability Score: You gain a +2 bonus to one ability score of their choice at creation to represent their varied nature.
+Medium: You are a Medium creature and have no bonuses or penalties due to their size.
+Elf Blood: You are a humanoid with the elven and human subtypes.
+Low-Light Vision: You can see in areas of low-light without penalty.
+Normal Speed: Half-elves have a base speed of 30 feet.
+Adaptability (Ex): You receive Skill Focus as a bonus feat at 1st level.
+Ancestral Arms: You have received training in an unusual weapon. You gain proficiency with a single martial or exotic weapon of your choice.
+Attentive (Ex): You receive a +2 racial bonus on Sense Motive checks.
+Dreamspeaker (Sp/Su; Cha): You add a +1 bonus to the saving throw DCs of spells of the divination school and sleep effects they cast. In addition, if your Charisma score is 15 or higher, you may use dream once per day as a spell-like ability, using your character level as your caster level.
+Keen Senses: You recieve a +2 racial bonus on Perception checks.
+Languages: Half-elves begin play speaking Common and Elven. Those with high Intelligence scores can choose any language they want (except secret languages, such as Druidic).
+
 SKILLED SNIPERCR 2
 
 XP 600
@@ -37,7 +58,7 @@ During Combat The rogue uses her sleep arrow against ranged attackers or anyone 
 
 STATISTICS
 
-Str 12, Dex 17, Con 14, Int 13, Wis 10, Cha 8
+
 
 Base Atk +2; CMB +3; CMD 16
 
