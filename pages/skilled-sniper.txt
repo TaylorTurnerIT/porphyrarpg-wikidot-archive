@@ -4,8 +4,13 @@ Half-elf rogue 3
 Medium [[[humanoid]]] ([[[elven]]], [[[human]]])
 **Init** 13; **Senses** [[[low-light vision]]]; **Notice** 12
 ##purple|**__Defense__**##
-
+**AC** 16, ff 13 
+(+3 armor, +3 Dex)
+**HP** 23 (3d8+6)
+**Fort** +3, **Ref** +6, **Will** +1
+**Defensive Abilities** evasion, trap sense +1
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 8
 **Feats** [[[Skill Focus]]] ([[[Stealth]]])
@@ -14,28 +19,6 @@ Medium [[[humanoid]]] ([[[elven]]], [[[human]]])
 **Languages** Common, Elven, Gnome
 **Combat Gear** [[[oil of magic weapon]]] (2), [[[potion of cure moderate wounds]]], [[[potion of invisibility]]], [[[sleep arrow]]]; **Other Gear** mwk studded leather, mwk composite elven longbow with 20 arrows, rapier, 73 gp
 
-
-
-
-XP 600
-
-Half-elf rogue 3
-
-CN Medium humanoid (elf, human)
-
-Init +3; Senses low-light vision; Perception +11
-
-DEFENSE
-
-AC 16, touch 13, flat-footed 13 (+3 armor, +3 Dex)
-
-hp 23 (3d8+6)
-
-Fort +3, Ref +6, Will +1; +2 vs. enchantments
-
-Defensive Abilities evasion, trap sense +1; Immune sleep
-
-OFFENSE
 
 Speed 30 ft.
 
