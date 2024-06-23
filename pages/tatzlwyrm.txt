@@ -11,30 +11,21 @@ Medium [[[dragon]]]
 **Fort** +4, **Ref** +5, **Will** +5
 **Immune** paralysis, sleep
 ##purple|**__Offense__**##
+**Speed** 30 ft., climb 30 ft.
+**Melee** bite +5 (1d8+3 plus [[[grab]]])
+**Special Attacks** poison gasp, [[[pounce]]], [[[rake]]] (2 claws +5, 1d4+2)
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
+**Str** 14, **Dex** 15, **Con** 12, **Int** 5, **Wis** 14, **Cha** 11
+**Base Atk** +3; **CMB** +5; **CMD** 17 (can't be tripped)
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Nimble Moves]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** 
 
-
-OFFENSE
-
-Speed 30 ft., climb 30 ft.
-
-Melee bite +5 (1d8+3 plus grab)
-
-Special Attacks poison gasp, pounce, rake (2 claws +5, 1d4+2)
-
-STATISTICS
-
-Str 14, Dex 15, Con 12, Int 5, Wis 14, Cha 11
-
-Base Atk +3; CMB +5 (+9 grapple); CMD 17 (can't be tripped)
-
-Feats Nimble Moves, Stealthy
-
-Skills Climb +14, Escape Artist +5, Intimidate +4, Perception +8, Stealth +10 (+16 in dense vegetation); Racial Modifiers +6 Stealth in dense vegetation
+Climb +14, Escape Artist +5, Intimidate +4, Perception +8, Stealth +10 (+16 in dense vegetation); Racial Modifiers +6 Stealth in dense vegetation
 
 Languages Draconic
 
