@@ -1,31 +1,25 @@
 title:Seps, Juvenile
-This venomous snake is heavily armored and has unusually large fangs.
+//This venomous snake is heavily armored and has unusually large fangs.//
 
-JUVENILE SEPSCR 2
+##purple|**Seps, Juvenile (CR 2)**##
+Medium [[[magical beast]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 16, ff 15 
+(+1 Dex, +5 natural)
+**HP** 22 (3d10+6)
+**Fort** +5, **Ref** +4, **Will** +2
+##purple|**__Offense__**##
+**Speed** 20 ft.
+**Melee** bite +4 (1d6–1 plus [[[poison]]])
+**Special Attacks** acid blood (2d6, R-DC 13; see [[[seps]]]), poison
+##purple|**__Statistics__**##
 
-XP 600
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-N Medium magical beast
 
-Init +5; Senses darkvision 60 ft., low-light vision, scent; Perception +9
 
-DEFENSE
-
-AC 16, touch 11, flat-footed 15 (+1 Dex, +5 natural)
-
-hp 22 (3d10+6)
-
-Fort +5, Ref +4, Will +2
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee bite +4 (1d6–1 plus poison)
-
-Special Attacks acid blood (2d6, DC 13; see seps), poison
-
-STATISTICS
 
 Str 8, Dex 13, Con 14, Int 1, Wis 13, Cha 6
 
