@@ -4,32 +4,19 @@ Half-human fighter 3
 Medium [[[humanoid]]] ([[[human]]], [[[orc]]])
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
-
+**AC** 17, ff 16 
+(+6 armor)
+**HP** 27 (3d10+6)
+**Fort** +6, **Ref** +0, **Will** +3; **ACP** -3
+**Defensive Abilities** sacred tattoo
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 12, **Con** 14, **Int** 10, **Wis** 8, **Cha** 13
-**Skills** [[[Intimidating]]] +5, [[[Perception]]] +1
-**SQ** bestial and intimidating
+**Skills** [[[Intimidate]]] +5, [[[Perception]]] +1
+**SQ** bestial and intimidating, born to the land (mountains), chain fighter
+**Languages** Common, Orcish
 
-
-Born to the Land: Half-humans gain a +2 dodge bonus to their AC when in the terrain type similar to their original tribe. At character creation select one of the following terrains (arctic, desert, forest, hills, jungle, marsh, mountains, underground, urban). Once selected this cannot be changed.
-Chain Fighter: Some half-humans have escaped from slavery and reforged the chains of their imprisonment into deadly weapons. Half-humans with this racial trait are proficient with all weapons in the flail weapon group.
-Sacred Tattoo: Many half-humans decorate themselves with tattoos, piercings, and ritual scarification, which they consider sacred markings. Half-humans with this racial trait gain a +1 luck bonus on all saving throws.
-Standard Languages: Half-humans begin play speaking Common and Orcish. Half-humans with high Intelligence scores can choose from the following: Abyssal, Draconic, Giant, Gnoll, and Goblin.
-TRAITOROUS BRIGANDCR 2
-
-XP 600
-
-Half-orc fighter 3
-
-NE Medium humanoid (human, orc)
-
-Init +5; Senses darkvision 60 ft.; Perception –1
-
-DEFENSE
-
-AC 17, touch 11, flat-footed 16 (+6 armor)
 
 hp 30 (3d10+9)
 
