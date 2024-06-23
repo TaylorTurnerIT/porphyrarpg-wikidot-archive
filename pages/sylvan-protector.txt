@@ -13,8 +13,8 @@ Small [[[humanoid]]] ([[[gnomish]]])
 **Melee** sickle -1 (1d4-1)
 **Spells Prepared (CL 3rd; caster check +5)**
 2nd - 1 [[[Defensive Shock]]], [[[protection from arrows]]]
-1st - 3 [[[cherry blossom strike]]], 
-0th (at will) - 2 [[[detect poison]]], [[[message]]]
+1st - 2 [[[cherry blossom strike]]], [[[entangle]]] (R-DC 13)
+0th (at will) - [[[detect poison]]], [[[message]]], [[[rabbit fertility]]], [[[read magic]]]
 **Spell-Like Abilities (CL 3rd; caster check +5)**
 5/day - [[[summon nature's ally II]]]
 1/day - [[[dancing lights]]], [[[ghost sound]]] (Wd-DC 11), [[[prestidigitation]]], [[[speak with animals]]]
