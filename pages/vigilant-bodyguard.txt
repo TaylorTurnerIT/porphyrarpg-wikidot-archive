@@ -15,7 +15,9 @@ Medium [[[humanoid]]] ([[[planar]]])
 **Skills** [[[Deception]]] +2, [[[Sense Motive]]] +4
 **SQ** skilled ([[[Deception]]], [[[Sense Motive]]])
 **Languages** Abyssal, Common
+**Combat Gear** [[[potion of cure light wounds]]] (3), [[[potion of mage armor]]], [[[potion of magic weapon]]], [[[potion of owl's wisdom]]], [[[smokestick]]] (3); **Other Gear** dagger, nunchaku, shuriken (20), [[[bracers of armor +1]]], 30 gp
 
+Some monk orders hire out vigilant bodyguards to princelings, merchants, and priests with compatible interests and philosophies.
 
 
 VIGILANT BODYGUARDCR 2
@@ -67,7 +69,3 @@ Feats Combat Reflexes, Dodge, Improved Initiative, Improved Unarmed Strike, Stun
 Skills Acrobatics +7 (+11 when jumping), Climb +6, Intimidate +5, Perception +10, Sense Motive +10, Stealth +7, Survival +5, Swim +6
 
 SQ fast movement, maneuver training
-
-Combat Gearpotions of cure light wounds (3), potion of mage armor, potion of magic weapon, potion of owl's wisdom, smokesticks (3); Other Gear dagger, nunchaku, shuriken (20), bracers of armor +1, 30 gp
-
-Some monk orders hire out vigilant bodyguards to princelings, merchants, and priests with compatible interests and philosophies.
