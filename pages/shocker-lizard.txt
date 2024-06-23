@@ -3,20 +3,25 @@ title:Shocker Lizard
 
 ##purple|**Shocker Lizard (CR 2)**##
 Small [[[magical beast]]]
-**Init** 16; **Senses** [[[darkvision]]], electricity sense; **Notice** 18
+**Init** 16; **Senses** [[[darkvision]]], electricity sense; **Notice** 17
 ##purple|**__Defense__**##
 **AC** 16, ff 14 
 (+2 Dex, +3 natural, +1 size)
 **HP** 19 (3d10+3)
 **Fort** +4, **Ref** +5, **Will** +2
 **Immune** electricity
-##purple|**__Defense__**##
+##purple|**__Offense__**##
 **Speed** 40 ft., climb 20 ft., swim 20 ft.
 **Melee** bite +4 (1d4)
 **Special Attacks** shock
+##purple|**__Statistics__**##
+**Str** 10, **Dex** 15, **Con** 13, **Int** 2, **Wis** 13, **Cha** 6
+**Base Atk** +3; **CMB** +2; **CMD** 14
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] (Stealth)
+**Skills** [[[Perception]]] +7, [[[Stealth]]] +12
+**SQ** [[[camouflage]]]
 ##purple|**__Defense__**##
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
 
 
 
@@ -24,15 +29,7 @@ Small [[[magical beast]]]
 
 
 
-STATISTICS
 
-Str 10, Dex 15, Con 13, Int 2, Wis 13, Cha 6
-
-Base Atk +3; CMB +2; CMD 14 (18 vs. trip)
-
-Feats Improved Initiative, Skill Focus (Stealth)
-
-Skills Climb +8, Perception +8, Stealth +17, Swim +8; Racial Modifiers +2 Perception, +4 Stealth
 
 ECOLOGY
 
