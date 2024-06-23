@@ -2,28 +2,20 @@ title:Swarm, Snake
 //Hissing menacingly, this mass of snakes resembles a pile of slithering tentacles.//
 
 ##purple|**Swarm, Snake (CR 2)**##
+Tiny [[[animal]]] ([[[swarm]]])
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
 ##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +1 natural, +2 size)
+**HP** 16 (3d8+3)
+**Fort** +4, **Ref** +7, **Will** +2
+**Defensive Abilities** swarm traits
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-XP 600
-
-N Tiny animal (swarm)
-
-Init +6; Senses low-light vision, scent; Perception +9
-
-DEFENSE
-
-AC 15, touch 14, flat-footed 13 (+2 Dex, +1 natural, +2 size)
-
-hp 16 (3d8+3)
-
-Fort +4, Ref +7, Will +2
-
-Defensive Abilities swarm traits
 
 OFFENSE
 
