@@ -10,6 +10,8 @@ Small [[[humanoid]]] ([[[gnomish]]])
 **Fort** +6, **Ref** +3, **Will** +5; +2 vs. enchantment
 ##purple|**__Offense__**##
 **Speed** 20 ft.
+**Melee** sickle -1 (1d4-1)
+
 
 **Spell-Like Abilities (CL 3rd; caster check +4)**
 1/day-[[[dancing lights]]], [[[ghost sound]]] (Wd-DC 11), [[[prestidigitation]]], [[[speak with animals]]]
@@ -24,7 +26,6 @@ Small [[[humanoid]]] ([[[gnomish]]])
 
 
 
-Melee sickle +1 (1d4–2)
 
 Domain Spell-Like Abilities (CL 3rd; concentration +5)
 
