@@ -2,17 +2,15 @@ title:Skilled Sniper, Half-Elf Rogue 3
 ##purple|**Skilled Sniper (CR 2)**##
 Half-elf rogue 3
 Medium [[[humanoid]]] ([[[elven]]], [[[human]]])
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 10
 ##purple|**__Defense__**##
+
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 8
+**Feats** [[[Skill Focus]]] ([[[Stealth]]])
+**SQ** adaptability, ancestral arms (elven longbow)
 
-
-+2 to One Ability Score: You gain a +2 bonus to one ability score of their choice at creation to represent their varied nature.
-Medium: You are a Medium creature and have no bonuses or penalties due to their size.
-Elf Blood: You are a humanoid with the elven and human subtypes.
-Low-Light Vision: You can see in areas of low-light without penalty.
-Normal Speed: Half-elves have a base speed of 30 feet.
 Adaptability (Ex): You receive Skill Focus as a bonus feat at 1st level.
 Ancestral Arms: You have received training in an unusual weapon. You gain proficiency with a single martial or exotic weapon of your choice.
 Attentive (Ex): You receive a +2 racial bonus on Sense Motive checks.
