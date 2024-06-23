@@ -12,8 +12,8 @@ Small [[[humanoid]]] ([[[gnomish]]])
 **Speed** 20 ft.
 **Melee** sickle -1 (1d4-1)
 **Spells Prepared (CL 3rd; caster check +5)**
-2nd - 1 [[[Defensive Shock]]], [[[protection from arrows]]]
-1st - 2 [[[cherry blossom strike]]], [[[entangle]]] (R-DC 13)
+2nd - [[ankylosaur maul]]], [[[defensive shock]]], [[[protection from arrows]]]
+1st - [[[cherry blossom strike]]], [[[cure light wounds]]], [[[entangle]]] (R-DC 13), [[[longstrider]]]
 0th (at will) - [[[detect poison]]], [[[message]]], [[[rabbit fertility]]], [[[read magic]]]
 **Spell-Like Abilities (CL 3rd; caster check +5)**
 5/day - [[[summon nature's ally II]]]
@@ -21,16 +21,8 @@ Small [[[humanoid]]] ([[[gnomish]]])
 ##purple|**__Statistics__**##
 **Str** 6, **Dex** 14, **Con** 17, **Int** 10, **Wis** 15, **Cha** 13
 **Base Atk** +2; **CMB** -1; **CMD** 11
-**Skills** [[[Knowledge]]] (nature) +1, [[[Perception]]] +4, [[[Profession]]] (woodworker) +4, [[[Survival]]] +2
+**Feats** [[[Augment Summoning]]], [[[Spell Focus]]] (conjuration)
+**Skills** [[[Knowledge]]] (nature) +7, [[[Perception]]] +10, [[[Profession]]] (woodworker) +10, [[[Survival]]] +8
 **SQ** born to the land (forest), favored terrain (forest), gnome magic, keen senses, magic expansion (air), nature sense (+1 [[[Knowledge]]] (nature), [[[Survival]]]), obsessive, terrain stride, warden of nature (aberrations, oozes, vermins)
 **Languages** Common, Druidic, Gnome, Old Porphyran
 **Combat Gear** [[[scroll of cure light wounds]]] (3), [[[scroll of spider climb]]], [[[tanglefoot bag]]] (2); **Other Gear** //+1 leather armor//, mwk heavy wooden shield, sickle, holly and mistletoe, spell component pouch, spellbook, 95 gp
-
-2nd—flaming sphere (DC 14), summon swarm, wind wal lD
-1st—cure light wounds (2), obscuring mis tD, speak with animals
-0 (at will)—flare (DC 12), light, stabilize, virtue
-
-
-
-Feats Augment Summoning, Spell Focus (conjuration)
-Skills Handle Animal +7, Heal +6, Knowledge (nature) +6, Perception +8, Spellcraft +6, Stealth +8, Survival +10
