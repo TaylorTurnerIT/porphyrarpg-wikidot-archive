@@ -1,25 +1,22 @@
 title:Tatzlwyrm
 //This serpentine creature has the head of a ferocious dragon and two relatively small forearms that end in tiny claws.//
 
-##purple||**Tatzlwyrm (CR 2)**##
+##purple|**Tatzlwyrm (CR 2)**##
+Medium [[[dragon]]]
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 18
+##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +3 natural)
+**HP** 22 (3d12+3)
+**Fort** +4, **Ref** +5, **Will** +5
+**Immune** paralysis, sleep
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-TATZLWYRMCR 2
 
-XP 600
 
-N Medium dragon
-
-Init +2; Senses darkvision 60 ft., low-light vision; Perception +8
-
-DEFENSE
-
-AC 15, touch 12, flat-footed 13 (+2 Dex, +3 natural)
-
-hp 22 (3d12+3)
-
-Fort +4, Ref +5, Will +5
-
-Immune paralysis, sleep
 
 OFFENSE
 
