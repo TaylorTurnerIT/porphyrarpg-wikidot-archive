@@ -5,19 +5,17 @@ Medium [[[humanoid]]] ([[[planar]]])
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 12
 ##purple|**__Defense__**##
 
+**Resist** cold 5, electricity 5, fire 5
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
+**Spell-Like Abilities (CL 3rd; caster check +3)**
+1/day - [[[detect thoughts]]] (W-DC 12)
 ##purple|**__Statistics__**##
 **Str** 14, **Dex** 15, **Con** 12, **Int** 10, **Wis** 15, **Cha** 10
+**Skills** [[[Deception]]] +2, [[[Sense Motive]]] +4
+**SQ** skilled ([[[Deception]]], [[[Sense Motive]]])
+**Languages** Abyssal, Common
 
-
-
-Normal Speed: You have a base speed of 30 feet.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Skilled: You gain a +2 racial bonus on Deception and Sense Motive checks.
-Spell-Like Ability (Sp; Cha): You can use detect thoughts once per day as a spell-like ability. The caster level for this ability equals the tiefling's class level.
-Fiendish Resistance: You have cold resistance 5, electricity resistance 5, and fire resistance 5.
-Languages: You begin play speaking Common and either Abyssal or Infernal. Tieflings with high intelligence scores can choose from the following: Abyssal, Draconic, Dwarven, Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
 
 
 VIGILANT BODYGUARDCR 2
