@@ -1,0 +1,71 @@
+title:Boggard Farcroaker, Boggard bard 4
+##purple|**Boggard Farcroaker (CR 3)**##
+[[[Boggard]]] [[[bard]]] 4
+Medium [[[humanoid]]] ([[[boggard]]])
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 11
+##purple|**__Defense__**##
+
+##purple|**__Offense__**##
+**Speed** 20 ft., swim 30 ft. 
+##purple|**__Statistics__**##
+**Str** 10, **Dex** 11, **Con** 16, **Int** 11, **Wis** 12, **Cha** 15
+
+
+Slow Speed: You have a base land speed of 20 feet., but you possess a swim speed of 30 feet.
+Darkvision: You can see in the dark 60 ft.
+Low-Light Vision: In dim light, you can see twice as far as humans.
+Hold Breath: You can hold your breath for a number of rounds equal to four times your Constitution score before you risk drowning or suffocating.
+Sticky Tongue: You possess a sticky tongue that can be used as a secondary attack. A creature hit by your tongue attack cannot move more than 10 feet away from you and takes a –2 penalty to AC as long as the tongue is attached (this penalty does not stack if multiple tongues are attached). The tongue can be removed by making an opposed Strength check as a standard action or by dealing 2 points of slashing damage to the tongue (AC 11, damage does not deplete the your actual hit points). You cannot move more than 10 feet away from the target, but the you can release your tongue as a free action. Unlike a giant frog, you cannot pull targets toward it with its tongue.
+Marsh Stride: You can move through any natural difficult terrain at your normal speed while in the marsh.
+Terrifying Croak (Ex; sonic, mind, Cha): You can once per hour as a standard action emit a thunderous croak. Any creature not of your subtype or type must make a successful Will saving throw or become shaken for 1d4 rounds. A target that successfully saves cannot be affected by the user’s terrifying croak for 24 hours. Creatures that are already shaken become frightened for 1d4 rounds instead.
+Languages: You begin play speaking Boggard. Those with high Intelligence scores can choose from the following: Aklo, Common, Draconic, Elven, or Sylvan.
+
+BOGGARD FARCROAKERCR 3
+
+XP 800
+
+Boggard bard 2
+
+CE Medium humanoid (boggard)
+
+Init +0; Senses darkvision 60 ft., low-light vision; Perception +11
+
+DEFENSE
+
+AC 15, touch 10, flat-footed 15 (+2 armor, +3 natural)
+
+hp 32 (5d8+10)
+
+Fort +5, Ref +4, Will +5; +4 vs. bardic performance, language-dependent, and sonic
+
+OFFENSE
+
+Speed 20 ft., swim 30 ft.
+
+Melee mwk shortspear +5 (1d6+1), tongue –1 touch (sticky tongue)
+
+Ranged shortspear +4 (1d6+1)
+
+Special Attacks bardic performance 8 rounds/day (countersong, distraction, fascinate [DC 13], inspire courage +1), terrifying croak (DC 15)
+
+Bard Spells Known (CL 2nd; concentration +4)
+
+1st (3/day)—alarm, grease (DC 13), ventriloquism (DC 13)
+
+0 (at will)—dancing lights, daze (DC 12), flare (DC 12), ghost sound (DC 12), message
+
+STATISTICS
+
+
+
+Base Atk +3; CMB +4; CMD 14
+
+Feats Skill Focus (Perform [sing]), Sonic Croak, Throat Pouch
+
+Skills Acrobatics +6 (+22 when jumping), Diplomacy +8, Knowledge (geography, history, nature, nobility) +7, Linguistics +5, Perception +11, Perform (sing) +13, Stealth +5 (+13 in swamps), Swim +9
+
+Languages Boggard, Common, Draconic
+
+SQ bardic knowledge +1, hold breath, swamp stride, versatile performance (Perform [sing])
+
+Gear leather armor, mwk shortspear, shortspear, 468 gp
