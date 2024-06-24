@@ -15,32 +15,15 @@ Small [[[vermin]]]
 **Melee** bite +6 (1d4+2 plus poison), 2 claws +6 (1d3+2)
 **Special Attacks** poison, poison stream
 ##purple|**__Statistics__**##
+**Str** 15, **Dex** 15, **Con** 13, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +3; **CMB** +4; **CMD** 16
 ##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary or nest (2-12)
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-
-STATISTICS
-
-Str 15, Dex 15, Con 13, Int —, Wis 10, Cha 2
-
-Base Atk +3; CMB +4; CMD 16 (24 vs. trip)
-
-Skills Fly -4, Perception +4, Stealth +10; Racial Modifiers +4 Perception, +4 Stealth
-
-ECOLOGY
-
-Environment any warm
-
-Organization solitary or nest (2-12)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Poison (Ex) Bite—injury; save Fort DC 13; frequency 1/round for 4 rounds; effect 1d4 Dex; cure 2 consecutive saves. The save DC is Constitution-based.
-
-Poison Stream (Ex) As a standard action usable every 1d4 rounds, an assassin bug can spray poison from its mouthin a 15-foot line. Any creature caught in this area must succeed at a DC 14 Reflex save or be exposed to the assassin bug's poison. The save DC is Dexterity-based.
+**Poison (Ex; poison; Con)** Bite—injury; save Fort DC 13; frequency 1/round for 4 rounds; effect 1d4 Dex; cure 2 consecutive saves. 
+**Poison Stream (Ex; poison; Dex)** As a standard action usable every 1d4 rounds, an assassin bug can spray poison from its mouth in a 15-foot line. Any creature caught in this area must succeed at a DC 14 Reflex save or be exposed to the assassin bug's poison. 
 
 An assassin bug partially buries itself in the sand or conceals itself among clusters of thorny bushes near oases, waiting for the next palatable creature to approach. When prey arrives, the insect bursts out of hiding and pierces its target with its elongated mouthparts, injecting a potent toxin. Once its prey is safely paralyzed, the assassin bug feeds by siphoning the victim's fluids. Even if these bites don't kill, they are extremely painful and cause swelling.
 
