@@ -2,34 +2,26 @@ title:Boggard Brute, Boggard Fighter 4
 ##purple|**Boggard Brute (CR 3)**##
 Boggard fighter 4
 Medium [[[humanoid]]] ([[[boggard]]])
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10 
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 17 
 ##purple|**__Defense__**##
 **AC** 14, ff 12
 (+2 armor, +2 Dex)
 **HP** 34 (4d10+8)
+**Fort** +8, **Ref** +3, **Will** +4; +1 vs fear
+**Defensive Abilities** bravery +1
 ##purple|**__Offense__**##
 **Speed** 20 ft., swim 30 ft. 
-**Melee** tongue +Y (sticky tongue)
-**Special Attacks** terrifying croak (1/hour; W-DC 11)
+**Melee** mwk morningstar +10 (1d8+8), tongue +4 (sticky tongue)
+**Ranged** mwk javelin +7 (1d6+4)
+**Special Attacks** stamina (6), terrifying croak (1/hour; W-DC 11)
 ##purple|**__Statistics__**##
 **Str** 19, **Dex** 14, **Con** 15, **Int** 10, **Wis** 10, **Cha** 8
-**Base Atk** +4; **CMB** +8; **CMD** 20
-**Feats**
-**Skills**
-**SQ** hold breath (60 rounds), marsh stride
+**Base Atk** +4; **CMB** +8; **CMD** 20 (21 vs. Intimidation)
+**Combat Maneuvers** +4 overrun
+**Feats** [[[Cleave]]], [[[Improved Overrun]]], [[[Power Attack]]], [[[Weapon Focus]]] (hammers), [[[Weapon Specialization]]] (hammers)
+**Skills** [[[Athletics]]] +11, [[[Intimidate]]] +11, [[[Perception]]] +7, [[[Survival]]] +7
+**SQ** armor training 1, hold breath (60 rounds), marsh stride, martial training
 **Languages** Boggard
 **Combat Gear** [[[potion of barkskin]]] (2); **Other Gear** leather armor, mwk javelins (2), mwk morningstar, 132 gp
 
 Boggard brutes may be armed with primitive-looking weapons, yet their terrifying strength makes them as deadly as any knight in armor.
-
-
-
-
-
-Feats Intimidating Prowess, Toughness, Weapon Focus (morningstar)
-
-Skills Acrobatics +4 (+20 when jumping), Intimidate +9, Perception +5, Stealth +0 (+8 in swamps), Swim +12
-
-Languages Boggard
-
-SQ hold breath, swamp stride
