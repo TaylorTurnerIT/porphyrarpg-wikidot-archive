@@ -4,8 +4,8 @@ Lizardfolk bard 1/rogue 2
 Medium [[[humanoid]]] ([[[reptilian]]])
 **Init** 12; **Senses** 
 ##purple|**__Defense__**##
-**AC** 16, ff 14
-(+2 armor, +2 Dex, +2 natural) 
+**AC** 17, ff 14
+(+2 armor, +2 Dex, +1 dodge, +2 natural) 
 **HP** 19 (3d8+6)
 **Fort** +2, **Ref** +7, **Will** +2
 ##purple|**__Offense__**##
@@ -17,7 +17,8 @@ Medium [[[humanoid]]] ([[[reptilian]]])
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 10, **Cha** 14
 **Base Atk** +1; **CMB** +2; **CMD** 14
-**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +5, [[[Knowledge]]] (local) +5, [[[Profession]]] (percussionist) +5, [[[Sleight of Hands]]] +6
+**Feats** [[[Dodge]]], [[[Weapon Finesse]]], [[[Skill Focus]]] (Sleight of Hands)
+**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +5, [[[Knowledge]]] (local) +5, [[[Profession]]] (percussionist) +5, [[[Sleight of Hands]]] +9
 **SQ** bardic knowledge and skill +1, everyday hero (2), hold breath (60 rounds), magic of music, tail balance
 **Languages** Common, Draconic
 **Combat Gear** scroll of [[[cure light wounds]]], [[[disguise self]]], [[[invisibility]]] (2), [[[smokestick]]] (2), [[[tanglefoot bag]]], [[[thunderstone]]] (2); **Other Gear** leather armor, daggers (5), disguise kit, masterwork tambourine, masterwork thieves' tools, mule and wagon, 25 gp
