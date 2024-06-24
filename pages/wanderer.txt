@@ -7,25 +7,23 @@ Medium [[[humanoid]]] ([[[reptilian]]])
 **AC** 16, ff 14
 (+2 armor, +2 Dex, +2 natural) 
 **HP** 19 (3d8+6)
-**Fort** +2, **Ref** +4, **Will** +2
+**Fort** +2, **Ref** +7, **Will** +2
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Melee** bite +X (1d3+1), 2 claws +X (1d4+1)
-**Music Known (PL 1st; performer check +3)
+**Ranged** dagger +X (1d4+1)
+**Music Known (PL 1st; performer check +3)**
 3/day - [[[burst of speed]]], [[[countersong]]], [[[influence]]], [[[minor healing]]], [[[off balance]]] (R-DC 13), [[[true language]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 10, **Cha** 14
-**Base Atk** +0; **CMB** +1; **CMD** 13
-**Skills** [[[Acrobatics]]] +5, [[[Knowledge]]] (local) +1, [[[Profession]]] (percussionist) +1
+**Base Atk** +1; **CMB** +2; **CMD** 14
+**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +5, [[[Knowledge]]] (local) +5, [[[Profession]]] (percussionist) +5, [[[Sleight of Hands]]] +6
 **SQ** bardic knowledge and skill +1, everyday hero (2), hold breath (60 rounds), magic of music, tail balance
 **Languages** Common, Draconic
 **Combat Gear** scroll of [[[cure light wounds]]], [[[disguise self]]], [[[invisibility]]] (2), [[[smokestick]]] (2), [[[tanglefoot bag]]], [[[thunderstone]]] (2); **Other Gear** leather armor, daggers (5), disguise kit, masterwork tambourine, masterwork thieves' tools, mule and wagon, 25 gp
 
 
 
-
-
-Speed 30 ft.
 
 Melee dagger +2 (1d4+1/19–20)
 
