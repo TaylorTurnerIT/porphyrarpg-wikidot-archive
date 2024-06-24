@@ -4,33 +4,25 @@ title:Boggard Farcroaker, Boggard bard 4
 Medium [[[humanoid]]] ([[[boggard]]])
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
-
+**AC** 12, ff 12
+**HP** 33 (4d8+12)
+**Fort** +4, **Ref** +4, **Will** +5
 ##purple|**__Offense__**##
 **Speed** 20 ft., swim 30 ft. 
+**Melee** tongue +Y (sticky tongue)
+**Special Attacks** terrifying croak (W-DC 14)
+**Music Known (PL 4th; performer check +6)**
+Notes (6/day) - 
 ##purple|**__Statistics__**##
 **Str** 10, **Dex** 11, **Con** 16, **Int** 11, **Wis** 12, **Cha** 15
+**Base Atk** +3; **CMB** +3; **CMD** 13
+**Feats**
+**Skills**
+**SQ** hold breath (64 round), marsh stride
+**Languages** Boggard
+**Gear** leather armor, mwk shortspear, shortspear, 468 gp
 
 
-Slow Speed: You have a base land speed of 20 feet., but you possess a swim speed of 30 feet.
-Darkvision: You can see in the dark 60 ft.
-Low-Light Vision: In dim light, you can see twice as far as humans.
-Hold Breath: You can hold your breath for a number of rounds equal to four times your Constitution score before you risk drowning or suffocating.
-Sticky Tongue: You possess a sticky tongue that can be used as a secondary attack. A creature hit by your tongue attack cannot move more than 10 feet away from you and takes a –2 penalty to AC as long as the tongue is attached (this penalty does not stack if multiple tongues are attached). The tongue can be removed by making an opposed Strength check as a standard action or by dealing 2 points of slashing damage to the tongue (AC 11, damage does not deplete the your actual hit points). You cannot move more than 10 feet away from the target, but the you can release your tongue as a free action. Unlike a giant frog, you cannot pull targets toward it with its tongue.
-Marsh Stride: You can move through any natural difficult terrain at your normal speed while in the marsh.
-Terrifying Croak (Ex; sonic, mind, Cha): You can once per hour as a standard action emit a thunderous croak. Any creature not of your subtype or type must make a successful Will saving throw or become shaken for 1d4 rounds. A target that successfully saves cannot be affected by the user’s terrifying croak for 24 hours. Creatures that are already shaken become frightened for 1d4 rounds instead.
-Languages: You begin play speaking Boggard. Those with high Intelligence scores can choose from the following: Aklo, Common, Draconic, Elven, or Sylvan.
-
-BOGGARD FARCROAKERCR 3
-
-XP 800
-
-Boggard bard 2
-
-CE Medium humanoid (boggard)
-
-Init +0; Senses darkvision 60 ft., low-light vision; Perception +11
-
-DEFENSE
 
 AC 15, touch 10, flat-footed 15 (+2 armor, +3 natural)
 
@@ -67,5 +59,3 @@ Skills Acrobatics +6 (+22 when jumping), Diplomacy +8, Knowledge (geography, his
 Languages Boggard, Common, Draconic
 
 SQ bardic knowledge +1, hold breath, swamp stride, versatile performance (Perform [sing])
-
-Gear leather armor, mwk shortspear, shortspear, 468 gp
