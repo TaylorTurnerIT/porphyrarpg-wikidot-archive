@@ -7,51 +7,24 @@ Medium [[[humanoid]]] ([[[reptilian]]])
 **AC** 17, ff 14
 (+2 armor, +2 Dex, +1 dodge, +2 natural) 
 **HP** 19 (3d8+6)
-**Fort** +2, **Ref** +7, **Will** +2
+**Fort** +2, **Ref** +7, **Will** +2; evasion
 ##purple|**__Offense__**##
 **Speed** 30 ft.
-**Melee** bite +X (1d3+1), 2 claws +X (1d4+1)
-**Ranged** dagger +X (1d4+1)
+**Melee** bite +3 (1d3+1), 2 claws +3 (1d4+1)
+**Ranged** dagger +3 (1d4+1)
+**Special Attacks** sneak attack +1d6
 **Music Known (PL 1st; performer check +3)**
 3/day - [[[burst of speed]]], [[[countersong]]], [[[influence]]], [[[minor healing]]], [[[off balance]]] (R-DC 13), [[[true language]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 15, **Con** 15, **Int** 8, **Wis** 10, **Cha** 14
 **Base Atk** +1; **CMB** +2; **CMD** 14
 **Feats** [[[Dodge]]], [[[Weapon Finesse]]], [[[Skill Focus]]] (Sleight of Hands)
-**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +5, [[[Knowledge]]] (local) +5, [[[Profession]]] (percussionist) +5, [[[Sleight of Hands]]] +9
-**SQ** bardic knowledge and skill +1, everyday hero (2), hold breath (60 rounds), magic of music, tail balance
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +7, [[[Disable Device]]] +7 (+8 traps), [[[Knowledge]]] (local) +7, [[[Perception]]] +5 (+6 traps), [[[Profession]]] (percussionist) +7, [[[Sleight of Hands]]] +11
+**SQ** bardic knowledge and skill +1, everyday hero (2), hold breath (60 rounds), magic of music, rogue talent ([[[stand up]]]), tail balance, trapfinding +1
 **Languages** Common, Draconic
 **Combat Gear** scroll of [[[cure light wounds]]], [[[disguise self]]], [[[invisibility]]] (2), [[[smokestick]]] (2), [[[tanglefoot bag]]], [[[thunderstone]]] (2); **Other Gear** leather armor, daggers (5), disguise kit, masterwork tambourine, masterwork thieves' tools, mule and wagon, 25 gp
 
-
-
-
-Melee dagger +2 (1d4+1/19–20)
-
-Ranged dagger +3 (1d4+1/19–20)
-
-Special Attacks bardic performance 7 rounds/day (countersong, distraction, fascinate [DC 13], inspire courage +1), sneak attack +1d6
-
-Bard Spells Known (CL 1st; concentration +4)
-
-1st (2/day)—silent image (DC 14), sleep (DC 14)
-
-0 (at will)—dancing lights, lullaby (DC 13), mending, prestidigitation
-
-STATISTICS
-
-
-Base Atk +1; CMB +2; CMD 15
-
-Feats Deceitful, Deft Hands, Dodge
-
-Skills Acrobatics +7, Bluff +11, Disable Device +12, Disguise +13, Escape Artist +6, Handle Animal +4, Knowledge (local) +5, Perception +5, Perform (dance) +8, Perform (percussion) +10, Sleight of Hand +10, Stealth +8
-
-Languages Common
-
-SQ bardic knowledge +1, rogue talent (stand up), trapfinding +1
-
-Boon A wanderer can smuggle an item or person into or out of a guarded city or encampment in their wagons or as part of their troupe.
+**Boon** A wanderer can smuggle an item or person into or out of a guarded city or encampment in their wagons or as part of their troupe.
 
 A wanderer is a member of a band of traveling folk who ply the back roads and alleys of more settled lands, often chased by rumors of thievery or kidnapping, mending pots and knives and giving exotic performances that arouse the ire of the staid.
 
