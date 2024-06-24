@@ -10,33 +10,21 @@ Medium [[[humanoid]]] ([[[elven]]])
 
 ##purple|**__Offense__**##
 **Speed** 30 ft.
-**Spells Known (CL 3rd; caster checks +7)
+**Spells Known (CL 3rd; caster checks +7)**
 ##purple|**__Statistics__**##
 **Str** 10, **Dex** 15, **Con** 12, **Int** 15, **Wis** 8, **Cha** 14
-**SQ** magic focus
+**Skills** [[[Knowledge]]] (arcana) +3, [[[Perception]]] +1, [[[Spellcraft]]] +3
+**SQ** dreamspeaker, keen senses, magic focus, magical training, sociable, weapon training (elven)
+**Languages** Common, Draconic, Elven, Sylvan
+**Combat Gear** [[[potion of cure light wounds]]], [[[potion of fly]]], [[[scroll of bull's strength]]] (2), [[[scroll of fog cloud]]]; **Other Gear** longbow with 20 arrows, mwk longsword, 10 gp
 
-Magic Focus: Elven families have long traditions for producing spellcasters that they raise their children with the assumption that each is destined to be a powerful magic-user. Elves gain a +2 racial bonus on caster checks and add spells with the elven descriptor to their spell list.
-Dreamspeaker: A few elves have the ability to tap into the power of sleep, dreams, and prescient reverie. Elves with this racial trait add +1 to the saving throw DCs of spells of the divination school and sleep effects they cast. In addition, elves with Charisma scores of 15 or higher may use dream once per day as a spell-like ability (caster level is equal to the elf ’s character level).
-Keen Senses: Elves receive a +2 racial bonus on Perception checks.
-Magical Training: Elves receive a +1 racial bonus on Knowledge (arcana) checks and Spellcraft checks.
-Sociable: When elves attempt to change a creature’s attitude with a Diplomacy check and fail by 5 or more, they can try to influence the creature a second time even if 24 hours have not passed.
-Weapon Training: Elves are proficienct with all bow and treat any weapon with the word “elven” in its name as a martial weapon.
-Standard Languages: Elves begin play speaking Common and Elven. Elves with high Intelligence scores can choose from the following: Celestial, Draconic, Gnoll, Goblin, Orc, Orcam, and Sylvan.
+The whiteclaw sorcerer revels in her draconic blood, using her powers to terrify and kill enemies in her territory.
 
 
-WHITECLAW SORCERERCR 2
-
-XP 600
-
-Elf sorcerer 3
-
-NE Medium humanoid (elf)
-
-Init +2; Senses low-light vision; Perception +7
 
 DEFENSE
 
-AC 17, touch 12, flat-footed 15 (+4 armor, +2 Dex, +1 natural)
+**AC** 17, touch 12, flat-footed 15 (+4 armor, +2 Dex, +1 natural)
 
 hp 19 (3d6+6)
 
@@ -83,7 +71,3 @@ Skills Intimidate +8, Knowledge (arcana) +8, Perception +7, Spellcraft +8 (+10 t
 Languages Common, Draconic, Elven, Goblin
 
 SQ bloodline arcana (cold spells deal +1 damage per die), elven magic, weapon familiarity
-
-Combat Gearpotion of cure light wounds, potion of fly, scrolls of bull's strength (2), scroll of fog cloud; Other Gear longbow with 20 arrows, masterwork longsword, 10 gp
-
-The whiteclaw sorcerer revels in her draconic blood, using her powers to terrify and kill enemies in her territory.
