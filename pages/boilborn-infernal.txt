@@ -1,0 +1,35 @@
+title:Boilborn, Infernal
+//Like some taut pustule ready to burst, this mobile wound scuttles on a bristle of slick hairs.//
+
+##purple|**Boilborn, Infernal (CR 3)**##
+Tiny [[[ooze]]] ([[[The Horde]]])
+**Init** 7; **Senses** [[[blindsight]]]; **Notice** 8
+##purple|**__Defense__**##
+**AC** 11, ff 11; **SR** 16
+(+2 natural, –3 Dex, +2 size)
+**HP** 19 (2d8+10)
+**Fort** +8, **Ref** –3, **Will** –2
+**Immune** ooze traits; **Resist** acid 10, cold 5, fire 5
+##purple|**__Offense__**##
+**Speed** 10 ft., climb 10 ft., swim 10 ft.
+**Melee** slam +6 (1d2+3 plus disease)
+**Special Attacks** death throes, disease, smite foe (-2 to hit, +4 damage)
+**Space** 2 ft.; **Reach** 0 ft.
+##purple|**__Statistics__**##
+**Str** 16, **Dex** 5, **Con** 21, **Int** —, **Wis** 6, **Cha** 5
+**Base Atk** +1; **CMB** –6; **CMD** 5 (can't be tripped)
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary or infestation (2–20)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Death Throes (Su; disease; Con)** When killed, a boilborn pops in a 10-foot-radius burst that deals 2d6 points of acid damage (DC 16 Reflex half). Creatures taking damage must succeed at a DC 14 Fortitude save or contract leprosy.
+**Disease (Su; disease; Con)** Devil Chills: Injury; save Fort DC 14; onset 1d4 days; frequency 1/week; effect 1d4 Str damage; cure 3 consecutive saves. 
+
+Purulent wounds that crawl out from piles of diseased dead and areas of massive contagion, these oozes slop about thoughtlessly, quivering and ready to burst and infect anything that moves. The creatures manifest in areas wracked by plagues, where rot and ruin run rampant. Crawling from the afflicted areas, boilborn spread out in all directions to disperse their infection.
+
+Though carefully studied by healers and naturalists focusing on oozes, living boilborn are dangerous to experiment upon. This is because their death throes can sometimes be triggered accidentally, even when the creatures are handled gently and no harm has been done to them. Some posit that boilborn have only a limited lifespan, and self-destruct when that period ends. Others have labored for years under the hope that the infectious fluids contained within boilborn might somehow be used to find both cures and immunities to any number of diseases that plague the world. Though this experimentation has resulted in certain indicators that boilborn might indeed be put to such positive use, a reliable concoction has yet to be developed.
+
+The boilborn detailed here is by far the most common, but as with diseases, other mutations exist. Use the following to represent some of the other virulent strains of these disgusting creatures.
+
+**Abyssal Boilborn (CR 3):** Colored in hues of bruised blue and bloody red and smelling like bile and pus, this dangerous boilborn has squeezed through a rift from the Abyss.
