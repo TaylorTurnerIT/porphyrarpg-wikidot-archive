@@ -1,0 +1,84 @@
+title:Border Guard
+Goblin
+Goblins are short, ugly humanoids that stand just over 3 feet tall. Their scrawny bodies are topped with oversized and usually hairless heads with massive ears and beady red or occasionally yellow eyes. Goblins’ skin tone varies based on the surrounding environment; common skin tones include green, gray, and blue, though black and even pale white goblins have been sighted. Their voracious appetites are served well by their huge mouths filled with jagged teeth.
+
+Goblin Racial Characteristics
+Goblin player characters are defined by class levels—they do not possess racial hit dice. As a goblin, you possess the following racial characteristics.
+
++2 Dexterity, +2 Intelligence, –2 Charisma: You are agile in body and in mind, but your inherent enthusiasm makes other species nervous of them.
+Goblinoid: You are a humanoid with the goblinoid subtype.
+Small: You are a Small creature and gain a +1 size bonus to your AC, a +1 size bonus on attack rolls, a –1 penalty to their CMB and CMD, and a +4 size bonus on Stealth checks.
+Fast: You are fast for their size, and have a base speed of 30 feet.
+Darkvision: You can see in areas of low-light and darkness without penalty.
+Dedicated Focus: You gain a +2 racial bonus to caster checks.
+Illusion Resistance: You gain a +2 racial bonus on saving throws against illusion.
+Jumper: You are always considered to have a running start when making Acrobatics or Athletics check to jump.
+Kneecapper: You gain a +4 racial bonus to CMB to trip opponents.
+Master Tinker: You gain a +1 racial bonus to Disable Device and Knowledge (engineering) checks. You are also considered proficient with any weapon you have personally crafted.
+Skill Training: You always treat two of the following as class skills: Disable Device, Knowledge (engineering), Ride, or Stealth.
+Weapon Familiarity: You are proficient with the dogslicer and the horsechopper, and treat any weapon with the word “goblin” in it as martial weapons.
+Languages: You begin play speaking Common and Goblin. Goblins with high Intelligence scores can choose from the following: Draconic, Dwarven, Gnoll, Gnome, Halfling, Old Porphyran, and Orc.
+
+
+BORDER GUARDCR 3
+
+XP 800
+
+Half-orc ranger 4
+
+NE Medium humanoid (human, orc)
+
+Init +4; Senses darkvision 60 ft.; Perception +8
+
+DEFENSE
+
+AC 18, touch 14, flat-footed 14 (+4 armor, +4 Dex)
+
+hp 30 (4d10+4)
+
+Fort +5, Ref +8, Will +2
+
+Defensive Abilities orc ferocity; Resist fire 10
+
+OFFENSE
+
+Speed 30 ft.
+
+Melee mwk falchion +7 (2d4+3/18–20)
+
+Ranged mwk composite longbow +9 (1d8+2/×3)
+
+Special Attacks favored enemy (elves +2)
+
+Ranger Spells Prepared (CL 1st; concentration +2)
+
+1st—resist energy
+
+TACTICS
+
+Before Combat The ranger casts resist energy (fire).
+
+During Combat The ranger keeps her foes as far away as possible.
+
+Base Statistics Without resist energy, the ranger's statistics are Resist none.
+
+STATISTICS
+
+Str 14, Dex 18, Con 12, Int 10, Wis 13, Cha 8
+
+Base Atk +4; CMB +6; CMD 20
+
+Feats Endurance, Point-Blank Shot, Precise Shot, Rapid Shot
+
+Skills Climb +8, Intimidate +8, Knowledge (geography) +5, Knowledge (local) +2, Knowledge (nature) +7, Perception +8, Stealth +10, Survival +8
+
+Languages Common, Orc
+
+SQ favored terrain (plains +2), hunter's bond (companions), orc blood, track +2, weapon familiarity, wild empathy +3
+
+Combat Gear+1 flaming arrows (3), potion of cure moderate wounds, potion of divine favor, potion of shield of faith; Other Gear masterwork chain shirt, masterwork composite longbow (+2 Str) with 20 arrows, masterwork falchion, elixir of hiding, 26 gp
+
+A border guard protects the lands of her tribe.
+
+Vardeeka
+Vardeeka considers it an insult to her ancestors if an intruder gets past her.
