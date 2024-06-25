@@ -4,39 +4,31 @@ title:Ceratioidi
 ##purple|**Ceratioidi (CR 3)**##
 Medium [[[monstrous humanoid]]] ([[[aquatic]]])
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 19
-##purple|##**__Defense__**##
+##purple|**__Defense__**##
 **AC** 15, ff 15 
 (+5 natural)
+**HP** 30 (4d10+8)
+**Fort** +3, **Ref** +4, **Will** +6
+**Immune** mind
+##purple|**__Offense__**##
+**Speed** 30 ft., swim 50 ft.
+**Melee** 2 shortspears +8 (1d6+3) or 2 slams +7 (1d4+3)
+**Ranged** 2 shortspears +5 (1d6+3)
+**Special Attacks** lure (W-DC 15)
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 10, **Con** 15, **Int** 15, **Wis** 14, **Cha** 12
+**Base Atk** +4; **CMB** +7; **CMD** 17
+**Feats** [[[Ability Focus]]] (lure), [[[Weapon Focus]]] (shortspear)
+**Skills** [[[Athletics]]] +10, [[[Deception]]] +5, [[[Intimidate]]] +10, [[[Perception]]] +9, [[[Sense Motive]]] +6, [[[Stealth]]] +7
+**Languages** Aquan, Common
+**SQ** dual mind, primitive amphibian
+##purple|**__Ecology__**##
 
-hp 30 (4d10+8)
 
-Fort +3, Ref +4, Will +6
+##purple|**__Statistics__**##
 
-Immune mind-affecting effects
 
-OFFENSE
 
-Speed 30 ft., swim 50 ft.
-
-Melee 2 shortspears +8 (1d6+3) or 2 slams +7 (1d4+3)
-
-Ranged 2 shortspears +5 (1d6+3)
-
-Special Attacks lure
-
-STATISTICS
-
-Str 17, Dex 10, Con 15, Int 15, Wis 14, Cha 12
-
-Base Atk +4; CMB +7; CMD 17
-
-Feats Ability Focus (lure), Weapon Focus (shortspear)
-
-Skills Bluff +5, Intimidate +8, Perception +9, Sense Motive +6, Stealth +7, Swim +18
-
-Languages Aquan, Common
-
-SQ dual mind, primitive amphibian
 
 ECOLOGY
 
@@ -50,7 +42,7 @@ SPECIAL ABILITIES
 
 Dual Mind (Ex) The fact that each ceratioidi is actually two creatures sharing the same body gives it a number of unique abilities. A ceratioidi can delegate various actions and physical processes to the individual minds, allowing it to fight with two weapons simultaneously without any penalties. It can also select two favored classes. The telepathic tangle between its twin consciousnesses makes a ceratioidi impervious to mind-affecting effects.
 
-Lure (Su) As a free action, a ceratioidi can light the dangling lure on its forehead, forcing all non-ceratioidi within a 20-foot radius to make a DC 15 Will save or become fascinated for 1 round. Regardless of the preceding interaction between the ceratioidi and its target, a creature affected by this ability does not view the ceratioidi who has fascinated it as a potential threat until that ceratioidi actually attacks—allowing it to approach without breaking the fascination. Once a creature successfully saves against this effect, it is immune to the same ceratioidi's lure ability for 24 hours. The save DC is Charisma-based.
+Lure (Su; vision; Cha) As a free action, a ceratioidi can light the dangling lure on its forehead, forcing all non-ceratioidi within a 20-foot radius to make a DC 15 Will save or become fascinated for 1 round. Regardless of the preceding interaction between the ceratioidi and its target, a creature affected by this ability does not view the ceratioidi who has fascinated it as a potential threat until that ceratioidi actually attacks—allowing it to approach without breaking the fascination. Once a creature successfully saves against this effect, it is immune to the same ceratioidi's lure ability for 24 hours. 
 
 Primitive Amphibian (Ex) Ceratioidi have rudimentary lungs capable of breathing air indefinitely, but their skin must be bathed in salt water regularly or it begins drying out painfully. They can go for a number of hours equal to twice their Constitution score (30 hours for most ceratioidi) before they need to be bathed in salt water—if they don't, they take 1 point of Constitution damage per hour. Any Constitution damage accrued is reversed after they spend at least 10 minutes immersed in salt water.
 
