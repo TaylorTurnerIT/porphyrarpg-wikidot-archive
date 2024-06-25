@@ -4,17 +4,23 @@ title:Border Guard, Goblin Ranger 4
 Small [[[humanoid]]] ([[[goblinoid]]])
 **Init** 14; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
-; +2 vs. illusion
+**AC** 19, ff 15
+(+4 armor, +4 Dex, +1 size)
+**HP** 30 (4d10+4)
+**Fort** +5, **Ref** +7, **Will** +4; +2 vs. illusion; -1 ACP
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-**Special Attacks** kneecapper
-+2 caster checks
-
+**Melee** mwk horsechoppper +8 (1d8+3/x3)
+**Ranged** mwk composite longbow (+2 Str) +10 (1d8+2/x3)
+**Special Attacks** behind enemy lines, combat style (archery), favoured enemy +2, kneecapper, scuffle (+2d4, +2 AC)
+**Spells Prepared (CL 1st; caster check +4; black)
+1/day - [[[acid wind]]] (R-DC 12)
 ##purple|**__Statistics__**##
 **Str** 14, **Dex** 19, **Con** 12, **Int** 12, **Wis** 13, **Cha** 6
 **Base Atk** +4; **CMB** +5; **CMD** 19
-**Skills** [[[Disable Device]]] +5, [[[Knowledge]]] (engineering) +2
-**SQ** dedicated focus, jumper, master tinker, skill training ([[[Disable Device]]], [[[Knowledge]]] (engineering)), weapon training
+**Feats** [[[Iron Will]]], [[[Point Blank Shot]]], [[[Precise Shot]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +8, [[[Disable Device]]] +12, [[[Knowledge]]] (engineering) +9, [[[Knowledge]]] (local) +9, [[[Perception]]] +11, [[[Survival]]] +8; -1 ACP
+**SQ** dedicated focus, favored terrain (forest), jumper, master tinker, skill training ([[[Disable Device]]], [[[Knowledge]]] (engineering)), track +2, weapon training
 **Languages** Common, Goblin, Orc
 **Combat Gear** +1 flaming arrows (3), [[[potion of cure moderate wounds]]], [[[potion of divine favor]]], [[[potion of shield of faith]]]; **Other Gear** mwk chain shirt, mwk composite longbow (+2 Str) with 20 arrows, mwk horsechopper, [[[elixir of hiding]]], 26 gp
 
