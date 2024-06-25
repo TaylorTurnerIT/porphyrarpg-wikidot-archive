@@ -23,28 +23,13 @@ Medium [[[monstrous humanoid]]] ([[[aquatic]]])
 **Languages** Aquan, Common
 **SQ** dual mind, primitive amphibian
 ##purple|**__Ecology__**##
-
-
-##purple|**__Statistics__**##
-
-
-
-
-ECOLOGY
-
-Environment any saltwater
-
-Organization solitary, mated individual, or clan (3–20)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Dual Mind (Ex) The fact that each ceratioidi is actually two creatures sharing the same body gives it a number of unique abilities. A ceratioidi can delegate various actions and physical processes to the individual minds, allowing it to fight with two weapons simultaneously without any penalties. It can also select two favored classes. The telepathic tangle between its twin consciousnesses makes a ceratioidi impervious to mind-affecting effects.
-
-Lure (Su; vision; Cha) As a free action, a ceratioidi can light the dangling lure on its forehead, forcing all non-ceratioidi within a 20-foot radius to make a DC 15 Will save or become fascinated for 1 round. Regardless of the preceding interaction between the ceratioidi and its target, a creature affected by this ability does not view the ceratioidi who has fascinated it as a potential threat until that ceratioidi actually attacks—allowing it to approach without breaking the fascination. Once a creature successfully saves against this effect, it is immune to the same ceratioidi's lure ability for 24 hours. 
-
-Primitive Amphibian (Ex) Ceratioidi have rudimentary lungs capable of breathing air indefinitely, but their skin must be bathed in salt water regularly or it begins drying out painfully. They can go for a number of hours equal to twice their Constitution score (30 hours for most ceratioidi) before they need to be bathed in salt water—if they don't, they take 1 point of Constitution damage per hour. Any Constitution damage accrued is reversed after they spend at least 10 minutes immersed in salt water.
+**Environment** marine
+**Organization** solitary, mated individual, or clan (3–20)
+**Treasure Value** 800 gp
+##purple|**__Special Abilities__**##
+**Dual Mind (Ex)** The fact that each ceratioidi is actually two creatures sharing the same body gives it a number of unique abilities. A ceratioidi can delegate various actions and physical processes to the individual minds, allowing it to fight with two weapons simultaneously without any penalties. The telepathic tangle between its twin consciousnesses makes a ceratioidi impervious to mind effects.
+**Lure (Su; vision; Cha)** As a free action, a ceratioidi can light the dangling lure on its forehead, forcing all non-ceratioidi within a 20-foot radius to make a DC 15 Will save or become fascinated for 1 round. Regardless of the preceding interaction between the ceratioidi and its target, a creature affected by this ability does not view the ceratioidi who has fascinated it as a potential threat until that ceratioidi actually attacks—allowing it to approach without breaking the fascination. Once a creature successfully saves against this effect, it is immune to the same ceratioidi's lure ability for 24 hours. 
+**Primitive Amphibian (Ex)** Ceratioidi have rudimentary lungs capable of breathing air indefinitely, but their skin must be bathed in salt water regularly or it begins drying out painfully. They can go for a number of hours equal to twice their Constitution score (30 hours for most ceratioidi) before they need to be bathed in salt water—if they don't, they take 1 point of Constitution damage per hour. Any Constitution damage accrued is reversed after they spend at least 10 minutes immersed in salt water.
 
 Rulers of deep ocean trenches, ceratioidi share several unusual traits with the aquatic predators of the ceratiidae family, also known as angler fish. From their strange, spired cities beneath the waves, ceratioidi cast their nets of influence far and wide.
 
