@@ -1,29 +1,24 @@
 title:Cerebric Fungus
-A swollen, brainlike bulb encrusted with fungal shelves squats atop several ropy legs. A wide mouth bisects the bulb's crown.
+//A swollen, brainlike bulb encrusted with fungal shelves squats atop several ropy legs. A wide mouth bisects the bulb's crown.//
 
-CEREBRIC FUNGUSCR 3
+##purple|**Cerebric Fungus (CR 3)**##
+Medium [[[plant]]]
+**Init** 14; **Senses** [[[low-light vision]]]; **Notice** 22
+**Aura** unsettling appearance (60 ft., W-DC 14)
+##purple|**__Defense__**##
+**AC** 15, ff 15 
+(+5 natural)
+**HP** 30 (4d8+12); [[[fast healing]]] 2
+**Fort** +7, **Ref** +1, **Will** +6
+**Defensive Abilities** otherworldly mind; **Immune** plant traits; **Resist** cold 5
+**Vulnerable** sonic
+##purple|**__Offense__**##
 
-XP 800
 
-N Medium plant
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-Init +4; Senses darkvision 60 ft., low-light vision; Perception +12
-
-Aura unsettling appearance (60 ft., DC 14)
-
-DEFENSE
-
-AC 15, touch 10, flat-footed 15 (+5 natural)
-
-hp 30 (4d8+12); fast healing 2
-
-Fort +7, Ref +1, Will +6
-
-Defensive Abilities otherworldly mind; Immune plant traits; Resist cold 5
-
-Weaknesses vulnerable to sonic
-
-OFFENSE
 
 Speed 30 ft.
 
