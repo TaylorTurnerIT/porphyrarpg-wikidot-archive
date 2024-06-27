@@ -5,37 +5,23 @@ title:Devil, Accuser
 Small [[[outsider]]] ([[[devil]]])
 **Init** 18; **Senses** [[[darkvision]]]; **Notice** 19
 ##purple|**__Defense__**##
-
-##purple|**__Offense__**##
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
-
 **AC** 17, ff 13 
 (+4 Dex, +2 natural, +1 size)
 **HP** 30 (4d10+8)
+**Fort** +6, **Ref** +10, **Will** +3
+**DR** 5/silver; **Immune** fire, poison; **Resist** acid 10, cold 10
+##purple|**__Offense__**##
+**Speed** 20 ft., fly 60 ft.
+**Melee** bite +5 (1d6 plus 1d6 acid and [[[disease]]])
+**Spell-Like Abilities (CL 4th; caster check +9)**
+At will—[[[greater teleport]]] (self plus 50 lbs. of objects only), [[[invisibility]]] (self only)
+3/day—[[[grease]]], [[[summon swarm]]], [[[whispering wind]]]
+1/day—[[[summon]]] (level 3, 1 zebub or 1d4 lemures, 40%)
+##purple|**__Statistics__**##
 
-Fort +6, Ref +10, Will +3
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-DR 5/good or silver; Immune fire, poison; Resist acid 10, cold 10
-
-OFFENSE
-
-Speed 20 ft., fly 60 ft. (perfect)
-
-Melee bite +5 (1d6 plus 1d6 acid and disease)
-
-Spell-Like Abilities (CL 8th; concentration +9)
-
-At will—greater teleport (self plus 50 lbs. of objects only), invisibility (self only)
-
-3/day—grease, summon swarm, whispering wind
-
-1/day—summon (level 3, 1 zebub or 1d4 lemures, 40%)
-
-STATISTICS
 
 Str 11, Dex 18, Con 14, Int 9, Wis 15, Cha 12
 
