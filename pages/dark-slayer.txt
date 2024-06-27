@@ -1,72 +1,38 @@
 title:Dark Folk, Dark Slayer
 //This small monstrous humanoid is clothed in tattered rags from head to foot. Only its sinister eyes and pale hands are visible.//
 
-##purple|**Dark Folk, Dark Slayer** (CR 3)**##
+##purple|**Dark Folk, Dark Slayer (CR 3)**##
 Small [[[monstrous humanoid]]]
 **Init** 14; **Senses** [[[detect magic]]], [[[see in blacknes]]]; **Notice** 14
 ##purple|**__Defense__**##
+**AC** 15, ff 11 
+(+4 Dex, +1 size)
+**HP** 26 (4d10+4)
+**Fort** +5, **Ref** +8, **Will** +1
+**Weaknesses** light blindness
 ##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** mwk kukri +10 (1d3–1/18–20 plus [[[black smear]]] poison)
+**Special Attacks** [[[death throes]]], [[[poison use]]], sneak attack +2d6, soul harvest
+**Spell-Like Abilities (CL 4th; caster check +6)**
+Constant—[[[detect magic]]]
+At will—[[[bleed]]] (W-DC 12), [[[chill touch]]] (F/W-DC 13), [[[darkness]]], [[[spectral hand]]]
+3/day—[[[daze monster]]] (W-DC 14), [[[death knell]]] (F-DC 14), [[[inflict moderate wounds]]] (W-DC 14)
 ##purple|**__Statistics__**##
+**Str** 9, **Dex** 18, **Con** 12, **Int** 10, **Wis** 11, **Cha** 15
+**Base Atk** +4; **CMB** +2; **CMD** 16
+**Feats** [[[Skill Focus]]] ([[[Use Magic Device]]]), [[[Weapon Finesse]]]
+**Skills** [[[Athletics]]] +6, [[[Perception]]] +7, [[[Stealth]]] +15, [[[Use Magic Device]]] +9
+**Languages** Dark Folk
+**SQ** magical knack
 ##purple|**__Ecology__**##
+**Environment** any underground
+**Organization** solitary, gang (1 dark slayer and 2–5 dark stalkers), or clan (20–80 dark creepers plus 1 dark stalker or dark slayer per 20 dark creepers)
+**Treasure Value** mwk kukri, black smear [2 doses], 400 gp
 ##purple|**__Special Abilities__**##
-
-
-
-DEFENSE
-
-AC 15, touch 15, flat-footed 11 (+4 Dex, +1 size)
-
-hp 22 (4d8+4)
-
-Fort +2, Ref +8, Will +1
-
-Weaknesses light blindness
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee kukri +8 (1d3–1/18–20 plus black smear poison)
-
-Special Attacks death throes, poison use, sneak attack +2d6, soul harvest
-
-Spell-Like Abilities (CL 4th; concentration +6)
-
-Constant—detect magic
-
-At will—bleed (DC 12), chill touch (DC 13), darkness, spectral hand
-
-3/day—daze monster (DC 14), death knell (DC 14), inflict moderate wounds (DC 14)
-
-STATISTICS
-
-Str 9, Dex 18, Con 12, Int 10, Wis 11, Cha 15
-
-Base Atk +3; CMB +1; CMD 15
-
-Feats Skill Focus (Use Magic Device), Weapon Finesse
-
-Skills Climb +3, Perception +4, Spellcraft +7, Stealth +12, Use Magic Device +12; Racial Modifiers +4 Climb, +4 Stealth, +4 Perception
-
-Languages Dark Folk
-
-SQ magical knack
-
-ECOLOGY
-
-Environment any underground
-
-Organization solitary, gang (1 dark slayer and 2–5 dark stalkers), or clan (20–80 dark creepers plus 1 dark stalker or dark slayer per 20 dark creepers)
-
-Treasure standard (kukri, black smear [2 doses] [see Bestiary 54], other gear)
-
-SPECIAL ABILITIES
-
-Death Throes (Su) When a dark slayer is slain, its body implodes violently into nothingness, leaving its gear in a heap on the ground. All creatures within a 10-foot burst take 1d8 points of sonic damage and must make a DC 13 Fortitude save or be deafened for 2d4 rounds. The save DC is Constitution-based.
-
-Magical Knack (Ex) Spellcraft and Use Magic Device are always class skills for dark slayers.
-
-Soul Harvest (Su) When a dark slayer damages a flat-footed foe or a foe it is flanking with a melee touch spell or spell-like ability that deals hit point damage, the spell does an additional 1d6 points of damage and the dark slayer gains an equal amount of temporary hit points. These temporary hit points last for a maximum of 1 hour.
+**Death Throes (Su; sonic; Con)** When a dark slayer is slain, its body implodes violently into nothingness, leaving its gear in a heap on the ground. All creatures within a 10-foot burst take 1d8 points of sonic damage and must make a DC 13 Fortitude save or be deafened for 2d4 rounds.
+**Magical Knack (Ex)** Spellcraft and Use Magic Device are always class skills for dark slayers.
+**Soul Harvest (Su)** When a dark slayer damages a flat-footed foe or a foe it is flanking with a melee touch spell or spell-like ability that deals hit point damage, the spell does an additional 1d6 points of damage and the dark slayer gains an equal amount of temporary hit points. These temporary hit points last for a maximum of 1 hour.
 
 Dark slayers are a relatively rare sub-race of the dark folk imbued with malign energies that grant them a suite of deadly spell-like abilities beyond those normally accessible to their kin. They are usually encountered leading small bands of dark creepers, and seethe with barely concealed envy of the dark stalkers, ever scheming to displace them and claim a dark folk tribe of their own. Dark stalkers direct the slayers for their own ends, grooming them for use against enemies, ever ready to sacrifice a slayer in battle for an advantage, however temporary.
 
