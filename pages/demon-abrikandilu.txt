@@ -1,0 +1,42 @@
+title:Demon, Abrikandilu
+//This deformed, horned, hunchbacked humanoid has a forked, ratlike tail and two thumbs on each taloned hand.//
+
+##purple|**Demon, Abrikandilu**##
+Medium [[[outsider]]] ([[[demon]]])
+**Init** 10; **Senses** [[[darkvision]]]; **Notice** 18
+##purple|**__Defense__**##
+**AC** 15, ff 15 
+(+5 natural)
+**HP** 32 (5d10+5)
+**Fort** +5, **Ref** +4, **Will** +3
+**DR** 5/cold iron; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+**Weaknesses** hatred of mirrors
+##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** bite +7 (1d6+2 plus mutilation), 2 claws +7 (1d4+2)
+**Ranged** improvised weapon +5 (1d6+2)
+**Special Attacks** destructive attacks, mutilation
+**Spell-Like Abilities (CL 5th; caster check +6)**
+3/day—[[[cause fear]]] (W-DC 12), shatter (F/W-DC 13)
+1/day—[[[summon]]] (level 1, 1 abrikandilu 50%)
+##purple|**__Statistics__**##
+**Str** 15, **Dex** 11, **Con** 12, **Int** 6, **Wis** 10, **Cha** 13
+**Base Atk** +5; **CMB** +7; **CMD** 17
+**Combat Maneuvers** +2 sunder
+**Feats** [[[Improved Sunder]]], [[[Iron Will]]], [[[Power Attack]]], [[[Throw Anything]]]
+**Skills** [[[Athletics]]] +10, [[[Disable Device]]] +8, [[[Perception]]] +8, [[[Stealth]]] +8
+**Languages** Abyssal, Celestial, Draconic; [[[telepathy]]]
+##purple|**__Ecology__**##
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary, pair, or gang (3-12)
+**Treasure Value** thieves' tools, other treasure, but any art objects are broken; 775 gp
+##purple|**__Special Abilities__**##
+***Destructive Attacks (Ex)** An abrikandilu's natural attacks can threaten and confirm critical hits against objects. In addition, an abrikandilu gains a +5 racial bonus on [[[Sap]]] checks to break or destroy objects.
+**Hatred of Mirrors (Ex)** An abrikandilu loathes the sight of its own reflection. Using a mirror grants a +5 bonus on Intimidate checks against an abrikandilu. An abrikandilu adjacent to a mirror or attacked by a mirror-carrying creature (at the GM's discretion, some shields could be considered mirrors) must attempt a DC 15 Will save at the start of its turn. If it fails, it must focus all of its actions that round on attempts to destroy the mirror.
+**Mutilation (Su; Con)** An abrikandilu's bite causes horrific and hideous wounds that not only mar beauty but supernaturally diminish a creature's sense of self-worth. A creature bitten by an abrikandilu must succeed at a DC 13 Fortitude save or gain a -1 penalty on all Charisma-based checks. This penalty stacks, up to a -5 penalty, and it lasts even after the wounds are healed. The penalty slowly fades with time, diminishing by 1 every 24 hours until it reaches 0. This is a curse effect. 
+
+Known as wrecker demons, abrikandilus delight in destroying beauty, be it by rending a fine painting to shreds, reducing a magnificent statue to rubble, or scarring a lovely face. Abrikandilus are formed from the souls of mortals who vandalized art or defaced objects of exquisiteness, particularly those whose acts of destruction were born from jealousy. All abrikandilus loathe only one thing more than beauty—their own reflections. Curiously, the faces of other abrikandilus do not vex a wrecker demon, but the sight of its own deformed shape drives an abrikandilu into a furious, brutish anger, impelling it to focus all of its energy on breaking the object, usually a mirror, in which it can see itself.
+
+Abrikandilus are often used as ground troops in demonic wars, for they are excellent grunts on the battlefield and don't require weapons or armor to excel at combat. Their penchant for demolishing works of art functions as an additional demoralizing element in battle, for even when abrikandilus are defeated, the damage they have dealt endures as a constant reminder of the value of what they destroyed.
+
+An abrikandilu stands 4 feet tall and weighs 200 pounds.
