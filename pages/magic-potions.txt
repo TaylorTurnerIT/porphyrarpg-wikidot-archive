@@ -24,12 +24,12 @@ A character can carefully administer a potion or apply an oil to an unconscious 
 ------
 ##purple|**Random Potion Determination**##
 ||~ %||~ Minor||~ %||~ Medium||~%||~ Major||
-||1-40|| 0th level potion||@@----@@||@@----@@||
-||41-100|| Reroll below||01-25||
-||~ 1-10||0th level potion||
-||~ 11-60||1st level potion||
-||~ 61-100||2nd level potion||
-
+||1-40|| 0th level potion||@@----@@||@@----@@||@@----@@||@@----@@||
+||41-100|| Reroll below||01-25||1st level potion||
+||~ 1-10||0th level potion||26-85||2nd level potion||
+||~ 11-60||1st level potion||86-00||Reroll below||
+||~ 61-100||2nd level potion||~ 0-50||2nd level potion||
+||@@----@@||@@----@@||! 51-00||3rd level potion||
 
 
  —	 —	 —	 —	 0	 1st
