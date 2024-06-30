@@ -1,8 +1,15 @@
 title:Random Treasure Tables Redux
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 + Purchasing Magic Items
 
 ##purple|**Table: Available Magic Items**##
-||~ f< Community Size	||~ Base Value||~ 	Minor||~ 	Medium||~	Major||
+||~ Community Size	||~ Base Value||~ 	Minor||~ 	Medium||~	Major||
 ||Thorp	||50 gp||	1d4 items	||—	||—||
 ||Hamlet	||200 gp	||1d6 items	||—	||—||
 ||Village||	500 gp	||2d4 items	||1d4 items||	—||
