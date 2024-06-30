@@ -2,9 +2,9 @@ title:Comparison Armor Table
 **Table: Armor and Shields**
 -----
 **Proficiency:** Light Armor
-||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
-|| [[[haramaki-armor|Haramaki]]]||3 gp ||+1 ||0|||| 1 lb.||
-|| [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
+||~ Number||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
+||# || [[[haramaki-armor|Haramaki]]]||3 gp ||+1 ||0|||| 1 lb.||
+||# || [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
 || [[[Quilted cloth]]]|| 100 gp|| +1||0 || 15 lbs.||
 || [[[Silken ceremonial]]]|| 30 gp ||+1|| 0||4 lbs.||
 || [[[Lamellar cuirass]]]|| 15 gp|| +2 ||0|| 8 lbs.||
