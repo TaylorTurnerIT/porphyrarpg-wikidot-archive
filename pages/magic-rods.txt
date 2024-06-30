@@ -1,4 +1,11 @@
 title:Magic Rods
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Rods**
 Rods are scepter-like devices that have unique magical powers and usually do not have charges. Anyone can use a rod.
 
@@ -14,6 +21,11 @@ Metamagic rods hold the essence of a metamagic feat, allowing the user to apply 
 Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day.
 
 **Lesser and Greater Metamagic Rods:** Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower.
+-----
+##purple|**Power Level Determination**##
+||~ %||~ Power||
+||01-70||Lesser||
+||71-00||Greater||
 -----
 [[tabview]]
 [[tab Lesser Medium]]
