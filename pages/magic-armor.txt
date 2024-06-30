@@ -1,5 +1,12 @@
 title:Magic Armor
 parent:magic-items
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Magic Armor**
 In general, magic armor protects the wearer to a greater extent than nonmagical armor. Magic armor bonuses are enhancement bonuses, never rise above +5, and stack with regular armor bonuses. All magic armor is also masterwork armor.
 
@@ -37,7 +44,15 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 ||90–91||61–63||61–63||Specific shield||—||
 ||92–100||64–100||64–100||Special ability and roll again||—||
 ^^1^^ Armor and shields can’t have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.
+-----
+||||~ Armor Determination||
+||01-50||Light [[[Armor]]]||
+||51-80||Medium [[[Armor]]]||
+||81-100||Heavy [[[Armor]]]||
 
+||||~ Shield Determination||
+||01-00||[[[armor|Shields]]]||
+-----
 [[tabview]]
 [[tab Armor Special Ability]]
 **+1 Bonus**
