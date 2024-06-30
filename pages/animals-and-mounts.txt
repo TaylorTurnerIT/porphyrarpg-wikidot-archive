@@ -1,4 +1,11 @@
 title:Animals And Mounts
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 [[div style="float:left; width: 45%; padding: 0 2%"]]
 ||~ Pets||~ Price||~ Weight||
 ||[[[Badger]]]|| 15 gp|| 20 lbs.||
