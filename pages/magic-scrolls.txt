@@ -61,7 +61,7 @@ If you meet the requirements above but your caster level is lower than the scrol
 -----
 ##purple|**Random Complexity**##
 ||~ %||~ Complexity||
-||01-60||[[Simple-Spells|Simple]]]||
+||01-60||[[[Simple-Spells|Simple]]]||
 ||61-96||[[[Complex-Spells|Complex]]]||
 ||97-00||[[[Exotic-Spells|Exotic]]]||
 -----
