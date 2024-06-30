@@ -1,4 +1,11 @@
 title:Wondrous Items
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Wondrous Items**
 This is a catch all category for anything that doesn’t fall into the other groups. Anyone can use a wondrous item (unless specified otherwise in the description).
 
@@ -8,3 +15,5 @@ This is a catch all category for anything that doesn’t fall into the other gro
 -----
 **Extradimensional Spaces**
 A number of spells and magic items utilize extradimensional spaces. These spells and magic items create a tiny pocket space that do not exist in any dimension. Such items do not function inside another extradimensional space. If placed inside such a space, they cease to function until removed from the extradimensional space.
+-----
+##purple|**Random Wondrous Items!**
