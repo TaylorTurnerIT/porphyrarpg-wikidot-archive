@@ -1,6 +1,12 @@
 title:Alchemical Weapons
 parent:equipment
-**Alchemical Weapons**
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Alchemical weapons are designed to harm others, though they may have additional uses. Each of these substances can be made with the [[[Craft Alchemical Item]]].
 
 > All splash weapons are ranged attacks with a +4 alchemical bonus to hit.
