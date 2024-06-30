@@ -2,7 +2,7 @@ title:Comparison Armor Table
 **Table: Armor and Shields**
 -----
 **Proficiency:** Light Armor [12 options]
-||~ Number||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
+||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
 || [[[haramaki-armor|Haramaki]]]||3 gp ||+1 ||0|| 1 lb.||
 || [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
 || [[[Quilted cloth]]]|| 100 gp|| +1||0 || 15 lbs.||
