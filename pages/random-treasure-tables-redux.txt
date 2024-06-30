@@ -4,8 +4,8 @@ When detect magic identifies a magic item's school of magic, this information re
 
 If more than one spell is given as a prerequisite, use the highest-level spell. If no spells are included in the prerequisites, use the following default guidelines.
 
-##purple|
-||~ Item Nature||~ School||##
+
+||~ ##purple|Item Nature||~ School||##
 ||Armor and protection items	||Abjuration||
 ||Weapons or offensive items	||Evocation||
 ||Bonus to ability score, skill check, etc.	||Transmutation||
