@@ -3,7 +3,18 @@ parent:magic-items
 The hand slot consists of gauntlets, gloves, and other items that can be worn on the hands.
 
 Anyone can use a hand slot wondrous item unless specified otherwise by the item's description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
-
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+-----
+##purple|**Relative Power Level**##
+||~ %||~ Power Level||
+||0-70||Lesser||
+||71-00||Greater||
+-----
 **Lesser Minor Hands (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+hands +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
