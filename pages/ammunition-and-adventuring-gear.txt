@@ -1,4 +1,11 @@
 title:Ammunition And Adventuring Gear
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Firearm Ammunition and Adventuring Gear**
 Those who wield guns have a number of options when it comes to loading their weapons, and often need gunsmith's kits to provide proper care and upkeep for their firearms.
 
