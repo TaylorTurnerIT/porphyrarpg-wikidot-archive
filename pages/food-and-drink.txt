@@ -1,6 +1,12 @@
 title:Food And Drink
 parent:equipment
-**Food and Drink**
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 These prices are for meals and beverages in an average city or town. Unless otherwise specified, the amount received for the listed price is presumed to be a standard meal serving for a single person.
 
 * Rations weight ¼ the listed amount for small characters.
