@@ -14,6 +14,11 @@ Staves hold a maximum of 20 charges. Each spell cast from a staff consumes one o
 
 A staff can hold a spell of any level. The minimum caster level of a staff is 8th.
 -----
+##purple|**Relative Power Level**##
+||~ %||~ Power Level||
+||01-70||Lesser||
+||71-00||Greater||
+-----
 [[tabview]]
 [[tab Lesser Medium]]
  (0 gp - 17,999 gp)
