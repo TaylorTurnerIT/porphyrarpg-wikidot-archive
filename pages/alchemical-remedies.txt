@@ -1,6 +1,12 @@
 title:Alchemical Remedies
 parent:equipment
-**Alchemical Remedies**
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Alchemical remedies are substances used to overcome a negative condition or ward against a specific kind of attack. You use most remedies by drinking them or applying them to your skin or clothing. All of these substances can be made by a character with the [[[Craft Alchemical Item]]] feat.
 
 ||~ Item||~ Price||~ Weight||
