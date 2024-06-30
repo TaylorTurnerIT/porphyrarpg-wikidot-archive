@@ -3,6 +3,18 @@ parent:magic-items
 These wondrous items do not adhere to a specific slot, and are often carried by a character in a way similar to a potion or wand, worn on some part of the body that doesn't correspond to an item slot, or are otherwise utilized in a particular way detailed in the item's description. Slotless wondrous items range through the gamut of appearances and functions, and, generally, if a magic item doesn't fit into any other category it appears here.
 
 Anyone can use slotless wondrous items unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+-----
+##purple|**Relative Power Level**##
+||~ %||~ Power Level||
+||0-70||Lesser||
+||71-00||Greater||
+-----
 
 **Lesser Minor Slotless (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+Slotless +lesser-minor" separate="no"]]
