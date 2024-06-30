@@ -1,6 +1,12 @@
 title:Entertainment
 parent:equipment
-**Entertainment**
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Many adventurers like to sit down and play a game now and then to pass the time—or make some easy gold.
 
 ||~ Item||~ Price||~ Weight||
