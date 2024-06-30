@@ -36,7 +36,7 @@ Nonmagical items and gear are generally available in a community of any size unl
 ##purple|**Table: Available Magic Items**##
 ||~ Minor	||~ Medium	||~ Major||~ 	Item||~ Go To||
 ||01–04||	01–10||	01–10||	Armor and shields||~ [[[magic-armor|Section 1]]]||
-||05–09||	11–20||	11–20||	Weapons||~ Section 2||
+||05–09||	11–20||	11–20||	Weapons||~ [[[magic-weapons|Section 2]]]||
 ||10–44||	21–30||	21–25||	Potions||~ Section 3||
 ||45–46||	31–40||	26–35||	Rings||~ Section 4||
 ||—	||41–50||	36–45||	Rods||~ Section 5||
