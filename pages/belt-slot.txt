@@ -3,7 +3,12 @@ parent:magic-items
 The belt category includes belts, scabbards and other items worn on or around the waist.
 
 Anyone can use a belt slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
-
+-----
+##purple|**Relative Power Level**##
+||~ %||~ Power Level||
+||0-70||Lesser||
+||71-00||Greater||
+-----
 **Lesser Minor Belt (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
