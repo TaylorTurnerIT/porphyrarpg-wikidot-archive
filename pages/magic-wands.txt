@@ -27,9 +27,9 @@ Wands are a form of portable, renewable magic that can be used by spellcasters. 
 ##purple|**Random Wand Determination**
 ##purple|**Random Scroll Determination**##
 ||~ %||~ Minor||~ %||~ Medium||~ %||~ Major||
-||01-40||0th level wand||01-60||1st level wand||0-20||2nd level wand||
-||41-89||1st level wand||61-85||2nd level wand||21-60||3rd level wand||
-||90-00||2nd level wand||86-00||3rd level wand||61-00||4th level want||
+||01-40||[[[0th-level-spells|0th level wand]]]||01-60||[[[1st-level-spells|1st level wand]]]||0-20||[[[2nd-level-spells|2nd level wand]]||
+||41-89||[[[1st-level-spells|1st level wand]]]||61-85||[[[2nd-level-spells|2nd level wand]]]||21-60||[[[3rd-level-spells|3rd level wand]]]||
+||90-00||[[[2nd-level-spells|2nd level wand]]]||86-00||[[[3rd-level-spells|3rd level wand]]]||61-00||[[[4th-level-spells|4th level wand]]]||
 -----
 ##purple|**Random Complexity**##
 ||~ %||~ Complexity||
