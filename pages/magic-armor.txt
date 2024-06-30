@@ -46,12 +46,12 @@ A shield cannot have an effective bonus (enhancement plus special ability bonus 
 ^^1^^ Armor and shields can’t have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.
 -----
 ||||~ Armor Determination||
-||01-50||Light [[[Armor]]]||
-||51-80||Medium [[[Armor]]]||
-||81-100||Heavy [[[Armor]]]||
+||01-50||Light [[[comparison-armor-table|Armor]]]||
+||51-80||Medium [[[comparison-armor-table|Armor]]]||
+||81-100||Heavy [[[comparison-armor-table|Armor]]]||
 
 ||||~ Shield Determination||
-||01-00||[[[armor|Shields]]]||
+||01-00||[[[comparison-armor-table|Shields]]]||
 -----
 [[tabview]]
 [[tab Armor Special Ability]]
