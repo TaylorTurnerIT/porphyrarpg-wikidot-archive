@@ -43,6 +43,18 @@ Ammunition fired from a magic projectile weapon is treated as a magic weapon for
 ^^1^^ For ammunition, this price is for 50 arrows, bolts, or bullets.
 ^^2^^ A weapon can’t have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.
 -----
+##purple|**Random Weapon Determination**##
+||~ %||~ Weapon Type||
+||01-05 ||[[[Ammunition]]]||
+||06-25||[[[M-SWT|Simple Melee]]]||
+||26-50||[[[R-SWT|Simple Ranged]]]||
+||51-70||[[[M-MWT|Martial Melee]]]||
+||71-84||[[[R-MWT|Martial Ranged]]]||
+||85-92||[[[M-EWT|Exotic Melee]]]||
+||93-97 ||[[[R-EWT|Exotic Ranged]]]||
+||98-99 ||[[[firearms|Early Firearms]]]||
+||00 ||[[[firearms|Advanced Firearms]]]||
+-----
 [[tabview]]
 [[tab Weapon Special Ability]]
 **+ Cost**
