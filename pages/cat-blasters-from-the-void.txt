@@ -1,4 +1,11 @@
 title:Cat Blasters From The Void
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Cat Blasters from Space**
 All futuristic technology weapons have a +1 equipment bonus to-hit, and are not affected by anti-magic, spell resistance, or dispel magic effects.
 
