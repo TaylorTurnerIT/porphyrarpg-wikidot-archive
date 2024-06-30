@@ -1,4 +1,11 @@
 title:Technological Armor
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Mundane armor is virtually non-existent in the Vaarian system, though m’YowR nomads create their own out of leathers and scavenged materials.
 
 Technological armor is designed to provide no armor check penalty. Wearer still receive armor check penalties due to encumbrance.
