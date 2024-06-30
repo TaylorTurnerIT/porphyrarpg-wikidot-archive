@@ -1,4 +1,11 @@
 title:Firearms
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Firearms**
 Firearms and gunslingers are not for every campaign, and even if you are excited about introducing firearms into your campaign, you should still make a decision about how commonplace they are. The following are broad categories of firearm rarity and the rules that govern them. Porphyra uses the rules for emerging guns, which is also the default category of gun rarity. The [[[Hinterlands of Kesh]]] use the Guns Everywhere level of gun rarity.
 
