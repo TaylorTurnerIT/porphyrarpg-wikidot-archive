@@ -1,4 +1,11 @@
 title:Armor
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Armor For most, armor is the simplest way to protect oneself in a world of rampant threats and dangers. Many characters can wear only the simplest of armors, and only some can use shields.
 
 **Armor Proficiency:** Characters can be proficient in light armor, medium armor, heavy armor, shields, and tower shields. Most characters have a selection of armors they are proficient in as listed in their class abilities. If you are proficient in an armor or shield you have been trained in its use and are comfortable using it in combat to defend yourself. If you **are not proficient** with a given armor or shields you suffer the following penalties based on your armor check penalty (ACP) in addition to normal ACP penalties (see below):
