@@ -1,4 +1,10 @@
 title:Adventuring Gear
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
 **Adventuring Gear**
 Some of the pieces of adventuring gear are described below, along with any special benefits they confer on the user.
 -----
