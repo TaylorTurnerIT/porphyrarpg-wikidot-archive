@@ -1,10 +1,10 @@
 title:Comparison Armor Table
 **Table: Armor and Shields**
 -----
-**Proficiency:** Light Armor
+**Proficiency:** Light Armor [12 options]
 ||~ Number||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
-||# || [[[haramaki-armor|Haramaki]]]||3 gp ||+1 ||0|||| 1 lb.||
-||# || [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
+|| [[[haramaki-armor|Haramaki]]]||3 gp ||+1 ||0|||| 1 lb.||
+|| [[[Padded]]]|| 5 gp ||+1|| 0||10 lbs.||
 || [[[Quilted cloth]]]|| 100 gp|| +1||0 || 15 lbs.||
 || [[[Silken ceremonial]]]|| 30 gp ||+1|| 0||4 lbs.||
 || [[[Lamellar cuirass]]]|| 15 gp|| +2 ||0|| 8 lbs.||
@@ -18,7 +18,7 @@ title:Comparison Armor Table
 
 **1** Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
 -----
-**Proficiency:** Medium Armor (Base Speed -10 ft.)
+**Proficiency:** Medium Armor (Base Speed -10 ft.)  [12 options]
 
 ||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
 || [[[Armored coat]]]|| 50 gp ||+4 ||–2 || 20 lbs.||
@@ -36,7 +36,7 @@ title:Comparison Armor Table
 
 **1** Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
 -----
-**Proficiency:** Heavy Armor (Base Speed -15 ft.; You may only run x3 speed in heavy armor unless the armor is agile.)
+**Proficiency:** Heavy Armor (Base Speed -15 ft.; You may only run x3 speed in heavy armor unless the armor is agile.) [11 options]
 
 ||~ Name||~ Price||~ Armor Bonus||~ ACP||~ Weight^^1^^||
 ||[[[Banded mail]]]|| 250 gp ||+7|| –6||35 lbs.||
@@ -53,7 +53,7 @@ title:Comparison Armor Table
 
 **1** Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
 -----
-**Proficiency:** Shields
+**Proficiency:** Shields [14 options]
 ||~ Name||~ Price||~ Shield Bonus||~ ACP||~ Weight^^1^^||
 ||[[[Buckler]]]|| 5 gp|| +1|| –1|| 5 lbs.||
 ||[[[Klar]]]|| 12 gp ||+1 ||–1 || 6 lbs.||
