@@ -8,6 +8,7 @@ Anyone can use a body slot wondrous item unless specified otherwise by its descr
 table.wiki-content-table {
     margin:0;
 }
+[[/module css]]
 -----
 ##purple|**Relative Power Level**##
 ||~ %||~ Power Level||
