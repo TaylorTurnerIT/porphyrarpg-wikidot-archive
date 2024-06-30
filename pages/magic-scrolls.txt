@@ -1,4 +1,11 @@
 title:Magic Scrolls
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Scrolls**
 A scroll is a spell that has been stored in written form. A spell on a scroll can be used only once. The writing vanishes from the scroll when the spell is activated. Using a scroll is basically like casting a spell. The price of a scroll is given below. If the scroll has a material component cost, it is added to the base price and cost to create. Table: Scrolls Price gives sample prices for scrolls created at the lowest possible caster level.
 
@@ -42,6 +49,21 @@ If you meet the requirements above but your caster level is lower than the scrol
 * Spell’s effect on the target is contrary to the spell’s normal effect.
 * The scroll user suffers a minor [[[spellblight]]].
 * Spell has delayed effect. Sometime within the next 1d12 hours, the spell activates.
+-----
+##purple|**Random Scroll Determination**##
+||~ %||~ Minor||~ %||~ Medium||~ %||~ Major||
+||01-15||0th level scroll||01-10||2nd level scroll||0-17||5th level scroll||
+||16-89||1st level scroll||11-36||3rd level scroll||18-50||6th level scroll||
+||90-00||2nd level scroll||37-72||4th level scroll||51-80||7th level scroll||
+||~ ||~ ||73-00||5th level spell||81-94||8th level scroll||
+||~ ||~ ||~ ||~ ||95-00||9th level scroll||
+
+-----
+##purple|**Random Complexity**##
+||~ %||~ Complexity||
+||01-60||[[Simple-Spells|Simple]]]||
+||61-96||[[[Complex-Spells|Complex]]]||
+||97-00||[[[Exotic-Spells|Exotic]]]||
 -----
 [[tabview]]
 [[tab minor (1st-3rd)]]
