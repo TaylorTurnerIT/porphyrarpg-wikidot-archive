@@ -1,4 +1,11 @@
 title:Tools And Skill Kits
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 ||~ Item||~ Price||~ Weight||
 ||[[[Abacus]]]||2 gp ||2 lbs.||
 ||[[[Alchemist’s lab]]]|| 200 gp|| 40 lbs.||
