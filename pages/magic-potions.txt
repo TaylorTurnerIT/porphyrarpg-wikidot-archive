@@ -22,6 +22,22 @@ Drinking a potion or using an oil is a standard action that provokes attacks of 
 
 A character can carefully administer a potion or apply an oil to an unconscious creature as a full-round action, trickling the liquid down the creature’s throat.
 ------
+##purple|**Random Potion Determination**##
+||~ %||~ Minor||
+||1-40|| 0th level potion||
+||41-100|| Reroll below||
+||~ 1-10||0th level potion||
+||~ 11-60||1st level potion||
+||~ 61-100||2nd level potion||
+
+
+
+|| 01–40||	 01–10	|| —	 —	 —	 —	 0	 1st
+     41–100	 11–60	 01–25	 01–10	 —	 —	 1st	 1st
+     —	 61–100	 26–85	 11–50	 01–35	 01–10	 2nd	 3rd
+     —	 —	 86–100	 51–100	 36–100	 11–100	 3rd	 5th
+
+------
 **Common Potions and Oils**
 [[module ListPages category="*" order="title" perPage="250" tags="potion" separate="no"]]
 # [[[%%name%%|%%title%%]]]
