@@ -1,4 +1,11 @@
 title:Drugs
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 [[module ListPages category="*" order="title" perPage="250" tag="drug" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
