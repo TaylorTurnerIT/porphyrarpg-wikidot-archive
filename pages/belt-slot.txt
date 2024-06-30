@@ -9,11 +9,13 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 table.wiki-content-table {
     margin:0;
 }
+[[/module]]
 -----
 ##purple|**Relative Power Level**##
 ||~ %||~ Power Level||
 ||0-70||Lesser||
 ||71-00||Greater||
+
 -----
 **Lesser Minor Belt (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+belt +lesser-minor" separate="no"]]
