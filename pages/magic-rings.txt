@@ -1,5 +1,12 @@
 title:Magic Rings
 parent:magic-items
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Rings bestow magical powers upon their wearers. Only a rare few have charges—most magic rings are permanent and potent magic items. Anyone can use a ring.
 
 A character can only effectively wear two magic rings. A third magic ring doesn't work if the wearer is already wearing two magic rings.
@@ -9,7 +16,12 @@ A character can only effectively wear two magic rings. A third magic ring doesn'
 **Activation:** A ring's ability is usually activated by a spoken command word (a standard action that does not provoke attacks of opportunity), or its effects may work continually. Some rings have unusual activations, as mentioned in the ring's specific description.
 
 **Special Qualities:** Roll d%. A result of 01 indicates the ring is intelligent, 02–31 indicates that something (a design, inscription, or the like) provides a clue to its function, and 32–100 indicates no special qualities. Intelligent items have extra abilities and sometimes extraordinary powers and special purposes (core rulebook 532). rings with charges can never be intelligent.
-
+-----
+##purple|**Magic Ring Power Determination**##
+||~ %||~ Power||
+||01-65||Lesser||
+||66-00||Greater||
+-----
 **Lesser Minor Ring (0 gp - 3,999 gp)**
 [[module ListPages category="*" order="title" perPage="250" tags="+ring +lesser-minor" separate="no"]]
 # [[[%%name%%|%%title%%]]]
