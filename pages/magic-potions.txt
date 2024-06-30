@@ -31,9 +31,9 @@ A character can carefully administer a potion or apply an oil to an unconscious 
 ------
 ##purple|**Random Potion Determination**##
 ||~ %||~ Minor||~ %||~ Medium||~ %||~ Major||
-||1-40|| 0th level potion||01-25||1st level potion||01-55||2nd level potion||
-||41-80|| 1st level potion||26-85||2nd level potion||56-00||3rd level potion||
-||81-00||2nd level ||86-00||3rd level potion||~ ||~ ||
+||1-40|| [[[0th-level-spells|0th level potion]]]||01-25||[[[1st-level-spells|1st level potion]]]||01-55||[[[2nd-level-spells|2nd level potion]]]||
+||41-80|| [[[1st-level-spells|1st level potion]]]||26-85||[[[2nd-level-spells|2nd level potion]]]||56-00||[[[3rd-level-spells|3rd level potion]]]||
+||81-00||[[[2nd-level-spells|2nd level potion]]]||86-00||[[[3rd-level-spells|3rd level potion]]]||~ ||~ ||
 -----
 ##purple|**Spell Complexity**##
 ||~ [[[Simple Spells|Simple]]]||~ [[[Complex-Spells|Complex]]]||~ [[[exotic-spells|Exotic]]]||
