@@ -13,26 +13,30 @@ River drakes are much more likely to hunt in groups than most other drakes, thre
 ##purple|**River Drake**##
 dragon ([[[amphibious]]], [[[water]]])
 **Senses** [[[darkvision]]], [[[scent]]]
-**Str** 9, **Dex** 20, **Con** 13, **Int** 8, **Wis** 10, **Cha** 9
 **Natural Armor** +3
+**HD** 4d12
 **Immue** drake immunities
+**Str** 9, **Dex** 20, **Con** 13, **Int** 8, **Wis** 10, **Cha** 9
+
 
 ----- 
 ##purple|**River Drake (CR 3)**##
 Tiny dragon ([[[amphibious]]], [[[water]]])
 **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
 **Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
-__Defense__
+##purple|**__Defense__**##
+**AC** 20, ff 15
+(+5 Dex, +3 natural, +2 size)
+**HP** 30 (4d12+4)
+**Fort** +5, **Ref** +9, **Will** +4
+**Immune** drake immunities
+##purple|**__Offense__**##
 
-
+##purple|**__Statistics__**##
 **Str** 9, **Dex** 20, **Con** 13, **Int** 8, **Wis** 10, **Cha** 9
 
 
-Init +7; Senses darkvision 60 ft., low-light vision, scent; Perception +7
 
-DEFENSE
-
-AC 16, touch 13, flat-footed 13 (+3 Dex, +3 natural)
 
 hp 34 (4d12+8)
 
