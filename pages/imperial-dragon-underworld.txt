@@ -1,4 +1,4 @@
-title:Imperial Dragon Underworld
+title:Imperial Dragon, Underworld
 This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged, stonelike horns and scales.
 
 UNDERWORLD DRAGON
@@ -35,16 +35,18 @@ Smoke Vision (Ex) A very young and older underworld dragon can see perfectly in 
 
 Underworld Burrower (Ex) An adult underworld dragon gains a 10-foot bonus to its burrow speed. When the underworld dragon becomes old and every two age categories thereafter, its burrow speed increases by an additional 10 feet.
 
-Age Category	Special Abilities	Caster Level
-Wyrmling	Adamantine claws, immunity to fire	—
-Very young	Smoke vision	—
-Young	Change shape, soften earth and stone	—
-Juvenile	Frightful presence, stone shape	1st
-Young adult	DR 5/magic, spell resistance	3rd
-Adult	Spike stones, underworld burrower	5th
-Mature adult	DR 10/magic	7th
-Old	Wall of stone	9th
-Very old	DR 15/magic	11th
-Ancient	Repel metal or stone	13th
-Wyrm	DR 20/magic	15th
-Great wyrm	Clashing rocks*, lava eruption	17th
+**Table: Underworld Dragon Special Abilities**
+||~ Age Category||~ Special Abilities ||~ Caster Level||
+||Wyrmling|| adamantine claws, immunity to fire|| —||
+||Young|| change shape, smoke vision, [[[soften earth and stone]]]|| 1st||
+||Adult||DR 5/magic, frightful presence, spell resistance, [[[spike stones]]], underworld burrower||5th||
+||Old||DR 10/magic, [[[wall of stone]]]||9th||
+||Ancient||DR 15/magic, [[[repel metal or stone]]]||13rd||
+||Great Wyrm||DR 20/magic, [[[clashing rocks]]], lava eruption||17th||
+||Draco Invictus|| || ||
+
+-----
+**Underworld Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="underworld-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
