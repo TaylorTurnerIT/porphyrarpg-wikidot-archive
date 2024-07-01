@@ -5,18 +5,17 @@ title:Dinosaur, Dimetrodon
 Large [[[animal]]]
 **Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 16
 ##purple|**__Defense__**##
+**AC** 14, flat-footed 12 
+(+2 Dex, +3 natural, –1 size)
+**HP** 34 (4d8+16)
+**Fort** +8, **Ref** +6, **Will** +2
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
-DEFENSE
 
-AC 14, touch 11, flat-footed 12 (+2 Dex, +3 natural, –1 size)
-
-hp 34 (4d8+16)
-
-Fort +8, Ref +6, Will +2
 
 OFFENSE
 
