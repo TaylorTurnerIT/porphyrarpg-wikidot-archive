@@ -3,7 +3,7 @@ title:Brine Dragon, Wyrmling
 
 ##purple|**Brine Dragon, Wyrmling (CR 3)**##
 Small [[[dragon]]] ([[[amphibious]]], [[[extraplanar]]], [[[water]]])
-**Init** 12; **Senses** dragon senses; **Notice** 10
+**Init** 16; **Senses** dragon senses; **Notice** 10
 ##purple|**__Defense__**##
 **AC** 16, ff 14
 (+2 Dex, +3 natural, +1 size)
@@ -16,11 +16,13 @@ Small [[[dragon]]] ([[[amphibious]]], [[[extraplanar]]], [[[water]]])
 **Special Attacks** breath weapon (2/day; 40-ft. line; 2d6 acid; R-DC 12)
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 15, **Con** 11, **Int** 13, **Wis** 10, **Cha** 11
-
-
-
-
+**Base Atk** +4; **CMB** +7; **CMD** 19
+**Feats** [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +10, [[[Diplomacy]]] +7, [[[Heal]]] +7, [[[Knowledge]]] (nature) +8, [[[Perception]]] +7, [[[Sense Motive]]] +7, [[[Survival]]] +7
+**Languages** Aquan, Common, Draconic
 ##purple|**__Ecology__**##
 **Environment** [[[Realms Within]]] ([[[Oceanus]]])
 **Organization** solitary
 **Treasure Value** 2,400 gp
+
+Although not inherently evil, brine dragons have little patience for kindness and philanthropy. As they age, they grow more and more opinionated and obsessed with power—by adult age, a brine dragon counts itself a failure if it doesn't rule over a collection of "lesser beings" such as humans, merfolk, locathah, or even sahuagin.
