@@ -1,0 +1,27 @@
+title:Underworld Dragon Wyrmling
+//This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged, stonelike horns and scales.//
+
+##purple|**Imperial Dragon, Underworld (CR 3)**##
+Small [[[dragon]]] ([[[fire]]])
+**Init** 16; **Senses** dragon senses; **Notice** 100
+##purple|**__Defense__**##
+**AC** 17, flat-footed 15
+(+2 Dex, +4 natural, +1 size)
+**HP** 30 (4d12+4)
+**Fort** +5, **Ref** +6, **Will** +4
+**Immune** fire
+##purple|**__Offense__**##
+**Speed** 40 ft., burrow 30 ft.
+**Melee** bite +6 (1d6+1), 2 claws +5 (1d4+1)
+**Special Attacks** Attacks (adamantine), breath weapon line, 2d6 fire
+##purple|**__Defense__**##
+**Str** 13, **Dex** 14, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
+**Base Atk** +4; **CMB** +5; **CMD** +7
+**Feats** [[[Improved Initiative]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Athletics]]] +8, [[[Intimidate]]] +8, [[[Knowledge]]] (dungeoneering) +7, [[[Knowledge]]] (geography) +7, [[[Perception]]] +7, [[[Survival]]] +7
+##purple|**__Ecology__**##
+**Environment** underground
+**Organization** solitary
+**Treasure Value** 2,400 gp
+
+Underworld dragons—also called futsanglungs—are calculating, greedy creatures that carve great labyrinthine tunnels beneath the world, defending their hidden treasures. Preferring the earth to the heavens, they channel the fires of the world's core within their twisting, stonelike bodies and through flaming breath hot enough to turn granite into slag.
