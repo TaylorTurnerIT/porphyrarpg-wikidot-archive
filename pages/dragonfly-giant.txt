@@ -21,9 +21,9 @@ __Statistics__
 **Base Atk** +3; **CMB** +4; **CMD** 15 (23 vs. trip)
 **Skills** [[[Athletics]]] +2 (+10 swim), [[[Stealth]]] +5 (+13 in shallow water); **Racial Modifiers** +8 [[[Stealth]]] in shallow water
 __Ecology__
-**Environment** waterways
+**Environment** marine
 **Organization** solitary, pair, or brood (3–8)
-**Treasure** incidental
+**Treasure Value** 5d6 gp
 __Special Abilities__
 **Extending Jaw (Ex)** A giant dragonfly nymph can extend its jaws with surprising speed. Not only does this extend the nymph’s reach with its bite attack, but during the surprise round, a nymph gains a +4 bonus on attack rolls with its bite.
 
