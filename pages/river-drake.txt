@@ -17,9 +17,13 @@ dragon ([[[amphibious]]], [[[water]]])
 **HD** 4d12
 **Immue** drake immunities
 **Str** 9, **Dex** 20, **Con** 13, **Int** 8, **Wis** 10, **Cha** 9
-
-
------ 
+##purple|**__Special Abilities__**##
+**Caustic Mucus (Su; acid; Con)** As a standard action, a river drake can spit a ball of caustic mucus that explodes in a 5-foot-radius spread. This attack has a range of 50 feet, deals 1d8 points of acid damage (per size category), and entangles creatures in the area. A Reflex save halves the damage and negates the entangle effect. An entangled creature takes 1d4 points of acid damage each round on its turn, and may attempt a new saving throw at the end of its turn every round to escape the entanglement and end the acid damage. Once a river drake spits mucus, it cannot do so again for 1d6 rounds. The save DC is Constitution-based.
+**Mental Bond (Ex):** A drake may form a telepathic bond with a willing number of creatures equal to size category (1-4). They maintain this bond for a distance of 500 ft. per their size category.
+**Skills:** Drakes have a reduced set of class skills. They consider [[[Acrobatics]]], [[[Athletics]]], [[[Autohypnosis]]], [[[Intimidate]]], [[[Perception]]], [[[Sense Motive]]], [[[Scrutiny]]], [[[Stealth]]], and [[[Survival]]] as their class skills.
+**Skill Sharing (Ex)** The river drake also receives this bonus to their [[[Athletics]]] skill when one of their bonded companions is in range of their mental bond.
+**Speed Surge (Ex)** Three times per day as a swift action, a river drake can draw on its draconic heritage for a boost of strength and speed that allows it to take an additional move action that round.
+-----
 ##purple|**River Drake (CR 3)**##
 Tiny dragon ([[[amphibious]]], [[[water]]])
 **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
