@@ -2,10 +2,14 @@ title:Brass Dragon, Wyrmling
 //A crest of horns sweeps back from the head of this dragon, leading to a long neck and serpentine brass body.//
 
 ##purple|**Brass Dragon, Wyrmling (CR 3)**##
-dragon (fire)
+Small dragon (fire)
+**Init** 13; **Senses** dragon senses; **Notice** 10
 ##purple|**__Base Statistics__**##
-**CR** 3
-**Natural Armor** +3
+**AC** 17, ff 14
+(+3 Dex, +3 natural, +1 size)
+
+
+
 **Hit Dice** 4d12
 **Speed** 60 ft., burrow 30 ft.
 **Breath Weapon** line, 2d4 fire
