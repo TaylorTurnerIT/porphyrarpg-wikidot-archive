@@ -1,0 +1,26 @@
+title:Brine Dragon, Wyrmling
+//A blue-green neck frill sweeps back from the head of this dragon, leading to a body of shiny scales and fin-like crests...//
+
+##purple|**Brine Dragon, Wyrmling (CR 3)**##
+Small [[[dragon]]] ([[[amphibious]]], [[[extraplanar]]], [[[water]]])
+**Init** 12; **Senses** dragon senses; **Notice** 10
+##purple|**__Defense__**##
+**AC** 16, ff 14
+(+2 Dex, +3 natural, +1 size)
+**HP** 26 (4d12)
+**Fort** +4, **Ref** +6, **Will** +4
+**Immune** acid
+##purple|**__Offense__**##
+**Speed** 60 ft., swim 60 ft., fly 150 ft. 
+**Melee** bite +7 (1d6+3), 2 claws +7 (1d4+3)
+**Special Attacks** breath weapon (2/day; 40-ft. line; 2d6 acid; R-DC 12)
+##purple|**__Statistics__**##
+**Str** 16, **Dex** 15, **Con** 11, **Int** 13, **Wis** 10, **Cha** 11
+
+
+
+
+##purple|**__Ecology__**##
+**Environment** [[[Realms Within]]] ([[[Oceanus]]])
+**Organization** solitary
+**Treasure Value** 2,400 gp
