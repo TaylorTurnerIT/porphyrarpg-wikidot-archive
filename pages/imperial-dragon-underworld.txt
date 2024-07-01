@@ -1,17 +1,14 @@
 title:Imperial Dragon, Underworld
-This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged, stonelike horns and scales.
+//This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged, stonelike horns and scales.//
 
-UNDERWORLD DRAGON
-
-LE dragon (fire)
-
-BASE STATISTICS
-
-CR 3; Size Tiny; Hit Dice 4d12
-
-Speed 40 ft., burrow 30 ft.
-
-Natural Armor +4; Breath Weapon line, 2d6 fire
+##purple|**Imperial Dragon, Underworld**##
+[[[dragon]]] ([[[fire]]])
+##purple|**__Base Statistics__**##
+**CR** 3
+**Natural Armor** +4
+**Hit Dice** 4d12
+**Speed** 40 ft., burrow 30 ft.
+**Special Attacks** strikes (adamantine), breath weapon line, 2d6 fire
 
 Str 13, Dex 14, Con 13, Int 10, Wis 11, Cha 10
 
