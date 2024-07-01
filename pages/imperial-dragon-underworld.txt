@@ -7,30 +7,20 @@ title:Imperial Dragon, Underworld
 **CR** 3
 **Natural Armor** +4
 **Hit Dice** 4d12
+**Immune** fire
 **Speed** 40 ft., burrow 30 ft.
-**Special Attacks** strikes (adamantine), breath weapon line, 2d6 fire
-
-Str 13, Dex 14, Con 13, Int 10, Wis 11, Cha 10
-
-ECOLOGY
-
-Environment any underground
-
-Organization solitary
-
-Treasure triple
-
-SPECIAL ABILITIES
-
-Adamantine Claws (Ex) The claws of an underworld dragon are made of adamantine, and have the qualities of a weapon made from that material.
-
-Change Shape (Su) A young or older underworld dragon can assume any humanoid form three times per day as if using polymorph.
-
-Lava Eruption (Su) As a full-round action, a great wyrm underworld dragon can burrow through the ground up to twice its burrow speed. At the end of that movement, if the underworld dragon has use of its breath weapon, it can emerge from the ground spouting lava in a 30-foot-radius burst, dealing damage as the breath weapon.
-
-Smoke Vision (Ex) A very young and older underworld dragon can see perfectly in smoky conditions (such as those created by pyrotechnics).
-
-Underworld Burrower (Ex) An adult underworld dragon gains a 10-foot bonus to its burrow speed. When the underworld dragon becomes old and every two age categories thereafter, its burrow speed increases by an additional 10 feet.
+**Special Attacks** Attacks (adamantine), breath weapon line, 2d6 fire
+**Str** 13, **Dex** 14, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
+##purple|**__Ecology__**##
+**Environment** underground
+**Organization** solitary
+**Treasure Value** triple value
+##purple|**__Special Abilities__**##
+**Adamantine Claws (Ex)** The claws of an underworld dragon are made of adamantine, and underworld dragon natural attacks as count as adamantine. 
+**Change Shape (Su)** A young underworld dragon can assume any humanoid form three times per day as if using [[[polymorph]]].
+**Lava Eruption (Su; fire; Con)** As a full-round action, a great wyrm underworld dragon can burrow through the ground up to twice its burrow speed. At the end of that movement, if the underworld dragon has use of its breath weapon, it can emerge from the ground spouting lava in a 30-foot-radius burst, dealing damage as the breath weapon.
+**Smoke Vision (Ex)** A young underworld dragon can see perfectly in smoky conditions (such as those created by [[[pyrotechnics]]]).
+**Underworld Burrower (Ex)** An adult underworld dragon gains a 10-foot bonus to its burrow speed. When the underworld dragon becomes old and every two age categories thereafter, its burrow speed increases by an additional 10 feet.
 
 **Table: Underworld Dragon Special Abilities**
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
