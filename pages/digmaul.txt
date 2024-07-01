@@ -1,31 +1,22 @@
 title:Digmaul
 //This muscular, cougarlike cat has fearsome teeth and a thick tail ending in a spiked ball.//
 
-##purple|**Digmaul**##
+##purple|**Digmaul (CR 3)**##
+Medium [[[[animal]]]
+**Init** 19; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 15
 ##purple|**__Defense__**##
+**AC** 16, flat-footed 11 
+(+5 Dex, +1 natural)
+**HP** 32 (5d8+10)
+**Fort** +6, **Ref** +9, **Will** +2
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
+**SQ** [[[camouflage]]]
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-DIGMAULCR 3
-
-XP 800
-
-N Medium animal
-
-Init +9; Senses low-light vision, scent; Perception +5
-
-DEFENSE
-
-AC 16, touch 15, flat-footed 11 (+5 Dex, +1 natural)
-
-hp 32 (5d8+10)
-
-Fort +6, Ref +9, Will +2
-
-OFFENSE
 
 Speed 30 ft., climb 20 ft.
 
