@@ -2,7 +2,7 @@ title:Primal Dragon, Brine
 //A blue-green neck frill sweeps back from the head of this dragon, leading to a body of shiny scales and fin-like crests...//
 
 ##purple|**Brine Dragon**##
-[[[dragon]]] ([[[extraplanar]]], [[[water]]])
+[[[dragon]]] ([[[amphibious]]], [[[extraplanar]]], [[[water]]])
 ##purple|**__Base Statistics__**##
 **CR** 3
 **Natural Armor** +3
@@ -22,7 +22,7 @@ title:Primal Dragon, Brine
 
 **Table:** Brine Special Abilities
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
-||Wyrmling|| immunity to acid, [[[speak with animals]]] (fish only), water breathing|| —||
+||Wyrmling|| immunity to acid, [[[speak with animals]]] (fish only)|| —||
 ||Young|| [[[obscuring mist]]], [[[water breathing]]]|| 1st||
 ||Adult||DR 5/magic, [[[control water]]], frightful presence, spell resistance||5th||
 ||Old||DR 10/magic, capsize||9th||
