@@ -3,48 +3,29 @@ title:Digmaul
 
 ##purple|**Digmaul (CR 3)**##
 Medium [[[[animal]]]
-**Init** 19; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 15
+**Init** 19; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 17
 ##purple|**__Defense__**##
 **AC** 16, flat-footed 11 
 (+5 Dex, +1 natural)
 **HP** 32 (5d8+10)
 **Fort** +6, **Ref** +9, **Will** +2
 ##purple|**__Offense__**##
-
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +8 (1d6+4), 2 claws +8 (1d4+4), tail +3 (1d4+2)
+**Special Attacks** ball tail
 ##purple|**__Statistics__**##
+**Str** 18, **Dex** 20, **Con** 15, **Int** 2, **Wis** 13, **Cha** 7
+**Base Atk** +3; **CMB** +7; **CMD** 22
+**Combat Maneuvers** +4 bull rush, trip (with tail)
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +7, [[[Stealth]]] +8
 **SQ** [[[camouflage]]]
 ##purple|**__Ecology__**##
+**Environment** forest
+**Organization** solitary or pair
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-
-Speed 30 ft., climb 20 ft.
-
-Melee bite +8 (1d6+4), 2 claws +8 (1d4+4), tail +3 (1d4+2)
-
-Special Attacks ball tail
-
-STATISTICS
-
-Str 18, Dex 20, Con 15, Int 2, Wis 13, Cha 7
-
-Base Atk +3; CMB +7; CMD 22 (26 vs. trip)
-
-Feats Improved Initiative, Skill Focus (Stealth), Weapon Finesse
-
-Skills Acrobatics +9, Climb +12, Perception +5, Stealth +14
-
-ECOLOGY
-
-Environment temperate forests
-
-Organization solitary or pair
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Ball Tail (Ex) A digmaul has a spiked ball at the end of its tail, which it can use as a secondary natural attack that deals 1d4 points of bludgeoning and piercing damage. The digmaul can substitute a trip or bull rush combat maneuver check for its normal tail attack. Such a combat maneuver check doesn't provoke attacks of opportunity and receives a +4 racial bonus; a digmaul that fails its trip attempt by 10 or more in this way is not tripped.
+**Ball Tail (Ex)** A digmaul has a spiked ball at the end of its tail, which it can use as a secondary natural attack that deals 1d4 points of bludgeoning and piercing damage. The digmaul can substitute a trip or bull rush combat maneuver check for its normal tail attack. Such a combat maneuver check doesn't provoke attacks of opportunity and receives a +4 racial bonus; a digmaul that fails its trip attempt by 10 or more in this way is not tripped.
 
 Digmauls are stealthy ambush predators, and their victims often catch a hint of their musky odor just seconds before the beasts leap upon them. In many places, only hermits, pioneers, and adventurers come across these feline hunters as they press into uncharted wildernesses, but in areas where humanoid populations have recently expanded, communities encroaching into formerly pristine forests may also have to contend with these cunning killers. Some tale-spinners warn that humanoids are the preferred prey of digmauls, and charlatans use this falsehood to stir up fear and get people to buy charms and unguents said to ward against digmaul attacks.
 
