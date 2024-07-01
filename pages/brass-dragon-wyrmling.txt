@@ -4,13 +4,19 @@ title:Brass Dragon, Wyrmling
 ##purple|**Brass Dragon, Wyrmling (CR 3)**##
 Small [[[dragon]]] (fire)
 **Init** 13; **Senses** dragon senses; **Notice** 10
-##purple|**__Base Statistics__**##
+##purple|**__Defense__**##
 **AC** 17, ff 14
 (+3 Dex, +3 natural, +1 size)
 **HP** 30 (4d12+4)
-
-
+**Fort** +5, **Ref** +7, **Will** +4
+**Immune** fire
+##purple|**__Offense__**##
 **Speed** 60 ft., burrow 30 ft.
+
+
+
+
+
 **Breath Weapon** line, 2d4 fire
 **Str** 11, **Dex** 16, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
 ##purple|**__Ecology__**##
