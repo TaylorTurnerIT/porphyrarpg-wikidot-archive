@@ -1,0 +1,50 @@
+title:Air Elemental Medium
+//This cloud-like creature has dark hollows reminiscent of eyes and a mouth, and a howling wind whips it into ominous shapes.//
+
+
+
+> **Saves:** Fort poor; Ref, Will good
+
+
+MEDIUM AIR ELEMENTALCR 3
+
+XP 800
+
+N Medium outsider (air, elemental, extraplanar)
+
+Init +9; Senses darkvision 60 ft.; Perception +7
+
+DEFENSE
+
+AC 19, touch 16, flat-footed 13 (+5 Dex, +1 dodge, +3 natural)
+
+hp 30 (4d10+8)
+
+Fort +6, Ref +9, Will +1
+
+Defensive Abilities air mastery; Immune elemental traits
+
+OFFENSE
+
+Speed fly 100 ft. (perfect)
+
+Melee slam +9 (1d6+3)
+
+Special Attacks whirlwind (DC 14)
+
+STATISTICS
+
+Str 14, Dex 21, Con 14, Int 4, Wis 11, Cha 11
+
+Base Atk +4; CMB +6; CMD 22
+
+Feats Dodge, Flyby Attack, Improved InitiativeB, Weapon FinesseB
+
+Skills Acrobatics +11, Escape Artist +9, Fly +17, Knowledge (planes) +1, Perception +7, Stealth +10
+**Languages** Auran
+##purple|**__Ecology__**##
+**Environment** Realms Within ([[[Atmosphaira]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
