@@ -1,35 +1,28 @@
-title:Eagle Giant
-This immense eagle's feathers are golden brown and shimmer in the light. Its sharp beak and curved talons are dark yellow.
+title:Eagle, Giant
+//This immense eagle's feathers are golden brown and shimmer in the light. Its sharp beak and curved talons are dark yellow.//
 
-GIANT EAGLECR 3
+##purple|**Eagle, Giant**##
+Large [[[animal]]]
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 15, flat-footed 12 
+(+3 Dex, +3 natural, –1 size)
+**HP**  26 (4d8+8)
+**Fort** +6, **Ref** +7, **Will** +3
+**Defensive Abilities** evasion
+##purple|**__Offense__**##
+**Speed** 10 ft., fly 80 ft. (average)
+**Melee** 2 claws +6 (1d8+4), bite +6 (1d6+4)
+**Space** 10 ft.; **Reach** 5 ft.
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-XP 800
 
-NG Large magical beast
-
-Init +3; Senses low-light vision; Perception +15
-
-DEFENSE
-
-AC 15, touch 12, flat-footed 12 (+3 Dex, +3 natural, –1 size)
-
-hp 26 (4d10+4)
-
-Fort +5, Ref +7, Will +3
-
-Defensive Abilities evasion
-
-OFFENSE
-
-Speed 10 ft., fly 80 ft. (average)
-
-Melee 2 claws +7 (1d8+4), bite +7 (1d6+4)
-
-Space 10 ft.; Reach 5 ft.
 
 STATISTICS
 
-Str 18, Dex 17, Con 12, Int 10, Wis 15, Cha 11
+Str 18, Dex 17, Con 15, Int -, Wis 15, Cha 11
 
 Base Atk +4; CMB +9; CMD 22
 
@@ -48,5 +41,3 @@ Organization solitary, pair, or eyrie (3–12)
 Treasure none
 
 A typical giant eagle stands about 15 feet tall, has a wingspan of up to 30 feet, and resembles its smaller cousins in nearly every way except size. It weighs 500 pounds.
-
-Giant eagles are far more than animals—they possess a supernatural intellect and view themselves as guardians and protectors of their mountain territories. They form lasting friendships with those who respect them and their mountaintop domains.
