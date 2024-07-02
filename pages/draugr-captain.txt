@@ -11,7 +11,7 @@ Medium [[[undead]]] ([[[water]]])
 (+2 armor, +2 Dex, +4 natural)
 **HP** 28 (3d8+15)
 **Fort** +4, **Ref** +3, **Will** +5
-**DR** 5/bludgeoning or slashing; **Immune** undead traits; **Resist** fire 10
+**DR** 5/bludgeoning or slashing; **Immune** cold, undead traits; **Resist** fire 10
 ##purple|**__Offense__**##
 **Speed** 30 ft., swim 30 ft.
 **Melee** mwk greataxe +8 (1d12+8/×3 plus [[[energy drain]]]) or slam +7 (1d10+5 plus energy drain)
@@ -23,7 +23,7 @@ Medium [[[undead]]] ([[[water]]])
 **Base Atk** +2; **CMB** +7; **CMD** 19
 **Feats** [[[Power Attack]]], [[[Toughness]]]
 **Skills** [[[Athletics]]] +11, [[[Knowledge]]] (local) +4, [[[Perception]]] +8, [[[Stealth]]] +8
-**Languages** Common (cannot speak)
+**Languages** Aquan, Common (cannot speak)
 ##purple|**__Ecology__**##
 **Environment** marine, marsh
 **Organization** solitary or crew (2–8)
