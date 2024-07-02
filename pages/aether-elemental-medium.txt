@@ -1,29 +1,19 @@
 title:Aether Elemental, Medium
 ##purple|**Aether Elemental, Medium (CR 3)**##
+Medium [[[outsider]]] ([[[aether]]], [[[elemental]]])
+**Init** 18; **Senses** [[[blindsense]]] 60 ft., [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
+**AC** 17, flat-footed 13 
+(+3 deflection, +4 Dex)
+**HP** 34 (4d10+12)
+**Fort** +7, **Ref** +8, **Will** +4
+**Defensive Abilities** telekinetic deflection; **Immune** elemental traits, force
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-MEDIUM AETHER ELEMENTALCR 3
-
-XP 800
-
-N Medium outsider (aether, elemental, extraplanar)
-
-Init +8; Senses blindsense 60 ft., darkvision 60 ft.; Perception +7
-
-DEFENSE
-
-AC 17, touch 17, flat-footed 13 (+3 deflection, +4 Dex)
-
-hp 34 (4d10+12)
-
-Fort +7, Ref +8, Will +3
-
-Defensive Abilities telekinetic deflection; Immune elemental traits, force
 
 OFFENSE
 
