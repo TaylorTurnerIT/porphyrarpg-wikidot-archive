@@ -1,0 +1,50 @@
+title:Aether Elemental, Medium
+##purple|**Aether Elemental, Medium (CR 3)**##
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
+
+
+MEDIUM AETHER ELEMENTALCR 3
+
+XP 800
+
+N Medium outsider (aether, elemental, extraplanar)
+
+Init +8; Senses blindsense 60 ft., darkvision 60 ft.; Perception +7
+
+DEFENSE
+
+AC 17, touch 17, flat-footed 13 (+3 deflection, +4 Dex)
+
+hp 34 (4d10+12)
+
+Fort +7, Ref +8, Will +3
+
+Defensive Abilities telekinetic deflection; Immune elemental traits, force
+
+OFFENSE
+
+Speed fly 60 ft. (good)
+
+Melee slam +6 (1d6+3)
+
+Ranged telekinetic throw +8 (2d6+2)
+
+Special Attacks telekinetic maneuver, telekinetic throw (DC 16)
+
+STATISTICS
+
+Str 14, Dex 19, Con 16, Int 4, Wis 11, Cha 11
+
+Base Atk +4; CMB +6; CMD 23
+
+Feats Improved Initiative, Iron Will, Point-Blank Shot
+
+Skills Acrobatics +9, Fly +13, Perception +7, Stealth +11
+
+SQ telekinetic invisibility
+
+Aether elementals are made of living aether, the rare fifth element that arises on the Ethereal Plane near the borders of the Elemental Planes.
