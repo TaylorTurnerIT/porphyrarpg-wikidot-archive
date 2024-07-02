@@ -1,0 +1,34 @@
+title:Draugr Captain
+//This barnacle-encrusted walking corpse looks like a zombie, but is dripping with water and gives off a nauseating stench.//
+
+Draugr captains have malevolent, burning red eyes. They may be more richly dressed than other draugr, though their clothes are always in a similar tattered condition.
+
+**Draugr Captain(CR 3)**
+Medium [[[undead]]] ([[[water]]])
+**Init** 10; **Senses** [[[lifesense]]]; **Notice** 18
+##purple|**__Defense__**##
+**AC** 18, ff 16
+(+2 armor, +2 Dex, +4 natural)
+**HP** 28 (3d8+15)
+**Fort** +4, **Ref** +3, **Will** +5
+**DR** 5/bludgeoning or slashing; **Immune** undead traits; **Resist** fire 10
+##purple|**__Offense__**##
+**Speed** 30 ft., swim 30 ft.
+**Melee** mwk greataxe +8 (1d12+8/×3 plus [[[energy drain]]]) or slam +7 (1d10+5 plus energy drain)
+**Special Attacks** energy drain (1 level; F-DC 14)
+**Spell-Like Ability (CL 3rd; caster check +7)
+3/day - [[[obscuring mist]]]
+##purple|**__Statistics__**##
+**Str** 21, **Dex** 14, **Con** —, **Int** 12, **Wis** 14, **Cha** 17
+**Base Atk** +2; **CMB** +7; **CMD** 19
+**Feats** [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Athletics]]] +11, [[[Knowledge]]] (local) +4, [[[Perception]]] +8, [[[Stealth]]] +8
+**Languages** Common (cannot speak)
+##purple|**__Ecology__**##
+**Environment** marine, marsh
+**Organization** solitary or crew (2–8)
+**Treasure** 320 gp (mwk greataxe, mwk leather armor)
+
+Draugr captains smell of decay and the sea, and drip water wherever they go. These foul beings are usually created when humanoid creatures are lost at sea in regions haunted by evil spirits or necromantic effects. The corpses of these drowned sailors cling fiercely to unlife, attacking any living creatures that intrude upon them. Their attacks smear rancid flesh, rotting seaweed, and swaths of vermin on whatever they hit.
+
+In the case of draugr who manifest when an entire ship sinks, these undead usually stay with the wreck of their ship. Some draugr may be found under the control of aquatic necromancers, while others may wander the seas as undead pirates aboard ghost ships.
