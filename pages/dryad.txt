@@ -5,19 +5,16 @@ title:Dryad
 Medium [[[fey]]]
 **Init** 14; **Senses** [[[low-light vision]]]; **Notice** 21
 ##purple|**__Defense__**##
-
-
-
-AC 17, touch 14, flat-footed 13 (+4 Dex, +3 natural)
-
-hp 27 (6d6+6)
-
-Fort +5, Ref +9, Will +7
-
-DR 5/cold iron
-
-Weaknesses tree dependent
-
+**AC** 17, ff 13 
+(+4 Dex, +3 natural)
+**HP** 51 (6d6+30)
+**Fort** +5, **Ref** +9, **Will** +7
+**DR** 5/cold iron
+**Weaknesses** tree dependent
+##purple|**__Offense__**##
+##purple|**__Defense__**##
+##purple|**__Defense__**##
+##purple|**__Defense__**##
 OFFENSE
 
 Speed 30 ft.
