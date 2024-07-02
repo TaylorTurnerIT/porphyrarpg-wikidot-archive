@@ -6,35 +6,25 @@ Medium [[[outsider]]] ([[[aether]]], [[[elemental]]])
 **AC** 17, flat-footed 13 
 (+3 deflection, +4 Dex)
 **HP** 34 (4d10+12)
-**Fort** +7, **Ref** +8, **Will** +4
+**Fort** +7, **Ref** +8, **Will** +6
 **Defensive Abilities** telekinetic deflection; **Immune** elemental traits, force
 ##purple|**__Offense__**##
+**Speed** fly 60 ft.
+**Melee** slam +6 (1d6+3)
+**Ranged** telekinetic throw +8 (2d6+2)
+**Special Attacks** telekinetic maneuver, telekinetic throw (F-DC 16)
 ##purple|**__Statistics__**##
-##purple|**__Ecology__**##
+**Str** 14, **Dex** 19, **Con** 16, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +6; **CMD** 23
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Point-Blank Shot]]]
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +7, [[[Stealth]]] +11
+**SQ** [[[telekinetic invisibility]]]
+**Environment** [[[Realms Between]]] ([[[Ethereal Plane]]])
+**Organization** solitary, pair, or gang (3-8)
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-
-OFFENSE
-
-Speed fly 60 ft. (good)
-
-Melee slam +6 (1d6+3)
-
-Ranged telekinetic throw +8 (2d6+2)
-
-Special Attacks telekinetic maneuver, telekinetic throw (DC 16)
-
-STATISTICS
-
-Str 14, Dex 19, Con 16, Int 4, Wis 11, Cha 11
-
-Base Atk +4; CMB +6; CMD 23
-
-Feats Improved Initiative, Iron Will, Point-Blank Shot
-
-Skills Acrobatics +9, Fly +13, Perception +7, Stealth +11
-
-SQ telekinetic invisibility
+**Telekinetic Throw (Ex; Con)** An aether elemental can fling a creature or object (with a maximum range of 480 feet). A creature receives a Fortitude save to avoid being thrown. The telekinetic throw deals the listed damage to both the thrown creature or object and the target. The aether elemental can throw a creature or object that weighs at most 50 pounds per Hit Die the elemental possesses.
+**Telekinetic Deflection (Su)** An aether elemental gains a deflection bonus to its AC equal to its Constitution modifier.
+**Telekinetic Maneuver (Su)** An aether elemental can attempt a ranged combat maneuver check, as per [[[telekinesis]]], with a CMB equal to its Hit Dice + its Dexterity modifier.
 
 Aether elementals are made of living aether, the rare fifth element that arises on the Ethereal Plane near the borders of the Elemental Planes.
