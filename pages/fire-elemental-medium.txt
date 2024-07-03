@@ -5,41 +5,25 @@ title:Fire Elemental, Medium
 Medium [[[outsider]]] ([[[elemental]]], [[[extraplanar]]])
 **Init** 13; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
-**AC** 17, ff 13 
+**AC** 17, ff 13; +4 vs. AoO 
 (+3 Dex, +1 dodge, +3 natural)
 **HP** 30 (4d10+8)
 **Fort** +6, **Ref** +7, **Will** +1
 **Immune** elemental traits, fire
-
-Weaknesses vulnerability to cold
-
-OFFENSE
-
-Speed 50 ft.
-
-Melee slam +7 (1d6+1 plus burn)
-
-Special Attacks burn (1d6, DC 14)
-
-STATISTICS
-
-Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11
-
-Base Atk +4; CMB +5; CMD 19
-
-Feats Dodge, Weapon Finesse
-
-Skills Acrobatics +8, Climb +5, Escape Artist +8, Intimidate +5, Knowledge (planes) +1, Perception +7
-
-
-Fire Elemental
-Languages Ignan
-Ecology
-Environment Realms Within (Ignatius)
-Organization solitary, pair, or gang (3–8)
-Treasure Value: none
-
-Saves: Good Fort and Ref, Poor Will
+##purple|**__Offense__**##
+**Speed** 50 ft.
+**Melee** slam +7 (1d6+1 plus [[[burn]]])
+**Special Attacks** [[[burn]]] (1d6, R-DC 14)
+##purple|**__Statistics__**##
+**Str** 12, **Dex** 17, **Con** 14, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +5; **CMD** 19
+**Feats** [[[Dodge]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +10, [[[Intimidate]]] +8, [[[Perception]]] +7
+**Languages** Ignan
+##purple|**__Ecology__**##
+**Environment** [[[Realms Within]]] ([[[Ignatius]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
 
 Fire elementals are quick, cruel creatures of living flame. They enjoy frightening beings weaker than themselves, and terrorizing any creature they can set on fire.
 
