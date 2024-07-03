@@ -1,4 +1,11 @@
 title:Fire Elemental, Medium
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 //This creature looks like a living, mobile bonfire, tongues of flame reaching out in search of things to burn.//
 
 ##purple|**Fire Elemental, Medium**##
