@@ -2,7 +2,7 @@ title:Ice Elemental Medium
 //From the waist up, this icy creature's features are humanoid, but below its body is a snake-like, slithering tail.//
 
 ##purple|**Ice Elemental, Medium (CR 3)**##
-Medium [[[outsider]]] ([[[air]]]], [[[cold]]], [[[elemental]]], [[[water]]])
+Medium [[[outsider]]] ([[[air]]], [[[cold]]], [[[elemental]]], [[[water]]])
 **Init** 10; **Senses** [[[darkvision]]], [[[snow vision]]]; **Notice** 17
 ##purple|**__Defense__**##
 **AC** 16, ff 16 
