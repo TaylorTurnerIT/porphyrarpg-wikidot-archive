@@ -13,7 +13,7 @@ Medium [[[outsider]]] ([[[air]]]], [[[cold]]], [[[elemental]]], [[[water]]])
 ##purple|**__Offense__**##
 **Speed** 20 ft., burrow (ice and snow only) 20 ft., swim 60 ft.
 **Melee** slam +7 (1d6+4 plus 1d4 cold)
-**Special Attacks** numbing cold (F-DC 14)
+**Special Attacks** [[[numbing cold]]] (F-DC 14)
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 10, **Con** 15, **Int** 4, **Wis** 11, **Cha** 11
 **Base Atk** +4; **CMB** +7; **CMD** 17 (can't be tripped)
