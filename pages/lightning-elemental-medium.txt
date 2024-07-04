@@ -9,7 +9,7 @@ Medium [[[outsider]]] ([[[air]]], [[[elemental]]])
 **HP** 26 (4d10+4)
 **Fort** +2, **Ref** +8, **Will** +4
 **Immune** electricity, elemental traits
-##purple|**__Offense__**
+##purple|**__Offense__**##
 **Speed** fly 100 ft.
 **Melee** slam +8 (1d6+3 plus 1d4 electricity)
 **Special Attacks** metal mastery, spark leap
