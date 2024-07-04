@@ -14,35 +14,27 @@ Medium [[[outsider]]] ([[[air]]]], [[[cold]]], [[[elemental]]], [[[water]]])
 **Speed** 20 ft., burrow (ice and snow only) 20 ft., swim 60 ft.
 **Melee** slam +7 (1d6+4 plus 1d4 cold)
 **Special Attacks** numbing cold (F-DC 14)
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-
-
-
-STATISTICS
-
-Str 16, Dex 10, Con 15, Int 4, Wis 11, Cha 11
-
-Base Atk +4; CMB +7; CMD 17 (can't be tripped)
-
-Feats Cleave, Power Attack
-
-Skills Knowledge (planes) +4, Perception +7, Stealth +7, Swim +11
-
-SQ ice glide, icewalking
-
-
-
-
-
-
-**Ice Elemental**
+##purple|**__Statistics__**##
+**Str** 16, **Dex** 10, **Con** 15, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +7; **CMD** 17 (can't be tripped)
+**Feats** [[[Cleave]]], [[[Power Attack]]]
+**Skills** [[[Knowledge]]] (planes) +4, [[[Perception]]] +7, [[[Stealth]]] +7
+**SQ** ice glide, icewalking
 **Languages** Aquan
-__Ecology__
+##purple|**__Ecology__**##
 **Environment** arctic, Realms Within ([[[Atmosphaira]]], [[[Oceanus]]])
 **Organization** solitary, pair, or gang (3–8)
 **Treasure** none
+##purple|**__Special Abilities__**##
+
+
+
+
+
+
+
+
+
 __Special Abilities__
 **Ice Glide (Su)** A burrowing ice elemental can pass through nonmagical ice and snow as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other sign of its presence. A control water spell cast on an area containing a burrowing ice elemental flings the elemental back 30 feet, stunning the creature for 1 round unless it succeeds on a DC 15 Fortitude save.
 **Icewalking (Ex)** This ability works like the spider climb spell, but the surfaces the elemental climbs must be icy. The elemental can move across icy surfaces without penalty and does not need to make Acrobatics checks to run or charge on ice.
