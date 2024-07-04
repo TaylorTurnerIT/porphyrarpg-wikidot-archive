@@ -4,7 +4,7 @@ title:Lightning Elemental
 ##purple|**Lightning Elemental**##
 **Languages** Auran
 ##purple|**__Ecology__**##
-**Environment** any (Plane of Air)
+**Environment** [[[Realms Within]]] ([[[Atmosphaira]]])
 **Organization** solitary, pair, or gang (3–8)
 **Treasure Value** none
 ##purple|**__Special Abilities__**##
@@ -17,7 +17,6 @@ title:Lightning Elemental
 [[module ListPages category="*" order="title" perPage="20" tags="monster +lightning +elemental" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
-
 -----
 **Knowledge (Planes)**
 **DC 15:** Only vaguely humanoid in shape, lightning elementals fly when they move, crackling and swirling like a storm cloud. Opponents wearing or wielding metal are more easily hit by them.
