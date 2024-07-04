@@ -1,23 +1,22 @@
 title:Lightning Elemental
 //This creature looks like a dark storm cloud, with sparks suggesting eyes and long sweeping arms charged with bolts of lightning.//
 
-LIGHTNING ELEMENTAL
-
-Languages Auran
-
-ECOLOGY
-
-Environment any (Plane of Air)
-
-Organization solitary, pair, or gang (3–8)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Metal Mastery (Ex) A lightning elemental gains a +3 bonus on attack rolls if its opponent is wearing metal armor, is wielding a metal weapon, or is made of metal (such as an iron golem).
-
-Spark Leap (Ex) A lightning elemental gains a +10 bonus on bull rush, disarm, overrun, and trip attacks when it charges a creature against whom its metal mastery ability applies.
+##purple|**Lightning Elemental**##
+**Languages** Auran
+##purple|**__Ecology__**##
+**Environment any (Plane of Air)
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+##purple|**__Special Abilities__**
+**Metal Mastery (Ex)** A lightning elemental gains a +3 bonus on attack rolls if its opponent is wearing metal armor, is wielding a metal weapon, or is made of metal (such as an iron golem).
+**Spark Leap (Ex)** A lightning elemental gains a +10 bonus on bull rush, disarm, overrun, and trip attacks when it charges a creature against whom its metal mastery ability applies.
+-----
+> **Saves:** Fort poor; Ref, Will good
+-----
+**Common Lightning Elementals**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +lightning +elemental" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
 
 -----
 **Knowledge (Planes)**
