@@ -19,7 +19,7 @@ Medium [[[outsider]]] ([[[air]]]], [[[cold]]], [[[elemental]]], [[[water]]])
 **Base Atk** +4; **CMB** +7; **CMD** 17 (can't be tripped)
 **Feats** [[[Cleave]]], [[[Power Attack]]]
 **Skills** [[[Knowledge]]] (planes) +4, [[[Perception]]] +7, [[[Stealth]]] +7
-**SQ** ice glide, icewalking
+**SQ** [[[ice glide]]], [[[icewalking]]]
 **Languages** Aquan
 ##purple|**__Ecology__**##
 **Environment** arctic, Realms Within ([[[Atmosphaira]]], [[[Oceanus]]])
