@@ -10,34 +10,22 @@ Medium [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[fire]]])
 **HP** 30 (4d10+8)
 **Fort** +6, **Ref** +3, **Will** +1
 **Immune** acid, fire, elemental traits
-##purple|**__Defense__**##
-
-
-OFFENSE
-
-Speed 20 ft., burrow 20 ft.; earth glide
-
-Melee slam +6 (1d6+3 plus burn)
-
-Special Attacks burn (1d4, DC 12), lava puddle
-
-STATISTICS
-
-Str 14, Dex 8, Con 15, Int 4, Wis 11, Cha 11
-
-Base Atk +4; CMB +6; CMD 15
-
-Feats Improved Initiative, Power Attack
-
-Skills Knowledge (dungeoneering) +4, Perception +7, Stealth +6
-
-
-
+##purple|**__Offense__**##
+**Speed** 20 ft., burrow 20 ft.; [[[earth glide]]]
+**Melee** slam +6 (1d6+3 plus burn)
+**Special Attacks** [[[burn]]] (1d4, R-DC 12), lava puddle
+##purple|**__Statistics__**##
+**Str** 14, **Dex** 8, **Con** 15, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +6; **CMD** 15
+**Feats** [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Knowledge]]] (dungeoneering) +4, [[[Perception]]] +7, [[[Stealth]]] +6
 **Languages** Ignan
 ##purple|**__Ecology__**##
-**Environment** [[[Realms Within]]] ([[[Ignatius]]])
+**Environment** [[[Realms Within]]] ([[[Ignatius, Lithanos]]])
 **Organization** solitary, pair, or gang (3–8)
 **Treasure Value** none
 ##purple|**__Special Abilities__**##
 **Burn (Ex)** A magma elemental's burn DC includes a –2 racial penalty, as their fires don't burn quite as hot as true elemental flames.
 **Lava Puddle (Su)** Once per day as a full-round action, a magma elemental can vomit forth a puddle of lava that fills its space to a depth of 2–3 inches and counts as difficult terrain. Any creature that moves through this puddle of lava takes 2d6 points of fire damage. This damage continues for 1d3 rounds after the creature leaves the lava pool, although then it only inflicts 1d6 points of fire damage per round. The lava puddle solidifies and is safe to touch after a number of rounds equal to the elemental's Hit Dice. At the GM's discretion, this puddle of lava could start secondary fires.
+
+In the border areas between the Lithanos and Ignatius, volcanoes and continent-sized lava flows are commonplace. Elementals in this area tend to have aspects of both planes, and the typical sort is the magma elemental, an earth elemental with a core of liquid fire. Magma elementals generally have a somewhat feral or bestial appearance.
