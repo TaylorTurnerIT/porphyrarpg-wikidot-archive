@@ -1,0 +1,65 @@
+title:Mud Elemental, Medium
+This animate pile of mud seems barely able to maintain the semblance of a humanoid form made of dripping sludge.
+
+##purple|**Mud Elemental, Medium (CR 3)**##
+Medium [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[water]]])
+**Init** 10; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 17
+
+DEFENSE
+
+AC 16, touch 10, flat-footed 16 (+6 natural)
+
+hp 30 (4d10+8)
+
+Fort +6, Ref +4, Will +1
+
+Immune acid, elemental traits
+
+OFFENSE
+
+Speed 20 ft., burrow 10 ft., swim 30 ft.; earth glide
+
+Melee slam +7 (1d6+4 plus entrap)
+
+Special Attacks entrap (DC 14, 10 minutes, hardness 5, hp 5)
+
+STATISTICS
+
+Str 16, Dex 10, Con 15, Int 4, Wis 11, Cha 11
+
+Base Atk +4; CMB +7; CMD 17
+
+Feats Cleave, Improved Bull Rush, Power Attack
+
+Skills Climb +8, Escape Artist +5, Knowledge (planes) +2, Perception +7, Stealth +5, Swim +11
+
+
+
+
+
+
+
+
+**Languages** Terran
+##purple|**__Ecology__**##
+**Environment** [[[Realms Within]]] ([[[Lithanos]]], [[[Oceanus]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Entrap (Ex)** The mud from an elemental's entrap ability can be washed away in 1d3 rounds of immersion in water.
+
+Where the Plane of Earth borders the Plane of Water, a mixing of the fundamental elements occurs—it is in this borderland that the mud elementals dwell. Scorned by earth and water elementals, mud elementals usually look like vaguely recognizable blobs of mud in the shape of a Material Plane creature, whether a humanoid, an animal, or even an immense insect. The exact density of their muddy bodies varies—some might be composed of silty water, while others are thick, like river clay. Large and powerful mud elementals tend to have worm-like, reptilian, or frog-like forms.
+-----
+> **Saves:** Ref poor; Fort, Will good
+-----
+**Common Mud Elementals**
+[[module ListPages category="*" order="title" perPage="20" tags="monster +mud +elemental" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+-----
+**Knowledge (Planes)**
+**DC 15:** Mud elementals exist in a semi-liquid state, rarely assuming a distinct form. They can swim faster than they can move on dry land, and can burrow as well.
+**DC 20:** These semisolid elementals are immune to acid, and can glide through the earth as easily as a fish through water, appearing in the midst of enemy targets.
+**DC 25:** Hailing from the juncture of the Planes of Earth and Water, mud elementals are scorned by denizens of both of those places, and are often eager to be feared by summoning mortals.
+**DC 25:** Attacks of mud elementals entrap their victims, entangling them in their sticky constituent morass. The boss mud elemental is, indeed, named Morass the Inescapable.
