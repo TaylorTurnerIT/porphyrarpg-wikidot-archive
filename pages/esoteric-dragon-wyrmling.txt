@@ -1,0 +1,32 @@
+title:Esoteric Dragon, Wyrmling
+//This silent dragon's seems to gather shadows and gloom around its tattered-appearing wings.//
+
+##porphyra|**Etheric Dragon, Wyrmling (CR 3)**##
+Small [[[dragon]]] ([[[extraplanar]]])
+**Init** 12; **Senses** dragon senses, [[[see in blackness]]]; **Notice** 17
+##porphyra|**__Defense__**##
+**AC** 16, ff 14
+(+2 Dex, +3 natural, +1 size) 
+**HP** 34 (4d12+8)
+**Fort** +6, **Ref** +6, **Will** +4
+**Immune** force
+##porphyra|**__Offense__**##
+**Speed** 40 ft., fly 150 ft.
+**Melee** bite +7 (1d6+3), 2 claws +7 (1d4+3)
+**Special Attacks** breath weapon (2/day; 40 ft. line; 2d8 force; R-DC 14), spectral attacks
+##porphyra|**__Offense__**##
+**Str** 16, **Dex** 15, **Con** 14, **Int** 13, **Wis** 10, **Cha** 11
+**Base Atk** +4; **CMB** +7; **CMD** 19
+**Feats** [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +9, [[[Intimidate]]] +10, [[[Knowledge]]] +8, [[[Perception]]] +7, [[[Sense Motive]]] +7, [[[Stealth]]] +9, [[[Survival]]] +7
+**Languages** Draconic, Elven
+**SQ** [[[compression]]]
+##purple|**__Ecology__**##
+**Environment** [[[Realms Between]]] ([[[Ethereal Plane]]])
+**Organization** solitary
+**Treasure Value** double
+##purple|**__Special Ability__**##
+**Spectral Attacks (Su)** An etheric dragon's bite or claw attacks are considered to be [[[ghost touch]]] weapons.
+
+
+Etheric dragons are pragmatic and survival-oriented beings who dwell in the farthest reaches of the Ethereal Plane.
