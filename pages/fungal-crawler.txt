@@ -15,33 +15,18 @@ Small [[[aberration]]]
 **Melee** bite +6 (1d6+2 plus poison), 2 claws +6 (1d4+2)
 **Special Attacks** leap
 ##purple|**__Statistics__**##
-
+**Str** 14, **Dex** 20, **Con** 15, **Int** 2, **Wis** 13, **Cha** 7
+**Base Atk** +3; **CMB** +4; **CMD** 19 (27 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Step Up]]]
+**Skills** [[[Acrobatics]]] +12, [[[Perception]]] +8
 ##purple|**__Ecology__**##
+**Environment** underground
+**Organization** solitary, pair, or swarm (3–12)
+**Treasure Value** none
 ##purple|**__Statistics__**##
-
-Str 14, Dex 20, Con 15, Int 2, Wis 13, Cha 7
-
-Base Atk +3; CMB +4; CMD 19 (27 vs. trip)
-
-Feats Improved Initiative, Step Up
-
-Skills Acrobatics +10 (+14 jumping), Climb +10, Perception +6; Racial Modifiers +14 on Acrobatics checks made to jump
-
-ECOLOGY
-
-Environment any underground
-
-Organization solitary, pair, or swarm (3–12)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Leap (Ex) A fungal crawler can perform a special kind of pounce attack by jumping into combat. When a fungal crawler charges, it can make a DC 20 Acrobatics check to jump into the air and land next to its enemies. If it makes the Acrobatics check, it can follow up with four claw attacks against foes in reach, but it cannot make a bite attack.
-
-Plant Defenses (Ex) A fungal crawler is part plant and shares many of the immunities that plant creatures possess. A fungal crawler is immune to mind-affecting effects, paralysis, poison, polymorph, sleep, and stunning.
-
-Poison (Ex) Bite—injury; save Fort DC 14; frequency 1/round for 4 rounds; effect 1d2 Str and 1d2 Con; cure 1 save. The save DC is Constitution-based.
+**Leap (Ex)** A fungal crawler can perform a special kind of pounce attack by jumping into combat. When a fungal crawler charges, it can make a DC 20 [[[Acrobatics]]] check to jump into the air and land next to its enemies. If it makes the [[[Acrobatics]]] check, it can follow up with four claw attacks against foes in reach, but it cannot make a bite attack.
+**Plant Defenses (Ex)** A fungal crawler is part plant and shares many of the immunities that plant creatures possess. A fungal crawler is immune to illusion, mind effects, paralysis, poison, polymorph, sleep, and stunning.
+**Poison (Ex; poison; Con)** Bite—injury; save Fort DC 14; frequency 1/round for 4 rounds; effect 1d2 Str and 1d2 Con; cure 1 save. 
 
 Fungal crawlers are a perverse fusion of animal and plant. Over thousands of years, they have prospered and spread beneath the world, dominating the wildest depths of these underground regions. Like hyenas, fungal crawlers are top-tier scavengers. They are efficient hunters, but just as often feed on found carrion or take meals from other predators. When times are especially lean, fungal crawlers can even survive without food, subsisting on radiation and heat absorbed through the fungal flutes covering their pale, sickly bellies.
 
@@ -50,7 +35,6 @@ Thousands of breeds of fungal crawlers exist across the world, varying in appear
 Many subterranean civilizations tame fungal crawlers as guard animals, pets, or food. Though simple-minded, they are amicable enough to be trained when well-fed. Fungal crawlers hold no loyalties, though, and often flee or attack their keepers at the slightest provocation.
 
 Thanks to the bizarre energies that suffuse their homes, fungal crawlers are incredibly diverse. They have adapted over millennia to fill every environment: flying variants fill subterranean rifts with the deafening drone of their wings, while aquatic breeds skim across the surfaces of underground lakes, and still others thrive in the fiery chambers and tunnels of volcanic networks.
-
 
 -----
 **Knowledge (Dungeoneering)**
