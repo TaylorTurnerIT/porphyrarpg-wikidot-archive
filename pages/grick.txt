@@ -1,49 +1,29 @@
 title:Grick
-This pallid, slimy, worm-like creature is the size of a human, its mouth a sickening tangle of tentacles and hooked jaws.
+//This pallid, slimy, worm-like creature is the size of a human, its mouth a sickening tangle of tentacles and hooked jaws.//
 
-GRICKCR 3
-
-XP 800
-
-N Medium aberration
-
-Init +2; Senses darkvision 60 ft., scent; Perception +12
-
-DEFENSE
-
-AC 15, touch 12, flat-footed 13 (+2 Dex, +3 natural)
-
-hp 27 (5d8+5)
-
-Fort +2, Ref +3, Will +6
-
-DR 10/magic
-
-OFFENSE
-
-Speed 30 ft., climb 20 ft.
-
-Melee bite +4 (1d4+1), 4 tentacles –1 (1d4)
-
-STATISTICS
-
-Str 12, Dex 14, Con 13, Int 3, Wis 14, Cha 5
-
-Base Atk +3; CMB +4; CMD 16 (can't be tripped)
-
-Feats Combat Reflexes, Skill Focus (Perception), Stand Still
-
-Skills Climb +9, Perception +12, Stealth +6 (+14 in rocky terrain); Racial Modifiers +8 Stealth in rocky terrain
-
-Languages Aklo (cannot speak)
-
-ECOLOGY
-
-Environment any underground
-
-Organization solitary or cluster (2–5)
-
-Treasure incidental
+##purple|**Grick (CR 3)**##
+Medium [[[aberration]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 23
+##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +3 natural)
+**HP** 27 (5d8+5)
+**Fort** +2, **Ref** +3, **Will** +6
+**DR** 10/magic
+##purple|**__Offense__**##
+**Speed** 30 ft., climb 20 ft.
+**Melee** bite +4 (1d4+1), 4 tentacles –1 (1d4)
+##purple|**__Statistics__**##
+**Str** 12, **Dex** 14, **Con** 13, **Int** 3, **Wis** 14, **Cha** 5
+**Base Atk** +3; **CMB** +4; **CMD** 16 (can't be tripped)
+**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Stand Still]]]
+**Skills** [[[Perception]]] +13, [[[Stealth]]] +10
+**Languages** Aklo (cannot speak)
+**SQ** [[[compression]]]
+##purple|**__Ecology__**##
+**Environment** underground
+**Organization** solitary or cluster (2–5)
+**Treasure Value** 5d6 gp
 
 The worm-like grick is a terror of the caverns and tunnels in which it dwells, lying in wait near heavily traveled underground passages or subterranean cities for the chance to reach forth from the darkness and take its prey. Those laid low by a grick are rarely consumed on the spot. Instead, fresh food is hauled back to the grick's lair in a tight burrow or high on a cavern ledge, where it is consumed in small bites at the grick's leisure.
 
