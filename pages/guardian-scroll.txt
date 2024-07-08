@@ -1,0 +1,33 @@
+title:Guardian Scroll
+//This innocuous-looking scroll flits about with serpentine grace, baring its razor-sharp edges.//
+
+##purple|**Guardian Scroll (CR 3)**##
+Tiny [[[construct]]]
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 10
+##purple|**__Defense__**##
+**AC** 15, ff 12; +4 AoO
+(+2 Dex, +1 dodge, +2 size)
+**HP** 27 (5d10)
+**Fort** +1, **Ref** +5, **Will** +1
+**DR** 5/magic; **Immune** bludgeoning, crushing, and falling damage, construct traits
+**Vulnerable** fire; **Susceptible** mind
+##purple|**__Offense__**##
+**Speed** 10 ft., fly 40 ft.
+**Melee** slice +9 (1d4+3 plus 1d2 [[[bleed]]] and [[[grab]]])
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** [[[bleed]]] (1d2), [[[constrict]]] (1d4+3), [[[grab]]] (Medium), smothering wrap
+##purple|**__Statistics__**##
+**Str** 14, **Dex** 15, **Con** —, **Int** 4, **Wis** 10, **Cha** 12
+**Base Atk** +5; **CMB** +5; **CMD** 18
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Lightning Reflexes]]]
+**Skills** [[[Acrobatics]]] +8, [[[Profession]]] (guard) +8 
+**Languages** Common (can't speak)
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, pair, or collection (3-6)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Smothering Wrap (Ex)** When a guardian scroll grapples a creature, it entirely covers its opponent's head with an airtight grip. A creature grappled by the scroll cannot see, speak, or cast spells with verbal components, and it must hold its breath. Creatures that don't speak or breathe through their heads aren't affected in this manner, nor are those blinded who can see through other means. Any attacks targeting a guardian scroll while it's grappling deal half damage to the scroll and the other half to the grappled creature.
+
+Guardian scrolls are deceptive constructs created from enchanted paper or papyrus, designed to protect the lairs, libraries, and sacred texts of magical practitioners. When an intruder enters a proscribed area or touches a prohibited object without first speaking a password or otherwise signaling permission to enter, the guardian scroll attacks.At rest, guardian scrolls appear identical to any number of different types of magical or nonmagical scrolls. When a guardian scroll becomes active, it rises in the air and unfurls to a length of almost 4 feet. It wafts through the air with casual ease as it approaches its target. When it attacks, it stiffens its edges, making them blade-sharp. It races past its target and draws its entire length across any exposed flesh, leaving a long, deep, and painful slash that bleeds badly afterward. This is not the scroll's only means of attack, however. It can also wrap itself around a Medium or smaller creature in the blink of an eye, constricting it. While the strength of its constriction is not as intense as that of a giant snake, the guardian scroll is intelligent enough to strategically wrap itself around the face of its target to blind and asphyxiate the creature.
