@@ -3,7 +3,7 @@ title:Lizard, Giant Chameleon
 
 ##purple|**Lizard, Giant Chameleon (CR 3)**##
 Large [[[animal]]]
-**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 14
+**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 21
 ##purple|**__Defense__**##
 **AC** 14, ff 12 
 (+2 Dex, +3 natural, –1 size)
@@ -15,33 +15,18 @@ Large [[[animal]]]
 **Space** 10 ft.; **Reach** 10 ft. (15 ft. with tongue)
 **Special Attacks** tongue, [[[pull]]] (tongue, 5 ft.)
 ##purple|**__Statistics__**##
-
+**Str** 16, **Dex** 15, **Con** 18, **Int** 2, **Wis** 11, **Cha** 7
+**Base Atk** +3; **CMB** +7; **CMD** 19
+**Combat Maneuver** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] (Stealth)
+**Skills** [[[Perception]]] +11, [[[Stealth]]] +12
+**SQ** [[[acute vision]]], [[[camouflage]]]
 ##purple|**__Ecology__**##
+**Environment** forest, jungle, mountain
+**Organization** solitary, pair, or blend (3–6)
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-
-
-STATISTICS
-
-Str 16, Dex 15, Con 18, Int 2, Wis 11, Cha 7
-
-Base Atk +3; CMB +7 (+11 grapple); CMD 19 (23 vs. trip)
-
-Feats Improved Initiative, Skill Focus (Stealth)
-
-Skills Climb +15, Perception +4, Stealth +18 (+28 when still); Racial Modifiers +12 Stealth (+22 when still)
-
-ECOLOGY
-
-Environment warm forests and mountains
-
-Organization solitary, pair, or blend (3–6)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Tongue (Ex) A giant chameleon can grab a foe with its tongue and draw the victim to its mouth. This tongue attack has a reach of 15 feet. The attack does no damage, but allows the creature to grab. A giant chameleon does not gain the grappled condition while using its tongue in this manner.
+**Acute Vision (Ex)** Chameleons have very advanced vision. They gain a +4 racial modifier to [[[Perception]]].
+**Tongue (Ex)** A giant chameleon can grab a foe with its tongue and draw the victim to its mouth. This tongue attack has a reach of 15 feet. The attack does no damage, but allows the creature to grab. A giant chameleon does not gain the grappled condition while using its tongue in this manner.
 
 These large lizards have the ability to shift the pigments in their skin to match their surroundings. A giant chameleon is typically 11 feet long and weighs 160 pounds.
