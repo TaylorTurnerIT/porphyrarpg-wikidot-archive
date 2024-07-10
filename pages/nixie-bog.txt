@@ -3,25 +3,26 @@ title:Nixie, Bog
 
 ##purple|**Nixie, Bog (CR 3)**##
 Small [[[fey]]] ([[[amphibious]]])
-**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 16
+**Init** 15; **Senses** [[[low-light vision]]]; **Notice** 18
 ##purple|**__Defense__**##
-**AC** 14, ff 11; **SR** 18 
-(+3 Dex, +1 size)
-**HP** 17 (2d6+10)
-**Fort** +1, **Ref** +6, **Will** +4
+**AC** 18, ff 13; **SR** 22
+(+5 Dex, +2 natural, +1 size)
+**HP** 25 (2d6+18)
+**Fort** +3, **Ref** +8, **Will** +6
 **DR** 5/cold iron
 ##purple|**__Offense__**##
 **Speed** 20 ft., swim 30 ft.
-**Melee** short sword +6 (1d4–2/19–20)
-**Ranged** light crossbow +6 (1d6/19–20)
-**Spell-Like Abilities (CL 2nd; caster check +6)**
-3/day—[[[charm person]]] (W-DC 15)
+**Melee** short sword +8 (1d4/19–20)
+**Ranged** light crossbow +8 (1d6/19–20)
+**Special Abilities** captivating song (W-DC 17)
+**Spell-Like Abilities (CL 2nd; caster check +8)**
+3/day—[[[charm person]]] (W-DC 17)
 1/day—[[[water breathing]]] (CL 12th)
 ##purple|**__Statistics__**##
-**Str** 7, **Dex** 16, **Con** 13, **Int** 12, **Wis** 13, **Cha** 18
-**Base Atk** +1; **CMB** –2; **CMD** 11
+**Str** 11, **Dex** 20, **Con** 17, **Int** 16, **Wis** 17, **Cha** 22
+**Base Atk** +1; **CMB** +0; **CMD** 15
 **Feats** [[[Weapon Finesse]]]
-**Skills** [[[Deception]]] +9, [[[Escape Artist]]] +8, [[[Handle Animal]]] +9, [[[Perception]]] +6, [[[Profession]]] (singer) +6, [[[Sense Motive]]] +6, [[[Stealth]]] +12
+**Skills** [[[Deception]]] +11, [[[Escape Artist]]] +10, [[[Handle Animal]]] +11, [[[Perception]]] +8, [[[Profession]]] (singer) +8, [[[Sense Motive]]] +8, [[[Stealth]]] +14
 **Languages** Aquan, Sylvan
 **SQ** grace, immortal
 ##purple|**__Ecology__**##
@@ -29,13 +30,8 @@ Small [[[fey]]] ([[[amphibious]]])
 **Organization** gang (2–4), band (6–11), or tribe (20–80)
 **Treasure Value** 755 gp (light crossbow with 20 bolts, short sword, other treasure)
 ##purple|**__Special Abilities__**##
+**Captivating Song (Su; mind, sonic; Cha):** A bog nixie's song has the power to infect the minds of those that hear it, calling them to the nixie's side. When a bog nixie sings, all creatures aside from other bog nixies within a 300-foot spread must succeed on a DC 17 Will saving throw or become captivated. A creature that successfully saves is not subject to the same nixies's song for 24 hours. A victim under the effects of the captivating song moves toward the harpy using the most direct means available. If the path leads them into a dangerous area such as through fire or off a cliff, that creature receives a second saving throw to end the effect before moving into peril. Captivated creatures can take no actions other than to defend themselves. A victim within 5 feet of the nixie simply stands and offers no resistance to the nixie's attacks. This effect continues for as long as the nixie sings and for 1 round thereafter. 
+**Change Shape (Su):** This works as [[[polymorph]]], and allows the bog nixie to assume the form of any Small or Medium aquatic animal or humanoid.
+**Minor Wish (Sp):** Once per day, a bog nixie can create a magical effect in exchange for a gift or service from a humanoid. The power of this "wish" is no greater than what can be done with a 3rd-level spell.
 
 In some lands, nixies are evil creatures who lead folk to drown in their waters, either by captivating their targets with song or by assuming the form of an animal or humanoid and tricking a hunter or explorer into dangerous waters. These evil nixies prefer dwelling in festering swamps or blighted fens, and are typically known as bog nixies. The fact that a bog nixie can grant minor wishes, ironically, only increases their opportunities for evil, as brave or foolish explorers deliberately seek them out.
-
-A bog nixie is a with the advanced creature template who has the following additional powers. A bog nixie's CR is +2 higher than a normal nixie's.
-
-Captivating Song (Su): This works like the harpy ability of the same name. The save DC is Charisma-based.
-
-Change Shape (Su): This works as polymorph, and allows the bog nixie to assume the form of any Small or Medium aquatic animal or humanoid.
-
-Minor Wish (Sp): Once per day, a bog nixie can create a magical effect in exchange for a gift or service from a humanoid. The power of this "wish" is no greater than what can be done with a 3rd-level spell.
