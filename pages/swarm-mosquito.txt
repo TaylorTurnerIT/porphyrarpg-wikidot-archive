@@ -1,0 +1,26 @@
+title:Swarm, Mosquito
+//The droning and spastic movements of this cloud of hungry mosquitoes promise a painful ordeal.//
+
+##purple|**Swarm, Mosquito (CR 3)**##
+Diminutive [[[vermin]]] ([[[swarm]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 15, ff 14 
+(+1 Dex, +4 size)
+**HP** 31 (7d8)
+**Fort** +5, **Ref** +3, **Will** +3
+**Defensive Abilities** swarm traits; **Immune** mind, weapon damage (half slashing, piercing)
+##purple|**__Offense__**##
+**Speed** 5 ft., fly 40 ft.
+**Melee** swarm (2d6 plus disease and bleed)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** bleed (1d6), disease (malaria, F-DC 13), distraction (F-DC 13)
+##purple|**__Statistics__**##
+**Str** 1, **Dex** 13, **Con** 10, **Int** —, **Wis** 12, **Cha** 9
+**Base Atk** +5; **CMB** —; **CMD** —
+##purple|**__Ecology__**##
+**Environment** marsh
+**Organization** solitary, pair, fury (3–6 swarms), or scourge (7–12 swarms)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Disease (Ex; disease; Con) Malaria:** Bite—injury; save F-DC 17; onset 1d3 days; frequency 1 day; effect 1d3 Con damage and 1d3 Wis Damage; cure 2 consecutive saves.
