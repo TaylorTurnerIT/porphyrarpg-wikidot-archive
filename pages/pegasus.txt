@@ -3,25 +3,25 @@ title:Pegasus
 
 ##purple|**Pegasus (CR 3)**##
 Large [[[magical beast]]] ([[[The Host]]])
-**Init** 12; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[The Disorder]]], [[[The Horde]]], [[[The Host]]], [[[The Order]]]), [[[scent]]]; **Notice** 11
-##purple|**__Defense__**
+**Init** 12; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Disorder]]], [[[The Horde]]], [[[The Host]]], [[[The Order]]]), [[[scent]]]; **Notice** 11
+##purple|**__Defense__**##
 **AC** 14, ff 12; **SR** 15 
 (+2 Dex, +3 natural, –1 size)
 **HP** 34 (4d10+12)
 **Fort** +7, **Ref** +6, **Will** +4
-##purple|**__Offense__**
+##purple|**__Offense__**##
 **Speed** 60 ft., fly 120 ft.
 **Melee** bite +7 (1d3+4), 2 hooves +2 (1d6+2)
 **Space** 10 ft.; **Reach** 5 ft.
-**Spell-Like Abilities (CL 4th; caster check +5)
+**Spell-Like Abilities (CL 4th; caster check +5)**
 Constant—[[[detect creatures]]] ([[[The Disorder]]], [[[The Horde]]], [[[The Host]]], [[[The Order]]])
-##purple|**__Statistics__**
+##purple|**__Statistics__**##
 **Str** 18, **Dex** 15, **Con** 16, **Int** 10, **Wis** 13, **Cha** 13
 **Base Atk** +4; **CMB** +9; CMD 21
 **Feats** [[[Flyby Attack]]], [[[Iron Will]]]
 **Skills** [[[Acrobatics]]] +9, [[[Sense Motive]]] +8
 **Languages** Celestial, Common; cannot speak
-##purple|**__Ecology__**
+##purple|**__Ecology__**##
 **Environment** mountains, plains
 **Organization** solitary, pair, or herd (6–10)
 **Treasure Value** none
