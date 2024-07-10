@@ -5,33 +5,22 @@ title:Pard
 Medium [[[magical beast]]]
 **Init** 17; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 16
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
+**AC** 20, ff 12 
+(+7 Dex, +1 dodge, +2 natural)
+**HP** 26 (4d10+4)
+**Fort** +5, **Ref** +11, **Will** +2; +4 vs. poison
+**DR** 5/magic; **Defensive Abilities** evasion, improved uncanny dodge;  **Resist** electricity 10, fire 10
+##purple|**__Offense__**##
+**Speed** 120 ft.
+**Melee** bite +11 (1d6+2), 2 claws +11 (1d4+1)
+**Special Attacks** phasing attack
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
 
 
-DEFENSE
-
-AC 20, touch 18, flat-footed 12 (+7 Dex, +1 dodge, +2 natural)
-
-hp 26 (4d10+4)
-
-Fort +5, Ref +11, Will +2; +4 vs. poison
-
-Defensive Abilities evasion, improved uncanny dodge, uncanny dodge; DR 5/magic; Resist electricity 10, fire 10
-
-OFFENSE
-
-Speed 120 ft.
-
-Melee bite +12 (1d6+2), 2 claws +7 (1d4+1)
-
-Special Attacks phasing attack
-
-STATISTICS
 
 Str 15, Dex 24, Con 12, Int 4, Wis 13, Cha 11
 
