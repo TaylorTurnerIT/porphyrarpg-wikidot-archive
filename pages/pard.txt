@@ -5,7 +5,7 @@ title:Pard
 Medium [[[magical beast]]]
 **Init** 17; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 16
 ##purple|**__Defense__**##
-**AC** 20, ff 12 
+**AC** 20, ff 12; +4 AoO
 (+7 Dex, +1 dodge, +2 natural)
 **HP** 26 (4d10+4)
 **Fort** +5, **Ref** +11, **Will** +2; +4 vs. poison
@@ -22,11 +22,9 @@ Medium [[[magical beast]]]
 
 
 
-Str 15, Dex 24, Con 12, Int 4, Wis 13, Cha 11
-
-Base Atk +4; CMB +6; CMD 24 (28 vs. trip)
-
-Feats Dodge, MobilityB, Spring AttackB, Weapon Finesse,Wind StanceB
+**Str** 15, **Dex** 24, **Con** 12, **Int** 4, **Wis** 13, **Cha** 11
+**Base Atk** +4; **CMB** +6; **CMD** 24
+**Feats** [[[Dodge]]], [[[Spring Attack]]]^^B^^, [[[Weapon Finesse]]]
 
 Skills Acrobatics +15 (+27 when jumping), Perception +6, Stealth +15; Racial Modifiers +4 Acrobatics (+16 when jumping), +4 Stealth
 
