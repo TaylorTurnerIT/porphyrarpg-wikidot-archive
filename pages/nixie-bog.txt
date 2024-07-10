@@ -5,48 +5,37 @@ title:Nixie, Bog
 Small [[[fey]]] ([[[amphibious]]])
 **Init** 13; **Senses** [[[low-light vision]]]; **Notice** 16
 ##purple|**__Defense__**##
-
-
+**AC** 14, ff 11; **SR** 18 
+(+3 Dex, +1 size)
+**HP** 17 (2d6+10)
+**Fort** +1, **Ref** +6, **Will** +4
+**DR*8 5/cold iron
 ##purple|**__Offense__**##
+**Speed** 20 ft., swim 30 ft.
+**Melee** short sword +6 (1d4–2/19–20)
+**Ranged** light crossbow +6 (1d6/19–20)
+**Spell-Like Abilities (CL 2nd; caster check +6)**
+3/day—[[[charm person]]] (W-DC 15)
+1/day—[[[water breathing]]] (CL 12th)
 ##purple|**__Statistics__**##
+
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-**AC** 14, ff 11; **SR** 18 
-(+3 Dex, +1 size)
-**HP** 9 (2d6+2)
-**Fort** +1, **Ref** +6, **Will** +4
 
-DR 5/cold iron; SR 12
+**Str** 7, **Dex** 16, **Con** 13, **Int** 12, **Wis** 13, **Cha** 18
+**Base Atk** +1; **CMB** –2; **CMD** 11
+**Feats** [[[Weapon Finesse]]]
+**Skills**
 
-OFFENSE
 
-Speed 20 ft., swim 30 ft.
-
-Melee short sword +5 (1d4–2/19–20)
-
-Ranged light crossbow +5 (1d6/19–20)
-
-Spell-Like Abilities (CL 6th; concentration +10)
-
-3/day—charm person (DC 15)
-
-1/day—water breathing (CL 12th)
-
-STATISTICS
-
-Str 7, Dex 16, Con 13, Int 12, Wis 13, Cha 18
-
-Base Atk +1; CMB –2; CMD 11
-
-Feats Weapon Finesse
-
-Skills Bluff +9, Craft (any one) +5, Escape Artist +8, Handle Animal +6, Perception +6, Perform (sing) +8, Sense Motive +5, Stealth +12, Swim +10
+Bluff +9, Craft (any one) +5, Escape Artist +8, Handle Animal +6, Perception +6, Perform (sing) +8, Sense Motive +5, Stealth +12, Swim +10
 
 Languages Aquan, Sylvan
 
-SQ amphibious, wild empathy +14
+SQ grace, immortal, wild empathy +14
 
 ECOLOGY
 
