@@ -1,50 +1,30 @@
 title:Pegasus
 //This magnificient horse has great bird-like wings upon its back and moves with a quiet and proud grace.//
 
-#purple|**Pegasus (CR 3)**##
-Large [[[magical beast]]]
-**Init** 12; **Senses** [[[darkvision]]], [[[detect creatures]]] (The Disorder, The Horder), [[[scent]]]; **Notice** 21
+##purple|**Pegasus (CR 3)**##
+Large [[[magical beast]]] ([[[The Host]]])
+**Init** 12; **Senses** [[[darkvision]]], [[[detect creatures]]] ([[[The Disorder]]], [[[The Horde]]], [[[The Host]]], [[[The Order]]]), [[[scent]]]; **Notice** 11
 ##purple|**__Defense__**
-**AC** 14, ff 12 
+**AC** 14, ff 12; **SR** 15 
 (+2 Dex, +3 natural, –1 size)
 **HP** 34 (4d10+12)
 **Fort** +7, **Ref** +6, **Will** +4
 ##purple|**__Offense__**
-
+**Speed** 60 ft., fly 120 ft.
+**Melee** bite +7 (1d3+4), 2 hooves +2 (1d6+2)
+**Space** 10 ft.; **Reach** 5 ft.
+**Spell-Like Abilities (CL 4th; caster check +5)
+Constant—[[[detect creatures]]] ([[[The Disorder]]], [[[The Horde]]], [[[The Host]]], [[[The Order]]])
 ##purple|**__Statistics__**
+**Str** 18, **Dex** 15, **Con** 16, **Int** 10, **Wis** 13, **Cha** 13
+**Base Atk** +4; **CMB** +9; CMD 21
+**Feats** [[[Flyby Attack]]], [[[Iron Will]]]
+**Skills** [[[Acrobatics]]] +9, [[[Sense Motive]]] +8
+**Languages** Celestial, Common; cannot speak
 ##purple|**__Ecology__**
-##purple|**__Special Abilities__**
-
-
-Speed 60 ft., fly 120 ft. (average)
-
-Melee bite +7 (1d3+4), 2 hooves +2 (1d6+2)
-
-Space 10 ft.; Reach 5 ft.
-
-Spell-Like Abilities (CL 4th)
-
-Constant—detect evil (60-ft. radius), detect good (60-ft. radius)
-
-STATISTICS
-
-Str 18, Dex 15, Con 16, Int 10, Wis 13, Cha 13
-
-Base Atk +4; CMB +9; CMD 21 (25 vs. trip)
-
-Feats Flyby Attack, Iron Will
-
-Skills Fly +5, Perception +11, Sense Motive +7; Racial Modifiers +4 Perception
-
-Languages Common (cannot speak)
-
-ECOLOGY
-
-Environment temperate and warm plains
-
-Organization solitary, pair, or herd (6–10)
-
-Treasure none
+**Environment** mountains, plains
+**Organization** solitary, pair, or herd (6–10)
+**Treasure Value** none
 
 The pegasus is a magnificent winged horse that sometimes serves the cause of good. Though highly prized as aerial steeds, pegasi are wild and shy creatures not easily befriended. A typical pegasus stands 6 feet high at the shoulder, weighs 1,500 pounds, and has a wingspan of 20 feet. Most pegasi are white, though occasionally one is hatched with conventional horse colors and markings.
 
