@@ -2,26 +2,27 @@ title:Charlatan, Ogrillon Rogue 4
 ##purple|**Charlatan (CR 3)**##
 Ogrillon rogue 4
 Medium [[[humanoid]]] ([[[orc]]], [[[jotun]]])
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 12 (+4 vs. traps)
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 19 (20 vs. traps)
 ##purple|**__Defense__**##
-**AC** 18, flat-footed 16
+**AC** 18, flat-footed 16; +1 vs. traps
 (+4 armor, +2 Dex, +2 natural)
 **HP** 21 (4d8)
-**Fort** +1, **Ref** +6, **Will** +3; evasion
+**Fort** +1, **Ref** +6, **Will** +3; +1 vs. traps, evasion
+**Defensive Abilities** uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 30 ft.; sprinter
-**Special Attacks** sneak attack +2d6
+**Melee** unarmed strike +5 (1d6) or mwk rapier +6 (1d6/18-20)
+**Special Attacks** debilitating injury, sneak attack +2d6
+**Spell-Like Abilities (CL 4th; caster check +7)
+2/day - [[[disguise self]]]
+at-will - [[[prestidigitation]]]
 ##purple|**__Statistics__**##
 **Str** 10, **Dex** 14, **Con** 10, **Int** 11, **Wis** 14, **Cha** 16
 **Base Atk** +3; **CMB** +3; **CMD** 15
-**Feats** [[[Weapon Finesse]]]
-**Skills** 
+**Feats** [[[Combat Expertise]]], [[[Skill Focus]]] ([[[Deception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Deception]]] +10, [[[Diplomacy]]] +10, [[[Disable Device]]] +2 (+3 traps), [[[Heal]]] +6, [[[Knowledge]]] (local) +7, [[[Perception]]] +9, [[[Sense Motive]]] +9, [[[Sleight of Hand]]] +9, [[[Use Magic Device]]] +10
 **Languages** Common, Giant, Orcish
-**SQ** combat ready ([[[Improved Unarmed Strike]]]), trapfinding +2, weapon familiarity (greataxe, orc, ogre)
-
-
-SQ rogue talents (major magic, minor magic), trapfinding +2
-
+**SQ** combat ready ([[[Improved Unarmed Strike]]]), rogue talent (major magic, minor magic), trapfinding +2, weapon familiarity (greataxe, orc, ogre)
 **Combat Gear** [[[potion of cure moderate wounds]]], [[[scroll of rally]]], [[[scroll of burning hands]]], [[[scroll of cure light wounds]]], [[[scroll of magic missile]]], [[[alchemist fire]]] (2), [[[holy water]]], [[[thunderstone]]]; **Other Gear** +1 studded leather, light crossbow with 10 bolts, masterwork rapier, [[[disguise kit]]], [[[everburning torch]]], healer's kit, [[[thief tools]]], [[[spellbook]]], wooden icon of faith, 129 gp
 
 Using tricks, the charlatan imitates a mage, a priest, or an official.
