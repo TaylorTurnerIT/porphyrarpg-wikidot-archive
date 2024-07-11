@@ -17,35 +17,35 @@ Left unattended, taxidermic creatures stand in place, having no need to drink, e
 
 **Challenge Rating:** This depends on the creature's original number of Hit Dice, as noted on the following table, and is further adjusted based on its size, as noted in the Hit Dice entry below.
 
-Hit Dice	CR
-1	1/4
-2	1/2
-3–4	1
-5–6	2
-7–8	3
-9–10	4
-11–12	5
-13–16	6
-17–20	7
-21–24	8
-25–28	9
-Alignment: Always neutral.
+||~ Hit Dice||~ 	CR||
+||1	||1/4||
+||2	||1/2||
+||3–4||	1||
+||5–6||	2||
+||7–8||	3||
+||9–10||	4||
+||11–12||	5||
+||13–16	||6||
+||17–20||	7||
+||21–24||	8||
+||25–28||	9||
 
-Type: The creature's type changes to construct. It retains all subtypes except for alignment subtypes (such as good) and subtypes that indicate kind. It does not gain the augmented subtype. It uses all the base creature's statistics and special abilities except as noted here.
+**Type:** The creature's type changes to [[[construct]]]. It retains all subtypes that indicate kind. It uses all the base creature's statistics and special abilities except as noted here.
 
-Senses: The creature gains darkvision 60 feet and low-light vision if it does not already possess them.
+**Senses:** The creature gains [[[darkvision]]] feet and low-light vision if it does not already possess them.
 
-Armor Class: The taxidermic creature's natural armor bonus is based on its size.
+**Armor Class:** The taxidermic creature's natural armor bonus is based on its size.
 
-Size	Natural Armor Bonus
-Tiny or smaller	+0
-Small	+1
-Medium	+2
-Large	+3
-Huge	+4
-Gargantuan	+7
-Colossal	+11
-Hit Dice: Remove Hit Dice gained from class levels (minimum of 1) and change all racial Hit Dice to d10s. As constructs, taxidermic creatures gain a number of bonus hit points based on their size. This information is repeated in the table below. Taxidermic creatures also gain bonus Hit Dice based on their size, as noted on the following table.
+||~ Size||~ 	Natural Armor Bonus||
+||Tiny or smaller||	||+0||
+||Small||	+1||
+||Medium||	+2||
+||Large||	+3||
+||Huge||	+4||
+||Gargantuan||	+7||
+||Colossal||	+11||
+
+**Hit Dice:** Remove Hit Dice gained from class levels (minimum of 1) and change all racial Hit Dice to d10s. As constructs, taxidermic creatures gain a number of bonus hit points based on their size. This information is repeated in the table below. Taxidermic creatures also gain bonus Hit Dice based on their size, as noted on the following table.
 
 Size	Bonus Hit Dice	Bonus Construct hp	CR Increase
 Tiny or smaller	—	—	—
