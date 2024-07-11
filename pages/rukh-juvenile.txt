@@ -1,49 +1,27 @@
 title:Rukh, Juvenile
 //This gigantic two-headed vulture has greasy, night-black wings and sharp talons.//
 
-
-
-JUVENILE RUKHCR 3
-
-XP 800
-
-N Large magical beast
-
-Init +2; Senses low-light vision; Perception +17
-
-DEFENSE
-
-AC 15, touch 11, flat-footed 13 (+2 Dex, +4 natural, –1 size)
-
-hp 37 (5d10+10)
-
-Fort +6, Ref +6, Will +2
-
-OFFENSE
-
-Speed 20 ft., fly 40 ft. (poor)
-
-Melee 2 bites +7 (1d8+2), 2 talons +6 (1d6+2)
-
-Space 10 ft.; Reach 5 ft.
-
-STATISTICS
-
-Str 14, Dex 15, Con 14, Int 2, Wis 13, Cha 11
-
-Base Atk +5; CMB +8; CMD 20
-
-Feats Flyby Attack, Snatch, Weapon Focus (bite)
-
-Skills Fly –4, Perception +17; Racial Modifiers +8 Perception
-
-ECOLOGY
-
-Environment warm mountains or deserts
-
-Organization pair or flock (3d4)
-
-Treasure incidental
+##purple|**Rukh, Juvenile (CR 3)**##
+Large [[[magical beast]]]
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +4 natural, –1 size)
+**HP** 37 (5d10+10)
+**Fort** +6, **Ref** +6, **Will** +2
+##purple|**__Offense__**##
+**Speed** 20 ft., fly 40 ft.
+**Melee** 2 bites +7 (1d8+2), 2 talons +6 (1d6+2)
+**Space** 10 ft.; **Reach** 5 ft.
+##purple|**__Statistics__**##
+**Str** 14, **Dex** 15, **Con** 14, **Int** 2, **Wis** 13, **Cha** 11
+**Base Atk** +5; **CMB** +8; **CMD** 20
+**Feats** [[[Flyby Attack]]], [[[Snatch]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +10, [[[Perception]]] +9 
+##purple|**__Ecology__**##
+**Environment** desert, mountains
+**Organization** pair or flock (3d4)
+**Treasure Value** 5d6 gp
 
 Rukhs are foul-tempered creatures related to rocs, except they resemble two-headed vultures instead of raptors. They hunt live prey and carrion, typically gliding high above the desert in search of things to eat. They avoid creatures of their size or larger, preferring easier prey—horses, camels, and humanoids for adult rukhs, or Medium and Small creatures for juveniles. They nest on mountains and in cliffside caves, as they are too large to roost in trees. Few young rukhs reach adulthood, as many tribes and caravans hunt them for meat, often using a lone, weak-looking scout to lure a hungry juvenile into striking distance for an ambush.
 
