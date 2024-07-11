@@ -3,7 +3,7 @@ title:Vukodlak
 
 ##purple|**Vukodlak (CR 3)**##
 Large [[[undead]]]
-**Init** 16; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 20
+**Init** 16; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 18
 **Aura** unnatural aura
 ##purple|**__Defense__**##
 **AC** 15, ff 13 
@@ -12,41 +12,25 @@ Large [[[undead]]]
 **Fort** +3, **Ref** +3, **Will** +5
 **DR** 5/silver; **Immune** undead traits; **Resist** cold 5, electricity 5
 ##purple|**__Offense__**##
-
-
+**Speed** 50 ft.
+**Melee** bite +7 (1d8+7 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[blood drain]]] (1d2 Constitution), terrifying gaze
 ##purple|**__Statistics__**##
+**Str** 21, **Dex** 15, **Con** —, **Int** 6, **Wis** 12, **Cha** 14
+**Base Atk** +3; **CMB** +9; **CMD** 21
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Run]]]
+**Skills** [[[Intimidate]]] +12, [[[Perception]]] +8
+**Languages** Necril, Common (can't speak)
 ##purple|**__Ecology__**##
+**Environment** land
+**Organization** solitary, pair, or pack (3-11)
+**Treasure Value** 4d6 gp
 ##purple|**__Special Abilities__**##
 
 
 
-Speed 50 ft.
-
-Melee bite +7 (1d8+7 plus grab)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks blood drain (1d2 Constitution), terrifying gaze
-
-STATISTICS
-
-Str 21, Dex 15, Con —, Int 6, Wis 12, Cha 14
-
-Base Atk +3; CMB +9 (+13 grapple); CMD 21 (25 vs. trip)
-
-Feats Improved Initiative, Run
-
-Skills Intimidate +8, Perception +10, Stealth +8; Racial Modifiers +4 Perception, +4 Stealth
-
-Languages Common (can't speak)
-
-ECOLOGY
-
-Environment any land
-
-Organization solitary, pair, or pack (3-11)
-
-Treasure incidental
 
 SPECIAL ABILITIES
 
