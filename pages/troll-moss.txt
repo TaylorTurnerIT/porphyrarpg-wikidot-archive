@@ -5,45 +5,26 @@ title:Troll, Moss
 Large [[[monstrous humanoid]]] ([[[giant]]], [[[shapechanger]]])
 **Init** 14; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 15
 ##purple|**__Defense__**##
-
+**AC** 15, ff 11 
+(+4 Dex, +2 natural, –1 size)
+**HP** 34 (4d10+12); [[[regeneration]]] 5 (fire)
+**Fort** +6, **Ref** +8, **Will** +5
+**Weaknesses** fear of fire; **Vulnerable** fire
 ##purple|**__Offense__**##
+**Speed** 30 ft., climb 10 ft.
+**Melee** bite +7 (1d4+3), 2 claws +6 (1d4+3)
+**Space** 10 ft.; **Reach** 10 ft. (15 ft. with claws)
 ##purple|**__Statistics__**##
+**Str** 16, **Dex** 19, **Con** 16, **Int** 9, **Wis** 12, **Cha** 7
+**Base Atk** +4; **CMB** +8; **CMD** 22
+**Feats** [[[Great Fortitude]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Acrobatics]]] +11, [[[Intimidate]]] +10, [[[Perception]]] +8
+**Languages** Giant
+**SQ** [[[camouflage]]], [[[change shape]]] (mossy tree; [[[tree shape]]]), tree climber
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-DEFENSE
-
-AC 15, touch 13, flat-footed 11 (+4 Dex, +2 natural, –1 size)
-
-hp 30 (4d8+12); regeneration 5 (fire)
-
-Fort +7, Ref +5, Will +4
-
-Weaknesses fear of fire, vulnerable to fire
-
-OFFENSE
-
-Speed 30 ft., climb 10 ft.
-
-Melee bite +5 (1d4+3), 2 claws +5 (1d4+3)
-
-Space 10 ft.; Reach 10 ft. (15 ft. with claws)
-
-STATISTICS
-
-Str 16, Dex 19, Con 16, Int 9, Wis 12, Cha 7
-
-Base Atk +3; CMB +7; CMD 21
-
-Feats Intimidating Prowess, Iron Will
-
-Skills Acrobatics +7, Climb +11, Intimidate +5, Perception +5, Stealth +5 (+9 in vegetation); Racial Modifiers +2 Acrobatics, +4 Stealth (+8 in vegetation)
-
-Languages Giant
-
-SQ change shape (mossy tree; tree shape), tree climber
 
 ECOLOGY
 
