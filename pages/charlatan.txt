@@ -2,16 +2,22 @@ title:Charlatan, Ogrillon Rogue 4
 ##purple|**Charlatan (CR 3)**##
 Ogrillon rogue 4
 Medium [[[humanoid]]] ([[[orc]]], [[[jotun]]])
-**Init** 12; **Senses** [[[darkvision]]]; **Notice** 12
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 12 (+4 vs. traps)
 ##purple|**__Defense__**##
-(+2 Dex, +2 natural)
+**AC** 18, flat-footed 16
+(+4 armor, +2 Dex, +2 natural)
+**HP** 21 (4d8)
+**Fort** +1, **Ref** +6, **Will** +3; evasion
 ##purple|**__Offense__**##
 **Speed** 30 ft.; sprinter
-
+**Special Attacks** sneak attack +2d6
 ##purple|**__Statistics__**##
 **Str** 10, **Dex** 14, **Con** 10, **Int** 11, **Wis** 14, **Cha** 16
+**Base Atk** +3; **CMB** +3; **CMD** 15
+**Feats** [[[Weapon Finesse]]]
+**Skills** 
 **Languages** Common, Giant, Orcish
-**SQ** combat ready ([[[Improved Unarmed Strike]]]), weapon familiarity (greataxe, orc, ogre)
+**SQ** combat ready ([[[Improved Unarmed Strike]]]), trapfinding +2, weapon familiarity (greataxe, orc, ogre)
 
 
 SQ rogue talents (major magic, minor magic), trapfinding +2
