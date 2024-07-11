@@ -2,53 +2,27 @@ title:Termite Giant
 //This pony-sized insect has long black mandibles and a banded abdomen of white.//
 
 ##purple|**Termite, Giant (CR 3)**##
+Medium [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 60 ft.; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 15, ff 15 
+(+5 natural)
+**HP** 32 (5d8+10)
+**Fort** +6, **Ref** +1, **Will** +2
+**Immune** disease, emotion, illusion, mind; **Resist** acid 5
 ##purple|**__Offense__**##
+**Speed** 30 ft., burrow 20 ft.
+**Melee** bite +6 (1d8+4 plus 1d6 acid)
+**Special Attacks** gnaw, swarming
 ##purple|**__Statistics__**##
+**Str** 17, **Dex** 11, **Con** 14, **Int** —, **Wis** 12, **Cha** 7
+**Base Atk** +3; **CMB** +6; **CMD** 16
 ##purple|**__Ecology__**##
+**Environment** forests, plains, underground
+**Organization** solitary, pair, nest (3-9), or colony (10-60)
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-N Medium vermin
-
-Init +0; Senses darkvision 60 ft., scent, tremorsense 60 ft.; Perception +1
-
-DEFENSE
-
-AC 15, touch 10, flat-footed 15 (+5 natural)
-
-hp 32 (5d8+10)
-
-Fort +6, Ref +1, Will +2
-
-Immune disease, mind-affecting effects; Resist acid 5
-
-OFFENSE
-
-Speed 30 ft., burrow 20 ft.
-
-Melee bite +6 (1d8+4 plus 1d6 acid)
-
-Special Attacks gnaw, swarming
-
-STATISTICS
-
-Str 17, Dex 11, Con 14, Int —, Wis 12, Cha 7
-
-Base Atk +3; CMB +6; CMD 16
-
-ECOLOGY
-
-Environment warm forests, plains, or underground
-
-Organization solitary, pair, nest (3-9), or colony (10-60)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Gnaw (Ex) Giant termites can burrow through earth and wood but not stone or metal. Their natural attacks and acid ignore hardness of 5 or less.
-
-Swarming (Ex) Two giant termites can share the same space without penalty, and if both attack the same creature they are considered to be flanking that foe. Giant termites take no damage from termite swarms.
+**Gnaw (Ex)** Giant termites can burrow through earth and wood but not stone or metal. Their natural attacks and acid ignore hardness of 5 or less.
+**Swarming (Ex)** Two giant termites can share the same space without penalty, and if both attack the same creature they are considered to be flanking that foe. Giant termites take no damage from termite swarms.
 
 Giant termites are social, burrowing insects that create immense earthen mounds the size of cathedrals to house their large colonies. The colony splits into small groups to take on various tasks, like hunting food or collecting dirt and clay to expand the colony's mound. They are destructive pests, consuming plant matter and destroying wooden structures, but they consume meat as well if creatures interfere with their cycle of demolition and construction. Termites also use their acid to render animals into glue to reinforce the mound.
