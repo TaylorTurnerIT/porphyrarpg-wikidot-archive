@@ -1,4 +1,34 @@
-title:Spider Giant Black Widow
+title:Spider, Giant Black Widow
+//This long-legged spider has a huge, glossy black abdomen, marked on the underside with the shape of a crimson hourglass.//
+
+##purple|**Spider, Giant Black Widow (CR 3)**##
+Large [[[vermin]]]
+**Init** 12; **Senses** [[[darkvision]]], [[[tremorsense]]] 60 ft.; **Notice** 10
+##purple|**__Defense__**##
+**AC** 15, ff 13 
+(+2 Dex, +4 natural, –1 size)
+**HP** 37 (5d8+15)
+**Fort** +7, **Ref** +3, **Will** +1
+**Immune** emotion, illusion, mind
+##purple|**__Offense__**##
+**Speed** 30 ft., climb 30 ft.
+**Melee** bite +6 (1d8+6 plus poison)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** web (+4 ranged, R-DC 19, 5 hp)
+##purple|**__Statistics__**##
+**Str** 19, **Dex** 15, **Con** 16, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +3; **CMB** +8; **CMD** 20
+**SQ** strong webs
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, pair, or colony (3–8)
+**Treasure Value** 5d6 gp
+##purple|**__Special Abilities__**##
+**Poison (Ex; poison; Con +2)** Bite—injury; save Fort DC 17; frequency 1/round for 6 rounds; effect 1d3 Con and staggered; cure 2 saves. Save DC is Con-based with a +2 racial bonus.
+**Strong Webs (Ex)** A black widow's webs gain a +4 bonus to the DC to break or escape.
+
+Females of this species are larger than males. Males are identical to the typical giant spider 
+
 -----
 **Knowledge (Nature)**
 **DC 13:** These poisonous vermin are easily identifiable from the crimson hourglass shape on their backs.
