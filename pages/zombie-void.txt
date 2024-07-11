@@ -1,5 +1,87 @@
 title:Zombie, Void
-**Void Zombie (CR +1)**[[footnote]] [[[Bestiary 2]]] [[/footnote]]
-A humanoid killed by void death becomes a void zombie. A void zombie is a [[[zombie-fast|fast zombie]]] that gains a secondary "tongue" attack (actually the larval akata's feeding tendril), dealing 1d6 points of damage. A void zombie also gains the following special attack.
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
 
-**Blood Drain (Ex)** If a void zombie hits a living creature with its tongue attack, it drains blood, dealing 2 points of Strength damage before the tongue detaches.
+**Void Zombie Template**
+Void zombies are the animated corpses of dead creatures, forced into foul unlife via necromantic magic like animate dead. While the most commonly encountered zombies are slow and tough, others possess a variety of traits, allowing them to spread disease or move with increased speed.
+
+Void zombies are unthinking automatons, and can do little more than follow orders. When left unattended, zombies tend to mill about in search of living creatures to slaughter and devour. Zombies attack until destroyed, having no regard for their own safety.
+
+Although capable of following orders, void zombies are more often unleashed into an area with no command other than to kill living creatures. As a result, void zombies are often encountered in packs, wandering around places the living frequent, looking for victims. Most zombies are created using animate dead. Such zombies are always of the standard type, unless the creator also casts haste or remove paralysis to create fast zombies, or contagion to create plague zombies.
+
+**Creating a Void Zombie**
+"Void Zombie" is a template that can be added to any corporeal creature, referred to hereafter as the base creature.
+
+**Challenge Rating:** This depends on the creature's new total number of Hit Dice, as follows:
+
+||~ HD||~ CR||
+||1/2|| 1/4||
+||1 ||1/2||
+||2 ||1||
+||3–4||2||
+||5–6||3||
+||7–8||4||
+||9–10||5 ||
+||11–12||6||
+||13–16||7||
+||17–20||8||
+||21–24||9||
+||25–28|| 10||
+
+**Type:** The creature's type changes to [[[undead]]]. It retains any subtype except racial subtypes. It uses all the base creature's statistics and special abilities except as noted here.
+
+**Senses:** Void zombies gain [[[lifesense]]] and lose their original senses.
+
+**Armor Class:** Natural armor is based on the zombie's size:
+
+||~ Void Zombie Size||~ Natural Armor Bonus||
+||Tiny or smaller ||+0||
+||Small|| +1||
+||Medium|| +2||
+||Large ||+3||
+||Huge|| +4||
+||Gargantuan|| +7||
+||Colossal|| +11||
+
+**Hit Dice:** Drop HD gained from class levels (minimum of 1) and change racial HD to d8s. Zombies gain a number of additional HD as noted on the following table.
+
+||~ Void Zombie Size||~ Bonus Hit Dice||
+||Tiny or smaller|| —||
+||Small|| +1 HD||
+||Medium|| +2 HD||
+||Large ||+4 HD||
+||Huge|| +6 HD||
+||Gargantuan|| +8 HD||
+||Colossal|| +10 HD||
+
+**Saves:** Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2.
+
+**Defensive Abilities:** Void zombies lose their defensive abilities and gain all of the qualities and immunities granted by the undead type.
+
+**Speed:** Increase the base creature's land speed by 10 feet.
+
+**Attacks:** A void zombie retains all the natural weapons, manufactured weapon attacks, and weapon proficiencies of the base creature. It also gains a primary slam and a secondary tongue attack that deals damage based on the zombie's size, but as if it were one size category larger than its actual size (see Natural Attacks).
+
+**Special Attacks:** A void zombie retains none of the base creature's special attacks. But gains the following special attack.
+* **Blood Drain (Ex)** If a void zombie hits a living creature with its tongue attack, it drains blood, dealing 2 points of Strength damage before the tongue detaches.
+* **Quick Strikes (Ex):** Whenever a void zombie takes a full-attack action, it can make one additional slam attack at its highest base attack bonus.
+* **Lurch (Ex):** When within a single move of a living creature that it can sense, the zombie loses their staggered quality and can act normally. This causes them to suddenly spring and attack living creatures.
+
+**Abilities:** Str +2, Dex +2. A zombie has no Con or Int score, and its Wis and Cha are a minimum of 10.
+
+**BAB:** A fast zombie's base attack is equal to 3/4 its Hit Dice.
+
+**Skills:** A fast zombie has no skill ranks.
+
+**Feats:** A fast zombie loses all feats possessed by the base creature, and does not gain feats as its Hit Dice increase, but it does gain [[[Toughness]]] as a bonus feat.
+
+**Special Qualities:** A fast zombie loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks.
+-----
+**Sample Void Zombies**
+[[module ListPages category="*" order="title" perPage="250" tags="void-zombie, zombie" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
