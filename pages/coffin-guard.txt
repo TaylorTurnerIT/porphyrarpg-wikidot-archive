@@ -2,24 +2,30 @@ title:Coffin Guard, Half-Giant Ranger 4
 ##purple|**Coffin Guard (CR 3)**##
 [[[Half-giant]]] [[[ranger]]] 4
 Medium [[[humanoid]]] ([[[jotun]]])
-**Init** 11; **Senses** [[[low-light vision]]]; **Notice** 12
+**Init** 11; **Senses** [[[low-light vision]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 15, ff 14
 (+4 armor, +1 Dex)
-**HP** 26 (4d10+4)
+**HP** 34 (4d10+12)
 **Fort** +5, **Ref** +4, **Will** +3; +2 vs. fire; -1 ACP
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
+**Melee** mwk greatsword +8 (3d6+4/19/20) 
+**Ranged** mwk composite longbow (+3 Str) +6 (2d6+3/x3)
+**Special Attacks** favoured enemy +2 (human), scuffle (+2d4, +2 AC)
 **Psi-Like Abilities (CL 4th; manifester check +3)**
 1/day - stomp (R-DC 11)
+**Spells Prepared (CL 1st; caster check +3)**
+1st - [[[adhesive spittle]]] (R-DC 13)
+**Spellcasting Tradition** black (acid, earth, healing, vermin)
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 13, **Con** 12, **Int** 10, **Wis** 15, **Cha** 8
 **Base Atk** +4; **CMB** +8; **CMD** 19
-**Feats** [[[Psionic Talent]]]
-**Skills** [[[Suvivor]]] +4 
+**Feats** [[[Cleave]]], [[[Power Attack]]], [[[Psionic Talent]]], [[[Pushing Assault]]], [[[Toughness]]]
+**Skills** [[[Intimidate]]] +10, [[[Knowledge]]] (geography) +7, [[[Knowledge]]] (local) +7, [[[Perception]]] +9, [[[Stealth]]] +7, [[[Survival]]] +13; -1 AC{
 **Languages** Common, Giant
-**SQ** fire acclimated, naturally psionic, powerful build, survivor
-**Combat Gear** [[[potion of cat's grace]]], [[[potion of cure moderate wounds]]], [[[potion of protective penumbra]]], [[[scroll of animal messenger]]], [[[scroll of longstrider]]]; **Other Gear** mwk chain shirt, mwk composite longbow with 20 arrows, mwk rapiers (2), sunrods (5), 9 gp
+**SQ** combat style (two-handed weapon; [[[Cleave]]]), companion bond, favoured terrain (mountains), fire acclimated, naturally psionic, powerful build, survivor, track +2
+**Combat Gear** [[[potion of cat's grace]]], [[[potion of cure moderate wounds]]], [[[potion of protective penumbra]]], [[[scroll of animal messenger]]], [[[scroll of longstrider]]]; **Other Gear** mwk chain shirt, mwk composite longbow with 20 arrows, mwk greatsword, sunrods (5), spellbook, 9 gp
 
 Only the most trusted of servants are given the position of a vampire's coffin guard. This mortal stands watch over the vampire while his master is resting.
 
