@@ -4,7 +4,10 @@ title:Coffin Guard, Half-Giant Ranger 4
 Medium [[[humanoid]]] ([[[jotun]]])
 **Init** 11; **Senses** [[[low-light vision]]]; **Notice** 12
 ##purple|**__Defense__**##
-; +2 vs. fire
+**AC** 15, ff 14
+(+4 armor, +1 Dex)
+**HP** 26 (4d10+4)
+**Fort** +5, **Ref** +4, **Will** +3; +2 vs. fire; -1 ACP
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
 **Psi-Like Abilities (CL 4th; manifester check +3)**
