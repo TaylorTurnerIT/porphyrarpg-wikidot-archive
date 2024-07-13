@@ -11,9 +11,26 @@ title:Monsters By Type
 [[/module]]
 [[/tab]]
 [[tab Construct]]
-[[module ListPages category="*" order="title" perPage="250" tags="monster +construct" separate="no"]]
+**CR 1**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +construct +cr1" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
+-----
+**CR 2**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +construct +cr2" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 3**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +construct +cr3" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 4**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +construct +cr4" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+
 [[/tab]]
 [[tab Dragon]]
 [[module ListPages category="*" order="title" perPage="250" tags="monster +dragon" separate="no"]]
