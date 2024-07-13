@@ -16,7 +16,7 @@ title:Monsters By Terrain
 [[/module]]
 [[/tab]]
 [[tab Forest]]
-[[module ListPages category="*" order="title" perPage="250" tags="forest" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="forest +cr1" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
