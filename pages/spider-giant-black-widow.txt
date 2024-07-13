@@ -18,7 +18,7 @@ Large [[[vermin]]]
 ##purple|**__Statistics__**##
 **Str** 19, **Dex** 15, **Con** 16, **Int** —, **Wis** 10, **Cha** 2
 **Base Atk** +3; **CMB** +8; **CMD** 20
-**SQ** strong webs
+**SQ** [[[camouflage]]], strong webs
 ##purple|**__Ecology__**##
 **Environment** any
 **Organization** solitary, pair, or colony (3–8)
