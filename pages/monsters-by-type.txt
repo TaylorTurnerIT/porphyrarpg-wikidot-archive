@@ -63,6 +63,32 @@ title:Monsters By Type
 [[/module]]
 [[/tab]]
 [[tab Vermin]]
+**CR 1**
+[[module ListPages category="*" order="title" perPage="250" tags="monster +vermin +cr1" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 2** 
+[[module ListPages category="*" order="title" perPage="250" tags="monster +vermin +cr2" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 3** 
+[[module ListPages category="*" order="title" perPage="250" tags="monster +vermin +cr3" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 4** 
+[[module ListPages category="*" order="title" perPage="250" tags="monster +vermin +cr4" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 5** 
+[[module ListPages category="*" order="title" perPage="250" tags="monster +vermin +cr5" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**All** 
 [[module ListPages category="*" order="title" perPage="250" tags="monster +vermin" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
