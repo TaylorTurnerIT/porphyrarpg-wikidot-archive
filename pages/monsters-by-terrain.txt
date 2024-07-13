@@ -16,7 +16,28 @@ title:Monsters By Terrain
 [[/module]]
 [[/tab]]
 [[tab Forest]]
+**CR 1**
 [[module ListPages category="*" order="title" perPage="250" tags="forest +cr1" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 2**
+[[module ListPages category="*" order="title" perPage="250" tags="forest +cr2" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 3**
+[[module ListPages category="*" order="title" perPage="250" tags="forest +cr3" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 4**
+[[module ListPages category="*" order="title" perPage="250" tags="forest +cr4" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
+**CR 5**
+[[module ListPages category="*" order="title" perPage="250" tags="forest +cr5" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
