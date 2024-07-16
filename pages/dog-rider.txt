@@ -7,7 +7,7 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 **AC** 20, ff 17
 (+5 armor, +3 Dex, +1 shield; +1 size)
 **HP** 35 (4d12+4)
-; +2 vs. fear
+**Fort** +5, **Ref** +3, **Will** +2 ; +2 vs. fear; -1 ACP
 ##purple|**__Offense__**##
 **Speed** 20 ft., climb 20 ft. 
 **Special Attacks** low blow
@@ -20,9 +20,6 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 
 
 
-AC 18, touch 12, flat-footed 15 (+5 armor, +3 Dex, –2 rage, +1 shield, +1 size)
-
-hp 43 (4d12+12)
 
 Fort +8, Ref +5, Will +5; +3 vs. spells and spell-like or supernatural abilities, +2 vs. fear5 A
 
