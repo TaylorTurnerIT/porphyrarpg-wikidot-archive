@@ -8,7 +8,7 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 (+5 armor, +3 Dex, +1 shield; +1 size)
 **HP** 35 (4d12+4)
 **Fort** +5, **Ref** +3, **Will** +2 ; +2 vs. fear; -1 ACP
-**Special Defenses** uncanny dodge
+**Special Defenses** danger sense +1, uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 30 ft., climb 20 ft. 
 **Melee**
@@ -18,7 +18,7 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 **Str** 15, **Dex** 16, **Con** 13, **Int** 10, **Wis** 12, **Cha** 10
 **Base Atk** +4; **CMB** +5; **CMD** 18
 **Skills** [[[Acrobatics]]] +2, [[[Perception]]] +2
-**SQ** fast movement, fearless, keen senses, sure-footed, swift as shadows, weapon familiarity (slings, "halfling")
+**SQ** fast movement, fearless, keen senses, rage powers ([[[auspicious mark]]]], [[[superstition]]])  sure-footed, swift as shadows, weapon familiarity (slings, "halfling")
 **Languages** Common, Halfling
 
 
