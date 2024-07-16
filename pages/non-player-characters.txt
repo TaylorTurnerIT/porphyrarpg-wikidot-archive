@@ -47,7 +47,7 @@ An NPC that is going to mostly be used in skill-based scenarios such as a mercha
 • AC is based on the character’s gear.
 • HP = HD x 4
 • Saves = +1/2 per HD
-• They have one attack bonus if needed at HD / 2. They get no damage bonus
+• Their attack bonus, if needed, is at HD / 2. They get no damage bonus
 • CMB HD/2; CMD (HD/2) + 10
 • They gain one per 2HD usually [[[Skill Focus]]], a General feat or Item Creation feat
 • Skills: any skills you want at HD + 5
