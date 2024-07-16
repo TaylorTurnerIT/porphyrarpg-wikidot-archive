@@ -11,8 +11,9 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 **Special Defenses** danger sense +1, uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 30 ft., climb 20 ft. 
-**Melee**
-**Ranged** 
+**Melee** lance +6 (1d6+2)
+**Ranged** +1 halfling sling staff +8 (1d6+4)
+**Space** 5 ft.; **Reach** 5 ft. (10 ft. with lance)
 **Special Attacks** low blow, rage (11 rounds)
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 16, **Con** 13, **Int** 10, **Wis** 12, **Cha** 10
@@ -20,33 +21,6 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 **Skills** [[[Acrobatics]]] +2, [[[Perception]]] +2
 **SQ** fast movement, fearless, keen senses, rage powers ([[[auspicious mark]]]], [[[superstition]]])  sure-footed, swift as shadows, weapon familiarity (slings, "halfling")
 **Languages** Common, Halfling
-
-
-
-
-
-Fort +8, Ref +5, Will +5; +3 vs. spells and spell-like or supernatural abilities, +2 vs. fear5 A
-
-Defensive Abilities trap sense +1, uncanny dodge
-
-
-Melee lance +9 (1d6+4/×3)
-
-Ranged+1 halfling sling staff +10 (1d6+5/×3)
-
-Space 5 ft.; Reach 5 ft. (10 ft. with lance)
-
-Special Attacks rage (11 rounds/day), rage powers (superstition +3, surprise accuracy +2)
-
-TACTICS
-
-Before Combat The barbarian applies oil of magic weapon.
-
-During Combat The barbarian keeps his distance, pelting enemies with bullets. If ranged attacks fail, he charges with his lance.
-
-Base Statistics When not raging and without magic weapon, the barbarian's statistics are AC 20, touch 14, flat-footed 17; hp 35; Fort +6, Will+3; Melee lance +7 (1d6+2/×3); Ranged mwk halfling sling staff +10 (1d6+2/×3); Str 14, Con 13; CMB +5; Skills Climb +9, Swim +5.
-
-STATISTICS
 
 
 Base Atk +4; CMB +7; CMD 18
