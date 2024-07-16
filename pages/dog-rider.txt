@@ -8,15 +8,19 @@ Medium [[[humanoid]]] ([[[hauflin]]])
 (+5 armor, +3 Dex, +1 shield; +1 size)
 **HP** 35 (4d12+4)
 **Fort** +5, **Ref** +3, **Will** +2 ; +2 vs. fear; -1 ACP
+**Special Defenses** uncanny dodge
 ##purple|**__Offense__**##
-**Speed** 20 ft., climb 20 ft. 
-**Special Attacks** low blow
+**Speed** 30 ft., climb 20 ft. 
+**Melee**
+**Ranged** 
+**Special Attacks** low blow, rage (11 rounds)
 ##purple|**__Statistics__**##
 **Str** 15, **Dex** 16, **Con** 13, **Int** 10, **Wis** 12, **Cha** 10
 **Base Atk** +4; **CMB** +5; **CMD** 18
 **Skills** [[[Acrobatics]]] +2, [[[Perception]]] +2
-**SQ** fearless, keen senses, sure-footed, swift as shadows, weapon familiarity (slings, "halfling")
+**SQ** fast movement, fearless, keen senses, sure-footed, swift as shadows, weapon familiarity (slings, "halfling")
 **Languages** Common, Halfling
+
 
 
 
@@ -25,9 +29,6 @@ Fort +8, Ref +5, Will +5; +3 vs. spells and spell-like or supernatural abilities
 
 Defensive Abilities trap sense +1, uncanny dodge
 
-OFFENSE
-
-Speed 30 ft.
 
 Melee lance +9 (1d6+4/×3)
 
