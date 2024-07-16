@@ -1,0 +1,24 @@
+title:Dealer (5 HD; CR 3)
+##purple|**Dealer (5 HD; CR 3):**  **Init** 10; **AC** 14, ff 12; **HP** 20; **Saves** +2; **Melee** dagger +2 (1d4/19-20)
+
+Skilled NPC
+An NPC that is going to mostly be used in skill-based scenarios such as a merchant, or a wizened sage should be focused on skills. In general, we use these statistics based on the average party level (APL):
+
+• CR = HD - 2
+• Init 10
+• AC is based on the character’s gear.
+• HP = HD x 4
+• Saves = +1/2 per HD
+• They have one attack bonus if needed at HD / 2. They get no damage bonus
+• CMB HD/2; CMD (HD/2) + 10
+• They gain one Skill Focus feat or Item Creation feat per 2 HD
+• Skills: any skills you want at HD + 5
+• Equipment as needed
+
+**Combat Gear** [[[bloodroot poison]]] (2 doses), [[[oil of taggit]]] (2 doses), [[[striped toadstool poison]]] (2 doses); **Other Gear** leather armor, mwk hand crossbow with 10 bolts, mwk dagger, sap, alchemy kit, disguise kit, thief tools
+
+Boon A dealer can provide alchemical substances or poisons costing less than 500 gp at a 10% discount. He can also arrange for PCs to meet a more powerful crime boss or to plant illicit substances on a person or place.
+
+Dealers are purveyors of drugs, toxins, poisons, and all manner of proscribed and questionable alchemical substances. Operating from hidden laboratories and kitchens, they import and concoct their wares to rule the streets through the power of their sweet seduction. (See Drugs and Addiction for a variety of drugs dealers might push.)
+
+Dealers can be used as low-level poisoners and assassins, traveling charlatans or snake-oil salesmen, or even semi-honest alchemists, apothecaries, and street physicians.
