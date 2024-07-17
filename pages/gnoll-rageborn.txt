@@ -18,7 +18,8 @@ Medium [[[humanoid]]] (anubi)
 **Str** 16, **Dex** 12, **Con** 17; **Int** 10, **Wis** 13, **Cha** 8
 **Base Atk** +4; **CMB** +7; **CMD** 18
 **Combat Maneuvers** +2 bull rush, overrun
-**Feats** 1, 3, teamwork
+**Feats** [[[Coordinated Reposition]]], [[[Snapping Jaws]]], [[[Step Up]]]
+**Skills** 
 **SQ** camouflage +4 (desert), fast movement, relentless, stalker ([[[Perception]]], [[[Stealth]]])
 **Languages** Common, Gnoll
 **Combat Gear** [[[potion of cure moderate wounds]]], [[[alchemist fire]]] (3); **Other Gear** +1 breastplate, +1 greataxe, mwk javelins (2), 18 gp
@@ -26,7 +27,7 @@ Medium [[[humanoid]]] (anubi)
 
 
 
-Feats Coordinated Reposition*, Snapping Jaws*, Step Up
+Feats 
 
 Skills Acrobatics +3, Climb +8, Perception +6, Survival +6
 
