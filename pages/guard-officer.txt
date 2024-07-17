@@ -17,24 +17,13 @@ Medium [[[humanoid]]] ([[[planar]]])
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 13, **Con** 17, **Int** 12, **Wis** 10, **Cha** 10
 **Base Atk** +4; **CMB** +7; **CMD** 18
-**Feats** 
-**Skills** [[[Deception]]] +2, [[[Disable Device]]] +2
+**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Deception]]] +2, [[[Disable Device]]] +2, [[[Intimidate]]] +10, [[[Perception]]] +10
 **SQ** deceitful skills, defensive powers ([[[bulwark]]], [[[halting blow]]]), underworld guide
 **Languages** Abyssal, Common, Ignan
 **Combat Gear** [[[potion of cure light wounds]]]; **Other Gear** mwk full plate, +1 guisarme, javelin, nets (2), sap
-
-
-
-Feats Combat Reflexes, Dazzling Display, Exotic Weapon Proficiency (net), Skill Focus (Intimidate), Weapon Focus (guisarme), Weapon Specialization (guisarme)
-
-Skills Intimidate +11, Perception +3, Ride +2, Sense Motive +2
-
-Languages Common
-
-SQ armor training 1
-
-
-Boon A guard officer can alert the PCs to local customs, traditions, tricks, and suspicious activity, granting a +2 bonus for 24 hours on opposed Perception and Sense Motive checks within the city. She can also arrange a meeting with a watch captain for the PCs.
+-----
+**Boon** A guard officer can alert the PCs to local customs, traditions, tricks, and suspicious activity, granting a +2 bonus for 24 hours on opposed Perception and Sense Motive checks within the city. She can also arrange a meeting with a watch captain for the PCs.
 
 Guard officers supervise guards in their duties and respond to major disturbances, using their grim demeanors and skill at arms to quell conflict. They coordinate well in battle with the guards under their command, rounding up troublemakers and preventing their escape.
 
