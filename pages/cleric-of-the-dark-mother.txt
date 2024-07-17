@@ -2,12 +2,13 @@ title:Cleric Of The Dark Mother, Karza Drow Cleric 4
 ##purple|**Cleric of the Dark Mother (CR 3)**##
 Karza [[[Drow]]] [[[Cleric]]] 3
 Medium [[[humanoid]]] (elven)
-**Init** 11; **Senses** [[[darkvision]]]; **Notice** 13
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 15
 ##purple|**__Defense__**##
 **AC** 11, ff 10; **SR** 11
 (+1 Dex)
 ; +2 vs. enchantment
 **Immune** sleep
+**Weakness** [[[light blindness]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Spell-Like Abilities (CL 4; caster check +4)**
@@ -15,25 +16,12 @@ Medium [[[humanoid]]] (elven)
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 13, **Con** 12, **Int** 12, **Wis** 17, **Cha** 10
 **Skills** [[[Perception]]] +2
+**Languages** Elven, Undercommon
 **SQ** keen senses, poison use
 
 
 
-Spell-Like Abilities (Sp; Cha): You can cast ghost sound, blend, and spider climb, once each per day.
-Light Blindness: Abrupt exposure to bright light blinds you for 1 round; on subsequent rounds, you are dazzled as long as they remain in the affected area.
-Languages: You begin play speaking Elven and Undercommon. Karza with high Intelligence scores can choose from the following languages: Abyssal, Aklo, Aquan, Common, Draconic, Gnome, Goblin, or Orc.
 
-DROW NOBLECR 3
-
-XP 800
-
-Female drow noble cleric 3
-
-CE Medium humanoid (elf)
-
-Init +3; Senses darkvision 120 ft.; Perception +5
-
-DEFENSE
 
 AC 21, touch 13, flat-footed 18 (+6 armor, +3 Dex, +2 shield)
 
