@@ -1,21 +1,28 @@
 title:Cleric Of The Dark Mother, Karza Drow Cleric 4
 ##purple|**Cleric of the Dark Mother (CR 3)**##
-Karza [[[Drow]]] [[[Cleric]]] 3
+Karza [[[drow]]] [[[cleric]]] 3
 Medium [[[humanoid]]] (elven)
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 15
 ##purple|**__Defense__**##
 **AC** 17, ff 16; **SR** 17
 (+6 armor, +1 Dex)
 **HP** 25 (4d8+4)
-**Fort** +5, **Ref** +2, **Will** +5; +2 vs. enchantment
+**Fort** +5, **Ref** +2, **Will** +5; +2 vs. enchantment, +2 vs. mind
 **Immune** sleep
 **Weakness** [[[light blindness]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft.
 **Melee** mwk heavy flail +5 (1d10+1)
 **Ranged** hand crossbow +4 (1d4/19-20 plus poison)
-**Spell-Like Abilities (CL 4; caster check +4)**
+**Special Attacks** channel negative energy (6/day; 2d6; W-DC 15)
+**Domain Spell-Like Abilities (CL 4th; caster check +7)**
+6/day - touch of darkness
+**Spell-Like Abilities (CL 4th; caster check +4)**
 1/day - [[[ghost sound]]] (Wd-DC 10), [[[blend]]], [[[spider climb]]]
+**Spells Prepared (CL 4th; caster check +7)
+2nd - 
+1st - 
+0th - 
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 13, **Con** 12, **Int** 12, **Wis** 17, **Cha** 10
 **Base Atk** +3; **CMB** +4; **CMD** 15
@@ -24,17 +31,6 @@ Medium [[[humanoid]]] (elven)
 **SQ** keen senses, poison use
 
 
-Special Attacks bleeding touch (6/day), channel negative energy (4/day, 2d6, DC 12), touch of chaos (6/day)
-
-Spell-Like Abilities (CL 3rd)
-
-Constant—detect magic
-
-At will—dancing lights, deeper darkness, faerie fire, feather fall, levitate
-
-1/day—divine favor, dispel magic, suggestion (DC 14)
-
-Spells Prepared (CL 3rd)
 
 2nd—death knellD (DC 15), hold person (DC 15), silence (DC 15)
 
