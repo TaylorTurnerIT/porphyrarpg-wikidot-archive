@@ -4,8 +4,8 @@ title:Investigator Wizard, Kriper Wizard (Diviner) 4
 Medium [[[humanoid]]] (insectoid)
 **Init** 19; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 11
 ##purple|**__Defense__**##
-**AC** 15, ff 12
-(+3 Dex, +2 natural) 
+**AC** 16, ff 13
+(+1 deflection, +3 Dex, +2 natural) 
 **HP** 20 (4d6+4)
 **Fort** +2, **Ref** +4, **Will** +5
 **Defensive Abilities** forewarned +2
@@ -27,22 +27,9 @@ Medium [[[humanoid]]] (insectoid)
 **Str** 8, **Dex** 16, **Con** 13, **Int** 17, **Wis** 12, **Cha** 10
 **Base Atk** +2; **CMB** +1; **CMD** 14
 **Feats** [[[Combat Casting]]], [[[Improved Initiative]]], [[[Scribe Scroll]]]
-**SQ** magic bond (club), magic discovery (superior bonded object)
+**SQ** magic bond (ring of deflection +1), magic discovery (superior bonded object)
+**Skills** [[[Diplomacy]]] +4, [[[Knowledge]]] (arcana) +10, [[[Knowledge]]] (local) +10, [[[Knowledge]]] (history) +10, [[[Spellcraft]]] +10
 **Languages** Common, Draconic, Goblin, Kripar, Undercommon
-
-**Skills** [[[Diplomacy]]] +
-
-
-Skills Diplomacy +4, Intimidate +4, Knowledge (arcana, local) +10, Knowledge (geography, history, nobility, religion) +8, Perception +5, Sense Motive +5, Spellcraft +11
-
-Class Skills
-The wizard’s class skills are Autohypnosis (Wis), Knowledge (all) (Int), Linguistics (Int), Profession (Wis), Scrutiny (Int/Wis), Spellcraft (Int), and Use Magic Device (Cha).
-Skill Ranks per Level: 2 + Int modifier.
-
-Languages Common, Draconic, Dwarven, Elven, Orc
-
-SQ arcane bond (ring of protection +1), forewarned
-
-Combat Gearpotion of cure moderate wounds, scroll of detect thoughts, scroll of knock, scroll of locate object, scrolls of sleep (2), wand of color spray (20 charges); Other Gear club, light crossbow with 20 bolts, ring of protection +1, manacles, spellbook, 125 gp
+**Combat Gear** [[[potion of cure moderate wounds]]], [[[scroll of detect thoughts]]], [[[scroll of knock]]], [[[scroll of locate object]]], [[[scroll of sleep]]] (2), [[[wand of color spray]]]; **Other Gear** club, light crossbow with 20 bolts, [[[ring of deflection +1]]], manacles, spellbook, 125 gp
 
 The investigator mage works with city guards to investigate crimes.
