@@ -1,38 +1,11 @@
 title:Falconer (5 HD; CR 3)
-##purple|**Falconer (5 HD; CR 3)**:##
+##purple|**Falconer (5 HD; CR 3)**:## **Init** 10; **AC** 15, ff 14; **HP** 20; **Saves** +2; **Melee** mwk short sword +2 (1d6/19-20); **Ranged** mwk light crossbow +2 (1d8/19-20); 
 
 
-• CR = HD - 2
-• Init 10
-• AC is based on the character’s gear.
-• HP = HD x 4
-• Saves = +1/2 per HD
-• Their attack bonus, if needed, is at HD / 2. They get no damage bonus
 • CMB HD/2; CMD (HD/2) + 10
 • They gain one per 2HD usually Skill Focus, a General feat or Item Creation feat
 • Skills: any skills you want at HD + 5
 • Equipment as needed
-
-
-FALCONERCR 3
-
-XP 800
-
-Human aristocrat 5
-
-CG Medium humanoid (human)
-
-Init +1; Senses Perception +10
-
-DEFENSE
-
-AC 15, touch 11, flat-footed 14 (+4 armor, +1 Dex)
-
-hp 17 (5d8–5)
-
-Fort +0, Ref +4, Will +3
-
-OFFENSE
 
 Speed 30 ft.
 
