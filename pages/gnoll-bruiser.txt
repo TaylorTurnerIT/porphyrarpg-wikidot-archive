@@ -4,33 +4,24 @@ Gnoll [[[fighter]]] 2, [[[rogue]]] 2
 Medium [[[humanoid]]] (anubi)
 **Init** 12; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 14, ff 12
+(+2 Dex, +2 natural)
+**HP** 32 (4 HD; 2d10 + 2d8 + 8) 
+**Fort** +5; **Ref** +5; **Will** +4
+
 ##purple|**__Offense__**##
+**Speed** 30 ft. 
+**Melee** bite +7 (1d3+4)
 ##purple|**__Statistics__**##
 **Str** 19, **Dex** 14, **Con** 15, **Int** 10, **Wis** 12, **Cha** 8
 **Base Atk** +3; **CMB** +7; **CMD** 19
+**Combat Maneuvers** +2 bull rush, overrun
+**SQ** camouflage (desert) +4, relentless, stalker ([[[Perception]]], [[[Stealth]]])
+**Languages** Common, Gnoll
+**Combat Gear** [[[potion of cure light wounds]]] (2), [[[alchemist fire]]] (2), [[[tanglefoot bag]]] (2); **Other Gear** greatclub, javelins (5), [[[daredevil boots]]]]
 
+These massive gnolls pound enemies into submission.
 
-
-Humanoid: You are a humanoid of the anubi subtype.
-Medium: You are a Medium humanoid with no penalty or bonus due to size.
-Speed: You have a basic speed of 30 ft.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Bite: You like tear your opponents apart with your teeth. You possess a primary bite attack that deals 1d3 points of piercing damage.
-Camouflage: With your sandy, dappled fur, you gain a +4 competence bonus to Stealth checks while in the desert.
-Natural Armor: Your hide is remarkably tough, granting you a +2 natural armor bonus.
-Relentless: You gain a +2 racial bonus to your CMB overrun and bull rush opponents.
-Stalker: You are consummate hunter of the deep desert, and always have Perception and Stealth as class skills.
-Standard Languages: You begin play speaking Common and Gnoll. With a high intelligence score you may choose from Auran, Ignan, Old Porphyran, Sphinx, and Terran.
-
-GNOLL BRUISERCR 3
-
-XP 800
-
-Gnoll fighter 1/rogue 1
-
-CE Medium humanoid (gnoll)
-
-Init +2; Senses darkvision 60 ft.; Perception +5
 
 DEFENSE
 
@@ -66,7 +57,3 @@ Skills Acrobatics +9, Perception +5, Survival +8
 Languages Gnoll
 
 SQ trapfinding +1
-
-Combat Gear potions of cure light wounds (2), alchemist's fire (2), tanglefoot bags (2); Other Gear greatclub, javelins (5), daredevil boots
-
-These massive gnolls pound enemies into submission.
