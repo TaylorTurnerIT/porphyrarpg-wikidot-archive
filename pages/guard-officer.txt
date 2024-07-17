@@ -1,18 +1,23 @@
-title:Guard Officer
+title:Guard Officer, Tiefling Stalwart Defender 4
 ##purple|**Guard Officer (CR 3)**##
 Tiefling (pitborn) [[[stalwart defender]]] 4
 Medium [[[humanoid]]] ([[[planar]]])
 **Init** 13; **Senses** [[[darkvision]]]; **Notice** 10
 ##purple|**__Defense__**##
-; +2 vs. traps and hazards
+**AC** 21, ff 20
+(+9 armor, +1 Dex, +1 stalwart defender)
+**HP** 43 (4d12+12)
+**Fort** +7, **Ref** +2, **Will** +4; +2 vs. traps and hazards
 **Resist** acid 5, cold 5, fire 5
+**DR** 2/ - ; **Defensive Abilities** defensive stance (13 rounds), uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
 
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 13, **Con** 17, **Int** 12, **Wis** 10, **Cha** 10
+**Base Atk** +4; **CMB** +7; **CMD** 18
 **Skills** [[[Deception]]] +2, [[[Disable Device]]] +2
-**SQ** deceitful skills, underworld guide
+**SQ** deceitful skills, defensive powers ([[[bulwark]]], [[[halting blow]]]), underworld guide
 **Languages** Abyssal, Common, Ignan
 **Combat Gear** [[[potion of cure light wounds]]]; **Other Gear** mwk full plate, +1 guisarme, javelin, nets (2), sap
 
