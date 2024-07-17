@@ -4,42 +4,25 @@ Karza [[[Drow]]] [[[Cleric]]] 3
 Medium [[[humanoid]]] (elven)
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 15
 ##purple|**__Defense__**##
-**AC** 11, ff 10; **SR** 11
-(+1 Dex)
-; +2 vs. enchantment
+**AC** 17, ff 16; **SR** 17
+(+6 armor, +1 Dex)
+**HP** 25 (4d8+4)
+**Fort** +5, **Ref** +2, **Will** +5; +2 vs. enchantment
 **Immune** sleep
 **Weakness** [[[light blindness]]]
 ##purple|**__Offense__**##
 **Speed** 30 ft.
+**Melee** mwk heavy flail +5 (1d10+1)
+**Ranged** hand crossbow +4 (1d4/19-20 plus poison)
 **Spell-Like Abilities (CL 4; caster check +4)**
 1/day - [[[ghost sound]]] (Wd-DC 10), [[[blend]]], [[[spider climb]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 13, **Con** 12, **Int** 12, **Wis** 17, **Cha** 10
+**Base Atk** +3; **CMB** +4; **CMD** 15
 **Skills** [[[Perception]]] +2
 **Languages** Elven, Undercommon
 **SQ** keen senses, poison use
 
-
-
-
-
-AC 21, touch 13, flat-footed 18 (+6 armor, +3 Dex, +2 shield)
-
-hp 20 (3d8+3)
-
-Fort +4, Ref +4, Will +6; +2 vs. enchantment
-
-Immune sleep; SR 14
-
-Weaknesses light blindness
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee mwk rapier +4 (1d6+1/18–20)
-
-Ranged hand crossbow +5 (1d4/19–20plus poison)
 
 Special Attacks bleeding touch (6/day), channel negative energy (4/day, 2d6, DC 12), touch of chaos (6/day)
 
