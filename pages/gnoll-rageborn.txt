@@ -4,50 +4,27 @@ Gnoll [[[barbarian]]] ([[[pack rager]]]) 4
 Medium [[[humanoid]]] (anubi)
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
-**AC** 19, ff 18
-(+6 armor, +1 Dex, +2 natural)
-**HP** (4d12+12)
+**AC** 20, ff 18
+(+7 armor, +1 Dex, +2 natural)
+**HP** 31 (4d12+12)
 **Fort** +7, **Ref** +2, **Will** +2
+**Defensive Abilities** danger sense +1, uncanny dodge
 ##purple|**__Offense__**##
-**Speed** 30 ft. 
-**Melee** bite +7 (1d3+3)
+**Speed** 40 ft. 
+**Melee** +1 battleaxe +8 (1d8+4/x3), bite +2 (1d3+1)
+**Ranged** mwk javelin +6 (1d6+3)
+**Special Attacks** rage (13 rounds)
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 12, **Con** 17; **Int** 10, **Wis** 13, **Cha** 8
 **Base Atk** +4; **CMB** +7; **CMD** 18
 **Combat Maneuvers** +2 bull rush, overrun
-**SQ** camouflage +4 (desert), relentless, stalker ([[[Perception]]], [[[Stealth]]])
+**Feats** 1, 3, teamwork
+**SQ** camouflage +4 (desert), fast movement, relentless, stalker ([[[Perception]]], [[[Stealth]]])
 **Languages** Common, Gnoll
-**Combat Gear** [[[potion of cure moderate wounds]]], [[[alchemist fire]]] (3); **Other Gear** mwk breastplate, mwk greataxe, mwk javelins (2), 18 gp
+**Combat Gear** [[[potion of cure moderate wounds]]], [[[alchemist fire]]] (3); **Other Gear** +1 breastplate, +1 greataxe, mwk javelins (2), 18 gp
 
 
 
-AC 16, touch 9, flat-footed 15 (+6 armor, +1 Dex, +1 natural, –2 rage)
-
-hp 49 (4 HD; 2d8+2d12+22)
-
-Fort +11, Ref +1, Will +3
-
-Defensive Abilities uncanny dodge
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk greataxe +10 (1d12+9/×3), bite +4 (1d6+3) or bite +9 (1d6+9)
-
-Ranged mwk javelin +5 (1d6+6)
-
-Special Attacks rage (9 rounds/day)
-
-TACTICS
-
-Base Statistics When he's not raging, the barbarian's statistics are AC 18, touch 11, flat-footed 17; hp 41; Fort +9, Will +1; Melee mwk greataxe +8 (1d12+6/×3), bite +7 (1d6+6); Str 19, Con 16; CMB +7, CMD 18; Skills Climb +6.
-
-STATISTICS
-
-Str 23, Dex 13, Con 20, Int 8, Wis 12, Cha 6
-
-Base Atk +3; CMB +9; CMD 18
 
 Feats Coordinated Reposition*, Snapping Jaws*, Step Up
 
