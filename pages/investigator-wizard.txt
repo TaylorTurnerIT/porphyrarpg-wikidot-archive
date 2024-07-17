@@ -1,0 +1,81 @@
+title:Investigator Wizard
+Kripar Racial Characteristics
+Kripar are defined by their class levels—they do not possess racial Hit Dice. As a kripar, you possess the following racial characteristics.
+
++2 Wisdom, +2 Dexterity, -2 Charisma: You are lithe and quick, and fiercely observant of the world around them; they are also solitary by nature and mistrustful of others.
+Insectoid: You are a humanoid creature with the insectoid subtype.
+Medium: You are a Medium creature and have no bonuses or penalties due to size.
+Slow Speed: You have a base speed of 20 feet.
+Darkvision: You can see in areas of low-light and darkness without penalty.
+Scent: You possess the scent special ability.
+Light Sensitivity: You are dazzled as long as you remain in an area of bright light.
+Body Retraction (Sp): Through agonizing contortions and compression of skin-plates and organs, you can use reduce person 1/day, only on themselves.
+Chitin: Your articulated skin-plates of give you a natural armor bonus of +2.
+*Claws: You possess needle-like fingernails that you can use as a primary attack which deals 1d4 damage.
+Languages: Kripar begin play speaking Kripar and Undercommon. Characters with high intelligence can choose languages from the following list: Common, Draconic, Undercommon, and Goblin.
+
+INVESTIGATOR WIZARDCR 3
+
+XP 800
+
+Human diviner 4
+
+LN Medium humanoid (human)
+
+Init +8; Senses Perception +5
+
+DEFENSE
+
+AC 18, touch 14, flat-footed 15 (+4 armor, +1 deflection, +2 Dex, +1 dodge)
+
+hp 22 (4d6+6)
+
+Fort +2, Ref +3, Will +5
+
+OFFENSE
+
+Speed 30 ft.
+
+Melee club +1 (1d6–1)
+
+Ranged light crossbow +4 (1d8/19–20)
+
+Arcane School Spell-Like Abilities (CL 4th; concentration +8)
+
+7/day—diviner's fortune (+2)
+
+Diviner Spells Prepared (CL 4th; concentration +8)
+
+2nd—cat's grace, detect thoughts (DC 16), web (2, DC 16)
+
+1st—comprehend languages, feather fall, mage armor, magic missile (2)
+
+0 (at will)—dancing lights, detect magic, detect poison, message
+
+Opposition Schools illusion, necromancy
+
+TACTICS
+
+Before Combat The wizard casts mage armor.
+
+During Combat If surprised, the wizard uses forewarned to cast cat's grace in the surprise round. He uses web, color spray, or sleep against targets he intends to capture.
+
+Base Statistics Without mage armor, the wizard's statistics are AC 14, touch 14, flat-footed 11.
+
+STATISTICS
+
+Str 8, Dex 14, Con 13, Int 18, Wis 12, Cha 10
+
+Base Atk +2; CMB +1; CMD 15
+
+Feats Combat Casting, Dodge, Improved Initiative, Scribe Scroll
+
+Skills Diplomacy +4, Intimidate +4, Knowledge (arcana, local) +10, Knowledge (geography, history, nobility, religion) +8, Perception +5, Sense Motive +5, Spellcraft +11
+
+Languages Common, Draconic, Dwarven, Elven, Orc
+
+SQ arcane bond (ring of protection +1), forewarned
+
+Combat Gearpotion of cure moderate wounds, scroll of detect thoughts, scroll of knock, scroll of locate object, scrolls of sleep (2), wand of color spray (20 charges); Other Gear club, light crossbow with 20 bolts, ring of protection +1, manacles, spellbook, 125 gp
+
+The investigator mage works with city guards to investigate crimes.
