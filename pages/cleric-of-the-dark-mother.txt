@@ -1,0 +1,82 @@
+title:Cleric Of The Dark Mother, Karza Drow Cleric 4
+Karza Drow Racial Characteristics
+Karza drow are defined by their class levels—they do not possess racial Hit Dice. As a karza drow, you possess the following racial characteristics.
+
++2 Strength, +2 Charisma, –2 Intelligence: You are robust and imposing but emulate an insectile intellect.
+Elf: You are a humanoid with the elven subtype.
+Medium: You are a Medium creature and receive no bonuses or penalties due to your size.
+Normal Speed You have a base speed of 30 feet.
+Darkvision: You can see in areas of low-light and darkness without penalty.
+Drow Immunities: You are immune to sleep effects and gain a +2 racial bonus on saving throws against enchantment.
+Keen Senses: You gain a +2 racial bonus on Perception checks.
+Poison Use: You are skilled in the use of poison and never risk accidentally poisoning yourself.
+Spell Resistance: You possess spell resistance equal to 10 + 1/2 your Hit Dice.
+Spell-Like Abilities (Sp; Cha): You can cast ghost sound, blend, and spider climb, once each per day.
+Light Blindness: Abrupt exposure to bright light blinds you for 1 round; on subsequent rounds, you are dazzled as long as they remain in the affected area.
+Languages: You begin play speaking Elven and Undercommon. Karza with high Intelligence scores can choose from the following languages: Abyssal, Aklo, Aquan, Common, Draconic, Gnome, Goblin, or Orc.
+
+DROW NOBLECR 3
+
+XP 800
+
+Female drow noble cleric 3
+
+CE Medium humanoid (elf)
+
+Init +3; Senses darkvision 120 ft.; Perception +5
+
+DEFENSE
+
+AC 21, touch 13, flat-footed 18 (+6 armor, +3 Dex, +2 shield)
+
+hp 20 (3d8+3)
+
+Fort +4, Ref +4, Will +6; +2 vs. enchantment
+
+Immune sleep; SR 14
+
+Weaknesses light blindness
+
+OFFENSE
+
+Speed 20 ft.
+
+Melee mwk rapier +4 (1d6+1/18–20)
+
+Ranged hand crossbow +5 (1d4/19–20plus poison)
+
+Special Attacks bleeding touch (6/day), channel negative energy (4/day, 2d6, DC 12), touch of chaos (6/day)
+
+Spell-Like Abilities (CL 3rd)
+
+Constant—detect magic
+
+At will—dancing lights, deeper darkness, faerie fire, feather fall, levitate
+
+1/day—divine favor, dispel magic, suggestion (DC 14)
+
+Spells Prepared (CL 3rd)
+
+2nd—death knellD (DC 15), hold person (DC 15), silence (DC 15)
+
+1st—bless, cause fear (DC 14), cure light wounds, protection from lawD
+
+0—bleed (DC 13), detect poison, read magic, resistance
+
+D domain spell; Domains Chaos, Death
+
+STATISTICS
+
+Str 12, Dex 17, Con 12, Int 10, Wis 17, Cha 12
+
+Base Atk +2; CMB +3; CMD 16
+
+Feats Channel Smite, Weapon Finesse
+
+Skills Knowledge (religion) +6, Sense Motive +9, Spellcraft +6; Racial Modifiers +2 Perception
+
+Languages Elven, Undercommon
+
+SQ poison use
+
+Gear masterwork breastplate, heavy steel shield, masterwork rapier, drow poison (4), potion of invisibility, scroll of dispel magic, wand of cure light wounds (CL 1st, 20 charges), 400 gp
