@@ -7,11 +7,11 @@ Medium [[[humanoid]]] (anubi)
 **AC** 20, ff 18
 (+7 armor, +1 Dex, +2 natural)
 **HP** 31 (4d12+12)
-**Fort** +7, **Ref** +2, **Will** +2
+**Fort** +7, **Ref** -1, **Will** +2; -3 ACP
 **Defensive Abilities** danger sense +1, uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 40 ft. 
-**Melee** +1 battleaxe +8 (1d8+4/x3), bite +2 (1d3+1)
+**Melee** +1 battleaxe +8 (1d8+4/x3), bite +7 (1d6+3)
 **Ranged** mwk javelin +6 (1d6+3)
 **Special Attacks** rage (13 rounds)
 ##purple|**__Statistics__**##
@@ -19,18 +19,7 @@ Medium [[[humanoid]]] (anubi)
 **Base Atk** +4; **CMB** +7; **CMD** 18
 **Combat Maneuvers** +2 bull rush, overrun
 **Feats** [[[Coordinated Reposition]]], [[[Snapping Jaws]]], [[[Step Up]]]
-**Skills** 
+**Skills** [[[Acrobatics]]] +5, [[[Athletics]]] +7, [[[Perception]]] +8, [[[Survival]]] +8; -3 ACP
 **SQ** camouflage +4 (desert), fast movement, relentless, stalker ([[[Perception]]], [[[Stealth]]])
 **Languages** Common, Gnoll
 **Combat Gear** [[[potion of cure moderate wounds]]], [[[alchemist fire]]] (3); **Other Gear** +1 breastplate, +1 greataxe, mwk javelins (2), 18 gp
-
-
-
-
-Feats 
-
-Skills Acrobatics +3, Climb +8, Perception +6, Survival +6
-
-Languages Gnoll
-
-SQ fast movement
