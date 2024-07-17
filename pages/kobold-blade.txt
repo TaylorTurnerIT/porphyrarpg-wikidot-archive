@@ -2,65 +2,24 @@ title:Kobold Blade, Kobold Fighter 4
 ##purple|**Kobold Blade (CR 3)**##
 Kobold fighter 4
 Small [[[humanoid]]] ([[[reptilian]]])
-**Init** 14; **Senses** [[[darkvision]]]; **Notice** 11
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 10
 ##purple|**__Defense__**##
-**AC** 15, ff 11
-(+4 Dex, +1 natural)
-**HP** 34 1(4d10+8)
-
+**AC** 21, ff 17
+(+6 armor, +4 Dex, +1 natural)
+**HP** 34 (4d10+8)
+**Fort** +6, **Ref** +5, **Will** +5 ; +1 vs. fear; -1 ACP
+**Defensive Abilities** bravery +1
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-**Special Attacks** kneecapper
+**Melee** mwk rapier +10 (1d4/19-20)
+**Ranged** mwk light crossbow +9 (1d6/19-20)
+**Special Attacks** kneecapper, marital training, stamina (6)
 ##purple|**__Statistics__**##
-**Str** 6, **Dex** 19, **Con** 14, **Init** 10, **Wis** 13, **Cha** 14
-**Combat Maneuvers** +4 trip
-**Feats** [[[Weapon Finesse]]]
-**SQ** stalker ([[[Perception]]], [[[Stealth]]]), swarming, swift as shadows
+**Str** 6, **Dex** 19, **Con** 14, **Init** 13, **Wis** 10, **Cha** 14
+**Base Atk** +4; **CMB** +1; **CMD** 15
+**Combat Maneuvers** +2 dirty trick, +4 trip
+**Feats** [[[Combat Expertise]]], [[[Improved Dirty Trick]]], [[[Weapon Finesse]]], [[[Weapon Focus]]] (light blades), [[[Weapon Specialization]]] (light blades)
+**Skills** [[[Intimidate]]] +9, [[[Knowledge]]] (dungeoneering) +8, [[[Perception]]] +7, [[[Profession]]] (minor) +7, [[[Stealth]]] +15
+**SQ** armor training 1, stalker ([[[Perception]]], [[[Stealth]]]), swarming, swift as shadows
 **Languages** Common, Draconic
 **Combat Gear** [[[elixir of fire breath]]], [[[potion of cure moderate wounds]]]; **Other Gear** mwk breastplate, mwk light crossbow with 10 bolts, mwk rapier
-
-
-
-KOBOLD BLADECR 3
-
-XP 800
-
-Kobold fighter 4
-
-LE Small humanoid (reptilian)
-
-Init +4; Senses darkvision 60 ft.; Perception +2
-
-DEFENSE
-
-AC 22, touch 15, flat-footed 18 (+6 armor, +4 Dex, +1 natural, +1 size)
-
-hp 30 (4d10+4)
-
-Fort +4, Ref +5, Will +1 (+1 vs. fear)
-
-Defensive Abilities bravery +1
-
-Weaknesses light sensitivity
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee mwk rapier +11 (1d4+2/18–20)
-
-Ranged mwk light crossbow +10 (1d6/19–20)
-
-STATISTICS
-
-Str 10, Dex 18, Con 10, Int 13, Wis 10, Cha 8
-
-Base Atk +4; CMB +3 (+5 dirty trick); CMD 17 (19 vs. dirty trick)
-
-Feats Combat Expertise, Improved Dirty Trick, Weapon Finesse, Weapon Focus (rapier), Weapon Specialization (rapier)
-
-Skills Craft (trapmaking) +3, Intimidate +6, Knowledge (dungeoneering) +8, Perception +2, Profession (miner) +2, Stealth +13
-
-Languages Common, Draconic
-
-SQ armor training 1, crafty
