@@ -2,66 +2,42 @@ title:Investigator Wizard, Kriper Wizard (Diviner) 4
 ##purple|**Investigator Wizard (CR 4)**##
 [[[Kripar]]] [[[wizard]]] (diviner) 4
 Medium [[[humanoid]]] (insectoid)
-**Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 11
+**Init** 19; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 11
 ##purple|**__Defense__**##
 **AC** 15, ff 12
 (+3 Dex, +2 natural) 
 **HP** 20 (4d6+4)
 **Fort** +2, **Ref** +4, **Will** +5
+**Defensive Abilities** forewarned +2
 **Weakness** [[[light sensitivity]]]
 ##purple|**__Offense__**##
 **Speed** 20 ft. 
 **Melee** claws +1 (1d4-1) or mwk club +2 (1d6-1)
 **Ranged** light crossbow +4 (1d8/19–20)
-**Spell-Like Abilities (CL 4; caster check +4)**
+**School Spell-Like Abilities (CL 4th; caster check +9)**
+6/day - diviner's fortune
+**Spell-Like Abilities (CL 4th; caster check +6)**
 1/day - [[[reduce person]]] (self only)
-**Spells Prepared (CL 4th; caster check +7)**
-2nd - 4
-1st - 5
-0th (at will) - 4 
+**Spells Prepared (CL 4th; caster check +9)**
+2nd - [[[detect thoughts]]] (W-DC 15), [[[follow creature]]], [[[residual tracking]]], [[[share memory]]] (W-DC 15)
+1st - [[[assess ability]]] (W-DC 14), [[[identify]]], [[[object loresight]]], [[[pathfinder]]], [[[read the forbidden]]]
+0th (at will) - [[[detect magic]]], [[[guidance]]], [[[know direction]]], [[[read magic]]]
 **School** divination; **Restricted** evocation, transmutation
 ##purple|**__Statistics__**##
 **Str** 8, **Dex** 16, **Con** 13, **Int** 17, **Wis** 12, **Cha** 10
 **Base Atk** +2; **CMB** +1; **CMD** 14
-**Feats** [[[Scribe Scroll]]]
+**Feats** [[[Combat Casting]]], [[[Improved Initiative]]], [[[Scribe Scroll]]]
 **SQ** magic bond (club), magic discovery (superior bonded object)
 **Languages** Common, Draconic, Goblin, Kripar, Undercommon
 
+**Skills** [[[Diplomacy]]] +
 
-
-
-
-Arcane School Spell-Like Abilities (CL 4th; concentration +8)
-
-7/day—diviner's fortune (+2)
-
-Diviner Spells Prepared (CL 4th; concentration +8)
-
-2nd—cat's grace, detect thoughts (DC 16), web (2, DC 16)
-
-1st—comprehend languages, feather fall, mage armor, magic missile (2)
-
-0 (at will)—dancing lights, detect magic, detect poison, message
-
-Opposition Schools illusion, necromancy
-
-TACTICS
-
-Before Combat The wizard casts mage armor.
-
-During Combat If surprised, the wizard uses forewarned to cast cat's grace in the surprise round. He uses web, color spray, or sleep against targets he intends to capture.
-
-Base Statistics Without mage armor, the wizard's statistics are AC 14, touch 14, flat-footed 11.
-
-STATISTICS
-
-Str 8, Dex 14, Con 13, Int 18, Wis 12, Cha 10
-
-Base Atk +2; CMB +1; CMD 15
-
-Feats Combat Casting, Dodge, Improved Initiative, Scribe Scroll
 
 Skills Diplomacy +4, Intimidate +4, Knowledge (arcana, local) +10, Knowledge (geography, history, nobility, religion) +8, Perception +5, Sense Motive +5, Spellcraft +11
+
+Class Skills
+The wizard’s class skills are Autohypnosis (Wis), Knowledge (all) (Int), Linguistics (Int), Profession (Wis), Scrutiny (Int/Wis), Spellcraft (Int), and Use Magic Device (Cha).
+Skill Ranks per Level: 2 + Int modifier.
 
 Languages Common, Draconic, Dwarven, Elven, Orc
 
