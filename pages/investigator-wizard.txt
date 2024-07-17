@@ -6,45 +6,30 @@ Medium [[[humanoid]]] (insectoid)
 ##purple|**__Defense__**##
 **AC** 15, ff 12
 (+3 Dex, +2 natural) 
+**HP** 20 (4d6+4)
+**Fort** +2, **Ref** +4, **Will** +5
 **Weakness** [[[light sensitivity]]]
 ##purple|**__Offense__**##
 **Speed** 20 ft. 
-**Melee** claws +1 (1d4-1)
-**Spell-Like Abilities (CL 4; caster check +7)**
+**Melee** claws +1 (1d4-1) or mwk club +2 (1d6-1)
+**Ranged** light crossbow +4 (1d8/19–20)
+**Spell-Like Abilities (CL 4; caster check +4)**
 1/day - [[[reduce person]]] (self only)
+**Spells Prepared (CL 4th; caster check +7)**
+2nd - 4
+1st - 5
+0th (at will) - 4 
+**School** divination; **Restricted** evocation, transmutation
 ##purple|**__Statistics__**##
 **Str** 8, **Dex** 16, **Con** 13, **Int** 17, **Wis** 12, **Cha** 10
 **Base Atk** +2; **CMB** +1; **CMD** 14
+**Feats** [[[Scribe Scroll]]]
+**SQ** magic bond (club), magic discovery (superior bonded object)
 **Languages** Common, Draconic, Goblin, Kripar, Undercommon
 
 
-mon, and Goblin.
 
-INVESTIGATOR WIZARDCR 3
 
-XP 800
-
-Human diviner 4
-
-LN Medium humanoid (human)
-
-Init +8; Senses Perception +5
-
-DEFENSE
-
-AC 18, touch 14, flat-footed 15 (+4 armor, +1 deflection, +2 Dex, +1 dodge)
-
-hp 22 (4d6+6)
-
-Fort +2, Ref +3, Will +5
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee club +1 (1d6–1)
-
-Ranged light crossbow +4 (1d8/19–20)
 
 Arcane School Spell-Like Abilities (CL 4th; concentration +8)
 
