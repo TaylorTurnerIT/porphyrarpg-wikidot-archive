@@ -1,23 +1,24 @@
 title:Kobold Blade, Kobold Fighter 4
 ##purple|**Kobold Blade (CR 3)**##
 Kobold fighter 4
-Medium [[[humanoid]]] ([[[reptilian]]])
+Small [[[humanoid]]] ([[[reptilian]]])
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 15, ff 11
+(+4 Dex, +1 natural)
+**HP** 34 1(4d10+8)
+
 ##purple|**__Offense__**##
+**Speed** 30 ft. 
+**Special Attacks** kneecapper
 ##purple|**__Statistics__**##
 **Str** 6, **Dex** 19, **Con** 14, **Init** 10, **Wis** 13, **Cha** 14
+**Combat Maneuvers** +4 trip
+**Feats** [[[Weapon Finesse]]]
+**SQ** stalker ([[[Perception]]], [[[Stealth]]]), swarming, swift as shadows
+**Languages** Common, Draconic
+**Combat Gear** [[[elixir of fire breath]]], [[[potion of cure moderate wounds]]]; **Other Gear** mwk breastplate, mwk light crossbow with 10 bolts, mwk rapier
 
-
-Type: You are a humanoid creature with the reptilian subtype.
-Size: You are a Small creature and thus gain a +1 size bonus to your AC, a +1 size bonus on attack rolls, a -1 penalty on your combat maneuver checks and to Combat Maneuver Defense, and a +4 size bonus on Stealth checks.
-Base Speed: You have a base speed of 30 feet.
-Darkvision: You can see in areas of low-light and darkness without penalty.
-Kneecapper: You gain a +4 racial bonus on combat maneuver checks to the trip combat maneuver.
-Natural Armor: You gain a +1 natural armor bonus to their Armor Class.
-Stalker: You consider Perception and Stealth to be class skills.
-Swarming: You can share space with another kobold. When you do, any creature you attack is considered to be flat-footed.
-Swift as Shadows: You reduce the penalty for using Stealth while moving by 5.
-Languages: You begin play speaking Common and Draconic. Kobolds with high Intelligence scores can choose from the following: Elven, Goblin, Gnome, Orc, Tengu, Undercommon.
 
 
 KOBOLD BLADECR 3
@@ -63,5 +64,3 @@ Skills Craft (trapmaking) +3, Intimidate +6, Knowledge (dungeoneering) +8, Perce
 Languages Common, Draconic
 
 SQ armor training 1, crafty
-
-Combat Gear elixir of fire breath, potion of cure moderate wounds ; Other Gear mwk breastplate, mwk light crossbow with 10 bolts, mwk rapier
