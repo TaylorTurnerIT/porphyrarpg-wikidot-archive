@@ -1,8 +1,13 @@
-title:Investigator Wizard
-Kripar Racial Characteristics
-Kripar are defined by their class levels—they do not possess racial Hit Dice. As a kripar, you possess the following racial characteristics.
+title:Investigator Wizard, Kriper Wizard (Diviner) 4
+##purple|**Investigator Wizard (CR 4)**##
+[[[Kripar]]] [[[wizard]]] (diviner) 4
+Medium [[[humanoid]]] (insectoid)
+**Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 11
+##purple|**__Statistics__**##
+**Str** 8, **Dex** 16, **Con** 13, **Int** 17, **Wis** 12, **Cha** 10
 
-+2 Wisdom, +2 Dexterity, -2 Charisma: You are lithe and quick, and fiercely observant of the world around them; they are also solitary by nature and mistrustful of others.
+
+
 Insectoid: You are a humanoid creature with the insectoid subtype.
 Medium: You are a Medium creature and have no bonuses or penalties due to size.
 Slow Speed: You have a base speed of 20 feet.
