@@ -12,54 +12,14 @@ Medium [[[humanoid]]] ([[[reptilian]]])
 **Speed** 30 ft., swim 30 ft.
 **Melee** bite +8 (1d3+3), 2 claws +7 (1d4+3)
 **Special Attacks** favoured enemy +2 (one type), scuffle (+2 AC, +2d4)
+**Spells Prepared (CL 1st; caster check +3)**
+1/day - [[[corrosive touch]]] 
+**Spellcasting Tradition** black 
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 14, **Con** 15, **Int** 8, **Wis** 14, **Cha** 8
 **Base Atk** +4; **CMB** +7; **CMD** 19
 **Feats** [[[Combat Reflexes]]], [[[Rending Claws]]], [[[Toughness]]], [[[Weapon Focus]]] (bite)
-**Skills** [[[Acrobatics]]] +4
+**Skills** [[[Acrobatics]]] +13, [[[Handle Animal]]] +9, [[[Knowledge]]] (nature) +6, [[[Perception]]] +9, [[[Survival]]] +9
 **SQ** combat style (natural weapon style), favored terrain (marsh), hold breath (60 rounds), ranger tactic (adaptable study), tail balance, track +2
 **Languages** Common, Draconic
-**Combat Gear** [[[potion of barkskin]]], [[[potion of cure moderate wounds]]] (2), [[[antitoxin]]] (2), [[[smokestick]]], [[[tanglefoot bag]]]; **Other Gear** mwk leather armor, mwk longbow with 20 arrows, fishing net, 29 gp.
-
-
-
-
-N Medium humanoid (reptilian)
-
-Init +1; Senses Perception +8
-
-DEFENSE
-
-AC 18, touch 11, flat-footed 17 (+2 armor, +1 Dex, +5 natural)
-
-hp 33 (4 HD; 2d8+2d10+13)
-
-Fort +9, Ref +4, Will +1
-
-OFFENSE
-
-Speed 30 ft., swim 15 ft.
-
-Melee 2 claws +6 (1d6+3), bite +4 (1d4+1)
-
-Ranged mwk longbow +5 (1d8/×3)
-
-Special Attacks combat style (natural weapon), favored enemy (humans +2)
-
-TACTICS
-
-During Combat The stalker prefers to soften up lightly armored targets with his longbow before moving in for the kill.
-
-STATISTICS
-
-Str 17, Dex 12, Con 17, Int 9, Wis 12, Cha 8
-
-Base Atk +3; CMB +6; CMD 17
-
-Feats Improved Natural Attack (claw), Multiattack, Point-Blank Shot
-
-Skills Acrobatics +5, Knowledge (nature) +4, Perception +8, Survival +6, Stealth +7, Swim +16; Racial Modifiers +4 Acrobatics
-
-Languages Draconic
-
-SQ hold breath, track +1, wild empathy +1
+**Combat Gear** [[[potion of barkskin]]], [[[potion of cure moderate wounds]]] (2), [[[antitoxin]]] (2), [[[smokestick]]], [[[tanglefoot bag]]]; **Other Gear** mwk leather armor, mwk longbow with 20 arrows, fishing net, spellbook, 29 gp.
