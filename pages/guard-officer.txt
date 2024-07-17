@@ -2,8 +2,9 @@ title:Guard Officer
 ##purple|**Guard Officer (CR 3)**##
 Tiefling (pitborn) [[[stalwart defender]]] 4
 Medium [[[humanoid]]] ([[[planar]]])
-**Init** 11; **Senses** [[[darkvision]]]; **Notice** 10
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 10
 ##purple|**__Defense__**##
+; +2 vs. traps and hazards
 **Resist** acid 5, cold 5, fire 5
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
@@ -11,11 +12,10 @@ Medium [[[humanoid]]] ([[[planar]]])
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 13, **Con** 17, **Int** 12, **Wis** 10, **Cha** 10
 **Skills** [[[Deception]]] +2, [[[Disable Device]]] +2
-**SQ** deceitful skills
+**SQ** deceitful skills, underworld guide
+**Languages** Abyssal, Common, Ignan
+**Combat Gear** [[[potion of cure light wounds]]]; **Other Gear** mwk full plate, +1 guisarme, javelin, nets (2), sap
 
-Deceitful Skills: You gain a +2 racial bonus on Disable Device and Deception checks.
-Underworld Guide: You often brave the lightless tunnels below the Erkusaa’s surface learning to identify the dangerous phenomena that characterize the Underworld. You gain a +2 bonus on initiative checks, and on saves against traps and hazards.
-Languages: You begin play speaking Common and Abyssal. Tieflings with high intelligence scores can choose from the following: Aquan, Aklo, Auran, Draconic, Ignan, Protean and Terran.
 
 
 
@@ -63,7 +63,6 @@ Languages Common
 
 SQ armor training 1
 
-Combat Gear potion of cure light wounds; Other Gear full plate, masterwork guisarme, javelin, nets (2), sap
 
 Boon A guard officer can alert the PCs to local customs, traditions, tricks, and suspicious activity, granting a +2 bonus for 24 hours on opposed Perception and Sense Motive checks within the city. She can also arrange a meeting with a watch captain for the PCs.
 
