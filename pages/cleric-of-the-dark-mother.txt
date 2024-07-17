@@ -4,18 +4,21 @@ Karza [[[Drow]]] [[[Cleric]]] 3
 Medium [[[humanoid]]] (elven)
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 13
 ##purple|**__Defense__**##
+**AC** 11, ff 10; **SR** 11
+(+1 Dex)
 ; +2 vs. enchantment
 **Immune** sleep
+##purple|**__Offense__**##
 **Speed** 30 ft.
+**Spell-Like Abilities (CL 4; caster check +4)**
+1/day - [[[ghost sound]]] (Wd-DC 10), [[[blend]]], [[[spider climb]]]
+##purple|**__Statistics__**##
 **Str** 12, **Dex** 13, **Con** 12, **Int** 12, **Wis** 17, **Cha** 10
 **Skills** [[[Perception]]] +2
-**SQ** keen senses
+**SQ** keen senses, poison use
 
 
-Drow Immunities: You are immune to sleep effects and gain a +2 racial bonus on saving throws against enchantment.
-Keen Senses: You gain a +2 racial bonus on Perception checks.
-Poison Use: You are skilled in the use of poison and never risk accidentally poisoning yourself.
-Spell Resistance: You possess spell resistance equal to 10 + 1/2 your Hit Dice.
+
 Spell-Like Abilities (Sp; Cha): You can cast ghost sound, blend, and spider climb, once each per day.
 Light Blindness: Abrupt exposure to bright light blinds you for 1 round; on subsequent rounds, you are dazzled as long as they remain in the affected area.
 Languages: You begin play speaking Elven and Undercommon. Karza with high Intelligence scores can choose from the following languages: Abyssal, Aklo, Aquan, Common, Draconic, Gnome, Goblin, or Orc.
