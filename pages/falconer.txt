@@ -1,29 +1,10 @@
 title:Falconer (5 HD; CR 3)
-##purple|**Falconer (5 HD; CR 3)**:## **Init** 10; **AC** 15, ff 14; **HP** 20; **Saves** +2; **Melee** mwk short sword +2 (1d6/19-20); **Ranged** mwk light crossbow +2 (1d8/19-20); 
+##purple|**Falconer (5 HD; CR 3)**:## **Init** 10; **AC** 15, ff 14; **HP** 20; **Saves** +2; **Melee** mwk short sword +2 (1d6/19-20); **Ranged** mwk light crossbow +2 (1d8/19-20); **CMB** +2; **CMD** 12; **Feats** [[[Skill Focus]]] ([[[Handle Animal]]]), [[[Skill Focus]]] [[[Profession]]] ([[[Falconer]]]); **Skills** 
 
 
-• CMB HD/2; CMD (HD/2) + 10
-• They gain one per 2HD usually Skill Focus, a General feat or Item Creation feat
 • Skills: any skills you want at HD + 5
 • Equipment as needed
 
-Speed 30 ft.
-
-Melee mwk short sword +4 (1d6/19–20)
-
-Ranged mwk light crossbow +5 (1d8/19–20)
-
-TACTICS
-
-During Combat The aristocrat mounts his horse and flees while shooting his crossbow. He orders his falcon to attack only if his foes seem weak or he is in mortal peril.
-
-STATISTICS
-
-Str 10, Dex 12, Con 9, Int 11, Wis 8, Cha 14
-
-Base Atk +3; CMB +3; CMD 14
-
-Feats Lightning Reflexes, Mounted Combat, Skill Focus (Handle Animal, Perception)
 
 Skills Climb +5, Diplomacy +9, Handle Animal +13, Knowledge (nobility) +7, Perception +10, Profession (falconer) +7, Ride +3, Survival +3
 
