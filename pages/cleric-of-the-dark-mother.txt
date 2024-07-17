@@ -4,15 +4,14 @@ Karza [[[Drow]]] [[[Cleric]]] 3
 Medium [[[humanoid]]] (elven)
 **Init** 11; **Senses** [[[darkvision]]]; **Notice** 13
 ##purple|**__Defense__**##
-
+; +2 vs. enchantment
+**Immune** sleep
 **Speed** 30 ft.
-
 **Str** 12, **Dex** 13, **Con** 12, **Int** 12, **Wis** 17, **Cha** 10
+**Skills** [[[Perception]]] +2
+**SQ** keen senses
 
 
-
-Normal Speed You have a base speed of 30 feet.
-Darkvision: You can see in areas of low-light and darkness without penalty.
 Drow Immunities: You are immune to sleep effects and gain a +2 racial bonus on saving throws against enchantment.
 Keen Senses: You gain a +2 racial bonus on Perception checks.
 Poison Use: You are skilled in the use of poison and never risk accidentally poisoning yourself.
