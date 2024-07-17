@@ -12,53 +12,18 @@ Medium [[[humanoid]]] ([[[planar]]])
 **DR** 2/ - ; **Defensive Abilities** defensive stance (13 rounds), uncanny dodge
 ##purple|**__Offense__**##
 **Speed** 30 ft. 
-
+**Melee** +1 guisarme +8 (2d4+4/x3)
+**Ranged** javelin +5 (1d6+3) or net +5 (entangle)
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 13, **Con** 17, **Int** 12, **Wis** 10, **Cha** 10
 **Base Atk** +4; **CMB** +7; **CMD** 18
+**Feats** 
 **Skills** [[[Deception]]] +2, [[[Disable Device]]] +2
 **SQ** deceitful skills, defensive powers ([[[bulwark]]], [[[halting blow]]]), underworld guide
 **Languages** Abyssal, Common, Ignan
 **Combat Gear** [[[potion of cure light wounds]]]; **Other Gear** mwk full plate, +1 guisarme, javelin, nets (2), sap
 
 
-
-
-GUARD OFFICER CR 3
-
-XP 800
-
-Human fighter 4
-
-LN Medium humanoid
-
-Init +1; Senses Perception +3
-
-DEFENSE
-
-AC 20, touch 11, flat-footed 19 (+9 armor, +1 Dex)
-
-hp 34 (4d10+12)
-
-Fort +6, Ref +2, Will +1; +1 vs. fear
-
-Defensive Abilities bravery +1
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee mwk guisarme +9 (2d4+5/×3) or sap +7 (1d6+3 nonlethal)
-
-Ranged net +5 ranged touch (entangle) or javelin +5 (1d6+2)
-
-Space 5 ft.; Reach 5 ft. (10 ft. with guisarme)
-
-STATISTICS
-
-Str 16, Dex 13, Con 14, Int 10, Wis 10, Cha 12
-
-Base Atk +4; CMB +7; CMD 18
 
 Feats Combat Reflexes, Dazzling Display, Exotic Weapon Proficiency (net), Skill Focus (Intimidate), Weapon Focus (guisarme), Weapon Specialization (guisarme)
 
