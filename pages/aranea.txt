@@ -1,23 +1,20 @@
 title:Aranea
-This bloated spider has a hunchbacked body and a gleam of intelligence in its multiple eyes.
+//This bloated spider has a hunchbacked body and a gleam of intelligence in its multiple eyes.//
 
-ARANEACR 4
+##purple|**Aranea (CR 4)**##
+Medium [[[magical beast]]] ([[[shapechanger]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 19
+##purple|**__Defense__**##
+**AC** 20, ff 17 
+(+4 armor, +3 Dex, +3 natural)
+**HP** 37 (5d10+10)
+**Fort** +6, **Ref** +7, **Will** +4
+##purple|**__Offense__**##
 
-XP 1,200
 
-N Medium magical beast (shapechanger)
-
-Init +7; Senses darkvision 60 ft., low-light vision; Perception +9
-
-DEFENSE
-
-AC 20, touch 13, flat-footed 17 (+4 armor, +3 Dex, +3 natural)
-
-hp 37 (5d10+10)
-
-Fort +6, Ref +7, Will +4
-
-OFFENSE
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 Speed 50 ft., climb 30 ft.
 
