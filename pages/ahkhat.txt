@@ -1,0 +1,37 @@
+title:Ahkhat
+//The materials of the building stretch and pull as if elastic, taking on the form of an earthen humanoid with thick stony arms.//
+
+##purple|**Ahkhat (CR 4)**##
+Small [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
+**Init** 15; **Senses** [[[darkvision]]], [[[tremorsense]]] 30 ft.; **Notice** 18
+##purple|**__Defense__**##
+**AC** 17, ff 16 
+(+1 Dex, +5 natural, +1 size)
+**HP** 38 (4d10+16)
+**Fort** +8, **Ref** +2, **Will** +5
+**Immune** elemental traits
+##purple|**__Offense__**##
+**Speed** 30 ft.; structural Mobility
+**Melee** 2 slams +8 (1d6+3)
+**Ranged** urn +6 (1d4+3)
+**Spell-Like Abilities** (CL 4th; caster check +5)
+At will—[[[open]]], [[[prestidigitation]]]
+1/day—[[[make whole]]] (ahkhat's bonded structure and permanent fixtures only)
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 13, **Con** 18, **Int** 8, **Wis** 12, **Cha** 13
+**Base Atk** +4; **CMB** +6; **CMD** 17
+**Feats** [[[Improved Initiative]]], [[[Throw Anything]]]
+**Skills** [[[Knowledge]]] (engineering) +6, [[[Perception]]] +8, [[[Profession]]] (carpenter, stonemason) +8, [[[Stealth]]] +12
+**Languages** Terran
+**SQ** integrated body
+##purple|**__Ecology__**##
+**Environment** urban
+**Organization** solitary
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Integrated Body (Ex)** An ahkhat derives its form from the structure it inhabits, emerging from the walls, floors, and ceilings. An ahkhat cannot manifest from broken areas or separate from the building's surface; it can only move within the building materials. An ahkhat occupies the same space as the area of the structure from which it is presently manifesting. If an ahkhat is somehow moved 10 or more feet away from its structure, it takes 1d8 points of damage; at the beginning of its next turn, the ahkhat immediately returns to the nearest space within its structure. When not manifesting, an ahkhat can't be attacked normally, but it is instantly destroyed if 75% of its attuned building is destroyed. If an ahkhat's keystone is destroyed, the ahkhat is instantly destroyed.
+**Structural Mobility (Su)** An ahkhat can move through walls, floors, and ceilings of any material except metal, similar to the earth glide ability. It cannot move through significantly damaged or ruined sections of a structure until they are repaired. If an area containing an ahkhat is targeted with a passwall spell or similar effect, the ahkhat takes 1d8 points of damage and is immediately shunted to the nearest available space in its structure.
+
+An ahkhat is an elemental entity that dwells within a single building or structure. An ahkhat exists solely to maintain and protect that structure. Far from a mere butler, an ahkhat is a structure's consciousness incarnate.
+
+Ahkhats are bound and attuned to their structures via a special keystone, usually a heavy stone block. The keystone must be part of a structure's foundation or cornerstone, or an actual keystone within an arch. The keystone is typically carved with an icon of a humanoid figure, beneath which is written the ahkhat's name. Anyone in possession of or touching the keystone who speaks the name can attempt to compel the ahkhat to do his will, including forcing the ahkhat inside the keystone to accept residence in a new structure, though ahkhats moving to new buildings prefer to have their original stones moved as well.
