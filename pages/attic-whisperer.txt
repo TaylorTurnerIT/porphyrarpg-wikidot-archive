@@ -13,7 +13,7 @@ Small [[[undead]]]
 **Immune** undead traits
 ##purple|**__Offense__**##
 **Speed** 20 ft.
-**Melee** bite +9 (1d4–1 plus steal breath), touch +4 touch (steal voice)
+**Melee** bite +9 (1d4–1 plus steal breath), touch +4 (steal voice)
 ##purple|**__Statistics__**##
 **Str** 9, **Dex** 19, **Con** —, **Int** 14, **Wis** 16, **Cha** 17
 **Base Atk** +4; **CMB** +2; **CMD** 16
