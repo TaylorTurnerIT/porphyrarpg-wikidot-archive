@@ -2,63 +2,31 @@ title:Ant, Knight
 //This hulking, wide-headed ant is the size of a horse, its antennae twitching and mandibles scarred.//
 
 ##purple|**Ant, Knight (CR 4)**##
+Large [[[vermin]]]
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]], [[[tremorsense]]] 30 ft.; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 17, ff 17 
+(+8 natural, -1 size)
+**HP** 46 (4d8+28)
+**Fort** +9, **Ref** +1, **Will** +2
+**Immune** emotion, mind
 ##purple|**__Offense__**##
+**Speed** 50 ft., burrow 20 ft., climb 20 ft.
+**Melee** bite +7 (1d8+5 plus [[[grab]]]), sting +7 (1d6+5 plus poison)
+**Space** 10 ft.; **Reach** 5 ft.
 ##purple|**__Statistics__**##
+**Str** 20, **Dex** 10, **Con** 21, **Int** —, **Wis** 13, **Cha** 11
+**Base Atk** +3; **CMB** +9; **CMD** 19
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Coordinated Defense]]], [[[Toughness]]]
+**SQ** hive guard
 ##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, pair, scouting party (2 plus 1d4 giant ants), colony (3-8 plus 10-100 workers, 3-12 soldiers, and 1 queen)
+**Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-KNIGHT ANTCR 4
-
-XP 1,200
-
-N Large vermin
-
-Init +0; Senses darkvision 60 ft., scent, tremorsense 30 ft.; Perception +1
-
-DEFENSE
-
-AC 17, touch 9, flat-footed 17 (+8 natural, -1 size)
-
-hp 42 (4d8+24)
-
-Fort +9, Ref +1, Will +2
-
-Immune mind-affecting effects
-
-OFFENSE
-
-Speed 50 ft., burrow 20 ft., climb 20 ft.
-
-Melee bite +7 (1d8+5 plus grab), sting +7 (1d6+5 plus poison)
-
-Space 10 ft.; Reach 5 ft.
-
-STATISTICS
-
-Str 20, Dex 10, Con 21, Int —, Wis 13, Cha 11
-
-Base Atk +3; CMB +9 (+13 grapple); CMD 19 (27 vs. trip)
-
-Feats Coordinated Defense , Toughness
-
-Skills Climb +13
-
-SQ hive guard
-
-ECOLOGY
-
-Environment any warm
-
-Organization solitary, pair, scouting party (2 plus 1d4 giant ants), colony (3-8 plus 10-100 workers, 3-12 soldiers, and 1 queen)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Hive Guard (Ex) Knight ants gain Coordinated Defense as a bonus feat, and giant ants from the same colony also gain this feat when adjacent to a knight ant. As a standard action, a knight ant can use its oversized head to provide total cover to creatures behind it or sharing its space, as if wielding a tower shield.
-
-Poison (Ex) Sting—injury; save Fort DC 17; frequency 1/round for 6 rounds; effect 1d4 Str; cure 1 save.
+**Hive Guard (Ex)** Knight ants gain [[[Coordinated Defense]]] as a bonus feat, and giant ants from the same colony also gain this feat when adjacent to a knight ant. As a standard action, a knight ant can use its oversized head to provide total cover to creatures behind it or sharing its space, as if wielding a tower shield.
+**Poison (Ex; poison; Con)** Sting—injury; save Fort DC 17; frequency 1/round for 6 rounds; effect 1d4 Str; cure 1 save.
 
 These giant ants use pheromones to organize the complex work and protection of their colonies, identifying insects of their own or allied colonies and warding off intruders. They have a specialized physiology, including both enhanced pheromone glands and an especially wide, oversized head. The sheer size of its head allows a knight ant to block off entire tunnels within the hive in order to protect its fellow ants. It remains in place long enough to fend off invaders, even at the cost of its own life.
 
