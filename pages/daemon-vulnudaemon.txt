@@ -2,44 +2,27 @@ title:Daemon, Vulnudaemon
 //A bloody, tooth-filled mouth that looks almost like a horrific gash gasps in the neck of this pale, childlike horror.//
 
 ##purple|**Daemon, Vulnudaemon (CR 3)**##
+Small [[[outsider]]] ([[[daemon]]])
+**Init** 13; **Senses** [[[darkvision]]], [[[detect creatures]]] (The Host, The Order), [[[detect magic]]]; **Notice** 20
+**Aura** aura of doom (30 ft., W-DC 18)
 ##purple|**__Defense__**##
+**AC** 17, ff 14 
+(+3 Dex, +3 natural, +1 size)
+**HP** 39 (6d10+6)
+**Fort** +3, **Ref** +8, **Will** +6
+**DR** 5/[[[geranite]]]; **Immune** acid, death effects, disease, poison; **Resist** cold 10, electricity 10, fire 10
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-VULNUDAEMONCR 4
-
-XP 1,200
-
-NE Small outsider (daemon, evil, extraplanar)
-
-Init +3; Senses darkvision 60 ft., detect good, detect magic; Perception +10
-
-Aura aura of doom (30 ft., DC 18)
-
-DEFENSE
-
-AC 17, touch 14, flat-footed 14 (+3 Dex, +3 natural, +1 size)
-
-hp 39 (6d10+6)
-
-Fort +6, Ref +5, Will +6
-
-DR 5/good or silver; Immune acid, death effects, disease, poison; Resist cold 10, electricity 10, fire 10
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee short sword +10/+5 (1d4+2/19–20 plus bleed), bite +5 (1d3+1)
-
-Special Attacks bleed (1d4), sneak attack +1d6
-
-Spell-Like Abilities (CL 7th; concentration +10)
-
-Constant—detect good, detect magic
+**Speed** 30 ft.
+**Melee** short sword +10/+5 (1d4+2/19–20 plus bleed), bite +5 (1d3+1)
+**Special Attacks** bleed (1d4), sneak attack +1d6
+**Spell-Like Abilities (CL 6th; caster check +9)**
+Constant—[[[detect creatures]]] (The Host, The Order), [[[detect magic]]]
 
 3/day—blur, death knell (DC 15), invisibility, minor image (DC 15)
 
