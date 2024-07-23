@@ -11,28 +11,24 @@ Medium [[[outsider]]] ([[[div]]])
 **Fort** +4, **Ref** +6, **Will** +7
 **DR** 5/orichalcum; **Immune** fire, poison; **Resist** acid 10, electricity 10
 ##purple|**__Offense__**##
-
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
 **Speed** 30 ft.
 **Melee** 2 claws +8 (1d6+2)
 **Special Attacks** cursed gaze, sandstorm
 **Spell-Like Abilities (CL 6th; caster check +10)**
-At will—[[[bestow curse]]] (W-DC 18), detect good, detect magic, dimension door, minor image (DC 16), spectral hand
+At will—[[[bestow curse]]] (W-DC 18), [[[detect creature]] (The Host, The Order), [[[detect magic]]], [[[dimension door]]], [[[minor image]]] (Wd-DC 16), [[[spectral hand]]]
+1/day—[[[suggestion]]] (W-DC 17), summon (level 3, 1d2 [[[div-doru|dorus]]] 25%)
+##purple|**__Statistics__**##
 
-1/day—suggestion (DC 17), summon (level 3, 1d2 dorus 25%)
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-STATISTICS
+**Str** 14, **Dex** 15, **Con** 16, **Int** 13, **Wis** 13, **Cha** 18
+**Base Atk** +5; **CMB** +7; **CMD** 19
+**Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Sense Motive]]]), [[[Weapon Focus]]] (claw)
+**Skills**
 
-Str 14, Dex 15, Con 16, Int 13, Wis 13, Cha 18
 
-Base Atk +5; CMB +7; CMD 19
-
-Feats Alertness, Iron Will, Weapon Focus (claw)
-
-Skills Bluff +10, Disguise +12, Intimidate +10, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +11, Sense Motive +9, Spellcraft +9, Stealth +10
+ Bluff +10, Disguise +12, Intimidate +10, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +11, Sense Motive +9, Spellcraft +9, Stealth +10
 
 Languages Abyssal, Celestial, Infernal; telepathy 100 ft.
 
