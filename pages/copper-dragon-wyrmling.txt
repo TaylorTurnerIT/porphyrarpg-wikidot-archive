@@ -3,22 +3,24 @@ title:Copper Dragon, Wyrmling
 
 ##purple|**Copper Dragon, Wyrmling**##
 Small [[[dragon]]] ([[[earth]]])
+**Init** 13; **Senses** dragon senses; **Notice** 11
 ##purple|**__Defense__**##
+**AC** 18, ff 15
+(+3 Dex, +4 natural, +1 size)
+**HP** 37 (5d12+5)
+
 ##purple|**__Offense__**##
 ##purple|**__Statistics__**##
+**Str** 11, **Dex** 16, **Con** 13, **Int** 12, **Wis** 13, **Cha** 12
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-Copper Dragon
-dragon (earth)
-Senses dragon senses
-Base Statistics
-(+4 natural)
+
 Hit Dice 5d12
 Speed 40 ft.
 Special Attacks breath weapon (X/day; X ft. line; 2d6 acid; R-DC x)
-Str 11, Dex 16, Con 13, Int 12, Wis 13, Cha 12
 Ecology
 Environment hills
 Organization solitary
