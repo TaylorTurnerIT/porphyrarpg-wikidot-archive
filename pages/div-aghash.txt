@@ -3,7 +3,7 @@ title:Div, Aghash
 
 ##purple|**Aghash (CR 4)**##
 Medium [[[outsider]]] ([[[div]]])
-**Init** 12; **Senses** [[[see in blackness]]]; **Notice** 21
+**Init** 12; **Senses** [[[see in blackness]]]; **Notice** 19
 ##purple|**__Defense__**##
 **AC** 18, ff 16; **SR**22 
 (+2 Dex, +6 natural)
@@ -15,36 +15,21 @@ Medium [[[outsider]]] ([[[div]]])
 **Melee** 2 claws +8 (1d6+2)
 **Special Attacks** cursed gaze, sandstorm
 **Spell-Like Abilities (CL 6th; caster check +10)**
-At will—[[[bestow curse]]] (W-DC 18), [[[detect creature]] (The Host, The Order), [[[detect magic]]], [[[dimension door]]], [[[minor image]]] (Wd-DC 16), [[[spectral hand]]]
+At will—[[[bestow curse]]] (W-DC 18), [[[detect creature]]] (The Host, The Order), [[[detect magic]]], [[[dimension door]]], [[[minor image]]] (Wd-DC 16), [[[spectral hand]]]
 1/day—[[[suggestion]]] (W-DC 17), summon (level 3, 1d2 [[[div-doru|dorus]]] 25%)
 ##purple|**__Statistics__**##
-
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
 **Str** 14, **Dex** 15, **Con** 16, **Int** 13, **Wis** 13, **Cha** 18
 **Base Atk** +5; **CMB** +7; **CMD** 19
 **Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Sense Motive]]]), [[[Weapon Focus]]] (claw)
-**Skills**
-
-
- Bluff +10, Disguise +12, Intimidate +10, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +11, Sense Motive +9, Spellcraft +9, Stealth +10
-
-Languages Abyssal, Celestial, Infernal; telepathy 100 ft.
-
-ECOLOGY
-
-Environment any (Abaddon)
-
-Organization solitary
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Cursed Gaze (Su) Aghash's choice: confused for 1 round, shaken for 1 round, stunned for 1 round, or deals 1d4 points of damage, 30 feet, Fortitude DC 16 negates. Any creature under the effects of protection from evil is immune to an aghash's gaze. The save DC is Charisma-based.
-
-Sandstorm (Su) Once per day, as a full-round action, an aghash can create a temporary sandstorm. This storm has a radius of 100 feet centered on the aghash and lasts for 1 minute per Hit Die the aghash possesses (typically 5). This functions as a sandstorm (Core Rulebook 431).
+**Skills** [[[Deception]]] +12, [[[Intimidate]]] +12, [[[Knowledge]]] (arcana) +9, [[[Knowledge]]] (planes), [[[Perception]]] +9, [[[Sense Motive]]] +12, [[[Spellcraft]]] +9
+**Languages** Abyssal, Celestial, Infernal; [[[telepathy]]]
+##purple|**__Ecology__**##
+**Environment** [[[Realms Beyond]]] ([[[Perdition]]])
+**Organization** solitary
+**Treasure Value** 1,150 gp
+##purple|**__Special Abilities__**##
+**Cursed Gaze (Su; curse; Cha)** Aghash's choice: confused for 1 round, shaken for 1 round, stunned for 1 round, or deals 1d4 points of damage, 30 feet, Fortitude DC 16 negates. Any creature under the effects of [[[protection from outsiders]]] ([[[The Horde]]]) is immune to an aghash's gaze.
+**Sandstorm (Su)** Once per day, as a full-round action, an aghash can create a temporary sandstorm. This storm has a radius of 100 feet centered on the aghash and lasts for 1 minute per Hit Die the aghash possesses (typically 5). This functions as a [[[sandstorm]]]. 
 
 Aghashes embody the evil eye, a curse granted by merely witnessing these embodiments of ruin and misfortune. Terrifying, haglike beings, aghashes wander deserts of the Material Plane spreading doom with their gazes. These wretched creatures hold nothing sacred, taking particular pleasure in bringing vain and arrogant mortals, particularly spellcasters, to ruin. Ragged and filthy, an aghash moves with a staggering motion. Its hoofed legs bend like those of a goat, giving its emaciated frame an obscene, jerking gait.
 
