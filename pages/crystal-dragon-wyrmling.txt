@@ -1,4 +1,4 @@
-title:Crystal Dragon Wyrmling
+title:Crystal Dragon, Wyrmling
 //This brilliantly colored dragon has scales, teeth, and claws made of multicolored crystal, and its wings are sheets of flexible glass.//
 
 ##purple|**Crystal Dragon Wyrmling (CR 2)**##
@@ -18,8 +18,8 @@ Small [[[dragon]]] ([[[earth]]])
 **Str** 9, **Dex** 16, **Con** 13, **Int** 10, **Wis** 11, **Cha** 16
 **Base Atk** +3; **CMB** +1; **CMD** 14
 **Feats** [[[Ability Focus]]] (breath weapon), [[[Weapon Focus]]] (bite)
-**Skills** [[[Perception]]] +6, [[[Survival]]] +6
-**Languages** Draconic
+**Skills** [[[Acrobatics]]] +9, [[[Athletics]]] +5, [[[Deception]]] +9, [[[Knowledge]]] (dungeoneering) +6, [[[Perception]]] +6, [[[Survival]]] +6
+**Languages** Draconic, Undercommon
 ##purple|**__Ecology__**##
 **Environment** [[[Realms Within]]] ([[[Lithanos]]]), underground
 **Organization** solitary
