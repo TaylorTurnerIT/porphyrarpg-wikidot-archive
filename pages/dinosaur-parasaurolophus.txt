@@ -1,0 +1,49 @@
+title:Dinosaur, Parasaurolophus
+//This thick-bodied dinosaur has a whip-like tail and a long neck, its head topped by the crest of a backward-curving horn.//
+
+##purple|**Dinosaur, Parasaurolophys (CR 4)**##
+Huge animal
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 23
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
+
+DEFENSE
+
+AC 17, touch 10, flat-footed 15 (+2 Dex, +7 natural, –1 size)
+
+hp 45 (6d8+18)
+
+Fort +8, Ref +7, Will +3
+
+OFFENSE
+
+Speed 30 ft.
+
+Melee tail slap +8 (2d6+9)
+
+Space 15 ft.; Reach 15 ft.
+
+Special Attack trample (2d6+9; DC 19)
+
+STATISTICS
+
+Str 23, Dex 14, Con 17, Int 2, Wis 13, Cha 10
+
+Base Atk +4; CMB +12; CMD 24 (28 vs. trip)
+
+Feats Improved Bull Rush, Power Attack, Skill Focus (Perception)
+
+Skills Perception +13
+
+ECOLOGY
+
+Environment warm forests or plains
+
+Organization solitary, pair, or herd (3–12)
+
+Treasure none
+
+This herbivore is 30 feet long and weighs 10,500 pounds. It is notable for the long, curved crest atop its skull.
