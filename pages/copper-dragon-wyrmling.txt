@@ -3,7 +3,7 @@ title:Copper Dragon, Wyrmling
 
 ##purple|**Copper Dragon, Wyrmling**##
 Small [[[dragon]]] ([[[earth]]])
-**Init** 13; **Senses** dragon senses; **Notice** 11
+**Init** 17; **Senses** dragon senses; **Notice** 11
 ##purple|**__Defense__**##
 **AC** 18, ff 15
 (+3 Dex, +4 natural, +1 size)
@@ -17,8 +17,12 @@ Small [[[dragon]]] ([[[earth]]])
 ##purple|**__Statistics__**##
 **Str** 11, **Dex** 16, **Con** 13, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +5; **CMB** +4; **CMD** 17
+**Feats** [[[Improved Initiative]]], [[[Power Attack]]] 
 
 
+Feats Combat Expertise, Improved Critical (bite), Improved Initiative, Improved Trip, Power Attack
+
+Skills Bluff +14, Craft (trap) +14, Fly +14, Perception +14, Perform (comedy) +11, S. Motive +14, Stealth +14, Use Magic Device +14
 
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
