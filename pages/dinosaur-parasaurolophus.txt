@@ -5,45 +5,24 @@ title:Dinosaur, Parasaurolophus
 Huge animal
 **Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 23
 ##purple|**__Defense__**##
+**AC** 17, ff 15 
+(+2 Dex, +7 natural, –1 size)
+**HP** 45 (6d8+18)
+**Fort** +8, **Ref** +7, **Will** +3
 ##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** tail slap +8 (2d6+9)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attack** trample (2d6+9; R-DC 19)
 ##purple|**__Statistics__**##
+**Str** 23, **Dex** 14, **Con** 17, **Int** 2, **Wis** 13, **Cha** 10
+**Base Atk** +4; **CMB** +12; **CMD** 24
+**Combat Maneuver** +4 bull rush
+**Feats** [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Skill Focus]]] (Perception)
+**Skills** [[[Perception]]] +13, [[[Survival]]] +10
 ##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-DEFENSE
-
-AC 17, touch 10, flat-footed 15 (+2 Dex, +7 natural, –1 size)
-
-hp 45 (6d8+18)
-
-Fort +8, Ref +7, Will +3
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee tail slap +8 (2d6+9)
-
-Space 15 ft.; Reach 15 ft.
-
-Special Attack trample (2d6+9; DC 19)
-
-STATISTICS
-
-Str 23, Dex 14, Con 17, Int 2, Wis 13, Cha 10
-
-Base Atk +4; CMB +12; CMD 24 (28 vs. trip)
-
-Feats Improved Bull Rush, Power Attack, Skill Focus (Perception)
-
-Skills Perception +13
-
-ECOLOGY
-
-Environment warm forests or plains
-
-Organization solitary, pair, or herd (3–12)
-
-Treasure none
+**Environment** forest, plains
+**Organization** solitary, pair, or herd (3–12)
+**Treasure Value** none
 
 This herbivore is 30 feet long and weighs 10,500 pounds. It is notable for the long, curved crest atop its skull.
