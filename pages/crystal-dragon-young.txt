@@ -9,17 +9,19 @@ Medium [[[dragon]]] ([[[earth]]])
 **AC**  17, ff 15
 (+2 Dex, +5 natural)
 **HP** 42 (5d12+10)
-**Fort** +6, **Ref** +6, **Will** +5
+**Fort** +6, **Ref** +6, **Will** +7
 **Immune** acid, sonic
 ##purple|**__Offense__**##
 **Speed** 60 ft., burrow 30 ft., climb 30 ft., fly 150 ft.
-**Melee** bite +4 (1d6-1), 2 claws +3 (1d4-1)
-**Special Attacks** breath weapon (15 ft. cone; 4d4 sonic; R-DC 14; 1/day)
+**Melee** bite +6 (1d8+1), 2 claws +6 (1d6+1), 2 wings +1 (1d4)
+**Special Attacks** breath weapon (30 ft. cone; 4d4 sonic; R-DC 14; 1/day)
 ##purple|**__Statistics__**##
 **Str** 13, **Dex** 14, **Con** 15, **Int** 12, **Wis** 13, **Cha** 18
-**Base Atk** +3; **CMB** +1; **CMD** 14
-**Feats** [[[Ability Focus]]] (breath weapon), [[[Weapon Focus]]] (bite)
+**Base Atk** +5; **CMB** +6; **CMD** 18
+**Feats** [[[Ability Focus]]] (breath weapon), [[[Iron Will]]], [[[Weapon Focus]]] (bite)
 **Skills** [[[Perception]]] +6, [[[Survival]]] +6
+
+
 **Languages** Draconic
 ##purple|**__Ecology__**##
 **Environment** [[[Realms Within]]] ([[[Lithanos]]]), underground
