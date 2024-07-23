@@ -60,6 +60,11 @@ An ability that follows this pattern and was dependent on the Constitution abili
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 
+**Fighter**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +fighter" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+
 **Godsend**
 [[module ListPages category="*" order="title" perPage="250" tags="class-feat +godsend" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
