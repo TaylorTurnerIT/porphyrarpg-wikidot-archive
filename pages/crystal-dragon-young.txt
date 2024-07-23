@@ -1,0 +1,32 @@
+title:Crystal Dragon, Young
+//This brilliantly colored dragon has scales, teeth, and claws made of multicolored crystal, and its wings are sheets of flexible glass.//
+
+##purple|**Crystal Dragon, Young (CR 4)**##
+Medium [[[dragon]]] ([[[earth]]])
+**Init** 12; **Senses** dragon senses; **Notice** 10
+##purple|**__Defense__**##
+**AC**  17, ff 15
+(+2 Dex, +5 natural)
+**HP** 42 (5d12+10)
+**Fort** +6, **Ref** +6, **Will** +5
+**Immune** acid, sonic
+##purple|**__Offense__**##
+**Speed** 60 ft., burrow 30 ft., climb 30 ft., fly 150 ft.
+**Melee** bite +4 (1d6-1), 2 claws +3 (1d4-1)
+**Special Attacks** breath weapon (15 ft. cone; 4d4 sonic; R-DC 14; 1/day)
+##purple|**__Statistics__**##
+**Str** 13, **Dex** 14, **Con** 15, **Int** 12, **Wis** 13, **Cha** 18
+**Base Atk** +3; **CMB** +1; **CMD** 14
+**Feats** [[[Ability Focus]]] (breath weapon), [[[Weapon Focus]]] (bite)
+**Skills** [[[Perception]]] +6, [[[Survival]]] +6
+**Languages** Draconic
+##purple|**__Ecology__**##
+**Environment** [[[Realms Within]]] ([[[Lithanos]]]), underground
+**Organization** solitary
+**Treasure Value** 1,650 gp
+##purple|**__Special Abilities__**##
+**Razor Sharp (Ex)** All of a crystal dragon's natural attacks deal slashing damage.
+
+Crystal dragons are generally good-natured, though their incredible vanity sometimes causes them to seem aloof and cocky. Any perceived insult against its appearance is all but assured to send a crystal dragon into a rage—which is a problem, as most crystal dragons are prone to seeing insults even where none are intended. Crystal dragons prefer underground lairs, and often go for decades or even centuries without emerging from their extensive cavern lairs onto the surface world above.
+
+Crystal dragons tend to be exacting and even obsessive-compulsive, their personalities mirroring the precise and ordered nature of the facets of their scales. A crystal dragon’s lair is a well-ordered place—these dragons find the very idea of the classic sprawl of a dragon’s hoard to be shameful.
