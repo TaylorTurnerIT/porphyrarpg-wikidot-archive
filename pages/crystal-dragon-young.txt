@@ -21,14 +21,12 @@ At-will - [[[color spray]]] (W-DC 15)
 **Str** 13, **Dex** 14, **Con** 15, **Int** 12, **Wis** 13, **Cha** 18
 **Base Atk** +5; **CMB** +6; **CMD** 18
 **Feats** [[[Ability Focus]]] (breath weapon), [[[Iron Will]]], [[[Weapon Focus]]] (bite)
-**Skills** [[[Perception]]] +6, [[[Survival]]] +6
-
-
-**Languages** Draconic
+**Skills** [[[Acrobatics]]] +10, [[[Athletics]]] +9, [[[Deception]]] +10, [[[Knowledge]]] (dungeoneering) +9, [[[Perception]]] +9, [[[Stealth]]] +10, [[[Survival]]] +9
+**Languages** Draconic, Undercommon
 ##purple|**__Ecology__**##
 **Environment** [[[Realms Within]]] ([[[Lithanos]]]), underground
 **Organization** solitary
-**Treasure Value** 1,650 gp
+**Treasure Value** 3,450 gp
 ##purple|**__Special Abilities__**##
 **Razor Sharp (Ex)** All of a crystal dragon's natural attacks deal slashing damage.
 
