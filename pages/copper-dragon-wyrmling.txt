@@ -1,0 +1,85 @@
+title:Copper Dragon, Wyrmling
+Bright, shining copper scales run from the horn-crowned head to the ridged tail of this long-winged dragon.
+
+Copper Dragon
+dragon (earth)
+Senses dragon senses
+Base Statistics
+(+4 natural)
+Hit Dice 5d12
+Speed 40 ft.
+Special Attacks breath weapon (X/day; X ft. line; 2d6 acid; R-DC x)
+Str 11, Dex 16, Con 13, Int 12, Wis 13, Cha 12
+Ecology
+Environment hills
+Organization solitary
+Treasure Value triple
+Special Abilities
+Climb Stone (Ex) A copper dragon can climb on stone surfaces as though using the spider climb spell.
+Deadly Joke (Sp; death, language, sonic; Cha) Once per day, as a standard action, a great wyrm copper dragon can tell a joke that kills. This affects one target, and functions as power word kill.
+Mass Laughter (Sp; Cha) An ancient copper dragon can tell a fantastic joke once per day as a standard action. All creatures within 10 feet per age category must make a Will save or laugh for 1 round per age category, as if affected by hideous laughter. The save DC is Charisma-based. This is equal to a 6th-level spell.
+Slow Aura (Su; Con) An ancient copper dragon is surrounded by an aura of slowness. All creatures within 5 feet of the dragon must make a Will save or be affected as per slow for 1 round. An ancient dragon's aura extends to 10 feet. For great wyrm copper dragons, those opponents that fail their saves are slowed for 1d4 rounds. The DC of this save is equal to the dragon's breath weapon. A copper dragon can suppress or activate this aura at will as a free action.
+Slow Breath (Su; Con) Instead of a line of acid, a copper dragon can breathe a cone of slowing gas. Those in the cone must make a Fortitude save or be slowed (as per the spell slow) for 1d6 rounds plus 1 round per age category of the dragon.
+Spell-Like Abilities (Sp) A copper dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. young—grease; Adult—hideous laughter; Old—stone shape; Ancient—transmute rock to mud/mud to rock, wall of stone; Great wyrm—move earth.
+Trap Master (Ex) An adult copper dragon receives a +1 bonus per age category on Profession (trapsmith) and Perception checks made to locate a trap. They can also use Disable Device to disarm magic traps.
+Uncanny Dodge (Ex) A young copper dragon is always looking out for an ambush. He can never be caught flat-footed. This ability functions like the rogue ability of the same name.
+
+Table: Crystal Special Abilities
+Age Category	Special Abilities	Caster Level
+Wyrmling	climb stone, immunity to acid, slow breath	—
+Young	grease, uncanny dodge	1st
+Adult	DR 5/magic, hideous laughter, spell resistance, trapmaster	5th
+Old	DR 10/magic, frightful presence, stone shape	9th
+Ancient	DR 15/magic, mass laughter, slow aura, transmute rock to mud, wall of stone	13th
+Great wyrm	DR 20/magic, deadly joke, move earth	17th
+Invictus		21st
+Copper Dragons
+
+page revision: 1, last edited: 23 Jul 2024, 08:10 (1 second ago)
+Stop watching this page [?]
+Edit Tags Discuss History Files Print Site tools - Options
+Edit Sections Append Edit Meta Watchers Backlinks Page Source Parent Lock Page Rename Delete
+Close
+Page source
+//Bright, shining copper scales run from the horn-crowned head to the ridged tail of this long-winged dragon.//
+
+##purple|**Copper Dragon**##
+dragon ([[[earth]]])
+**Senses** dragon senses
+##purple|**Base Statistics**##
+(+4 natural)
+**Hit Dice** 5d12
+**Speed** 40 ft.
+**Special Attacks** [[[breath weapon]]] (X/day; X ft. line; 2d6 acid; R-DC x)
+**Str** 11, **Dex** 16, **Con** 13, **Int** 12, **Wis** 13, **Cha** 12
+##purple|**__Ecology__**##
+**Environment** hills
+**Organization** solitary
+**Treasure Value** triple
+##purple|**__Special Abilities__**##
+**Climb Stone (Ex)** A copper dragon can climb on stone surfaces as though using the [[[spider climb]]] spell.
+**Deadly Joke (Sp; death, language, sonic; Cha)** Once per day, as a standard action, a great wyrm copper dragon can tell a joke that kills. This affects one target, and functions as [[[power word kill]]].
+**Mass Laughter (Sp; Cha)** An ancient copper dragon can tell a fantastic joke once per day as a standard action. All creatures within 10 feet per age category must make a Will save or laugh for 1 round per age category, as if affected by hideous laughter. The save DC is Charisma-based. This is equal to a 6th-level spell.
+**Slow Aura (Su; Con)** An ancient copper dragon is surrounded by an aura of slowness. All creatures within 5 feet of the dragon must make a Will save or be affected as per slow for 1 round. An ancient dragon's aura extends to 10 feet. For great wyrm copper dragons, those opponents that fail their saves are slowed for 1d4 rounds. The DC of this save is equal to the dragon's breath weapon. A copper dragon can suppress or activate this aura at will as a free action.
+**Slow Breath (Su; Con)** Instead of a line of acid, a copper dragon can breathe a cone of slowing gas. Those in the cone must make a Fortitude save or be slowed (as per the spell slow) for 1d6 rounds plus 1 round per age category of the dragon.
+**Spell-Like Abilities (Sp)** A copper dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. young—[[[grease]]]; Adult—[[[hideous laughter]]]; Old—[[[stone shape]]]; Ancient—[[[transmute rock to mud/mud to rock]]], [[[wall of stone]]]; Great wyrm—[[[move earth.]]]
+**Trap Master (Ex)** An adult copper dragon receives a +1 bonus per age category on [[[Profession]]] (trapsmith) and [[[Perception]]] checks made to locate a trap. They can also use [[[Disable Device]]] to disarm magic traps.
+**Uncanny Dodge (Ex)** A young copper dragon is always looking out for an ambush. He can never be caught flat-footed. This ability functions like the rogue ability of the same name.
+
+This whimsical dragon spends most of its time in combat trying to annoy and frustrate its enemies.
+
+||||||~ Table: Crystal Special Abilities||
+||~ Age Category||~ Special Abilities ||~ Caster Level||
+||Wyrmling||climb stone, immunity to acid, slow breath ||—||
+||Young || [[[grease]]], uncanny dodge ||1st||
+||Adult || DR 5/magic, [[[hideous laughter]]], spell resistance, trapmaster||5th ||
+||Old||DR 10/magic, frightful presence, [[[stone shape]]] ||9th||
+||Ancient|| DR 15/magic, mass laughter, slow aura, [[[transmute rock to mud]]], [[[wall of stone]]] ||13th||
+||Great wyrm||DR 20/magic, deadly joke, [[[move earth]]] || 17th||
+||Invictus|| ||21st||
+
+-----
+**Copper Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="copper-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
