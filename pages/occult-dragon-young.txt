@@ -1,0 +1,35 @@
+title:Occult Dragon, Young
+//Its parchment-colored scales rustling like dry leaves, this dragon seems unusually attentive, as if always on the lookout.//
+
+##purple|**Occult Dragon, Young (CR 4)**##
+Medium dragon
+**Init** 12; **Senses** dragon senses; **Notice** 11
+##purple|**__Defense__**##
+**AC** 17, ff 14
+(+2 Dex, +6 natural)
+**HP** 34 (4d12+8)
+**Fort** +6, **Ref** +6, **Will** +6
+**Imnune** cold, fire
+##purple|**__Offense__**##
+**Speed** 40 ft., fly 150 ft.
+**Melee** bite +6 (1d8+3), 2 claws +6 (1d6+2)
+**Special Attacks** breath weapon (15 ft. cone; 2d6 cold or fire; R-DC 12; 1/day)
+**Psychic Magic (CL 4th; caster check +5)
+6 PE - [[[forbid action]]] (W-DC 12)
+**Spells Known (CL 4th; caster check +5)
+1st  (6/day) - [[[burst of adrenaline]]], [[[deja vu]]], [[[mind thrust I]]], [[[psychic reading]]]
+0th (at will) - [[[detect magic]]], [[[open]]], [[[prestidigitation]]], [[[read magic]]] 
+##purple|**__Statistics__**##
+**Str** 14, **Dex** 14, **Con** 15, **Int** 16, **Wis** 14, **Cha** 13
+**Base Atk** +4; **CMB** +6; **CMD** 18
+**Feats** [[[Skill Focus]]] ([[[Deception]]], [[[Perception]]])
+**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +9, [[[Knowledge]]] (arcana) +8, [[[Knowledge]]] (history) +8, [[[Knowledge]]] (psionics) +8, [[[Perception]]] +10, [[[Sense Motive]]] +7
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary
+**Treasure Value** 3,450 gp
+##purple|**__Special Abilities__**##
+**Appraising Sight (Ex)** An occult dragon can appraise items by sight as a free action.
+**Protective Aura (Su)** An occult dragon has an aura that acts as a [[[magic circle against outsiders]]] ([[[The Horde]]], [[[The Disorder]]], or [[[The Order]]]; may be changed as a standard action) as a 20-foot emanation.
+
+Occult dragons infiltrate large urban centers in humanoid form to search for esoteric secrets and psychically charged artifacts to add to their hoards.
