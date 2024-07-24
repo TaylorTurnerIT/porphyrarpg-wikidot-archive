@@ -1,61 +1,36 @@
 title:Primal Dragon Magma
-Between this dragon's jet-black scales run glowing rivulets of lava, and veins aglow with heat shine in the membranes of its wings.
+//Between this dragon's jet-black scales run glowing rivulets of lava, and veins aglow with heat shine in the membranes of its wings.//
 
-MAGMA DRAGON
+##purple|**Magma Dragon**##
+**CR** 4
+[[[dragon]]] ([[[extraplanar]]], [[[fire]]])
+##purple|**__Defense__**##
+**AC** 14, ff 14
+**HP** XX (5d12)
+**Immune** fire
+##purple|**__Offense__**##
+**Speed** 40 ft. 
+**Special Attacks** breath weapon (x/day; x ft. cone; 2d6 fire; R-DC X)
+##purple|**__Statistics__**##
+**Str** 13, **Dex** 16, **Con** 13, **Int** 12, **Wis** 12, **Cha** 11
+##purple|**__Ecology__**##
+**Environment** mountains, Realms Within (Ignatius), underground
+**Organization** solitary
+**Treasure Value** triple
+##purple|**__Special Abilities__**##
+**Magma Tomb (Su)** Once per day, a great wyrm magma dragon can spit lava onto a target within 120 feet, dealing damage normally for its breath weapon. This magma cools instantly—it does not continue doing damage at this point but does entrap the victim (see universal monster rules in appendix; DC equals the dragon's breath weapon save DC, 3d6 minutes, hardness 8, hp 45).
+**Magma Breath (Su)** Three times per day, an ancient magma dragon can breathe a cone of lava instead of fire. The damage is unchanged, but the magma clings to those it damages, dealing half damage each round thereafter for 1d3 rounds. After this magma cools, it crumbles to dust.
+**Spell-Like Abilities (Sp)** A magma dragon gains the following spell-like abilities, usable at will (unless indicated otherwise) on reaching the listed age category. Wyrming—[[[burning hands]]]; Young—[[[scorching ray]]]; Adult—[[[wall of fire]]]; Old—[[[fire shield]]] (warm shield, constant); Ancient—[[[delayed blast fireball]]] (3/day); Great wyrm—[[[wall of lava]]].
+**Superheated (Su)** At young, a magma dragon's bite attack deals additional fire damage equal to its age category.
 
-CN dragon (extraplanar, fire)
-
-BASE STATISTICS
-
-CR 4; Size Tiny; Hit Dice 5d12
-
-Speed 40 ft.
-
-Natural Armor +4; Breath Weapon cone, 2d6 fire
-
-Str 13, Dex 16, Con 13, Int 12, Wis 12, Cha 11
-
-ECOLOGY
-
-Environment any mountains or underground (Plane of Fire)
-
-Organization solitary
-
-Treasure triple
-
-SPECIAL ABILITIES
-
-Magma Tomb (Su) Once per day, a great wyrm magma dragon can spit lava onto a target within 120 feet, dealing damage normally for its breath weapon. This magma cools instantly—it does not continue doing damage at this point but does entrap the victim (see universal monster rules in appendix; DC equals the dragon's breath weapon save DC, 3d6 minutes, hardness 8, hp 45).
-
-Magma Breath (Su) Three times per day, an ancient or older magma dragon can breathe a cone of lava instead of fire. The damage is unchanged, but the magma clings to those it damages, dealing half damage each round thereafter for 1d3 rounds. After this magma cools, it crumbles to dust.
-
-Spell-Like Abilities (Sp) A magma dragon gains the following spell-like abilities, usable at will (unless indicated otherwise) on reaching the listed age category. Very young—burning hands; Juvenile—scorching ray; Adult—wall of fire; Old—fire shield (warm shield, constant); Ancient—delayed blast fireball (3/day); Great wyrm—wall of lava.
-
-Superheated (Su) At young age and older, a magma dragon's bite attack deals additional fire damage equal to its age category.
-
-Table: Magma Special Abilities
-Age Category	Special Abilities	Caster Level
-Wyrmling	Immune to fire, vulnerable to cold	—
-Very young	Burning hands	—
-Young	Superheated	1st
-Juvenile	Scorching ray	3rd
-Young adult	DR 5/magic, spell resistance	5th
-Adult	Frightful presence, wall of fire	7th
-Mature adult	DR 10/magic	9th
-Old	Fire shield	11th
-Very old	DR 15/magic	13th
-Ancient	Magma breath, delayed blast fireball	15th
-Wyrm	DR 20/magic	17th
-Great wyrm	Magma tomb, wall of lava	19th
-
-||||||~ Table: Crystal Special Abilities||
+||||||~ Table: Magma Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
-||Wyrmling|| Immunity to sonic, razor sharp ||—||
-||Young ||[[[Color Spray]]], tremorsense ||—||
-||Adult ||Frightful presence, [[[rainbow pattern]]]|| 1st||
-||Old|| DR 10/magic, [[[stone to flesh]]] ||5th||
-||Ancient|| Ray reflection, [[[prismatic spray]]]|| 9th||
-||Great wyrm|| DR 20/magic, [[[imprisonment]]], scintillating aura|| 13th||
+||Wyrmling|| [[[burning hands]]], immune to fire ||—||
+||Young ||[[[scorching ray]]], superheated  ||—||
+||Adult ||DR 5/magic, frightful presence, spell resistance, [[[wall of fire]]]|| 1st||
+||Old|| DR 10/magic, [[[fire shield]]] ||5th||
+||Ancient||DR 15/magic, magma breath, [[[delayed blast fireball]]] || 9th||
+||Great wyrm|| DR 20/magic, magma tomb, [[[wall of lava]]]|| 13th||
 ||Invictus|| ||17th||
 
 -----
