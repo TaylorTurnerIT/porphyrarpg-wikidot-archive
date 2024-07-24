@@ -19,7 +19,7 @@ Small dragon
 **Str** 10, **Dex** 16, **Con** 13, **Int** 14, **Wis** 12, **Cha** 11
 **Base Atk** +2; **CMB** +1; **CMD** 14
 **Feats** [[[Skill Focus]]] ([[[Deception]]], [[[Perception]]])
-**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +9, [[[Knowledge]]] (arcana) +8, [[[Knowledge]]] (history) +8, [[[Knowledge]]] (psionics) +8, [[[Perception]]] +10, [[[Sense Motive]]] +7
+**Skills** [[[Acrobatics]]] +8, [[[Deception]]] +9, [[[Knowledge]]] (arcana) +8, [[[Knowledge]]] (history) +8, [[[Knowledge]]] (psionics) +8, [[[Perception]]] +10, [[[Sense Motive]]] +7
 ##purple|**__Ecology__**##
 **Environment** any
 **Organization** solitary
