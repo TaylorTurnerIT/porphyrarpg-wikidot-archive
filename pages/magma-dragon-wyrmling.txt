@@ -1,0 +1,29 @@
+title:Magma Dragon, Wyrmling
+//Between this dragon's jet-black scales run glowing rivulets of lava, and veins aglow with heat shine in the membranes of its wings.//
+
+##purple|**Magma Dragon, Wyrmling (CR 4)**##
+Small [[[dragon]]] ([[[extraplanar]]], [[[fire]]])
+**Init** 13; **Senses** dragon senses; **Notice** 19
+##purple|**__Defense__**##
+**AC** 14, ff 14
+**HP** 37 (5d12+5)
+**Fort** +7, **Ref** +7, **Will** +5
+**Immune** fire
+##purple|**__Offense__**##
+**Speed** 40 ft., fly 150 ft. 
+**Melee** bite +7 (1d6+1), 2 claws +7 (1d4+1)
+**Special Attacks** breath weapon (2/day; 15 ft. cone; 2d6 fire; R-DC 13)
+**Spell-Like Abilities (CL 5th; caster check +5)
+At will - [[[burning hands]]] (R-DC 11)
+##purple|**__Statistics__**##
+**Str** 13, **Dex** 16, **Con** 13, **Int** 12, **Wis** 12, **Cha** 11
+**Base Atk** +5; **CMB** +5; **CMD** 18
+**Feats** [[[Great Fortitude]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +9, [[[Intimidate]]] +8, [[[Knowledge]]] (planes) +9, [[[Perception]]] +9, [[[Sense Motive]]] +9, [[[Stealth]]] +15
+**Languages** Common, Draconic, Ignan
+##purple|**__Ecology__**##
+**Environment** mountains, [[[Realms Within]]] ([[[Ignatius]]]), underground
+**Organization** solitary
+**Treasure Value** 3,450 gp
+
+Temperamental and prone to violent outbursts, magma dragons are regarded by most other dragons as dangerously insane—an assumption that, more often than not, proves correct. One can rarely predict a magma dragon's state of mind until it either attacks or attempts to engage in conversation. For their part, magma dragons can justify all of their actions—they just rarely feel the need to do so.
