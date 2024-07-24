@@ -5,19 +5,18 @@ title:Fossegrim
 Medium [[[fey]]] ([[[amphibious]]])
 **Init** 17; **Senses** [[[low-light vision]]]; **Notice** 26
 ##purple|**__Defense__**##
-
-
+**AC** 18, ff 14 
+(+3 Dex, +1 dodge, +4 natural)
+**HP** 52 (5d6+35)
+**Fort** +3, **Ref** +7, Will +6
+**DR** 5/cold iron
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
-**AC** 18, ff 14 
-(+3 Dex, +1 dodge, +4 natural)
-**HP** 94 (9d6+63)
-**Fort** +5, **Ref** +9, Will +8
 
-DR 5/cold iron
 
 OFFENSE
 
