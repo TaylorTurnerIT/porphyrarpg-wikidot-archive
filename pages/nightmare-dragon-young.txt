@@ -1,0 +1,28 @@
+title:Nightmare Dragon, Young
+//This ebony dragon with red frills appears terribly contorted and trails shadows.//
+
+##purple|**Nightmare Dragon, Young (CR 4)**##
+Medium [[[dragon]]] ([[[extraplanar]]])
+**Init** 15; **Senses** dragon senses, dreamsight, [[[see in blackness]]]; **Notice** 20
+##purple|**__Defense__**##
+**AC** 15, ff 13
+(+1 Dex, +5 natural)
+**HP** 52 (5d12+20)
+**Fort** +8, **Ref** +5, **Will** +6
+**DR** 5/magic; **Immune** acid, mind
+##purple|**__Offense__**##
+**Speed** 60 ft., fly 150 ft.
+**Melee** bite +9 (1d6+6), 2 claws +9 (1d4+4)
+**Special Attacks** breath weapon (30 ft. cone; 4d6 acid; R-DC 16; 2/day)
+##purple|**__Statistics__**##
+**Str** 19, **Dex** 13, **Con** 18, **Int** 12, **Wis** 14, **Cha** 15
+**Base Atk** +5; **CMB** +9; **CMD** 20
+**Feats** [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +10, [[[Intimidate]]] +10, [[[Knowledge]]] (planes) +9, [[[Perception]]] +10, [[[Sense Motive]]] +10, [[[Survival]]] +10
+**Languages** Common, Draconic
+##purple|**__Ecology__**##
+**Environment** [[[Realms Between]]] ([[[Dreamlands]]])
+**Organization** solitary
+**Treasure Value** 3,450 gp
+
+These hunters of the [[[Dreamlands]]] seek to wreak nightmares on sleepers and make existing bad dreams even more terrifying. Nightmare dragons often work with night hags in their grim collection of sleeping souls.
