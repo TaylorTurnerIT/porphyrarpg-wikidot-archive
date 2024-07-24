@@ -24,13 +24,16 @@ Medium dragon
 **Str** 14, **Dex** 14, **Con** 15, **Int** 16, **Wis** 14, **Cha** 13
 **Base Atk** +4; **CMB** +6; **CMD** 18
 **Feats** [[[Skill Focus]]] ([[[Deception]]], [[[Perception]]])
-**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +9, [[[Knowledge]]] (arcana) +8, [[[Knowledge]]] (history) +8, [[[Knowledge]]] (psionics) +8, [[[Perception]]] +10, [[[Sense Motive]]] +7
+**Skills** [[[Acrobatics]]] +9, [[[Deception]]] +12, [[[Knowledge]]] (arcana) +10, [[[Knowledge]]] (history) +10, [[[Knowledge]]] (planes) +10, [[[Knowledge]]] (psionics) +10, [[[Perception]]] +12, [[[Sense Motive]]] +9, [[[Survival]]] +9
+**Languages** Celestial, Common, Draconic
+**SQ** change shape (humanoid; [[[polymorph]]])
 ##purple|**__Ecology__**##
 **Environment** any
 **Organization** solitary
 **Treasure Value** 3,450 gp
 ##purple|**__Special Abilities__**##
 **Appraising Sight (Ex)** An occult dragon can appraise items by sight as a free action.
+**Change Shape (Su)** A young occult dragon can assume any humanoid form of its size or smaller an unlimited number of times per day as if using polymorph.
 **Protective Aura (Su)** An occult dragon has an aura that acts as a [[[magic circle against outsiders]]] ([[[The Horde]]], [[[The Disorder]]], or [[[The Order]]]; may be changed as a standard action) as a 20-foot emanation.
 
 Occult dragons infiltrate large urban centers in humanoid form to search for esoteric secrets and psychically charged artifacts to add to their hoards.
