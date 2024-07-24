@@ -31,3 +31,9 @@ dragon
 ||Ancient||Item mastery||	13th||
 ||Great Wyrm|| DR 15/magic, undetectable essence||	17th||
 ||Draco Invictus|| || ||
+
+-----
+**Occult Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="occult-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
