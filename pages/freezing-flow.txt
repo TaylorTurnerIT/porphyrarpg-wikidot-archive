@@ -1,25 +1,24 @@
 title:Freezing Flow
 //This transparent blue formation of ice is as forbidding as the serpent it resembles.//
 
-FREEZING FLOWCR 4
+##purple|**Freezing Flow (CR 4)**##
+Large [[[ooze]]] (water)
+**Init** 13; **Senses** [[[blindsense]]] 60 ft.; **Notice** 5
+##purple|**__Defense__**##
+**AC** 16, ff 13 
+(+3 Dex, +4 natural, –1 size)
+**HP** 47 (5d8+25)
+**Fort** +9, Ref +4, Will –4
+**Immune** cold, ooze traits
+**Vulnerable** fire
+##purple|**__Defense__**##
 
-XP 1,200
+##purple|**__Defense__**##
+##purple|**__Defense__**##
+##purple|**__Defense__**##
 
-N Large ooze (cold, water)
 
-Init –5; Senses blindsense 60 ft.; Perception –5
 
-DEFENSE
-
-AC 16, touch 12, flat-footed 13 (+3 Dex, +4 natural, –1 size)
-
-hp 47 (5d8+25)
-
-Fort +6, Ref +3, Will –4
-
-Immune cold, ooze traits
-
-Weaknesses vulnerable to fire
 
 OFFENSE
 
