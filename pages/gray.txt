@@ -5,45 +5,26 @@ title:Gray
 Small [[[monstrous humanoid]]] ([[[extraterrestrial]]])
 **Init** 13; **Senses** [[[darkvision]]]; **Notice** 18
 ##purple|**__Defense__**##
-
+**AC** 14, ff 11 
+(+3 Dex, +1 size)
+**HP** 45 (6d10+12)
+**Fort** +4, **Ref** +8, **Will** +9; -2 vs. disease
 ##purple|**__Offense__**##
+**Speed** 20 ft.
+**Melee** slam +6 (sensory overload)
+**Special Attacks** probe, sleep paralysis (W-DC 16)
+**Psychic Magic (CL 5th, caster check +12)**
+7 PE—[[[anticipate thoughts]]] (2 PE, W-DC 16), [[[mind thrust II]]] (2 PE, W-DC 16), [[[sleep]]] (1 PE, F-DC 15)
+**Spell-Like Abilities (CL 5th; caster check +12)**
+Constant—[[[blink]]]
 ##purple|**__Statistics__**##
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
-
-
-DEFENSE
-
-AC 14, touch 14, flat-footed 11 (+3 Dex, +1 size)
-
-hp 39 (6d8+12)
-
-Fort +4, Ref +4, Will +9
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee touch +2 (sensory overload)
-
-Special Attacks probe, sleep paralysis (DC 16)
-
-Psychic Magic (CL 5th, concentration +9)
-
-7 PE—anticipate thoughts (2 PE, DC 16), mind thrust II OA (2 PE, DC 16), sleep (1 PE, DC 15)
-
-Spell-Like Abilities (CL 5th; concentration +9)
-
-Constant—blink
-
-STATISTICS
-
-Str 9, Dex 16, Con 15, Int 18, Wis 14, Cha 17
-
-Base Atk +3; CMB +1; CMD 13
-
-Feats Combat Casting, Improved Iron Will, Iron Will
+**Str** 9, **Dex** 16, **Con** 15, **Int** 18, **Wis** 14, **Cha** 17
+**Base Atk** +3; **CMB** +1; **CMD** 14
+**Feats** [[[Ability Focus]]] (sleep paralysis), [[[Combat Casting]]], [[[Iron Will]]]
 
 Skills Heal +8, Knowledge (any one) +10, Knowledge (arcana) +7, Knowledge (planes) +10, Perception +8, Sense Motive +8, Spellcraft +10
 
