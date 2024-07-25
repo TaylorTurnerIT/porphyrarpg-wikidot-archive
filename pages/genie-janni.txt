@@ -5,7 +5,7 @@ title:Genie, Janni
 Medium [[[outsider]]] ([[[native]]])
 **Init** 16; **Senses** [[[darkvision]]]; **Notice** 21
 ##purple|**__Defense__**##
-**AC** 20, ff 17 
+**AC** 20, ff 17; +4 vs. AoO
 (+6 armor, +2 Dex, +1 dodge, +1 natural)
 **HP** 39 (6d10+6)
 **Fort** +3, **Ref** +7, **Will** +7
@@ -25,11 +25,10 @@ Medium [[[outsider]]] ([[[native]]])
 
 
 
-Str 16, Dex 15, Con 12, Int 14, Wis 15, Cha 13
-
-Base Atk +6; CMB +9; CMD 22
-
-Feats Combat Reflexes, Dodge, Improved InitiativeB, Mobility
+**Str** 16, **Dex** 15, **Con** 12, **Int** 14, **Wis** 15, **Cha** 13
+**Base Atk** +6; **CMB** +9; **CMD** 22
+**Feats** [[[Combat Reflexes]]], [[[Dodge]]], [[[Improved Initiative]]]
+**Skills** [[[Acrobatics]]] +11, [[[Perception]]] +11, [[[Profession]]] (weaponsmith) +11
 
 Skills Appraise +11, Craft (any one—usually weaponsmith) +11, Fly +14, Perception +11, Ride +6, Sense Motive +11, Spellcraft +11, Stealth +6
 
