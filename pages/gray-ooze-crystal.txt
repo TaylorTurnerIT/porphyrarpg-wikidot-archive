@@ -1,0 +1,30 @@
+title:Gray Ooze Crystal
+##purple|**Gray Ooze, Crystal (CR 4)**##
+Medium [[[ooze]]] (aquatic)
+**Init** 5; **Senses** [[[blindsight]]] 60 ft.; **Notice** 5
+##purple|**__Defense__**##
+**AC** 5, flat-footed 5
+(–5 Dex)
+**HP** 50 (4d8+32)
+**Fort** +12, **Ref** –4, **Will** –4
+**Defensive Abilities** ooze traits; **Immune** cold, fire
+##purple|**__Offense__**##
+**Speed** 10 ft., swim 30 ft. 
+**Melee** slam +6 (1d6+4 plus 1d6 acid and paralysis (F-DC 20; 3d6 rounds)
+**Special Attacks** acid
+##purple|**__Statistics__**##
+**Str** 16, **Dex** 1, **Con** 26, **Int** —, **Wis** 1, **Cha** 1
+**Base Atk** +3; **CMB** +6; **CMD** 11 (can't be tripped)
+**Combat Maneuvers** +4 grab
+**SQ** transparent
+##purple|**__Ecology__**##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Acid (Ex; Con)** The digestive acid that covers a gray ooze dissolves metals and organic material, but not stone. Each slam and constrict attack deals 1d6 additional acid damage. Armor or clothing worn by a creature grappled by a gray ooze takes the same amount of acid damage unless the wearer succeeds on a DC 20 Reflex saving throw. A wooden or metal weapon that strikes a gray ooze takes 1d6 acid damage unless the weapon's wielder succeeds on a DC 20 Reflex save. The ooze's touch deals 12 points of acid damage per round to wooden or metal objects, but the ooze must remain in contact with the material for 1 full round in order to deal this damage.
+**Transparent (Ex)** Due to its lack of vivid coloration, a gray ooze is difficult to discern from its surroundings in most environments. A DC 15 [[[Perception]]] check is required to notice the gray ooze. Any creature that fails to notice a gray ooze and walks into it automatically suffers damage as if struck by the ooze's slam attack and is immediately subject to a grab attempt by the ooze.
+
+Swimming through cold water and dark waters crystal oozes consume any organic materials they encounter. Despite its lack of intelligence, the crystal ooze is a most problematic creature due to its transparency.
+
+Some sages believe that the crystal ooze is the result of a failed alchemical experiment, while others postulate that the first crystal oozes spontaneously arose from a cesspit of magical detritus. Of course, these theories that crystal oozes are not living organisms, but rather the alchemical result of an unfortunate mixture of rare caustic fluids and magical waste, are derided by many who dwell in areas plagued by the creatures but which do not have a long history of magical pollution.
