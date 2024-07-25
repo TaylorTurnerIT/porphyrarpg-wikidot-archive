@@ -11,24 +11,19 @@ Medium [[[outsider]]] ([[[native]]])
 **Fort** +3, **Ref** +7, **Will** +7
 **Resist** fire 10
 ##purple|**__Offense__**##
-
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
 **Speed** 30 ft., fly 20 ft.; 20 ft., fly 15 ft. in chainmail
 **Melee** scimitar +9/+4 (1d6+4/18–20)
 **Ranged** composite longbow +8/+3 (1d8+3/×3)
 **Special Attacks** change size
+**Spell-Like Abilities (CL 6th; caster check +7)**
+3/day—[[[invisibility]]] (self only), [[[plane shift]]] (willing targets to the Realms Within, Astral Plane, or Material Plane only), [[[speak with animals]]]
+1/day—[[[create food and water]]], [[[ethereal jaunt]]] (for 1 hour)
+##purple|**__Statistics__**##
 
-Spell-Like Abilities (CL 8th)
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-3/day—invisibility (self only), plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only), speak with animals
 
-1/day—create food and water, ethereal jaunt (for 1 hour)
-
-STATISTICS
 
 Str 16, Dex 15, Con 12, Int 14, Wis 15, Cha 13
 
