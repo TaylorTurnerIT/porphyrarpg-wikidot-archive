@@ -2,37 +2,25 @@ title:Genie, Janni
 //This regal figure looks like a tall, well-proportioned human, save that its eyes sparkle with strange light.//
 
 ##purple|**Genie, Janni (CR 4)**##
+Medium [[[outsider]]] ([[[native]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 21
 ##purple|**__Defense__**##
+**AC** 20, ff 17 
+(+6 armor, +2 Dex, +1 dodge, +1 natural)
+**HP** 39 (6d10+6)
+**Fort** +3, **Ref** +7, **Will** +7
+**Resist** fire 10
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-N Medium outsider (native)
-
-Init +6; Senses darkvision 60 ft.; Perception +11
-
-DEFENSE
-
-AC 20, touch 13, flat-footed 17 (+6 armor, +2 Dex, +1 dodge, +1 natural)
-
-hp 39 (6d10+6)
-
-Fort +6, Ref +7, Will +4
-
-Resist fire 10
-
-OFFENSE
-
-Speed 30 ft., fly 20 ft. (perfect); 20 ft., fly 15 ft. (perfect) in chainmail
-
-Melee scimitar +9/+4 (1d6+4/18–20)
-
-Ranged composite longbow +8/+3 (1d8+3/×3)
-
-Special Attacks change size
+**Speed** 30 ft., fly 20 ft.; 20 ft., fly 15 ft. in chainmail
+**Melee** scimitar +9/+4 (1d6+4/18–20)
+**Ranged** composite longbow +8/+3 (1d8+3/×3)
+**Special Attacks** change size
 
 Spell-Like Abilities (CL 8th)
 
