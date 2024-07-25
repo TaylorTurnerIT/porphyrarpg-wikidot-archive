@@ -25,7 +25,7 @@ table.wiki-content-table {
 
 ||~ HD||~ 	Abilities||
 ||1–2	||[[[Protection from outsiders]]] 3/day, [[[rally]]]||
-||3–4||	[[[Aid]]], [[[Detect creatures]]]||
+||3–4||	[[[Aid]]], [[[Detect creature]]]||
 ||5–6	||[[[Cure serious wounds]]], [[[Neutralize poison]]]||
 ||7–8	||[[[Flame Strike]]], [[[Remove disease]]]||
 ||9–10	||[[[Dispel Outsider]]]||
@@ -38,3 +38,8 @@ table.wiki-content-table {
 **Abilities:** A half-celestial gains a +4 bonus on three ability scores of its choice and a +2 bonus on the other three.
 
 **Skills:** A half-celestial with racial Hit Dice has skill points per racial Hit Die equal to 6 + its Intelligence modifier. Racial class skills are unchanged from the base creature's. Skill ranks from class levels are unaffected.
+-----
+**Sample Half-Celestial**
+[[module ListPages category="*" order="title" perPage="250" tags="half-celestial" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
