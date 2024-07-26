@@ -1,15 +1,42 @@
 title:Samurai
-//Behold the blade:
-//In the right hands a savior,
-//the wrong hands, a stick…
-- Ch’un Lo, poet
+* [[[Samurai Lore]]]
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+-----
+Few warriors are more dedicated to honor and the code of the warrior than the samurai. Trained from an early age in the art of war and sworn to the service of a lord, the samurai holds a position of power and respect in many lands, often serving as the voice and justice of the local noble. The samurai takes on his training with zeal, learning the way of the blade (typically a katana), the bow, and the horse. Some even learn how to effectively use firearms, if they are available. The samurai is often the most trusted soldier in his lord's employ. In him, the common folk see honor and sacrifice. He is an honorable warrior, dedicated to the realm and the leaders that guide it.
 
-All lands need armies, and all armies need leaders. Though any common peasant or farmer can be handed a crossbow and told how to aim it, only with years of study and discipline can a warrior gain the kind of mastery over the blade and bow that a true soldier requires. In the lands of Porphyra, these soldiers go by many names: knight, cavalier, officer; but for several nations, the name samurai is the only one that could ever describe a master soldier.
+**Role:** While typically sworn to the service of a lord, a samurai is usually given free reign as to how he performs that service. As such, samurai can sometimes be found with other adventurers, taking the fight to the enemies of their masters. Other samurai become ronin, striving to serve an ideal without paying fealty to a lord. In either case, samurai make powerful allies, capable of withstanding nearly any harm while dispatching their foes with deadly precision. The samurai is an alternate class for the cavalier base class.
 
-Across the Lotus Blossom Steppes, war-minded tribes often look first to their samurai for leadership. Trained in small collectives, occasionally even learning alongside members of other, allied tribesmen, these samurai are often most likely to turn to the horse or the bow as their weapon of choice, taking advantage of the open fields of the Steppes. Most often, when a great leader has united the tribes into a unified force, that leader has called himself a samurai.
+**Hit Die:** d10.
+**Starting Wealth: ** 175 gp
 
-The classless, peaceful Last Kingdom has little use for organized samurai. This does not mean, however, that samurai don’t have their place. The Last Kingdom in fact boasts the largest population of ronin in the land of Porphyra, soldiers for hire who pledge themselves to either coin or causes they find just.
+**Class Skills:** The samurai's class skills are [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Diplomacy]]] (Cha), [[[Handle Animal]]] (Wis/Cha), [[[Intimidate]]] (Str/Cha), [[[Profession]]] (Wis), [[[Ride]]] (Dex), and [[[Sense Motive]]] (Wis). You will gain additional class skills from the military order that you select. 
+**Skill Ranks per Level:** 4 + Int modifier.
 
-Jengu-na, despite their neutrality and isolationist stance, still boasts a sizable number of samurai, often found in the nation’s many garrisons and dedicated to preserving Jengu-na’s peace and borders. Closer to the nation’s core, many will hire samurai as bodyguards, or part of personal militias. Like many of its citizens away from the capitol and outside of the comforts of the bureaucracy, a number of samurai have found themselves questioning their empire’s isolationism, in particular the Yamabushi order.
-
-Samurai in Porphyra often have less reason than others to adventure. With their high levels of training and leadership ability, a samurai can often find themselves a good position just by staying right where he is. However, it isn’t uncommon for a samurai to find themselves stricken with wanderlust, and a need to travel. Some samurai orders demand that their young students go out into the world and experience it, in order to better understand themselves and their place in it. Even exile is a strong possibility that could lead a samurai to the farthest parts of the globe from home in shame.
+-----
+**Table: Samurai**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ 	Special||
+||1st||	+1	||+2	||+0||	+0	||Challenge 1/day, mount, order, resolve||
+||2nd	||+2	||+3||	+0	||+0||	Order ability||
+||3rd	||+3	||+3||	+1||	+1||	Weapon expertise||
+||4th	||+4	||+4	||+1	||+1||	Challenge 2/day, mounted archer||
+||5th	||+5	||+4	||+1||	+1||	Banner||
+||6th	||+6||	+5||	+2||	+2||	Bonus feat||
+||7th	||+7||+5||+2||+2||Challenge 3/day||
+||8th||+8||+6||+2||+2||	Order ability||
+||9th||	+9||+6||+3||	+3||	Greater resolve||
+||10th||+10||+7||+3||+3||Challenge 4/day||
+||11th	||+11||+7||+3||+3||	Honorable stand||
+||12th||+12||	+8||	+4||	+4||	Bonus feat, demanding challenge||
+||13th||	+13||	+8||	+4	||+4	||Challenge 5/day||
+||14th||	+14||	+9||	+4	||+4||	Greater banner||
+||15th	||+15||	+9||+5||+5||	Order ability||
+||16th	||+16||	+10||	+5||	+5||	Challenge 6/day||
+||17th	||+17||	+10||	+5||	+5||	True resolve||
+||18th	||+18||	+11||	+6||	+6||	Bonus feat||
+||19th	||+19||+11||+6||+6||	Challenge 7/day||
+||20th	||+20||+12||+6||+6||	Last stand||
