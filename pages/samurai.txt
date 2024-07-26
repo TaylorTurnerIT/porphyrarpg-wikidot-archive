@@ -40,3 +40,30 @@ Few warriors are more dedicated to honor and the code of the warrior than the sa
 ||18th	||+18||	+11||	+6||	+6||	Bonus feat||
 ||19th	||+19||+11||+6||+6||	Challenge 7/day||
 ||20th	||+20||+12||+6||+6||	Last stand||
+
+
++ Class Features
+The following are the class features of the samurai.
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial, katana, naginata, and wakizashi) and armor (heavy, light, and medium) and shields (except tower shields).
+
+**Challenge (Ex):** Once per day, you can challenge a foe to combat. As a swift action, you choose one target within sight to challenge. Your melee attacks deal extra damage when made against the target of your challenge. This extra damage is equal to your class level. You can use this ability once per day at 1st level, plus one additional time per day for every three levels beyond 1st, to a maximum of seven times per day at 19th level.
+
+Challenging a foe requires much of your concentration. You take a –2 penalty to your Armor Class, except against attacks made by the target of your challenge.
+
+The challenge remains in effect until the target is dead or unconscious, or until the combat ends. Your challenge also includes another effect, which is listed in the section describing your military order.
+
+**Mount (Ex):** You gain the service of a loyal and trusty steed to carry him into battle. This mount functions as an [[[animal companion]]], using the your class level. The creature must be one that he is capable of riding and that is suitable as a mount. If you are a medium race, you can select a [[[camel]]] or a [[[horse]]]. If you are a small race, you can select a [[[pony]]] or a [[[wolf]]]. The GM may approve other animals as suitable mounts.
+
+You do not take an armor check penalty on [[[Ride]]] checks while riding your mount. The mount is always considered combat trained and begins play with proficiency in light armor. Your mount does not gain the share spells special ability.
+
+Your bond with your mount is strong, with the pair learning to anticipate each other's moods and moves. Should your mount die, you may find another mount to serve you after 1 week of mourning. The new mount does not gain the link, evasion, devotion, or improved evasion special abilities until the next time you gain a level.
+
+**Military Order (Ex):** At 1st level, you must pledge yourself to a specific order, typically the order of the warrior. The order grants you several bonuses, class skills, and special abilities. In addition, each order includes several edicts you must follow. If you violate these edicts, you lose the benefits of your order's challenge ability for 24 hours. The violation of an edict is subject to GM interpretation.
+
+Most samurai belong to the order of the warrior and are dedicated to their lord. Those without a lord, or who chose to abandon their lord, are ronin. You may instead elect to dedicate himself to one of the orders listed below. 
+
+If you wish to change you order must undertake a lengthy process to dedicate yourself to a new cause. When this choice is made, you immediately lose the benefits from your old order. You must then follow the edicts of your new order for one entire level without gaining any benefits from that order. Once you have accomplished this, you gain all the bonuses from his new order. The only exception to this is when you decide to become a ronin. You can elect to become a ronin immediately, losing the benefits from your old order and replacing them with the new benefits from the ronin order. Once a ronin, however, the only way for you to change to another order is through the method described above. Note that the names of these orders might vary depending upon the campaign setting or GM's preference.
+
+[[module ListPages category="*" order="title" perPage="250" tags="samurai-order" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
