@@ -24,13 +24,12 @@ dagger +8 (1d3+4/19-20), claw +4 (1d3+2 plus [[[grab]]])
 
 
 
-Str 18, Dex 13, Con 18, Int 9, Wis 14, Cha 7
-
-Base Atk +3; CMB +6 (+10 grapple); CMD 17 (25 vs. trip)
-
-Feats Power Attack, Skill Focus (Intimidate), Weapon Focus (claw)
-
-Skills Intimidate +9, Knowledge (nobility) +4, Perception +10, Swim +18
+**Str** 18, **Dex** 13, **Con** 18, **Int** 9, **Wis** 14, **Cha** 7
+**Base Atk** +3; **CMB** +6; **CMD** 17
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (claw)
+**Skills** 
+ Intimidate +9, Knowledge (nobility) +4, Perception +10, Swim +18
 
 Languages Common (can't speak)
 
