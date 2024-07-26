@@ -11,26 +11,18 @@ Small [[[aberration]]] ([[[aquatic]]])
 **HP** 42 (5d8+20)
 **Fort** +5, **Ref** +2, **Will** +6
 ##purple|**__Offense__**##
-
+**Speed** 30 ft., swim 20 ft.
+**Melee** 2 claws +9 (1d3+4 plus [[[grab]]]) or 
+dagger +8 (1d3+4/19-20), claw +4 (1d3+2 plus [[[grab]]])
+**Ranged** dagger +5 (1d3+4/19-20)
+**Special Attacks** challenge (2/day), [[[constrict]]] (1d3+4), grab (Medium), intimidating glare
 ##purple|**__Statistics__**##
+
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-OFFENSE
-
-Speed 30 ft., swim 20 ft.
-
-Melee 2 claws +9 (1d3+4 plus grab) or
-
-dagger +8 (1d3+4/19-20), claw +4 (1d3+2 plus grab)
-
-Ranged dagger +5 (1d3+4/19-20)
-
-Special Attacks challenge (2/day), constrict (1d3+4), grab (Medium), intimidating glare
-
-STATISTICS
 
 Str 18, Dex 13, Con 18, Int 9, Wis 14, Cha 7
 
