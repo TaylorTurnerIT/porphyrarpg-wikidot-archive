@@ -21,7 +21,7 @@ Few warriors are more dedicated to honor and the code of the warrior than the sa
 **Table: Samurai**
 ||~ Level||~ BAB||~ FS||~ RS||~ WS||~ 	Special||
 ||1st||	+1	||+2	||+0||	+0	||Challenge 1/day, mount, order, resolve||
-||2nd	||+2	||+3||	+0	||+0||	Order ability||
+||2nd	||+2	||+3||	+0	||+0||Always ready, order ability||
 ||3rd	||+3	||+3||	+1||	+1||	Weapon expertise||
 ||4th	||+4	||+4	||+1	||+1||	Challenge 2/day, mounted archer||
 ||5th	||+5	||+4	||+1||	+1||	Banner||
@@ -73,6 +73,8 @@ If you wish to change you order must undertake a lengthy process to dedicate you
 * **Determined:** As a standard action, you can spend one use of your resolve to remove the [[[fatigued]]], [[[shaken]]], or [[[sickened]]] condition. At 8th level, you can remove the [[[exhausted]]], [[[frightened]]], [[[nauseated]]], or [[[staggered]]] condition. If the condition has a duration longer than 1 hour or is permanent, this ability removes the condition for 1 hour, at which time the condition returns.
 * **Resolute:** Whenever you are required to make a Fortitude or Will save, you can spend one use of your resolve as an immediate action to roll twice and take the better result. You must decide to use this ability before he rolls the saving throw.
 * **Unstoppable:** When you are reduced to fewer than 0 hit points but not slain, you can spend one use of your resolve as an immediate action to instantly stabilize and remain conscious. You are staggered, but you do not fall unconscious and begin dying if you take a standard action. You do fall unconscious if he takes additional damage from any source.
+
+**Always Ready (Ex)** At 2nd level, you may always take a full-round of actions in a surprise round. 
 
 **Weapon Expertise (Ex):** At 3rd level, you gain an unparalleled expertise with your chosen weapons. At 3rd level, you select either the katana, longbow, naginata, or wakizashi. You can draw the selected weapon as a free action. In addition, whenever you threaten a critical hit with the selected weapon, you gains a +2 bonus on the confirmation roll. Finally, your samurai levels count as fighter levels and stack with any fighter levels you possess for the purposes of meeting the prerequisites for feats that designate your chosen weapon, such as [[[Weapon Specialization]]].
 
