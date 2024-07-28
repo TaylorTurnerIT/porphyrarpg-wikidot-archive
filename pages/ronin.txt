@@ -1,0 +1,21 @@
+title:Ronin
+**Ronin**
+While most samurai belong to the order of the warrior, dedicating their considerable skills to the service of a lord, land, and people, some find themselves without a master, either as a result of disgrace or death, or occasionally by choice. Known as ronin, these samurai wander the lands, serving their own code of ideals. While ronin are significantly freer to do as they please, they do not receive the same respect and support that a more dedicated samurai can count on. Note that cavaliers can select this order, but they are typically called knights errant instead of ronin.
+
+**Becoming Ronin:** Normally, when you wish to change you order, you must undergo a lengthy process that requires you to adhere to the edicts of your new order for a period of time before receiving any benefits. This is not the case with ronin. Once you decide to become a ronin, you immediately lose the bonuses, skills, and abilities of your old order and gain those of the ronin order. If you wish to once again dedicate yourself to another order, you must do so using the normal rules.
+
+**Edicts:** You follow your personal code of ethics and honor. As such, your edicts are extremely flexible and subject to change. You should determine your own edicts, which should include at least three provisions. These edicts are subject to GM approval.
+
+**Challenge:** Whenever you are the target of a challenge, a smite, a quarry, or similar effect, and you issue a challenge against that character in return, you receive a +1 morale bonus on attack rolls made against the target of you challenge and a +1 dodge bonus to your AC against attacks made by the target of your challenge. These bonuses increase by +1 for every four class levels you possess (to a maximum of +6 at 20th level).
+
+**Skills:** A ronin adds [[[Knowledge]]] (local) (Int) and [[[Survival]]] (Wis) to his list of class skills.
+
+**Order Abilities:** You gain the following abilities as he increases in level.
+
+* **Self Reliant (Ex):** At 2nd level, you learn to rely solely on yourself, even in the most difficult of times. Whenever you fail a Will saving throw against an effect with a duration greater than 1 round, you can attempt another saving throw at the end of the second round of the effect. If you make this saving throw, it has the same effect as if you had made the original save (negating part or all of the effect). In addition, whenever you are brought below 0 hit points, on his next turn he can roll twice to stabilize, taking the better result.
+* **Without Master (Ex):** At 8th level, your fierce independence allows you to overcome staggering odds. You can summon up this willpower as an immediate action, and can use it in one of three ways. 
+ * You can use your willpower whenever an attack would reduce him to fewer than 0 hit points but wouldn't kill him, to instead be at 1 hit point and conscious. 
+ * You can use his willpower after making an attack roll to confirm a critical hit in order to reroll the confirmation roll. 
+ * You can use his willpower to take 10 on a skill check during combat, even if the situation or the skill would not normally allow him to take 10. 
+A ronin can use this ability once during a combat.
+* **Chosen Destiny (Ex):** At 15th level, you are the master of your own destiny. Whenever you make a saving throw against a enchantment effect, you may roll twice and take the better result. In addition, once per day, you can treat any one d20 roll as if the result were a natural 20. You must declare the use of this ability before the roll is made.
