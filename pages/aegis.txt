@@ -49,3 +49,15 @@ All the following are class features of the aegis.
 **Power Points/Day:** Your ability to manifest some of your abilities is limited by the power points you have available. Your base daily allotment of power points is given on Table: The Aegis. In addition, you receive bonus power points per day if you have a high Intelligence score (see Table: [[[Ability Modifiers and Bonus Power Points]]]), treating your manifester level for the purposes of bonus power points as equal to your class level. Your race may also provide bonus power points per day, as may certain feats and items.
 
 **Astral Repair (Ps):** You are capable of repairing  mundane items, restoring 2 hit points of damage to the touched item as a standard action usable at will. If the object has the [[[broken]]] condition, this condition is removed if the object is restored to at least half its original hit points. All of the pieces of an object must be present for this ability to function. This ability has no effect on objects that have been warped or otherwise transmuted, but it can still repair damage done to such items.
+
+**Form Astral Suit (Su):** You learn to draw forth ectoplasm and form an astral suit around you. You can select from three different types  when forming his astral suit – skin, armor, or juggernaut. You are always considered to be proficient with your astral suit. The amount of time forming this astral suit takes depends on the type of suit being formed. Different astral suit forms grant different free customizations.
+
+You choose the appearance of his astral suit, although its shape must reflect the selections you have chosen: astral skin would cover you like a psychoactive skin, astral juggernaut would appear to cover you like plate armor, etc.
+
+An astral suit can be dismissed as a free action. An astral suit does not function in areas where psionics do not work, such as a [[[null psionics field]]]. Dismiss ectoplasm can be used against an astral suit; treat the manifester level as your class level, although you can simply form his astral suit again on his next turn.
+-----
+**Astral Suit Types**
+There are three suit forms from which you can choose. Additional forms may be made available at your GM’s discretion.
+
+**Astral Skin:** When formed in this way, an astral suit resembles a psychoactive skin. Forming an astral suit into this form takes a **swift action**. You gain no armor bonus from his astral suit when worn in this fashion, but you gain the following free customizations: [[[speed]]] (2), [[[nimble]]]. At 2nd level, you gain the [[[evasion]]] customization as a free customization when the astral suit is in astral skin form. At 12th level, you gain the [[[improved evasion]]] customization as a free customization when the astral suit is in astral skin form. 
+An astral suit in this form does not count as any type of armor, but does count as a psychoactive skin and follows all the rules of a psychoactive skin.
