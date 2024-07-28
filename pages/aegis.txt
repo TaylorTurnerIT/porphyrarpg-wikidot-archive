@@ -1,0 +1,50 @@
+title:Aegis
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Aegis** 
+While the shaper is the master of manipulating ectoplasm and creating any manner of item, the aegis has learned to take ectoplasm and form it into a suit to be worn around his body, granting him a variety of benefits. The aegis can shape his astral suit into several different forms and is capable of altering its abilities to suit his needs.
+
+**Role:** An aegis is a front-line combatant. His astral suit allows him significant flexibility in handling combat and non-combat situations, and his defensive abilities are considerable.
+
+**Hit Die:** d10.
+**Starting Gold:** 70 gp
+
+**Class Skills**
+The aegis’s class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (Engineering) (Int), [[[Knowledge]]] (Psionics) (Int), [[[Profession]]] (Wis), [[[Spellcraft]]] (Int), and [[[Use Magic Device]]] (Cha).
+**Skill Ranks per Level:** 4 + Int modifier.
+-----
+**Table 2-2: The Aegis**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||~ Customization Points||~ Power Points/Day||
+||1 ||+1 ||+2 ||+0 ||+2 ||Astral repair, form astral suit ||3|| 1||
+||2 ||+2 ||+3 ||+0 ||+3 ||Craftsman (+1), damage reduction (2/-) ||4|| 2||
+||3 ||+3 ||+3 ||+1 ||+3 ||Invigorating suit, reconfigure (1/day) || 5 ||3||
+||4 ||+4 ||+4 ||+1 ||+4 ||Augment suit (1) ||7 ||5||
+||5 ||+5 ||+4 ||+1 ||+4 ||Damage reduction (3/-), Master Craftsman, reconfigure (2/day) ||8|| 7||
+||6 ||+6|| +5|| +2|| +5|| Craftsman (+2) ||9|| 9||
+||7 ||+7 ||+5 ||+2|| +5|| Reconfigure (3/day) ||10|| 11||
+||8 ||+8|| +6|| +2|| +6|| Augment suit (2), damage reduction (4/-) ||11|| 14||
+||9 ||+9|| +6|| +3|| +6 ||Reconfigure (4/day) ||13|| 17||
+||10 ||+10|| +7|| +3|| +7 ||Craftsman (+3) ||14|| 20||
+||11 ||+11|| +7|| +3|| +7|| Damage reduction (5/-), reconfigure (5/day) ||15|| 24||
+||12 ||+12|| +8|| +4 ||+8 ||Augment suit (3), cannibalize suit ||16 ||28||
+||13|| +13|| +8|| +4|| +8 ||Reconfigure (6/day) ||17 ||32||
+||14 ||+14|| +9|| +4 ||+9|| Craftsman (+4), damage reduction (6/-) ||19|| 37||
+||15 ||+15|| +9|| +5|| +9 ||Reconfigure (7/day) ||20 ||42||
+||16 ||+16|| +10|| +5|| +10|| Augment suit (4) ||21|| 47||
+||17 ||+17|| +10|| +5 ||+10 ||Damage reduction (7/-), reconfigure (8/day) ||22|| 52||
+||18 ||+18|| +11|| +6 ||+11|| Craftsman (+5) ||23|| 58||
+||19 ||+19|| +11 ||+6 ||+11 ||Reconfigure (9/day) ||25|| 64||
+||20 ||+20||+12 ||+6 ||+12 ||Augment suit (5), damage reduction (8/-), perfect merger ||26|| 70||
+-----
+**Class Features**
+All the following are class features of the aegis.
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial, unarmed) and armor (light) and shields (but not tower shields). Armor does not interfere with the aegis’s class features.
+
+**Power Points/Day:** Your ability to manifest some of your abilities is limited by the power points you have available. Your base daily allotment of power points is given on Table: The Aegis. In addition, you receive bonus power points per day if you have a high Intelligence score (see Table: [[[Ability Modifiers and Bonus Power Points]]]), treating your manifester level for the purposes of bonus power points as equal to your class level. Your race may also provide bonus power points per day, as may certain feats and items.
+
+**Astral Repair (Ps):** You are capable of repairing  mundane items, restoring 2 hit points of damage to the touched item as a standard action usable at will. If the object has the [[[broken]]] condition, this condition is removed if the object is restored to at least half its original hit points. All of the pieces of an object must be present for this ability to function. This ability has no effect on objects that have been warped or otherwise transmuted, but it can still repair damage done to such items.
