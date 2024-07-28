@@ -1,0 +1,14 @@
+title:Order Of The Warrior
+**Order of the Warrior**
+Most samurai swear themselves to the code of the warrior, which emphasizes duty, honor, loyalty, and obedience. This code extends not only to the samurai's lord and master, but also to his comrades and family. Samurai who follow the order of the warrior are among the most trusted and feared warriors in the land.
+
+**Edicts:** You must protect the life and lands of your lord with your life. You must be truthful and courageous, respectful to your elders and your masters, and loyal to your friends and liege. You must conduct himself with honor and dignity.
+
+**Challenge:** When you declare a challenge, you receive damage reduction 1/— against attacks made by the target of your challenge. This DR increases by +1 for every four class levels.
+
+**Skills:** You add [[[Knowledge]]] (history) (Int) and [[[Knowledge]]] (nobility) (Int) to your list of class skills. You receive a bonus on the check equal to 1/2 his samurai level (minimum +1) on these skills.
+
+**Order Abilities:** You gain the following abilities as you increase in level.
+* **Honor in All Things (Ex):** At 2nd level, you draw strength from your sense of honor. Whenever you make a skill check or saving throw, you can call upon your honor as a free action to grant you a +4 morale bonus on the roll. You can use this ability once per day at 2nd level, plus one additional time per day for every four levels beyond 2nd (maximum of five times per day at 18th level).
+* **Way of the Samurai (Ex):** At 8th level, your sense of honor and loyalty drives you to accomplish seemingly impossible tasks. You can, as a standard action, focus your mind and will. Once during the next minute, you can choose to roll an attack roll, skill check, or saving throw three times and take the best result. You must decide to use this ability before the roll is made. Using this ability expends one daily use of your resolve.
+* **Strike True (Ex):** At 15th level, you can use your years of training and focus to make the perfect strike. When you use this ability, you make an attack as normal. If the attack hits, it is a critical threat. You must roll to confirm the critical as normal. The attack deals the maximum amount of damage, although additional dice from weapon qualities, sneak attack, and additional dice from a critical hit are rolled normally. The damage from this attack ignores any damage reduction the target might have and also causes the target to become [[[blinded]]], [[[deafened]]], [[[sickened]]], or [[[staggered]]] for 1d4 rounds (the samurai's choice). Making this attack is a standard action. You can use this ability once per day.
