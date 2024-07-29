@@ -4,3 +4,6 @@ title:Push
 Creatures with the push special attack receive a +4 bonus on combat maneuver checks made for and against bull rush manuevers. Creatures with a grab attack are treated as if they possessed [[[Improved Bull Rush]]].
 
 //Format:// push (slam, XX feet); //Location:// Special Attacks and individual attacks
+
++ Customization
+**Push:** You gain the ability to push creatures away with a successful attack. Whenever you make a successful melee attack, you can attempt a free combat maneuver check. If successful, the target of the attack is pushed 5 feet directly away from you. This ability only works on creatures of a size equal to or smaller than the aegis. Creatures pushed in this way do not provoke attacks of opportunity. If there is insufficient room for the target to be pushed away, the attempt automatically fails.
