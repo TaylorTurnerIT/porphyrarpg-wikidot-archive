@@ -72,6 +72,9 @@ An astral suit in this form does not count as any type of armor, but does count 
 
 Each astral suit provides certain free customizations and are not subject to the usual level prerequisites or increased costs. If you change the type of your astral suit and the free customizations would take the suit over the maximum limit (such as switching from an Astral Armor with 3 Nimble customizations to Astral Skin, which grants an additional Nimble customization), the excess customizations go inert until the astral suit is changed to make the selections valid (by reconfiguring the customization points via 8 hours of concentration or Reconfigure ability or switching the astral suit type).
 -----
+**CUSTOMIZATIONS**
+Customizations are grouped by their cost in customization points. An aegis only gains the benefits of a customization when he is wearing his astral suit. Unless specified otherwise, a customization may not be selected multiple times.
+
 **1-Point Customizations**
 [[module ListPages category="*" order="title" perPage="250" tags="1-point" separate="no"]]
 * [[[%%name%%|%%title%%]]]
