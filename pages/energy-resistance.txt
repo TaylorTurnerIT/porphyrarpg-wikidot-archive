@@ -6,3 +6,6 @@ title:Energy Resistance
 A creature with resistance to energy has the ability to ignore some damage of a certain type per attack, but it does not have total immunity.
 
 Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. It doesn't matter whether the damage has a mundane or magical source.
+
++Customization
+**Energy Resistance:** You gain resist 5 against your active energy type. This resistance increases by 5 for every 5 class levels, to a maximum of 15 at 10th level. This customization can be selected multiple times. Each time beyond the first, you select an energy type (acid, cold, electricity, fire, radiant, or sonic) to gain resistance to, in addition to your active energy type. If the your active energy type is the same as one you have selected, the effects do not stack.
