@@ -21,23 +21,23 @@ The aegis’s class skills (and the key ability for each skill) are [[[Acrobatic
 **Table 2-2: The Aegis**
 ||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||~ Customization Points||~ Power Points/Day||
 ||1 ||+1 ||+2 ||+0 ||+2 ||Astral repair, form astral suit ||3|| 1||
-||2 ||+2 ||+3 ||+0 ||+3 ||Craftsman (+1), damage reduction (2/-) ||4|| 2||
+||2 ||+2 ||+3 ||+0 ||+3 ||Professional (+1), damage reduction (2/-) ||4|| 2||
 ||3 ||+3 ||+3 ||+1 ||+3 ||Invigorating suit, reconfigure (1/day) || 5 ||3||
 ||4 ||+4 ||+4 ||+1 ||+4 ||Augment suit (1) ||7 ||5||
 ||5 ||+5 ||+4 ||+1 ||+4 ||Damage reduction (3/-), Master Craftsman, reconfigure (2/day) ||8|| 7||
-||6 ||+6|| +5|| +2|| +5|| Craftsman (+2) ||9|| 9||
+||6 ||+6|| +5|| +2|| +5|| Professional (+2) ||9|| 9||
 ||7 ||+7 ||+5 ||+2|| +5|| Reconfigure (3/day) ||10|| 11||
 ||8 ||+8|| +6|| +2|| +6|| Augment suit (2), damage reduction (4/-) ||11|| 14||
 ||9 ||+9|| +6|| +3|| +6 ||Reconfigure (4/day) ||13|| 17||
-||10 ||+10|| +7|| +3|| +7 ||Craftsman (+3) ||14|| 20||
+||10 ||+10|| +7|| +3|| +7 ||Professional (+3) ||14|| 20||
 ||11 ||+11|| +7|| +3|| +7|| Damage reduction (5/-), reconfigure (5/day) ||15|| 24||
 ||12 ||+12|| +8|| +4 ||+8 ||Augment suit (3), cannibalize suit ||16 ||28||
 ||13|| +13|| +8|| +4|| +8 ||Reconfigure (6/day) ||17 ||32||
-||14 ||+14|| +9|| +4 ||+9|| Craftsman (+4), damage reduction (6/-) ||19|| 37||
+||14 ||+14|| +9|| +4 ||+9|| Professional (+4), damage reduction (6/-) ||19|| 37||
 ||15 ||+15|| +9|| +5|| +9 ||Reconfigure (7/day) ||20 ||42||
 ||16 ||+16|| +10|| +5|| +10|| Augment suit (4) ||21|| 47||
 ||17 ||+17|| +10|| +5 ||+10 ||Damage reduction (7/-), reconfigure (8/day) ||22|| 52||
-||18 ||+18|| +11|| +6 ||+11|| Craftsman (+5) ||23|| 58||
+||18 ||+18|| +11|| +6 ||+11|| Professional (+5) ||23|| 58||
 ||19 ||+19|| +11 ||+6 ||+11 ||Reconfigure (9/day) ||25|| 64||
 ||20 ||+20||+12 ||+6 ||+12 ||Augment suit (5), damage reduction (8/-), perfect merger ||26|| 70||
 -----
@@ -68,3 +68,26 @@ An astral suit in this form does not count as any type of armor, but does count 
 
 **Astral Juggernaut:** When formed into astral juggernaut, an astral suit resembles mwk [[[half-plate]]] and is treated as such for all mechanical purposes. Should you be wearing armor when forming your astral suit in this fashion, the astral suit encloses the armor and you gain the benefits of only your astral suit and not that from his armor, even if your armor would confer better benefits. Forming an astral suit into this form takes a **full-round action**. The aegis gains the following free customizations: [[[fortification]]], [[[hardy]]]. At 2nd level, you gain the [[[stalwart]]] customization. At 7th level, the astral suit resembles and is treated as mwk [[[full plate]]] for all mechanical purposes.
 -----
+**Customization Points:** You gain a pool of points you can use to customize your astral suit, molding it to suit his needs. Modifying the customization points spent on an astral suit requires 8 hours of concentration. You may choose to leave customization points free when you set your customization choices, allowing you to customize your suit on the fly. If you do so, setting a customization in this fashion takes **one minute** of concentration and that customization cannot be changed until you spend another 8 hours modifying the astral suit.
+
+Each astral suit provides certain free customizations and are not subject to the usual level prerequisites or increased costs. If you change the type of your astral suit and the free customizations would take the suit over the maximum limit (such as switching from an Astral Armor with 3 Nimble customizations to Astral Skin, which grants an additional Nimble customization), the excess customizations go inert until the astral suit is changed to make the selections valid (by reconfiguring the customization points via 8 hours of concentration or Reconfigure ability or switching the astral suit type).
+-----
+**1-Point Customizations**
+[[module ListPages category="*" order="title" perPage="250" tags="1-point" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**2-Point Customizations**
+[[module ListPages category="*" order="title" perPage="250" tags="2-point" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**3-Point Customizations**
+[[module ListPages category="*" order="title" perPage="250" tags="3-point" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**4-Point Customizations**
+[[module ListPages category="*" order="title" perPage="250" tags="4-point" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
