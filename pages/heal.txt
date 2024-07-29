@@ -1,4 +1,11 @@
 title:Heal
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 + Skill
 **Heal (Wis)**
 You are skilled at tending to wounds and ailments.
