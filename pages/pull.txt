@@ -2,3 +2,6 @@ title:Pull
 **Pull (Ex)** A creature with this ability can choose to make a free combat maneuver check with a successful attack. If successful, this check pulls a creature closer. The distance pulled is set by this ability. The type of attack that causes the pull and the distance pulled are included in the creature’s description. This ability only works on creatures of a size equal to or smaller than the pulling creature. Creatures pulled in this way do not provoke attacks of opportunity and stop if the pull would move them into a solid object or creature.
 
 //Format:// pull (tentacle, XX feet); //Location:// Special Attacks and individual attacks.
+
++ Customization
+**Pull:** Your astral suit envelopes your weapon and grants you the ability to pull creatures closer with a successful melee attack. Whenever you make a successful melee attack, you can attempt a free combat maneuver check. If successful, the target of the attack is pulled 5 feet closer to you. This ability only works on creatures of a size equal to or smaller than the aegis. Creatures pulled in this way do not provoke attacks of opportunity. You must have a reach of 10 feet or more to select this customization. If there is insufficient room for the target to move closer to you, the attempt automatically fails.
