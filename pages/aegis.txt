@@ -91,3 +91,11 @@ Each astral suit provides certain free customizations and are not subject to the
 [[module ListPages category="*" order="title" perPage="250" tags="4-point" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+**Professional:** Beginning at 2nd level, you gain a +1 bonus to one [[[Profession]]] skill of your choice. At 6th level and every four levels thereafter, this bonus increases by 1.
+
+**Damage Reduction:** Starting at 2nd level, when you are wearing your astral suit, you gain damage reduction 2/-, regardless of what type of astral suit you are wearing. At 5th level and every three levels thereafter, this damage reduction improves by 1.
+
+**Invigorating Suit (Su):** Starting at 3rd level, when you are wearing your astral suit gains a +4 bonus on the following checks and saves: [[[Athletics]]] checks made to resist nonlethal damage from exhaustion; Constitution checks made to continue running; Constitution checks made to avoid nonlethal damage from a forced march; Constitution checks made to hold breath; Constitution checks made to avoid nonlethal damage from starvation or thirst; Fortitude saves made to avoid nonlethal damage from hot or cold environments; and Fortitude saves made to resist damage from suffocation.
+
+**Reconfigure:** Starting at 3rd level, you can reconfigure up to your Intelligence modifier in customization points on your astral suit once per day as a standard action. Every two levels thereafter, you can use this ability an additional time per day.
