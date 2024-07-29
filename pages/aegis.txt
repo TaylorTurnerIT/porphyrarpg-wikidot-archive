@@ -99,3 +99,13 @@ Each astral suit provides certain free customizations and are not subject to the
 **Invigorating Suit (Su):** Starting at 3rd level, when you are wearing your astral suit gains a +4 bonus on the following checks and saves: [[[Athletics]]] checks made to resist nonlethal damage from exhaustion; Constitution checks made to continue running; Constitution checks made to avoid nonlethal damage from a forced march; Constitution checks made to hold breath; Constitution checks made to avoid nonlethal damage from starvation or thirst; Fortitude saves made to avoid nonlethal damage from hot or cold environments; and Fortitude saves made to resist damage from suffocation.
 
 **Reconfigure (Su):** Starting at 3rd level, you can reconfigure up to your Intelligence modifier in customization points on your astral suit once per day as a standard action. Every two levels thereafter, you can use this ability an additional time per day.
+
+**Augment Suit (Su):** You learn how to infuse your astral suit with your psionic power, augmenting the capacity of your suit. Beginning at 4th level, you may spend up to one power point per four class levels to customize your Astral Suit, gaining one temporary customization point for each power point spent.
+
+This ability, activated as a standard action, lasts for rounds equal to the your Intelligence modifier.
+
+Activating this ability again, while already in use, immediately causes the previous duration to end. You may end the duration as a free action at any time.
+
+**Master Craftsman (feat):** At 5th level, you gain the [[[Master Craftsman]]] feat as a bonus feat. 
+
+**Cannibalize Suit (Su):** Starting at 12th level, you learn to convert the psionic energy used to create your suit into healing power. Once per day as a standard action, you can dismiss your astral suit and heal a number of hit points equal to your customization pool. You cannot reform his suit again for one minute after using this ability. Every two levels thereafter, you can use this ability an additional time per day. Additional customization points gained from Augment Suit are not counted for this ability.
