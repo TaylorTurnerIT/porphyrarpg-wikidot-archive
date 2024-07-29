@@ -109,3 +109,10 @@ Activating this ability again, while already in use, immediately causes the prev
 **Master Craftsman (feat):** At 5th level, you gain the [[[Master Craftsman]]] feat as a bonus feat. 
 
 **Cannibalize Suit (Su):** Starting at 12th level, you learn to convert the psionic energy used to create your suit into healing power. Once per day as a standard action, you can dismiss your astral suit and heal a number of hit points equal to your customization pool. You cannot reform his suit again for one minute after using this ability. Every two levels thereafter, you can use this ability an additional time per day. Additional customization points gained from Augment Suit are not counted for this ability.
+
+
+**Perfect Merger (Su):** At 20th level, you have learned to become one with your suit. Your suit cannot be dispelled or removed against his will by any means, although your astral suit ability still does not function within areas where psionics do not work, such as a [[[null psionics field]]]. 
+
+In addition, the aegis can spend two daily uses of your reconfigure ability, to alter all of the customizations on your astral suit.
+
+Finally, once per day, you can boost your cannibalize suit ability, healing all of your hit point damage, although you cannot reform your suit for ten minutes after using this ability, rather than the standard one minute.
