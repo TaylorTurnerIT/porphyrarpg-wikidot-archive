@@ -5,7 +5,13 @@ title:House Spirit, Dvorovoi
 Small [[[fey]]]
 **Init** 13; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
 ##purple|**__Defense__**##
+**AC** 17, ff 14; **SR** 20 
+(+3 Dex, +3 natural, +1 size)
+**HP** 59 (7d6+35)
+**Fort** +4, **Ref** +8, **Will** +6
+**DR** 5/cold iron
 ##purple|**__Offense__**##
+
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 **Environment** any 
@@ -14,31 +20,13 @@ Small [[[fey]]]
 ##purple|**__Special Abilities__**##
 
 
-**AC** 17, ff 14; **SR** 20 
-(+3 Dex, +3 natural, +1 size)
-**HP** 59 (7d6+35)
-
-
-
-**Fort** +4, Ref +8, Will +6
-
-**DR** 5/cold iron
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee pitchfork +8 (1d8+6)
-
-Ranged pitchfork +7 (1d8+6)
-
-Spell-Like Abilities (CL 6th; concentration +9)
-
-Constant—speak with animals
-
-At will—charm animal (DC 14), hide from animals, invisibility
-
-3/day—break (DC 14), reduce person (DC 14)
+**Speed** 30 ft.
+**Melee** pitchfork +11 (1d8+6)
+**Ranged** pitchfork +9 (1d8+6)
+**Spell-Like Abilities (CL 7th; caster check +10)**
+Constant—[[[speak with animals]]]
+At will—[[[charm animal]]] (W-DC 14), [[[hide from animals]]], [[[invisibility]]]
+3/day—[[[break]]] (DC 14), reduce person (DC 14)
 
 1/day—entangle (DC 14)
 
