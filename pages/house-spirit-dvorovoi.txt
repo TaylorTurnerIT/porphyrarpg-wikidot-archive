@@ -20,36 +20,19 @@ At will—[[[charm animal]]] (W-DC 14), [[[hide from animals]]], [[[invisibility
 3/day—[[[break]]] (F-DC 14), [[[reduce person]]] (F-DC 14)
 1/day—[[[entangle]]] (R-DC 14)
 ##purple|**__Statistics__**##
-
+**Str** 19, **Dex** 16, **Con** 14, **Int** 9, **Wis** 13, **Cha** 16
+**Base Atk** +3; **CMB** +6; **CMD** 19
+**Feats** [[[Catch Off-Guard]]], [[[Combat Reflexes]]], [[[Throw Anything]]], [[[Two-Handed Thrower]]]
+**Skills** [[[Acrobatics]]] +13, [[[Deception]]] +13, [[[Diplomacy]]] +13, [[[Handle Animal]]] +13, [[[Sense Motive]]] +11
+**Languages** Common, Sylvan; [[[speak with animals]]]
+**SQ** [[[compression]]], [[[grace]]], [[[immortal]]], [[[oversized weapons]]], [[[wild empathy]]]
 ##purple|**__Ecology__**##
 **Environment** any 
 **Organization** solitary or gathering (2-6)
 **Treasure Value** none
 ##purple|**__Special Abilities__**##
-
-
-
-Str 19, Dex 16, Con 14, Int 9, Wis 13, Cha 16
-
-Base Atk +3; CMB +4; CMD 17
-
-Feats Catch Off-Guard, Combat Reflexes, Throw Anything, Two-Handed Thrower
-
-Skills Acrobatics +10, Bluff +10, Diplomacy +9, Handle Animal +13, Knowledge (nature) +5, Perception +9, Sense Motive +6, Stealth +16, Survival +3; Racial Modifiers +4 Handle Animal
-
-Languages Common, Sylvan; speak with animals
-
-SQ compression, oversized weapons, wild empathy +18
-
-ECOLOGY
-
-
-
-SPECIAL ABILITIES
-
-Oversized Weapons (Ex) A dvorovoi can wield weapons sized for Medium creatures without penalty.
-
-Wild Empathy (Ex) This ability works like the druid ability of the same name. The dvorovoi's total bonus includes a +8 racial bonus.
+**Oversized Weapons (Ex)** A dvorovoi can wield weapons sized for Medium creatures without penalty.
+**Wild Empathy (Ex)** You may make Diplomacy checks with animals and magical beasts (at a -4 penalty)
 
 Just as domovoi protect the home, dvorovoi protect villagers' yards and pastures. Intrigued by tales of the creatures' guardianship, some farmers lure dvorovoi to their fields by leaving offerings of bread, sheep's wool, or shiny trinkets. When the owner of a farmstead with a dvorovoi purchases a new animal, he leads it through the yard to introduce it to the dvorovoi, hoping to gain the fey creature's approval of the new livestock.
 
