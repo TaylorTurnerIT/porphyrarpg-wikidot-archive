@@ -1,4 +1,7 @@
-title:Tremorsense
+title:Tremorsense (7th level)
 **Tremorsense (Ex)** A creature with tremorsense is sensitive to vibrations in the ground and can automatically pinpoint the location of anything that is in contact with the ground. Aquatic creatures with tremorsense can also sense the location of creatures moving through water. The is usually 60 ft. unless otherwise listed in the creature's descriptive text.
 
 //Format:// tremorsense XX ft. (if not 60 ft.); //Location:// Senses
+
++ Customization
+**Tremorsense:** You gain tremorsense 30 feet. This allows you to pinpoint the location of creatures that it cannot see without having to make a [[[Perception]]] check as long as the creature and you are in contact with the ground, but such creatures still have total concealment from the [[[aegis]]]. Visibility still affects your movement and you are still denied your Dexterity bonus to Armor Class against attacks from creatures you cannot see. You must be at least 7th level before selecting this customization.
