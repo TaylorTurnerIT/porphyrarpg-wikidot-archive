@@ -1,4 +1,7 @@
-title:Frightful Presence
+title:Frightful Presence (11th level)
 **Frightful Presence (Ex; fear; Cha)** This special quality makes a creature’s very presence unsettling to foes. Activating this ability is a free action that is usually part of an attack or charge. Opponents within range who witness the action may become frightened or shaken. The range is usually 30 feet, and the duration is usually 5d6 rounds. This ability affects only opponents with fewer Hit Dice or levels than the creature has. An affected opponent can resist the effects with a successful Will save. An opponent that succeeds on the saving throw is immune to that same creature’s frightful presence for 24 hours. On a failed save, the opponent is shaken, or panicked if the creature has 4 HD more than the opponent.
 
 //Format:// frightful presence (XX ft., W-DC 21); //Location:// Aura.
+
++ Customization
+**Frightful Presence:** You make your astral suit unsettling to your foes, gaining the frightful presence ability. You can activate this ability as part of an offensive action, such as a charge or attack. Opponents within 30 feet of you must make a Will save or become [[[shaken]]] for 3d6 rounds. The DC of this save is equal to 10 + 1/2 your class level + the your Intelligence modifier. If you have at least 4 more Hit Dice than an opponent, that opponent becomes [[[frightened]]] instead. Foes with more HD than you are immune to this effect. You must be at least 11th level before selecting this customization.
