@@ -4,3 +4,6 @@ title:Climb
 Creatures with a climb speed gain a +8 racial bonus to [[[Athletics]]] check to climb if they need to make a check (this bonus is not listed in the statistics block). They can always take 10 on a climb check. They are not considered flat-footed when climbing.
 
 //Format:// climb 30 ft.; //Location:// Speed
+
++ Customization
+**Climb:** You gain a climb speed equal to 1/2 of your base land speed.
