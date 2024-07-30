@@ -5,31 +5,20 @@ title:Kelpie
 Medium [[[fey]]] ([[[amphibious]]], [[[shapechanger]]])
 **Init** 17; **Senses** [[[low-light vision]]]; **Notice** 23
 ##purple|**__Defense__**##
+**AC** 17, ff 14 
+(+3 Dex, +4 natural)
+**HP** 59 (7d6+35)
+**Fort** +4, **Ref** +8, **Will** +6
+**Resist** fire 10
 ##purple|**__Offense__**##
+**Speed** 40 ft., swim 40 ft.
+**Melee** 2 slams +9 (1d6+2 plus [[[grab]]])
+**Special Attacks** captivating lure
 ##purple|**__Statistics__**##
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-
-DEFENSE
-
-AC 17, touch 13, flat-footed 14 (+3 Dex, +4 natural)
-
-hp 38 (7d6+14)
-
-Fort +4, Ref +8, Will +6
-
-Resist fire 10
-
-OFFENSE
-
-Speed 40 ft., swim 40 ft.
-
-Melee 2 slams +6 (1d6+2 plus grab)
-
-Special Attacks captivating lure
 
 STATISTICS
 
