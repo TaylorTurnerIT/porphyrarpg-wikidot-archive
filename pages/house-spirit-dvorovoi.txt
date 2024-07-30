@@ -11,8 +11,16 @@ Small [[[fey]]]
 **Fort** +4, **Ref** +8, **Will** +6
 **DR** 5/cold iron
 ##purple|**__Offense__**##
-
+**Speed** 30 ft.
+**Melee** pitchfork +11 (1d8+6)
+**Ranged** pitchfork +9 (1d8+6)
+**Spell-Like Abilities (CL 7th; caster check +10)**
+Constant—[[[speak with animals]]]
+At will—[[[charm animal]]] (W-DC 14), [[[hide from animals]]], [[[invisibility]]]
+3/day—[[[break]]] (F-DC 14), [[[reduce person]]] (F-DC 14)
+1/day—[[[entangle]]] (R-DC 14)
 ##purple|**__Statistics__**##
+
 ##purple|**__Ecology__**##
 **Environment** any 
 **Organization** solitary or gathering (2-6)
@@ -20,17 +28,6 @@ Small [[[fey]]]
 ##purple|**__Special Abilities__**##
 
 
-**Speed** 30 ft.
-**Melee** pitchfork +11 (1d8+6)
-**Ranged** pitchfork +9 (1d8+6)
-**Spell-Like Abilities (CL 7th; caster check +10)**
-Constant—[[[speak with animals]]]
-At will—[[[charm animal]]] (W-DC 14), [[[hide from animals]]], [[[invisibility]]]
-3/day—[[[break]]] (DC 14), reduce person (DC 14)
-
-1/day—entangle (DC 14)
-
-STATISTICS
 
 Str 19, Dex 16, Con 14, Int 9, Wis 13, Cha 16
 
