@@ -1,6 +1,9 @@
 title:Power Resistance
 **Power Resistance (Ex)** A creature with power resistance can avoid the effects of powers and psi-like abilities that directly affect it. To determine if a power or psi-like ability works against a creature with power resistance, the caster must make a manifester level check. If the result equals or exceeds the creature’s power resistance, the power works normally, although the creature is still allowed a saving throw.
 
-Power Resistance is normally equal to (10 + 1/2 creature’s Hit Dice + Cha modifier). Some creatures with minor power resistance do not gain the Cha modifer bonus.
+Power Resistance is normally equal to (AC + Cha modifier). Some creatures with minor power resistance do not gain the Cha modifer bonus.
 
 //Format:// PR XX; //Location:// AC
+
++ Customization
+**Power Resistance:** You gain power resistance equal to your AC +3. This customization may be selected up to 3 times. Each subsequent time increases the power resistance gained by 3. This ability can be selected again starting at 8th level and at 12th level, increasing the power resistance by 3 for every additional time it is taken.
