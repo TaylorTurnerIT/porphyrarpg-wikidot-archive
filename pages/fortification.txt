@@ -12,3 +12,6 @@ __Construction__
 **Fortification (Ex)** The monster has a % chance to treat any critical hit or sneak attack as a normal hit.
 
 //Format:// fortification (XX%); //Location:// Defensive Abilities.
+
++ Customization
+**Fortification:** You gain 25% chance to negate critical hits or sneak attacks (so damage is rolled normally instead). This does not stack with armor with the same special ability. This ability can be selected again starting at 8th level and at 12th level, increasing the chance to negate critical hits or sneak attacks by an additional 25% for every additional time it is taken.
