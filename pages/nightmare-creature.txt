@@ -1,20 +1,16 @@
 title:Nightmare Creature
-Nightmare creatures have an unnatural link to the most terrifying parts of the Dimension of Dreams, allowing them to turn others' dreams into nightmares and sow fear even in the waking world. Corrupted by their power, they become evil and use their abilities to torment their enemies and abuse creatures weaker than themselves. Eventually this dream connection corrupts the creature's appearance into a bizarre caricature of its original form.
+Nightmare creatures have an unnatural link to the most terrifying parts of [[[The Dreamlands]]], allowing them to turn others' dreams into nightmares and sow fear even in the waking world. Corrupted by their power, they become malevolent and use their abilities to torment their enemies and abuse creatures weaker than themselves. Eventually this dream connection corrupts the creature's appearance into a bizarre caricature of its original form.
 
 A nightmare creature uses its ability to control dreams to confuse and frighten its target with horrendous imagery—visions of failure or betrayal and horrific scenes of murder and death. A nightmare creature may even allow the target to think it is in control of the dream or has awakened from a nightmare, only to snatch away that hope and send its target into a downward spiral of misery and self-doubt. The most wicked nightmare creatures tend to become ghosts if slain, returning again and again to haunt their chosen victims.
 
-Creating a Nightmare Creature
-"Nightmare creature" is an acquired or inherited template that can be added to any creature with Intelligence and Charisma scores of at least 6 (referred to hereafter as the base creature). Most nightmare creatures were once aberrations, fey, humanoids, or outsiders. A nightmare creature uses the base creature's statistics and abilities except as noted here. If the base creature has 10 or more Hit Dice, it instead becomes a nightmare lord (see below).
++ Creating a Nightmare Creature
+"Nightmare creature" is a template that can be added to any creature with Intelligence and Charisma scores of at least 6 (referred to hereafter as the base creature). Most nightmare creatures were once aberrations, fey, humanoids, or outsiders. A nightmare creature uses the base creature's statistics and abilities except as noted here. If the base creature has 10 or more Hit Dice, it instead becomes a nightmare lord (see below).
 
-CR: Same as the base creature +1.
+**CR:** Same as the base creature +1.
 
-Alignment: Any evil.
+**Senses:** A nightmare creature gains [[[see in blackness]]].
 
-Type: If the base creature is an outsider, it gains the evil subtype.
-
-Senses: A nightmare creature gains darkvision 120 feet.
-
-Defensive Abilities: A nightmare creature gains DR 5/good or silver and the following defensive abilities.
+**Defensive Abilities:** A nightmare creature gains DR 5/silver and the following defensive abilities.
 
 Feign Death (Ex): Whenever a nightmare creature is unconscious, it appears dead. A conscious nightmare creature can also make itself appear dead as an immediate action. Any creature that physically interacts with a nightmare creature feigning death must succeed at a Heal check or Will saving throw (DC 10 + 1/2 the nightmare creature's Hit Dice + the nightmare creature's Intelligence or Charisma modifier, whichever is higher) to recognize it is actually alive.
 
@@ -49,4 +45,10 @@ Nightmare Magic (Su): The nightmare lord gains a +4 bonus to the DCs of its spel
 
 Spell-Like Abilities: A nightmare lord gains the following spell-like abilities: 3/day—deep slumber, invisibility, plane shift (from the Material Plane to the Dimension of Dreams or back again), shadow walk; 1/day—feeblemind, modify memory, shadow conjuration, shadow evocation.
 
-Ability Scores: Dex +2, Int +2, Cha +2.
+**Ability Scores:** Dex +2, Int +2, Cha +2.
+
+-----
+**Sample Nightmare Creatures**
+[[module ListPages category="*" order="title" perPage="250" tags="nightmare" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
