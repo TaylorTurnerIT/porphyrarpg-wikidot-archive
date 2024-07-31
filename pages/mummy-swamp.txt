@@ -4,58 +4,29 @@ title:Mummy, Swamp
 ##purple|**Mummy, Swamp (CR 4)**##
 Medium [[[undead]]]
 **Init** 15; **Senses** [[[lifesense]]]; **Notice** 22
-**Aura** drowning (30 ft., F-DC 15), [[[unnatural aura]]] (30 ft.)
+**Aura** drowning (30 ft., W-DC 15), [[[unnatural aura]]] (30 ft.)
 ##purple|**__Defense__**##
-
-
+**AC** 17, ff 16 
+(+6 natural)
+**HP** 59 (7d8+28)
+**Fort** +6, **Ref** +3, **Will** +7
+**DR** 5/—; **Immune** undead traits
 ##purple|**__Offense__**##
+**Speed** 20 ft.
+**Melee** 2 slams +10 (1d8+5 plus bog rot)
 ##purple|**__Statistics__**##
+**Str** 20, **Dex** 12, **Con** —, **Int** 6, **Wis** 15, **Cha** 15
+**Base Atk** +5; **CMB** +10; **CMD** 21
+**Feats** [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +12, [[[Stealth]]] +11
+**Languages** Common
 ##purple|**__Ecology__**##
+**Environment** marsh
+**Organization** solitary, warden squad (2-6), or guardian detail (7-12)
+**Treasure Value** 1,150 gp
 ##purple|**__Special Abilities__**##
-
-
-
-DEFENSE
-
-AC 17 touch 10, flat-footed 16 (+6 natural)
-
-hp 52 (7d8+21 HD)
-
-Fort +6, Ref +3, Will +7
-
-DR 5/—; Immune undead traits
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee 2 slams +10 (1d8+5 plus bog rot)
-
-STATISTICS
-
-Str 20, Dex 12, Con —, Int 6, Wis 15, Cha 15
-
-Base Atk +5; CMB +10; CMD 21
-
-Feats Great Fortitude, Improved Initiative, Power Attack, Toughness
-
-Skills Perception +12, Stealth +11
-
-Languages Common
-
-ECOLOGY
-
-Environment any swamps
-
-Organization solitary, warden squad (2-6), or guardian detail (7-12)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Bog Rot (Su) Curse and disease—slam; save Fort DC 15; onset 1 minute; frequency 1/day; effect 1d6 Con and 1d6 Dex; cure —. Bog rot is both a curse and disease, and can be cured only if the curse is first removed, at which point the disease can be magically removed. Even after the curse element of bog rot is lifted, a creature suffering from it cannot recover naturally over time. Anyone casting a conjuration (healing) spell on the afflicted creature must succeed on a DC 20 caster level check or the spell is wasted and the healing has no effect. Anyone who dies from bog rot melts into a noisome sludge and cannot be raised without a resurrection spell or greater magic. The save DC is Charisma-based.
-
-Drowning Aura (Su) All creatures within a 30-foot radius of a swamp mummy must succeed at a DC 15 Will save or be unable to speak or breathe. A creature can still hold its breath, and creatures that don't breathe air are unaffected. Whether or not the save is successful, that creature cannot be affected again by the same swamp mummy's drowning ability for 24 hours. This is a mind-affecting affect. The save DC is Charisma-based.
+**Bog Rot (Su; curse, disease; Cha)** Curse and disease—slam; save Fort DC 15; onset 1 minute; frequency 1/day; effect 1d6 Con and 1d6 Dex; cure —. Bog rot is both a curse and disease, and can be cured only if the curse is first removed, at which point the disease can be magically removed. Even after the curse element of bog rot is lifted, a creature suffering from it cannot recover naturally over time. Anyone casting a conjuration (healing) spell on the afflicted creature must succeed on a DC 20 caster level check or the spell is wasted and the healing has no effect. Anyone who dies from bog rot melts into a noisome sludge and cannot be raised without a [[[resurrection]]] spell or greater magic. 
+**Drowning Aura (Su; mind; Cha)** All creatures within a 30-foot radius of a swamp mummy must succeed at a DC 15 Will save or be unable to speak or breathe. A creature can still hold its breath, and creatures that don't breathe air are unaffected. Whether or not the save is successful, that creature cannot be affected again by the same swamp mummy's drowning ability for 24 hours. 
 
 Strangled into unlife in the filth and muck of the deep mire, swamp mummies haunt the festering depths of isolated, desolate fenlands.
 
