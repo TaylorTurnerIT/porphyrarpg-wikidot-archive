@@ -2,40 +2,25 @@ title:Leechroot
 //This tangle of rotten, seemingly lifeless roots twitches slightly, moving the damp, bloody ground beneath it.//
 
 ##purple|**Leechroot (CR 4)**##
+Large [[[undead]]]
+**Init** 9; **Senses** [[[lifsense]]], [[[tremorsense]]] 30 ft.; **Notice** 13
 ##purple|**__Defense__**##
+**AC** 18, ff 18 
+(-1 Dex, +10 natural, -1 size)
+**HP** 32 (5d8+10)
+**Fort** +3, **Ref** +0, **Will** +7
+**DR** 5/slashing; **Defensive Abilities** bloodthirst, [[[channel resistance]]] +2; **Immune** undead traits
 ##purple|**__Offense__**##
+**Speed** 5 ft., burrow 5 ft.
+**Melee** 2 roots +7 (1d6+5 plus [[[bleed]]] and [[[grab]]])
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[bleed]]] (2), bloody sap, drag under
 ##purple|**__Statistics__**##
+
 ##purple|**__Ecology__**##
 ##purple|**__Special Abilities__**##
 
 
-
-
-Large undead
-
-Init -1; Senses darkvision 60 ft., tremorsense 30 ft.; Perception +3
-
-DEFENSE
-
-AC 18, touch 8, flat-footed 18 (-1 Dex, +10 natural, -1 size)
-
-hp 32 (5d8+10)
-
-Fort +3, Ref +0, Will +7
-
-Defensive Abilities bloodthirst, channel resistance +2; DR 5/slashing; Immune undead traits
-
-OFFENSE
-
-Speed 5 ft., burrow 5 ft.
-
-Melee 2 roots +7 (1d6+5 plus 2 bleed and grab)
-
-Space 10 ft.; Reach 10 ft.
-
-Special Attacks bleed (2), bloody sap, drag under
-
-STATISTICS
 
 Str 20, Dex 8, Con —, Int —, Wis 17, Cha 15
 
