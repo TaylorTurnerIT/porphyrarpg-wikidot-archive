@@ -22,22 +22,20 @@ A nightmare creature uses its ability to control dreams to confuse and frighten 
 * **Frightful Presence (Su; fear; Cha):** This ability activates when the nightmare creature charges, attacks during a surprise round, or succeeds at a DC 15 [[[Intimidate]]]. Its frightful presence has a range of 30 feet.
 * **Night Terrors (Su):** Once a nightmare creature enters a target's mind with its dream or nightmare spell-like ability, it can attempt to control the target's dream. If the target fails a Will saving throw, it remains asleep and trapped in the dream world with the nightmare creature. Thereafter, the nightmare creature controls all aspects of the dream. Each hour that passes, the target can attempt another saving throw to try to awaken (it automatically awakens after 8 hours or if the nightmare creature releases it). The target takes 1d4 points of Charisma damage each hour it is trapped in the dream; if it takes any Charisma damage, it is fatigued and unable to regain arcane spells for the next 24 hours. The target dies if this Charisma damage equals or exceeds its actual Charisma score.
 
-Spell-Like Abilities: A nightmare creature gains the following spell-like abilities: Constant—protection from good; 3/day—detect thoughts, dream, nightmare, suggestion; 1/day—shadow walk.
+**Spell-Like Abilities:** A nightmare creature gains the following spell-like abilities: Constant—[[[protection from outsiders]]]; 3/day—[[[detect thoughts]]], [[[dream]]], [[[nightmare]]], [[[suggestion]]]; 1/day—[[[shadow walk]]].
 
-Ability Scores: Dex +4, Int +2, Cha +4.
+**Ability Scores:** Dex +4, Int +2, Cha +4.
 
-Skills: A nightmare creature gains a +4 racial bonus on Intimidate and Stealth checks.
-
-Nightmare Lords
+**Skills:** A nightmare creature gains a +4 racial bonus on [[[Intimidate]]] and [[[Stealth]]] checks.
+-----
++ Nightmare Lords
 Nightmare lords are especially powerful nightmare creatures who live in the Dimension of Dreams. They rule over lesser nightmare creatures in bizarre puppet courts staffed by the maddened and soul-shriveled husks of kidnapped dreamers. They have all the abilities of nightmare creatures, plus the following.
 
-Special Attacks: A nightmare lord gains several special attacks.
+**Special Attacks:** A nightmare lord gains several special attacks.
+* **Dream Slave (Su):** Instead of killing a target with its night terror ability, a nightmare lord may instead enslave it with a permanent dominate monster effect. The enslaved creature is healed of all Charisma damage taken from night terrors.
+* **Nightmare Magic (Su):** The nightmare lord gains a +4 bonus to the DCs of its spells and spell-like abilities of the illusion school.
 
-Dream Slave (Su): Instead of killing a target with its night terror ability, a nightmare lord may instead enslave it with a permanent dominate monster effect. The enslaved creature is healed of all Charisma damage taken from night terrors.
-
-Nightmare Magic (Su): The nightmare lord gains a +4 bonus to the DCs of its spells and spell-like abilities of the phantasm and shadow subschools.
-
-Spell-Like Abilities: A nightmare lord gains the following spell-like abilities: 3/day—deep slumber, invisibility, plane shift (from the Material Plane to the Dimension of Dreams or back again), shadow walk; 1/day—feeblemind, modify memory, shadow conjuration, shadow evocation.
+**Spell-Like Abilities:** A nightmare lord gains the following spell-like abilities: 3/day—[[[deep slumber]]], [[[invisibility]]], [[[plane shift]]] (from Porphyra to [[[The Dreamlands]]] or back again), [[[shadow walk]]]; 1/day—[[[feeblemind]]], [[[modify memory]]], [[[shadow conjuration]]], [[[shadow evocation]]].
 
 **Ability Scores:** Dex +2, Int +2, Cha +2.
 
