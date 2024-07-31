@@ -2,71 +2,37 @@ title:Living Topiary
 //This lumbering topiary has the rough shape of an elephant, complete with brambly limbs and tusks.//
 
 ##purple|**Living Topiary (CR 4)**##
-##purple|**__Defense__**##
-##purple|**__Offense__**##
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
-
 Medium [[[plant]]]
 **Init** 16; **Senses** [[[darkvision]]]; **Notice** 16
-
-DEFENSE
-
-AC 16, touch 12, flat-footed 14 (+2 Dex, +4 natural)
-
-hp 42 (5d8+20)
-
-Fort +10, Ref +3, Will +1
-
-DR 5/slashing; Immune plant traits
-
-Weaknesses vulnerable to fire
-
-OFFENSE
-
-Speed 30 ft.
-
-Melee 2 slams +6 (1d6+4)
-
-Spell-Like Abilities (CL 5th; concentration +4)
-
-Constant—pass without trace
-
-3/day—hedge stride
-
-STATISTICS
-
-Str 17, Dex 14, Con 19, Int 6, Wis 10, Cha 9
-
-Base Atk +3; CMB +6; CMD 18 (22 vs. trip)
-
-Feats Great Fortitude, Improved Initiative, Power Attack
-
-Skills Escape Artist +10, Perception +6, Stealth +9 (+15 in undergrowth); Racial Modifiers +8 Escape Artist, +2 Stealth (+8 in undergrowth)
-
-Languages Common, Sylvan (can't speak any language)
-
-SQ assimilate, move through hedges, sculpt shape
-
-ECOLOGY
-
-Environment any land
-
-Organization solitary, garden (2–4), or boscage (5–7)
-
-Treasure none
-
-SPECIAL ABILITIES
-
-Assimilate (Ex) As a full-round action, a living topiary can consume undergrowth or bushy plant matter it's currently touching and incorporate that material into its form. It can do this at a rate of 5 cubic feet per round, healing 1d8 points of damage each time. If the topiary is at maximum hit points, this ability has no effect.
-
-Hedge Stride (Sp) This ability functions as tree stride, but rather than allowing for teleportation from tree to tree, it permits the living topiary to teleport from one area of brush or hedges to another area of similar vegetation within 1,500 feet.
-
-Move through Hedges (Ex) A living topiary may move through any mass of brambles or other dense plant growth without penalty. It must begin and end its turn outside of the mass.
-
-Sculpt Shape (Ex) As a standard action, a living topiary can alter itself to take on the basic form of any creature. The change is purely cosmetic, and does not change its size, grant it any special powers, or alter its abilities.
+##purple|**__Defense__**##
+**AC** 16, ff 14 
+(+2 Dex, +4 natural)
+**HP** 42 (5d8+20)
+**Fort** +10, **Ref** +3, **Will** +1
+**DR** 5/slashing; **Immune** plant traits
+**Vulnerable** fire
+##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** 2 slams +6 (1d6+4)
+**Spell-Like Abilities (CL 5th; caster check +4)**
+Constant—[[[pass without trace]]]
+3/day—[[[hedge stride]]]
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 14, **Con** 19, **Int** 6, **Wis** 10, **Cha** 9
+**Base Atk** +3; **CMB** +6; **CMD** 18
+**Feats** [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Escape Artist]]] +7, [[[Perception]]] +8
+**Languages** Common, Sylvan (can't speak any language)
+**SQ** assimilate, [[[camouflage]]], move through hedges, sculpt shape
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, garden (2–4), or boscage (5–7)
+**Treasure Value** none
+##purple|**__Special Abilities__**##
+**Assimilate (Ex)** As a full-round action, a living topiary can consume undergrowth or bushy plant matter it's currently touching and incorporate that material into its form. It can do this at a rate of 5 cubic feet per round, healing 1d8 points of damage each time. If the topiary is at maximum hit points, this ability has no effect.
+**Hedge Stride (Sp)** This ability functions as tree stride, but rather than allowing for teleportation from tree to tree, it permits the living topiary to teleport from one area of brush or hedges to another area of similar vegetation within 1,500 feet.
+**Move through Hedges (Ex)** A living topiary may move through any mass of brambles or other dense plant growth without penalty. It must begin and end its turn outside of the mass.
+**Sculpt Shape (Ex)** As a standard action, a living topiary can alter itself to take on the basic form of any creature. The change is purely cosmetic, and does not change its size, grant it any special powers, or alter its abilities.
 
 Part plant and part beast, living topiaries are moving flora that look like decorative lawn ornaments used to adorn gardens and groves, though their bestial nature and aloof demeanor prove they are far from mere decorations.
 
