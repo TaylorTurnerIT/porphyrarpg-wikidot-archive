@@ -2,68 +2,35 @@ title:Leshy, Flytrap
 //This cluster of flytraps has a vaguely humanoid shape. The beady eyes atop the largest flytrap glare menacingly.//
 
 ##purple|**Leshy, Flytrap (CR 4)**##
+Small [[[plant]]] ([[[leshy]]], [[[shapechanger]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 21
 ##purple|**__Defense__**##
+**AC** 17, ff 15 
+(+2 Dex, +4 natural, +1 size)
+**HP** 39 (6d8+12)
+**Fort** +7, **Ref** +4, **Will** +4
+**Immune** electricity, plant traits, sonic; **Resist** fire 5
 ##purple|**__Offense__**##
+**Speed** 20 ft.
+**Melee** bite +7 (1d4+1 plus 1d4 acid and digest), 2 flytrap hands +6 (1d3+1 plus 1d3 acid and digest)
+**Ranged** acidic spittle +7 (1d4 acid and digest)
+**Special Attacks** digest, sneak attack +1d6
+**Spell-Like Abilities (CL 6th; caster check +8)**
+Constant—[[[pass without trace]]]
 ##purple|**__Statistics__**##
+**Str** 12, **Dex** 15, **Con** 14, **Int** 10, **Wis** 15, **Cha** 15
+**Base Atk** +4; **CMB** +4; **CMD** 16
+**Feats** [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Weapon Focus]]] (bite)
+**Skills** [[[Intimidate]]] +8, [[[Perception]]] +11
+**Languages** Druidic, Sylvan; [[[plantspeech]]]
+**SQ** amalgam, [[[camouflage]]], [[[change shape]]] (small flytrap; [[[tree shape]]]), verdant burst
 ##purple|**__Ecology__**##
+**Environment** marsh
+**Organization** solitary or cluster (4-8)
+**Treasure Value** 1,150 gp
 ##purple|**__Special Abilities__**##
 
 
-FLYTRAP LESHYCR 4
-
-XP 1,200
-
-N Small plant (leshy, shapechanger)
-
-Init +6; Senses darkvision 60 ft., low-light vision; Perception +11
-
-DEFENSE
-
-AC 17, touch 13, flat-footed 15 (+2 Dex, +4 natural, +1 size)
-
-hp 39 (6d8+12)
-
-Fort +7, Ref +4, Will +4
-
-Immune electricity, plant traits, sonic; Resist fire 5
-
-OFFENSE
-
-Speed 20 ft.
-
-Melee bite +7 (1d4+1 plus 1d4 acid and digest), 2 flytrap hands +7 (1d3+1 plus 1d3 acid and digest)
-
-Ranged acidic spittle +7 (1d4 acid and digest)
-
-Special Attacks digest, sneak attack +1d6
-
-Spell-Like Abilities (CL 10th; concentration +12)
-
-Constant—pass without trace (CL 12th)
-
-STATISTICS
-
-Str 12, Dex 15, Con 14, Int 10, Wis 15, Cha 15
-
-Base Atk +4; CMB +4; CMD 16
-
-Feats Combat Reflexes, Improved Initiative, Weapon Focus (bite)
-
-Skills Intimidate +8, Perception +11, Stealth +6 (+10 in wetlands), Survival +0 (+4 in wetlands); Racial Modifiers
-
-+4 Stealth in wetlands, +4 Survival in wetlands
-
-Languages Druidic, Sylvan; plantspeech (flytraps)
-
-SQ amalgam, change shape (small flytrap; tree shape), verdant burst
-
-ECOLOGY
-
-Environment warm marshes or wetlands
-
-Organization solitary or cluster (4-8)
-
-Treasure standard
 
 SPECIAL ABILITIES
 
