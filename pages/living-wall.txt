@@ -5,43 +5,28 @@ title:Living Wall
 Large [[[construct]]]
 **Init** 6; **Senses** [[[darkvision]]]; **Notice** 10
 ##purple|**__Defense__**##
-
+**AC** 12, ff 12 
+(–4 Dex, +7 natural, –1 size)
+**HP** 76 (3d10+60); [[[fast healing]]] 1
+**Fort** +1, **Ref** –3, **Will** +1
+**DR** 5/slashing; **Immune** construct traits; **Resist** acid 5, cold 5, fire 5
 ##purple|**__Offense__**##
-
+**Speed** 10 ft.
+**Melee** 2 slams +6 (1d8+4 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** crushing push, [[[push]]] (slam, 5 ft.)
 ##purple|**__Statistics__**##
+**Str** 18, **Dex** 3, **Con** —, **Int** —, **Wis** 11, **Cha** 1
+**Base Atk** +3; **CMB** +8; **CMD** 14 
+**Combat Maneuvers** +2 [[[bull rush]]], +4 [[[grapple]]], [[[push]]]
+**Feats** [[[Improved Bull Rush]]]^^B^^
+**SQ** fleshy link
 ##purple|**__Ecology__**##
+
 ##purple|**__Special Abilities__**##
 
 
 
-
-AC 12, touch 5, flat-footed 12 (–4 Dex, +7 natural, –1 size)
-
-hp 46 (3d10+30); fast healing 1
-
-Fort +1, Ref –3, Will +1
-
-DR 5/slashing; Immune construct traits; Resist acid 5, cold 5, fire 5
-
-OFFENSE
-
-Speed 10 ft.
-
-Melee 2 slams +6 (1d8+4 plus grab)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks crushing push, push (slam, 5 ft.)
-
-STATISTICS
-
-Str 18, Dex 3, Con —, Int —, Wis 11, Cha 1
-
-Base Atk +3; CMB +8 (+10 bull rush, +12 grapple); CMD 14 (16 vs. bull rush)
-
-Feats Improved Bull RushB
-
-SQ fleshy link
 
 ECOLOGY
 
