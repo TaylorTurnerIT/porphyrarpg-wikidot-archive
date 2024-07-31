@@ -3,7 +3,7 @@ title:Kelpie
 
 ##purple|**Kelpie (CR 4)**##
 Medium [[[fey]]] ([[[amphibious]]], [[[shapechanger]]])
-**Init** 17; **Senses** [[[low-light vision]]]; **Notice** 23
+**Init** 17; **Senses** [[[low-light vision]]]; **Notice** 24
 ##purple|**__Defense__**##
 **AC** 17, ff 14 
 (+3 Dex, +4 natural)
@@ -15,36 +15,19 @@ Medium [[[fey]]] ([[[amphibious]]], [[[shapechanger]]])
 **Melee** 2 slams +9 (1d6+2 plus [[[grab]]])
 **Special Attacks** captivating lure
 ##purple|**__Statistics__**##
+**Str** 15, **Dex** 16, **Con** 15, **Int** 8, **Wis** 12, **Cha** 17
+**Base Atk** +3; **CMB** +5; **CMD** 18
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Deception]]]), [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Deception]]] +16, [[[Knowledge]]] (local) +9, [[[Perception]]] +14, [[[Sense Motive]]] +11, [[[Stealth]]] +13
+**Languages** Aquan, Common, Sylvan; [[[telepathy]]] (1 mile, previously touched creatures only)
+**SQ** [[[change shape]]] ([[[hippocampus]]] or [[[horse]]], [[[beast shape IV]]]; Small or Medium humanoid, [[[alter self]]])
 ##purple|**__Ecology__**##
+**Environment** marine, marsh
+**Organization** solitary or shoal (2–5)
+**Treasure Value** 1,150 gp
 ##purple|**__Special Abilities__**##
-
-
-
-STATISTICS
-
-Str 15, Dex 16, Con 15, Int 8, Wis 12, Cha 17
-
-Base Atk +3; CMB +5 (+9 grapple); CMD 18
-
-Feats Alertness, Deceitful, Improved Initiative, Weapon Finesse
-
-Skills Bluff +15, Disguise +15, Perception +13, Sense Motive +13, Stealth +13, Swim +10
-
-Languages Aquan, Common, Sylvan; telepathy (1 mile, previously touched creatures only)
-
-SQ amphibious, change shape (hippocampus or horse, beast shape IV; Small or Medium humanoid, alter self)
-
-ECOLOGY
-
-Environment any water
-
-Organization solitary or shoal (2–5)
-
-Treasure standard
-
-SPECIAL ABILITIES
-
-Captivating Lure (Su) Once per day, a kelpie can use a powerful mental attack to lure in a single creature within 60 feet. The target must make a DC 16 Will saving throw or become captivated by the kelpie, thinking it is a desirable woman in mortal danger or (if in hippocampus or horse form) a valuable steed. A victim under the effects of the captivating lure moves toward the kelpie using the most direct means available. If the path leads it into a dangerous area such as through fire or off a cliff, that creature receives a second saving throw to end the effect before moving into peril; the victim does not consider water a dangerous area, and will enter the water even if it cannot swim or breathe. A captivated creature can take no actions other than to move toward the kelpie and defend itself, even if it is drowning. A victim within 5 feet of the kelpie simply stands and offers no resistance to its attacks. This effect continues as long as the kelpie is alive and the victim is within 1 mile of the kelpie. This is a mind-affecting charm effect. The save DC is Charisma-based.
+**Captivating Lure (Su; mind; Cha)** Once per day, a kelpie can use a powerful mental attack to lure in a single creature within 60 feet. The target must make a DC 16 Will saving throw or become captivated by the kelpie, thinking it is a desirable woman in mortal danger or (if in hippocampus or horse form) a valuable steed. A victim under the effects of the captivating lure moves toward the kelpie using the most direct means available. If the path leads it into a dangerous area such as through fire or off a cliff, that creature receives a second saving throw to end the effect before moving into peril; the victim does not consider water a dangerous area, and will enter the water even if it cannot swim or breathe. A captivated creature can take no actions other than to move toward the kelpie and defend itself, even if it is drowning. A victim within 5 feet of the kelpie simply stands and offers no resistance to its attacks. This effect continues as long as the kelpie is alive and the victim is within 1 mile of the kelpie. 
 
 A kelpie is a deadly shapechanging predator that, in its natural form, appears as a hideous combination of emaciated horse and sickly humanoid, with slimy, transparent skin and long, stringy hair. Its face is long and equine, with a mouth filled with jagged teeth. Few, however, ever see a kelpie in its true form, for kelpies almost always encounter other creatures while in disguise as a humanoid, horse, or hippocampus, reverting to their true form only after their targets have drowned so that they can feast on their victims, leaving behind only the heart and liver (as both of these organs are distasteful to most kelpies).
 
