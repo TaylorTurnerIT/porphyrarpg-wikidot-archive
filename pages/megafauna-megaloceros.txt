@@ -1,15 +1,16 @@
-title:Megafauna Megaloceros
+title:Megafauna, Megaloceros
 //The massive and majestic elk stands fully the height of a human at its shoulder, and its antlers stretch over ten feet across.//
 
-MEGALOCEROSCR 4
+##purple|**Megafauna, Megaloceros (CR 4)**##
+Large [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 19
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-XP 1,200
 
-N Large animal
-
-Init +2; Senses low-light vision, scent; Perception +9
-
-DEFENSE
 
 AC 16, touch 11, flat-footed 14 (+2 Dex, +5 natural, –1 size)
 
