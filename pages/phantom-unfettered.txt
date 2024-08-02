@@ -2,42 +2,27 @@ title:Phantom, Unfettered
 //This strange ghostly creature seems to writhe in the throes of some uncontrollable emotion.//
 
 ##purple|**Phantom, Unfettered**##
+Medium [[[outsider]]] ([[[phantom]]])
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 18
 ##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
-##purple|**__Defense__**##
+**AC** 18, ff 14 (+3 Dex, +1 dodge, +4 natural); +4 vs. AoO
+or **AC** 18, ff 14 (+3 Dex, +4 deflection, +1 dodge) when incorporeal
+**HP** 42 (5d10+15)
+**Fort** +4, **Ref** +7, **Will** +4
+**DR** 5/slashing; **Immune** fear, mind
+##purple|**__Offense__**##
+**Speed** 35 ft.
+**Melee** 2 slams +8 (1d8+3)
+**Special Attacks** phantasmagoric slam (anger)
+##purple|**__Statistics__**##
+
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
 
-Unfettered PhantomCR 4
 
-XP 1,200
 
-N Medium outsider (phantom)
-
-Init +3; Senses darkvision 60 ft.; Perception +8
-
-Defense
-
-AC 18, touch 14, flat-footed 14 (+3 Dex, +1 dodge, +4 natural) or AC 18, touch 18, flat-footed 14 (+3 Dex, +4 deflection, +1 dodge) when incorporeal
-
-hp 42 (5d10+15)
-
-Fort +7, Ref +4, Will +4
-
-DR 5/slashing; Immune mind-affecting effects
-
-Offense
-
-Speed 35 ft.
-
-Melee 2 slams +8 (1d8+3)
-
-Special Attacks phantasmagoric slam (anger)
-
-Statistics
-
-Str 16, Dex 16, Con 17, Int 10, Wis 11, Cha 13
+**Str** 16, Dex 16, Con 17, Int 10, Wis 11, Cha 13
 
 Base Atk +5; CMB +8; CMD 21
 
