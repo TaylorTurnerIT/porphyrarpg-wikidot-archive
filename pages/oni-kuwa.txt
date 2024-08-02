@@ -10,28 +10,24 @@ Medium [[[outsider]]] ([[[human]]], [[[native]]], [[[oni]]], [[[shapechanger]]])
 **HP** 42 (5d10+15); [[[regeneration]]] 5 (acid or fire)
 **Fort** +7, **Ref** +4, **Will** +3
 ##purple|**__Offense__**##
-
-##purple|**__Statistics__**##
-##purple|**__Ecology__**##
-##purple|**__Special Abilities__**##
-
 **Speed** 30 ft. (40 ft. without armor)
 **Melee** mwk greatclub +10 (1d10+6) or 2 claws +9 (1d6+4)
 **Ranged** mwk composite longbow +9 (1d8+4/×3)
 **Spell-Like Abilities (CL 5th; caster check +8)**
 3/day—[[[darkness]]], [[[fly]]]
+1/day—[[[charm person]]] (W-DC 14), [[[deep slumber]]] (F-DC 16), [[[invisibility]]] (self only)
+##purple|**__Statistics__**##
 
-1/day—charm person (DC 14), deep slumber (DC 16), invisibility (self only)
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-STATISTICS
 
-Str 18, Dex 17, Con 16, Int 12, Wis 15, Cha 17
+**Str** 18, **Dex** 17, **Con** 16, **Int** 12, **Wis** 15, **Cha** 17
+**Base Atk** +5; **CMB** +9; **CMD** 22
+**Feats** [[[Cleave]]], [[[Combat Reflexes]]], [[[Power Attack]]]
+**Skills**
 
-Base Atk +5; CMB +9; CMD 22
-
-Feats Cleave, Combat Reflexes, Power Attack
-
-Skills Bluff +11, Disguise +7, Intimidate +11, Knowledge (arcana) +8, Perception +10, Sense Motive +10, Spellcraft +5, Stealth +4, Use Magic Device +11
+ Bluff +11, Disguise +7, Intimidate +11, Knowledge (arcana) +8, Perception +10, Sense Motive +10, Spellcraft +5, Stealth +4, Use Magic Device +11
 
 Languages Common
 
