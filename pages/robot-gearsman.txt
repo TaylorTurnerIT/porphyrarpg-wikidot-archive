@@ -1,15 +1,16 @@
 title:Robot, Gearsman
-Made of what appears to be burnished brass, this construct resembles a suit of armor with a glowing glass orb for an eye.
+//Made of what appears to be burnished brass, this construct resembles a suit of armor with a glowing glass orb for an eye.//
 
-GearsmanCR 4
+##purple|**Robot, Gearsman (CR 4)**##
+Medium [[[construct]]] ([[[robot]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 18
+##purple|**__Defense__**##
+##purple|**__Offense__**##
+##purple|**__Statistics__**##
+##purple|**__Ecology__**##
+##purple|**__Special Abilities__**##
 
-XP 1,200
 
-N Medium construct (robot)
-
-Init +1; Senses darkvision 60 ft., low-light vision; Perception +8
-
-Defense
 
 AC 18, touch 11, flat-footed 17 (+1 Dex, +7 natural)
 
