@@ -2,33 +2,33 @@ title:Donkey Of Despair
 **Donkey of Despair**
 //This older, grey donkey sadly wanders throughout the town.//
 
-**Donkey of Despair (CR 2)**
+##purple|**Donkey of Despair (CR 2)**##
 Medium [[[magical beast]]]
 **Init** 11; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
 **Aura** aura of tragedy (30 ft.)
-Defense
+##purple|**__Defense__**##
 AC 12, flat-footed 10
 (+2 natural)
 HP 30 (4d10+8)
 Fort +6, Ref +4, Will +1
 Immune fear
-Offense
+##purple|**__Offense__**##
 Speed 40 ft.
 Melee 2 hooves +1 (1d3+1)
 Spell-Like Abilities (CL 4th; caster check +7)
 Constant - detect anxieties (W-DC 16), miserable pity (self, W-DC 15)
-Statistics
+##purple|**__Statistics__**##
 Str 15, Dex 11, Con 14, Int 10, Wis 11, Cha 16
 Base Atk +4; CMB +3; CMD 14
 Feats Diehard, Skill Focus (Sense Motive)
 Skills Perception +7, Sense Motive +10
 SQ docile
 Languages Common (can't speak)
-Ecology
+##purple|**__Ecology__**##
 Environment plains, urban
 Organization solitary
 Treasure Value 550 gp
-Special Abilities
+##purple|**__Special Abilities__**##
 Aura of Tragedy (Su; emotion) Tragedy follows the donkey of despair everywhere it goes. All intelligent creatures within this aura must roll each die twice and take the lower roll anytime they roll a dice. If this aura causes them to miss a saving throw, skill check, or attack roll, the creature is also shaken for 1 minute. 
 Docile (Ex) The donkey of despair is too depressed to fight effectively in combat. Its hooves are treated as a secondary attacks. 
 
