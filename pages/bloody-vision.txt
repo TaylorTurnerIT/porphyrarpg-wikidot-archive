@@ -1,0 +1,14 @@
+title:Bloody Vision
+##purple|**Bloody Vision**##
+Necromancy [[[[scrying]]], [[[Vortain]]]]
+**Level** 2 (exotic)
+**Components** S, F ([[[icon of faith]]])
+**Range** 0 ft. 
+**Effect** one mobile eye
+**Duration** 1 day/level (D)
+
+Upon casting bloody vision, you pluck one of your eyes from its socket and set it to move about independently. It has an **AC** 14; **HP** 2; **Move** 5 ft., climb 5 ft.; [[[Stealth]]] +12; You are able to see clearly from your independent eye as if you were present where you eye has moved to. You independent eye can only move or make [[[Perception]]] checks. Creatures with normal vision suffer a -4 penalty to ranged attacks and caster checks due to a loss of their depth perception during this spell. 
+
+Alternatively, you may scry through the eye plucked from a creature you have rendered helpless. If using a surrogate eye, you suffer no penalties to ranged or caster checks. 
+
+If the eye is destroyed, you are [[[stunned]]] for 1 round.
