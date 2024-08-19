@@ -1,0 +1,35 @@
+title:Donkey Of Despair
+**Donkey of Despair**
+//This older, grey donkey sadly wanders throughout the town.//
+
+**Donkey of Despair (CR 2)**
+Medium [[[magical beast]]]
+**Init** 11; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 17
+**Aura** aura of tragedy (30 ft.)
+Defense
+AC 12, flat-footed 10
+(+2 natural)
+HP 30 (4d10+8)
+Fort +6, Ref +4, Will +1
+Immune fear
+Offense
+Speed 40 ft.
+Melee 2 hooves +1 (1d3+1)
+Spell-Like Abilities (CL 4th; caster check +7)
+Constant - detect anxieties (W-DC 16), miserable pity (self, W-DC 15)
+Statistics
+Str 15, Dex 11, Con 14, Int 10, Wis 11, Cha 16
+Base Atk +4; CMB +3; CMD 14
+Feats Diehard, Skill Focus (Sense Motive)
+Skills Perception +7, Sense Motive +10
+SQ docile
+Languages Common (can't speak)
+Ecology
+Environment plains, urban
+Organization solitary
+Treasure Value 550 gp
+Special Abilities
+Aura of Tragedy (Su; emotion) Tragedy follows the donkey of despair everywhere it goes. All intelligent creatures within this aura must roll each die twice and take the lower roll anytime they roll a dice. If this aura causes them to miss a saving throw, skill check, or attack roll, the creature is also shaken for 1 minute. 
+Docile (Ex) The donkey of despair is too depressed to fight effectively in combat. Its hooves are treated as a secondary attacks. 
+
+The donkey of despair is a lethargically creature that is drawn to tragedy. This miserable creature is drawn to the anxiety, fear, and hopelessness of others. It seeks out other creatures that are suffering to offer them some sort of communal succor. Unbeknownst to it, it carries terrible tragedy with it that spreads from individual to individuals. The arrival of a donkey of despair is generally seen as an ill omen, even if the donkey wishes no harm.
