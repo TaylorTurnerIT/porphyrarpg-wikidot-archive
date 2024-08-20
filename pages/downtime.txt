@@ -1,49 +1,43 @@
 title:Downtime
-Downtime
-
 In many campaigns, returning to town after an adventure is a lull in your character's activity. You sell loot, stock up on potions, and perhaps wait around for the wizard to scribe some scrolls. However, there is much more you can do in town in between adventures—your character might want to practice with a military school, start a guild, build a temple, train a new pet, and so on. Normally you and the other PCs would have to compete for the GM's attention so you can explain what your characters want to do and haggle over how much time that should take. With the rules presented here, what you can do with a day of downtime is clearly spelled out, allowing you to get on with your plans.
 
-    The downtime system is designed to put much of the power and decision making for non-adventuring tasks in the hands of the players. These rules assume the reader is a player making decisions about what his character does during downtime. However, the GM is still in charge of the campaign and the final judge of what is possible using this system; these rules simply take much of the burden away from busy GMs, allowing them more time to work on creating adventures and other campaign issues.
 
- 
+The downtime system is designed to put much of the power and decision making for non-adventuring tasks in the hands of the players. These rules assume the reader is a player making decisions about what his character does during downtime. However, the GM is still in charge of the campaign and the final judge of what is possible using this system; these rules simply take much of the burden away from busy GMs, allowing them more time to work on creating adventures and other campaign issues.
 
-Terminology
++ Terminology
 
-Building: A building is a physical structure you construct or purchase, such as a house, inn, or temple. The downtime system allows you to construct buildings out of specialized rooms.
+**Building:** A building is a physical structure you construct or purchase, such as a house, inn, or temple. The downtime system allows you to construct buildings out of specialized rooms.
 
-Build Points: A build point (BP) is a unit of wealth and productivity used in the kingdom-building rules. The downtime system doesn't normally use BP, but if you are using the kingdom-building rules, you may have ways to spend BP as part of your downtime. BP are a larger-scale combination of Goods, Influence, Labor, and Prestige.
+**Build Points:** A build point (BP) is a unit of wealth and productivity used in the kingdom-building rules. The downtime system doesn't normally use BP, but if you are using the kingdom-building rules, you may have ways to spend BP as part of your downtime. BP are a larger-scale combination of Goods, Influence, Labor, and Prestige.
 
-Business: A business is a building or organization that earns you one or more kinds of capital, such as a blacksmith's shop or thieves' guild.
+**Business:** A business is a building or organization that earns you one or more kinds of capital, such as a blacksmith's shop or thieves' guild.
 
-Capital: Capital is any sort of resource you can spend as part of downtime. The various types of capital are build points, gp, days, Goods, Influence, Labor, and Magic. You can spend capital on various downtime activities such as constructing buildings, recruiting followers, and retraining your feats. If any situation or event causes you to lose more capital than you have, your capital is reduced to 0—you can't go into debt.
+**Capital:** Capital is any sort of resource you can spend as part of downtime. The various types of capital are build points, gp, days, Goods, Influence, Labor, and Magic. You can spend capital on various downtime activities such as constructing buildings, recruiting followers, and retraining your feats. If any situation or event causes you to lose more capital than you have, your capital is reduced to 0—you can't go into debt.
 
-Day: The downtime system measures time in days. Most downtime activities require you to spend at least 1 day on the activity.
+**Day:** The downtime system measures time in days. Most downtime activities require you to spend at least 1 day on the activity.
 
-Goods: Goods represent physical items necessary for an activity, which can be permanent fixtures or consumable items.
+**Goods:** Goods represent physical items necessary for an activity, which can be permanent fixtures or consumable items.
 
-Gold Pieces: Gold pieces (or gp) constitute the normal money your character has, such as from looting monsters or earning a living with Profession checks. Many downtime activities require you to spend gp.
+**Gold Pieces:** Gold pieces (or gp) constitute the normal money your character has, such as from looting monsters or earning a living with Profession checks. Many downtime activities require you to spend gp.
 
-Influence: Influence represents your ability to get other people in the settlement to perform favors for you or use their skills to accomplish things.
+**Influence:** Influence represents your ability to get other people in the settlement to perform favors for you or use their skills to accomplish things.
 
-Labor: Labor represents using workers to accomplish tasks.
+**Labor:** Labor represents using workers to accomplish tasks.
 
-Magic: Magic represents magical power at your disposal.
+**Magic:** Magic represents magical power at your disposal.
 
-Organization: This is a group of people who do what you say (such as a cult, thieves' guild, or mercenary company). An organization may or may not have a base of operations. The downtime system allows you to recruit organizations made up of specialized teams.
+**Organization:** This is a group of people who do what you say (such as a cult, thieves' guild, or mercenary company). An organization may or may not have a base of operations. The downtime system allows you to recruit organizations made up of specialized teams.
 
 -----
-
-Gaining Capital
-
++ Gaining Capital
 Goods, Influence, Labor, and Magic are the backbone of the downtime system. These types of capital are necessary for completing many downtime activities.
 
-    You can gain such capital in one of two ways: by purchasing it or by earning it.
+* You can gain such capital in one of two ways: by purchasing it or by earning it.
 
- 
+**Purchasing Capital:** The easiest way to gain capital is to purchase it by buying materials, bribing people, paying administrative fees, hiring workers, and so on. Purchasing capital is fast, but expensive.
 
-Purchasing Capital: The easiest way to gain capital is to purchase it by buying materials, bribing people, paying administrative fees, hiring workers, and so on. Purchasing capital is fast, but expensive.
-
-                Goods 20 gp; Influence 30 gp; Labour 20 gp; Magic 50 gp
+**Cost per Point**
+||~ Goods ||20 gp||~ Influence ||30 gp||~ Labour ||20 gp||~ Magic|| 50 gp||
 
 
 
