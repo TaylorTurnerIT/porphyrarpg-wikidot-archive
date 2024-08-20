@@ -1,0 +1,208 @@
+title:Downtime
+Downtime
+
+In many campaigns, returning to town after an adventure is a lull in your character's activity. You sell loot, stock up on potions, and perhaps wait around for the wizard to scribe some scrolls. However, there is much more you can do in town in between adventures—your character might want to practice with a military school, start a guild, build a temple, train a new pet, and so on. Normally you and the other PCs would have to compete for the GM's attention so you can explain what your characters want to do and haggle over how much time that should take. With the rules presented here, what you can do with a day of downtime is clearly spelled out, allowing you to get on with your plans.
+
+    The downtime system is designed to put much of the power and decision making for non-adventuring tasks in the hands of the players. These rules assume the reader is a player making decisions about what his character does during downtime. However, the GM is still in charge of the campaign and the final judge of what is possible using this system; these rules simply take much of the burden away from busy GMs, allowing them more time to work on creating adventures and other campaign issues.
+
+ 
+
+Terminology
+
+Building: A building is a physical structure you construct or purchase, such as a house, inn, or temple. The downtime system allows you to construct buildings out of specialized rooms.
+
+Build Points: A build point (BP) is a unit of wealth and productivity used in the kingdom-building rules. The downtime system doesn't normally use BP, but if you are using the kingdom-building rules, you may have ways to spend BP as part of your downtime. BP are a larger-scale combination of Goods, Influence, Labor, and Prestige.
+
+Business: A business is a building or organization that earns you one or more kinds of capital, such as a blacksmith's shop or thieves' guild.
+
+Capital: Capital is any sort of resource you can spend as part of downtime. The various types of capital are build points, gp, days, Goods, Influence, Labor, and Magic. You can spend capital on various downtime activities such as constructing buildings, recruiting followers, and retraining your feats. If any situation or event causes you to lose more capital than you have, your capital is reduced to 0—you can't go into debt.
+
+Day: The downtime system measures time in days. Most downtime activities require you to spend at least 1 day on the activity.
+
+Goods: Goods represent physical items necessary for an activity, which can be permanent fixtures or consumable items.
+
+Gold Pieces: Gold pieces (or gp) constitute the normal money your character has, such as from looting monsters or earning a living with Profession checks. Many downtime activities require you to spend gp.
+
+Influence: Influence represents your ability to get other people in the settlement to perform favors for you or use their skills to accomplish things.
+
+Labor: Labor represents using workers to accomplish tasks.
+
+Magic: Magic represents magical power at your disposal.
+
+Organization: This is a group of people who do what you say (such as a cult, thieves' guild, or mercenary company). An organization may or may not have a base of operations. The downtime system allows you to recruit organizations made up of specialized teams.
+
+-----
+
+Gaining Capital
+
+Goods, Influence, Labor, and Magic are the backbone of the downtime system. These types of capital are necessary for completing many downtime activities.
+
+    You can gain such capital in one of two ways: by purchasing it or by earning it.
+
+ 
+
+Purchasing Capital: The easiest way to gain capital is to purchase it by buying materials, bribing people, paying administrative fees, hiring workers, and so on. Purchasing capital is fast, but expensive.
+
+                Goods 20 gp; Influence 30 gp; Labour 20 gp; Magic 50 gp
+
+
+
+Earning Capital: If a downtime activity's description says it generates capital, you can earn that amount of capital by spending the required amount of downtime and gp on it; the gp cost for the capital is half the normal cost, as listed in the Earned Cost column in the table below.
+
+                 Goods 10 gp; Influence 15 gp;  Labour 10 gp; Magic 25 gp
+
+When you purchase or earn capital, you may either immediately apply it toward a downtime activity of your choice or save it for later. Capital is an abstraction.
+
+
+
+Skilled Work: If you have ranks in a useful skill, you can spend 1 day working in a settlement to earn more capital than you would doing unskilled work.
+
+Choose either one type of capital (Goods, Influence, Labor, or Magic) and attempt a skill check. You can take 10 on this check.
+
+                Result: 1 + 1 point of Capital per 10 points on the check (you may not earn partial capital)
+
+            Appropriate Skills
+
+Goods: Deception, Diplomacy, Disable Device, Handle Animal, Intimidate, Knowledge (dungeoneering, engineering, geography, history, local, nature, nobility, religion), Profession, Sleight of Hand, Stealth.
+
+ 
+
+Influence: Deception, Diplomacy, Handle Animal, Heal, Intimidate, Knowledge (any), Linguistics, Profession, Ride, Scrutiny.
+
+ 
+
+Labor: Athletics, Autohypnosis, Diplomacy, Handle Animal, Intimidate, Knowledge (local), Profession, Ride, Survival.
+
+            Magic: Autohypnosis, Diplomacy, Heal, Knowledge (arcana, dungeoneering, nature, planes,                     religion), Linguistics, Profession, Scrutiny, Spellcraft, Use Magic Device.
+
+
+Class Abilities: You can use a class ability to provide a service in the settlement to earn capital. Choose either one type of capital (Goods, Influence, Labor, or Magic) or gp, and attempt a check (1d20 + your character level + your highest ability modifier — 5). You may take 10 on this check. Treat this check as your skill check result for using skilled work.
+
+Using class abilities is less efficient than performing skilled work; this represents the fact that many classes' abilities don't have much direct benefit to a community. As with skilled work, the GM may rule that your abilities are unsuitable and reduce the amount earned by half.
+
+
+Rewards: Some quests given to you by benevolent and fair GMs may also include capital as a reward.
+
+-----
+Converting Capital: You can trade 3 points of Goods, Labor, Influence, or Magic for 1 point of Goods, Labor, or Influence.
+
+Maximum Capital Per Day: The maximum amount of capital that can be earned or purchased on a given day is dependent on the size of the community as indicated:
+
+    Thorp 2; Hamlet 4; Village 10; Small Town 15; Large Town 25; Small City 35; Large City 50;        Metropolis 65
+
+-----
+
+Gaining Downtime
+
+The GM tells you when you have downtime available and how many days you can use for downtime.
+
+                Absent from play: 1 day per day of game time
+
+                Week with no game (when in town): 5 days
+
+                By Request (when in town): in day increments; typically if a party requests down time,                         the main villains and opponent take a equal amount of mental health days to plot and scheme. 
+
+A quick trip into town for basic supplies and rest likely doesn't require a downtime session.
+
+-----
+
+Downtime Session Steps
+
+A downtime session takes place over the following four phases, which make up 1 downtime day.
+
+Phase 1—Upkeep: Pay costs associated with maintaining completed buildings and organizations.
+
+Phase 2—Activity: Perform downtime activities, such as constructing a building, recruiting an organization, or retraining.
+
+Phase 3—Income: Determine how much capital your buildings, organizations, and other activities generate, and sell off assets you no longer want.
+
+Phase 4—Event: Check whether any unusual events occur. Some are beneficial, such as Famous Visitor or Good Fortune. Others are detrimental, such as Fire or Sickness.
+
+These phases always occur in the above order. Each player may start one new downtime activity per day. Which player goes first usually doesn't matter; you may choose to go in initiative order, clockwise from the player to the GM's left, or some other method that works for your group so long as everyone gets a turn each day.
+
+----------------------------
+
+Upkeep Phase
+During the Upkeep phase, adjust your capital or other game statistics based on what's happened in previous days. For example, if you have a manager running your tavern, you must pay her wages. If you want to retrain a feat you know and are paying in installments, you must pay an installment.
+
+     Step 1—Add Up Costs: These costs include ongoing or recurring costs for your buildings, organizations, and other previous downtime activities that have accrued since the last time you have had a downtime session. Most of these costs are incurred daily, whether or not you are spending downtime days at the settlement.
+
+    Step 2—Pay Costs: If you cannot pay the costs you've incurred (either with your own capital or by borrowing from another character), you gain no benefit from those downtime activities until the day you do pay.
+
+------
+
+Activity Phase
+
+During the Activity phase, you declare new downtime activities or continue existing ones. Activities like beginning construction on a new building, continuing construction on an existing building, recruiting for a new organization, crafting magic items, or retraining skill points or a feat occur in this phase. You may also use this phase to take actions that do not require the downtime system.
+
+Step 1—Continue Ongoing Downtime Activity: Your first priority is continuing a downtime activity that requires more than 1 day.
+
+Step 2—Begin New Downtime Activity: If you aren't continuing an earlier downtime activity, or are continuing one that doesn't restrict you from starting a new activity, you can begin a new downtime activity.
+
+------
+
+Income Phase
+
+During the Income phase, you generate capital from downtime activities and from buildings and organizations you control.
+
+Step 1—Determine Building Income: Attempt a capital check for each building you control in the settlement that generates income and is able to provide you benefits. Add the results of all of these checks together, then divide by 10 to determine how many gp you earn that day.
+
+                If you were away for multiple days, multiple your one day earnings by the number of days you were away.
+
+                If you were unable to pay the costs for a building in the Upkeep phase, you don't collect income for that building.
+
+Step 2—Determine Organization Income: This works exactly like Step 1, but with organizations instead of buildings.
+
+Step 3—Determine Other Income: If any of your other downtime activities generate income (such as using skills to earn capital), you collect that income during this step.
+
+Step 4—Abandon Assets: If you wish to get rid of a building or organization without compensation, you can abandon it during this step. You are no longer the owner of the building or organization and no longer gain any benefits from it, but neither are you obligated to deal with events relating to it.
+
+Step 5—Sell Assets: If you wish to sell a building or organization, you can do so during this step. You can sell a building or organization for half its cost to buy or create (based on either the gp or the Goods, Influence, Labor, or Magic listed in the building's cost). There is a 75% chance that it takes you 3d6 days to find a buyer. This delay doesn't require you to spend any downtime days. You can shorten this delay, reducing it by 1d6 days (to a minimum of 0 days) for each 1 point of Influence you spend. You collect the proceeds upon the conclusion of the sale.
+
+    You can choose to sell only some of a room's buildings, leaving you in control of the remaining rooms. Any alterations to the building necessary for the sale are included when you make the sale.
+
+    Selling an organization is a process of reclaiming assets from your former employees, such as armor or weapons you provided to a Guard team. As with selling buildings, you can choose to liquidate only some of an organization's teams, such as divesting your thieves' guild of its Cutpurse and Acolyte teams.
+
+-----
+
+Event Phase
+
+During the Event phase, a random event might affect your downtime. This could be a generic event or an event relating specifically to one of your buildings or organizations.
+
+     There is a 20% chance each downtime day of an event occurring in a settlement, and the GM then determines (usually randomly) which PC-controlled building is affected. If no event occurred the previous downtime day, the event chance increases by 5% from the day before (maximum 95%). For convenience, the GM may increment the chance of having an event and roll for events only when you are in the settlement, as dealing with events while you are away for long periods creates extra bookkeeping. Once a downtime event occurs, the chance per day of having an event drops to 20% again. See the Downtime Events section, to determine what sort of event occurs.
+
+     Some events can be negated, compensated for, or ended with a check. Others require you to complete an adventure or deal with a problem in a way not covered by the downtime rules—in effect, they include a way for the GM to add a little excitement and unpredictability into downtime.
+
+     In addition, the GM may have an adventure- or campaign-specific event take place during downtime.
+
+--------------------------
+
+Downtime Activities
+
+
+Add Spells to Your Spellbook: If you're a spellcaster, you can spend 1 day of downtime to copy up to eight spells from other sources into your spellbook. You may spend Magic toward the cost of copying spells. (1 Magic = 50 gp worth of ink).
+Construct Buildings: You can use your downtime capital to create a building that suit your needs, such as a temple, guildhall, or mage tower. You construct a building out of component rooms that allow you to configure the building exactly how you want it (see Part 2). How much capital you can spend per day is limited by the size of the settlement you're in. Once you've spent the total capital and time needed to finish your building, it's complete and you can use it immediately.
+Craft Magic Items/Mundane Items: Using one day of downtime to craft items reduces the craft cost of the item by 100 points.
+Earn Capital: You can spend 1 day of downtime earning capital (see above)
+Earn XP: If you've missed a campaign session or otherwise fallen behind in XP compared to the other characters, you can spend downtime adventuring to help catch up to the other PCs. You gain XP equal to the average party level for each day of downtime. You cannot earn more XP than the PC in the lead. This activity allows you only to catch up, not to get ahead.
+Gather Information: By spending 1 day of downtime, you can thoroughly converse with several knowledgeable or reliable contacts over the course of the day. You may attempt up to three Diplomacy checks to gather information. These checks can be for the same or different topics, and you can expend one of the rolls you haven't used yet to reroll a Diplomacy check you failed during this activity or by spending 1 day of downtime and 1 point of Influence, you can attempt up to three Diplomacy checks, each with a +5 bonus. These checks can be for the same or different topics, and you can expend one of the rolls you haven't used yet to reroll a Diplomacy check you failed during this activity.
+Heal Others: You can use downtime to help others rest and recover using the Heal skill. For long-term care, treating wounds, and treating disease, you can spend Labor to modify your check result. Each 1 point of Labor spent adds 2 to your check. [Long-Term Care]: Spending a day of downtime on long-term care allows you to care for up to six patients that day. [Treat Wounds from Caltrops, Spike Growth, or Spike Stones:] Spending a day of downtime allows you to treat up to 50 patients of this type. You may combine this option with the treat disease option, caring for up to 50 total patients per day. [Treat Deadly Wounds:] Spending a day of downtime allows you to treat up to 8 patients of this type. [Treat Disease:] Spending a day of downtime allows you to treat up to 50 patients of this type. You may combine this option with the treat wounds from caltrops, caring for up to 50 patients total per day.
+Lead Your Kingdom: If you are using the kingdom-building rules and have a leadership role in the kingdom, you must spend 5 days per month performing various leadership duties. In the downtime system, performing leadership duties for a day costs 1 day of downtime.
+Promote a Business: You can spend 1 day of downtime to increase interest in a business, temple, organization, or other local fixture. You can also spend one type of capital, depending on how you want to promote the business. The promotion increases activity at the site for 1d6 days. Choose one capital the building generates, then attempt a skill check for using skilled work to earn capital, using Diplomacy, Knowledge (local), or Spellcraft. Add 5 to your check result for every 1 point of Goods, Influence, Labor, or Magic you spent to promote the business, then use the skilled work option to determine how many additional resources the business generates over the course of this increased activity. The business you promote with this downtime activity doesn't have to be one you own. If the building or organization does not generate capital (such as charity that takes care of war orphans), the promotion generates Influence.
+Recruit for an Organization: You can create and recruit for an organization that doesn't rely on a specific building. You create an organization out of component teams, so you can configure the organization exactly how you want it. How much downtime capital you can spend in a day is limited by the size of the settlement you're in. When you've spent the appropriate capital and time for your organization, it's complete and you can put it to work immediately.
+Research a Spell: In the downtime system, the steps for spell research each day are as follows. [Pay 100 gp × the spell's level for research costs and rare ingredients. You may spend Goods or Magic toward this cost], [Determine the total days of progress required to complete the research, which is 7 × the spell level.], [Determine the spell research DC, which is 10 + twice the spell's level.], [Attempt a Spellcraft check and a Knowledge check (arcana for an arcane spell, religion for a divine spell) against the spell research DC. You can't take 10 on these checks. You may spend Magic to modify a check result, with 1 point of Magic adding 2 to your total (maximum +10). If both checks succeed, you make 1 day's progress toward completing the spell. When your days of progress equal the total number of days needed, the spell is completed and added to your spellbook or list of spells known.] If either or both spell research checks fail by 4 or less, you make no progress. For each check that fails by 5 or more, your research has led to poor results and you lose a day of progress toward completing the spell.
+Research Facts and Lore: You can use downtime and capital to learn more about the campaign or the game world. This is similar to the gather information activity, except instead of looking for rumors and gossip in town, you are consulting with sages, perusing historical documents, or using magic to unearth information. Instead of a Diplomacy check, attempt one or more Knowledge checks appropriate to the intended subject. These checks can be for the same or different topics (and can use different Knowledge skills), and you can expend one of the rolls you haven't used yet to reroll a Knowledge check you failed during this activity. You have three options for researching information.
+Thorough Research: By spending 1 day of downtime, you can thoroughly converse with several knowledgeable individuals or study several reliable sources over the course of the day. You can attempt up to three Knowledge checks to discover information.
+Influential Research: By spending 1 day of downtime and 1 point of Influence, you may attempt up to three Knowledge checks, each with a +5 bonus.
+Magical Research: By spending 1 day of downtime and 1 point of Magic, you may attempt up to three Knowledge checks, each with a +5 bonus.
+
+Rest: You can use downtime to rest and recover. It is assumed that you spend 8 hours resting at night, which allows you to recover 1 hp per level per day and 1 point of ability damage for each affected ability score. If you spend a full day of downtime resting in bed, you recover another 1 hp per level per day and another 1 point of ability damage for each affected ability score.
+
+
+Train an Animal: You can use the Handle Animal skill to train an animal. The rules for training assume the training period is continuous. However, you can break this training into smaller increments (allowing you to make progress on this training between adventures), but you must attempt a Handle Animal check for each training period, and the DC increases by 2. Failing the check means that training period doesn't count toward completing the training.
+
+Train an Animal for a General Purpose: This sort of training can take several weeks, depending on the nature of the training. You may spend Goods, Influence, Labor, or Magic to modify your check result, with each 1 point of capital adding 2 to your total (maximum +10).
+
+Rear a Wild Animal: Depending on the maturation rate of the animal, this can take anywhere from weeks to months or even years. For simplicity's sake, interacting with the animal for an hour per day in a safe environment counts toward this training and doesn't require you to spend any downtime. As long as you maintain this daily contact, you need to succeed at only one Handle Animal check at the end of the rearing period. An interruption requires you to succeed at a check to continue the rearing (you may attempt this check once per day). The assumption is that you have a non-expert taking care of the animal's basic needs while you are away so it isn't neglected. If you know you will miss a day of this contact, you may spend 1 point of Influence or 1 point of Labor for each missed day to have a skilled animal handler rear the animal for the day, meaning your absence doesn't count as an interruption in the animal's training.
+
+            Teach an Animal a Trick: This requires 7 days and a successful Handle Animal check             at the end of the training period. You may spend Goods, Influence, Labor, or Magic to                 modify your check result, with each 1 point of capital adding 2 to your total (maximum                 +10)
