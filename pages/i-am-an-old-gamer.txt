@@ -1,4 +1,11 @@
 title:I Am An Old Gamer
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 This is a location for cross-referencing when things have been renamed.
 ----
 **Table: Caster Check DCs**
