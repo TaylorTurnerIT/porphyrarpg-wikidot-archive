@@ -7,9 +7,9 @@ Evocation [positive energy]
 **Range** close (10 ft./level)
 **Effect** spear-shaped projectile of positive energy
 **Duration** instantaneous (1 round)
-**Saving Throw** Will partial (see text)
+**Saving Throw** Fort partial (see text)
 **Spell Resistance** yes
 
 You hurl a pure white or golden spear of light from your holy symbol, affecting any one target within range as a ranged attack.
 
-An creature struck by the spear takes 1d8 points of positive energy damage per two caster levels (maximum 5d8). Outsiders from lower planes and undead instead takes 1d6 points of damage per caster level (maximum 10d6) and is blinded for 1 round. A successful Will save reduces the damage to half and negates the blinded effect.
+An creature struck by the spear takes 1d8 points of positive energy damage per two caster levels (maximum 5d8). Outsiders from lower planes and undead instead takes 1d6 points of damage per caster level (maximum 10d6) and is blinded for 1 round. A successful Fort save reduces the damage to half and negates the blinded effect.
