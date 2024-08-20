@@ -41,140 +41,49 @@ Goods, Influence, Labor, and Magic are the backbone of the downtime system. Thes
 
 * You can gain such capital in one of two ways: by purchasing it or by earning it.
 
-**Purchasing Capital:** The easiest way to gain capital is to purchase it by buying materials, bribing people, paying administrative fees, hiring workers, and so on. Purchasing capital is fast, but expensive.
+++ Purchasing Capital
+The easiest way to gain capital is to purchase it by buying materials, bribing people, paying administrative fees, hiring workers, and so on. Purchasing capital is fast, but expensive.
 
 **Cost per Point**
 ||~ Goods ||20 gp||~ Influence ||30 gp||~ Labour ||20 gp||~ Magic|| 50 gp||
 
+++ Earning Capital
+You can earn capital doing skilled labour, using class abilities, or completing quests.
 
-
-Earning Capital: If a downtime activity's description says it generates capital, you can earn that amount of capital by spending the required amount of downtime and gp on it; the gp cost for the capital is half the normal cost, as listed in the Earned Cost column in the table below.
-
-                 Goods 10 gp; Influence 15 gp;  Labour 10 gp; Magic 25 gp
-
-When you purchase or earn capital, you may either immediately apply it toward a downtime activity of your choice or save it for later. Capital is an abstraction.
-
-
-
-Skilled Work: If you have ranks in a useful skill, you can spend 1 day working in a settlement to earn more capital than you would doing unskilled work.
+**Skilled Work:** If you have ranks in a useful skill, you can spend 1 day working in a settlement to earn more capital than you would doing unskilled work.
 
 Choose either one type of capital (Goods, Influence, Labor, or Magic) and attempt a skill check. You can take 10 on this check.
 
-                Result: 1 + 1 point of Capital per 10 points on the check (you may not earn partial capital)
+> **Result:** 1 + 1 point of Capital per 10 points on the check (you may not earn partial capital)
 
-            Appropriate Skills
+**Appropriate Skills**
+* **Goods:** Deception, Diplomacy, Disable Device, Handle Animal, Intimidate, Knowledge (dungeoneering, engineering, geography, history, local, nature, nobility, religion), Profession, Sleight of Hand, Stealth.
+* **Influence:** Deception, Diplomacy, Handle Animal, Heal, Intimidate, Knowledge (any), Linguistics, Profession, Ride, Scrutiny.
+* **Labor:** Athletics, Autohypnosis, Diplomacy, Handle Animal, Intimidate, Knowledge (local), Profession, Ride, Survival.
+* **Magic:** Autohypnosis, Diplomacy, Heal, Knowledge (arcana, dungeoneering, nature, planes,                     religion), Linguistics, Profession, Scrutiny, Spellcraft, Use Magic Device.
 
-Goods: Deception, Diplomacy, Disable Device, Handle Animal, Intimidate, Knowledge (dungeoneering, engineering, geography, history, local, nature, nobility, religion), Profession, Sleight of Hand, Stealth.
-
- 
-
-Influence: Deception, Diplomacy, Handle Animal, Heal, Intimidate, Knowledge (any), Linguistics, Profession, Ride, Scrutiny.
-
- 
-
-Labor: Athletics, Autohypnosis, Diplomacy, Handle Animal, Intimidate, Knowledge (local), Profession, Ride, Survival.
-
-            Magic: Autohypnosis, Diplomacy, Heal, Knowledge (arcana, dungeoneering, nature, planes,                     religion), Linguistics, Profession, Scrutiny, Spellcraft, Use Magic Device.
-
-
-Class Abilities: You can use a class ability to provide a service in the settlement to earn capital. Choose either one type of capital (Goods, Influence, Labor, or Magic) or gp, and attempt a check (1d20 + your character level + your highest ability modifier — 5). You may take 10 on this check. Treat this check as your skill check result for using skilled work.
+**Class Abilities:** You can use a class ability to provide a service in the settlement to earn capital. Choose either one type of capital (Goods, Influence, Labor, or Magic) or gp, and attempt a check (1d20 + your character level + your highest ability modifier — 5). You may take 10 on this check. Treat this check as your skill check result for using skilled work.
 
 Using class abilities is less efficient than performing skilled work; this represents the fact that many classes' abilities don't have much direct benefit to a community. As with skilled work, the GM may rule that your abilities are unsuitable and reduce the amount earned by half.
 
-
-Rewards: Some quests given to you by benevolent and fair GMs may also include capital as a reward.
-
+**Rewards:** Some quests given to you by benevolent and fair GMs may also include capital as a reward.
 -----
-Converting Capital: You can trade 3 points of Goods, Labor, Influence, or Magic for 1 point of Goods, Labor, or Influence.
+**Converting Capital:** You can trade 3 points of Goods, Labor, Influence, or Magic for 1 point of Goods, Labor, or Influence.
 
-Maximum Capital Per Day: The maximum amount of capital that can be earned or purchased on a given day is dependent on the size of the community as indicated:
+**Maximum Capital Per Day:** The maximum amount of capital that can be earned or purchased on a given day is dependent on the size of the community as indicated.
 
-    Thorp 2; Hamlet 4; Village 10; Small Town 15; Large Town 25; Small City 35; Large City 50;        Metropolis 65
-
+||~ Thorp|| 2||~ Hamlet|| 4||~  Village ||10||~ Small Town|| 15||~ Large Town ||25||~ Small City ||35||~ Large City|| 50||~        Metropolis ||65||
 -----
-
-Gaining Downtime
++ Gaining Downtime
 
 The GM tells you when you have downtime available and how many days you can use for downtime.
 
-                Absent from play: 1 day per day of game time
-
-                Week with no game (when in town): 5 days
-
-                By Request (when in town): in day increments; typically if a party requests down time,                         the main villains and opponent take a equal amount of mental health days to plot and scheme. 
-
-A quick trip into town for basic supplies and rest likely doesn't require a downtime session.
-
+* **Absent from play:** 1 day per day of game time
+* **Week with no game (when in town):** 5 days
+* **By Request (when in town):** in day increments; typically if a party requests down time, the main villains and opponent take a equal amount of mental health days to plot and scheme. 
 -----
+* [[[Downtime Session Steps]]]
 
-Downtime Session Steps
-
-A downtime session takes place over the following four phases, which make up 1 downtime day.
-
-Phase 1—Upkeep: Pay costs associated with maintaining completed buildings and organizations.
-
-Phase 2—Activity: Perform downtime activities, such as constructing a building, recruiting an organization, or retraining.
-
-Phase 3—Income: Determine how much capital your buildings, organizations, and other activities generate, and sell off assets you no longer want.
-
-Phase 4—Event: Check whether any unusual events occur. Some are beneficial, such as Famous Visitor or Good Fortune. Others are detrimental, such as Fire or Sickness.
-
-These phases always occur in the above order. Each player may start one new downtime activity per day. Which player goes first usually doesn't matter; you may choose to go in initiative order, clockwise from the player to the GM's left, or some other method that works for your group so long as everyone gets a turn each day.
-
-----------------------------
-
-Upkeep Phase
-During the Upkeep phase, adjust your capital or other game statistics based on what's happened in previous days. For example, if you have a manager running your tavern, you must pay her wages. If you want to retrain a feat you know and are paying in installments, you must pay an installment.
-
-     Step 1—Add Up Costs: These costs include ongoing or recurring costs for your buildings, organizations, and other previous downtime activities that have accrued since the last time you have had a downtime session. Most of these costs are incurred daily, whether or not you are spending downtime days at the settlement.
-
-    Step 2—Pay Costs: If you cannot pay the costs you've incurred (either with your own capital or by borrowing from another character), you gain no benefit from those downtime activities until the day you do pay.
-
-------
-
-Activity Phase
-
-During the Activity phase, you declare new downtime activities or continue existing ones. Activities like beginning construction on a new building, continuing construction on an existing building, recruiting for a new organization, crafting magic items, or retraining skill points or a feat occur in this phase. You may also use this phase to take actions that do not require the downtime system.
-
-Step 1—Continue Ongoing Downtime Activity: Your first priority is continuing a downtime activity that requires more than 1 day.
-
-Step 2—Begin New Downtime Activity: If you aren't continuing an earlier downtime activity, or are continuing one that doesn't restrict you from starting a new activity, you can begin a new downtime activity.
-
-------
-
-Income Phase
-
-During the Income phase, you generate capital from downtime activities and from buildings and organizations you control.
-
-Step 1—Determine Building Income: Attempt a capital check for each building you control in the settlement that generates income and is able to provide you benefits. Add the results of all of these checks together, then divide by 10 to determine how many gp you earn that day.
-
-                If you were away for multiple days, multiple your one day earnings by the number of days you were away.
-
-                If you were unable to pay the costs for a building in the Upkeep phase, you don't collect income for that building.
-
-Step 2—Determine Organization Income: This works exactly like Step 1, but with organizations instead of buildings.
-
-Step 3—Determine Other Income: If any of your other downtime activities generate income (such as using skills to earn capital), you collect that income during this step.
-
-Step 4—Abandon Assets: If you wish to get rid of a building or organization without compensation, you can abandon it during this step. You are no longer the owner of the building or organization and no longer gain any benefits from it, but neither are you obligated to deal with events relating to it.
-
-Step 5—Sell Assets: If you wish to sell a building or organization, you can do so during this step. You can sell a building or organization for half its cost to buy or create (based on either the gp or the Goods, Influence, Labor, or Magic listed in the building's cost). There is a 75% chance that it takes you 3d6 days to find a buyer. This delay doesn't require you to spend any downtime days. You can shorten this delay, reducing it by 1d6 days (to a minimum of 0 days) for each 1 point of Influence you spend. You collect the proceeds upon the conclusion of the sale.
-
-    You can choose to sell only some of a room's buildings, leaving you in control of the remaining rooms. Any alterations to the building necessary for the sale are included when you make the sale.
-
-    Selling an organization is a process of reclaiming assets from your former employees, such as armor or weapons you provided to a Guard team. As with selling buildings, you can choose to liquidate only some of an organization's teams, such as divesting your thieves' guild of its Cutpurse and Acolyte teams.
-
------
-
-Event Phase
-
-During the Event phase, a random event might affect your downtime. This could be a generic event or an event relating specifically to one of your buildings or organizations.
-
-     There is a 20% chance each downtime day of an event occurring in a settlement, and the GM then determines (usually randomly) which PC-controlled building is affected. If no event occurred the previous downtime day, the event chance increases by 5% from the day before (maximum 95%). For convenience, the GM may increment the chance of having an event and roll for events only when you are in the settlement, as dealing with events while you are away for long periods creates extra bookkeeping. Once a downtime event occurs, the chance per day of having an event drops to 20% again. See the Downtime Events section, to determine what sort of event occurs.
-
-     Some events can be negated, compensated for, or ended with a check. Others require you to complete an adventure or deal with a problem in a way not covered by the downtime rules—in effect, they include a way for the GM to add a little excitement and unpredictability into downtime.
-
-     In addition, the GM may have an adventure- or campaign-specific event take place during downtime.
 
 --------------------------
 
