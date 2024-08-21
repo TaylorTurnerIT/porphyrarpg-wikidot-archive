@@ -88,30 +88,3 @@ You can use the following rooms to construct buildings.
 * [[[Auditorium]]]
 * [[[Ballroom]]]
  * [[[Auditorium]]]
-
-
-Artisan's Workshop
-Earnings gp, Goods, or Influence +10
-Benefit counts as masterwork artisan's tools for one Profession skill
-Create 9 Goods, 9 Labor (360 gp); Time 20 days
-Size 8—16 squares
-
-This specialist's workshop provides a variety of tools and materials for a particular art form, such as glassworking, gemcutting, or sculpting, which you choose when you build the room. Up to three people can use the room at a time.
-
-Auditorium
-Earnings gp or Influence +15
-Benefit bonus on Profession checks related to the arts
-Create 19 Goods, 1 Influence, 25 Labor (910 gp); Time 40 days
-Size 40—100 squares
-Upgrades From Ballroom
-
-This large room is used for various artistic performances. It contains a stage, costumes, instruments, and seating for an audience. The superior acoustics and décor grant a +2 bonus on all Profession checks related to the arts made in this room.
-
-Ballroom
-Earnings gp or Influence +10
-Benefit bonus on Profession checks related to the arts
-Create 19 Goods, 19 Labor (760 gp); Time 40 days
-Size 40—60 squares
-Upgrades To Auditorium; Upgrades From Common Room
-
-This large open room is intended for dances, receptions, and other elaborate events. The superior acoustics and decor grant a +2 bonus on all Profession checks related to the arts made in this room.
