@@ -83,22 +83,12 @@ You can use the following rooms to construct buildings.
 * [[[Altar]]]
 * [[[Animal Pen]]]
  * [[[Habitat]]]
+* [[[Armory]]]
+* [[[Artisan Workshop]]]
+* [[[Auditorium]]]]
+* [[[Ballroom]]]
+ * [[[Auditorium]]]
 
-
-Animal Pen
-Earnings gp, Goods, or Labor +8
-Create 6 Goods, 1 Influence, 5 Labor (250 gp); Time 16 days
-Size 4—16 squares
-Upgrades To Habitat
-
-An Animal Pen houses animals that need more attention than horses and cattle. It could be used to house animals for food (like chickens or pigs), display (like song birds or reptiles), or protection (like dogs or large cats). One animal pen can support 1 Large, 2 Medium, 4 Small, or 8 Tiny or smaller creatures, providing them with water and shelter. Food is not provided.
-
-Armory
-Benefit provides for 1 Bunks or Guard Post, hastens donning armor
-Create 9 Goods, 3 Influence, 6 Labor (390 gp); Time 16 days
-Size 5—15 squares
-
-An Armory stores a variety of armor and weapons, providing enough equipment to supply one Bunks or Guard Post with common equipment (the guards or soldiers leave their armor and weapons here, and you don't have to pay for individual equipment for them as long as this room is not broken). The room is typically supplied with medium armor and appropriate martial weapons for the guards or soldiers in the building. The Armory contains an array of helpful tools to allow you to don armor in the time it normally takes to don hastily.
 
 Artisan's Workshop
 Earnings gp, Goods, or Influence +10
