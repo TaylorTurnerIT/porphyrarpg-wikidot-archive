@@ -5,3 +5,14 @@ An artisan possessing a primitive printing press that can make flyers, chapbooks
 **Kingdom** Economy +1, Fame +1
 **Limit** adjacent to a [[[House]]]
 **Magic Items** 1 minor scroll
+-----
++ As a Room
+
+**Printer**
+**Earnings** gp, Goods, Influence, or Labor +8
+**Benefit** counts as masterwork artisan tools for writing and printing skills
+**Create** 9 Goods, 2 Influence, 7 Labor (380 gp); **Time** 20 days
+**Size** 5—16 squares
+**Upgrades From** Scriptorium
+
+This specialized workshop contains a printing press, storage for paper, and drying racks for finished books and pamphlets. Up to three people can use the room at a time.
