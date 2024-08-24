@@ -80,6 +80,7 @@ You can't downgrade a room or team. With the GM's permission, you may repurpose 
 **Rooms**
 You can use the following rooms to construct buildings.
 
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 * [[[Alchemy Lab]]]
 * [[[Altar]]]
 * [[[Animal Pen]]]
@@ -118,6 +119,8 @@ You can use the following rooms to construct buildings.
 * [[[Room-Crypt|Crypt]]]
 * [[[Defensive Wall]]]
 * [[[Dock]]]
+[[/div]]
+[[div style="float:left; width: 45%; padding: 0 2%"]]
 * [[[Dojo]]]
 * [[[Drawbridge]]]
 * [[[Escape Route]]]
@@ -185,3 +188,4 @@ You can use the following rooms to construct buildings.
 * [[[Vault]]]
 * [[[War Room]]]
 * [[[Workstation]]]
+[[/div]]
