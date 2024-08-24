@@ -1,15 +1,25 @@
 title:Botanicals By Finn
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 + Completed
 
 + In Process
+||~ Building||~ Start Time||~ Time Remaining||
+||[[[Storage]]]||Day 68||8 days||
 
 + Still to Build
-
-
-Herbalist
-
-Create 52 Goods, 1 Influence, 48 Labor (2,030 gp)
-
-Rooms 1 Artisan's Workshop, 1 Bedroom, 1 Greenhouse, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storage, 1 Storefront
+**Herbalist**
+**Create** 49 Goods, 1 Influence, 45 Labor (1,910 gp)
+**Rooms** 1 Bedroom, 1 Greenhouse, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storefront
+||~ Building||~ Costs (Capital)||~ Gold||~ Current Investment||
+||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
+||[[[Bedroom]]]||8 Goods, 7 lLabour||300 gp||
+||[[[Greenhouse]]]||
+||[[[Kitchen]]]||
 
 The workshop and home of a gardener, healer, poisoner, or potion crafter.
