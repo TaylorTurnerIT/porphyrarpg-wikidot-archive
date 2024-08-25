@@ -1,0 +1,8 @@
+title:Sailors
+**Sailors**
+**Earnings** gp, Goods, or Labor +2
+**Create** 1 Goods, 1 Influence, 2 Labor (90 gp); **Time** 0 days
+**Size** 5 people
+**Upgrades From** [[[Labourers]]]
+
+Sailors know how to sail a ship, navigate while at sea, and defend the vessel against pirates and other hostile boarders. A typical sailor is a 2 HD skilled npc with ranks each in [[[Acrobatics]]], [[[Athletics]]], [[[Perception]]], [[[Profession]]] (sailor), [[[Survival]]].
