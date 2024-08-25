@@ -7,3 +7,11 @@ A shop that specializes in expensive comforts for the wealthy.
 **Upgrade To** [[[Magic Shop]]]; **Upgrade From** [[[Shop]]]
 **Special Base** value +2,000 gp
 **Magic Items** 2 minor rings, wands, or wondrous items
+
++ As a Personal Business
+
+**Luxury Store**
+**Create** 28 Goods, 1 Influence, 22 Labor (1,030 gp)
+**Rooms** 1 [[[Furnishings]]] (Storefront), 1 [[[Office]]], 1 [[[Storage]]], 1 [[[Storefront]]], 1 [[[Vault]]]
+
+A shop that specializes in expensive wares and luxuries.
