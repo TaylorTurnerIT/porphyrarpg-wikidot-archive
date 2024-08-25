@@ -80,7 +80,7 @@ You can't downgrade a room or team. With the GM's permission, you may repurpose 
 **Rooms**
 You can use the following rooms to construct buildings.
 
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+[[div style="float:left; width: 30%; padding: 0 2%"]]
 * [[[Alchemy Lab]]]
 * [[[Altar]]]
 * [[[Animal Pen]]]
@@ -135,7 +135,7 @@ You can use the following rooms to construct buildings.
  * [[[Gatehouse]]]
 * [[[Greenhouse]]]
 [[/div]]
-[[div style="float:left; width: 45%; padding: 0 2%"]]
+[[div style="float:left; width: 30%; padding: 0 2%"]]
 * [[[Guard Post]]]
  * [[[Gatehouse]]]
 * [[[Habitat]]]
@@ -188,4 +188,16 @@ You can use the following rooms to construct buildings.
 * [[[Vault]]]
 * [[[War Room]]]
 * [[[Workstation]]]
+[[/div]]
+[[div style="float:left; width: 30%; padding: 0 2%"]]
+**Room Augmentations**
+Augmentations modify a room to be more productive, durable, or useful. Augmentations are permanent and can't be removed. If you upgrade a room you have augmented, the augmentation carries over to the upgrade, but the augmentation's cost isn't considered when you look at the difference between the base and upgrade room.
+
+You can put more than one augmentation in a room, as long as they aren't the same augmentation.
+
+* [[[Furnishings]]]
+* [[[Room Fortification]]]
+* [[[Room Trap]]]
+
+ 
 [[/div]]
