@@ -6,3 +6,11 @@ Warehouses and workshops for docking ships and handling cargo and passengers.
 **Limit** Adjacent to water district border
 **Upgrade To** [[[Waterfront]]]
 **Special** Base value +1,000 gp
+
++ As a Personal Business
+
+**Pier**
+**Create** 22 Goods, 3 Influence, 20 Labor (930 gp)
+**Rooms** 1 [[[Animal Pen]]], 1 [[[Dock]]], 1 [[[Office]]], 2 [[[storage|Storages]]]
+
+Warehouses and workshops for docking ships and handling cargo and passengers.
