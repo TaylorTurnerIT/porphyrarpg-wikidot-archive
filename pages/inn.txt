@@ -5,3 +5,11 @@ A place for visitors to rest.
 **Kingdom** Economy +1, Loyalty +1
 **Limit** Adjacent to 1 House
 **Special** Base value +500 gp
+
++ As a Personal Business
+
+**Inn**
+**Create** 52 Goods, 5 Influence, 47 Labor (2,130 gp)
+**Rooms** 1 [[[Bar]]], 1 [[[Bath]]], 1 [[[Bedroom]]], 1 [[[Common Room]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 1 [[[Lodging]]], 1 [[[Stall]]], 1 [[[Storefront]]]
+
+A place for visitors to stay and rest.
