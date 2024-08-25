@@ -5,3 +5,11 @@ An eating or drinking establishment.
 **Kingdom** Economy +1, Loyalty +1
 **Limit** Adjacent to 1 [[[House]]] or [[[Mansion]]]
 **Special** Base value +500 gp
+
++ As a Personal Business
+
+**Tavern**
+**Create** 22 Goods, 1 Influence, 22 Labor (910 gp)
+**Rooms** 1 [[[Bar]]], 1 [[[Common Room]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Storage]]]
+
+An eating or drinking establishment.
