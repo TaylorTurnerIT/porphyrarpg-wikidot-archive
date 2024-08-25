@@ -4,3 +4,11 @@ A public venue for town meetings, repository for town records, and offices for m
 -----
 **Kingdom** Economy +1, Loyalty +1, Stability +1
 **Discount** [[[Barracks]]], [[[Cistern]]], [[[Dump]]], [[[Jail]]], [[[Watchtower]]]
+
++ As a Personal Business
+
+**Town Hall**
+**Create** 23 Goods, 2 Influence, 23 Labor (980 gp)
+**Rooms** 1 [[[Common Room]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Scriptorium]]], 1 [[[Storage]]]
+
+A public venue for holding town meetings, with storage for town records.
