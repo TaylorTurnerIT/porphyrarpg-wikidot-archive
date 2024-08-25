@@ -4,3 +4,11 @@ A structure that prepares hides and leather.
 -----
 **Kingdom** Economy +1, Stability +1
 **Limit** Cannot be adjacent to [[[House]]], [[[Mansion]]], [[[Noble Villa]]], or [[[Tenement]]]
+
++ As a Personal Business
+
+**Tannery**
+**Create** 20 Goods, 1 Influence, 20 Labor (830 gp)
+**Rooms** 1 [[[Laundry]]], 1 [[[Lavatory]]], 1 [[[Leather Workshop]]], 1 [[[Office]]], 1 [[[Pit]]], 1 [[[Storage]]]
+
+A structure where workers prepare hides and leather.
