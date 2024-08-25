@@ -5,3 +5,11 @@ A staggering number of low-rent housing units.
 **Kingdom** Unrest +2
 **Upgrade To** [[[House]]]
 **Special** Counts as [[[House]]] for buildings that must be adjacent to a House
+
++ As a Personal Business
+
+**Tenement**
+**Create** 41 Goods, 16 Influence, 41 Labor (2,120 gp)
+**Rooms** 4 [[[Bunks]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Storage]]]
+
+A flophouse for housing a large number of people who pay low rent.
