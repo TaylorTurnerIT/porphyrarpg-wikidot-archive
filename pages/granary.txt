@@ -4,3 +4,11 @@ A place to store grain and food.
 -----
 **Kingdom** Loyalty +1, Stability +1
 **Special** If [[[Farm|Farms]]] reduce Consumption below 0, store up to 5 BP of excess production for use on a later turn when Consumption exceeds the treasury.
+
++ As a Personal Business
+
+**Granary**
+**Create** 30 Goods, 30 Labor (1,200 gp)
+**Rooms** 10 [[[storage|Storages]]]
+
+A place to store grain and food.
