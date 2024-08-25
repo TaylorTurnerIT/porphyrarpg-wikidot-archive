@@ -5,3 +5,11 @@ A venue for entertainments such as plays, operas, and concerts.
 **Kingdom** Economy +2, Stability +2
 **Discount** [[[Brothel]]], [[[Exotic Artisan]]], [[[Inn]]], [[[Park]]], [[[Tavern]]]
 **Upgrade To** [[[Arena]]]
+
++ As a Personal Business
+
+**Theater**
+**Create** 41 Goods, 2 Influence, 46 Labor (1,800 gp)
+**Rooms** 1 [[[Auditorium]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Secret Room]]], 2 [[[storage|Storages]]], 1 [[[Storefront]]]
+
+A venue for entertainment such as plays, operas, and concerts.
