@@ -6,3 +6,11 @@ A general store.
 **Limit** Adjacent to 1 House or Mansion
 **Upgrade To** [[[Luxury Store]]], [[[Market]]]
 **Special** Base value +500 gp
+
++ As a Personal Business
+
+**Shop**
+**Create** 14 Goods, 1 Influence, 12 Labor (550 gp)
+**Rooms** 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Storage]]], 1 [[[Storefront]]]
+
+A general store.
