@@ -3,3 +3,11 @@ title:Mint
 A secure building where the kingdom’s coinage is minted and standard weights and measures are kept.
 -----
 **Kingdom** Economy +3, Loyalty +3, Stability +1; Fame +1
+
++ As a Personal Business
+
+**Mint**
+**Create** 49 Goods, 2 Influence, 45 Labor (1,940 gp)
+**Rooms** 1 [[[Artisan Workshop]]], 1 [[[room-fortification|Fortification (Vault)]]], 1 [[[Guard Post]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Storage]]], 2 [[[vault|Vaults]]]
+
+A secure building where coinage is minted and standard weights and measures are kept.
