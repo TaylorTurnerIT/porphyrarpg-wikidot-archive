@@ -5,3 +5,11 @@ A large building to house armies, train guards, and recruit militia.
 **Kingdom** Loyalty +2, Stability +2, Unrest –2
 **Discount** [[[City Wall]]], [[[Granary]]], [[[Jail]]]
 **Upgrade** From [[[Barracks]]]
+
++ As a Personal Business
+
+**Garrison**
+**Create** 126 Goods, 32 Influence, 112 Labor, 1 Magic (5,820 gp)
+**Rooms** 4 [[[armory|Armories]]], 2 [[[bedroom|Bedrooms]]], 4 [[[Bunks]]], 1 [[[Common Room]]], 1 [[[Dojo]]], 1 [[[Guard Post]]], 1 [[[Infirmary]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 2 [[[office|Offices]]], 2 [[[storage|Storages]]]
+
+A large building to house armies, train guards, and recruit militias; it is larger and more versatile than a Barracks.
