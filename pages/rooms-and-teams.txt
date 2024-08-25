@@ -203,6 +203,7 @@ You can put more than one augmentation in a room, as long as they aren't the sam
 [[div style="clear:left;height:1px;"]]
 [[/div]]
 -----
+[[div style="float:left; width: 33%;"]]
 **Teams**
 You can recruit the following teams and combine them to create a variety of organizations.
 
@@ -226,4 +227,28 @@ You can recruit the following teams and combine them to create a variety of orga
 * [[[Elite Archers]]]
  * [[[Cavalry Archers]]]
 * [[[Elite Guards]]]
-*
+ * [[[Elite Soldiers]]]
+[[/div]]
+[[div style="float:left; width: 33%;"]]
+* [[[Elite Soldiers]]]
+ * [[[Cavalry]]]
+ * [[[Cavalry Archers]]]
+* [[[Guards]]]
+ * [[[Elite Guards]]]
+ * [[[Soldiers]]]
+* [[[Labourers]]]
+ * [[[Drivers]]]
+ * [[[Guards]]]
+ * [[[Lackeys]]]
+ * [[[Sailors]]]
+ * [[[Scofflaws]]]
+* [[[Lackeys]]]
+* [[[Mage]]]
+* [[[Priest]]]
+* [[[Robbers]]]
+* [[[Sage]]]
+* [[[Sailors]]]
+* [[[Scofflaws]]]
+ * [[[Bureaucrats]]]
+* [[[Soldiers]]]
+[[/div]]
