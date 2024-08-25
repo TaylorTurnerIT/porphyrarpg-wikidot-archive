@@ -5,3 +5,11 @@ A grand edifice and walled grounds demonstrating one’s wealth, power, and auth
 **Kingdom** Economy +2, Loyalty +6, Stability +2; Fame +1
 **Discount** [[[Mansion]]], [[[Mint]]], [[[Noble Villa]]]
 **Special** Base value +1,000 gp; you may make two special edicts per turn (see page 229), but take a –2 penalty on kingdom checks associated with each special edict
+
++ As a Personal Business
+
+**Palace**
+**Create** 453 Goods, 42 Influence, 421 Labor, 9 Magic (19,640 gp)
+**Rooms** 1 [[[Altar]]], 1 [[[Ballroom]]], 1 [[[Bar]]], 2 [[[bath|Baths]]], 6 [[[bedroom|Bedrooms]]], 1 [[[Bunks]]], 1 [[[Cell]]], 1 [[[Common Room]]], 2 [[[courtyard|Courtyards]]], 1 [[[Crypt]]], 6 [[[defensive-wall|Defensive Walls]]], 1 [[[Escape Route]]], 6 [[[Furnishings]]] (in the [[[Ballroom]]], 2 [[[bedroom|Bedrooms]]], [[[Office]]], [[[Sitting Room]]], and the [[[Throne Room]]]), 1 [[[Garden]]], 1 [[[Gatehouse]]], 2 [[[kitchen|Kitchens]]], 1 [[[Labyrinth]]], 1 [[[Laundry]]], 2 [[[lavatory|Lavatories]]], 2 [[[lodging|Lodgings]]], 2 [[[office|Offices]]], 1 [[[Sanctum]]], 3 [[[secret-room|Secret Rooms]]], 3 [[[sitting-room|Sitting Rooms]]], 1 [[[Sports Field]]], 4 [[[stall|Stalls]]], 2 [[[statue|Statues]]], 6 [[[storage|Storages]]], 1 [[[Throne Room]]], 1 [[[Trophy Room]]], 2 [[[vault|Vaults]]], 1 [[[War Room]]]
+
+A grand edifice and grounds demonstrating wealth, power, and authority to the world.
