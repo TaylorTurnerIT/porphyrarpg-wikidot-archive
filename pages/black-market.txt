@@ -7,3 +7,10 @@ A number of shops with secret and usually illegal wares.
 **Limit** Adjacent to 2 Houses
 **Special Base** value +2,000 gp
 **Magic Items** 2 minor items, 1 medium item, 1 major item
+
++ As a Personal Business
+**Black Market**
+**Create** 53 Goods, 6 Influence, 48 Labor (2,200 gp)
+**Rooms** 1 [[[Armory]]], 1 [[[Cell]]], 1 [[[Escape Route]]], 1 [[[False Front]]], 1 [[[Guard Post]]], 1 [[[Office]]], 1 [[[Secret Room]]], 1 [[[Storage]]], 1 [[[Vault]]]
+
+A secret shop that buys and sells a variety of shady, dangerous, and illicit wares.
