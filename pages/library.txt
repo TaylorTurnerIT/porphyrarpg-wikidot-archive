@@ -4,3 +4,9 @@ A large building containing an archive of books.
 -----
 **Kingdom** Economy +1, Loyalty +1
 **Upgrade To** [[[Academy]]]
+
+**Library**
+**Create** 29 Goods, 4 Influence, 28 Labor, 2 Magic (1,460 gp)
+**Rooms** 2 [[[book-repository|Book Repositories]]], 1 [[[Common Room]]], 1 [[[Office]]], 1 [[[Storage]]]
+
+A large building containing an archive of books.
