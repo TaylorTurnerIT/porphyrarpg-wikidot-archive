@@ -9,3 +9,11 @@ A Farm helps feed your kingdom.
 **Cost:** 8 (desert), 4 (hills), 2 (plain)
 
 Farm cost represents the BP cost to cultivate a hex for farming. A Farm must be within or adjacent to a hex containing a river, lake, swamp, or Canal, or adjacent to at least 2 hexes that already contain Farms
+-----
++ As a Personal Business
+
+**Farm**
+**Create** 53 Goods, 1 Influence, 50 Labor (2,090 gp)
+**Rooms** 1 [[[Animal Pen]]], 1 [[[Bedroom]]], 1 [[[Farmland]]], 1 [[[Garden]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 1 [[[Sitting Room]]]
+
+A small family farm or ranch.
