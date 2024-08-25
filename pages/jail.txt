@@ -3,3 +3,11 @@ title:Jail
 A fortified structure for confining criminals or dangerous monsters.
 -----
 **Kingdom** Loyalty +2, Stability +2, Unrest –2
+
++ As a Personal Business
+
+**Jail**
+**Create** 40 Goods, 5 Influence, 33 Labor (1,610 gp)
+**Rooms** 4 [[[cell|Cells]]], 1 [[[Guard Post]]], 1 [[[Office]]], 1 [[[Storage]]], 1 [[[Torture Chamber]]]
+
+A fortified structure for confining criminals.
