@@ -1,5 +1,5 @@
 title:Fort
-**Fort***
+**Fort**
 A Fort is a walled encampment for military forces outside a settlement. You can upgrade a Watchtower to a Fort (Unrest decreases when you do so, just as if you had built the Fort from scratch).
 
 **Terrain:** Any land.
@@ -7,3 +7,9 @@ A Fort is a walled encampment for military forces outside a settlement. You can 
 **Effect:** Stability +2, Defense +4, increase Consumption by 1 BP; Unrest decreases by 1 when completed. If this hex becomes a settlement, this improvement counts as one Barracks and one Stables building.
 
 **Cost:** 24 BP.
+
+**Fort**
+**Create** 136 Goods, 25 Influence, 124 Labor, 1 Magic (6,050 gp)
+**Rooms** 2 [[[armory|Armories]]], 1 [[[Bedroom]]], 2 [[[Bunks]]], 1 [[[Cell]]], 1 [[[Common Room]]], 1 [[[Courtyard]]], 3 [[[defensive-wall|Defensive Walls]]], 1 [[[Dojo]]], 2 [[[room-fortifications|Fortifications]]] (in the [[[Common Room]]] and [[[Gatehouse]]]), 1 [[[Gatehouse]]], 1 [[[Infirmary]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 1 [[[Office]]], 1 [[[Storage]]], 1 [[[War Room]]]
+
+A fortified outpost for bandits, mercenaries, soldiers, or dangerous humanoids.
