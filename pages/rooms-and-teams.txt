@@ -77,10 +77,9 @@ You can't downgrade a room or team. With the GM's permission, you may repurpose 
 
 **Description:** A description of the unit follows the statistics, along with more detail about the benefits of having the unit.
 ------
+[[div style="float:left; width: 33%;"]]
 **Rooms**
 You can use the following rooms to construct buildings.
-
-[[div style="float:left; width: 33%;"]]
 * [[[Alchemy Lab]]]
 * [[[Altar]]]
 * [[[Animal Pen]]]
