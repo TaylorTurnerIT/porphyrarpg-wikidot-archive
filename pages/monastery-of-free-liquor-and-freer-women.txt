@@ -1,4 +1,11 @@
 title:Monastery Of Free Liquor And Freer Women
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 + Completed
 
 + In Process
@@ -8,17 +15,13 @@ title:Monastery Of Free Liquor And Freer Women
 ||[[[Bar]]]||Day 71||16 days||
 ||[[[Book Repository]]]||Day 71||16 days ||
 ||[[[Bunks]]]||Day 71||24 days ||
-||[[[Courtyard]]]||Day 71|| ||
+||[[[Courtyard]]]||Day 71|| 24 days||
 ||[[[Crypt]]]||Day 71||16 days||
-||[[[Garden]]]||Day 71|| ||
-||[[[Kitchen]]]||Day 71|| ||
-||[[[Laundry]]]||Day 71|| ||
-||[[[Office]]]||Day 71|| ||
-||[[[Sanctum]]]||Day 71|| ||
-||[[[Sanctum]]]||Day 71|| ||
+||[[[Garden]]]||Day 71|| 12 days||
+||[[[Kitchen]]]||Day 71||12 days ||
+||[[[Laundry]]]||Day 71||8 days ||
+||[[[Office]]]||Day 71||8 days ||
+||[[[Sanctum]]]||Day 71|| 6 days||
+||[[[Sanctum]]]||Day 71|| 6 days||
 
-Monastery
-Create 58 Goods, 15 Influence, 53 Labor, 6 Magic (3,270 gp)
-Rooms 1 Altar, 1 Bath, 1 Book Repository, 1 Bunks, 1 Courtyard, 1 Crypt, 1 Garden, 1 Kitchen, 1 Laundry, 1 Lavatory, 1 Office, 2 Sanctums, 1 Scriptorium
-
-A cloister for meditation and study.
+A cloister for meditation (drinking) and study (carousing).
