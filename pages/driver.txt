@@ -1,0 +1,8 @@
+title:Driver
+**Driver**
+**Earnings** gp, Goods, or Labor +2
+**Create** 2 Goods, 1 Influence, 1 Labor (90 gp); **Time** 0 days
+**Size** 1 person
+**Upgrades From** [[[Laborers]]]; **Upgrades To** [[[Lackeys]]]
+
+Drivers are trained to handle and move common animals—managing ox-drawn carts, herding cattle, or training riding horses. A Driver is typically 1 HD skilled npc with ranks in [[[Handle Animal]]], [[[Knowledge]]] (geography), [[[Profession]]] (driver), [[[Ride]]], and [[[Survival]]].
