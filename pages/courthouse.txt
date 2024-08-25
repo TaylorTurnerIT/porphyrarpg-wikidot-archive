@@ -6,3 +6,11 @@ An imposing building promoting law and order, where regulations are debated and 
 **Limit** 1 per settlement, must be adjacent to Jail or Monster Pit 
 **Upgrade from** [[[Barrister]]]
 **Special** Ruler may reroll one kingdom check per cycle.
+
++ As a Personal Business
+
+**Courthouse**
+**Create** 43 Goods, 2 Influence, 41 Labor, 1 Magic (1,840 gp)
+**Rooms** 1 [[[Book Repository]]], 2 [[[cell|Cells]]], 1 [[[Common Room]]], 2 [[[office|Offices]]], 1 [[[Sitting Room]]]
+
+A building where cases are heard and disputes resolved according to the rule of law by generally impartial justices.
