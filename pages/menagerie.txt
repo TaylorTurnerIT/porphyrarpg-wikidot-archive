@@ -4,3 +4,11 @@ A large park stocked with exotic creatures for public viewing.
 -----
 **Kingdom** Economy +1, Loyalty (special); Fame +1
 **Special** Increase Loyalty by 1/4 the CR of the highest-CR creature in the Menagerie
+
++ As a Personal Business
+
+**Menagerie**
+**Create** 200 Goods, 33 Influence, 188 Labor (8,750 gp)
+**Rooms** 2 [[[animal-pen|Animal Pens]]], 1 [[[Courtyard]]], 4 [[[defensive-wall|Defensive Walls]]], 1 [[[Farmland]]], 1 [[[Guard Post]]], 6 [[[habitat|Habitats]]]], 1 [[[Hatchery]]], 1 [[[Kitchen]]], 1 [[[Lavatory]]], 2 [[[office|Offices]]], 1 [[[Stall]]], 2 [[[storage|Storages]]], 1 [[[Storefront]]]
+
+A large park stocked with exotic animals and magical beasts.
