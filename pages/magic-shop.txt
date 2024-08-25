@@ -7,3 +7,11 @@ A shop that specializes in magic items and spells.
 **Upgrade From** [[[Luxury Store]]]
 **Special** Base value +2,000 gp
 **Magic Items** 4 minor wondrous items, 2 medium wondrous items, 1 major wondrous item
+
++ As a Personal Business
+
+**Magic Shop**
+**Create** 40 Goods, 1 Influence, 33 Labor, 1 Magic (1,590 gp)
+**Rooms** 1 [[[Furnishings]]] (Storefront), 1 [[[Office]]], 1 [[[Reliquary]]], 1 [[[Storage]]], 1 [[[Storefront]]], 2 [[[vault|Vaults]]]
+
+A shop that specializes in buying and selling magic items, spells, and magical remedies.
