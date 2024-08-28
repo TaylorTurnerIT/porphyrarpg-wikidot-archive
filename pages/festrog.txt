@@ -15,24 +15,15 @@ Medium [[[undead]]]
 **Melee** bite +4 (1d6+3 plus feed), 2 claws +5 (1d4+3)
 **Special Attacks** charging trip, diseased pustules, feed
 ##purple|**__Statistics__**##
-
-Str 17, Dex 13, Con —, Int 10, Wis 12, Cha 11
-
-Base Atk +1; CMB +4; CMD 15 (19 vs. trip)
-
-Feats Weapon Focus (claw)
-
-Skills Climb +8, Perception +6, Stealth +6, Survival +3
-
-Languages Common
-
-Ecology
-
-Environment any land
-
-Organization solitary, pair, gang (3–5), or pack (6–11)
-
-Treasure standard
+**Str** 17, **Dex** 13, **Con** —, **Int** 10, **Wis** 12, **Cha** 11
+**Base Atk** +1; **CMB** +4; **CMD** 15
+**Feats** [[[Weapon Focus]]] (claw)
+**Skills** [[[Athletics]]] +8, [[[Perception]]] +6, [[[Stealth]]] +6, [[[Survival]]] +3
+**Languages** Common, Necril
+##purple|**__Ecology__**##
+**Environment** any
+**Organization** solitary, pair, gang (3–5), or pack (6–11)
+**Treasure Value** 300 gp
 
 Special Abilities
 
