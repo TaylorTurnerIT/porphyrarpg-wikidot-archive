@@ -6,23 +6,20 @@ Medium [[[undead]]]
 **Init** 11; **Senses** [[[lifesense]]]; **Notice** 20
 ##purple|**__Defense__**##
 AC 17, flat-footed 16 
-
-
 (+1 Dex, +6 natural)
-hp 42 (5d8+15 plus 5)
-Fort +6; Ref +2; Will +6
-Defensive Abilities slippery; Immune undead traits; Resist
-fire 10
-Offense
-Speed 30 ft.
-Melee 2 claws +6 (1d6+3)
-Ranged 4 tendrils +5 touch (grab)
-Special Attacks pull (tendril, 5ft.), tendril, rend (2 claws,
-1d6+4)
-Statistics
-Str 17, Dex 12, Con —, Int 12, Wis 14, Cha 16
-Base Atk +3; CMB +6 (+10 grapple); CMD 17
-Feats Great Fortitude, Toughness, Weapon Focus (tendril)
+**HP** 47 (5d8+25) 
+**Fort** +6, **Ref** +2, **Will** +6
+**Defensive Abilities** slippery; **Immune** undead traits; **Resist** fire 10
+##purple|**__Offense__**##
+**Speed** 30 ft.
+**Melee** 2 claws +6 (1d6+3)
+**Ranged** 4 tendrils +5 (grab)
+**Special Attacks** pull (tendril, 5ft.), tendril, [[[rend]]] (2 claws, 1d6+4)
+##purple|**__Statistics__**##
+**Str** 17, **Dex** 12, **Con** —, **Int** 12, **Wis** 14, **Cha** 16
+**Base Atk** +3; **CMB** +6; **CMD** 17
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Great Fortitude]]], [[[Toughness]]], [[[Weapon Focus]]] (tendril)
 Skills Climb +11, Escape Artist +21, Intimidate +11,
 Perception +10, Stealth +9; Racial Modifier +15 Escape
 Artist
