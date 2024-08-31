@@ -7,8 +7,9 @@ table.wiki-content-table {
 [[/module]]
 
 + Completed
-||~ Room||~ Start Date||~ Time Remaining||
-||[[[Altar]]]||Day 71|| 4 days||
+||~ Room||~ Influence||~ Labour||~ Magic||
+||[[[Altar]]]|| +3 || 4 days||
+||~ Total||+3||
 
 + In Process
 ||~ Room||~ Start Date||~ Time Remaining||
