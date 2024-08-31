@@ -8,7 +8,7 @@ table.wiki-content-table {
 
 + Completed
 ||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
-||[[[Altar]]]|| || +3 || || || 2-8 squares|| Dedicated to Nise||
+||[[[Altar]]]||+0 || +3 ||+0 ||+0 || 2-8 squares|| Dedicated to Nise||
 ||~ Total|| +0||+3|| +0||+0||2-8 squares||~ ||
 
 + In Process
