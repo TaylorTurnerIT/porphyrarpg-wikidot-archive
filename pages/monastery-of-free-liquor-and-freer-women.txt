@@ -7,9 +7,9 @@ table.wiki-content-table {
 [[/module]]
 
 + Completed
-||~ Room||~ Influence||~ Labour||~ Magic||
-||[[[Altar]]]|| +3 || 4 days||
-||~ Total||+3||
+||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||
+||[[[Altar]]]|| || +3 || || || 2-8 squares||
+||~ Total|| +0||+3|| +0||+0||2-8 squares||
 
 + In Process
 ||~ Room||~ Start Date||~ Time Remaining||
