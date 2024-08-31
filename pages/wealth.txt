@@ -4,6 +4,7 @@ title:Wealth
 table.wiki-content-table {
     margin:0;
 }
+[[/module]]
 **Table: Character Wealth by Level**
 ||~ PC Level*||~ 	Wealth||
 ||2||	1,000 gp||
