@@ -9,8 +9,10 @@ table.wiki-content-table {
 + Completed
 
 + In Process
-||~ Building||~ Start Time||~ Progress||
-||[[[Storage]]]||Day 68||5/8 days||
+||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
+||[[[Kitchen]]]||Day 72|| ||  ||
+||[[[Storage]]]||Day 68|| ||5/8 days||
+
 
 + Still to Build
 **Herbalist**
@@ -20,7 +22,7 @@ table.wiki-content-table {
 ||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
 ||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
 ||[[[Greenhouse]]]||8 Goods, 7 Labour||300 gp||none||
-||[[[Kitchen]]]||4 Goods, 4 Labour|| 160 gp||none||
+
 ||[[[Lavatory]]]||3 Goods, 3 Labour||120 gp||none||
 ||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||none||
 ||[[[Storage]]]||||||~ in process||
