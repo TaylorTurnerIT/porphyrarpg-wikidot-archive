@@ -9,7 +9,7 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
-||~ Total||+2|| +0||+0|| +0||+0||3-8 squares||~ ||
+||~ Total||+2|| +0||+0|| +0||+0||4-8 squares||~ ||
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
