@@ -7,11 +7,13 @@ table.wiki-content-table {
 [[/module]]
 
 + Completed
+||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
+||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
+||~ Total||+2|| +0||+0|| +0||+0||3-8 squares||~ ||
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
 ||[[[Kitchen]]]||Day 72|| ||5/12 days ||
-||[[[Storage]]]||Day 68|| ||5/8 days||
 ||[[[Storefront]]]|| Day 72|| ||5/12||
 
 + Still to Build
