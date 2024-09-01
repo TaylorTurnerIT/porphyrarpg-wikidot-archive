@@ -13,6 +13,7 @@ table.wiki-content-table {
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
+||[[[Greenhouse]]]||Day 72||8 Goods, 1 Labour or 180 gp||5/16||
 ||[[[Kitchen]]]||Day 72|| ||5/12 days ||
 ||[[[Storefront]]]|| Day 72|| ||5/12||
 
@@ -23,7 +24,6 @@ table.wiki-content-table {
 ||~ Building||~ Costs (Capital)||~ Gold||~ Current Investment||
 ||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
 ||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
-||[[[Greenhouse]]]||8 Goods, 7 Labour||300 gp||none||
 ||[[[Lavatory]]]||3 Goods, 3 Labour||120 gp||none||
 ||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||none||
 
