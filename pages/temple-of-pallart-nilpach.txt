@@ -7,8 +7,11 @@ table.wiki-content-table {
 [[/module]]
 
 + Completed
-||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||
-||[[[Altar]]]||+1||+0||+1||+0||+1||1-9 squares||
+||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Details||
+||[[[Altar]]]||+0||+0||+3||+0||+0||2-8 squares||dedicated to [[[Pallart Nilpach]]]||
+||[[[Statue]]]||+1||+0||+1||+0||+0||1-9 squares||area prepared||
+||~ Total||+0||+1||+0||+4||+0||+0||~ ||~ ||
+
 
 + In Process
 ||~ Building||~ Progress||
