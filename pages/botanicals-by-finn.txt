@@ -10,9 +10,9 @@ table.wiki-content-table {
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
-||[[[Kitchen]]]||Day 72|| ||  ||
+||[[[Kitchen]]]||Day 72|| ||5/12 days ||
 ||[[[Storage]]]||Day 68|| ||5/8 days||
-
+||[[[Storefront]]]|| Day 72||5/12||none||
 
 + Still to Build
 **Herbalist**
@@ -22,10 +22,9 @@ table.wiki-content-table {
 ||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
 ||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
 ||[[[Greenhouse]]]||8 Goods, 7 Labour||300 gp||none||
-
 ||[[[Lavatory]]]||3 Goods, 3 Labour||120 gp||none||
 ||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||none||
-||[[[Storage]]]||||||~ in process||
-||[[[Storefront]]]||5 Goods, 1 Influence, 3 labour||190 gp||none||
+
+
 
 The workshop and home of a gardener, healer, poisoner, or potion crafter.
