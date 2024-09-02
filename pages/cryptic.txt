@@ -83,6 +83,8 @@ Every four class levels thereafter, this bonus  increases by 1 (to 2 at 5th le
 
 **Insight (Su):** Starting at 2nd level, and then again every 2 levels thereafter (up to 18th level), you learn a unique ability related to her perception of the patterns in the world around her.
 
+> **Save or Check DC:** 10 + 1/2 your class level + your Int modifier (unless otherwise noted)
+
 [[module ListPages category="*" order="title" perPage="250" tag="insight" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
