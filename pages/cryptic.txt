@@ -87,3 +87,33 @@ Every four class levels thereafter, this bonus  increases by 1 (to 2 at 5th le
 [[module ListPages category="*" order="title" perPage="250" tag="insight" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+**Enhanced Disruption:** At 3rd level and every two levels thereafter, your disrupt pattern deals 
+an additional 1d6 points of damage. This additional damage is not multiplied on a critical hit or by using 
+feats such as [[[Vital Strike]]], but it is halved if the creature struck is not of your active creature type.
+
+**Evasion (Ex):** At 3rd level and higher, you can avoid even magical and unusual attacks with great agility. If you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage. Evasion can be used only if you are wearing light armor or no armor. You gain no benefit from evasion when you are helpless.
+
+**Rapid Defense (Su):** Starting at 4th level, you can use your altered defense ability as a free action by 
+expending your psionic focus. The cryptic may even do this when it is not her turn.
+
+**Swift Trapper (Ex):** At 6th level, you can create traps with astounding speed. It takes you half the 
+normal amount of time to create traps.
+
+**Enduring Defense:** At 14th level, you can choose any option from the Altered Defense ability and always be under that effect. You can still change the effect as a swift action, but she is no longer limited to how many rounds per day you can have Altered Defense active.
+
+**Unchanging Pattern:** At 18th level, the you gain power resistance equal to your AC + your Int modifier.
+
+**Supreme Insight (Su):** At 20th level, you makes astounding leaps of insight. You immediately learn two normal insights, but also learns a third insight chosen from the list below, representing a truly astounding breakthrough in understanding how patterns work. For many, the possibility of this sort of discovery is the driving force for their studying of patterns.
+
+* **Awakened Insight:** Your constant efforts to understand the patterns of the world around you 
+expanded her mind. Your Intelligence score permanently increases by 2 points. 
+* **Discerning Vision:** You see all things as they truly are and is always treated as if under the effect of 
+[[[pierce the veils]]]. In addition, you automatically succeed on any saving throw against spells or powers 
+of 8th level or lower that deal with modifying vision or some sort of visual pattern, such as [[[symbol of pain]]].
+* **Eternal Pattern:** You have discovered how to fix your physical pattern into its prime state, and from 
+this point forward you take no penalty to your physical ability scores from advanced age. If you are already taking such penalties, they are removed. You do not die from old age.
+* **Greater Disruption:** Your ability to disrupt patterns has become exceptionally advanced. When 
+using the disrupt pattern ability, you add 1 additional damage per die of damage rolled. In addition, you have learned how to channel your psionic power into the disruption, allowing you to spend 4 power points and expend your psionic focus when using your disrupt pattern ability to maximize the damage of 
+that attack.
+* **Personal Design:** You increase the maximum number of psionic tattoos you can have on your body to thirty. In addition, you automatically identify any visible psionic tattoos on other creatures. Finally, as an immediate action that does not provoke attacks of opportunity, you can activate any psionic tattoo on your body.
