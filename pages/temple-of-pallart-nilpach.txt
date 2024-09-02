@@ -14,6 +14,8 @@ table.wiki-content-table {
 
 
 + In Process
+||~ Room||~ Progress||
+||[[[Sanctum]]]|| 3/6 days||
 
 
 + Still to Build
@@ -25,7 +27,6 @@ table.wiki-content-table {
 ||[[[Common Room]]]||7 Goods, 8 Labor ||300 gp ||none||
 ||[[[Confessional]]]||2 Goods, 3 Labor || 100 gp||none||
 ||[[[Office]]]||3 Goods, 3 Labor  ||120 gp ||none||
-||[[[Sanctum]]]|| 2 Goods, 1 Influence, 1 Labor, 1 Magic ||190 gp ||none||
 ||[[[Storage]]]|| 3 Goods, 3 Labor|| 120 gp||none||
 
 
