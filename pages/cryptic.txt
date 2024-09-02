@@ -1,0 +1,23 @@
+title:Cryptic
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Cryptic**
+The very fabric of the world is visible through the eyes of the cryptic, who sees all things as patterns of energies that can be understood and manipulated. This unique insight allows the cryptic the ability to foresee events and even manipulate the energy of her surroundings to accomplish her tasks. Whether it is knowing where to step to avoid being seen, where to place an attack for maximum effect, or how to temporarily alter the laws of physics, the cryptic is a master of any pattern she sees. Role: The cryptic excels as a finder of dangers and at remaining undetected even in the most difficult locations. With modest combat prowess, a cryptic can help her allies defeat enemies, although her limited defensive capabilities means she needs to avoid becoming the main target of her opponents.
+-----
+**Hit Die:** d8.
+**Starting Gold:** 105 gp
+-----
+**Class Skills**
+The cryptic’s class skills (and the key ability for each skill) are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Autohypnosis]]] (Wis) , [[[Deception]]] (Cha), [[[Disable Device]]] (Dex), [[[Escape Artist]]] (Dex), [[[Knowledge]]] (all) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sense Motive]]] (Wis), [[[Sleight of Hand]]] (Dex), [[[Spellcraft]]] (Int), [[[Stealth]]] (Dex), and [[[Use 
+Magic Device]]] (Cha).
+**Skill Ranks per Level:** 4 + Int modifier.
+-----
+**Table 2-3: The Cryptic**
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||Power Points/Day||~ Powers Known||~ Maximum 
+Power Level  Known||
+||1st|| +0 ||+0 ||+2 ||+2 ||Altered defense 1, disrupt pattern 1d6, pattern designs, scribe tattoo, trapfinding, trapmaker||1|| 1 ||1st||
