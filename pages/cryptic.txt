@@ -20,3 +20,39 @@ Magic Device]]] (Cha).
 **Table 2-3: The Cryptic**
 ||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||~ Power Points/Day||~ Powers Known||~ Maximum Power Level  Known||
 ||1st|| +0 ||+0 ||+2 ||+2 ||Altered defense 1, disrupt pattern 1d6, pattern designs, scribe tattoo, trapfinding, trapmaker||1|| 1 ||1st||
+||2nd|| +1|| +0|| +3|| +3|| Hidden pattern +2, insight ||2|| 2|| 1st||
+||3rd ||+2|| +1 ||+3 ||+3|| Enhanced disruption +1d6, evasion ||4 ||3|| 1st||
+||4th ||+3 ||+1 ||+4 ||+4 ||Insight, rapid defense|| 6|| 4|| 2nd||
+||5th ||+3 ||+1 ||+4|| +4 ||Altered defense 2, enhanced disruption +2d6,  hidden pattern +4|| 8||5|| 2nd||
+||6th ||+4 ||+2 ||+5 ||+5 ||Insight, swift trapper ||12 ||6 ||2nd||
+||7th ||+5 ||+2|| +5 ||+5|| Enhanced disruption +3d6 ||16|| 7|| 3rd||
+||8th ||+6 ||+2 ||+6|| +6|| Hidden pattern +6, insight ||20|| 8|| 3rd||
+||9th ||+6|| +3|| +6|| +6|| Altered defense 3, enhanced disruption +4d6 ||24|| 9|| 3rd||
+||10th ||+7|| +3|| +7|| +7|| Hide in plain sight, insight|| 28|| 10|| 4th||
+||11th ||+8|| +3|| +7|| +7|| Enhanced disruption +5d6 ||36|| 11|| 4th||
+||12th ||+9|| +4|| +8|| +8|| Insight ||44 ||12|| 4th||
+||13th ||+9|| +4 ||+8 ||+8 ||Altered defense 4, enhanced disruption +6d6|| 52|| 13|| 5th||
+||14th ||+10|| +4|| +9|| +9 ||Enduring defense, insight|| 60|| 14|| 5th||
+||15th ||+11|| +5|| +9 ||+9 ||Enhanced disruption +7d6 ||68 ||15 ||5th||
+||16th ||+12|| +5|| +10|| +10 ||Insight ||80 ||16 ||6th||
+||17th ||+12|| +5|| +10 ||+10 ||Altered defense 5, enhanced disruption +8d6 ||92 ||17|| 6th||
+||18th ||+13|| +6|| +11|| +11|| Insight, unchanging pattern ||104 ||18|| 6th||
+||19th ||+14|| +6|| +11|| +11|| Enhanced disruption +9d6 ||116|| 19|| 6th||
+||20th ||+15|| +6|| +12|| +12 ||Supreme insight|| 128|| 20|| 6th||
+
+**Class Features**
+All the following are class features of the cryptic.
+
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, rapier, and shortbow) and armour (light). Armor does not interfere with the cryptic’s class features.
+
+**Power Points/Day:** Your ability to manifest powers is limited by the power points you have available.  Your base daily allotment of power points is given on **Table: The Cryptic**. In addition, you receive bonus power points per day if she has a high Intelligence score  (see [[[Ability Modifiers and Bonus Power Points]]]). Your race may also provide bonus power points per day, as may certain feats and items.
+
+**Powers Known:** You begin play knowing one cryptic power of your choice. Cryptic powers include any psionic power from the Clairsentience, Psychometabolism, or Psychoportion disciplines, or any power with the creation, mind or sonic subtypes. Each time you achieve a new level, you unlock the knowledge of a new power.
+
+> **Exception:** The feat [[[Expanded Knowledge]]] allows you to learn powers outside of the standard cryptic power list.  
+
+You can manifest any power that has a power point cost equal to or lower than your manifester level.
+The total number of powers you can manifest in a day is limited only by your daily power points. You simply know your powers; they are ingrained in your mind. You do not need to prepare them, though 
+you must get a good night’s sleep each day to regain all your spent power points.
+
+> The Difficulty Class for saving throws against cryptic powers is 10 + the power’s level + your Intelligence modifier.
