@@ -56,3 +56,27 @@ The total number of powers you can manifest in a day is limited only by your dai
 you must get a good night’s sleep each day to regain all your spent power points.
 
 > The Difficulty Class for saving throws against cryptic powers is 10 + the power’s level + your Intelligence modifier.
+
+**Maximum Power Level Known:** You begin play with the ability to learn 1st-level powers. As you attain higher levels, you may gain the ability to master more complex powers. To learn or manifest a power, you must have an Intelligence score of at least 10 + the power’s level.
+
+**Pattern Designs (Su):** Unlike normal manifesters, you manipulate the world around your by creating 
+tattoos and patterns that alter reality in different ways. Your powers show up on your body in the 
+form of tattoos. Your known powers can be identified via [[[Spellcraft]]] checks with a DC equal to 10 
++ double the power’s level. These tattoos do not count against the number of psionic tattoos that you can safely wear.
+
+When you manifest one of your powers, it creates a visual pattern of energy during the action taken to 
+manifest the pattern. While your powers have the normal displays for psionic powers - auditory, 
+mental, and the like - this visual pattern unique to you cannot be suppressed as normal displays can be 
+suppressed.
+
+**Altered Defense (Su):** You learn early on to modify the patterns around you to grant your protection 
+as a **swift action**. You choose from the options below and may only have one such effect active at any given time. You can use this ability for several rounds per day equal to 4 + your Intelligence modifier. You can maintain this ability as long as you want as long as you have rounds available, or dismiss it at any 
+time as a free action.
+
+* **Absorb:** gain DR 1/-.
+* **Deflect:** gain a +1 dodge bonus to his AC.
+* **Retaliate:** gain a +1 bonus on your attack rolls against any opponent that successfully hit you 
+since your last turn.
+
+Every four class levels thereafter, this bonus  increases by 1 (to 2 at 5th level, 3 at 9th level, 4 at 13th 
+level, and 5 at 17th level).
