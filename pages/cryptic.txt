@@ -70,3 +70,24 @@ When you manifest one of your powers, it creates a visual pattern of energy duri
 * **Retaliate:** gain a +1 bonus on your attack rolls against any opponent that successfully hit you since your last turn.
 
 Every four class levels thereafter, this bonus  increases by 1 (to 2 at 5th level, 3 at 9th level, 4 at 13th level, and 5 at 17th level).
+
+**Disrupt Pattern (Su):** You are able to disrupt the patterns they can perceive, although the potency of 
+this disruption is based on your focus. When a you gain psionic focus, you select one creature type 
+as your active type (you do not need to select a subtype). As a standard action, you can make a ranged manifester check with a range of 30 feet, firing a ray of black energy at the target. If the attack is successful, you deal 1d6 points of damage + additional damage equal to your Intelligence modifier. This attack deals half damage if the target’s type is not of the your active type. Like some other rays, if the attack roll of this ability would indicate a critical hit, the damage is doubled. This ability can only be used once per round, even if an item or other effect would duplicate it.
+
+**Lesser Insights:** You learn minor powers you can use at will to aid them in a variety of ways. You gain 2 [[[talents]]].
+
+**Scribe Tattoo:** At 1st level, you receive [[[Scribe Tattoo]]] as a bonus feat. You can scribe tattoos of any power you know (up to 3rd level). The power must be one that can be made into a tattoo. 
+
+**Trapfinding:** You add 1/2 your class level to [[[Perception]]] skill checks made to locate traps and to [[[Disable Device]]] skill checks (minimum +1). You can use [[[Disable Device]]] to disarm magic traps.
+
+**Trapmaker:** You gain a competence bonus on [[[Profession]]] (trapper) checks equal to your class level.
+
+**Hidden Pattern (Ex):** You learn how to recognize patterns in light and sound around you that can help you to mask your presence. At 2nd level, you gain a +2 competence bonus on all [[[Stealth]]] checks. This bonus increases to +4 at 5th level, and then again to +6 at 8th level. At 10th level, as long as you maintain psionic focus, you can use the [[[Stealth]]] skill to hide, even while being observed.
+
+**Insight (Su):** Starting at 2nd level, and then again every 2 levels thereafter (up to 18th level), you 
+learn a unique ability related to her perception of the patterns in the world around her.
+
+[[module ListPages category="*" order="title" perPage="250" tag="insight" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
