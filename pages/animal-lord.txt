@@ -1,4 +1,11 @@
 title:Animal Lord
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Animal Lord**
 The animal lord is a champion of a family of animals, like canines or fe­lines. As he grows in power, the animal lord assumes more and more of the abilities of his animal family, becoming a shapeshifting master of the wild; all animals and many monsters of his family acknowledge the superiority of an animal lord. Animal lords are rare. There is usually only one animal lord of significant level in an area. If two animal lords of similar level meet, they are likely to fight for dominance. 
 
