@@ -3,3 +3,7 @@ title:Improved Evasion (12th level)
 
 + Customization
 **Improved Evasion:** If you are subjected to an attack that normally allows a Reflex save for half damage, you take no damage if he makes a successful saving throw and only half damage if the saving throw fails. You must be at least 12th level before selecting this customization.
+
++ Insight
+**Improved Evasion (Ex): This works like [[[evasion]]], except that while you still take no damage on 
+a successful Reflex saving throw against attacks, you henceforth take only half damage on a failed save. If you are helpless you do not gain the benefit of improved evasion. A cryptic must be at least 10th level before selecting this insight.
