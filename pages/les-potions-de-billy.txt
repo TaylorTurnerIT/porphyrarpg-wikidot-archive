@@ -9,14 +9,14 @@ table.wiki-content-table {
 + Completed
 
 + In Process
-
+||~ Room||~ Resources Still Needed||~ Start Time||
+||[[[Alchemy Lab||8 Goods, 1 Influence, 1 Labour or 260 gp||Day 76||
 + Still to Build
 
 **Alchemist**
 **Create** 48 Goods, 2 Influence, 41 Labor, 1 Magic (1,940 gp)
 **Rooms** 1 Alchemy Lab, 1 Bedroom, 1 Garden, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storage, 1 Storefront
 ||~ Building||~ Costs (Capital)||~ Gold||~ Current Investment||
-||[[[Alchemy Lab]]]||8 Goods, 1 Influence, 5 Labor, 1 Magic ||390 gp || none||
 ||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
 ||[[[Garden]]]||5 Goods, 4 Labor ||180 gp||none||
 ||[[[Kitchen]]]||4 Goods, 4 Labour|| 160 gp||none||
