@@ -9,21 +9,20 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || 2-8 squares|| Dedicated to Nise||
-||~ Total|| +0||+3|| +0||+0||2-8 squares||~ ||
+||[[[Sanctum]]]||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
+||[[[Sanctum]]]||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
+||~ Total|| +0||+3|| +0||+0||4-16 squares||~ ||
 
 + In Process
 ||~ Room||~ Start Date||~ Progress||
-||[[[Bath]]]||Day 71|| 5/8 days||
-||[[[Bar]]]||Day 71||5/16 days||
-||[[[Book Repository]]]||Day 71||5/16 days ||
-||[[[Bunks]]]||Day 71||5/24 days ||
+||[[[Bath]]]||Day 71|| 7/8 days||
+||[[[Bar]]]||Day 71||7/16 days||
+||[[[Book Repository]]]||Day 71||7/16 days ||
+||[[[Bunks]]]||Day 71||7/24 days ||
 ||[[[Courtyard]]]||Day 71|| 5/24 days||
-||[[[Crypt]]]||Day 71||5/16 days||
-||[[[Garden]]]||Day 71|| 5/12 days||
-||[[[Kitchen]]]||Day 71||5/12 days ||
-||[[[Laundry]]]||Day 71||5/8 days ||
-||[[[Office]]]||Day 71||5/8 days ||
-||[[[Sanctum]]]||Day 71|| 5/6 days||
-||[[[Sanctum]]]||Day 71|| 5/6 days||
-
+||[[[Crypt]]]||Day 71||7/16 days||
+||[[[Garden]]]||Day 71||7/12 days||
+||[[[Kitchen]]]||Day 71||7/12 days ||
+||[[[Laundry]]]||Day 71||7/8 days ||
+||[[[Office]]]||Day 71||7/8 days ||
 A cloister for meditation (drinking) and study (carousing).
