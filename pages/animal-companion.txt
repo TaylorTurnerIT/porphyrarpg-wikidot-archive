@@ -79,6 +79,6 @@ All of the skills marked with an (*) are class skills for animal companions. Ani
 **Animal Companion Archetypes**
 Consult your GM if the following animal companion archetypes are allowed:
 
-[[module ListPages category="*" order="title" perPage="250" tags="animal-archetype" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="animal-companion" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
