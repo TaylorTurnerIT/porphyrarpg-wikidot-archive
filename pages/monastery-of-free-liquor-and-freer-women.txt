@@ -10,7 +10,7 @@ table.wiki-content-table {
 ||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ gp||~ Size||~ Notes||
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || +0||2-8 squares|| Dedicated to Nise||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
-||[[[Laundry]]||+3||+0||+0||+0||+3||2-6 squares||+1 vs. contracting a disease||
+||[[[Laundry]]]||+3||+0||+0||+0||+3||2-6 squares||+1 vs. contracting a disease||
 ||[[[Office]]]||+0||+0||+0||+0||+0||2-5 squares|| ||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
