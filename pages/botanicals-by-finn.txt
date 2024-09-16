@@ -12,9 +12,9 @@ table.wiki-content-table {
 ||~ Total||+2|| +0||+0|| +0||+0||4-8 squares||~ ||
 
 + In Process
-||~ Building||~ Start Time||~ Remaining Resources||~ Progress||
+||~ Building||~ Start Time||~ Remaining Resources||~ Progress (Days)||
 ||[[[Greenhouse]]]||Day 72||8 Goods, 1 Labour or 180 gp||10/16||
-||[[[Kitchen]]]||Day 72|| ||10/12 days ||
+||[[[Kitchen]]]||Day 72|| ||10/12 ||
 ||[[[Storefront]]]|| Day 72|| ||10/12||
 
 + Still to Build
