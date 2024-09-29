@@ -80,6 +80,11 @@ An ability that follows this pattern and was dependent on the Constitution abili
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 
+**Student of War**
+[[module ListPages category="*" order="title" perPage="250" tags="class-feat +studentofwar" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+
 **Warpriest**
 [[module ListPages category="*" order="title" perPage="250" tags="class-feat +warpriest" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
