@@ -8,14 +8,15 @@ table.wiki-content-table {
 
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
+||[[[Kitchen]]]||+4||+0||+0||+4||+0||2-6 squares||~ ||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
-||~ Total||+2|| +0||+0|| +0||+0||4-8 squares||~ ||
+||[[[Storefront]]]||+5||+0||+0||+5||+0||2-4 squared||~ ||
+||~ Total||+11|| +0||+0|| +9||+0||4-8 squares||~ ||
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress (Days)||
-||[[[Greenhouse]]]||Day 72||8 Goods, 1 Labour or 180 gp||10/16||
-||[[[Kitchen]]]||Day 72|| ||10/12 ||
-||[[[Storefront]]]|| Day 72|| ||10/12||
+||[[[Greenhouse]]]||Day 72||8 Goods, 1 Labour or 180 gp||12/16||
+
 
 + Still to Build
 **Herbalist**
