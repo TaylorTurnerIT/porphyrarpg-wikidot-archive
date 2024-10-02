@@ -10,20 +10,20 @@ table.wiki-content-table {
 ||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ gp||~ Size||~ Notes||
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || +0||2-8 squares|| Dedicated to Nise||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
+||[[[Garden]]]||+8||+0||+0||+0||+8||10-20 squares||~ ||
+||[[[Kitchen]]]||+4||+0||+0||+0||+4||2-6 squares||~ ||
 ||[[[Laundry]]]||+3||+0||+0||+0||+3||2-6 squares||+1 vs. contracting a disease||
 ||[[[Office]]]||+0||+0||+0||+0||+0||2-5 squares|| ||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
-||~ Total|| +3||+6|| +0||+0||+6||11-33 squares||~ ||
+||~ Total|| +15||+6|| +0||+0||+18||23-59 squares||~ ||
 
 + In Process
 ||~ Room||~ Start Date||~ Progress||
-||[[[Bar]]]||Day 71||10/16 days||
-||[[[Book Repository]]]||Day 71||10/16 days ||
-||[[[Bunks]]]||Day 71||10/24 days ||
-||[[[Courtyard]]]||Day 71|| 10/24 days||
-||[[[Crypt]]]||Day 71||10/16 days||
-||[[[Garden]]]||Day 71||10/12 days||
-||[[[Kitchen]]]||Day 71||10/12 days ||
+||[[[Bar]]]||Day 71||12/16 days||
+||[[[Book Repository]]]||Day 71||12/16 days ||
+||[[[Bunks]]]||Day 71||12/24 days ||
+||[[[Courtyard]]]||Day 71|| 12/24 days||
+||[[[Crypt]]]||Day 71||12/16 days||
 
 A cloister for meditation (drinking) and study (carousing).
