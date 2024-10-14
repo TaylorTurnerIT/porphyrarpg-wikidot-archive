@@ -1,9 +1,12 @@
 title:Sabertooth Scimitar
 **Sabertooth Scimitar**
 Longer than a standard scimitar, the sabertooth scimitar is balanced and deadly in the hands of a skilled catfolk.
-**Type:** Exotic One-Handed Melee Weapon
+
 You can use the [[[Weapon Finesse]]] feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a sabertooth scimitar sized for you, even though it isn’t a light weapon.
+
 Due to its size, a sabertooth scimitar is an exotic weapon. A character can use a sabertooth scimitar two-handed as a martial weapon.
 
+
+**Type:** Exotic One-Handed Melee Weapon
 ||~ Name ||~ Cost ||~ DMG (s) ||~ DMG (m) ||~ Crit Range||~  Weight ||~ Type ||~ Special ||
 ||Sabertooth Scimitar ||50 gp ||1d6 ||1d8 ||18-20/x2 ||5 1/2 lbs. || Slashing|| Finesse ||
