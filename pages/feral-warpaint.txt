@@ -1,0 +1,17 @@
+title:Feral Warpaint
+##purple|**Feral Warpaint**##
+Minor transmutation; **CL** 3rd
+**Slot** none; **Price** 150 gp; **Weight** —
+##purple|**__Description__**##
+This warpaint can come in a variety of colors and be applied in any number of designs to a creature’s skin or fur. Usually a warrior uses the feral warpaint to help him improve on the skills associated with the cat animal o his choice.
+Once all of the warpaint is applied to a creature, they are under the effect of an [[[aid]]] spell, gaining a +5 competence bonus to a specific skill for a period of three hours. 
+The paint comes in six different varieties:
+* **Leopard:** [[[Athletics]]]
+* **Lion:** [[[Stealth]]]
+* **Panther:** [[[Perception]]]
+* **Cougar:** [[[Escape Artist]]]
+* **Jaguar:** [[[Acrobatics]]]
+* **Tiger:** [[[Intimidate]]]
+This warpaint can be applied to any creature, though inorder to use enough of the paint to activate the magic, the creature must be Tiny or larger. Feral warpaint takes 5 minutes to apply correctly.
+##purple|**__Construction__**##
+[[[Craft Wondrous Item]]], 2nd level animal spell; **Cost** 75 gp, 15 craft
