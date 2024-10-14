@@ -6,6 +6,7 @@ title:Exotic Melee Weapons
 **Light**
 ||~ Name||~ Price||~ DMG (S)||~ DMG (M)||~ DMG (L)||~ Critical||~ Range||~ Weight||~ Damage Type||~ Special||~ Weapon Group||
 ||[[[Aklys]]]|| 5 gp|| 1d6 ||1d8||2d6|| ×2 ||20 ft. ||2 lbs.|| B|| Performance, trip||Hammers, thrown||
+||[[[Cat Claws]]] ||25 gp ||1d3||1d4|| 1d6|| 19-20/x2|| —||2 lbs. ||S ||+2 [[[Athletics]]] checks to climb||Close||
 ||[[[Dan bong]]]|| 1 sp|| 1d2|| 1d3||1d4|| 19–20/×2 ||10 ft.|| — ||B ||Blocking, monk, see text||Close, monk||
 ||[[[Emei piercer]]]|| 3 gp|| 1d2|| 1d3||1d4|| 19–20/×2 ||— ||— ||P|| See text||Close, monk||
 ||[[[Fighting fan]]] ||5 gp ||1d3 ||1d4||1d6|| ×3 ||— ||— ||P ||Distracting, monk||Close, monk||
