@@ -9,7 +9,9 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ Goods||~ Influence||~ Labour||~ Magic||~ gp||~ Size||~ Notes||
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || +0||2-8 squares|| Dedicated to Nise||
+||[[[Bar]]]||+0||+10||+0 ||+0 || +10||10-20 squares||+1 [[[Diplomacy]]] to gather information||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
+||[[[Book Depository]]]||+0||+8||+0||+0||+8||+3 [[[Knowledge]] (religion)||
 ||[[[Garden]]]||+8||+0||+0||+0||+8||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+0||+4||2-6 squares||~ ||
 ||[[[Laundry]]]||+3||+0||+0||+0||+3||2-6 squares||+1 vs. contracting a disease||
