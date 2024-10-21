@@ -11,8 +11,8 @@ table.wiki-content-table {
 ||[[[Greenhouse]]]||+12||+12||+12||+0||+0||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+4||+0||2-6 squares||~ ||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
-||[[[Storefront]]]||+5||+5||+0||+5||+0||2-4 squared||+5 capital to anything you already produce ||
-||~ Total||+23|| +17||+0|| +21||+0||8-18 squares||~ ||
+||[[[Storefront]]]||+5||+5||+5||+5||+0||2-4 squared||+5 capital to anything you already produce ||
+||~ Total||+23|| +17||+17|| +9||+0||8-18 squares||~ ||
 
 + In Process
 ||~ Building||~ Start Time||~ Remaining Resources||~ Progress (Days)||
