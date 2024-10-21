@@ -11,7 +11,8 @@ table.wiki-content-table {
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || +0||2-8 squares|| Dedicated to Nise||
 ||[[[Bar]]]||+0||+10||+0 ||+0 || +10||10-20 squares||+1 [[[Diplomacy]]] to gather information||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
-||[[[Book Depository]]]||+0||+8||+0||+0||+8||+3 [[[Knowledge]] (religion)||
+||[[[Book Depository]]]||+0||+8||+0||+0||+8|| 4-12||+3 [[[Knowledge]]] (religion)||
+||[[[Crypt]]]||+0||+5||+0||+5||+5||8-30 squares||double duration of preservation||
 ||[[[Garden]]]||+8||+0||+0||+0||+8||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+0||+4||2-6 squares||~ ||
 ||[[[Laundry]]]||+3||+0||+0||+0||+3||2-6 squares||+1 vs. contracting a disease||
@@ -22,10 +23,7 @@ table.wiki-content-table {
 
 + In Process
 ||~ Room||~ Start Date||~ Progress||
-||[[[Bar]]]||Day 71||14/16 days||
-||[[[Book Repository]]]||Day 71||14/16 days ||
-||[[[Bunks]]]||Day 71||14/24 days ||
-||[[[Courtyard]]]||Day 71|| 14/24 days||
-||[[[Crypt]]]||Day 71||14/16 days||
+||[[[Bunks]]]||Day 71||16/24 days ||
+||[[[Courtyard]]]||Day 71|| 16/24 days||
 
 A cloister for meditation (drinking) and study (carousing).
