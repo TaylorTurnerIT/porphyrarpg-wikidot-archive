@@ -28,7 +28,7 @@ These traits are associated with combat, battle, and physical prowess; they give
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
-[[tab Combat]]
+[[tab Equipment]]
 Many adventurers come to rely on certain gear to the extent that the equipment and the adventurer each become something more when the other is present. The symbiosis between adventurers and their gear is varied and complex. Below are several traits and feats that help characters make the most of their equipment or use their equipment to make the most of their skills.
 [[module ListPages category="*" order="title" perPage="150" +tag="equipment-trait" separate="no"]]
 # [[[%%name%%|%%title%%]]]
