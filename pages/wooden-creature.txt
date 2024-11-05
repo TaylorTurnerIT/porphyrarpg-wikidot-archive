@@ -5,6 +5,6 @@ Wooden creatures are native denizens of the Elemental Plane of Wood, and act as 
 **Rebuild Rules: Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and resistance to radiance as noted on the table below; **Attacks** gains bonus radiance damage as noted on the table below on attacks with natural weapons and metal weapons.
 
 ||~ Hit Dice||~ DR||~ Resist Radiance	||~ Radiant Damage||
-||1–4||	—||	5||	1||
-||5–10||	3/—||	10||	1d4||
-||11+||	5/—||	15||	2d4||
+||1–4||	—||	10||	1||
+||5–10||	3/—||15||	1d4||
+||11+||	5/—||20||	2d4||
