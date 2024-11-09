@@ -1,4 +1,6 @@
 title:Les Potions De Billy
+This property is currently in arrears for taxes.
+@@
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
@@ -26,8 +28,5 @@ table.wiki-content-table {
 ||[[[Storefront]]]||5 Goods, 1 Influence, 3 labour||190 gp||none||
 
 The workshop and home of a gardener, healer, poisoner, or potion crafter.
-
-
-
-
 The laboratory and home for a creator of potions, poisons, and alchemical items.
+@@
