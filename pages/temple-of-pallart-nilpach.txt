@@ -9,15 +9,15 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Details||
 ||[[[Altar]]]||+0||+0||+3||+0||+0||2-8 squares||dedicated to [[[Pallart Nilpach]]]||
-||[[[Confessional]]]||--||--||--||--||--||2-4 squares|| +1 on [[[Stealth]]] checks||
+||[[[Confessional]]]||+0||+0||+0||+0||+0||2-4 squares|| +1 on [[[Stealth]]] checks||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 vs. Will saves||
 ||[[[Statue]]]||+1||+0||+1||+0||+0||1-9 squares||area prepared||
-||~ Total||+1||+0||+4||+0||+0||2-13 squares ||~ ||
+||[[[Storage]]]||+2||+0||+0||+0||+0||4-8 squares|| ||
+||~ Total||+3||+0||+4||+0||+0||2-13 squares ||~ ||
 
 
 + In Process
 ||~ Room||~ Progress||
-||[[[Confessional]]]||3/4 days||
 ||[[[Storage]]]||4/8 days||
 
 + Still to Build
