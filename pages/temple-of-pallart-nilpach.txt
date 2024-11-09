@@ -9,7 +9,7 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Details||
 ||[[[Altar]]]||+0||+0||+3||+0||+0||2-8 squares||dedicated to [[[Pallart Nilpach]]]||
-||[[[Confessional]]]||--||--||--||--||--||
+||[[[Confessional]]]||--||--||--||--||--||2-4 squares|| +1 on [[[Stealth]]] checks||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 vs. Will saves||
 ||[[[Statue]]]||+1||+0||+1||+0||+0||1-9 squares||area prepared||
 ||~ Total||+1||+0||+4||+0||+0||2-13 squares ||~ ||
