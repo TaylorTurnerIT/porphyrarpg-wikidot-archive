@@ -12,6 +12,7 @@ table.wiki-content-table {
 ||[[[Bar]]]||+0||+10||+0 ||+0 || +10||10-20 squares||+1 [[[Diplomacy]]] to gather information||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
 ||[[[Book Repository]]]||+0||+8||+0||+0||+8|| 4-12||+3 [[[Knowledge]]] (religion)||
+||[[[Bunks]]]||+0||+0||+8||+0||+8||15-35||~ ||
 ||[[[Crypt]]]||+0||+5||+0||+5||+5||8-30 squares||double duration of preservation||
 ||[[[Garden]]]||+8||+0||+0||+0||+8||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+0||+4||2-6 squares||~ ||
