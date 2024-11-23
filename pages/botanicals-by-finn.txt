@@ -16,14 +16,9 @@ table.wiki-content-table {
 ||[[[Storefront]]]||+5||+5||+5||+5||+0||2-4 squared||+5 capital to anything you already produce ||
 ||~ Total||+23|| +17||+17|| +9||+0||18-38 squares||~ ||
 
-+ In Process
-||~ Building||~ Start Time||~ Remaining Resources||~ Progress (Days)||
+
 
 + Still to Build
-**Herbalist**
-**Create** 49 Goods, 1 Influence, 45 Labor (1,910 gp)
-**Rooms** 1 Bedroom, 1 Greenhouse, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storefront
-||~ Building||~ Costs (Capital)||~ Gold||~ Current Investment||
 ||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
 ||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
 ||[[[Lavatory]]]||3 Goods, 3 Labour||120 gp||none||
