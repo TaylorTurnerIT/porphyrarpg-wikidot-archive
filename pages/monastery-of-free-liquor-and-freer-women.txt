@@ -11,8 +11,9 @@ table.wiki-content-table {
 ||[[[Altar]]]||+0 || +3 ||+0 ||+0 || +0||2-8 squares|| Dedicated to Nise||
 ||[[[Bar]]]||+0||+10||+0 ||+0 || +10||10-20 squares||+1 [[[Diplomacy]]] to gather information||
 ||[[[Bath]]]||+0||+3||+0||+0||+3||3 - 6 squares||+2 vs. ongoing disease checks||
-||[[[Book Repository]]]||+0||+8||+0||+0||+8|| 4-12||+3 [[[Knowledge]]] (religion)||
-||[[[Bunks]]]||+0||+0||+8||+0||+8||15-35||~ ||
+||[[[Book Repository]]]||+0||+8||+0||+0||+8|| 4-12 squares||+3 [[[Knowledge]]] (religion)||
+||[[[Bunks]]]||+0||+0||+8||+0||+8||15-35 squares||~ ||
+||[[[Courtyard]]]||+5||+5||+5||+5||+5||20-40 squares||~ |
 ||[[[Crypt]]]||+0||+5||+0||+5||+5||8-30 squares||double duration of preservation||
 ||[[[Garden]]]||+8||+0||+0||+0||+8||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+0||+4||2-6 squares||~ ||
@@ -20,11 +21,11 @@ table.wiki-content-table {
 ||[[[Office]]]||+0||+0||+0||+0||+0||2-5 squares|| ||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 to Will saves in Monastery||
-||~ Total|| +15||+29|| +0||+5||+41||45-121 squares||~ ||
+||~ Total|| +15||+29|| +8||+5||+49||45-121 squares||~ ||
 
 + In Process
 ||~ Room||~ Start Date||~ Progress||
-||[[[Bunks]]]||Day 71||22/24 days ||
+
 ||[[[Courtyard]]]||Day 71||22/24 days||
 
 A cloister for meditation (drinking) and study (carousing).
