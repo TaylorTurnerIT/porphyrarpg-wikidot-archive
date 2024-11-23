@@ -12,6 +12,7 @@ table.wiki-content-table {
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
 ||[[[Greenhouse]]]||+12||+12||+12||+0||+0||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+4||+0||2-6 squares||~ ||
+||[[[Lavatory]]]||~ Add||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
 ||[[[Storefront]]]||+5||+5||+5||+5||+0||2-4 squared||+5 capital to anything you already produce ||
 ||~ Total||+23|| +17||+17|| +9||+0||18-38 squares||~ ||
@@ -19,10 +20,9 @@ table.wiki-content-table {
 
 
 + Still to Build
-||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| none||
-||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||none||
-||[[[Lavatory]]]||3 Goods, 3 Labour||120 gp||none||
-||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||none||
+||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| 9/20||
+||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||9/20||
+||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||9/24||
 
 
 
