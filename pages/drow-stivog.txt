@@ -31,19 +31,12 @@ Unless otherwise stated, alternate racial traits add racial bonuses to skills or
 Each ability must be paid for either with a feat or with a number of skill points, as indicated the descriptions below.  A Strivog cannot have more points of abilities than their total character level + 5.  For every 10 points of abilities acquired (rounded up), the Strivog also 
 suffers a new weakness from the list below (or another thematic weakness, with GM approval).  Upon investing 20 or more points in these racial powers, the character becomes a half-undead creature, with the following adjustments:  
 
-• gain a +2 racial on saving throws against disease and 
-mind-affecting effects
- • take no penalties from energy-draining effects, 
-cold damage by touch as per the spell of the same name. 
-though they can still be killed if they accrue more 
-negative levels than they have Hit Dice (after 24 
-hours, any negative levels they’ve gained are removed 
+* gain a +2 racial on saving throws against disease and mind effects
+* take no penalties from energy-draining effects, cold damage by touch as per the spell of the same name. Though they can still be killed if they accrue more negative levels than they have Hit Dice (after 24 hours, any negative levels they’ve gained are removed 
 without any additional saving throws)
- • start to be harmed by positive energy and healed by 
-negative energy 
-From then on, the character can be targeted with spells 
-as if they are undead or living, and will register to a 
-detect undead spell.  They are subject to turn/rebuke 
+* start to be harmed by positive energy and healed by negative energy 
+
+From then on, the character can be targeted with spells as if they are undead or living, and will register to a [[[detect creatures]]] (undead) spell.  They are subject to turn/rebuke 
 undead but have +4 turn resistance and receive a new 
 saving throw each round.  Rumors exist which claim 
 that those with the most blessings (25 or more points) 
