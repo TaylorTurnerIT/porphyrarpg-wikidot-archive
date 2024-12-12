@@ -59,33 +59,19 @@ From this point forward, abilities can only be purchased with skill points:
 * **Fear Aura (Su; Cha, 4):** Once per hour as a standard action, you can activate an aura of fear that radiates from you up 
 to 30 feet. Living creatures that fail a Will save are frightened for 1d6 rounds. A successful save grants the living creature immunity to your fear aura for 24 hours.
 * **Unearthly Cold (Su, 5):** Your body generates intense cold, dealing 1d6 points of cold damage with its touch or when creatures attack it with unarmed strikes and natural attacks.  Furthermore, half the cold damage caused by cold spells and spell-like abilities cast by you is not subject to cold resistance or immunity.  You can voluntarily suppress this ability as per lowering spell resistance.
-* **Nausea (Su; Cha, 5):** A creature that is damaged by you must make a Fortitude save or be nauseated for 1 round. 
+* **Nausea (Su; Disease; Cha, 5):** A creature that is damaged by you must make a Fortitude save or be nauseated for 1 round. 
 * **Constitution Drain (Su; Cha, 6):** Once per day per character level, a living creature you damage must succeed on a Fortitude save or take 1d4 Constitution drain that lasts for one round per your level.  If the target fails, you gain 5 temporary hit points.  If the target saves, it cannot be affected by your drain for 24 hours.
- Frightful Gaze (Su, 6): Creatures within 30 feet of you 
-that meet your gaze must succeed at a Will saving throw 
-(DC 10 + 1/2 your character level + your Charisma 
-modifier) or stand paralyzed in fear for 1 round. This is a 
-mind-affecting fear effect. A target that successfully saves 
-cannot be affected by your frightful gaze for 24 hours.
- Weaknesses
- Brutal Brusqueness: Your manners are so alien and 
-abrasive that a non-Strivog NPC’s base attitude toward 
-you is always one step lower than it would otherwise be.  
-Successful attitude shifts last half as long as they nor
-mally would, as well.
- Delicate Bones: Your carrying capacity is always deter
-mined as if your Strength were 2 less points than it is, 
-and if you become encumbered, you take 1d6 nonlethal 
-damage each round until the extra weight is removed.  
-You cannot take this weakness if you also possess Skeletal 
-Damage Reduction.
- Light Sensitivity: You are dazzled as long as you remain 
-in an area of bright light.
- Marked and Marred: You suffer  –6 penalty on non
-magical Disguise checks to alter your appearance.  
-18
- Unnerving Presence: You take a –4 penalty on all 
-Charisma-based skill checks to affect creatures of the 
-animal type. Animals’ starting attitude toward you is one 
-step worse than normal.
- Weight of Death: Your base speed is slowed to 20 ft.
+* **Frightful Gaze (Su; fear; Cha, 6):** Creatures within 30 feet of you that meet your gaze must succeed at a Will saving throw or stand paralyzed in fear for 1 round. A target that successfully saves cannot be affected by your frightful gaze for 24 hours.
+-------------
+##purple|**Weaknesses**##
+* **Brutal Brusqueness:** Your manners are so alien and abrasive that a non-Strivog NPC’s base attitude toward you is always one step lower than it would otherwise be.  Successful attitude shifts last half as long as they normally would, as well.
+* **Delicate Bones: Your carrying capacity is always determined as if your Strength were 2 less points than it is, and if you become encumbered, you take 1d6 nonlethal damage each round until the extra weight is removed. You cannot take this weakness if you also possess Skeletal Damage Reduction.
+* **Light Sensitivity:** You are [[[dazzled]]] as long as you remain in an area of bright light.
+* **Marked and Marred:** You suffer  –6 penalty on nonmagical [[[Deception]]] checks to alter your appearance.  
+* **Unnerving Presence:** You take a –4 penalty on all Charisma-based skill checks to affect creatures of the animal type. Animals’ starting attitude toward you is one step worse than normal.
+* **Weight of Death:** Your base speed is slowed to 20 ft.
+--------------
+##purple|**Additional Strivog Lore**##
+
+* **[[[The Beginning is the End]]]
+* **[[[Inveniam Viam]]]
