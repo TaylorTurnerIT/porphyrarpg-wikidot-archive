@@ -32,7 +32,7 @@ Each ability must be paid for either with a feat or with a number of skill point
 suffers a new weakness from the list below (or another thematic weakness, with GM approval).  Upon investing 20 or more points in these racial powers, the character becomes a half-undead creature, with the following adjustments:  
 
 * gain a +2 racial on saving throws against disease and mind effects
-* take no penalties from energy-draining effects, cold damage by touch as per the spell of the same name. Though they can still be killed if they accrue more negative levels than they have Hit Dice (after 24 hours, any negative levels they’ve gained are removed without any additional saving throws)
+* take no penalties from energy-draining effects, though they can still be killed if they accrue more negative levels than they have Hit Dice (after 24 hours, any negative levels they’ve gained are removed without any additional saving throws)
 * start to be harmed by positive energy and healed by negative energy 
 
 From then on, the character can be targeted with spells as if they are undead or living, and will register to a [[[detect creature]]] (undead) spell.  They are subject to turn/rebuke undead but have +4 turn resistance and receive a new saving throw each round.  Rumors exist which claim that those with the most blessings (25 or more points) become fully undead without any outside interference.  
@@ -41,75 +41,26 @@ No sane Strivog would rely on hearsay when it comes to signs of Rajuk’s grace,
 Two of these abilities can be bought with one feat, or by spending the skill points required:
 
 * **Craftsman (1):** You gain a +2 racial on all [[[Profession]]] checks to create objects from bone or other materials drawn from carcasses.
-* **Death’s Deputy (1):** You gain a +2 bonus on the attack and damage roll for any attack that could reduce your target to negative hit points without this trait.  At the start of your turn as a swift action, you can attempt 
-an appropriate skill check to determine the target’s hit 
-points (or the GM can choose to announce the bonus 
-without a roll). 
-Fearless (1): You gain a +2 bonus on all saving throws 
-against fear effects. 
-Undead Resistance (1): You gain a +2 bonus on saving 
-throws against disease and mind-affecting effects.
- One of these abilities can be bought with one feat, 
-or by spending the skill points indicated:
- Frigid Touch (Su, 2): By using a standard action, you 
-can call upon an affinity to ice and deal 1d6 points of 
-Inexhaustible (2): You receive a +4 bonus on Consti
-tution checks and Fortitude saves to avoid fatigue and 
-exhaustion, as well as any other ill effects from running, 
-forced marches, starvation, thirst, and cold environ
-ments.
- Skeletal Damage Reduction (2): You gain DR 5/blud
-geoning as your skeleton toughens.
- Unnatural Armor (2): You gain a +1 natural armor 
-bonus to your Armor Class.
- From this point forward, abilities can only be 
-purchased with skill points:
- Deathless Spirit (3): You gain resistance 5 against 
-negative energy damage. You do not lose hit points when 
-you gain a negative level, and you gain a +2 bonus on 
-saving throws against death effects, energy drain, nega
-tive energy, and spells or spell-like abilities of the necro
-mancy school.
- Pain Touch (Su, 3): By using a standard action, you 
-can channel pain through your body to another’s.  A 
-successful touch attack causes painful spasms throughout 
-the target’s body, as per the pain strike spell. Creatures 
-that are immune to pain take no damage from this 
-touch.
- Steal Breath (Su, 3): Once per day per character level, 
-a creature you damage must make a Fortitude saving 
-throw (DC 10 + 1/2 your character level + your Cha
-risma modifier) or suffer the effects of steal breath.
- Bone-Spike Defense (Ex, 4): You develop a number 
-of sharp bones protruding out at odd locations on your 
-body. A creature that grapples you or is grappled by you 
-takes 1d3+3 points of piercing damage each round the 
-grapple persists.
- Fear Aura (Su, 4): Once per hour as a standard action, 
-you can activate an aura of fear that radiates from you up 
-to 30 feet. Living creatures that fail a Will save (DC 10 
-+ 1/2 your character level + your Charisma modifier) are 
-frightened for 1d6 rounds. A successful save grants the 
-living creature immunity to your fear aura for 24 hours.
- 17
-Unearthly Cold (Su, 5): Your body generates intense 
-cold, dealing 1d6 points of cold damage with its touch 
-or when creatures attack it with unarmed strikes and 
-natural attacks.  Furthermore, half the cold damage 
-caused by cold spells and spell-like abilities cast by you 
-is not subject to cold resistance or immunity.  You can 
-voluntarily suppress this ability as per lowering spell 
-resistance.
- Nausea (Su, 5): A creature that is damaged by you must 
-make a Fortitude save (DC 10 + 1/2 your character level 
-+ your Charisma modifier) or be nauseated for 1 round. 
-Constitution Drain (Su, 6): Once per day per charac
-ter level, a living creature you damage must succeed on a 
-Fortitude save (DC 10 + 1/2 your character level + your 
-Charisma modifier) or take 1d4 Constitution drain that 
-lasts for one round per your level.  If the target fails, you 
-gain 5 temporary hit points.  If the target saves, it cannot 
-be affected by your drain for 24 hours.
+* **Death’s Deputy (1):** You gain a +2 bonus on the attack and damage roll for any attack that could reduce your target to negative hit points without this trait.  At the start of your turn as a swift action, you can attempt an appropriate skill check to determine the target’s hit points (or the GM can choose to announce the bonus without a roll). 
+* **Fearless (1):** You gain a +2 bonus on all saving throws against fear effects. 
+* **Undead Resistance (1):** You gain a +2 bonus on saving throws against disease and mind effects.
+
+One of these abilities can be bought with one feat, or by spending the skill points indicated:
+* **Frigid Touch (Su, 2):** By using a standard action, you can call upon an affinity to ice and deal 1d6 points of cold damage by touch as per the spell of the same name.
+* **Inexhaustible (2):** You receive a +4 bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and cold environments.
+* **Skeletal Damage Reduction (2):** You gain DR 5/bludgeoning as your skeleton toughens.
+* **Unnatural Armor (2):** You gain a +1 natural armor bonus to your Armor Class.
+
+From this point forward, abilities can only be purchased with skill points:
+* **Deathless Spirit (3):** You gain resistance 5 against negative energy damage. You do not lose hit points when you gain a negative level, and you gain a +2 bonus on saving throws against death effects, energy drain, negative energy, and spells or spell-like abilities of the necromancy school.
+* **Pain Touch (Su, 3):** By using a standard action, you can channel pain through your body to another’s.  A successful touch attack causes painful spasms throughout the target’s body, as per the [[[pain strike]]] spell. Creatures that are immune to pain take no damage from this touch.
+* **Steal Breath (Su; Cha, 3):** Once per day per character level, a creature you damage must make a Fortitude saving throw or suffer the effects of [[[steal breath]]].
+* **Bone-Spike Defense (Ex, 4):** You develop a number of sharp bones protruding out at odd locations on your body. A creature that grapples you or is grappled by you takes 1d3+3 points of piercing damage each round the grapple persists.
+* **Fear Aura (Su; Cha, 4):** Once per hour as a standard action, you can activate an aura of fear that radiates from you up 
+to 30 feet. Living creatures that fail a Will save are frightened for 1d6 rounds. A successful save grants the living creature immunity to your fear aura for 24 hours.
+* **Unearthly Cold (Su, 5):** Your body generates intense cold, dealing 1d6 points of cold damage with its touch or when creatures attack it with unarmed strikes and natural attacks.  Furthermore, half the cold damage caused by cold spells and spell-like abilities cast by you is not subject to cold resistance or immunity.  You can voluntarily suppress this ability as per lowering spell resistance.
+* **Nausea (Su; Cha, 5):** A creature that is damaged by you must make a Fortitude save or be nauseated for 1 round. 
+* **Constitution Drain (Su; Cha, 6):** Once per day per character level, a living creature you damage must succeed on a Fortitude save or take 1d4 Constitution drain that lasts for one round per your level.  If the target fails, you gain 5 temporary hit points.  If the target saves, it cannot be affected by your drain for 24 hours.
  Frightful Gaze (Su, 6): Creatures within 30 feet of you 
 that meet your gaze must succeed at a Will saving throw 
 (DC 10 + 1/2 your character level + your Charisma 
