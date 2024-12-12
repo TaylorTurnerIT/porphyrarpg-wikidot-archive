@@ -1,4 +1,5 @@
 title:The Red And The Black
+parent:drow-strivog
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
