@@ -1,4 +1,11 @@
 title:The Red And The Black
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 The Strivog have no use for noble houses; they track lineages for breeding and historical purposes alone.  Leaders are given the respect they earn and their descendants labor under higher expectations, but their families are granted few favors.  Instead, bone drow are esteemed by their standing in their Order and Guild, and they commonly participate in both associations throughout their lives.  These groups are considered higher callings, honorable pastimes, and essential to society but are firmly based in hard work and the real world.  Consequently, families remain second best or must fight for importance in a bone drow’s adult life.
 
    This is no mistake.  Both memberships encourage drow to explore beyond their families and make decisions based on their own talents.  Any bone drow can make their fortune in these groups and none are turned away lightly.  Guilds and Orders are designed to be voluntary and merit-based, with laws that prohibit relatives from ruling over or favoring one another.  Interference is punished harshly, if discovered.  This is because Orders represent what drow value most and will die to defend.  Guilds encompass their finest crafts, which are never trifling matters.  To wear their allegiances with pride they must be able to choose, at least eventually.
