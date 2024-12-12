@@ -32,31 +32,16 @@ Each ability must be paid for either with a feat or with a number of skill point
 suffers a new weakness from the list below (or another thematic weakness, with GM approval).  Upon investing 20 or more points in these racial powers, the character becomes a half-undead creature, with the following adjustments:  
 
 * gain a +2 racial on saving throws against disease and mind effects
-* take no penalties from energy-draining effects, cold damage by touch as per the spell of the same name. Though they can still be killed if they accrue more negative levels than they have Hit Dice (after 24 hours, any negative levels they’ve gained are removed 
-without any additional saving throws)
+* take no penalties from energy-draining effects, cold damage by touch as per the spell of the same name. Though they can still be killed if they accrue more negative levels than they have Hit Dice (after 24 hours, any negative levels they’ve gained are removed without any additional saving throws)
 * start to be harmed by positive energy and healed by negative energy 
 
-From then on, the character can be targeted with spells as if they are undead or living, and will register to a [[[detect creatures]]] (undead) spell.  They are subject to turn/rebuke 
-undead but have +4 turn resistance and receive a new 
-saving throw each round.  Rumors exist which claim 
-that those with the most blessings (25 or more points) 
-become fully undead without any outside interference.  
-No sane Strivog would rely on hearsay when it comes 
-to signs of Rajuk’s grace, however.  While some of the 
-bone drow’s greatest clerics, Regmyn, and Sesyn have 
-morphed into potent undead, they have been unique, 
-few in number, and legendary before their final changes.  
-Stories about the melting, screaming horrors that occur 
-when Rajuk condemns a soul are far more prevalent.
- Two of these abilities can be bought with one feat, 
-or by spending the skill points required:
- Craftsman (1): You gain a +2 racial on all Craft or 
-Profession checks to create objects from bone or other 
-materials drawn from carcasses.
- Death’s Deputy (1): You gain a +2 bonus on the at
-tack and damage roll for any attack that could reduce 
-your target to negative hit points without this trait.  At 
-the start of your turn as a swift action, you can attempt 
+From then on, the character can be targeted with spells as if they are undead or living, and will register to a [[[detect creature]]] (undead) spell.  They are subject to turn/rebuke undead but have +4 turn resistance and receive a new saving throw each round.  Rumors exist which claim that those with the most blessings (25 or more points) become fully undead without any outside interference.  
+No sane Strivog would rely on hearsay when it comes to signs of Rajuk’s grace, however.  While some of the bone drow’s greatest clerics, Regmyn, and Sesyn have morphed into potent undead, they have been unique, few in number, and legendary before their final changes.  Stories about the melting, screaming horrors that occur when Rajuk condemns a soul are far more prevalent.
+
+Two of these abilities can be bought with one feat, or by spending the skill points required:
+
+* **Craftsman (1):** You gain a +2 racial on all [[[Profession]]] checks to create objects from bone or other materials drawn from carcasses.
+* **Death’s Deputy (1):** You gain a +2 bonus on the attack and damage roll for any attack that could reduce your target to negative hit points without this trait.  At the start of your turn as a swift action, you can attempt 
 an appropriate skill check to determine the target’s hit 
 points (or the GM can choose to announce the bonus 
 without a roll). 
