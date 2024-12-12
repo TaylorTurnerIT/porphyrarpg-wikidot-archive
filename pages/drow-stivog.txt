@@ -1,4 +1,4 @@
-title:Drow, Stivog
+title:Drow, Stivog (Bone Drow)
 Strivog are bird-boned and retain the surefooted grace of their forest roots throughout their lives.  They are born with an attractive range in their coloring from head to foot, as well.  Flesh tones undergirded by brown are linked to their early forebears; stony grays and blacks are tied to the curses and deprivation they endured.  Shades of green, brown, and gold are common eye colors, but blues, reds, silvers, and purples occur often.  Whether this is due to magical experiments or Rajuk’s influence is anyone’s guess, but they are not stigmatized in any case.  While their hair isn’t as vibrant as the Xelusine, bone drow usually begin with colored locks rather than white.  This does not make them the peacocks one might expect, however.
 
 Strivog youth are often sickly and sullen, and they are taught that beauty is worthless in any case.  This prepares them for the way they will age.  Of all drow on Porphyra, only the Zuthus experience more dramatic changes to their appearance.  Upon returning from visiting Rajuk’s realm, many find their hair bleached, their skin recast with sickly green undertones, or their limbs marked with bruises that will never heal.  As they obtain more power, their bodies take on more signs of undeath, which nothing short of magic can hide.  These shifts can occur at any point, causing even hale children to appear as though they have one foot in the grave.  But they are praised by elders (and noted by rivals) whenever they occur.
@@ -13,55 +13,18 @@ Strivog drow are defined by their class levels—they do not possess racial Hit 
 * +2 Dexterity, +2 Intelligence, –2 Charisma: You are deft and astute.
 * **Elf:** You are a [[[humanoid]]] with the [[[elf]]] subtype.
 * **Medium:** You are a Medium creatures and receive no bonuses or penalties due to your size.
- • Normal Speed: Drow have a base speed of 30 feet.
- • Carrion Sense: Bone drow have a natural ability to 
-sniff out carrion. This functions like the scent ability, 
-but only for corpses and badly wounded creatures 
-(creatures with 25% or fewer hit points).
- • Darkvision: Strivog can see in the dark up to 60 
-feet.
- • Drow Immunities: Drow are immune to magic 
-sleep effects and gain a +2 racial bonus on saving 
-throws against enchantment spells and effects.
- • Chill Affinity: Strivog have resistance 5 to cold 
-energy and can move normally in icy terrain. 
-• Fell Magic: Strivog gain +1 to the DC of any sav
-ing throws against necromancy spells that they cast. 
-T
- hose with a Wisdom score of 11 or higher also gain 
-the following spell-like abilities: 1/day—chill touch, 
-command undead, touch of fatigue. The caster level 
-for these effects is equal to the user’s character level. 
-T
- he DC for these spell-like abilities is equal to 10 + 
-the spell’s level + the user’s Wisdom modifier.
- • Night Warden’s Blessing: Non-intelligent un
-dead creatures will not attack Strivog unless directly 
-provoked or magically commanded by an enemy.  
-Intelligent undead begin with a starting attitude of 
-indifferent and will only attack if the Strivog fails 
-their social roll to convince them to stand down.  
-Bone drow enjoy a +2 racial bonus when interacting 
-with undead creatures, and any undead they com
-16
- mand or raise are bolstered by a +2 turn resistance to 
-the turn undead ability of non-Strivog clerics.
- • Spell Resistance: Drow possess spell resistance 
-equal to 6 plus their class levels.
- • Heat Vulnerability: Strivog wilt quickly in the 
-heat.  They always suffer a -4 penalty when making 
-Fortitude checks to resist hot temperatures, regard
-less of what they are wearing.  (Heavy armor or 
-heavy clothing doubles the penalty.)  A -2 penalty 
-also applies to any saving throws they make to resist 
-f
- ire-based effects.
- • Languages: Drow begin play speaking Elven and 
-Undercommon. Strivog with high Intelligence scores 
-can choose from the following languages: Abyssal, 
-Aklo, Aquan, Common, Draconic, Infernal (via ties 
-to the Empire of the Dead), Necril, or Terran.
- Additional Racial Characteristics
+* **Normal Speed:** You have a base speed of 30 feet.
+* **Carrion Sense:** You have a natural ability to sniff out carrion. This functions like the [[[scent]]] ability, but only for corpses and badly wounded creatures (creatures with 25% or fewer hit points).
+* **Darkvision:** You can see in areas of darkness and low-light without penalty.
+* **Drow Immunities:** You are immune to magic sleep effects and gain a +2 racial bonus on saving throws against enchantment spells and effects.
+* **Chill Affinity**: You have resistance 5 to cold energy and treat icy terrain as normal terrain. 
+* **Fell Magic (Wis):** You gain +1 bonus to the DC of any saving throws against necromancy spells that they cast. Those with a Wisdom score of 11 or higher also gain the following spell-like abilities: 1/day—[[[chill touch]]], [[[command undead]]], [[[touch of fatigue]]]. The caster level for these effects is equal to the user’s character level. 
+* **Night Warden’s Blessing:** Non-intelligent undead creatures will not attack you unless directly provoked or magically commanded by an enemy.  Intelligent undead begin with a starting attitude of indifferent and will only attack if you fail your social roll to convince them to stand down.  You enjoy a +2 racial bonus when interacting with undead creatures, and any undead they command or raise are bolstered by a +2 turn resistance to the turn undead ability of non-Strivog clerics.
+* **Spell Resistance:** You possess spell resistance equal to your AC + your Charisma modifer. 
+* **Heat Vulnerability:** You wilt quickly in the heat.  They always suffer a -4 penalty when making Fortitude checks to resist hot temperatures, regardless of what they are wearing.  (Heavy armor or heavy clothing doubles the penalty.)  A -2 penalty also applies to any saving throws they make to resist fire-based effects.
+* **Languages:** You begin play speaking Elven and Undercommon. Strivog with high Intelligence scores can choose from the following languages: Abyssal, Aklo, Aquan, Common, Draconic, Infernal (via ties to the Empire of the Dead), Necril, or Terran.
+-----
+##purple|**Additional Racial Characteristics**##
  A Strivog character can manifest additional racial abili
 ties upon returning from Rajuk’s realm, gaining a level, 
 entering a new age category, or at another dramatically 
