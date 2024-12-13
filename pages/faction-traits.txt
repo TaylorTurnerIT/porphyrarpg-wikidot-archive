@@ -1,0 +1,24 @@
+title:Faction Traits
+**Faction Traits**
+Strivog usually belong to a Guild and an Order upon achieving adulthood, though some opt for one of the two and temple service.  Entrance into a Guild is an early rite of passage, and Orders will not even consider drow who are not apprenticed in a Guild.  The temple is inscrutable in its methods, accepting some charges from birth but denying capable candidates for no apparent reason.  It will not admit anyone with more than one other allegiance, however, and many who serve Rajuk forego everything else.  Fully grown bone drow without membership in at least one organization are known as the Unworthy and remain destitute and despised until they gain a position, expire, or flee.  After everything that has been invested in their education, there can be no other response.
+
+   Perks of membership are dependent on one’s rank first and foremost, since it represents a drow’s skill, output, and reputation.  Members are expected to possess at least the following base ranks in an appropriate [[[Profession]]] (for Guild or Order), or [[[Knowledge]]] (for temple): Annulus one rank, Gallus/Calcan five, Choalus/Phalan ten, and Regmus/Sesan fifteen.  Bone drow only benefit from the highest lifestyle they earn between their memberships.  Additionally, social benefits pertain to only one organization and don’t influence the others.  Unless otherwise specified, faction traits confer trait bonuses to skills or other checks.
+
+* **Annulus:** An initiate earns a poor lifestyle and endures a -1 trait penalty to social checks with Guild members who are of higher rank.  Once per day, however, an Annulus can call upon a sense of camaraderie to gain a +1 bonus to one [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]] or [[[Sense Motive]]] check with a member of the same rank.
+* **Gallus/Calcan/Cruciate:** An apprentice earns an average lifestyle and a +1 bonus to one social check per day that relies on their reputation within their organization.
+* **Choalus/Phalan/Eminence:** A journeyman earns a wealthy lifestyle and a +2 bonus to one social check per day that relies on their reputation within their organization.
+* **Regmus/Sesan/Vicerator:** A master earns an extravagant lifestyle and  a +3 bonus to one social check per day that relies on their reputation within their organization.
+
+Choose two of the traits listed below, designating one for each organization.  The goals and specialties of those groups and your roles within them should guide your choices in each case.  If you begin play with membership in only one organization for whatever reason, choose only one trait.  If you begin play without either membership, you are considered destitute and gain no trait bonuses (unless you choose from the heretic abilities below in order to cover your tracks).  All selections are subject to GM approval.
+
+**Guilds and Orders**
+* **Fatal Trapper:** You gain a +1 bonus on [[[Profession]]] (trapsmith) checks and a +1 bonus on [[[Disable Device]]] checks made to disable traps.
+* **Focused Creator:** You gain a +2 bonus on a single [[[Profession]]] skill (your choice).
+* **Mentored:** Choose a single [[[Profession]]] skill. You gain a +1 bonus on checks with that skill. You also gain a +1 bonus when you aid another’s skill check with any skill.
+* **Relic Hunter:** You gain a +1 bonus on [[[Knowledge]]] (history) checks made to examine ruined buildings more than 1,000 years old as well as any ruined objects found in them. If such an item is magical, you gain a +1 bonus on [[[Spellcraft]]] checks to identify its properties and [[[Use Magical Device]]] checks to activate it.
+* **Sacred Prey:** Choose one of the creature types associated with your Order.  You gain a +1 bonus on all [[[Knowledge]]] checks related to that type of creature.
+* **Spark of Creation:** Your cost of creating magic items is reduced by 10%.
+* **Survivalist:** You gain a +5 bonus on all [[[Survival]]] skill checks made to get along in the wild, travel in severe weather, keep from getting lost, or predict the weather.
+* **Tracker of the Society:** You gain a +1 bonus on Initiative checks and a +2 bonus on [[[Survival]]] skill checks made while traveling through any of your favored terrains. T his is in addition to any bonuses you receive from your Favored Terrain class ability.
+* **Trap Savvy:** You gain a +1 bonus on [[[Profession]]] (trapsmith) checks, and gain a +1 bonus to AC against attacks by traps or on saving throws against effects created by traps.
+** Traveling Merchant:** You gain a +1 bonus on [[[Deception]]], [[[Diplomacy]]], and [[[Sense Motive]]] checks made for business deals and transactions.
