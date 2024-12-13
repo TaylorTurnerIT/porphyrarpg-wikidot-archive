@@ -1,0 +1,37 @@
+title:Advanced Crafts And Professions
+**Advanced Crafts & Professions**
+ Over thousands of years, the Strivog have perfected rigorous styles of teaching and learning.  They invest more time and effort in early education, striving to make up for their lack of numbers with an army of capable experts.  Their areas of study cover more ground than usual by testing students in related methods and materials.  Rather than focusing on creating one type of item, bone drow learn how to master the materials they’re made out of.  Thus, a maker of metal goods can shape locks, weapons, and other objects, so long as they are primarily made of alloys.  This tradition began out of necessity on their home world but continues out of pride on Porphyra.  All who receive training in this broadened teaching style for at least five years may choose from the following Profession specialties.  
+
+* Alchemy, potions, & oils
+* Ceramics & glass
+* Culinary
+* Jewelry
+* Leatherwork
+* Metalwork
+* Paper, ink, & paint
+* Stonework
+* Textiles & needlework 
+* Traps
+* Woodwork 
+
+Most Guilds have mastered techniques to substitute alchemically preserved organic materials for normal components, creating versions called sinew items.  Replacing over half of the material needed for a creation with bone, flesh, and other remains increases the time to finish it by 25%.  An object’s base statistics reflect the original material or the sinew, whichever is higher (so a rope twined mostly from flesh instead of hemp would use the statistics for leather).  Sinew cannot mimic materials stronger than stone, however.  Thus, a half bone quarterstaff would not have the fragile quality and would use the statistics of wood.  A sinew sword, on the other hand, would have the statistics of stone instead of iron, which is too strong to reproduce in this fashion.  
+
+   A trained craftsman can try to render corpses or helpless bodies for usable parts with a [[[Survival]]] check DC 10 + CR, minimum 11.  The target cannot be a construct, ooze, outsider, or undead, nor can it be in a continual incorporeal state or otherwise reduced to nothing upon its death.  Each year that the carcass has been decaying adds 1 to the DC.  A living target must be kept helpless for the duration; even then, add 1/2 to the DC for every character level they possess.  Every 5 points of success beyond the DC produces raw materials worth up to 10% of the maximum treasure value of the creature or its XP value, if no treasure value is listed (GMs should adjust treasure for the encounter accordingly).  These materials are only suitable for crafting purposes, however, and cannot exceed the maximum treasure or XP value for the creature.  Failing the check by 5 or more points leads to inferior objects which suffer the fragility of normal bone weapons.
+
+   These techniques are not only used to create, but also to punish.  Strivog have been known to flense prisoners while they are still alive, and not all of them are slaves.  Those who have received a sentence of maiming might walk around with missing limbs - and see the items made from their pieces in other people’s possession.  This is incredibly demoralizing and levies a -5 morale penalty to any Will saving throws or [[[Intimidate]]] skill checks a target makes versus the wielder of a sinew item created from their own body.  This penalty expires once the item is covered, destroyed, or removed from the wielder’s possession.  For this reason, Strivog never give, trade, or sell objects created from the parts of one of their own to other races.  They rarely offer sinew items in any case, preferring to keep them in the hands of those faithful to Rajuk.
+
+   Sinew items made from the dead always have a percentage chance to be haunted by a ghost.  If the ghost cannot be put to rest swiftly, a haunted item is either destroyed or traded, with full disclosure of the ghost given up front.  Items created from victims that are left alive have the same percentage chance to impose a -2 morale penalty on the bearer instead, as they become paranoid about the original owner returning to claim their missing piece.  When working in a major Strivog stronghold, access to the offal pits can reduce the costs of sinew items by 10% per rank in one’s Guild.  At a lesser outpost with fewer resources, this benefit is reduced to 5% per rank. 
+
+   Compressed professions are also available to those who have been trained in the following categories, so long as a student has spent a minimum of ten years working in their field:
+
+* Academia (alchemists, cartographers, clergy, librarians, philosophers, scholars, scribes, soothsayers, teachers)
+* Agrarian (animal rearing, farmers, fishermen, foresters)
+* Art/Entertainment (courtesans, painters, performers, sculptors, writers)
+* Criminal (bandit, burglar, conman, pickpocket, pimp, poacher, prostitute, quack)
+* Government (bailiffs, courtiers, diplomats, heralds, judges, lawyers, seneschals, tax collectors)
+* Industry (appraisers, architects, engineers, interpreters, lawyers, merchants, solicitors, surveyors, treasurers)
+* Medical (apothecaries, barber-surgeons, herbalists, midwives)
+* Military (guardsmen, knights, officers, siege engineers, soldiers)
+* Transport (air, land, sea)
+
+Lastly, bone drow storytellers are expected to master oratory and acting, compiling the two specialties into one.  They practice both together from the start and need no extra time to learn them.
