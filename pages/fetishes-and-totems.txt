@@ -37,3 +37,34 @@ Each power that the creator steals will work differently than it did for the tar
 * **Stench**
 * **Tremorsense**
 * **Water Breathing**
+
+
+##purple|**The Costs**##
+There are no additional raw materials because the carcass provides the necessary materials.  Rather, the cost is 10% of the target’s treasure or XP value for each ability or use.  The creator can choose not to imbue an ability or charge and reduce the cost, but this must be decided directly after the [[[Spellcraft]]] check is tallied.  Once the choice is made, the magic of the process drains treasure or XP value (or a combination of both, with GM’s permission).  This fee is subtracted from any rewards the party might partake in, so it must be determined after the [[[Spellcraft]]] check is made and before awards are granted.   If the fee is decided in treasure, reduce the total value by the percentage and then generate treasure for the party accordingly.  If the entire body is used and no value is left, then no other rewards are possible outside of the imbued objects.  
+
+A living target will lose access to some of their gear if it is chosen and used in the imbuing process.  It will not lose craft points, however, even if they chose to contribute to the cost.  Instead, it loses access to any abilities that are imbued as well as an appropriate body part for each ability taken, as determined by the GM.  This loss cannot be healed magically by any spell short of wish or miracle while the object is still enchanted.  Once all uses of all abilities are expended, the target regains their own inherent abilities and can seek magical healing for missing limbs or organs, but will likely need regenerate over lesser magics.  In the meantime, penalties are accrued for each missing part but prosthetics may be available.  If smaller pieces are taken (like fingers) rather than larger portions (like an entire hand), the following drawbacks are appropriate possible penalties:
+
+**__Brain Piece__**
+**Oblivious:** You take a –2 penalty on all [[[Perception]]] checks.
+**Slow Preparation:** You take you twice as long to prepare your spells.
+**Slow Reflexes:** You take a –2 penalty on all Reflex saving throws.
+-----
+__**One Ear**__
+**Hard of Hearing:** You take a –2 penalty on [[[Perception]]] checks and [[[Stealth]]] checks.
+-----
+__**Both Ears**__
+**Deaf:** You cannot learn the [[[Linguistics]]] skill. In addition, you have a 20% chance of spell failure when casting a spell with a verbal component.
+-----
+__**One Eye**__
+**One Eye:** You take an extra –1 penalty per range increment when using a ranged weapon.
+-----
+__**Finger(s)**__
+** Bad shot:** You take a –2 penalty on all ranged attacks.
+-----
+__**Misc. Internal Organs (Kidney, Lung, Spleen, Reproductive Organs, Etc.)**__
+**Bleeder:** You cannot stabilize while dying.
+**Frail:** You have 3 less hit points than normal.
+**Slow Healer:** With a full night’s rest, you only recover 1 hit point for every two character levels. Magical healing effects are also halved.
+**Weak Fortitude:** You take a –2 penalty on all Fortitude saving throws.
+-----
+__**Nose**__
