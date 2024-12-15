@@ -1,0 +1,77 @@
+title:Absinthian Hardwood
++ Absinthian Hardwood
+//Bizarre head-shaped fruit hangs from this twisted tree.//
+
+##purple|**Absinthian Hardwood (CR 10)**##
+Huge [[[plant]]]
+**Init** 13; **Senses** [[[low-light vision]]]; **Notice** 30
+##purple|**Defense**##
+ AC 22, touch 7, flat-footed 22
+ (-1 Dex, +15 natural, -2 size)
+ hp 142 (15d8+75)
+ Fort +14, Ref +6, Will +7
+ DR 10/slashing or bludgeoning; Immune plant immu
+nities
+ Offense
+ Speed 5 ft.
+ Melee 2 slams +18 (2d6+9)
+ Space 15 ft.; Reach 15 ft.
+ Special Attacks charm, corruption
+ Spells Known (CL 9th; concentration +12/+14 defen
+sive)
+   4th (4/day)—bloody claws, dispel magic
+   3rd (6/day)—cup of dust (F-DC 16), daylight, dominate 
+animal (W-DC 16), spike growth (R-DC 16)
+   2nd (6/day)—feast of ashes (F-DC 15), forest friend, 
+resist energy, share language
+   1st (6/day)—blend, bristle, charm animal (W-DC 14), 
+entangle (R-DC 14), longstrider
+   0th (at will)—create water, detect magic, detect poison,
+ guidance, know direction, light, mending, read magic
+ Statistics
+ Str 29, Dex 8, Con 20, Int 12, Wis 15, Cha 17
+ Base Atk +11; CMB +22 (+24 to sunder); CMD 31 (33
+ sunder; can’t be tripped)
+ Feats Combat Casting, Extend Spell, Lightning Reflexes, 
+Improved Initiative, Improved Sunder, Power Attack, 
+Scribe Scroll, Skill Focus (Stealth)
+ Skills Perception +20, Spellcraft +16, Stealth +15
+ Languages Sylvan, Treant
+ Ecology
+ Environment forest, jungle, ruins, urban
+ Organization solitary or grove (2-5), plus cult
+ Treasure double standard
+ Special Abilities
+ Charm (Su) Any creature that consumes more than
+ three pieces of an absinthian hardwood’s fruit within the
+ space of a week runs the risk of addiction (see below).
+ When charmed, the victim will seek out the hardwood,
+ take orders from it, and defend it against all foes. A
+ single tree can support the addiction of creatures equal
+ to twice its Hit Dice.
+ Corruption (Su) Long term addiction to the absinthian
+ fruit or liquor causes a creature’s moral alignment to shift
+ to evil.
+ Spells: An absinthian hardwood cast spells like a 9th
+ level oracle but draws its spells from the druid spell list.
+ Absinthian hardwoods grow throughout the forests and
+ jungles of the world. Whereever they grow, their fruit
+ ensures a cult of supplicants is always nearby to protect
+ them. As the cult grows, new trees are planted further
+ abroad to spread the influence of their bitter fruit even
+ farther. Naturally, sylvan creatures of good-alignments
+ and druids work to contain the corruption of this bitter
+ tree. Though the appearance of this macabre intelligent
+ plant and its fruit typically seems monstrous and repel
+lent, the skull-like fruit are sweet tasting and highly
+ addictive. The absinthian hardwood rarely uses its magic
+ in direct combat but instead tries to force other creatures
+ to succumb to its addictive fruit.
+ On Porphyra
+ It is said that within the central courtyard of every tem
+ple of the Candyman, an immense absinthian hardwood 
+grows. The faithful of the temple harvest its fruit and 
+distill a potent liquor that is used to strengthen the faith 
+of the timid and convert the unwilling.
+ Absinthian Fruit/Liquor
+ Type ingested; Addiction major, Fortitude DC 2
