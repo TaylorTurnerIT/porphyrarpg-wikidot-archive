@@ -1,5 +1,4 @@
 title:Absinthian Hardwood
-+ Absinthian Hardwood
 //Bizarre head-shaped fruit hangs from this twisted tree.//
 
 ##purple|**Absinthian Hardwood (CR 10)**##
@@ -21,21 +20,18 @@ Huge [[[plant]]]
    3rd (6/day)—[[[cup of dust]]] (F-DC 16), [[[daylight]]], [[[dominate animal]]] (W-DC 16), [[[spike growth]]] (R-DC 16)
    2nd (6/day)—[[[feast of ashes]]] (F-DC 15), [[[forest friend]]], [[[resist energy]]], [[[share language]]]
    1st (6/day)—[[[blend]]], [[[bristle]]], [[[charm animal]]] (W-DC 14), [[[entangle]]] (R-DC 14), [[[longstrider]]]
-   0th (at will)—[[[create water]]], detect magic, detect poison,
- guidance, know direction, light, mending, read magic
- Statistics
- Str 29, Dex 8, Con 20, Int 12, Wis 15, Cha 17
- Base Atk +11; CMB +22 (+24 to sunder); CMD 31 (33
- sunder; can’t be tripped)
- Feats Combat Casting, Extend Spell, Lightning Reflexes, 
-Improved Initiative, Improved Sunder, Power Attack, 
-Scribe Scroll, Skill Focus (Stealth)
- Skills Perception +20, Spellcraft +16, Stealth +15
- Languages Sylvan, Treant
- Ecology
- Environment forest, jungle, ruins, urban
- Organization solitary or grove (2-5), plus cult
- Treasure double standard
+   0th (at will)—[[[create water]]], [[[detect magic]]], [[[detect poison]]], [[[guidance]]], [[[know direction]]], [[[light]]], [[[mending]]], [[[read magic]]]
+##purple|**Statistics**##
+**Str** 29, **Dex** 8, **Con** 20, **Int** 12, **Wis** 15, **Cha** 17
+**Base Atk** +11; **CMB** +22; **CMD** 31 (can’t be tripped)
+**Combat Maneuvers** +4 sunder
+**Feats** [[[Combat Casting]]], [[[Extend Spell]]], [[[Lightning Reflexes]]], [[[Improved Initiative]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Scribe Scroll]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Perception]]] +20, [[[Spellcraft]]] +16, [[[Stealth]]] +15
+**Languages** Sylvan, Treant
+##purple|**Ecology**##
+**Environment** forest, jungle, ruins, urban
+**Organization** solitary or grove (2-5), plus cult
+**Treasure** double standard
  Special Abilities
  Charm (Su) Any creature that consumes more than
  three pieces of an absinthian hardwood’s fruit within the
