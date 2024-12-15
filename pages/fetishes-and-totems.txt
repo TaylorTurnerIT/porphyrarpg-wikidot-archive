@@ -98,3 +98,47 @@ __Sample Result__
 * **Mucus Cloud** x1—Fortitude DC: 13, range: 7 feet, duration: 7 rounds, special: it is not an aura, and in a fetish it can be used above water
 * **Slime** x1—Fortitude DC: 13, range: touch, 1d6 rounds to transform, Constitution reduced by 2, duration: 7 rounds, special: can be undone by [[[remove disease]]] or similar effects (the duration is too short to allow for the hit point damage and so it cannot be included)
 **Cost** 30% of 5,200 gp or 3,200 XP, taken from the rewards for defeating the aboleth
+
+##purple|**Assassin Vine Sash **##
+__Standard Rules__
+** Target** CR 3; **Treasure** incidental (cost will be determined in its XP)
+**Prerequisites** Must have previously seen an [[[assassin vine]]] use these abilities, or succeed at a DC 18 (constrict) or 28 (blindsight) [[[Knowledge]]] check, or have a suitable tome present during crafting 
+**Desired Abilities** (Primary) constrict; (Secondary) blindsight
+**Spellcraft** DC 8 (5 + CR 3)
+**Note** The camouflage ability relies on the plant-like appearance of the entire creature and grants a roll for a foe to notice the unusual vine instead of granting the assassin vine an inherent bonus to hide itself, so it cannot be harnessed effectively in a fetish.
+__Sample Results__
+**Sample Roll** 5th level wizard, 5 ranks in Spellcraft, +3 class skill, +2 Intelligence modifier + random roll of 20 = 30 (1 use of primary ability + 4 extra choices)
+**Chosen effects (based on the roll above)**
+* Blindsight x1—30 feet for 3 hours
+* Constrict x4—grapple: +6, damage (1d4+3), reach 5 feet
+**Cost** 50% of the 800 XP possible for the assassin vine
+
+##purple|**Lucky Halfling Foot**
+__Standard Rules__
+**Target** 8th level rogue, CR 8, **Treasure** standard 3,350 gp
+**Prerequisites** Must have previously seen a halfing use these abilities, or succeed at a DC 18 [[[Knowledge]]] check, or have a suitable tome present during crafting
+**Desired Abilities** (Primary) halfling luck; (Secondary) keen senses; (Tertiary) fearless
+**Spellcraft** DC 13
+**Note** The sure-footed trait might also be able to be imbued, with the GM’s permission, since it’s an inherent bonus to the halfling based on its race.
+__Sample Results__
+**Sample Roll** 8th level wizard, 8 ranks in Spellcraft, +3 class skill, +3 Intelligence modifier + random roll of 16 = 30 (1 use of primary ability + 3 extra choices)
+**Chosen effects (based on the roll above)**
+* Halfling Luck x3 — +1 racial bonus on all saving throws for 8 rounds.
+* Keen Senses x1 — +2 racial bonus on Perception checks for 8 rounds.
+**Cost** 40% of 4,800 XP or 3,350 gp, drained from the awards for defeating the halfling
+
+##purple|**(Adult) Silver Dragon Eye and Tooth Necklace**##
+__Standard Rules__
+**Target** CR 14, **Treasure** triple or 15,000 gp
+**Prerequisites** Must have previously seen a silver dragon use these abilities, or succeed at a DC 24 [[[Knowledge]]] check, or have a tome about silver dragons present during crafting
+**Desired Abilities** (Primary) immunity (acid, cold, or paralysis); (Secondary) fog vision.
+**Spellcraft** DC 19
+**Note** Crafter must be 7th level+ or DC increases by 5 for every point of CR above the crafter’s
+__Sample Result__
+**Sample Roll** 14th level wizard, 14 ranks in Spellcraft, +3 class skill, +4 Intelligence modifier + random roll of 17 = 38 (1 use of primary ability + 3 extra choices)
+**Chosen effects (based on the roll above)**
+* Fog Vision x1—range: 38 feet, duration: 14 hours
+* Immunity to Acid x1—range: self, duration: 14 rounds
+ * Immunity to Cold x1—range: self, duration: 14 rounds
+* Immunity to Paralysis x1—range: self, duration: 14 rounds
+**Cost** 40% of 15,000 gp or 38,400 XP, sapped from the awards for defeating the dragon
