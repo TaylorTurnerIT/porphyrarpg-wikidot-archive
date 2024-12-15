@@ -1,0 +1,10 @@
+title:Shrieking Missile
+**Shrieking Missile**
+Necromancy [negative energy]
+**Level** 5 [complex]
+**Casting Time** 1 standard action
+**Range** touch
+**Targets** missile touched
+**Duration** instantaneous
+
+You may cast this spell on any non-magical missile, be it sling stone, arrow, or trebuchet stone, binding it with nearby spirits who are drawn in by the flood of negative energy.  When fired, the missile screams with the cries of tortured souls as it flies through the air.  When it lands, it unleashes waves of fear that cause most enemies to break and flee.  The missile does damage as normal but in addition also creates an area effect of 10 ft./level radius levels.  Every creature in this area is affected as if by a [[[fear]]] spell.
