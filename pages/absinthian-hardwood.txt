@@ -6,27 +6,22 @@ title:Absinthian Hardwood
 Huge [[[plant]]]
 **Init** 13; **Senses** [[[low-light vision]]]; **Notice** 30
 ##purple|**Defense**##
- AC 22, touch 7, flat-footed 22
- (-1 Dex, +15 natural, -2 size)
- hp 142 (15d8+75)
- Fort +14, Ref +6, Will +7
- DR 10/slashing or bludgeoning; Immune plant immu
-nities
- Offense
- Speed 5 ft.
- Melee 2 slams +18 (2d6+9)
- Space 15 ft.; Reach 15 ft.
- Special Attacks charm, corruption
- Spells Known (CL 9th; concentration +12/+14 defen
-sive)
-   4th (4/day)—bloody claws, dispel magic
-   3rd (6/day)—cup of dust (F-DC 16), daylight, dominate 
-animal (W-DC 16), spike growth (R-DC 16)
-   2nd (6/day)—feast of ashes (F-DC 15), forest friend, 
-resist energy, share language
-   1st (6/day)—blend, bristle, charm animal (W-DC 14), 
-entangle (R-DC 14), longstrider
-   0th (at will)—create water, detect magic, detect poison,
+**AC** 22, flat-footed 22
+(-1 Dex, +15 natural, -2 size)
+**HP** 142 (15d8+75)
+**Fort** +14, **Ref** +6, **Will** +7
+**DR** 10/slashing or bludgeoning; **Immune** plant immunities
+##purple|**Offense**##
+**Speed** 5 ft.
+**Melee** 2 slams +18 (2d6+9)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** charm, corruption
+**Spells Known** (CL 9th; caster check +16)
+   4th (4/day)—[[[bloody claws]]], [[[dispel magic]]]
+   3rd (6/day)—[[[cup of dust]]] (F-DC 16), [[[daylight]]], [[[dominate animal]]] (W-DC 16), [[[spike growth]]] (R-DC 16)
+   2nd (6/day)—[[[feast of ashes]]] (F-DC 15), [[[forest friend]]], [[[resist energy]]], [[[share language]]]
+   1st (6/day)—[[[blend]]], [[[bristle]]], [[[charm animal]]] (W-DC 14), [[[entangle]]] (R-DC 14), [[[longstrider]]]
+   0th (at will)—[[[create water]]], detect magic, detect poison,
  guidance, know direction, light, mending, read magic
  Statistics
  Str 29, Dex 8, Con 20, Int 12, Wis 15, Cha 17
