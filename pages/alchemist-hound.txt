@@ -24,7 +24,7 @@ Medium [[[construct]]] ([[[clockwork]]])
 **Environment** any
 **Organization** solitary, pack (2-5)
 **Treasure** none
-##purple|**Special Abilities**
+##purple|**Special Abilities**##
 **Alchemist’s Cannon (Ex; acid; Con)** All hounds have an alchemist’s cannon built into them that can fire a line of fire or acid four times per day. 
 **Volatile (Ex; acid)** With their bubbling concoction of alchemical innards and the ammunition fuel for an alchemist’s cannon, hounds are potentially walking explosives. Whenever a hound is struck in melee combat, there is a 5% chance it detonates dealing 3d6 points of acid damage to all creatures within 5 ft. (no save). When destroyed, the chemical buffers and mechanisms keeping the alchemy in check stop working, and the hound explodes as above result in 1d3 rounds. 
 
