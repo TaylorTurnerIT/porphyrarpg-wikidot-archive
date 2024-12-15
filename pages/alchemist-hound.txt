@@ -1,0 +1,70 @@
+title:Alchemist Hound
+//A massive wolf composed of metal, wood, and glass clanks across the ground. Its cannon begins spewing fire.//
+
+##purple|**Alchemist Hound (CR 3)**##
+Medium [[[construct]]] ([[[clockwork]]])
+**Init** 15; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 12
+##purple|**Defense**##
+**AC** 17, flat-footed 14
+(+1 Dex, +2 dodge, +4 natural)
+**HP** 51 (2d10+40)
+**Fort** +0, **Ref** +3, **Will** +2
+**DR** 5/adamantine; **Defensive Abilites** hardy, **Immune** construct traits
+**Vulnerable** electricity; **Weakness** volatile
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** bite +4 (1d6+2 plus trip)
+**Special Attacks** alchemist cannon 4/day (25 ft. line; 3d6 acid or fire; R-DC 11)
+##purple|**Statistics**##
+ Str 14, Dex 12, Con —, Int —, Wis 14, Cha 1
+ Base Atk +2; CMB +4 (+8 trip); CMD 15 (19 vs. trip)
+ Feats Lightning ReflexesB, Improved InitiativeB
+ SQ swift reactions, winding
+ Ecology
+ Environment any
+ Organization solitary, pack (2-5)
+ Treasure none
+ Special Abilities
+ Alchemist’s Cannon (Ex) All hounds have an alche
+mist’s cannon built into them that can fire a line of fire 
+or acid four times per day. 
+Volatile (Ex) With their bubbling concoction of alchem
+ical innards and the ammunition fuel for an alchemist’s 
+cannon, hounds are potentially walking explosives. 
+Whenever a hound is struck in melee combat, there 
+is a 5% chance it detonates dealing 3d6 points of acid 
+damage to all creatures within 5 ft. (no save). When 
+destroyed, the chemical buffers and mechanisms keep
+ing the alchemy in check stop working, and the hound 
+explodes as above result in 1d3 rounds. 
+T
+ he ‘alchemist’s hound’ is a veritable walking alchemy 
+kit, a clockwork construct packed with as many bub
+bling glass flasks of chemicals as gears and pistons. It gets 
+its name from its quadrupedal, hunched appearance and 
+from the fact that creators with artistic pretensions often 
+craft alchemist’s hounds to look like great wolves.
+   Normally powered by an alchemechanical engine, 
+hounds are employed as guard constructs. The myriad 
+of alchemical devices mimic an advanced sense of smell 
+as well as powering the construct’s main weapon, an 
+alchemical cannon, the barrel of which juts out of the 
+hound’s gaping maw.  Alchemist’s hounds can under
+stand and obey orders in one language. They cannot 
+speak, though they can make mechanical growls and 
+snarls. Their combat programming means they usually 
+attempt to hose down as many attackers as possible with 
+their alchemical cannon until the intruders either flee or 
+die. If a hound is badly damaged it may try to retreat to 
+its owner for repairs, depending on its instructions.
+ Alchemist’s Hound
+ CL 12th; Price 18,375 gp
+ Construction
+ Requirements Craft Construct, geas/quest, flaming 
+sphere, creator must be at least 12th level; Cost 9,188 gp
+ On Porphyra
+ Do to their natural goblinoid fascination with fire, the 
+creation of the alchemist’s hound or at a minimum 
+the addition of the cannon is directly attributed to the 
+boggle technomancers of Havacord in the Clockwork 
+Lands.
