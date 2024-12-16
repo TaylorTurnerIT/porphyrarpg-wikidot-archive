@@ -1,5 +1,5 @@
 title:Amalgam
-//T his hulking brute is composed entirely of shifting stones. Its massive fists are caked with dried blood.//
+//This hulking brute is composed entirely of shifting stones. Its massive fists are caked with dried blood.//
 
 ##purple|**Amalgam (CR 16)**##
 Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
@@ -23,13 +23,10 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
    1/day—[[[flesh to stone]]] (F-DC 17), [[[transmute mud to rock]]]
 ##purple|**Statistics**##
 **Str** 36, **Dex** 7, **Con** 20, Int 10, Wis 10, Cha 12
- Base Atk +25; CMB +40 (+44 bull rush); CMD 48 (52 
-vs. bull rush)
- Feats Awesome Blow, Bull Rush Strike, Cleave, Cleaving 
-Finish, Critical Focus, Deadful Carnage, Furious Blows, 
-Great Cleave, Greater Bull Rush, Improved Bull Rush, 
-Power Attack, Skill Focus (Intimidate), Weapon Focus 
-(slam)
+**Base Atk** +25; **CMB** +40; **CMD** 48
+**Combat Manuevers** +4 awesome blow, bull rush
+**Feats** [[[Awesome Blow]]], [[[Bull Rush Strike]]], [[[Cleave]]], [[[Cleaving Finish]]], [[[Critical Focus]]], [[[Dreadful Carnage]]], [[[Furious Blows]]], [[[Great Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (slam)
+
  Skills Climb +41, Intimidate +35, Knowledge (geog
 raphy) +28, Knowledge (planes) +28, Knowledge (reli
 gion) +28, Stealth +18
