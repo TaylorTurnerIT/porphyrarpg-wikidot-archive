@@ -21,37 +21,16 @@ Large [[[outsider]]] ([[[native]]])
 **Str** 20, **Dex** 10, **Con** 18, **Int** 10, **Wis** 11, **Cha** 10
 **Base Atk** +9; **CMB** +15; **CMD** 25
 **Feats** [[[Altitude Affinity]]], [[[Endurance]]], [[[Rugged Northerner]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
-**Skills** 
+**Skills** [[[Deception]]] +12, [[[Knowledge]]] (geography) +12, [[[Perception]]] +12, [[[Spellcraft]]] +12, [[[Stealth]]] +8, [[[Survival]]] +12
+**Languages** Common, Ya’roo
+**SQ** shadow blend
+##purple|**Ecology**##
+**Environment** cold
+**Organization** solitary
+**Treasure** 2,600 gp
+##purple|**Special Abilities**##
+**Shadow Blend (Su)** During any conditions other than full daylight, an amortortok can disappear into the shadows, giving it total concealment. Artificial illumination, even a light or continual flame spell, does not negate this ability. A daylight spell will however.
 
-Appraise +12, Bluff +12, Knowledge (geography) 
-+12, Perception +15, Stealth +11, Survival +12
- Languages Common, Ya’roo
- SQ shadow blend
- Ecology
- Environment cold
- Organization solitary
- Treasure standard
- Special Abilities
- Shadow Blend (Su) During any conditions other than 
-full daylight, an amortortok can disappear into the shad
-ows, giving it total concealment. Artificial illumination, 
-even a light or continual flame spell, does not negate this 
-ability. A daylight spell will however.
- Amortortok are ancient beings that live in the cold 
-northern climates of the world. They are powerful 
-creatures cursed with dark energy for draining the life 
-from others, and blessed with preternatural sight into 
-the world beyond. Amortortok claim vast territories of 
-frozen waste as their lands and often leave bone fetishes 
-to mark their borders. The amortortok are creatures that 
-can be both a boon and bane to creatures they encoun
-ter. If their territories and being are treated with respect 
-they can be sources of information on the northern lands 
-and oracles of those things beyond their land. If disre
-spected, the amortortok will stalk the offenders from 
-the shadowy places of the north striking without warn
-ing and draining their life away. With discern location, 
-nothing can truly escape the multi-clawed reach of the 
-amortortok.
+ Amortortok are ancient beings that live in the cold northern climates of the world. They are powerful creatures cursed with dark energy for draining the life from others, and blessed with preternatural sight into the world beyond. Amortortok claim vast territories of frozen waste as their lands and often leave bone fetishes to mark their borders. The amortortok are creatures that can be both a boon and bane to creatures they encounter. If their territories and being are treated with respect they can be sources of information on the northern lands and oracles of those things beyond their land. If disrespected, the amortortok will stalk the offenders from the shadowy places of the north striking without warning and draining their life away. With discern location, nothing can truly escape the multi-clawed reach of the amortortok.
 
 Deep in the Yeti Wastes of the Northlands, to the northwest of Gulag Red, lay the lands of the amortortok. Once creatures of the Elemental Plane of Ice, these outsiders were cut off from the elemental planes during the NewGod Wars for failing to side with the Elemental Lords against the New Gods. The amortortok saw the coming defeat of the Elemental Lords and supported the ith’n ya’roo tribes of the Northlands in the conflict
