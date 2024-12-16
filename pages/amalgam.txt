@@ -12,18 +12,17 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 **DR** 15/porphyrite; **Immune** elemental traits
 **Vulnerable** spells
 ##purple|**Offense**##
- Speed 50 ft.
- Melee 2 slams +36 (4d8+19/19-20)
- Ranged rock +21 (2d10+13)
- Space 15 ft.; Reach 20 ft.
- Special Attacks crushing blow, powerful blows, rock 
-slide 1/day, stone vortex 3/day
- Spell-Like Abilities (CL 16th; concentration +17)
-   At-will—stone shape, stone tell
-   3/day—spike stones, wall of stone
-   1/day—flesh to stone (F-DC 17), transmute mud to rock
- Statistics
- Str 36, Dex 7, Con 20, Int 10, Wis 10, Cha 12
+**Speed** 50 ft.
+**Melee** 2 slams +36 (4d8+19/19-20)
+**Ranged** rock +21 (2d10+13)
+**Space** 15 ft.; **Reach** 20 ft.
+**Special Attacks** crushing blow, powerful blows, rock slide 1/day, stone vortex 3/day
+**Spell-Like Abilities (CL 16th; caster check +17)**
+   At-will—[[[stone shape]]], [[[stone tell]]]
+   3/day—[[[spike stones]]], [[[wall of stone]]]
+   1/day—[[[flesh to stone]]] (F-DC 17), [[[transmute mud to rock]]]
+##purple|**Statistics**##
+**Str** 36, **Dex** 7, **Con** 20, Int 10, Wis 10, Cha 12
  Base Atk +25; CMB +40 (+44 bull rush); CMD 48 (52 
 vs. bull rush)
  Feats Awesome Blow, Bull Rush Strike, Cleave, Cleaving 
