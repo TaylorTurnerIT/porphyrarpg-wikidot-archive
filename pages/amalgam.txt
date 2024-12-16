@@ -13,7 +13,7 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 **Vulnerable** spells
 ##purple|**Offense**##
 **Speed** 50 ft.
-**Melee** 2 slams +36 (4d8+19/19-20)
+**Melee** 2 slams +36 (4d8+19/17-20)
 **Ranged** rock +21 (2d10+13)
 **Space** 15 ft.; **Reach** 20 ft.
 **Special Attacks** crushing blow, powerful blows, rock slide 1/day, stone vortex 3/day
@@ -25,9 +25,10 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 **Str** 36, **Dex** 7, **Con** 20, Int 10, Wis 10, Cha 12
 **Base Atk** +25; **CMB** +40; **CMD** 48
 **Combat Manuevers** +4 awesome blow, bull rush
-**Feats** [[[Awesome Blow]]], [[[Bull Rush Strike]]], [[[Cleave]]], [[[Cleaving Finish]]], [[[Critical Focus]]], [[[Dreadful Carnage]]], [[[Furious Blows]]], [[[Great Cleave]]], [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (slam)
+**Feats** [[[Awesome Blow]]], [[[Bull Rush Strike]]], [[[Cleave]]], [[[Critical Focus]]], [[[Deadly Finish]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Critical]]] (slam), [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (slam)
+**Skills**
 
- Skills Climb +41, Intimidate +35, Knowledge (geog
+ Climb +41, Intimidate +35, Knowledge (geog
 raphy) +28, Knowledge (planes) +28, Knowledge (reli
 gion) +28, Stealth +18
  Languages Terran
