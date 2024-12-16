@@ -14,17 +14,16 @@ Large [[[outsider]]] ([[[native]]])
 **Speed** 30 ft.
 **Melee** 4 claws +13 (1d6+5 plus [[[grab]]] and [[[energy drain]]])
 **Space** 10 ft.; **Reach** 10 ft.
- Special Attacks energy drain (1 level, F-DC 14), rend 
-(2 claws, 1d6+7)
- Spell-Like Abilities (CL 7th; concentration +7)
-   1/day—discern location, greater scrying (W-DC 17), 
-vision 
-Statistics
- Str 20, Dex 10, Con 18, Int 10, Wis 11, Cha 10
- Base Atk +9; CMB +15; CMD 25
- Feats Altitude Affinity, Endurance, Rugged Northerner, 
-Skill Focus (Perception, Stealth)
- Skills Appraise +12, Bluff +12, Knowledge (geography) 
+**Special Attacks** [[[energy drain]]] (1 level, F-DC 14), [[[rend]]] (2 claws, 1d6+7)
+**Spell-Like Abilities (CL 9th; caster check +9)**
+   1/day—[[[discern location]]], [[[greater scrying]]] (W-DC 17), [[[vision]]]
+##purple|**Statistics**##
+**Str** 20, **Dex** 10, **Con** 18, **Int** 10, **Wis** 11, **Cha** 10
+**Base Atk** +9; **CMB** +15; **CMD** 25
+**Feats** [[[Altitude Affinity]]], [[[Endurance]]], [[[Rugged Northerner]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
+**Skills** 
+
+Appraise +12, Bluff +12, Knowledge (geography) 
 +12, Perception +15, Stealth +11, Survival +12
  Languages Common, Ya’roo
  SQ shadow blend
