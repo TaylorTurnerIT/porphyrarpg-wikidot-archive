@@ -26,41 +26,18 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 **Base Atk** +25; **CMB** +40; **CMD** 48
 **Combat Manuevers** +4 awesome blow, bull rush
 **Feats** [[[Awesome Blow]]], [[[Bull Rush Strike]]], [[[Cleave]]], [[[Critical Focus]]], [[[Deadly Finish]]], [[[Dreadful Carnage]]], [[[Furious Focus]]], [[[Improved Critical]]] (slam), [[[Improved Bull Rush]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Intimidate]]]), [[[Weapon Focus]]] (slam)
-**Skills**
+**Skills** [[[Athletics]]] +41, [[[Intimidate]]] +41, [[[Knowledge]]] (geography) +28, [[[Knowledge]]] (planes) +28, [[[Knowledge]]] (religion) +28, [[[Stealth]]] +18
+**Languages** Terran
+##purple|**Ecology**##
+**Environment** cold, desert, hills, mountains
+**Organization** solitary
+**Treasure** 25,000 gp
+##purple|**Special Abilities**
+**Crushing Blow (Ex; death; Str)** Once every four rounds, an amalgam may make a single slam attack against a foe smaller than it. If it hits the foe must make a Fortitude save (DC 35) or be killed or destroyed. If the save is made, the foe still suffers slam damage. 
+**Rock Slide (Ex; Con)** As a full round action, the amalgam literally throws itself at its enemies, creating a moving wall of massive stones that crushes and maims anyone within a 30 ft. long path that is 15 ft. wide directly in front of it for 12d12 points of bludgeoning damage. Targets may make a Reflex save (DC 27) for half damage. After performing a rock slide, the amalgam is staggered for 1d4 
+rounds. 
+**Stone Vortex (Su; Con)** Three times per day, an amalgam can create a vortex of swirling rocks and boulders around it. All creatures within 60 ft. suffer 6d12 points of bludgeoning damage and may make a Reflex save (DC 27) for half damage. 
 
- Climb +41, Intimidate +35, Knowledge (geog
-raphy) +28, Knowledge (planes) +28, Knowledge (reli
-gion) +28, Stealth +18
- Languages Terran
- Ecology
- Environment cold, desert, hills, mountains
- Organization solitary
- Treasure standard
- Special Abilities
- Crushing Blow (Ex) Once every four rounds, an amal
-gam may make a single slam attack against a foe smaller 
-than it. If it hits the foe must make a Fortitude save (DC 
-35) or be killed or destroyed. If the save is made, the foe 
-still suffers slam damage. The save DC is Strength-based.
- Rock Slide (Ex) As a full round action, the amalgam lit
-erally throws itself at its enemies, creating a moving wall 
-of massive stones that crushes and maims anyone within 
-a 30 ft. long path that is 15 ft. wide directly in front of 
-it for 12d12 points of bludgeoning damage. Targets may 
-make a Reflex save (DC 27) for half damage. After per
-forming a rock slide, the amalgam is staggered for 1d4 
-rounds. The save DC is Constitution-based.
- Stone Vortex (Su) Three times per day, an amalgam can 
-create a vortex of swirling rocks and boulders around it. 
-All creatures within 60 ft. suffer 6d12 points of blud
-geoning damage and may make a Reflex save (DC 27) 
-for half damage. The save DC is Constitution-based.
- In places where elemental conduits of earth bleed into 
-the Material Plane, amalgams are born from both el
-emental energy and material substance. They live and are 
-made from the rocks, mountains, and hills of the world. 
-At rest an amalgam is indistinguishable from a rocky 
-landscape, however if their domain is entered without 
-permission they are fearsome defenders of their territory.
+ In places where elemental conduits of earth bleed into the Material Plane, amalgams are born from both elemental energy and material substance. They live and are made from the rocks, mountains, and hills of the world. At rest an amalgam is indistinguishable from a rocky landscape, however if their domain is entered without permission they are fearsome defenders of their territory.
 
  Amalgams on Porphyra in the time before The Calling acted as enforcers within rebellious communities. Open civil unrest was easily quelled after a rioter or three was crushed by the amalgam’s fists.
