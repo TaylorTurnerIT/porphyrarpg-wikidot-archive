@@ -5,15 +5,14 @@ title:Angel Jelly
 Large [[[ooze]]] (planar)
 **Init** 8; **Senses** [[[blindsight]]] 60 ft., empathy 60 ft.; **Notice** 20
 **Aura** protective aura
-##purple|**Defense**
+##purple|**Defense**##
 **AC** 17, flat-footed 17; +4 deflection vs. the Horde
 (+8 natural, -1 size)
-**HP** 125 (10d8+70)
- Fort +8, Ref +3, Will +5
- DR 10/evil, bludgeoning; Immune acid, cold, ooze 
-traits, petrification, positive and negative energy; Resist 
-electricity 10, fire 10; SR 19
- Offense
+**HP** 115 (10d8+70)
+**Fort** +8, **Ref** +3, **Will** +5
+**DR** 10/hellstone, bludgeoning; **Immune** acid, cold, ooze traits, petrification, positive and negative energy; **Resist** 
+electricity 10, fire 10
+##purple|**Offense**##
  Speed 10 ft., fly 30 ft. (poor)
  Melee slam +11 (2d4+3 + 1d4 acid +1d4 positive en
 ergy)
