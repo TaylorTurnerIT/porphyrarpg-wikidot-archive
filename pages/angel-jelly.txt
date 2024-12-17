@@ -13,16 +13,14 @@ Large [[[ooze]]] (planar)
 **DR** 10/hellstone, bludgeoning; **Immune** acid, cold, ooze traits, petrification, positive and negative energy; **Resist** 
 electricity 10, fire 10
 ##purple|**Offense**##
- Speed 10 ft., fly 30 ft. (poor)
- Melee slam +11 (2d4+3 + 1d4 acid +1d4 positive en
-ergy)
- Space 10 ft.; Reach 5 ft.
+**Speed** 10 ft., fly 30 ft.
+**Melee** slam +11 (2d4+3 + 1d4 acid +1d4 positive energy)
+**Space** 10 ft.; **Reach** 5 ft.
  grapples upon it inflict 1d4 positive energy damage; evil 
 beings and undead suffer double damage from this posi
 tive energy.
- Special Attacks constrict (2d4 + 1d4 acid + 1d4 positive 
-energy)
- Spell-like Ability (CL 10th; concentration +10)
+**Special Attacks** constrict (2d4 + 1d4 acid + 1d4 positive energy)
+**Spell-like Ability (CL 10th; caster check +10)**
    Constant—detect good
  Statistics
  Str 16, Dex 10, Con 20, Int 10, Wis 10, Cha 10
