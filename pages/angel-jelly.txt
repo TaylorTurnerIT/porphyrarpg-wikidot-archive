@@ -4,11 +4,11 @@ title:Angel Jelly
 ##purple|**Angel Jelly (CR 8)**##
 Large [[[ooze]]] (planar)
 **Init** 8; **Senses** [[[blindsight]]] 60 ft., empathy 60 ft.; **Notice** 20
- Aura protective aura
- Defense
- AC 17, touch 10, flat-footed 17; +4 deflection vs. evil
- (+8 natural, -1 size)
- hp 125 (10d8+80)
+**Aura** protective aura
+##purple|**Defense**
+**AC** 17, flat-footed 17; +4 deflection vs. the Horde
+(+8 natural, -1 size)
+**HP** 125 (10d8+70)
  Fort +8, Ref +3, Will +5
  DR 10/evil, bludgeoning; Immune acid, cold, ooze 
 traits, petrification, positive and negative energy; Resist 
