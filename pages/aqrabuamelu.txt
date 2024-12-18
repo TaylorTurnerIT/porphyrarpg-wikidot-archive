@@ -10,19 +10,16 @@ Large [[[aberration]]]
 **HP** 127 (15d8+60)
 **Fort** +9, **Ref** +8, **Will** +13
 **Immune** poison
- Offense
- Speed 30 ft.
- Melee 2 claws +15 (1d6+5 plus poison), bite +15 
-(1d8+5 plus poison)
- Space 10 ft.; Reach 10 ft.
- Spell-Like Abilities (CL 15th; concentration +19)
-   At will—detect magic, mage hand, read magic
-   3/day—dimension door, quickened invisibility, fireball 
-(R-DC 17), mind thrust I (W-DC 15), minor image 
-(Wd-DC 16), spiritual weapon, web (R-DC 16)
-   1/day—animate dead, dispel magic, quickened levitate, 
-summon monster VI, telekinesis (W-DC 19), wall of stone 
-Statistics
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** 2 claws +15 (1d6+5 plus poison), bite +15 (1d8+5 plus poison)
+**Space** 10 ft.; **Reach** 10 ft.
+**Spell-Like Abilities (CL 15th; caster check +19)**
+At will—[[[detect magic]]], [[[mage hand]]], [[[read magic]]]
+3/day—[[[dimension door]]], quickened [[[invisibility]]], [[[fireball]]] (R-DC 17), [[[mind thrust I]]] (W-DC 15), [[[minor image]]] 
+(Wd-DC 16), [[[spiritual weapon]]], [[[web]]] (R-DC 16)
+1/day—[[[animate dead]]], [[[dispel magic]]], quickened [[[levitate]]], [[[summon monster VI]]], [[[telekinesis]]] (W-DC 19), [[[wall of stone]]] 
+##purple|**Statistics**##
  Str 20, Dex 17, Con 19, Int 21, Wis 15, Cha 19
  Base Atk +11; CMB +17; CMD 20 (32 vs. trip)
  Feats Brandish Magical Might, Focused Healing, Im
