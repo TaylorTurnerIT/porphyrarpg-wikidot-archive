@@ -24,39 +24,17 @@ At will—[[[detect magic]]], [[[mage hand]]], [[[read magic]]]
 **Base Atk** +11; **CMB** +17; **CMD** 20
 **Feats** [[[Brandish Magical Might]]], [[[Focused Healing]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power of the Name]]], [[[Quicken Spell-Like Ability]]] ([[[levitate]]], [[[invisibility]]]), [[[Sense the Unseen]]]
 **Skills** [[[Acrobatics]]] +21, [[[Athletics]]] +23, [[[Knowledge]]] (arcana) +23, [[[Knowledge]]] (dungeoneering) +18, [[[Perception]]] +20, [[[Profession]]] (alchemist) +23, [[[Spellcraft]]] +23, [[[Stealth]]] +17, [[[Survival]]] +21
- Languages Common, Aklo, Draconic, Manxic, Under
-common
- Ecology
- Environment underground
- Organization solitary, pair, or cabal (3–8)
- Treasure double
- Special Abilities
- Poison (Ex) Bite—injury; save F-DC 21; frequency 1/
- round for 6 rounds; effect 1d6 Constitution damage; cure 
-2 consecutive saves. The save DC is Constitution-based.
- Poison (Ex) Claws—injury; save F-DC 21; frequency 1/
- round for 6 rounds; effect 1d6 Strength damage; cure 2 
-consecutive saves. The save DC is Constitution-based.
- T
- hese pseudoarachnid beings are likely not native to the 
-Material Plane as we know it, conjectured by some as 
-hailing from the same reality as neh-thalggu, the dreaded 
-brain collectors.  Their powers do not follow any stan
-dard pattern of religious, magic or even psionic disci
-pline, dealing with control of time, space, magic and 
-energy in ways that make them formidable opponents 
-should they be crossed.  
-   Aqramuabelu, as they collectively refer to themselves, 
-are mission-oriented creatures that are always planning, 
-constructing and negotiating towards some goal.  They 
-do not seem to be interested in colonization, and are far 
-advanced past the desire to hunt and slay, though they 
-will eat whatever and whoever strikes their fancy at the 
-moment.  Their metabolisms seem to be slow enough 
-to get by with a cow-sized meal once a week or so.  
-Aqramuabelu do not like humanoids to any great degree, 
-f
- inding them avaricious and prone to acts of random 
-pointlessness for short term gain. 
+**Languages** Common, Aklo, Draconic, Manxic, Undercommon
+##purple|**Ecology**##
+**Environment** underground
+**Organization** solitary, pair, or cabal (3–8)
+**Treasure Value** 10,900 gp
+##purple|**Special Abilities**##
+**Poison (Ex; poison; Con)** Bite—injury; //save// F-DC 21; //frequency// 1/round for 6 rounds; //effect// 1d6 Constitution damage; //cure//2 consecutive saves.
+**Poison (Ex; poison; Con)** Claws—injury; //save// F-DC 21; //frequency// 1/round for 6 rounds; //effect// 1d6 Strength damage; //cure// 2 consecutive saves.
+
+These pseudoarachnid beings are likely not native to the Material Plane as we know it, conjectured by some as hailing from the same reality as neh-thalggu, the dreaded brain collectors.  Their powers do not follow any standard pattern of religious, magic or even psionic discipline, dealing with control of time, space, magic and energy in ways that make them formidable opponents should they be crossed.  
+
+   Aqramuabelu, as they collectively refer to themselves, are mission-oriented creatures that are always planning, constructing and negotiating towards some goal.  They do not seem to be interested in colonization, and are far advanced past the desire to hunt and slay, though they will eat whatever and whoever strikes their fancy at the moment.  Their metabolisms seem to be slow enough to get by with a cow-sized meal once a week or so.  Aqramuabelu do not like humanoids to any great degree, finding them avaricious and prone to acts of random pointlessness for short term gain. 
 
 The aqrabuamelu have come to Porphyra in small cabals, by means of dimension-traveling magic, to actively oppose and hinder the femanx race of the Advent Imperiax.  They are ancient enemies across time and space, and neither race speaks of the great schism that caused their mutual antipathy
