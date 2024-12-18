@@ -32,7 +32,7 @@ Constant—[[[detect creature]]] ([[[The Host]]])
 **Environment** any
 **Organization** solitary
 **Treasure** none
-##purple|**Special Abilities**
+##purple|**Special Abilities**##
 **Acid (Ex)** An angel jelly secretes a digestive acid that dissolves only flesh. Any melee attack deals acid damage.
 **Empathy (Su)** Angel jellies can detect feelings and intentions in a manner similar to the spell [[[detect creature]]]; this is the basic test they use to sense whether something is food or not. Communicating with an angel jelly, such as it is, is accomplished by emotions only, and cannot convey complicated information.
 **Positive Energy (Su)** An angel jelly emits a palpable glow like silver candlelight, and melee attacks and grapples upon it inflict 1d4 positive energy damage; members of [[[The Horde]]], [[[The Disorder]]] and undead suffer double damage from this positive energy.
