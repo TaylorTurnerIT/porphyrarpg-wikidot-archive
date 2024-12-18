@@ -23,11 +23,7 @@ At will—[[[detect magic]]], [[[mage hand]]], [[[read magic]]]
 **Str** 20, **Dex** 17, **Con** 19, **Int** 21, **Wis** 15, **Cha** 19
 **Base Atk** +11; **CMB** +17; **CMD** 20
 **Feats** [[[Brandish Magical Might]]], [[[Focused Healing]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power of the Name]]], [[[Quicken Spell-Like Ability]]] ([[[levitate]]], [[[invisibility]]]), [[[Sense the Unseen]]]
- 
-Skills Acrobatics +21, Climb +23, Craft (alchemy) +18, 
-Knowledge (arcana) +18, Knowledge (dungeoneering) 
-+18, Perception +20,  Spellcraft +23, Stealth +21, Sur
-vival +21; Racial Modifiers +4 Stealth
+**Skills** [[[Acrobatics]]] +21, [[[Athletics]]] +23, [[[Knowledge]]] (arcana) +23, [[[Knowledge]]] (dungeoneering) +18, [[[Perception]]] +20, [[[Profession]]] (alchemist) +23, [[[Spellcraft]]] +23, [[[Stealth]]] +17, [[[Survival]]] +21
  Languages Common, Aklo, Draconic, Manxic, Under
 common
  Ecology
