@@ -1,29 +1,26 @@
 title:Arborgeist
 //Shadowy and incorporeal, this horribly charred treant is contorted in agony. Sickly, blue-green flame sheathes its barren limbs and appendages with a deathly green radiance.//
 
-##purple|**Arborgeist (CR 14)**
+##purple|**Arborgeist (CR 14)**##
 Huge [[[undead]]] ([[[incorporeal]]])
 **Init** 13; **Senses** [[[lifesense]]]; **Notice** 43
- Aura cold flame (20 ft.; 2d6 cold)
- Defense
- AC 10, touch 10, flat-footed 10
- (+3 deflection, -1 Dex, -2 size) 
-hp 130 (20d8+40)
- Fort +11, Ref +7, Will +18
- Defensive Abilities incorporeal, channel resistance +4; 
-Immune undead traits
- Weakness arborgeist weaknesses, fire
- Offense
- Speed 30 ft. 
-Melee 2 incorporeal touches +13 (2d8/19-20 plus 2d6 
-cold plus 1d3 Wisdom drain [W-DC 23; negates])
- Space 15 ft.; Reach 15 ft.
- Special Attacks burning howl, horrific appearance (W
-DC 23)
- Spell-Like Abilities (CL 14th; concentration +17)
-   At-will—tree stride
-   3/day—command plants (W-DC 17)
- Statistics
+**Aura** cold flame (20 ft.; 2d6 cold)
+##purple|**Defense**##
+**AC** 10, flat-footed 10
+(+3 deflection, -1 Dex, -2 size) 
+**HP** 150 (20d8+60)
+**Fort** +9, **Ref** +7, **Will** +18
+**Defensive Abilities** incorporeal, channel resistance +4; **Immune** undead traits
+**Weakness** arborgeist weaknesses, fire
+##purple|**Offense**##
+**Speed** 30 ft. 
+**Melee** 2 incorporeal touches +17 (2d8/19-20 plus 2d6 cold plus 1d3 Wisdom drain [W-DC 23; negates])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** burning howl, horrific appearance (W-DC 23)
+**Spell-Like Abilities (CL 14th; caster check +17)**
+   At-will—[[[tree stride]]]
+   3/day—[[[command plants]]] (W-DC 17)
+##purple|**Statistics**##
  Str —, Dex 8, Con —, Int 17, Wis 18, Cha 17
  Base Atk +15; CMB +14; CMD 24
  Feats Blind-Fight, Critical Focus, Great Fortitude, Im
