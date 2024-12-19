@@ -10,65 +10,32 @@ Huge [[[undead]]] ([[[incorporeal]]])
 (+3 deflection, -1 Dex, -2 size) 
 **HP** 150 (20d8+60)
 **Fort** +9, **Ref** +7, **Will** +18
-**Defensive Abilities** incorporeal, channel resistance +4; **Immune** undead traits
+**Defensive Abilities** incorporeal, channel resistance +3; **Immune** undead traits
 **Weakness** arborgeist weaknesses, fire
 ##purple|**Offense**##
 **Speed** 30 ft. 
-**Melee** 2 incorporeal touches +17 (2d8/19-20 plus 2d6 cold plus 1d3 Wisdom drain [W-DC 23; negates])
+**Melee** 2 incorporeal touches +17 (2d8/17-20 plus 2d6 cold plus 1d3 Wisdom drain [W-DC 23; negates])
 **Space** 15 ft.; **Reach** 15 ft.
 **Special Attacks** burning howl, horrific appearance (W-DC 23)
 **Spell-Like Abilities (CL 14th; caster check +17)**
    At-will—[[[tree stride]]]
    3/day—[[[command plants]]] (W-DC 17)
 ##purple|**Statistics**##
- Str —, Dex 8, Con —, Int 17, Wis 18, Cha 17
- Base Atk +15; CMB +14; CMD 24
- Feats Blind-Fight, Critical Focus, Great Fortitude, Im
-proved Critical (incorporeal touch), Improved Initiative, 
-Iron Will, Lightning Reflexes, Sickening Critical, Skill 
-Focus (Perception), Weapon Focus (incorporeal touch)
- Skills Intimidate +26, Perception +33, Stealth +14, 
-Survival +27
- Languages Common, Treant
- Ecology
- Environment forest, jungle
- Organization solitary, pair, brood (3-6)
- Treasure none
- Special Abilities
- Burning Howl (Su) At the instant of its final destruc
-tion, the arborgeist graphically relives its fiery death, 
-prompting it to unleash a burst of intense fire. All 
-creatures within 20 feet immediately burst into flame, 
-sustaining 6d6 points of fire damage, although a Reflex 
-save (DC 23) reduces the damage to half. Creatures that 
-fail the saving throw continue to burn, taking 1d6 points 
-of fire damage each round, until the creature extinguish
-es the flames or dies trying. The save DC is Charisma
-based.
- Commune with Nature (Su) Arborgeists acquire 
-knowledge as though continuously under the effect of a 
-commune with nature spell. This ability affects an area of 
-10 miles.
- Horrific Appearance (Su) Creatures that succumb to 
-the arborgeist’s horrific appearance suffer 1d3 points of 
-Strength, Dexterity, and Constitution damage.
- Weaknesses Despite their great power, arborgeists pos
-sess certain limitations, most notably their fear of fire 
-prevents them from entering an area with a fire (camp 
-f
- ire, forest fire, etc.). Similarly, if strongly presented with 
-an open fire source, like a torch or burning brand, they 
-recoil in terror. These things do not harm the arborgeist; 
-they merely keep it at bay. Despite their incorporeal na
-ture, they cannot fly and also remain in contact with the 
-ground. However, they can pass through solid objects 
-and sink into the earth at will. Lastly, arborgeists never 
-venture from the confines of the forest that spawned 
-them. Because they died as a result of fire, arborgeists 
-primarily haunt woods rather than vibrant forests. 
-Regardless of size, the woods act as its eternal prison, 
-and nothing short of destruction or divine intervention 
-pardons them from their fate.
+**Str** —, **Dex** 8, **Con** —, **Int** 17, **Wis** 18, **Cha** 17
+**Base Atk** +15; **CMB** +14; **CMD** 24
+**Feats** [[[Blind-Fight]]], [[[Critical Focus]]], [[[Improved Critical]]] (incorporeal touch), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Sickening Critical]]], [[[Skill Focus]]] ([[[Intimidate]]], [[[Perception]]]), [[[Weapon Focus]]] (incorporeal touch)
+**Skills** [[[Intimidate]]] +32, [[[Perception]]] +33, [[[Stealth]]] +14, [[[Survival]]] +27
+**Languages** Common, Treant
+##purple|**Ecology**##
+**Environment** forest, jungle
+**Organization** solitary, pair, brood (3-6)
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Burning Howl (Su; fire; Cha)** At the instant of its final destruction, the arborgeist graphically relives its fiery death, prompting it to unleash a burst of intense fire. All creatures within 20 feet immediately burst into flame, sustaining 6d6 points of fire damage, although a Reflex save (DC 23) reduces the damage to half. Creatures that fail the saving throw continue to burn, taking 1d6 points of fire damage each round, until the creature extinguishes the flames or dies trying.
+**Commune with Nature (Su)** Arborgeists acquire knowledge as though continuously under the effect of a [[[commune with nature]]] spell. This ability affects an area of 10 miles.
+**Horrific Appearance (Su)** Creatures that succumb to the arborgeist’s horrific appearance suffer 1d3 points of Strength, Dexterity, and Constitution damage.
+**Weaknesses** Despite their great power, arborgeists possess certain limitations, most notably their fear of fire prevents them from entering an area with a fire (camp fire, forest fire, etc.). Similarly, if strongly presented with an open fire source, like a torch or burning brand, they recoil in terror. These things do not harm the arborgeist; they merely keep it at bay. Despite their incorporeal nature, they cannot fly and also remain in contact with the ground. However, they can pass through solid objects and sink into the earth at will. Lastly, arborgeists never venture from the confines of the forest that spawned them. Because they died as a result of fire, arborgeists 
+primarily haunt woods rather than vibrant forests. Regardless of size, the woods act as its eternal prison, and nothing short of destruction or divine intervention pardons them from their fate.
 
  When a treant meets a gruesome end at the hands of fire and great evil, the pain and horror of this fate sometimes proves too intense for the benign spirit to find rest even in death. The treant’s soul becomes twisted and corrupted, returning as a terrible spirit of vengeance known as an arborgeist. While bearing a consuming hatred for the living, arborgeists still fondly remember their former love of trees. They exclusively dwell deep in the burnt remnants of wooded areas, guarding their fellow trees and venting their wrath upon any living thing that threatens their groves.
 
