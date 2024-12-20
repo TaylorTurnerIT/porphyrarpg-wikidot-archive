@@ -14,14 +14,11 @@ Gargantuan [[[magical beast]]]
 ##purple|**Offense**##
 **Speed** 40 ft., swim 40 ft.
 **Melee** bite +28/+28/+23/+23 (8d6+15) 
-Space 20 ft. Reach 20 ft.
- Special Attacks desolate gaze (30 ft.; W-DC 28), dis
-eased breath (20 ft. cone; F-DC 30), trample (8d6+15; 
-R-DC 31)
- Spell-Like Abilities (CL 22nd; concentration +27)
-   Constant—true seeing
-   3/day—animate dead, cause fear (W-DC 16), death 
-knell (W-DC 17), death ward, dispel good, protection from 
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** desolate gaze (30 ft.; W-DC 28), diseased breath (20 ft. cone; F-DC 30), trample (8d6+15; R-DC 31)
+**Spell-Like Abilities (CL 22nd; caster check +27)**
+   Constant—[[[true seeing]]]
+   3/day—[[[animate dead]]], [[[cause fear]]] (W-DC 16), [[[death knell]]] (W-DC 17), [[[death ward]]], dispel good, protection from 
 good, unholy blight (W-DC 19)
    1/day—blasphemy (W-DC 22), create greater undead, 
 create undead, destruction (F-DC 21), magic circle against 
