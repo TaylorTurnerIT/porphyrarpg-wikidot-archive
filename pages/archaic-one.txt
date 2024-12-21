@@ -9,7 +9,7 @@ Gargantuan [[[magical beast]]]
 **AC** 37, flat-footed 37; **SR** 42
  (-3 Dex, +34 natural, -4 size)
 **HP** 319 (22d10+198)
-**Fort** +22, **Ref** +12, **Will** +17
+**Fort** +24, **Ref** +12, **Will** +17
 **DR** 15/epic; **Immune** disease, fear, poison; **Resist** acid 20, cold 20, electricity 15, fire 15
 ##purple|**Offense**##
 **Speed** 40 ft., swim 40 ft.
@@ -23,72 +23,23 @@ Gargantuan [[[magical beast]]]
 ##purple|**Statistics**##
 **Str** 30, **Dex** 5, **Con** 29, **Int** 23, **Wis** 31, **Cha** 21
 **Base Atk** +22; **CMB** +36; **CMD** 43
-**Feats** [[[Ability Focus]]] (desolate gaze), [[[Antagonize]]], [[[Blind-Fight]]], [[[Diehard]]], [[[Endurance]]], [[[Fast Healer]]], [[[Flanking Foil]]], [[[Improved Blind-Fight]]], [[[Lightning Reflexes]]], [[[Lunge]]]
- Skills Appraise +28, Intimidate +27, Knowledge (ar
-cana) +28, Knowledge (history) +28, Knowledge (reli
-gion) +28, Perception +32, Sense Motive +40, Swim +43 
-; Racial Modifiers +8 Sense Motive
- Languages Aquan, Common, Draconic, Giant, Sylvan, 
-Terran
- SQ immortal boredom 
-Ecology
- Environment marsh
- Organization solitary
- Treasure triple
- Special Abilities
- Deathly Presence (Ex) The body and soul of an ar
-chaic one are so unwholesome that its very presence is 
-poisonous to the environment. Within 200 ft. of the 
-archaic one, no natural healing is possible and all spells 
-and effects with the healing descriptor restore only half 
-the indicated amount of hit points; all morale bonuses 
-gained from any source stop working. Any liv¬ing be
-ing in the area ages one day for every hour spent in the 
-archaic one’s deathly presence. 
-Desolate Gaze (Su) Any living, intelligent creature 
-meeting the abysmally dull gaze of an archaic one must 
-succeed at a Will save (DC 28) or be affected as per a 
-crushing despair spell at caster level 22nd. If the save 
-succeeds, the creature cannot be affected by the same ar
-chaic one’s desolate gaze for the next 24 hours. The save 
-DC is Charisma-based.
- Diseased Breath (Ex) As a standard action, an archaic 
-one can breathe a 20 ft. cone of noxious gas. Any crea
-ture within this cone must succeed at a Fortitude save 
-(DC 30) or become nauseated for 2d6 rounds. This is a 
-disease-effect with a Constitution-based save.
- Immortal Boredom (Ex) An archaic one has lived and 
-seen so much it is hardly impressed by anything. An 
-archaic one gains a +8 racial bonus on all Will saves and 
-Sense Motive checks. Also, all Intimidate checks made 
-against an archaic one suffer a –8 circumstance penalty.
- Archaic ones are unimaginably old giant turtle-like be
-ings whose timeless lifespans and excessive knowledge 
-have led them to ultimate madness. Their existences have 
-been so long and dull that all zest for life, all hope and 
-all goodness have been purged from their being, leaving 
-only a hateful, wretched thing in place of their formerly 
-wise souls. Their appearance reflects this sickness; an 
-extremely aged and grey shell, covering the endless 
-wrinkles of a dry, parched colorless reptilian skin, com
-pleted by a horribly weathered head whose glassy eyes do 
-not show the slightest hint of compassion, sensitivity or 
-concern of any kind.  The location of their lairs often has 
-some significance to some ancient site where an event 
-happened or knowledge was kept, but no archaic one 
-cares any longer for the reason or event of its placement.
-   An archaic one enters combat with the same passive 
-indifference it applies to everything else. It would require 
-a world-shattering incident to stir an archaic one to ac
-tion and a party of hostile adventurers hardly qualifies. 
-T
- hus, most archaic ones simply wait for the adventurers 
-to expend themselves against their natural defenses. In 
-— 17 — 
-most cases, not even certain death can force an archaic 
-one to flee or fight, but it may perhaps be pushed to 
-use its magical abilities and breath weapon for a bit of 
-amusement.
+**Feats** [[[Ability Focus]]] (desolate gaze), [[[Antagonize]]], [[[Blind-Fight]]], [[[Diehard]]], [[[Endurance]]], [[[Fast Healer]]], [[[Flanking Foil]]], [[[Great Fortitude]]], [[[Lightning Reflexes]]], [[[Lunge]]]
+**Skills** [[[Athletics]]] +35, [[[Intimidate]]] +32, [[[Knowledge]]] (arcana) +28, [[[Knowledge]]] (history) +28, [[[Knowledge]]] (religion) +28, [[[Perception]]] +35, [[[Sense Motive]]] +35, [[[Survival]]] +35
+**Languages** Aquan, Common, Draconic, Giant, Sylvan, Terran
+**SQ** immortal boredom 
+##purple|**Ecology**##
+**Environment** marsh
+**Organization** solitary
+**Treasure Value** 123,000 gp
+##purple|**Special Abilities**##
+**Deathly Presence (Ex)** The body and soul of an archaic one are so unwholesome that its very presence is poisonous to the environment. Within 200 ft. of the archaic one, no natural healing is possible and all spells and effects with the healing descriptor restore only half the indicated amount of hit points; all morale bonuses gained from any source stop working. Any living being in the area ages one day for every hour spent in the archaic one’s deathly presence. 
+**Desolate Gaze (Su; emotion; Cha)** Any living, intelligent creature meeting the abysmally dull gaze of an archaic one must succeed at a Will save (DC 28) or be affected as per a [[[crushing despair]]] spell at caster level 22nd. If the save succeeds, the creature cannot be affected by the same archaic one’s desolate gaze for the next 24 hours.
+**Diseased Breath (Ex; disease; Con)** As a standard action, an archaic one can breathe a 20 ft. cone of noxious gas. Any creature within this cone must succeed at a Fortitude save (DC 30) or become nauseated for 2d6 rounds. 
+**Immortal Boredom (Ex)** An archaic one has lived and seen so much it is hardly impressed by anything. An archaic one gains a +8 racial bonus on all Will saves and [[[Sense Motive]]] checks. Also, all [[[Intimidate]]] checks made against an archaic one suffer a –8 circumstance penalty.
+
+ Archaic ones are unimaginably old giant turtle-like beings whose timeless lifespans and excessive knowledge have led them to ultimate madness. Their existences have been so long and dull that all zest for life, all hope and all goodness have been purged from their being, leaving only a hateful, wretched thing in place of their formerly wise souls. Their appearance reflects this sickness; an extremely aged and grey shell, covering the endless wrinkles of a dry, parched colorless reptilian skin, completed by a horribly weathered head whose glassy eyes do not show the slightest hint of compassion, sensitivity or concern of any kind.  The location of their lairs often has some significance to some ancient site where an event happened or knowledge was kept, but no archaic one cares any longer for the reason or event of its placement.
+
+   An archaic one enters combat with the same passive indifference it applies to everything else. It would require a world-shattering incident to stir an archaic one to action and a party of hostile adventurers hardly qualifies. Thus, most archaic ones simply wait for the adventurers to expend themselves against their natural defenses. In most cases, not even certain death can force an archaic one to flee or fight, but it may perhaps be pushed to use its magical abilities and breath weapon for a bit of amusement.
  
 The archaic ones were originally brought into being by Atum, the First, the Self-Created, as overseers of certain aspects of the primeval, burgeoning world of Porphyra.  Surpassed and made obsolete by the ambitious race of sphinxes who took over Atum’s works after His leaving, the archaic ones began a lethargic, endless decline into their current wicked, debased forms.  They exist in many lost corners of the planet, where sentient beings seldom go.
 
