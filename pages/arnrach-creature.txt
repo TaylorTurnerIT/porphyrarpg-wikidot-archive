@@ -1,0 +1,38 @@
+title:Arnrach Creature
+Aranea are natural arcane spellcasters, and sometimes they come into conflict with each other over matters of honor, property, or territory. Averse to outright slaying of their own kind, the victors in these mage battles often cast feeblemind on the loser and drive them away. These nearly-mindless aranea naturally gravitate to places where monstrous spiders or scorpions make their lairs, and sometimes crossbreeds occur. The result of these matings are called arnrach, monstrous spiders or scorpions with superior intelligence and a few magical powers. 
+
+   Arnrach are hunters and use their limited intelligence and magic to improve further upon their already keen hunting prowess. They are unconcerned with morality or other issues of civilized creatures and don’t consider themselves any different than other monstrous vermin. For example, arnrach have been seen performing typical territorial and mating posturing with common monstrous spiders.
+
+##purple|**Appearance Changes**##
+An arnrach spider resembles an arachnid of its size except for a small hump on its back. The mandibles and small legs near the head are larger than normal and have tiny delicate digits capable of manipulating small objects. 
+
+**Creating an Arnrach**
+ “Arnrach” is a template that can be added onto any vermin (often spiders or scorpions) from Small to Huge size (referred to hereafter as the “base creature”). An arnrach uses all the base creature’s statistics and special abilities except as noted here.
+
+**CR:** Base creature +1
+
+**Type:** The creature’s type changes to magical beast. Do not recalculate the creature’s Hit Dice, base attack bonus, or saves. Unlike a monstrous spider, an arnrach is not mindless, and it gains skill points and feats normally.
+
+**Armor Class:** Increase natural armor by +2.
+
+**Special Attacks:** An arnrach retains all of the special attacks of the base creature and gains the following:
+* **Spell-Like Abilities (Cha):** 1/day—[[[alarm]]], [[[ghost sound]]], [[[silent image]]], [[[true strike]]]. Effective caster level by hit dice. 
+
+An arnrach uses its illusion spell-like abilities to confuse or distract its prey (usually by making the sounds of a predator in the oppo
+site direction, or blocking an exit with an illusory wall. It uses [[[alarm]]] to alert it to potential prey and true strike on its first attack on a creature. Its low intelligence limits its creativity when using illusions, and the results are rarely good enough to fool an intelligent observer.
+
+**Special Qualities:** An arnrach has an Intelligence score, and therefore is no longer mindless or immune to mind effects. It otherwise retains all of the special qualities of the base creature and gains the following: 
+* **Camouflage (Su):** Though it cannot change shape like its aranea parent, an arnrach can change the color and texture of its body, allowing it to blend with its surroundings. An arnrach gains a +8 racial bonus to [[[Stealth]]] checks when using this ability, which operates continuously and does not require an action to activate.
+
+**Abilities:** Raise to Int 3 (minimum), Cha 10 (minimum)
+
+**Skills:** Unlike common vermin, an arnrach has an Intelligence score, and therefore has skill points equal to 2 + Intelligence modifier, Class skills are the skills of the base creature, or as a magical beast  if the base creature has no class skills.
+
+**Feats:** As with skills, an arnrach has feats based on its Hit Dice, even though the base creature may not. Most choose [[[Improved Initiative]]] and [[[Iron Will]]].
+-----
+##purple|**Sample Arnrach**##
+This sample uses the cave scorpion as its base creature.
+
+[[module ListPages category="*" order="title" perPage="250" tags="arnach" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
