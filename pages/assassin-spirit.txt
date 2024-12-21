@@ -24,12 +24,12 @@ Medium [[[undead]]] ([[[incorporeal]]])
 **Environment** urban
 **Organization** solitary, or murder (2-5)
 **Treasure Value** 800 gp
-##purple|**Special Abilities**
+##purple|**Special Abilities**##
 **Poison Critical (Su)** On a successful critical hit with the assassin spirit’s incorporeal shortsword, the creature is subjected to an essence poison.
 **Essence Poison (Su; poison; Cha)** incorporeal shortsword-critical hit; save Will DC 13; frequency 1/round for 4 rounds; effect 
 1d3 Cha*; cure 1 save
 
-> * any creature reduced to 0 Charisma from essence poison becomes incorporeal permanently. 
+> @@*@@ any creature reduced to 0 Charisma from essence poison becomes incorporeal permanently. 
 
 When an assassin or contract killer dies and is barred from the afterlife their unclean soul continues to haunt the world as an assassin spirit. Though unharmed by the light of day, they tend to lurk in the darkness of alleys or basements until night falls. Once darkness covers the city, assassin spirits will rise from their lairs and stalk solitary prey throughout the night. If an assassin spirit kills its prey with no one to bear witness it is able to render its victim’s head incorporeal and add it to the collection of heads it holds within it robes. In life the assassin or contract killer always exchanged their murderous services for payment and that tradition continues in their afterlife as well. They will accept specific contracts from necromancers and mediums who contact them for work. Additionally, they are able to take loot from those they kill in a way that cannot be explained by any that have studied them. The lair of an assassin spirit is often filled with corporeal loot that they would seemingly be unable to gather themselves.
 
