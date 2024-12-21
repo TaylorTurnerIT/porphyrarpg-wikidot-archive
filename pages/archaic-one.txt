@@ -19,12 +19,9 @@ Gargantuan [[[magical beast]]]
 **Spell-Like Abilities (CL 22nd; caster check +27)**
    Constant—[[[true seeing]]]
    3/day—[[[animate dead]]], [[[cause fear]]] (W-DC 16), [[[death knell]]] (W-DC 17), [[[death ward]]], [[[dispel outsider]]], [[[protection from outsiders]]], [[[unholy blight]]] (W-DC 19)
-   1/day—blasphemy (W-DC 22), create greater undead, 
-create undead, destruction (F-DC 21), magic circle against 
-good, slay living (F-DC 20), summon monster IX (evil 
-only), unholy aura, wail of the banshee (F-DC 24)
- Statistics
- Str 30, Dex 5, Con 29, Int 23, Wis 31, Cha 21
+   1/day—[[[blasphemy]]] (W-DC 22), [[[create greater undead]]], [[[create undead]]], [[[destruction]]] (F-DC 21), [[[magic circle against outsiders]]], [[[slay living]]] (F-DC 20), [[[summon monster IX]]], [[[unholy aura]]], [[[wail of the banshee]]] (F-DC 24)
+##purple|**Statistics**##
+**Str** 30, **Dex** 5, **Con** 29, **Int** 23, **Wis** 31, **Cha** 21
  Base Atk +22; CMB +36; CMD 43 (47 vs. trip)
  Feats Ability Focus (desolate gaze), Antagonize, Blind
 Fight, Diehard, Endurance, Fast Healer, Flanking Foil, 
