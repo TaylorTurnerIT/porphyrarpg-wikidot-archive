@@ -22,10 +22,8 @@ Gargantuan [[[magical beast]]]
    1/day—[[[damnation]]] (W-DC 22), [[[create greater undead]]], [[[create undead]]], [[[destruction]]] (F-DC 21), [[[magic circle against outsiders]]], [[[slay living]]] (F-DC 20), [[[summon monster IX]]], [[[unholy aura]]], [[[wail of the banshee]]] (F-DC 24)
 ##purple|**Statistics**##
 **Str** 30, **Dex** 5, **Con** 29, **Int** 23, **Wis** 31, **Cha** 21
- Base Atk +22; CMB +36; CMD 43 (47 vs. trip)
- Feats Ability Focus (desolate gaze), Antagonize, Blind
-Fight, Diehard, Endurance, Fast Healer, Flanking Foil, 
-Improved Blind-Fight, Lightning Reflexes, Lunge
+**Base Atk** +22; **CMB** +36; **CMD** 43
+**Feats** [[[Ability Focus]]] (desolate gaze), [[[Antagonize]]], [[[Blind-Fight]]], [[[Diehard]]], [[[Endurance]]], [[[Fast Healer]]], [[[Flanking Foil]]], [[[Improved Blind-Fight]]], [[[Lightning Reflexes]]], [[[Lunge]]]
  Skills Appraise +28, Intimidate +27, Knowledge (ar
 cana) +28, Knowledge (history) +28, Knowledge (reli
 gion) +28, Perception +32, Sense Motive +40, Swim +43 
