@@ -19,21 +19,14 @@ Tiny [[[monstrous humanoid]]]
 **Base Atk** +1; **CMB** +3; **CMD** 11
 **Feats** [[[Toughness]]]
 **Skills** [[[Athletics]]] +2, [[[Perception]]] +4, [[[Stealth]]] +16, [[[Survival]]] +4
-**Languages* Terran; [[[animalspeech]]] (scorpions)
+**Languages** Terran; [[[animalspeech]]] (scorpions)
 **SQ** [[[sound mimicry]]] (animals), [[[poison use]]]
- eColoGY
- environment mountains
- organization pair, hunting party (3-8), band (11-30 plus 100% noncom
-batants plus 3-6 ghost scorpions, 2-5 rangers of 2-4th level and 1-3 druids 
-5
-of 2-5th level)
- Treasure standard (spear, longbow, 2 doses ghost scorpion poison, other 
-treasure)
- SPeCial aBiliTieS
- Poison Use (ex) Nimerigar are skilled in the use of poison and never risk 
-accidentally poisoning themselves.  Nimerigar keep ghost scorpions in pits 
-and harvest their poison-ghost scorpion poison; 
-Ghost Scorpion Poison: injury; save Fort DC 13; frequency 1/round for 4 
-rounds; effect 1 Str damage; cure 1 save
+##purple|**Ecology**##
+**Environment** mountains
+**Organization** pair, hunting party (3-8), band (11-30 plus 100% noncombatants plus 3-6 ghost scorpions, 2-5 rangers of 2-4th level and 1-3 druids of 2-5th level)
+**Treasure Value** npc Gear (spear, longbow, 2 doses ghost scorpion poison; 25 gp) 
+##purple|**Special Abilities**##
+**Poison Use (Ex)** Nimerigar are skilled in the use of poison and never risk accidentally poisoning themselves.  Nimerigar keep ghost scorpions in pits and harvest their poison-ghost scorpion poison; 
+**Ghost Scorpion Poison:** injury; save F-DC 13; frequency 1/round for 4 rounds; effect 1 Str damage; cure 1 save
 
  Territorial and rather xenophobic, the aggressive race known colloquially as cavelings (or nimerigar, in their own tongue) stake out large ranges in high desert mountains, living tribally in dry caves in groups of upwards of 50 individuals.  They hunt anything and everything in their territory, up to and including mountain lions, and their leaders can be identified by their lionskins, as they ride on scorpion-back to patrol their range.  Their enthusiastic use of poisoned arrows and spears means that prospectors and travelers had best stay away, or carefully negotiate with the proud little warriors in their own dialect of earth creatures.
