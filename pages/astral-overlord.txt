@@ -2,24 +2,21 @@ title:Astral Overlord (Barzakh-tei)
 //This alien being has an arrogant mien, bearing heavy armor and weapons crackling with energy. Its head is a multi-eyed pyramid, and it moves on a myriad of tentacles.//
 
 ##purple|**Astral Overlord (CR 12)**##
-Medium [[[monstrous humanoid]]] ([[[barzakh]]], [[[planar]]], [[[psionic]]])
- Init +3; Senses all-around vision, darkvision 60 ft., 
-detect psionics; Perception +24
- Defense
- AC 28, touch 17, flat-footed 25
- (+11 armor, +4 deflection, +3 Dex)
- hp 187 (18d10+88)
- Fort +15, Ref +9, Will +14
- Defensive Abilities thaumivore; Immune flanking
- Offense
- Speed 20 ft. (40 ft. without armor)
- Melee +3 shocking burst heavy flail +23/+18/+13/+8 
-(1d10+5/19-20 plus 1d6 electricity)
- Ranged energy blast +21 touch (6d8 electricity; 3 spell 
-levels)
- Psi-Like Abilities (CL 18th; concentration +22)
-   Constant—detect psionics
- Powers Known (CL 12th; concentration +16); 150 pp
+Medium [[[monstrous humanoid]]] ([[[astral-masters|barzakh]]], [[[planar]]], [[[psionic]]])
+**Init** 13; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[detect psionics]]]; **Notice** 34
+##purple|**Defense**##
+**AC** 28, flat-footed 25
+(+11 armor, +4 deflection, +3 Dex)
+**HP** 185 (18d10+86)
+**Fort** +15, **Ref** +9, **Will** +12; **ACP** -5
+**Defensive Abilities** thaumivore; **Immune** flanking
+##purple|**Offense**##
+**Speed** 20 ft. (40 ft. without armor)
+**Melee** //+3 shocking burst heavy flail// +23/+23/+18/+18 (1d10+5/19-20 plus 1d6 electricity)
+**Ranged** energy blast +22 (6d8 electricity; 3 spell levels)
+**Psi-Like Abilities (CL 18th; manifester check +22)**
+   Constant—[[[detect psionics]]]
+**Powers Known (CL 12th; manifester check +16); 150 pp**
    6th—banishA (W-DC 20), fuse fleshA (F-DC 20), repo
 sitionA, temporal accelerationA
    5th—baleful teleport (F-DC 19), planar travel, psycho
@@ -39,7 +36,7 @@ unearthly terrorA (W-DC 14)
  Str 14, Dex 16, Con 18, Int 18, Wis 16, Cha 18 
 Base Atk +18; CMB +20; CMD 33
  Feats Aligned Attack, Autonomous, Deep Focus, Deep 
-Impact, Greater Psionic Endowment, Inquisitor, Psionic 
+Impact, Inquisitor, Iron Will, Psionic 
 Body, Psionic Endowment, Psionic Weapon
  Skills Autohypnosis +28, Craft (vehicles) +25, Intimi
 date +25, Knowledge (planes) +25, Knowledge (psion
