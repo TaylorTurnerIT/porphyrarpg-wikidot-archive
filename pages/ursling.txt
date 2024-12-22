@@ -3,23 +3,21 @@ title:Ursling
 
 ##purple|**Ursling (CR 1/2)**##
 Tiny [[[monstrous humanoid]]]
-
- init +4; Senses darkvision 60 ft., scent; Perception +4
- 8
-DeFeNSe
- aC 18, touch 14, flat-footed 14 
+**Init** 14; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 14
+##purple|**Defense**##
+**AC** 18, flat-footed 14 
 (+4 Dex, +2 natural, +2 size)
- hp 5 (1d10)
- Fort +0, Ref +6, Will +3
- oFFeNSe
- Speed 20 ft., climb 20 ft.
- Melee spear +1 (1d3-2)
- Ranged sling +5 (1d2-2) or bolas (1d2-2) plus trip
+**HP** 5 (1d10)
+**Fort** +0, **Ref** +6, **Will** +3
+##purple|**Offense**##
+**Speed** 20 ft., climb 20 ft.
+**Melee** spear +1 (1d3-2)
+**Ranged** sling +5 (1d2-2) or bolas (1d2-2) plus trip
  Space 2 ½ feet; Reach 0 ft.
  STaTiSTiCS
  Str 6, Dex 18, Con 10, int 8, Wis 12, Cha 12
  Base atk +1; CMB -1; CMD 7
- Feats Weapon Finesse
+**Feats** [[[Weapon Finesse]]]
  Skills Climb +6, Perception +4, Stealth +17, Survival +5 (+9 in forests); 
 Racial Modifiers  +4 Stealth, +4 Survival in forests
  languages Sylvan
