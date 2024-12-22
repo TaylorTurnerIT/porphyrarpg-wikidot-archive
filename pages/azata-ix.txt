@@ -21,9 +21,9 @@ Spell-Like Abilities (CL 16th; caster check +22)
 
 
 **Spells Known (CL16th; caster check +22)**
-8th (3/day)-
-7th (5/day)-[[[banishment]]]
-6th (7/day)-[[[greater dispel magic]]]
+8th (3/day)-[[[euphoric tranquility]]] (-/W-DC 24)
+7th (5/day)-[[[banishment]]], [[[unshakable zeal]]], [[[waves of ecstacy]]] (W-DC 23)
+6th (7/day)-[[[greater dispel magic]]], [[[greater heroism]]], [[[programmed image]]] (Wd-DC 22), [[[veil]]] (W-DC 22)
 5th (7/day)-[[[flame strike]]]
 4th (7/day)-[[[remove curse]]]
 3rd (7/day)-[[[magic circle against outsiders]]]
@@ -31,7 +31,7 @@ Spell-Like Abilities (CL 16th; caster check +22)
 1st (7/day)-[[[rally]]]
 0th (at will)-
 
-16th	9	5	5	4	4	4	3	2	1
+16th	9	5	5	4	4	4	
 
  Spells Known (CL 16th; concentration +22)
    6th (2/day)—euphoric tranquility, permanent image 
