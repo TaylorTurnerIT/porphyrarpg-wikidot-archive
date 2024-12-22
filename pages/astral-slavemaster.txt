@@ -8,7 +8,7 @@ Medium [[[monstrous humanoid]]] ([[[astral-masters|barzakh]]], [[[planar]]], [[[
 **AC** 22, flat-footed 21
 (+8 armor, +1 Dex +3 natural)
 **HP** 93 (10d10+38)
-**Fort** +10, **Ref** +8, **Will** +4
+**Fort** +10, **Ref** +4, **Will** +4; -4 ACP
 **Defensive Abilities** thaumivore; **Immune** flanking
 ##purple|**Offense**##
 **Speed** 30 ft. (40 ft. without armor)
@@ -25,28 +25,14 @@ Medium [[[monstrous humanoid]]] ([[[astral-masters|barzakh]]], [[[planar]]], [[[
    1st—[[[catfall]]]^^A^^, [[[control flames]]]^^A^^, [[[control object]]]^^A^^, [[[energy ray]]]^^A^^, [[[force screen]]]^^A^^
    0th—[[[energy splash]]], [[[far hand]]], [[[telekinetic punch]]]
 ##purple|**Statistics**##
-Str 17, Dex 12, Con 16, Int 14, Wis 12, Cha 15
- Base Atk +10; CMB +13; CMD 24
- Feats Combat Manifestation, Deep Focus, Psionic Body, 
-Psionic Weapon, Weapon Focus (nine-section whip)
- Skills Autohypnosis +14, Intimidate +15, Knowledge 
-(planes) +15, Perception +14, Spellcraft +15, Survival 
-+14; ACP -4
- Language 2 additional
- Gear +2 chainmail, +1 shock nine-section whip, potion of 
-cure serious wounds, other treasure
- — 24 — 
-Special Abilities
- Psionics Astral slavemasters are able to access psion pow
-ers and those from the psychokinesis discipline.
- Weakening Whip Astral slavemasters use a specially 
-designed +1 shock nine-section whip as their primary 
-weapon. In the hands of outsiders or members of anoth
-er caste it acts normally but in the hands of a barzakh
-hai it gains additional properties. The astral slavemaster 
-can attack any foe within 20 ft. of itself and they do not 
-draw attacks of opportunity when doing so. Addition
-ally, the whip as deals 1d2 points of Wis damage when 
-wielded by the barzakh-hai.
+**Str** 17, **Dex** 12, **Con** 16, **Int** 14, **Wis** 12, **Cha** 15
+**Base Atk** +10; **CMB** +13; **CMD** 24
+**Feats** [[[Combat Manifestation]]], [[[Deep Focus]]], [[[Psionic Body]]], [[[Psionic Weapon]]], [[[Weapon Focus]]] (nine-section whip)
+**Skills** [[[Autohypnosis]]] +14, [[[Intimidate]]] +16, [[[Knowledge]]] (planes) +15, [[[Perception]]] +14, [[[Spellcraft]]] +15, [[[Survival ]]] +14; **ACP** -4
+**Language** Abyssal, Common, Infernal, 2 additional
+**Gear** //+2 chainmail//, //+1 [[[shock]]] nine-section whip, potion of cure serious wounds, other treasure
+##purple|**Special Abilities**##
+**Psionics** Astral slavemasters are able to access psion powers and those from the psychokinesis discipline.
+**Weakening Whip** Astral slavemasters use a specially designed +1 shock nine-section whip as their primary weapon. In the hands of outsiders or members of another caste it acts normally but in the hands of a barzakhhai it gains additional properties. The astral slavemaster can attack any foe within 20 ft. of itself and they do not draw attacks of opportunity when doing so. Additionally, the whip as deals 1d2 points of Wis damage when wielded by the barzakh-hai.
 
  Astral slavemasters are the leaders of small bands of their lesser psionic brethren, and rule them with merciless cruelty.  They are experts at the use of energy manipulation and intimidation. They lead on behalf of the upper caste of barzakh-tei, the astral overlords.  It is said that lesser barzakh are transmogrified into slavemasters after absorbing a certain amount of magical or psionic energy.
