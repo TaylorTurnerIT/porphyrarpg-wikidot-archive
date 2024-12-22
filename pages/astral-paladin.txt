@@ -1,0 +1,65 @@
+title:Astral Paladin
+//A resplendent elf stands before you in full armor. Its form is translucent as though not quite in tune with this plane.//
+
+##purple|**Astral Paladin (CR 8)**##
+Medium [[[outsider]]] ([[[The Host]]], [[[incorporeal]]])
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 24
+##purple|**Defense**##
+**AC** 16, flat-footed 13
+ (+3 deflection, +3 Dex)
+**HP** 84 (8d10+40)
+**Fort** +7, **Ref** +9, **Will** +9; +3 vs. The Horde
+**Defensive Abilities** incorporeal
+##purple|**Offense**##
+**Speed** fly 60 ft.
+**Melee** incorporeal longsword +11 (1d8/19-20 plus disruption)
+**Special Attacks** channel positive energy 8/day (4d6; W-DC 19), smite (The Horde) 3/day (+3 to hit, +8 damage)
+**Spell-Like Abilities (CL 8th; caster check +11)**
+   constant—[[[detect creatures]]] (The Horde) (3 rounds), [[[death ward]]]
+##purple|**Statistics**##
+ Str —, Dex 16, Con 21, Int 15, Wis 16, Cha 17
+ Base Atk +8; CMB +8; CMD 21
+ Feats Channel Smite, Elemental Channel, Extra Chan
+nel, Improved Channel
+ Skills Diplomacy +14, Knowledge (planes) +14, Knowl
+edge (religion) +14, Perception +14, Sense Motive +14, 
+Stealth +14
+ SQ change shape (humanoid or meadowlark; polymorph)
+ Languages Celestial, Common
+ Ecology
+ Environment planes (Realms Between)
+ Organization solitary or pair
+ Treasure standard
+ Special Abilities
+ Disruption (Su) An undead struck by the astral pala
+din’s incorporeal longsword must make a Will save DC 
+17 or be destroyed. The save DC is Charisma-based.
+ Astral paladins are mysterious beings from the planes 
+of Good devoted to fighting the scourge of incorporeal 
+undead. They roam the planes (especially the Material 
+Plane) bent on destroying those who refuse death or 
+who have been enslaved in living death. They consider 
+themselves defenders of living creatures threatened by 
+evil, and are easily persuaded to take the side of good 
+creatures. 
+   In their natural form, astral paladins are incorporeal 
+beings who assume a recognizably humanoid shape. 
+T
+ hey look very much like handsome warriors in full 
+armor, except that they are entirely ethereal in nature. 
+T
+ heir form glows with silvery luminescence, surrounding 
+them with a nimbus of light. Their voices are hushed, yet 
+clear, like a stage whisper.
+   Astral paladins can change shape and assume corpo
+real form, remaining inconspicuous while they patrol 
+the planes. Those who have encountered astral paladins 
+often describe an old man or a passing meadowlark 
+disappearing in a flash of light and a radiant being of 
+indefinite shape appearing to aid them.
+ On Porphyra
+ Astral paladins are thought to be servants of Aleria as 
+they often take the form of a meadowlark. Within the 
+Lands of Porphyra, astral paladins are also known to 
+hunt down remnant forces of the Elemental Lords that 
+were defeated during the NewGod Wars
