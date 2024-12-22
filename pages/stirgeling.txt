@@ -1,0 +1,42 @@
+title:Stirgeling
+//This stunted, scrawny creature looks somewhat human- except for its bug-eyed face and misshapen wings sticking out of its rag-layered clothing.//
+
+**Stirgeling (CR 1/2)**
+Tiny [[[monstrous humanoid]]]
+**Init** +4; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 14
+##purple|**Defense**##
+**AC** 17, flat-footed 13 
+(+1 armor, +4 Dex, +2 size)
+**HP** 8 (1d10+3)
+**Fort** +1, **Ref** +6, **Will** +3
+**Immune** disease
+##purple|**Offense**##
+**Speed** 20 ft., fly 10 
+**Melee** spear +0 (1d4-3) or touch +7 (attach)
+**Ranged** spear +5 (1d4-3)
+**Space** 2 ½ feet; **Reach** 0 ft.
+**Special Attacks** [[[blood drain]]]
+##purple|**Statistics**##
+ Str 5, Dex 18, Con 12, int 6, Wis 12, Cha 8
+ Base atk +1; CMB +2 (+10 grapple when attached); CMD 9
+ Feats Toughness
+ Skills Fly +8, Stealth +13, Survival +5
+ languages Common
+ eColoGY
+ environment any
+ organization solitary, pair, colony (3-6)
+ Treasure standard (quilted armor, spear, other treasure)
+ SPeCial aBiliTieS
+ attach (ex) When a stirgeling hits on a touch attack, it grabs hold of the 
+target with all limbs, hungrily grappling its prey.  The stirgeling loses its 
+Dexterity, and has an AC of 13, using strangely-shaped teeth  to bite and 
+suck.  A stirgeling has a +8 racial bonus to maintain its grapple on a foe 
+once its attached. An attached stirgeling can be struck with a weapon or 
+grappled itself- it its prey manages to win a grapple check or Escape Artist 
+check against it, the stirgeling is removed.
+ Blood Drain (ex) A stirgeling drains blood at the end of its turn if it is 
+attached to a foe, inflicting 1 point of Constitution damage.  Once a stir
+geling has dealt 6 points Constitution damage, it detaches, sated, allowing a 
+fellow to feed if the target is not already dead.
+
+ A tragic accident of a race, stirgelings are the result of generations of predation of the magical beast upon swamp-dwelling humanoids, causing some children to be born stunted, and resembling a stirge.  They mature quickly and flee normal society to congregate with small groups of their own, attempting to live like other humanoids, but only able to consume blood.  If they can down a meal with weapons, all the better, as they know that grappling humanoids and larger creatures can be dangerous.  They develop misshapen wings at adulthood, fit only for lifting themselves into trees or on top of buildings.
