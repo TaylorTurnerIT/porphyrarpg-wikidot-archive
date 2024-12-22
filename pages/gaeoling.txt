@@ -1,0 +1,35 @@
+title:Gaeoling
+//Where you thought a humble lump of dirt once sat is now a bright eyed little furred humanoid, chattering at you in a strange language.//
+
+##purple|**Gaeoling (CR ½)**##
+Tiny [[[monstrous humanoid]]]
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 19
+##purple|**Defense**##
+**AC** 16, flat-footed 13 
+(+3 Dex, +1 natural, +2 size)
+**HP** 6 (1d10+1)
+**Fort** +1, **Ref** +5, **Will** +4
+##purple|**Offense**##
+**Speed** 20 ft., burrow 10 ft.
+**Melee** bite +0 (1d3-3)
+**Space** 2 ½ feet; **Reach** 0 ft.
+**Special Attack** dirt spray (R-DC 13)
+**Spell-Like Ability (CL 1st; caster check +1)**
+   1/day—[[[expeditious excavation]]] (R-DC 11)
+##purple|**Statistics**##
+**Str** 4, **Dex** 16, **Con** 12, **Int** 6, **Wis** 14, **Cha** 10
+**Base Atk** +1; **CMB** +2; **CMD** 8
+**Feats** [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Perception]]] +9, [[[Survival]]] +6
+**Languages** Terran
+**SQ** freeze, holey ground
+##purple|**Ecology**##
+**Environment** forests, underground
+**Organization** solitary, pair, patrol (3-6) or colony (10-100 plus 50% chance of a 3rd level cleric or sorcerer)
+**Treasure** 130 gp
+##purple|**Special Abilities**##
+**Dirt Spray (Ex; earth; Dex)** A gaeoling can dig up an accurate jet of dirt into an enemy’s eyes, blinding them for one round if they fail a DC 13 Reflex save. 
+**Freeze (Ex)** A gaeoling can take 20 to appear as a lump of dirt when within 20 ft. of the main colony above ground, or within the colony tunnels.
+**Holey Ground (Ex)** The ground that the main colony is located on counts as difficult terrain to move across, and most large animal riders must make a DC 20 [[[Ride]]] check or be thrown for 1d6 nonlethal damage.
+
+ A curious race, seemingly raised from animal intelligence by some magical force, the gaeolings have only been observed by civilized society in the past few decades.  Living mostly subterranean lives, little is known about them, but they have made tentative attempts to trade nuggets of precious minerals in frontier towns, for metal tools and food. They are not a particularly aggressive race, being hunted by many enemies, but they use the earth itself to defend themselves, as evidenced by a small group of gaeolings literally burying an ogre alive, chittering their defiance as it screamed within the earth.  As with the rodent race they apparently sprang from, they are not popular with ranchers and farmers.
