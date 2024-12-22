@@ -1,0 +1,63 @@
+title:Astral Overlord (Barzakh-tei)
+//This alien being has an arrogant mien, bearing heavy armor and weapons crackling with energy. Its head is a multi-eyed pyramid, and it moves on a myriad of tentacles.//
+
+##purple|**Astral Overlord (CR 12)**##
+Medium [[[monstrous humanoid]]] ([[[barzakh]]], [[[planar]]], [[[psionic]]])
+ Init +3; Senses all-around vision, darkvision 60 ft., 
+detect psionics; Perception +24
+ Defense
+ AC 28, touch 17, flat-footed 25
+ (+11 armor, +4 deflection, +3 Dex)
+ hp 187 (18d10+88)
+ Fort +15, Ref +9, Will +14
+ Defensive Abilities thaumivore; Immune flanking
+ Offense
+ Speed 20 ft. (40 ft. without armor)
+ Melee +3 shocking burst heavy flail +23/+18/+13/+8 
+(1d10+5/19-20 plus 1d6 electricity)
+ Ranged energy blast +21 touch (6d8 electricity; 3 spell 
+levels)
+ Psi-Like Abilities (CL 18th; concentration +22)
+   Constant—detect psionics
+ Powers Known (CL 12th; concentration +16); 150 pp
+   6th—banishA (W-DC 20), fuse fleshA (F-DC 20), repo
+sitionA, temporal accelerationA
+   5th—baleful teleport (F-DC 19), planar travel, psycho
+portA, psychoport trigger
+   4th—death urge (W-DC 18), expulsion (W-DC 18), 
+f
+ light, wrench 
+   3rd—astral caravan, delayed responseA (W-DC 17), 
+dispel psionics, time hopA (W-DC 17)
+   2nd—body equilibrium, dimension swapA, gravitational 
+wellA (R-DC 16), id insinuationA (W-DC 16)
+   1st—astral traveler, burstA, crystal shardA, detect telepor
+tationA, entangling ectoplasmA
+   0th—distract (W-DC 14), telepathic lashA (W-DC 14), 
+unearthly terrorA (W-DC 14)
+ Statistics
+ Str 14, Dex 16, Con 18, Int 18, Wis 16, Cha 18 
+Base Atk +18; CMB +20; CMD 33
+ Feats Aligned Attack, Autonomous, Deep Focus, Deep 
+Impact, Greater Psionic Endowment, Inquisitor, Psionic 
+Body, Psionic Endowment, Psionic Weapon
+ Skills Autohypnosis +28, Craft (vehicles) +25, Intimi
+date +25, Knowledge (planes) +25, Knowledge (psion
+ics) +29, Profession (planar navigator) +21, Sense Motive 
++24, Perception +24; ACP -5
+ Languages any 4 additional
+ SQ planeskiff captain
+ Gear +2 full plate, +3 shocking burst heavy flail, ring of 
+protection +4; other gear
+ Special Abilities 
+Planeskiff Captain (Su) Through a psionic process, 
+astral overlords can mentally pilot special craft called 
+planeskiffs, which are equivalent to a keelboat which can 
+travel through the astral or ethereal plane as if under sail, 
+and can fly in material dimensions as though propelled 
+by a current.  Planeskiffs are typically armed with a bal
+lista.  An astral noble can use planar travel on all occu
+pants of the planeskiff regardless of their willingness.
+**Psionics** Astral noble are able to access psion powers and those from the psychoportation discipline.
+
+The upper caste of the barzakh race are the powerful astral overlords, dangerous megalomaniacs that pilot the planeskiffs that lead invasions on unsuspecting cultures all through the multiverse.  Whereas lesser barzakh can compete to evolve into astral slavemasters, barzakh overlords are a breed unto themselves, and callously use the lives of their underlings to achieve their goals.  When not leading invasions, astral overlords plot and plan in their electric sphere homes in the astral plane, manipulating species with dire psionics and making deals with evil alien races to extend their domination over physical worlds.
