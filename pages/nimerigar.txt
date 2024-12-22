@@ -1,0 +1,41 @@
+title:Nimerigar
+//This stocky little humanoid has brick-red skin, crude clothing made of straw, and a businesslike bow, which it is pointing meaningfully in your direction.//
+
+##purple|**Nimerigar (CR 1/2)**##
+Tiny [[[monstrous humanoid]]]
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 14
+ DeFeNSe
+ aC 18, touch 16, flat-footed 14 
+(+4 Dex, +2 natural, +2 size)
+ hp 9 (1d10+4)
+ Fort +1, Ref  +6, Will +2
+ oFFeNSe
+ Speed 20 ft., climb 20 ft.
+ Melee spear +1 (1d4-2 plus poison)
+ Ranged longbow +7 (1d4-2 plus poison)
+ Space 2 ½ feet; Reach 0 ft.
+ STaTiSTiCS
+ Str 6, Dex 18, Con 12, int 11, Wis 10, Cha 8
+ Base atk +1; CMB +3; CMD 11
+ Feats Toughness
+ Skills Climb +10, Perception +4, Stealth +16, Survival +8; Racial Modi
+f
+ iers +4 Survival
+ languages Terran, speak with scorpions
+ SQ sound mimicry (animals), poison use
+ eColoGY
+ environment mountains
+ organization pair, hunting party (3-8), band (11-30 plus 100% noncom
+batants plus 3-6 ghost scorpions, 2-5 rangers of 2-4th level and 1-3 druids 
+5
+of 2-5th level)
+ Treasure standard (spear, longbow, 2 doses ghost scorpion poison, other 
+treasure)
+ SPeCial aBiliTieS
+ Poison Use (ex) Nimerigar are skilled in the use of poison and never risk 
+accidentally poisoning themselves.  Nimerigar keep ghost scorpions in pits 
+and harvest their poison-ghost scorpion poison; 
+Ghost Scorpion Poison: injury; save Fort DC 13; frequency 1/round for 4 
+rounds; effect 1 Str damage; cure 1 save
+
+ Territorial and rather xenophobic, the aggressive race known colloquially as cavelings (or nimerigar, in their own tongue) stake out large ranges in high desert mountains, living tribally in dry caves in groups of upwards of 50 individuals.  They hunt anything and everything in their territory, up to and including mountain lions, and their leaders can be identified by their lionskins, as they ride on scorpion-back to patrol their range.  Their enthusiastic use of poisoned arrows and spears means that prospectors and travelers had best stay away, or carefully negotiate with the proud little warriors in their own dialect of earth creatures.
