@@ -22,13 +22,11 @@ Tiny [[[monstrous humanoid]]]
 **Str** 6, **Dex** 19, **Con** 12, **Int** 12, **Wis** 10, **Cha** 6
 **Base Atk** +2; **CMB** +4; **CMD** 12
 **Feats** [[[Throw Anything]]]^^B^^, [[[Weapon Finesse]]]
- Skills Appraise +3, Climb +11, Perception +5, Stealth +21, Swim +11; 
-Racial Modifiers +4 Stealth
- languages Common, Halfling
- eColoGY
- environment aquatic, marsh
- organization solitary, pair, family (3-6), clan (6-20 plus 50% noncomba
-tants plus 2-4 rogues of 2-4th level and 1 witch of 2-4th level)
- Treasure standard (leather armor, other treasure)
+**Skills** [[[Athletics]]] +3, [[[Knowledge]]] (geography) +6, [[[Knowledge]]] (local) +6, [[[Perception]]] +5, [[[Stealth]]] +17 
+**Languages** Common, Halfling
+##purple|**Ecology**##
+**Environment**  aquatic, marsh
+**Organization** solitary, pair, family (3-6), clan (6-20 plus 50% noncombatants plus 2-4 rogues of 2-4th level and 1 witch of 2-4th level)
+**Treasure Value** leather armor; 120 gp
 
 Mirelings are thought to be descendants of a lost clan of halflings that fell prey to an evil greed, warping their bodies and minds.  They inhabit damp holes in loathesome marshes or remote riverbanks, and dream of taking the pretty things of others, as they scavenge the nearby areas for food such as birds’ eggs, fish and grubs.  They do have customs and society vaguely reminiscent of ‘normal’ halflings, and defer in all things to the matriarch of each small clan, who promises riches if they cater to her whims.  Mirelings tend to disdain weapons, though they will grab anything nearby if forced to fight those whose precious goods they steal.
