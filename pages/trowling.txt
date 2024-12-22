@@ -2,15 +2,14 @@ title:Trowling
 //This ugly little being has green skin, mismatched fangs and random tufts of coarse hair. It does wear patched clothes and carry an axe as big as its two-foot tall self, though.//
 
 ##purple|**Trowling (CR 1)**##
- CE Tiny monstrous humanoid
- 7
-init +4; Senses darkvision 60 ft., scent; Perception +3
- DeFeNSe
- aC 18, touch 14, flat-footed 14 
+Tiny [[[monstrous humanoid]]]
+**Init** 14; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 13
+##purple|**Defense**##
+**AC** 18, flat-footed 14 
 (+4 Dex, +2 natural, +2 size)
- hp 10 (1d10+5); regeneration 5 (acid or fire)
- Fort +1, Ref +6, Will +2
- oFFeNSe
+**HP** 9 (1d10+4); **regeneration** 5 (acid or fire)
+**Fort** +2, **Ref** +6, **Will** +1
+##purple|**Offense**##
  Speed 20 ft.
  Melee greataxe +4 (1d8+1), bite -1 (1d3+1)
  Space 2 ½ feet; Reach 0 ft.
@@ -23,6 +22,6 @@ init +4; Senses darkvision 60 ft., scent; Perception +3
  eColoGY
  environment hills
  organization solitary, pair, or gang (3-8)
- Treasure standard (greataxe, other treasure)
+**Treasure Value** greataxe; 240 gp
 
 Trowlings are obviously related to the voracious trolls of the mountains near to their territory, but the pugnacious little humanoids are not forthcoming as to what that relationship is.  They are somewhat more intelligent than trolls, and lack the natural weaponry to do the same damage, so they procure large (for them) weapons so they can pillage lonely farms and untended cows. As their regenerative abilities make them fearless of most attacks, they enjoy breaking into buildings, occupied or not, and taking whatever they feel like, being especially fond of baked goods, which they can smell a mile away. Though they often work in small groups, they are argumentative and seem to spend much of their time shouting at one another.
