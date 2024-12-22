@@ -15,13 +15,13 @@ Tiny [[[monstrous humanoid]]]
 **Melee** bite +8 (1d3-2), 2 claws +8 (1d2-2)
 **Ranged** rock +8 (1d3-2)
 **Space** 2 ½ feet; **Reach** 0 ft.
-**Spell-Like Abilities (CL 2nd; caster check -2)
+**Spell-Like Abilities (CL 2nd; caster check -2)**
    Constant—[[[nondetection]]] (self only)
    At-will—[[[vanish]]] 
-STaTiSTiCS
- Str 6, Dex 19, Con 12, int 12, Wis 10, Cha 6
- Base atk +2; CMB +4; CMD 12
- Feats Throw AnythingB, Weapon Finesse
+##purple|**Statistics**##
+**Str** 6, **Dex** 19, **Con** 12, **Int** 12, **Wis** 10, **Cha** 6
+**Base Atk** +2; **CMB** +4; **CMD** 12
+**Feats** [[[Throw Anything]]]^^B^^, [[[Weapon Finesse]]]
  Skills Appraise +3, Climb +11, Perception +5, Stealth +21, Swim +11; 
 Racial Modifiers +4 Stealth
  languages Common, Halfling
