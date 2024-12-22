@@ -9,14 +9,15 @@ Medium [[[outsider]]] ([[[azata]]])
  (+7 Dex, +5 luck, +8 natural)
 **HP** 152 (16d10+64)
 **Fort** +14, **Ref** +20, **Will** +16
-**DR** 10/[[[geranite]]]; **Defensive Abilities** fortune’s blessing; **Immune** electricity, petrification; **Resist** cold 
+**DR** 10/[[[geranite]]]; **Defensive Abilities** fortune’s blessing; **Immune** electricity, petrification; **Resist** acid 10, cold 
 10, fire 10
 ##purple|**Offense**##
-**Speed** 40 ft. 
+**Speed** 40 ft., fly 60 ft (16 minutes)
 **Melee** 2 claws +23 (1d6+1 plus 1d4 Int), bite +23 (1d8)
-**
+**Spell-Like Abilities (CL 16th; caster check +22)**
+9/day-heavenly fire (ray; 1d4+8 vs. The Horde, The Disorder; 1d4+8 healing vs. The Host, The Order)
 
-Spell-Like Abilities (CL 16th; caster check +22)
+
 
 
 
@@ -59,7 +60,7 @@ Spell Focus (enchantment, illusion), Weapon Finesse
 Artist +23, Diplomacy +25, Knowledge (planes) +25, 
 Knowledge (religion) +25, Spellcraft +25, Perception 
 +22, Sense Motive +22, Stealth +26
- SQ change shape (alter self)
+**SQ** change shape (alter self), [[[celestial-bloodline|conviction]]]
 **Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
 ##purple|**Ecology**##
 **Environment** Realms Beyond (The Isle of Fortune)
