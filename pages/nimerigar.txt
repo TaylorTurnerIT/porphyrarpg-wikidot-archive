@@ -4,25 +4,23 @@ title:Nimerigar
 ##purple|**Nimerigar (CR 1/2)**##
 Tiny [[[monstrous humanoid]]]
 **Init** 14; **Senses** [[[darkvision]]]; **Notice** 14
- DeFeNSe
- aC 18, touch 16, flat-footed 14 
+##purple|**Defense**#
+**AC** 18, flat-footed 14 
 (+4 Dex, +2 natural, +2 size)
- hp 9 (1d10+4)
- Fort +1, Ref  +6, Will +2
- oFFeNSe
- Speed 20 ft., climb 20 ft.
- Melee spear +1 (1d4-2 plus poison)
- Ranged longbow +7 (1d4-2 plus poison)
- Space 2 ½ feet; Reach 0 ft.
- STaTiSTiCS
- Str 6, Dex 18, Con 12, int 11, Wis 10, Cha 8
- Base atk +1; CMB +3; CMD 11
- Feats Toughness
- Skills Climb +10, Perception +4, Stealth +16, Survival +8; Racial Modi
-f
- iers +4 Survival
- languages Terran, speak with scorpions
- SQ sound mimicry (animals), poison use
+**HP** 8 (1d10+3)
+**Fort** +1, **Ref**  +6, **Will** +2
+##purple|**Offense**##
+**Speed** 20 ft., climb 20 ft.
+**Melee** spear +1 (1d4-2 plus poison)
+**Ranged** longbow +7 (1d4-2 plus poison)
+**Space** 2 ½ feet; **Reach** 0 ft.
+##purple|**Statistics**##
+**Str** 6, **Dex** 18, **Con** 12, **Int** 11, **Wis** 10, **Cha** 8
+**Base Atk** +1; **CMB** +3; **CMD** 11
+**Feats** [[[Toughness]]]
+**Skills** [[[Athletics]]] +2, [[[Perception]]] +4, [[[Stealth]]] +16, [[[Survival]]] +4
+**Languages* Terran; [[[animalspeech]]] (scorpions)
+**SQ** [[[sound mimicry]]] (animals), [[[poison use]]]
  eColoGY
  environment mountains
  organization pair, hunting party (3-8), band (11-30 plus 100% noncom
