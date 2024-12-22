@@ -2,7 +2,7 @@ title:Spell Resistance
 **Spell Resistance (DC 30) [Armor]**
 Strong abjuration; **CL** 15th; **Price** +2/+3/+4/+5 bonus
 __Description__
-This property grants the armor’s wearer spell resistance while the armor is worn. The spell resistance can be 13, 15, 17, or 19, depending on the armor.
+This property grants the armor’s wearer spell resistance while the armor is worn. The spell resistance can be AC +3, AC +5, AC +7, or AC +9, depending on the armor.
 __Construction__
 [[[Craft Magic Arms and Armor]]], 5th level abjuration
 -----
