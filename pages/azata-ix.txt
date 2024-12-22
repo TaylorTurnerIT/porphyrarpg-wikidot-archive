@@ -5,17 +5,18 @@ title:Azata, Ix
 Medium [[[outsider]]] ([[[azata]]])
 **Init** 21; **Senses** [[[darkvision]]]; **Notice** 32
 ##purple|**Defense**##
- AC 30, touch 22, flat-footed 23
+**AC** 30, flat-footed 23; **SR** 36
  (+7 Dex, +5 luck, +8 natural)
- hp 152 (16d10+64)
- Fort +14; Ref +20, Will +16
- DR 10/cold iron and evil; Defensive Abilities fortune’s 
-blessing; Immune electricity, petrification; Resist cold 
-10, fire 10; SR 23
- Offense
- Speed 40 ft. 
-Melee 2 claws +23 (1d6+1 plus 1d4 Int), bite +23 (1d8)
- Spell-Like Abilities (CL 16th; concentration +22)
+**HP** 152 (16d10+64)
+**Fort** +14, **Ref** +20, **Will** +16
+**DR** 10/[[[geranite]]]; **Defensive Abilities** fortune’s blessing; **Immune** electricity, petrification; **Resist** cold 
+10, fire 10
+##purple|**Offense**##
+**Speed** 40 ft. 
+**Melee** 2 claws +23 (1d6+1 plus 1d4 Int), bite +23 (1d8)
+**
+
+Spell-Like Abilities (CL 16th; concentration +22)
    3/day—greater invisibility, greater teleport
    1/day—plane shift (W-DC 23), power word stun
  Spells Known (CL 16th; concentration +22)
