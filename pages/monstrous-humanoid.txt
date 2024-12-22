@@ -16,7 +16,7 @@ Monstrous humanoids are similar to humanoids, but with monstrous or animalistic 
 **Monstrous Humanoid**
 [[tabview]]
 [[tab CR 1/2]]
-[[module ListPages category="*" order="title" perPage="250" tags="cr1-2 +monstrous-humanoid" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags="cr-half +monstrous-humanoid" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
 [[/tab]]
