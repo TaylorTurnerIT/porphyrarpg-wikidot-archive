@@ -3,21 +3,21 @@ title:Mireling
 
 ##purple|**Mireling (CR 1)**##
 Tiny [[[monstrous humanoid]]]
-**Init 14; **Senses** [[[darkvision]]]; **Notice** 15
- DeFeNSe
- aC 18, touch 16, flat-footed 14 
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 15
+##purple|**Defense**##
+**AC** 18, flat-footed 14 
 (+2 armor, +4 Dex, +2 size)
- hp 13 (2d10+2)
- Fort +1, Ref +7, Will +3
- immune charm, compulsion
- oFFeNSe
- Speed 40 ft., climb 20 ft., swim 30 ft.
- Melee bite +8 (1d3-2), 2 claws +8 (1d2-2)
- Ranged rock +8 (1d3-2)
- Space 2 ½ feet; Reach 0 ft.
- Spell-like abilities (CL 2nd; concentration -1)
-   Constant—nondetection (self only)
-   At-will—vanish 
+**HP** 13 (2d10+2)
+**Fort** +1, **Ref** +7, **Will** +3
+**Immune** enchantment
+##purple|**Offense**##
+**Speed** 40 ft., climb 20 ft., swim 30 ft.
+**Melee** bite +8 (1d3-2), 2 claws +8 (1d2-2)
+**Ranged** rock +8 (1d3-2)
+**Space** 2 ½ feet; **Reach** 0 ft.
+**Spell-Like Abilities (CL 2nd; caster check -2)
+   Constant—[[[nondetection]]] (self only)
+   At-will—[[[vanish]]] 
 STaTiSTiCS
  Str 6, Dex 19, Con 12, int 12, Wis 10, Cha 6
  Base atk +2; CMB +4; CMD 12
