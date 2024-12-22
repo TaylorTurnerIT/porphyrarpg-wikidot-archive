@@ -17,23 +17,15 @@ Medium [[[monstrous humanoid]]] ([[[astral-masters|barzakh]]], [[[planar]]], [[[
 **Psi-Like Abilities (CL 18th; manifester check +22)**
    Constant—[[[detect psionics]]]
 **Powers Known (CL 12th; manifester check +16); 150 pp**
-   6th—banishA (W-DC 20), fuse fleshA (F-DC 20), repo
-sitionA, temporal accelerationA
-   5th—baleful teleport (F-DC 19), planar travel, psycho
-portA, psychoport trigger
-   4th—death urge (W-DC 18), expulsion (W-DC 18), 
-f
- light, wrench 
-   3rd—astral caravan, delayed responseA (W-DC 17), 
-dispel psionics, time hopA (W-DC 17)
-   2nd—body equilibrium, dimension swapA, gravitational 
-wellA (R-DC 16), id insinuationA (W-DC 16)
-   1st—astral traveler, burstA, crystal shardA, detect telepor
-tationA, entangling ectoplasmA
-   0th—distract (W-DC 14), telepathic lashA (W-DC 14), 
-unearthly terrorA (W-DC 14)
- Statistics
- Str 14, Dex 16, Con 18, Int 18, Wis 16, Cha 18 
+   6th—[[[banish]]]^^A^^ (W-DC 20), [[[fuse flesh]]]^^A^^ (F-DC 20), [[[reposition]]]^^A^^, [[[temporal acceleration]]]^^A^^
+   5th—[[[baleful teleport]]] (F-DC 19), [[[planar travel]]], [[[psychoport]]]^^A^^, [[[psychoport trigger]]]
+   4th—[[[death urge]]] (W-DC 18), [[[expulsion]]] (W-DC 18), [[[flight]]], [[[wrench]]]
+   3rd—[[[astral caravan]]], [[[delayed response]]]^^A^^ (W-DC 17), [[[dispel psionics]]], [[[time hop]]]^^A^^ (W-DC 17)
+   2nd—[[[body equilibrium]]], [[[dimension swap]]]^^A^^, [[[gravitational well]]]^^A^^ (R-DC 16), [[[id insinuation]]]^^A^^ (W-DC 16)
+   1st—[[[astral traveler]]], [[[burst]]]^^A^^, [[[crystal shard]]]^^A^^, [[[detect teleportation]]]^^A^^, [[[entangling ectoplasm]]]^^A^^
+   0th—[[[distract]]] (W-DC 14), [[[telepathic lash]]]^^A^^ (W-DC 14), [[[unearthly terror]]]^^A^^ (W-DC 14)
+##purple|**Statistics**##
+**Str** 14, **Dex** 16, **Con** 18, **Int** 18, **Wis** 16, **Cha** 18 
 Base Atk +18; CMB +20; CMD 33
  Feats Aligned Attack, Autonomous, Deep Focus, Deep 
 Impact, Inquisitor, Iron Will, Psionic 
