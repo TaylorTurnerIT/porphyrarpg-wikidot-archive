@@ -1,0 +1,16 @@
+title:Transmutation 2
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Transmutation 2**
+||~ d8||~ Spell||
+||1 ||[[[Alter self]]]||
+|| 2 ||[[[Animal aspect]]]||
+|| 3 ||[[[Boiling blood]]]||
+|| 4 ||[[[Bull’s strength]]] or [[[cat’s grace]]] (caster’s choice)||
+|| 5 ||[[[Eagle’s splendor]]] or [[[owl’s wisdom]]] (caster’s choice)||
+|| 6 ||[[[Levitate]]]||
