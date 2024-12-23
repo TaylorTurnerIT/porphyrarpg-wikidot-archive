@@ -6,6 +6,10 @@ table.wiki-content-table {
 }
 [[/module]]
 
+[[module ListPages category="*" order="title" perPage="250" tags="wonder0" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Abjuration 0**
 ||~ d8||~ Spell||
 || 1–2 ||[[[Magic Glyph]]]||
