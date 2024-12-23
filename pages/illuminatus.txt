@@ -147,9 +147,64 @@ use this ability before the effects are applied, and he uses the new result even
 * **Sphere of Influence (Su):** You can glimpse futures of creatures within 30 feet other than themselves a split second before they occur, just in time to influence them. As an immediate action, you can force any such creature to reroll any one roll (a damage roll counts as one roll) or card draw it has just made. You can use this ability after the results are revealed, but before they are applied. The creature must take the result of the reroll, even if it’s worse than the original roll. You cannot affect the same target twice in the same 24-hour period. You must be at least 6th level to select this attainment. 
 * **Twisted Space (Su):** You can use [[[twisted space]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
 * **Twofold Moment (Su):** As a full-round action, you can create a ripple in time that allows him to influence the probability of all an ally within 30 feet does for 1 round. Whenever the target rolls dice, they roll twice and takes the result of their choice. Similarly, whenever the target draws a card to determine the effect of a magic item or ability they activate, they can draw two cards and pick one. You cannot choose the same target twice in the same 24-hour period.
-* **Varying Wonder:** When you cast a spell from a wonder and then rolls the same spell on the wonder table when casting from the same wonder on the following round, you can choose to reroll the die and use the new result without using an action. You must choose 
-to use this attainment before the spell takes effect.
+* **Varying Wonder:** When you cast a spell from a wonder and then rolls the same spell on the wonder table when casting from the same wonder on the following round, you can choose to reroll the die and use the new result without using an action. You must choose to use this attainment before the spell takes effect.
 
+**Greater Attainment:** Starting at 10th level, whenever you gain a new attainment, you can choose from the following attainments in addition to the list for attainments.
+
+* **Another Life (Su):** Once per week with 1 hour of effort, you can revive a creature that has died without fulfilling its life’s potential in one of the other bodies into which its soul might have been born. This ability is similar to reincarnate but requires only a focus (the illuminatus’s implement) instead of the spell’s usual components. You must be at least 12th level to select this attainment.
+* **Arcana Theft (Su):** You can use [[[arcana theft]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
+* **Create Wild Magic Zone (Su):** You can use create [[[wild magic zone]]] at your caster level once per hour.
+* **Litany of Madness (Su):** As a swift action, you can use [[[litany of madness]]] at your caster level. You cannot choose the same target twice in the same 24-hour period. You must be at least 12th level to select this attainment.
+* **Prismatic Bolt (Su):** You can use [[[prismatic bolt]]] at your caster level. Once you have used this ability, you cannot use it again for 1d4 rounds. You must be at least 12th level to select this attainment.
+* **Prismatic Mantle (Su):** You can use [[[prismatic mantle]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
+* **Reckless Deflection (Su):** You can ready an action to randomly deflect a ranged attack requiring an attack roll (including rays and projectiles) or targeted spell or spell-like ability aimed at a target within 30 feet. This attainment cannot affect an attack resulting from a spell with a higher spell level than half your caster level or using a magic item with caster level higher than the yours. The new target is chosen randomly from among all potential targets that are within the attack’s range (including the original target and often including the attacker). If the attack has range increments, the new target must be chosen from among possible targets within the same number of range increments. Once he has used this ability, you cannot use it again for 1d4 rounds.
+* **Teleport (Su):** You can use [[[teleport]]] at your caster level once per hour.
+* **Warp Magic (Su):** You can use [[[warp magic]]] at your caster level. You cannot choose the same target twice in the same 24-hour period. You must be at least 12th level to select this attainment.
+
+**Superior Attainment:** Starting at 16th level, whenever you gain a new attainment, you can choose from the list below in addition to the list for attainments or the list for greater attainments.
+
+Cloak of Chaos (Su): The illuminatus can use cloak of 
+chaos at his caster level once per hour. He must be at 
+least 18th level to select this attainment.
+ Foresight (Su): The illuminatus can use foresight at his 
+caster level once per hour, but he can only have one 
+foresight in effect at one time. The illuminatus must be at 
+least 18th level to select this attainment.
+ Insanity (Su): The illuminatus can use insanity at his 
+caster level. He cannot choose the same target twice in 
+the same 24-hour period.
+ Mind over Matter (Su): The illuminatus’s belief defines 
+reality. Once per day, he can use limited wish without 
+providing a material component so long as he does not 
+duplicate a spell with a material component costing 
+more than 1,000 gp.
+ Prismatic Spray (Su): The illuminatus can use prismatic 
+spray at his caster level. Once he has used this ability, he 
+cannot use it again for 1d4 rounds.
+ T
+ housandfold Moment (Su): As a full-round action, 
+the illuminatus can collapse a thousand attempts at an 
+action into a single moment for a target within 30 feet, 
+keeping only the best one. For 1 round, the target may 
+replace each dice roll she would make with her choice 
+of any number it is possible for the dice roll to produce 
+and each card draw with any card it is possible for her 
+to draw. The illuminatus cannot choose the same target 
+twice in the same 24-hour period. This ability cannot 
+affect dice rolls and card draws to determine the effects 
+of artifacts.
+ Unleash the Winds (Su): The illuminatus can cause tiny 
+perturbations in the air to precipitate an improbable 
+cyclone. This ability is similar to casting whirlwind at his 
+caster level. The cyclone immediately leaves his control, 
+and moves randomly for 1d3 rounds before dissipating. 
+To determine its movement, roll 1d8 each round, with 1 
+in a straight line toward the illuminatus, and 2 through 
+8 rotating around the cyclone’s starting space in a clock
+wise direction. It moves 1d6 x 10 feet in the selected 
+direction just before the illuminatus’s turn. Once he has 
+used this ability, he cannot use it again until the round 
+after the cyclone has dissipated
 
 
 > **Wonders and magic items:**  Since crafting a magic item depends only on knowing a spell and triggering an available spell slot, rather than casting the spell, an illuminatus can reliably meet spell requirements for crafting magic items without any roll on a wonder table.
