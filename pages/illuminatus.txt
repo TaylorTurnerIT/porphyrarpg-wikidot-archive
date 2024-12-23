@@ -18,7 +18,7 @@ magical power, no matter the cost   These are the loosely affiliated, mysteri
 || 2nd|| +1 ||+0|| +3 ||+3 ||Chaotic activation, marvel|| 4|| —|| —|| —|| — ||— ||— ||— ||—||
 || 3rd ||+1 ||+1 ||+3 ||+3|| — ||4 ||2|| —|| —|| —|| — ||— ||— ||—||
 || 4th|| +2|| +1|| +4|| +4 ||Attainment ||5 ||3 ||—|| — ||— ||— ||— ||—|| —||
-|| 5th ||+2 ||+1 ||+4|| +4|| Influence cause ||2/day|| 5|| 3|| 2|| — ||—|| —|| —|| — ||—||
+|| 5th ||+2 ||+1 ||+4|| +4|| Influence cause 2/day|| 5|| 3|| 2|| — ||—|| —|| —|| — ||—||
 || 6th ||+3 ||+2|| +5|| +5 ||Attainment ||6|| 4|| 3|| — ||—|| —|| — ||—|| —||
 || 7th ||+3 ||+2 ||+5 ||+5 ||— ||6|| 4|| 3|| 2|| —|| —|| —|| — ||—||
 || 8th ||+4 ||+2 ||+6 ||+6 ||Marvel ||6 ||5 ||4 ||3 ||—|| —|| — ||— ||—||
@@ -27,51 +27,36 @@ magical power, no matter the cost   These are the loosely affiliated, mysteri
 || 11th ||+5 ||+3|| +7|| +7|| — ||6|| 6|| 5|| 4|| 3|| 2 ||—|| —|| —||
 || 12th ||+6|| +4 ||+8 ||+8 ||Attainment ||6 ||6 ||6 ||5|| 4|| 3 ||— ||—|| —||
 || 13th ||+6 ||+4 ||+8 ||+8 ||Influence cause 4/day ||6|| 6|| 6|| 5|| 4|| 3|| 2|| — ||—||
- 14th +7/+2 +4 +9 +9 Marvel 6 6 6 6 5 4 3 — —
- 15th +7/+2 +5 +9 +9 — 6 6 6 6 5 4 3 2 —
- 16th +8/+3 +5 +10 +10 Attainment, superior 
-attainment
- 6 6 6 6 6 5 4 3 —
- 17th +8/+3 +5 +10 +10 Influence cause 5/day 6 6 6 6 6 5 4 3 2
- 18th +9/+4 +6 +11 +11 Attainment 6 6 6 6 6 6 5 4 3
- 19th +9/+4 +6 +11 +11 — 6 6 6 6 6 6 6 5 4
- 20th +10/+5 +6 +12 +12 Marvel 6 6 6 6 6 6 6 6 6
-
+|| 14th ||+7|| +4|| +9|| +9 ||Marvel|| 6|| 6 ||6|| 6|| 5|| 4|| 3|| —|| —||
+|| 15th ||+7 ||+5 ||+9|| +9 ||— ||6|| 6|| 6|| 6|| 5 ||4 ||3 ||2|| —||
+|| 16th ||+8|| +5|| +10 ||+10 ||Attainment, superior attainment|| 6|| 6 ||6|| 6|| 6|| 5|| 4|| 3 ||—||
+|| 17th|| +8 ||+5|| +10 ||+10 ||Influence cause 5/day ||6 ||6 ||6|| 6|| 6|| 5|| 4 ||3|| 2||
+|| 18th ||+9|| +6|| +11 ||+11|| Attainment ||6|| 6|| 6|| 6|| 6 ||6|| 5|| 4 ||3||
+|| 19th ||+9|| +6 ||+11 ||+11|| — ||6|| 6|| 6|| 6|| 6|| 6|| 6|| 5|| 4||
+|| 20th ||+10|| +6 ||+12|| +12|| Marvel ||6 ||6 ||6 ||6 ||6 ||6 ||6|| 6|| 6||
 -----
 ##purple|**Class Features**##
 All of the following are class features of the illuminatus.
 
 **Weapon and Armor Proficiencies:** You are proficient with weapons (simple).
 
- Spells: An illuminatus casts arcane spells drawn from the 
-illuminatus spell list (see page 15). Rather than learn
-ing specific spells, he learns to work raw potential spells 
-called wonders. Each wonder can be used to cast any one 
-of a small selection of spells of a certain spell level and 
-school, but the process is unpredictable and not even 
-the illuminatus can know for certain which spell he is 
-casting until it is completed. To learn a wonder or cast a 
-spell, an illuminatus must have a Charisma score equal 
-to at least 10 + the spell level. The Difficulty Class for 
-a saving throw against an illuminatus’s spell is 10 + the 
-spell level + the illuminatus’s Charisma modifier.
-   An illuminatus can cast only a certain number of spells 
-of each spell level per day. His base daily spell allotment 
-is given on Table 1: The Illuminatus. In addition, he 
-receives bonus spells per day if he has a high Charisma 
-score (see Table 1–3: Ability Modifiers and Bonus Spells 
-in the Pathfinder RPG Core Rulebook).
-   An illuminatus’s selection of wonders known is ex
-tremely limited. An illuminatus begins play knowing 
-four 0-level wonders and one 1st-level wonders of his 
-choice plus one 1st-level wonder determined by his 
-chosen implement. At each new illuminatus level, he 
-learns one or more new wonders as indicated on Table 
-2: Illuminatus Wonders Known. (Unlike spells per day, 
-the number of wonders an illuminatus knows is not af
-fected by his Charisma score. The numbers on Table 2 
-are fixed.) 
-   Upon reaching 3rd level, and at every odd-numbered 
-illuminatus level after that (5th, 7th, and so on), an 
-illuminatus can choose to learn a new wonder in place 
-of one he already knows. In effect, the illuminatus loses
+**Spells (Cha):** You cast spells drawn from the [[[illuminatus spell list]]]. Rather than learning specific spells, you learn to work raw potential spells called wonders. Each wonder can be used to cast any one of a small selection of spells of a certain spell level and 
+school, but the process is unpredictable and not even the illuminatus can know for certain which spell you are casting until it is completed. To learn a wonder or cast a spell, an illuminatus must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against an illuminatus’s spell is 10 + the spell level + the your Charisma modifier.
+
+   You can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on //Table 1: The Illuminatus.// In addition, you receive bonus spells per day if you have a high Charisma score (see [[[ability-scores|Table 1–3: Ability Modifiers and Bonus Spells]]]).
+
+   An illuminatus’s selection of wonders known is extremely limited. An illuminatus begins play knowing four 0-level wonders and one 1st-level wonders of his choice plus one 1st-level wonder determined by his chosen implement. At each new illuminatus level, he learns one or more new wonders as indicated on Table 2: Illuminatus Wonders Known. (Unlike spells per day, the number of wonders an illuminatus knows is not affected by his Charisma score. The numbers on Table 2 are fixed.) 
+
+   Upon reaching 3rd level, and at every odd-numbered illuminatus level after that (5th, 7th, and so on), you can choose to learn a new wonder in place of one you already know. In effect, you lose the old wonder in exchange for the new one. The new wonder’s level must be the same as that of the wonder being exchanged. You may swap only a single wonder at any given level, and must choose whether or not to swap the wonder at the same time that you gain new wonders known for the level.
+
+   An illuminatus need not prepare his wonders in 
+advance. He can cast a spell from any wonder he knows 
+at any time, provided he has not yet used up his spells 
+per day for that spell level. Casting an illuminatus spell 
+is a standard action that requires verbal, somatic, and 
+focus components (and no other components), regard
+less of which wonder is chosen or which spell results. 
+The somatic component can and must be performed 
+with the hand holding the focus component, which is 
+the illuminatus’s chosen implement. If the illuminatus 
+does not have access to his implement he must make
