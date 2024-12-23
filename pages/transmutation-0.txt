@@ -1,0 +1,16 @@
+title:Transmutation 0
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Transmutation 0**
+||~ d8||~ Spell||
+||1 ||[[[Mage hand]]]||
+|| 2|| [[[Mending]]]||
+|| 3|| [[[Message]]]||
+|| 4|| [[[Open]]]||
+|| 5||[[[Purify Food and Drink]]]||
+|| 6||[[[ Virtue]]]
