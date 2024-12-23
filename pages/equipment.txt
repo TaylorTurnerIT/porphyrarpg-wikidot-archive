@@ -1,4 +1,11 @@
 title:Equipment
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Wealth And Money**
 You begin play with a number of gold pieces that you can spend on weapons, armor, and other equipment. As you adventure, you accumulate more wealth that can be spent on better gear and magic items. In addition, you begin play with an outfit worth 10 gp or less.
 -----
