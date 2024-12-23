@@ -88,41 +88,21 @@ determined, you can choose to cast the spell on any appropriate area or target w
 
 @@*@@ A wonder is learned from the illuminatus’s implement at this level in addition to the indicated number of wonders of the illuminatus’s choice.
 
-Implement: Each illuminatus’s talent for reading pos
-sibilities depends on one particular implement whose 
-symbols help him to interpret what he senses. The 
-implement chosen is required as a focus component to 
-cast his spells and grants the illuminatus a number of 
-bonus wonders and abilities called marvels. For a full list 
-of implements, see page 9.
-   An illuminatus gains one bonus wonder known for 
-each level of illuminatus spell he can cast, from 1st on 
-up, according to his implement.
-   The implement grants the illuminatus a marvel at 
-2nd, 8th, 14th, and 20th levels. Unless noted otherwise, 
-performing a marvel is a full-round action. Most marvels 
-are spell-like abilities, so they can be disrupted much 
-like spells and provoke attacks of opportunity unless cast 
-defensively. In order to activate any spell-like marvel, the 
-illuminatus must have his implement in hand and per
-form motions similar to a somatic component for a spell 
-with that hand. Unless noted otherwise, a marvel can be 
-used at will. The save to resist a marvel, if any, is equal to 
-10 + spell level + the illuminatus’s Charisma modifier.
-   An illuminatus who wishes to change the implement 
-he uses must abandon his old implement for one month. 
-During this month, he must meditate on the symbolism 
-of the new implement for at least an hour each day. All 
-marvels and bonus wonders from the old implement are 
-replaced by their equivalents from the new implement.
+**Implement (Cha):** Your talent for reading possibilities depends on one particular implement whose symbols help you to interpret what you sense. The implement chosen is required as a focus component to cast your spells and grants the illuminatus a number of bonus wonders and abilities called marvels. 
+
+   You gain one bonus wonder known for each level of illuminatus spell you can cast, from 1st on up, according to your implement.
+
+   The implement grants you a marvel at 2nd, 8th, 14th, and 20th levels. Unless noted otherwise, performing a marvel is a full-round action. Most marvels are spell-like abilities, so they can be disrupted much like spells and provoke attacks of opportunity unless cast defensively. In order to activate any spell-like marvel, you must have your implement in hand and perform motions similar to a somatic component for a spell with that hand. Unless noted otherwise, a marvel can be used at will. The save to resist a marvel, if any, is equal to 10 + spell level + the illuminatus’s Charisma modifier.
+
+   If you wish to change the implement you use must abandon your old implement for one month. During this month, you must meditate on the symbolism of the new implement for at least an hour each day. All marvels and bonus wonders from the old implement are replaced by their equivalents from the new implement.
 
 **Implements**
 [[module ListPages category="*" order="title" perPage="150" +tag="implement" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
- Influence Cause (Su): An illuminatus can naturally 
-sense which path leads to success and which to failure. 
+
+**Influence Cause (Su):** An illuminatus can naturally sense which path leads to success and which to failure. 
 When the illuminatus rolls a d20, he can activate this 
 ability as an immediate action in order to roll again 
 before the effects are determined. He uses the new result 
