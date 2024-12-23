@@ -102,28 +102,53 @@ determined, you can choose to cast the spell on any appropriate area or target w
 [[/module]]
 
 
-**Influence Cause (Su):** An illuminatus can naturally sense which path leads to success and which to failure. 
-When the illuminatus rolls a d20, he can activate this 
-ability as an immediate action in order to roll again 
-before the effects are determined. He uses the new result 
-even if it is worse. This ability can be used only once per 
-day at 1st level, and one additional time per day at 5th 
-level and every four levels thereafter.
- Influence Effect (Su): An illuminatus can perceive and 
-tug the strands of chance and fate that connect his ac
-tions with their effects. A number of times per day equal 
-to 3 + his Charisma modifier, when the illuminatus 
-rolls dice to determine the effect of a wonder, ability, or 
-attack, including rolling for a wonder’s effect or a dam
-age roll, he can use an immediate action to roll again. 
-Similarly, when cards are drawn to determine the effect 
-of a magic item or ability he activates, he can draw again 
-as an immediate action. The illuminatus must choose to 
-use this ability before the effects are applied, and he uses 
-the new result even if it is worse.
+**Influence Cause (Su):** You can naturally sense which path leads to success and which to failure. When you roll a d20, you can activate this ability as an immediate action in order to roll again before the effects are determined. You use the new result even if it is worse. This ability can be used only once per day at 1st level, and one additional time per day at 5th level and every four levels thereafter.
 
+**Influence Effect (Su):** You can perceive and tug the strands of chance and fate that connect your actions with their effects. A number of times per day equal to 3 + your Charisma modifier, when you roll dice to determine the effect of a wonder, ability, or 
+attack, including rolling for a wonder’s effect or a damage roll, you can use an immediate action to roll again. Similarly, when cards are drawn to determine the effect of a magic item or ability you activate, you can draw again as an immediate action. You must choose to 
+use this ability before the effects are applied, and he uses the new result even if it is worse.
 
+> **The Illuminates of Chaos:**  Those who derive their power from the primordial building blocks of Chaos itself are strangely drawn together, some say... marked by their obsession with identifying the very forgeworks of creation.  Over the ages, a loose affiliation of many races, all genders, perhaps even those who have gone on to the beyond has coalesced into being: The Illuminates of Chaos.  They believe they are “enlightened” above all other sentients, that the Light of chaos has made them exclusively destined for greatness.  Not all “illuminati” are part of the Illuminates, naturally, but those outside that ‘brotherhood’ that practice their craft have been painted with the same brush.  Membership requires that one possess the spell arcane mark or one of the illusory image spells and create the chosen symbol of the Illuminates of Chaos, the Eyed Pyramid, signifying knowledge and creation; this is how they recognize one another.  True leaders of the Illuminates (they recognize little hierarchy) possess tokens of the eyed pyramid and sometimes choose to call conclaves of Illuminates for various causes and reasons, as whimsical as the basis of the order would suggest.  Paladins and monks are anathema to these conclaves, and as such they are usually held in secret- secrecy being a true love in common to all of the order.
 
+**Chaotic Activation:** At 2nd level, you can treat any spell you can emulate with a marvel or attainment as being on your illuminatus class spell list for the  purpose of activating spell completion and spell trigger items. Whenever you activate a spell trigger or spell completion item using his illuminatus class spell list, he must roll d8. On a roll of 1–6, the item produces the effect corresponding to the rolled number on the wonder for the spell’s level and school instead of the normal effect. On a roll of 7, the item produces the spell effect normally. On a roll of 8, you can choose any of the seven possible effects. This ability does not apply to items activated using other class spell lists or via [[[Use Magic Device]]].
 
+> **Can I Influence this Effect?:**  Although some spells clearly instruct the caster of a spell to roll dice and thus can be affected by the illuminatus’s influence effect class feature, others are ambiguous and open to GM interpretation. Note that whenever a defender has concealment against an attacker, the defender is the one rolling the miss chance, and so any effect that grants the illuminatus a miss chance can be influenced by this ability. Attack rolls, skill checks, and other rolls to determine success are never subject to influence effect (influence cause is required for these).
+> 
+> If the roll for one of the character’s abilities is made in secret by the GM (as is often done for divinations), consider allowing the player to spend a use of the ability and choose “higher” or “lower” before the GM rolls. The GM rolls twice and uses only the indicated roll, but need not reveal what the roll was.
+
+**Attainment (Cha):** At 4th, 6th, 10th, 12th, 16th, and 18th levels, you unlock a new ability to alter reality. You cannot select the same attainment more than once.  Unless otherwise noted, using an attainment is a standard action that does not provoke attacks of opportunity and can be used at will. The save to resist an attainment, if any, is equal to 10 + 1/2 class level + illuminatus’s Charisma modifier.
+
+* **Borrow Fortune (Su):** As an immediate action, you can use [[[borrow fortune]]] at your caster level. You cannot use the ability again for 1 hour. You must be at least 6th level to select this attainment.
+* **Continuing Wonder:** When you cast a spell from a wonder and then casts from the same wonder again the following round, you can choose to produce the same spell on the second round as on the first round instead of rolling on the wonder table.
+* **Entropic Shield (Su):** You can use [[[entropic shield]]] at your caster level with a duration of 24 hours.
+* **Fray Magic (Su):** You can use [[[fray magic]]] at your caster level. You cannot choose the same target twice in the same 24-hour period. You must be at least 6th level to select this attainment.
+* ** Ill Omen (Su):** You can use [[[ill omen]]] at your caster level. He cannot choose the same target twice in the same 24-hour period.
+* **Lesser Confusion (Su):** You can use [[[lesser confusion]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
+* 
+ Omen Reading (Su): Once per day, the illuminatus can 
+perform an elaborate divination ritual with his imple
+ment for 1 minute, during which he can take no other 
+actions. Completing the ritual grants the illuminatus 
+omens of the future. At 4th level, this attainment acts as 
+an augury spell with 80% effectiveness. At 7th level, it 
+can take the form of a divination with 90% effectiveness. 
+T
+ hese effects require only a somatic and focus compo
+nent (the implement) instead of the spells’ usual compo
+nents.
+ Primal Flux: This ability is similar to the illuminatus’s 
+usual spellcasting, including expending a spell slot, but 
+even the school and spell level of the wonder are un
+predictable. Roll on the following tables to determine 
+the spell level and school of the wonder, then roll the 
+effect normally on the appropriate wonder table. If a 
+spell level of 10th is rolled, roll on the table for 9th-level 
+wonders, but treat the spell as heightened to 10th level. 
+T
+ his ability can be used once per day at 6th level, and 
+one additional time per day at every fifth level thereafter. 
+T
+ he illuminatus must be at least 6th level to select this 
+attainment.
 
 > **Wonders and magic items:**  Since crafting a magic item depends only on knowing a spell and triggering an available spell slot, rather than casting the spell, an illuminatus can reliably meet spell requirements for crafting magic items without any roll on a wonder table.
