@@ -1,52 +1,16 @@
 title:Rod
 Rods are interpreted in a practice known as rhabdomancy, which calls for holding the rods lightly and feeling subtle tugs toward a sought target or toward objects that symbolize the truth. Rhabdomancy can be performed with any rod-shaped object, including rods, wands, staffs, and arrows. Rhabdomancers are often known for remarkable recklessness even among their adventurous profession. They rely on intuition, luck, and measured gambles, trusting that they will find just the right tool for the job or be forced to come up with a brilliant scheme at the last possible moment.
 
-**Implement Wonders:** [[[illusion I]]] (1st), [[[evocation II]]] (3rd), [[[conjuration III]]] (5th), 4th—enchantment IV, 5th—trans
-mutation V, 6th—enchantment VI, 7th—transmutation 
-VII, 8th—enchantment VIII, 9th—evocation IX.
- Marvels: Rhabdomancers can locate objects and eventu
-ally creatures, naturally control unpredictable wands and 
-rods, wield wands in addition to other tools, and even 
-transfigure rhabdomancy-suited magic items into others 
-of their type.
- Location (Sp): At 2nd level, the illuminatus can locate 
-an object of his choice as if using locate object as a full
-round action. Once he has used this ability, the illumina
-tus cannot use it again for 1 hour. At 9th level, the illu
-minatus can instead use locate creature with a duration of 
-1 minute per level. Treat this marvel as a 2nd-level spell.
- Font of Wonders (Sp): At 8th level, when activating any 
-rod or wand, the illuminatus can use his influence effect 
-class ability as a free action without spending a daily use 
-of the ability to adjust the outcome. Once per day as 
-a full-round action, the illuminatus can cause any rod, 
-wand, staff, or arrow he holds to produce the effects of 
-a rod of wonder. Treat this marvel as a 4th-level enchant
-ment.
- Off-Hand Wand Wielder (Ex): At 14th level, the illu
-minatus can use a wand in his off-hand while wielding 
-a rod, staff, wand, or weapon in his primary hand. In 
-addition to activating the off-hand wand normally as a 
-standard action, he can activate one off-hand wand as 
-part of a full-round action during which he can activate 
-the item in his primary hand or make a full attack with a 
-weapon. Any item he activates during this action suffers 
-a –2 penalty to the caster level and saving throw DC of 
-the effect it creates and the illuminatus suffers a –2 pen
-alty on all attack rolls required by the effect of an item. 
-If he attacks with a weapon, his attacks suffer the usual 
-penalties for two-weapon fighting, treating the wand as a 
-light weapon.
- Augment Item (Sp): Three times per day at 20th level, 
-the illuminatus can reformulate the magical potential in 
-a magical rod, wand, staff, or arrow, turning it into an
-other magic item of its type and an equal or lesser value 
-for 24 hours. Roll on a treasure table containing the item 
-in Pathfinder RPG Ultimate Equipment, ignoring and 
-rerolling results that have a higher market price that the 
-target item. Damage, destruction, or spent charges are 
-not undone after the item reverts to normal. Artifacts 
-are not affected by mortal magic such as this. Treat this 
-marvel as a 9th-level universal spell.
+**Implement Wonders:** [[[illusion I]]] (1st), [[[evocation II]]] (3rd), [[[conjuration III]]] (5th), [[[enchantment IV]]] (7th), [[[trans
+mutation V]]] (9th), [[[enchantment VI]]] (11th), [[[transmutation VII]]] (13th), [[[enchantment VIII]]] (15th), [[[evocation IX]]] (19th)
+
+**Marvels:** Rhabdomancers can locate objects and eventually creatures, naturally control unpredictable wands and rods, wield wands in addition to other tools, and even transfigure rhabdomancy-suited magic items into others of their type.
+
+* **Location (Sp):** At 2nd level, you can locate an object of his choice as if using [[[locate object]]] as a full round action. Once you used this ability, you cannot use it again for 1 hour. At 9th level, you can instead use [[[locate creature]]] with a duration of 1 minute per level. Treat this marvel as a 2nd-level spell.
+* **Font of Wonders (Sp):** At 8th level, when activating any rod or wand, you can use his influence effect class ability as a free action without spending a daily use of the ability to adjust the outcome. Once per day as a full-round action, you can cause any rod, wand, staff, or arrow he holds to produce the effects of a [[[rod of wonder]]]. Treat this marvel as a 4th-level enchantment.
+* **Off-Hand Wand Wielder (Ex):** At 14th level, you can use a wand in his off-hand while wielding a rod, staff, wand, or weapon in your primary hand. In addition to activating the off-hand wand normally as a standard action, you can activate one off-hand wand as part of a full-round action during which you can activate the item in your primary hand or make a full attack with a weapon. Any item he activates during this action suffers a –2 penalty to the caster level and saving throw DC of the effect it creates and you suffer a –2 pen
+alty on all attack rolls or caster checks required by the effect of an item. If you attack with a weapon, your attacks suffer the usual 
+penalties for two-weapon fighting, treating the wand as a light weapon.
+* **Augment Item (Sp):** Three times per day at 20th level, you can reformulate the magical potential in a magical rod, wand, staff, or arrow, turning it into another magic item of its type and an equal or lesser value for 24 hours. Roll on a treasure table containing the item, ignoring and rerolling results that have a higher market price that the target item. Damage, destruction, or spent charges are not undone after the item reverts to normal. Artifacts are not affected by mortal magic such as this. Treat this marvel as a 9th-level universal spell.
 
 **Attainments:** The following attainments complement the rod implement: insanity, lesser confusion, litany of madness, primal flux, prismatic bolt, prismatic spray, unleash the winds.
