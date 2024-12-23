@@ -1,0 +1,13 @@
+title:0th Level Wonders Cantrips
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Abjuration 0**
+||~ d8||~ Spell||
+|| 1–2 ||[[[Magic Glyph]]]||
+|| 3–4 ||[[[Resistance]]]||
+|| 5–6 ||[[[Scent Bane]]]||
