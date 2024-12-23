@@ -1,55 +1,13 @@
 title:Book
-T
- he book implement is read in a practice known as bib
-liomancy, performed by opening a book of prophecies or 
-omens, spellbook, or sacred text to a random page and 
-selecting a passage without looking, then interpreting it. 
-Illuminati who favor bibliomancy develop a knack for 
-seeing the likely course of future events and laying down 
-plans and contingencies to deal with what is to come. 
-Some find their awareness of the future unsettling, and 
-become cautious to the point of paranoia.
- Implement Wonders: 1st—divination I, 2nd—abjura
-tion II, 3rd—abjuration III, 4th—divination IV, 5th—
- abjuration V, 6th—conjuration VI (11th), conjuration VII 
-(13th), divination VIII, 9th—divination IX.
- Marvels: A bibliomancer can interpret obscure knowl
-edge, improvise scrolls, create contingent wonders, and 
-scribe defensive symbols.
- Obscure Knowledge (Ex): At 2nd level, the illuminatus 
-can use the symbols and words in his book to provide 
-hints at obscure and hidden knowledge.  He can treat 
-any Intelligence-based skill as a class skill that he has 
-ranks in equivalent to his level, a number of times per 
-day equal to his illuminatus level.
- Book of Wonders (Su): At 8th level, the illuminatus 
-learns to scribe spells from his wonders known into 
-spellbooks as if he were a wizard, although he cannot 
-cast the scribed spells except through this marvel. As a 
-move action, the illuminatus can open to a random page 
-a spellbook containing at least six different spells he has 
-9
-deciphered (or scribed himself) of levels he can cast. 
-To determine which spell is revealed, the illuminatus 
-chooses six of the qualifying spells and rolls 1d6. Until 
-the start of his next turn, the illuminatus can activate the 
-indicated spell as if it were a scroll with the illuminatus’s 
-caster level, except that the spell is not erased. This abil
-ity can be used once per day at 8th level, and one addi
-tional time per day at 13th and 18th levels.
- Contingency (Sp): At 14th level, the illuminatus can 
-hang a spell upon the threads of fate once per day. This 
-ability is similar to casting contingency at his caster level. 
-Rather than putting a spell into the contingency, he must 
-put a wonder he knows into it, so long as the spell level 
-is less than one-third his caster level. (A contingent won
-der’s effect is not determined until it is triggered.)
- Symbol of Insanity (Sp): At 20th level, the illuminatus 
-can trace a symbol of insanity at his caster level once per 
-day with just one full-round action. If the illuminatus 
-already has an inactive symbol of insanity when he creates 
-a new one, the old one fades away without effect. Treat 
-this marvel as 9th-level.
- Attainments: The following attainments complement 
-the book implement: foresight, omen reading, reckless 
-deflection
+The book implement is read in a practice known as bibliomancy, performed by opening a book of prophecies or omens, spellbook, or sacred text to a random page and selecting a passage without looking, then interpreting it. Illuminati who favor bibliomancy develop a knack for seeing the likely course of future events and laying down plans and contingencies to deal with what is to come. Some find their awareness of the future unsettling, and become cautious to the point of paranoia.
+
+**Implement Wonders:** [[[divination I]]] (1st), [[[abjuration II]]] (3rd), [[[abjuration III]]] (5th), [[[divination IV]]] (7th), [[[
+abjuration V]]] (9th), [[[conjuration VI]]] (11th), [[[conjuration VII]]] (13th), [[[divination VIII]]] (15th), [[[divination IX]]] (17th).
+
+**Marvels:** A bibliomancer can interpret obscure knowledge, improvise scrolls, create contingent wonders, and scribe defensive symbols.
+* **Obscure Knowledge (Ex):** At 2nd level, you can use the symbols and words in his book to provide hints at obscure and hidden knowledge.  You can treat any Intelligence-based skill as a class skill that you have ranks in equivalent to your level, a number of times per day equal to your illuminatus level.
+* **Book of Wonders (Su):** At 8th level, you learn to scribe spells from your wonders known into spellbooks as if you were a wizard, although you cannot cast the scribed spells except through this marvel. As a move action, you can open to a random page a spellbook containing at least six different spells you have deciphered (or scribed himself) of levels you can cast. To determine which spell is revealed, the you choose six of the qualifying spells and rolls 1d6. Until the start of your next turn, you can activate the indicated spell as if it were a scroll with your caster level, except that the spell is not erased. This ability can be used once per day at 8th level, and one additional time per day at 13th and 18th levels.
+* **Contingency (Sp):** At 14th level, you can hang a spell upon the threads of fate once per day. This ability is similar to casting [[[contingency]]] at your caster level. Rather than putting a spell into the contingency, you must put a wonder he knows into it, so long as the spell level is less than one-third his caster level. (A contingent wonder’s effect is not determined until it is triggered.)
+* **Symbol of Insanity (Sp):** At 20th level, you can trace a [[[symbol of insanity]]] at your caster level once per day with just one full-round action. If you already has an inactive symbol of insanity when you create a new one, the old one fades away without effect. Treat this marvel as 9th-level.
+
+**Attainments:** The following attainments complement the book implement: foresight, omen reading, reckless deflection
