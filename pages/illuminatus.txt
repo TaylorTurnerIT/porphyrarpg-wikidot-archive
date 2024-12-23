@@ -122,33 +122,34 @@ use this ability before the effects are applied, and he uses the new result even
 * **Continuing Wonder:** When you cast a spell from a wonder and then casts from the same wonder again the following round, you can choose to produce the same spell on the second round as on the first round instead of rolling on the wonder table.
 * **Entropic Shield (Su):** You can use [[[entropic shield]]] at your caster level with a duration of 24 hours.
 * **Fray Magic (Su):** You can use [[[fray magic]]] at your caster level. You cannot choose the same target twice in the same 24-hour period. You must be at least 6th level to select this attainment.
-* ** Ill Omen (Su):** You can use [[[ill omen]]] at your caster level. He cannot choose the same target twice in the same 24-hour period.
+* **Ill Omen (Su):** You can use [[[ill omen]]] at your caster level. He cannot choose the same target twice in the same 24-hour period.
 * **Lesser Confusion (Su):** You can use [[[lesser confusion]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
-* 
- Omen Reading (Su): Once per day, the illuminatus can 
-perform an elaborate divination ritual with his imple
-ment for 1 minute, during which he can take no other 
-actions. Completing the ritual grants the illuminatus 
-omens of the future. At 4th level, this attainment acts as 
-an augury spell with 80% effectiveness. At 7th level, it 
-can take the form of a divination with 90% effectiveness. 
-T
- hese effects require only a somatic and focus compo
-nent (the implement) instead of the spells’ usual compo
-nents.
- Primal Flux: This ability is similar to the illuminatus’s 
-usual spellcasting, including expending a spell slot, but 
-even the school and spell level of the wonder are un
-predictable. Roll on the following tables to determine 
-the spell level and school of the wonder, then roll the 
-effect normally on the appropriate wonder table. If a 
-spell level of 10th is rolled, roll on the table for 9th-level 
-wonders, but treat the spell as heightened to 10th level. 
-T
- his ability can be used once per day at 6th level, and 
-one additional time per day at every fifth level thereafter. 
-T
- he illuminatus must be at least 6th level to select this 
-attainment.
+* **Omen Reading (Su):** Once per day, you can perform an elaborate divination ritual with your implement for 1 minute, during which he can take no other actions. Completing the ritual grants the illuminatus omens of the future. At 4th level, this attainment acts as an [[[augury]]] spell with 80% effectiveness. At 7th level, it can take the form of a [[[divination]]] with 90% effectiveness. These effects require only a somatic and focus component (the implement) instead of the spells’ usual components.
+* **Primal Flux:** This ability is similar to your usual spellcasting, including expending a spell slot, but even the school and spell level of the wonder are unpredictable. Roll on the following tables to determine the spell level and school of the wonder, then roll the effect normally on the appropriate wonder table. If a spell level of 10th is rolled, roll on the table for 9th-level wonders, but treat the spell as heightened to 10th level. This ability can be used once per day at 6th level, and one additional time per day at every fifth level thereafter. The illuminatus must be at least 6th level to select this attainment.
+
+##purple|**Table 3: Primal Flux Wonder Level**##
+||~ d4||~ Wonder Level||
+|| 1|| One lower than the expended spell slot’s level (minimum 0)||
+|| 2–3 ||Equal to the expended spell slot’s level||
+|| 4|| One higher than the expended spell slot’s level||
+
+##purple|**Table 4: Primal Flux Wonder School**##
+||~ d8 ||~ Wonder School||
+|| 1||Abjuration||
+|| 2||Conjuration||
+|| 3||Divination||
+|| 4||Enchantment||
+|| 5||Evocation||
+|| 6|| Illusion||
+||7|| Necromancy||
+||8|| Transmutation||
+
+* **Sphere of Influence (Su):** You can glimpse futures of creatures within 30 feet other than themselves a split second before they occur, just in time to influence them. As an immediate action, you can force any such creature to reroll any one roll (a damage roll counts as one roll) or card draw it has just made. You can use this ability after the results are revealed, but before they are applied. The creature must take the result of the reroll, even if it’s worse than the original roll. You cannot affect the same target twice in the same 24-hour period. You must be at least 6th level to select this attainment. 
+* **Twisted Space (Su):** You can use [[[twisted space]]] at your caster level. You cannot choose the same target twice in the same 24-hour period.
+* **Twofold Moment (Su):** As a full-round action, you can create a ripple in time that allows him to influence the probability of all an ally within 30 feet does for 1 round. Whenever the target rolls dice, they roll twice and takes the result of their choice. Similarly, whenever the target draws a card to determine the effect of a magic item or ability they activate, they can draw two cards and pick one. You cannot choose the same target twice in the same 24-hour period.
+* **Varying Wonder:** When you cast a spell from a wonder and then rolls the same spell on the wonder table when casting from the same wonder on the following round, you can choose to reroll the die and use the new result without using an action. You must choose 
+to use this attainment before the spell takes effect.
+
+
 
 > **Wonders and magic items:**  Since crafting a magic item depends only on knowing a spell and triggering an available spell slot, rather than casting the spell, an illuminatus can reliably meet spell requirements for crafting magic items without any roll on a wonder table.
