@@ -1,4 +1,11 @@
 title:Transmutation 1
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Transmutation 1**
 ||~ d8||~ Spell||
 ||1 ||[[[Aspect of the falcon]]]||
