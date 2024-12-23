@@ -10,7 +10,7 @@ table.wiki-content-table {
 
 **Divination 0**
 ||~ d8 ||~ Spell||
-|| 1|| [[[Detect magic]]]
+|| 1|| [[[Detect magic]]]||
 || 2|| [[[Detect poison]]]||
 || 3 ||[[[Guidance]]]||
 || 4 ||[[[Know direction]]]||
