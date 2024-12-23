@@ -1,0 +1,16 @@
+title:Evocation 0
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Evocation 0**
+||~ d8 ||~ Spell||
+|| 1 || [[[Dancing Lights]]]||
+|| 2 ||[[[Flare]]]||
+|| 3||[[[Light]]]||
+|| 4 ||[[[Magic Glyph]]]||
+||5|| [[[Ray of frost]]]||
+|| 6 ||[[[Spark]]]||
