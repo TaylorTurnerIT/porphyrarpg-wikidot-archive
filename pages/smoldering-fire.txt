@@ -1,0 +1,13 @@
+title:Smoldering Fire
+The shapes that flicker in a flame or appear in heat cracked bones can be read in a practice known as pyromancy. Pyromancers gain insight into the subtle nature of time and timing. Smoldering fire is popular among those who wish to fulfill plans stretching over long periods of time, including nation-building strategies and contending with the legacies of ancestors. A typical pyromancer patiently waits for the opportune moment to act, but when he does, it is with sudden and devastating force.
+
+**Implement Wonders:** [[[evocation I]]] (1st), [[[evocation II]]] (3rd), [[[transmutation III]]] (5th), [[[evocation IV]]] (7th), [[[divination V]]] (9th), [[[evocation VI]]] (11th), [[[evocation VII]]] (13th), [[[evocation VIII]]] (15th), [[[transmutation IX]]] (17th)
+
+**Marvels:** A pyromancer can manipulate time to halt foes, hasten allies, save up unneeded time for later, and even change the past.
+
+* **Seize the Moment (Sp):** At 2nd level, once per day as a standard action, you can freeze a creature in time for 1 round. During this time, it is impossible for the target to be affected by any creature or force. The target can resist with a successful Fortitude save. Treat this marvel as a 2nd-level transmutation.
+* **Acceleration (Sp):** At 8th level, you can use [[[haste]]] at your caster level once per hour.
+* **Burn the Candle at Both Ends (Sp):** At 14th level, once per hour, you can store unused time in your implement as a free action as a part of ending your turn. For each of the following actions, if he had that action available but did not use it for the turn, it is stored: swift action, move action, and standard action. As a swift action, you can extinguish the fire to release all stored actions, allowing him to use those actions during your current turn. The stored actions are lost if they are not released within 1 minute. Treat this marvel as a 7thlevel transmutation.
+* **Rewrite Reality (Su):** At 20th level, your influence over fate extends a moment into the past. He can use your influence cause and influence effect abilities to alter a roll after the effects have been applied, but before he or any ally takes another action. Any actions taken and rolls made in the intervening time may be changed by the rewrite.
+
+**Attainments:** The following attainments complement the smoldering fire implement: foresight, omen reading, primal flux, teleport, thousandfold moment, twofold moment.
