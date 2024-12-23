@@ -49,14 +49,32 @@ school, but the process is unpredictable and not even the illuminatus can know f
 
    Upon reaching 3rd level, and at every odd-numbered illuminatus level after that (5th, 7th, and so on), you can choose to learn a new wonder in place of one you already know. In effect, you lose the old wonder in exchange for the new one. The new wonder’s level must be the same as that of the wonder being exchanged. You may swap only a single wonder at any given level, and must choose whether or not to swap the wonder at the same time that you gain new wonders known for the level.
 
-   An illuminatus need not prepare his wonders in 
-advance. He can cast a spell from any wonder he knows 
-at any time, provided he has not yet used up his spells 
-per day for that spell level. Casting an illuminatus spell 
-is a standard action that requires verbal, somatic, and 
-focus components (and no other components), regard
-less of which wonder is chosen or which spell results. 
-The somatic component can and must be performed 
-with the hand holding the focus component, which is 
-the illuminatus’s chosen implement. If the illuminatus 
-does not have access to his implement he must make
+   You do not need to prepare your wonders in advance. You can cast a spell from any wonder you know at any time, provided you have not yet used up your spells per day for that spell level. Casting an illuminatus spell is a standard action that requires verbal, somatic, and focus components (and no other components), regardless of which wonder is chosen or which spell results. The somatic component can and must be performed with the hand holding the focus component, which is your chosen implement. If you does not have access to your implement you must make a caster check DC (20 + spell level)) to successfully cast the spell. You choose the wonder from which you will cast when you begin casting the spell; when the spell is completed, you roll d8 on the table for that wonder to determine which spell it is. If a 7 or 8 is rolled, you produce the effect of your choice from that wonder table. Once the spell effect has been 
+determined, you can choose to cast the spell on any appropriate area or target within range, but you cannot choose to cancel the spellcasting; even if you want to avoid the effect.
+
+**Cantrips:** You learn a number of cantrips, or 0-level wonders, as noted on Table 2: Illuminatus Wonders Known. Spells are cast from these wonders like any other wonder, but such spells do not consume any spell slots and may be used again.
+
+##purple|**Table 2: Illuminatus Wonders Known**##
+||~  Level ||~ 0th||~ 1st||~ 2nd||~  3rd ||~ 4th||~  5th||~  6th||~  7th||~ 8th ||~ 9th||
+|| 1st|| 4 ||1* ||— ||— ||— ||— ||— ||— ||—|| —||
+|| 2nd|| 4|| 2|| —|| —|| —|| —|| —|| —|| —|| —||
+|| 3rd|| 5|| 2|| 0* ||— ||—|| —|| —|| —|| —|| —||
+ 4th 5 3 0 — — — — — — —||
+ 5th 6 3 1 0* — — — — — —||
+ 6th 6 4 2 0 — — — — — —||
+ 7th 7 4 2 1 0* — — — — —||
+ 8th 7 4 3 2 0 — — — — —||
+ 9th 7 4 3 2 1 0* — — — —||
+ 10th 7 4 4 3 2 0 — — — —||
+ 11th 7 4 4 3 2 1 0* — — —||
+ 12th 7 4 4 3 3 2 0 — — —||
+ 13th 7 4 4 3 3 2 1 0* — —||
+ 14th 7 4 4 3 3 3 2 0 — —||
+ 15th 7 4 4 3 3 3 2 1 0* —||
+ 16th 7 4 4 3 3 3 2 2 0 —||
+ 17th 7 4 4 3 3 3 2 2 1 0*||
+ 18th 7 4 4 3 3 3 2 2 2 0||
+ 19th 7 4 4 3 3 3 2 2 2 1||
+ 20th 7 4 4 3 3 3 2 2 2 2||
+
+@@*@@ A wonder is learned from the illuminatus’s implement at this level in addition to the indicated number of wonders of the illuminatus’s choice.
