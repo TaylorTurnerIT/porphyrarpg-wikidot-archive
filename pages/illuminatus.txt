@@ -1,4 +1,11 @@
 title:Illuminatus
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 A chaos illuminate, or illuminatus is able to glimpse the infinitely complex and shifting strands of chance, destiny, and possibility that tie time’s beginning to its end and root them both in primordial Chaos. By meditating on archetypal symbols suggested by knucklebones, re
 corded on cards, or using other implements, the illuminatus can see beyond the physical shape of the world to the potential within beings and events around him. An illuminatus’s connection to the primordial foam of infinite possibilities that exist in every moment, remnants of the eternal chaos that existed before time began, allows him to readily see and manipulate luck and possibility, and with enough experience to eventually shape reality as he desires. Some advanced illuminati even claim to shape these possibilities directly, approaching the power over fate wielded by deities.
 
@@ -52,6 +59,8 @@ school, but the process is unpredictable and not even the illuminatus can know f
    You do not need to prepare your wonders in advance. You can cast a spell from any wonder you know at any time, provided you have not yet used up your spells per day for that spell level. Casting an illuminatus spell is a standard action that requires verbal, somatic, and focus components (and no other components), regardless of which wonder is chosen or which spell results. The somatic component can and must be performed with the hand holding the focus component, which is your chosen implement. If you does not have access to your implement you must make a caster check DC (20 + spell level)) to successfully cast the spell. You choose the wonder from which you will cast when you begin casting the spell; when the spell is completed, you roll d8 on the table for that wonder to determine which spell it is. If a 7 or 8 is rolled, you produce the effect of your choice from that wonder table. Once the spell effect has been 
 determined, you can choose to cast the spell on any appropriate area or target within range, but you cannot choose to cancel the spellcasting; even if you want to avoid the effect.
 
+> **Metamagic Wonders:** Your spells cannot be modified by metamagic feats or metamagic rods aside from [[[Heighten Spell]]], [[[Quicken Spell]]], [[[Silent Spell]]], and [[[Still Spell]]] because the illuminatus only knows the spell’s level, casting time, and components before it is too late to alter the effect. Modifying your spell with metamagic feats aside from [[[Quicken Spell]]] extends the casting time to 1 full-round action, as normal for spontaneous spellcasters.
+
 **Cantrips:** You learn a number of cantrips, or 0-level wonders, as noted on Table 2: Illuminatus Wonders Known. Spells are cast from these wonders like any other wonder, but such spells do not consume any spell slots and may be used again.
 
 ##purple|**Table 2: Illuminatus Wonders Known**##
@@ -59,22 +68,82 @@ determined, you can choose to cast the spell on any appropriate area or target w
 || 1st|| 4 ||1* ||— ||— ||— ||— ||— ||— ||—|| —||
 || 2nd|| 4|| 2|| —|| —|| —|| —|| —|| —|| —|| —||
 || 3rd|| 5|| 2|| 0* ||— ||—|| —|| —|| —|| —|| —||
- 4th 5 3 0 — — — — — — —||
- 5th 6 3 1 0* — — — — — —||
- 6th 6 4 2 0 — — — — — —||
- 7th 7 4 2 1 0* — — — — —||
- 8th 7 4 3 2 0 — — — — —||
- 9th 7 4 3 2 1 0* — — — —||
- 10th 7 4 4 3 2 0 — — — —||
- 11th 7 4 4 3 2 1 0* — — —||
- 12th 7 4 4 3 3 2 0 — — —||
- 13th 7 4 4 3 3 2 1 0* — —||
- 14th 7 4 4 3 3 3 2 0 — —||
- 15th 7 4 4 3 3 3 2 1 0* —||
- 16th 7 4 4 3 3 3 2 2 0 —||
- 17th 7 4 4 3 3 3 2 2 1 0*||
- 18th 7 4 4 3 3 3 2 2 2 0||
- 19th 7 4 4 3 3 3 2 2 2 1||
- 20th 7 4 4 3 3 3 2 2 2 2||
+|| 4th|| 5|| 3|| 0|| —|| —|| —|| — ||—|| — ||—||
+|| 5th ||6 ||3|| 1|| 0*|| —|| —|| —|| —|| —|| —||
+|| 6th ||6 ||4 ||2|| 0|| — ||— ||— ||—|| —|| —||
+|| 7th ||7 ||4 ||2 ||1|| 0*|| —|| —|| —|| —|| —||
+|| 8th ||7 ||4 ||3 ||2 ||0 ||—|| —|| —|| —|| —||
+|| 9th ||7 ||4 ||3 ||2 ||1 ||0*|| —|| —|| —|| —||
+|| 10th ||7 ||4 ||4 ||3 ||2 ||0 ||— ||— ||— ||—||
+|| 11th|| 7 ||4 ||4 ||3 ||2|| 1|| 0*|| —|| —|| —||
+|| 12th ||7 ||4 ||4 ||3 ||3 ||2 ||0 ||— ||—|| —||
+|| 13th ||7 ||4 ||4|| 3|| 3|| 2|| 1 ||0*|| —|| —||
+|| 14th ||7 ||4 ||4 ||3 ||3 ||3 ||2 ||0 ||—|| —||
+|| 15th|| 7 ||4 ||4|| 3 ||3 ||3 ||2 ||1|| 0*|| —||
+|| 16th ||7 ||4 ||4|| 3|| 3|| 3|| 2|| 2|| 0|| —||
+|| 17th ||7 ||4 ||4|| 3|| 3|| 3|| 2|| 2|| 1|| 0*||
+|| 18th ||7 ||4 ||4 ||3 ||3 ||3 ||2 ||2 ||2 ||0||
+|| 19th ||7 ||4|| 4 ||3 ||3 ||3 ||2 ||2 ||2|| 1||
+|| 20th ||7 ||4 ||4 ||3 ||3|| 3 ||2 ||2 ||2|| 2||
 
 @@*@@ A wonder is learned from the illuminatus’s implement at this level in addition to the indicated number of wonders of the illuminatus’s choice.
+
+Implement: Each illuminatus’s talent for reading pos
+sibilities depends on one particular implement whose 
+symbols help him to interpret what he senses. The 
+implement chosen is required as a focus component to 
+cast his spells and grants the illuminatus a number of 
+bonus wonders and abilities called marvels. For a full list 
+of implements, see page 9.
+   An illuminatus gains one bonus wonder known for 
+each level of illuminatus spell he can cast, from 1st on 
+up, according to his implement.
+   The implement grants the illuminatus a marvel at 
+2nd, 8th, 14th, and 20th levels. Unless noted otherwise, 
+performing a marvel is a full-round action. Most marvels 
+are spell-like abilities, so they can be disrupted much 
+like spells and provoke attacks of opportunity unless cast 
+defensively. In order to activate any spell-like marvel, the 
+illuminatus must have his implement in hand and per
+form motions similar to a somatic component for a spell 
+with that hand. Unless noted otherwise, a marvel can be 
+used at will. The save to resist a marvel, if any, is equal to 
+10 + spell level + the illuminatus’s Charisma modifier.
+   An illuminatus who wishes to change the implement 
+he uses must abandon his old implement for one month. 
+During this month, he must meditate on the symbolism 
+of the new implement for at least an hour each day. All 
+marvels and bonus wonders from the old implement are 
+replaced by their equivalents from the new implement.
+
+**Implements**
+[[module ListPages category="*" order="title" perPage="150" +tag="implement" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+ Influence Cause (Su): An illuminatus can naturally 
+sense which path leads to success and which to failure. 
+When the illuminatus rolls a d20, he can activate this 
+ability as an immediate action in order to roll again 
+before the effects are determined. He uses the new result 
+even if it is worse. This ability can be used only once per 
+day at 1st level, and one additional time per day at 5th 
+level and every four levels thereafter.
+ Influence Effect (Su): An illuminatus can perceive and 
+tug the strands of chance and fate that connect his ac
+tions with their effects. A number of times per day equal 
+to 3 + his Charisma modifier, when the illuminatus 
+rolls dice to determine the effect of a wonder, ability, or 
+attack, including rolling for a wonder’s effect or a dam
+age roll, he can use an immediate action to roll again. 
+Similarly, when cards are drawn to determine the effect 
+of a magic item or ability he activates, he can draw again 
+as an immediate action. The illuminatus must choose to 
+use this ability before the effects are applied, and he uses 
+the new result even if it is worse.
+
+
+
+
+
+> **Wonders and magic items:**  Since crafting a magic item depends only on knowing a spell and triggering an available spell slot, rather than casting the spell, an illuminatus can reliably meet spell requirements for crafting magic items without any roll on a wonder table.
