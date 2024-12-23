@@ -13,17 +13,18 @@ The illuminatus spell list is divided into raw potential spells called wonders. 
 **Abjuration 0**
 ||~ d8||~ Spell||
 || 1–2 ||[[[Magic Glyph]]]||
-|| 3–4 ||[[[Prestidigitation]]]||
-|| 5–6 ||[[[Resistance]]]||
+|| 3–4 ||[[[Resistance]]]||
+|| 5–6 ||[[[Scent Bane]]]||
 
- Conjuration 0
- d8 Spell
- 1 Acid splash
- 2 Arcane mark
- 3 Create water
- 4 Prestidigitation
- 5 Stabilize
- 6 Summon instrument
+**Conjuration 0**
+||~ d8||~ Spell||
+|| 1|| [[[Acid splash]]]||
+|| 2|| [[[Alleviate]]]||
+|| 3|| [[[Create water]]]||
+|| 4|| [[[Fanged Spray]]]||
+|| 5 ||[[[Stabilize]]]||
+|| 6 ||[[[Summon instrument]]]||
+
  Divination 0
  d8 Spell
  1 Detect magic
@@ -32,6 +33,7 @@ The illuminatus spell list is divided into raw potential spells called wonders. 
  4 Know direction
  5 Read magic
  6 SiftAPG
+
  Enchantment 0
  d8 Spell
  1–2 Daze
