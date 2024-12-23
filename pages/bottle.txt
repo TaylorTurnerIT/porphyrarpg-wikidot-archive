@@ -7,48 +7,10 @@ The bottle implement is read in a practice known as hydromancy, which is perform
 
 **Implement Wonders:** [[[abjuration I]]] (1st), [[[conjuration II]]] (3rd), [[[abjuration III]]] (5th), [[[abjuration IV]]] (7th), [[[abjuration V]]] (9th), [[[enchantment VI]]] (11th), [[[conjuration VII]]] (13th), [[[abjuration VIII]]] (15th), [[[abjuration IX]]] (17th).
 
-Marvels: A hydromancer can create unexpected potions, 
-grant his influence to allies, escape lingering effects, and 
-liberate friends while harming their assailants.
- Improvise Potion (Sp): At 2nd level, the illuminatus can 
-create a potion with 1d4 rounds of effort, an empty vial, 
-and at least three different liquids of any sort. At the end 
-of that time, he spends a spell slot of 3rd level or lower 
-and rolls on the table of random potions for that spell 
-level. (The table can be found in Pathfinder RPG Ulti
-mate Equipment.) The potion becomes foul-tasting water 
-when the illuminatus next readies his spells for the day. 
-Treat this marvel as a 2nd-level universal spell.
- Cryptic Guidance (Sp): At 8th level, the illuminatus can 
-study his implement to offer enigmatic advice that only 
-becomes clear the instant it is useful to an ally within 30 
-feet. The illuminatus can move one daily use of either 
-his influence cause ability or influence effect ability to 
-his ally. That ally can activate the ability as an immediate 
-action, gaining the appropriate benefit as if she were the 
-illuminatus. The use fades after 8 hours if unused. Treat 
-this marvel as a 3rd-level divination.
- Second Chances (Sp): At 14th level, the illuminatus can 
-glimpse the secrets of freedom and triumph and share 
-them with his allies. Each ally within 30 feet subject to 
-an ongoing spell or effect that allows a saving throw can 
-make a new saving throw immediately; success indicates 
-that the effect ends for that ally. For a number of rounds 
-equal to the illuminatus’s caster level, whenever a target 
-fails a saving throw against an effect, she can attempt a 
-new saving throw 1 round later if it is still ongoing. Suc
-cess on the second saving throw ends the effect for her. 
-Treat this marvel as a 7th-level abjuration.
- Kaleidoscopic Liberation (Sp): At 20th level, once per 
-day, the illuminatus can produce an effect similar to 
-freedom, except that it affects up to four creatures and a 
-prismatic spray emanates in a direction of the illumina
-tus’s choice from each creature freed from a spell or item 
-that had been affecting it against its will. If a creature 
-is caught in the area of multiple sprays, it is affected by 
-only one. The illuminatus can activate this marvel even if 
-he would otherwise be prevented from acting by a condi
-tion that freedom can remove, provided he targets him
-self. Treat this marvel as a 9th-level abjuration.
+**Marvels:** A hydromancer can create unexpected potions, grant his influence to allies, escape lingering effects, and liberate friends while harming their assailants.
+* **Improvise Potion (Sp):** At 2nd level, you can create a potion with 1d4 rounds of effort, an empty vial, and at least three different liquids of any sort. At the end of that time, you spend a spell slot of 3rd level or lower and rolls on the table of random potions for that spell level. The potion becomes foul-tasting water when you next readies his spells for the day. Treat this marvel as a 2nd-level universal spell.
+* **Cryptic Guidance (Sp):** At 8th level, you can study you implement to offer enigmatic advice that only becomes clear the instant it is useful to an ally within 30 feet. You can move one daily use of either his influence cause ability or influence effect ability to your ally. That ally can activate the ability as an immediate action, gaining the appropriate benefit as if they were the illuminatus. The use fades after 8 hours if unused. Treat this marvel as a 3rd-level divination.
+* **Second Chances (Sp):** At 14th level, you can glimpse the secrets of freedom and triumph and share them with your allies. Each ally within 30 feet subject to an ongoing spell or effect that allows a saving throw can make a new saving throw immediately; success indicates that the effect ends for that ally. For a number of rounds equal to your caster level, whenever a target fails a saving throw against an effect, they can attempt a new saving throw 1 round later if it is still ongoing. Success on the second saving throw ends the effect for them. Treat this marvel as a 7th-level abjuration.
+* **Kaleidoscopic Liberation (Sp):** At 20th level, once per day, you can produce an effect similar to [[[freedom]]], except that it affects up to four creatures and a [[[prismatic spray]]] emanates in a direction of the your choice from each creature freed from a spell or item that had been affecting it against its will. If a creature is caught in the area of multiple sprays, it is affected by only one. You can activate this marvel even if he would otherwise be prevented from acting by a condition that freedom can remove, provided you target himself. Treat this marvel as a 9th-level abjuration.
 
 **Attainments:** The following attainments complement the bottle implement: another life, cloak of chaos, prismatic mantle, reckless deflection, sphere of influence, thousandfold moment, twofold moment
