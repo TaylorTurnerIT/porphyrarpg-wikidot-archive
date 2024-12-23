@@ -1,0 +1,7 @@
+title:Evocation III
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
