@@ -97,6 +97,8 @@ determined, you can choose to cast the spell on any appropriate area or target w
    If you wish to change the implement you use must abandon your old implement for one month. During this month, you must meditate on the symbolism of the new implement for at least an hour each day. All marvels and bonus wonders from the old implement are replaced by their equivalents from the new implement.
 
 **Implements**
+All illuminati use an implement of some kind to help make sense of the chaotic jumble of possibilities presented by any moment.
+
 [[module ListPages category="*" order="title" perPage="150" +tag="implement" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
