@@ -1,0 +1,18 @@
+title:Divination 0
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Divination 0**
+||~ d8 ||~ Spell||
+|| 1|| [[[Detect magic]]]
+|| 2|| [[[Detect poison]]]||
+|| 3 ||[[[Guidance]]]||
+|| 4 ||[[[Know direction]]]||
+|| 5 ||[[[Read magic]]]||
+|| 6 ||[[[Sift]]]||
