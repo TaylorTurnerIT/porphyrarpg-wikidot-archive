@@ -1,0 +1,17 @@
+title:Enchantment Ii
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+**Enchantment II**
+||~ d8||~ Spell||
+|| 1 ||[[[Aid]]]||
+|| 2 ||[[[Calm emotions]]]||
+|| 3 ||[[[Enthrall]]] or [[[zone of truth]]] (caster’s choice)||
+|| 4 ||[[[Hideous laughter]]]||
+|| 5 ||[[[Tactical acumen]]]||
+|| 6||[[[ Unnatural lust]]]||
