@@ -1,0 +1,16 @@
+title:Conjuration I
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Conjuration I**
+||~ d8 ||~ Spell||
+|| 1 ||[[[Cure light wounds]]]||
+|| 2 ||[[[Grease]]]||
+|| 3 ||[[[Force armor]]]||
+|| 4 ||[[[Mount]]]||
+|| 5|| [[[Obscuring mist]]]||
+|| 6 ||[[[Summon monster I]]] (all creatures gain the [[[chthonic template]]])||
