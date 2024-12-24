@@ -1,4 +1,14 @@
 title:Necromancy I
+**Necromancy I**
+||~ d8 ||~ Spell||
+|| 1 ||[[[Chill touch]]]||
+|| 2 ||[[[Deathwatch]]]||
+|| 3|| [[[Doom]]]||
+|| 4|| [[[Inflict light wounds]]]||
+|| 5 ||[[[Ray of enfeeblement]]]||
+|| 6|| [[[Ray of sickening]]]||
+
+
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
