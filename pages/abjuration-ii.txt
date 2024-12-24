@@ -1,7 +1,17 @@
-title:Abjuration Ii
+title:Abjuration II
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+
+**Abjuration II**
+||~ d8 ||~ Spell||
+|| 1||[[[Bullet shield]]]||
+|| 2 ||[[[Communal endure environment]]] or [[[resist energy]]] (caster’s choice)||
+|| 3|| [[[Miserable pity]]]||
+|| 4 ||[[[Obscure object]]]|| 
+|| 5 ||[[[Communal protection from outsiders]]]|| 
+||6 ||[[[Surmount affliction]]]||
