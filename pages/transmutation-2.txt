@@ -1,4 +1,4 @@
-title:Transmutation 2
+title:Transmutation II
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
@@ -6,7 +6,7 @@ table.wiki-content-table {
 }
 [[/module]]
 
-**Transmutation 2**
+**Transmutation II**
 ||~ d8||~ Spell||
 ||1 ||[[[Alter self]]]||
 || 2 ||[[[Animal aspect]]]||
