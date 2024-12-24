@@ -1,0 +1,18 @@
+title:Divination II
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Divination II**
+||~ d8 ||~ Spell||
+|| 1 ||[[[Detect thoughts]]]||
+|| 2 ||[[[Elemental speech]]] or [[[share language]]] (caster’s choice)||
+|| 3 ||[[[Find traps]]] or [[[whispering lore]]] (caster’s choice)||
+|| 4 ||[[[Follow aura]]] or [[[locate object]]] (caster’s choice)||
+|| 5 [[[See invisible]]]||
+|| 6 ||[[[Share memory]]] or [[[status]]] (caster’s choice)||
