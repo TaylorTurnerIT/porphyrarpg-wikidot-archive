@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Divination I**
+||~ d8||~ Spell||
+||1||[[[Anticipate peril]]]||
+||2||[[[Assess ability]]]||
+||3||[[[Comprehend languages]]]||
+|| 4|| [[[Detect secret doors]]] or [[[detect snares and pits]]] (caster’s choice)||
+|| 5|| [[[Identify]]]||
+|| 6|| [[[Know the enemy]]]||
