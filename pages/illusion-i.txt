@@ -1,15 +1,16 @@
 title:Illusion I
-**Illusion I**
-||~ d8 ||~ Spell||
-|| 1 ||[[[Color spray]]]||
-|| 2 ||[[[Disguise self]]]||
-|| 3|| [[[Shadow weapon]]]||
-|| 4|| [[[Silent image]]]||
-|| 5 ||[[Vanish]]]||
-|| 6 ||[[[Ventriloquism]]]||
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Illusion I**
+||~ d8 ||~ Spell||
+|| 1 ||[[[Color spray]]]||
+|| 2 ||[[[Disguise self]]]||
+|| 3|| [[[Shadow weapon]]]||
+|| 4|| [[[Silent image]]]||
+|| 5 ||[[[Vanish]]]||
+|| 6 ||[[[Ventriloquism]]]||
