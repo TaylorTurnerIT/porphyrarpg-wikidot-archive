@@ -1,4 +1,12 @@
 title:Evocation II
+**Evocation II**
+||~  d8||~  Spell||
+|| 1 ||[[[Frost fall]]]||
+|| 2|| [[[Gust of wind]]]||
+|| 3 ||[[[Pilfering hand]]] or [[[weapon of force]]] (battleaxe only) (caster’s choice)||
+|| 4||[[[Scorching ray]]]||
+|| 5 ||[[[Shatter]]] or [[[sound burst]]] (caster’s choice)||
+|| 6 ||[[[Spontaneous immolation]]]||
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
