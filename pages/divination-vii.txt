@@ -1,0 +1,17 @@
+title:Divination VII
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+**Divination VII**
+||~ d8||~ Spell||
+||1|| [[[Greater arcane sight]]]||
+||2|| [[[Greater named bullet]]]|| 
+||3|| [[[Path to victory]]]||
+||4|| [[[Greater scrying]]]||
+||5|| [[[Stone tell]]] or [[[symbol of scrying]]] (only caster is attuned; fades after 24 hours) (caster’s choice)||
+||6|| [[[Vision]]]||
