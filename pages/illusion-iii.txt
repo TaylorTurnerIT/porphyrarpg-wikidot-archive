@@ -1,4 +1,12 @@
 title:Illusion III
+**Illusion III**
+||~ d8||~ Spell||
+||1|| [[[Agonizing rebuke]]]||
+||2|| [[[Displacement]]]||
+||3|| [[[Fearsome duplicate]]]||
+||4|| [[[Invisibility sphere]]]||
+||5|| [[[Loathsome veil]]]||
+||6|| [[[Major image]]]||
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
