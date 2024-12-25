@@ -1,7 +1,16 @@
-title:Conjuration Iii
+title:Conjuration III
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Conjuration III**
+ ||~ d8||~ Spell||
+ ||1|| [[[Aqueous orb]]]||
+ ||2|| [[[Cure serious wounds]]]||
+ ||3|| [[[Jester’s jaunt]]]||
+ ||4|| [[[Spiked pit]]]||
+ ||5|| [[[Stinking cloud]]]||
+ ||6|| [[[S]]]mon monster III]]] ([[[chthonic template]]])||
