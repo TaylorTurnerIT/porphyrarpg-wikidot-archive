@@ -1,0 +1,11 @@
+title:6th Level Wonders
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+[[module ListPages category="*" order="title" perPage="250" tags="wonder6" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
