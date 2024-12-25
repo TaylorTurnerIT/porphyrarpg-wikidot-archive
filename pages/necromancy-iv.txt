@@ -1,0 +1,16 @@
+title:Necromancy IV
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Necromancy IV**
+||~ d8||~ Spell||
+||1|| [[[Aura of doom]]]||
+||2|| [[[Deathless]]]||
+||3|| [[[Enervation]]]||
+||4|| [[[Greater false life]]]||
+||5|| [[[Fear]]]||
+||6|| [[[Inflict critical wounds]]]||
