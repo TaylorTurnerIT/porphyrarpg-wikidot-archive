@@ -1,0 +1,5 @@
+title:Unleash Weapon Potential
+**Unleash Weapon Potential**
+You can unleash the potential in magic weapons of the type of your choice.
+**Prerequisite:** [[[Craft Magic Arms and Armor]]], [[[Weapon Focus]]] with selected weapon, BAB +4
+**Benefit:** Your deep understanding of magic weapons of the chosen type allows you to coax unexpected new magical effects out of them. As a standard action, roll on the wonder table corresponding to the school of the weapon’s aura and the spell level equal to one-third its caster level (minimum 0). The spell’s caster level is equal to the weapon’s. The spell’s save DC is 10 + spell level + half spell level. You cannot unleash the potential of weapons that are destroyed when used. You can coax this magic once per day per two class levels.
