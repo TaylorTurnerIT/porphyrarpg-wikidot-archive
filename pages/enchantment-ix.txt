@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Enchantment IX**
+||~ d8||~ Spell||
+||1|| [[[Antipathy]]] or [[[sympathy]]] (caster’s choice)||
+||2|| [[[Dominate monster]]]||
+||3|| [[[Heroic invocation]]]||
+||4|| [[[Mass hold monster]]]||
+||5|| [[[Overwhelming presence]]]||
+||6|| [[[Power word kill]]]||
