@@ -1,0 +1,7 @@
+title:Wild Potential
+**Wild Potential (Class)**
+ You can recklessly tap into chaotic forces beyond your control for the chance at more (or possibly less) potent spells.
+**Prerequisite:** Caster level 5th.
+**Benefit:** Three times per day, you can declare a spell to be subject to this feat as you begin casting it. The spell’s caster level is adjusted by 1d4–2 (producing a bonus if the adjustment is positive or a penalty if the adjustment is negative). If the penalty reduces your caster level to 0 or below, the spell fails and is wasted.
+-----
+**(CL 11th):** Your caster level adjustment is 2d4-4.
