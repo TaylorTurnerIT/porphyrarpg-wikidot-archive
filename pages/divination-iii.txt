@@ -1,0 +1,16 @@
+title:Divination III
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    m]]]in:0;
+}
+[[/module]]
+
+**Divination III**
+||~ d8||~ Spell||
+||1|| [[[Arcane sight]]]||
+||2|| [[[Augury]]]||
+||3|| [[[Guiding star]]] or [[[witness]]] (caster’s choice)||
+||4|| [[[Locate weakness]]]||
+||5|| [[[Seek thoughts]]]||
+||6|| [[[Speak with animals]]] or [[[tongues]]] (caster’s choice)||
