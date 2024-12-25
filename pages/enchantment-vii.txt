@@ -1,0 +1,16 @@
+title:Enchantment Vii
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Enchantment VII**
+||~ d8||~ Spell||
+||1|| [[[Mass cacophonous call]]]||
+||2|| [[[Frozen note]]]||
+||3|| [[[Insanity]]]||
+||4|| [[[Power word blind]]]||
+||5|| [[[Song of discord]]]||
+||6|| [[[Waves of ecstasy]]]||
