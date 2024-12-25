@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Evocation III**
+||~ d8||~ Spell||
+||1|| [[[Daylight]]]||
+||2|| [[[Deeper darkness]]]||
+||3|| [[[Elemental aura]]]||
+||4|| [[[Fireball]]]||
+||5|| [[[Lightning bolt]]]||
+||6|| [[[Searing light]]]||
