@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Illusion IX**
+||~ d8||~ Spell||
+||1||[[[Limited wish]]] (can duplicate illusions of up to 8th level and cannot duplicate spells with material components costing more than 1,000 gp)||
+||2||[[[Screen]]]||
+||3||[[[Shades]]]||
+||4||needed||
+||5||[[[Greater shadow evocation]]] (can duplicate evocation spells of up to 8th level)||
+||6||[[[Weird]]]||
