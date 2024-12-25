@@ -1,4 +1,19 @@
-title:Divination Iv
+title:Divination IV
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Divination IV**
+||~ d8||~ Spell||
+||1|| [[[Remote Sense]]] or [[[detect scrying]]] (caster’s choice)||
+||2|| [[[Discern lies]]]||
+||3|| [[[Hunter’s eye]]] or [[[named bullet]]] (caster’s choice)||
+||4|| [[[Locate creature]]]||
+||5|| [[[Speak with plants]]]||
+||6|| [[[Communal tongues]]]||
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
