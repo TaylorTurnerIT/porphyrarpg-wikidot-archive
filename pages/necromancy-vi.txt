@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Necromancy VI**
+||~ d8||~ Spell||
+||1|| [[[Major curse]]]||
+||2|| [[[Eyebite]]]||
+||3|| [[[Harm]]]||
+||4|| [[[Mass inflict moderate wounds]]]||
+||5|| [[[Mark of justice]]]||
+||6|| [[[Unwilling shield]]]||
