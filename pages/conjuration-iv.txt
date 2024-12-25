@@ -5,3 +5,18 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Conjuration IV**
+||~ d8||~ Spell||
+||1|| [[[Acid pit]]]||
+||2|| [[[Kadeg’s Black tentacles]]]||
+||3|| [[[Cape of wasps]]]||
+||4|| [[[Cure critical wounds]]]||
+||5|| [[[King’s castle]]]||
+||6|| [[[Summon monster IV]]] (chthonic creatures only)||
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
