@@ -1,0 +1,18 @@
+title:Transmutation VI
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Transmutation VI**
+||~ d8||~ Spell||
+||1|| [[[Animate objects]]]||
+||2|| [[[Disintegrate]]]||
+||3|| [[[Enemy hammer]]]||
+||4|| [[[Flesh to stone]]] or [[[stone to flesh]]] (caster’s choice)||
+||5|| [[[Form of the dragon I]]]||
+||6|| [[[Tar pool]]]||
