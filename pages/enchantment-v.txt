@@ -1,0 +1,16 @@
+title:Enchantment V
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Enchantment V**
+||~ d8||~ Spell||
+||1|| [[[Greater command]]]||
+||2|| [[[Dominate person]]] or [[[malicious spite]]] (caster’s choice)||
+||3|| [[[Hold monster]]]||
+||4|| [[[Mind fog]]]||
+||5|| [[[Modify memory]]]||
+||6|| [[[Serenity]]]||
