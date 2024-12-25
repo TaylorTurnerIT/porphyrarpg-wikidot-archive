@@ -1,1 +1,17 @@
 title:Abjuration IV
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+**Abjuration IV**
+||~ d8||~ Spell||
+||1|| [[[Antiplant shell]]] or [[[repel vermin]]] (caster’s choice)||
+||2|| [[[Dimensional anchor]]] or [[[dismissal]]] (caster’s choice)||
+||3|| [[[Freedom of movement]]]||
+||4|| [[[Lesser globe of invulnerability]]]||
+||5|| [[[Life bubble]]] ||
+||6|| [[[Spell immunity]]] or [[[communal nondetection]]] (caster’s choice)||
