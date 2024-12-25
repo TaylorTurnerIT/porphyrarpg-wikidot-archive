@@ -1,7 +1,16 @@
-title:Evocation Iv
+title:Evocation IV
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Evocation IV**
+||~ d8||~ Spell||
+||1|| [[[Detonate]]]||
+||2|| [[[Dragon’s breath]]]||
+||3|| [[[Fire shield]]]||
+||4|| [[[Ice storm]]]||
+||5|| [[[Telekinetic charge]]]]||
+||6|| [[[Wall of ice]]]||
