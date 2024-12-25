@@ -5,3 +5,13 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+
+**Abjuration IX**
+||~ d8||~ Spell||
+||1|| [[[Freedom]]]||
+||2|| [[[Imprisonment]]]||
+||3|| [[[Mage’s disjunction]]]||
+||4|| [[[Communal mind blank]]]||
+||5|| [[[Prismatic sphere]]]||
+||6|| [[[Wall of suppression]]]||
