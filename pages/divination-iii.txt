@@ -2,7 +2,7 @@ title:Divination III
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
-    m]]]in:0;
+    margin:10;
 }
 [[/module]]
 
