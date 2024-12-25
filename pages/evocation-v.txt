@@ -1,0 +1,16 @@
+title:Evocation V
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Evocation V**
+||~ d8||~ Spell||
+||1|| [[[Cone of cold]]]||
+||2|| [[[Fire snake]]]||
+||3|| [[[Icy prison]]]||
+||4|| [[[Lightning arc]]]
+||5|| [[[Sending]]], [[[sonic thrust]]], or [[[wall of sound]]] (caster’s choice)||
+||6|| [[[Wall of force]]]||
