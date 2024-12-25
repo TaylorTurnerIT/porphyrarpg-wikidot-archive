@@ -7,8 +7,6 @@ table.wiki-content-table {
 [[/module]]
 
 
-
-
 **Necromancy IX**
 ||~ d8||~ Spell||
 ||1|| [[[Astral projection]]] (lasts 24 hours)||
@@ -16,4 +14,4 @@ table.wiki-content-table {
 ||3||needed||
 ||4||[[[mass suffocation]]]||
 ||5||[[[Symbol of weakness]]] (only caster is attuned; fades after 24 hours)||
-||6||[[[Wail of the banshee]]]
+||6||[[[Wail of the banshee]]]||
