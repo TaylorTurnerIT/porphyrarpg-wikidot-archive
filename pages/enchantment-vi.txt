@@ -1,1 +1,17 @@
 title:Enchantment VI
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+**Enchantment VI**
+||~ d8||~ Spell||
+||1|| [[[Mass blessing of luck and resolve]]]||
+||2|| [[[Cloak of dreams]]]||
+||3|| [[[Envious urge]]]||
+||4|| [[[Greater heroism]]]||
+||5|| [[[Mass suggestion]]]||
+||6|| [[[Vengeful outrage]]]||
