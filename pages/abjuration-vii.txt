@@ -1,0 +1,16 @@
+title:Abjuration VII
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Abjuration VII**
+||~ d8||~ Spell||
+||1|| [[[Circle of clarity]]]||
+||2|| [[[Deflection]]]||
+||3|| [[[Fool’s forbiddance]]]||
+||4|| [[[Repulsion]]]||
+||5|| [[[Sequester]]]||
+||6|| [[[Spell turning]]]||
