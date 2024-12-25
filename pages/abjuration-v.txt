@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Abjuration V**
+||~ d8||~ Spell||
+||1|| [[[Break enchantment]]]||
+||2|| [[[Curse of magic negation]]]||
+||3|| [[[Dispel outsiders]]]||
+||4|| [[[Spell resistance]]] or [[[communal spell immunity]]] (caster’s choice)||
+||5|| [[[Stoneskin]]]||
+||6|| [[[Wreath of blades]]]||
