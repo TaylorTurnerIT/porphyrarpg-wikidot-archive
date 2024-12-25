@@ -1,7 +1,16 @@
-title:Conjuration Vii
+title:Conjuration VII
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Conjuration VII**
+||~ d8||~ Spell||
+||1|| [[[Creeping doom]]]||
+||2|| [[[Mass cure serious wounds]]]||
+||3|| [[[Mage’s magnificent mansion]]] or [[[rampart]]] (caster’s choice)||
+||4|| [[[Summon monster VII]]] ([[[chthonic creatures]]] only)||
+||5|| [[[Greater teleport]]]||
+||6|| [[[Walk through space]]]||
