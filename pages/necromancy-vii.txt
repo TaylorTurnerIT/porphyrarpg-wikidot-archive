@@ -1,0 +1,18 @@
+title:Necromancy VII
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Necromancy VII**
+||~ d8||~ Spell||
+||1|| [[[Circle of death]]] or [[[undeath to death]]] (caster’s choice)||
+||2|| [[[Control undead]]]||
+||3|| [[[Finger of death]]]||
+||4|| [[[Mass inflict serious wounds]]]||
+||5|| [[[Symbol of fear]]] (only caster is attuned; fades after 24 hours)||
+||6|| [[[Waves of exhaustion]]]||
