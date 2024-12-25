@@ -1,7 +1,16 @@
-title:Transmutation Ix
+title:Transmutation IX
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Transmutation IX**
+||~ d8||~ Spell||
+||1|| [[[Etherealness]]]||
+||2||[[[Fiery body]]]|
+||3||[[[Polar midnight]]]||
+||4||[[[Time stop]]]||
+||5||[[[Transmute blood to acid]]]||
+||6||[[[World wave]]]||
