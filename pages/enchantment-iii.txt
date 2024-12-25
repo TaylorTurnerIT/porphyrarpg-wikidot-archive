@@ -1,0 +1,16 @@
+title:Enchantment III
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Enchantment III**
+||~ d8||~ Spell||
+||1|| [[[Animal trance]]] or [[[suggestion]]] (caster’s choice)||
+||2|| [[[Cacophonous call]]]||
+||3|| [[[Deep sl]]]ber]]]||
+||4|| [[[Prayer]]]||
+||5|| [[[Rage]]]||
+||6|| [[[Reckless infatuation]]] or [[[unadulterated loathing]]] ]]] (caster’s choice)||
