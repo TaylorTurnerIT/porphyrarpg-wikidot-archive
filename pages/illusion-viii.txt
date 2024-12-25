@@ -1,0 +1,18 @@
+title:Illusion VIII
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Illusion VIII**
+||~ d8||~ Spell||
+||1|| [[[Limited wish]]] (treat all schools other than illusion as opposition schools; cannot duplicate spell with material component costing more than 1,000 gp)||
+||2|| needed||
+||3|| needed||
+||4|| [[[Scintillating pattern]]]||
+||5|| [[[Greater shadow conjuration]]] (can duplicate spells of up to 7th level)
+||6|| [[[Greater shadow evocation]]]||
