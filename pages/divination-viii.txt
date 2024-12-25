@@ -1,7 +1,16 @@
-title:Divination Viii
+title:Divination VIII
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Divination VIII**
+||~ d8||~ Spell||
+||1|| needed||
+||2|| [[[Limited wish]]] (treat all schools other than divination as opposition schools; cannot duplicate spell with material component costing more than 1,000 gp)||
+||3|| [[[Moment of prescience]]]||
+||4|| needed||
+||5|| [[[Prediction of failure]]]||
+||6|| [[[Greater prying eyes]]]||
