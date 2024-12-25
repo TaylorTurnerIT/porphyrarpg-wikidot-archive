@@ -1,7 +1,23 @@
-title:Transmutation Vii
+title:Transmutation VII
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Transmutation VII**
+||~ d8||~ Spell||
+||1|| [[[Ethereal jaunt]]]||
+||2|| [[[Mass fly]]]||
+||3|| [[[Form of the dragon II]]]||
+||4|| [[[Ice body]]]||
+||5|| [[[Reverse gravity]]]||
+||6|| [[[Twin form]]]||
