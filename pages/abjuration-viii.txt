@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Abjuration VIII**
+||~ d8||~ Spell||
+||1|| [[[Cloak of chaos]]], [[[holy aura]]], or [[[unholy aura]]] (caster’s choice)||
+||2|| [[[Dimensional lock]]]||
+||3|| [[[Mind blank]]]||
+||4|| [[[Prismatic wall]]]||
+||5|| [[[Repel metal or stone]]]||
+||6|| [[[Greater spell immunity]]]||
