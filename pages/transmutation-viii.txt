@@ -1,7 +1,16 @@
-title:Transmutation Viii
+title:Transmutation VIII
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Transmutation VIII**
+||~ d8||~ Spell||
+||1|| [[[Animal shapes]]]||
+||2|| [[[Form of the dragon III]]]||
+||3|| [[[Frightful aspect]]]||
+||4|| [[[Giant form II]]]||
+||5|| [[[Iron body]]]||
+||6|| [[[Polymorph any object]]]||
