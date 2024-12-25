@@ -1,7 +1,16 @@
-title:Abjuration Iii
+title:Abjuration III
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Abjuration III**
+ ||~ d8||~ Spell||
+ ||1||[[[Cloak of winds]]]||
+ ||2|| [[[Communal protection from arrows]]] or [[[communal resist energy]]] (caster’s choice)||
+ ||3|| [[[Dispel magic]]]||
+ ||4|| [[[Explosive runes]]]||
+ ||5|| [[[Magic circle against outsiders]]] (caster’s choice)||
+ ||6|| [[[Marks of forbiddance]]] or [[[nondetection]]] (caster’s choice)||
