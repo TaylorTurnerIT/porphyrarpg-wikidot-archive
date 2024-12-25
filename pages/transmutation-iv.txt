@@ -1,7 +1,16 @@
-title:Transmutation Iv
+title:Transmutation IV
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Transmutation IV**
+||~ d8||~ Spell||
+||1|| [[[Greater animal aspect]]]||
+||2|| [[[Aspect of the stag]]]||
+||3|| [[[Control water]]] or [[[spike stones]]] (caster’s choice)||
+||4|| [[[Elemental body I]]]||
+||5|| [[[Monstrous physique II]]] or [[[slow]]] (caster’s choice)||
+||6|| Vermin shape II]]]
