@@ -1,0 +1,16 @@
+title:Illusion IV
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Illusion IV**
+||~ d8||~ Spell||
+||1|| [[[Illusory wall]]]||
+||2|| [[[Greater invisibility]]]||
+||3|| [[[Phantasmal killer]]]||
+||4|| [[[Shadow conjuration]]]||
+||5|| [[[Shocking image]]]||
+||6|| [[[Wandering star motes]]]||
