@@ -1,0 +1,17 @@
+title:Necromancy V
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+**Necromancy V**
+||~ d8||~ Spell||
+||1|| [[[Mass inflict light wounds]]]||
+||2|| [[[Magic jar]]]||
+||3|| [[[Possess object]]]||
+||4|| [[[Slay living]]]||
+||5|| [[[Suffocation]]]||
+||6|| [[[Waves of fatigue]]]||
