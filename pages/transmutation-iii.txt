@@ -1,7 +1,16 @@
-title:Transmutation Iii
+title:Transmutation III
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Transmutation III**
+||~ d8||~ Spell||
+|| 1 ||[[[Blink]]]||
+|| 2 ||[[[Fly]]]||
+|| 3 ||[[[Haste]]]||
+|| 4 ||[[[Hostile levitation]]]||
+|| 5 ||[[[Monstrous physique I]]]||
+||6 ||[[[Slow]]]||
