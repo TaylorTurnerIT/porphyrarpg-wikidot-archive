@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Evocation VI**
+||~ d8||~ Spell||
+||1|| [[[Blade barrier]]]||
+||2|| [[[Chain lightning]]]||
+||3|| [[[Contagious flame]]]||
+||4|| [[[Deafening song bolt]]]||
+||5|| [[[Forceful hand]]]||
+||6|| [[[Freezing sphere]]]||
