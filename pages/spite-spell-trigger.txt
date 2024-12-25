@@ -1,0 +1,7 @@
+title:Spite Spell Trigger
+**Spite Spell Trigger (Class)**
+You have honed your reflexes to interrupt wand- and staff users.
+**Prerequisite:** [[[Disruptive]]], 14th-level fighter.
+**Benefit:** Whenever a spell trigger item is activated in your threatened area, you can make an attack of opportunity against the wielder. (The item’s activation is not prevented unless your attack renders the caster incapable of activating the item.)
+-----
+**(Fighter level 18th):** The wielder must make a caster check as if you interrupted a spell or they will lose their action.
