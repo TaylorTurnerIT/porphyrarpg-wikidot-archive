@@ -5,3 +5,12 @@ table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Conjuration IX**
+||~ d8||~ Spell||
+||1|| [[[Gate]]] (normal offering required to call creatures)||
+||2|| [[[Mass heal]]]||
+||3|| [[[Interplanetary teleport]]]||
+||4|| [[[Storm of vengeance]]]||
+||5|| [[[Summon monster IX]]] ([[[chthonic template]]] only)||
+||6|| [[[Tsunami]]]||
