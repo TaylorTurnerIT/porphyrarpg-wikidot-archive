@@ -1,1 +1,16 @@
 title:Conjuration VIII
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Conjuration VIII**
+||~ d8||~ Spell||
+||1|| [[[Incendiary cloud]]]||
+||2|| [[[Mass cure critical wounds]]]||
+||3|| [[[Maze]]]||
+||4|| [[[Seamantle]]]||
+||5|| [[[Summon monster VIII]]] ([[[chthonic template]]])|| 
+||6|| [[[Wall of lava]]]||
