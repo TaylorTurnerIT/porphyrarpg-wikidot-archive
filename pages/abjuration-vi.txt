@@ -1,0 +1,16 @@
+title:Abjuration Vi
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Abjuration VI**
+||~ d8||~ Spell||
+||1|| [[[Antilife shell]]]||
+||2|| [[[Antimagic field]]] or [[[communal stoneskin]]] (caster’s choice)||
+||3|| [[[Banishment]]] or [[[banish seeming]]] (caster’s choice)||
+||4|| [[[Greater dispel magic]]]||
+||5|| [[[Globe of invulnerability]]]||
+||6|| [[[Mage’s private sanctum]]]
