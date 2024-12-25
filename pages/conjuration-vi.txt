@@ -1,7 +1,16 @@
-title:Conjuration Vi
+title:Conjuration VI
 [[module css]]
 /* left align simple tables */
 table.wiki-content-table {
     margin:0;
 }
 [[/module]]
+
+**Conjuration VI**
+||~ d8||~ Spell||
+||1|| [[[Acid fog]]]||
+||2|| [[[Mass cure moderate wounds]]]||
+||3|| [[[Heal]]]||
+||4|| [[[Ice crystal teleport]]]||
+||5|| [[[Summon monster VI]]] (chthonic creatures only)||
+||6|| [[[Wall of iron]]]||
