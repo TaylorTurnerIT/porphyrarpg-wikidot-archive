@@ -1,0 +1,18 @@
+title:Divination VI
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
+
+**Divination VI**
+||~ d8||~ Spell||
+||1|| [[[Analyze dweomer]]]||
+||2|| [[[Commune with nature]]]||
+||3|| [[[Contact other plane]]]||
+||4|| [[[Find the path]]]||
+||5|| [[[Prying eyes]]]||
+||6|| [[[True seeing]]]||
