@@ -11,4 +11,5 @@ Enchantment [curse]
 **Spell Resistance** yes
 
 You crack the mirror to curse a victim with anxiety that can cause him to make a simple failure into a disaster. Whenever the victim fails a skill check or caster level check, he suffers a –2 penalty on any future skill check or caster level check until he succeeds on one or the spell ends. Whenever he fails a saving throw against an effect that can harm objects, an exposed item is harmed as if he had rolled a natural 1 (whether or not he actually did). Whenever he misses with an attack roll, he accidentally aims at a random ally within range instead of his intended target (he counts as his own ally) and strikes that ally if the attack hits her Armor Class.
+
    If the victim succeeds on his saving throw against this spell, its duration is reduced to 1 round.
