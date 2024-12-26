@@ -1,0 +1,30 @@
+title:Knucklebone Of Catastrophes
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+##purple|**Knucklebone of Catastrophes**##
+Moderate necromancy; **CL** 9th 
+**Slot** none; **Price** 10,000 gp; **Weight** —
+##purple|**__Description__**##
+This bit of carved bone has twelve faces inscribed with glowing runes of power. Its magic is activated by simply rolling it in the direction of a target creature, whereupon it levitates at the roller’s eye level and takes an effect according to which face is so displayed. The wielder of the knucklebone is not immune to its effects. 
+ 
+**Table 9: Knucklebone of Catastrophes**
+||~  d12||~  Effect||
+|| 1 ||Target is subject to [[[disfiguring touch]]] (roll 1d4: 1=penalty to ability score selected by rolling 1d6, 2=attack roll penalty, 3=saving throw penalty, 4=speed reduction; Will DC 14 negates).||
+|| 2 ||Target is subject to [[[contagion]]] (roll 1d10 to determine disease, rerolling 10’s; Fortitude DC 14 negates).||
+|| 3 ||Roller and all creatures within 30 feet are subject to [[[crushing despair]]] (Will DC 14 negates).||
+|| 4 ||Thunderbolt strikes centered on target, as [[[call lightning]]] (Reflex DC 14 half) except the bolt also deals 3d4 sonic damage and, unless victims make a Fortitude save against the same DC, they are deafened.||
+|| 5 ||Roller and target are subject to steal sense (roll 1d2: 1 = roller blinded and target deafened, 2 = roller deafened and target blinded; Fortitude DC 14 negates).||
+|| 6 ||Target is subject to [[[curse of disastrous failure]]] (Will DC 14 negates).||
+|| 7 ||Target becomes dimensionally unchained, as [[[blink]]] (Fortitude DC 14 negates).||
+|| 8 ||Target forgets the past 5 minutes (becoming flat-footed until the start of its turn) unless it succeeds on a DC 14 Will save.||
+|| 9 ||Target and all creatures within 15 feet are subject to [[[confusion]]] (Will DC 14 negates).||
+|| 10 ||Target ignites, as [[[spontaneous immolation]]] (Fortitude DC 14 negates).||
+|| 11|| [[[Ash storm]]] centered on roller’s square.||
+|| 12|| A violent explosion is released, dealing 4d6 fire damage and 4d6 bludgeoning damage to the roller and all creatures and objects within 20 feet and half within 40 feet (Reflex DC 14 half).||
+##purple|**Construction**##
+[[[Craft Wondrous Item]]], 3rd level curse spell, creator must worship a protean lord; Cost 5,000 gp; Craft 1,000
