@@ -1,1 +1,21 @@
 title:Coin Of Weal And Woe
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+##purple|**Coin of Weal and Woe**##
+Faint (copper), moderate (silver), or strong (gold or platinum) conjuration
+**CL** 5th (copper), 9th (silver), 13th (gold), 17th (platinum) 
+**Slot** none; Price 650 gp (copper), 2,000 gp (silver), 4,100 gp (gold), 7,000 gp (platinum) **Weight**
+##purple|__Description__##
+ This coin comes in one of four metals and has a white sigil on one face (heads) and a pair of black sigils on the other (tails). Its magic can be activated only once, simply by simply flipping it into the air, whereupon it levitates at the flipper’s eye level and summons a monster (as [[[summon monster I]]]) according to which face is so displayed. A result of heads indicates weal and calls a creature that helps or defends the flipper or whomever she designates; it attacks any creature apparently intending harm to its charge, but otherwise avoids violence. A result of tails indicates woe and calls a creature that attacks or enchants the nearest creature each turn unless directed to a specific foe by the flipper. When the summoned monster vanishes, the coin does as well, a token payment to the creature for its aid.
+
+**Table 8: Coin of Weal and Woe**
+||~  Face ||~ Copper||~  Silver||~  Gold ||~ Platinum||
+||~  Heads ||[[[voidworm-protean|Voidworm]]] (protean)|| [[[azata-bralani|Bralani]]] (azata)|| [[[imentesh-protean| Imentesh]]] (protean)|| Advanced [[[azata-ghaele|ghaele]]] (azata)||
+||~  Tails ||[[[qlippoth-cythnigot|Cythnigot]]] (qlippoth)|| [[[Incubus]]] (demon)|| [[[ Vrock]]] (demon)|| [[[Tarry demodand]]]||
+##purple|__Construction__##
+[[[Craft Wondrous Item]]], 3rd/5th/7th/9th level conjuration spell; Cost 325 gp (copper), 1,000 gp (silver), 2,050 gp (gold), 3,500 gp (platinum); Craft 65 (copper), 200 (silver), 410 (gold), 700 (platinum)
