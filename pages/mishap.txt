@@ -1,0 +1,11 @@
+title:Mishap
+Scrolls and other magic items can produce unexpected results when used incorrectly by spellcasters or characters using the [[[Use Magic Device]]] skill. In addition, certain other special circumstances can turn spells or other magical effects into mishaps. A mishap sometimes has the spell or item’s usual effect, but altered in some way. Other times the effect is changed to a strange new one. To randomly choose a mishap, roll on the following table. The “caster” mentioned below is the user of the item or caster of the spell, as appropriate.
+
+**Table 10: Mishaps**
+||~ d6 ||~ Effect||
+|| 1|| A surge of uncontrolled magical energy deals 1d6 points of damage per spell level to the caster (treat the spell level as half the caster level for magic item abilities that do not simulate spells, or half the caster’s Hit Dice for abilities that are not spells or magic item abilities).||
+|| 2|| If the original effect has one or more targets and there are more possible targets within range than intended targets, that effect takes place but has its targets changed to a number of randomly selected targets equal to the intended number of targets. Otherwise, roll again.||
+|| 3|| If the original effect affects an area, randomly choose a direction from the caster by rolling 1d8. This determines the direction, with 1 indicating the intended direction, and 2 through 8 rotating around the caster in a clockwise direction. Then, multiply the effect’s maximum range by 1d10 x 10% to determine the distance from the caster to place the effect’s point of origin. Otherwise, roll again.||
+|| 4|| The spell has its effects reversed in a comparable or weaker form as determined by the GM. || 
+||5|| The caster or intended target (50% chance of either, if there is a target) suffers a [[[prestidigitation]]] effect to change it or its surroundings in a way reminiscent of the original effect at the original caster level. ||
+|| 6 ||The effect is delayed. Sometime within the next 1d12 hours, the spell activates. If the caster was the intended recipient, the effect works normally from that point. If the caster was not the intended recipient, the effect goes off in the general direction of the original recipient or target, up to the spell’s maximum range, if the target has moved away. ||
