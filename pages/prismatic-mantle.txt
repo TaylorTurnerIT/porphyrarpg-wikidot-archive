@@ -1,0 +1,29 @@
+title:Prismatic Mantle
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Prismatic Mantle**
+Abjuration
+**Level** 5 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** one creature
+**Duration** 10 min./level
+
+The target is wreathed in a kaleidoscopic aura of shifting colors. Creatures with 8 HD or less adjacent to the target are automatically blinded for 2d4 rounds with no chance for a saving throw or spell resistance. Only one or two colors dominate the mantle each round. When the spell begins and each round thereafter, roll on Table 6: Prismatic Mantle Colors to determine which color or colors is dominant that round. Apply the protections matching that color or colors to the warded creature until the color changes.
+
+**Table 6: Prismatic Mantle Colors**
+||~ d8 ||~ Color||~ Effect||
+|| 1|| Red|| Resist fire 30||
+|| 2 ||Orange|| Resist acid 30||
+|| 3 ||Yellow ||Resist electricity 30||
+|| 4 ||Green ||Immunity to poison||
+|| 5 ||Blue ||Immunity to petrification||
+|| 6 ||Indigo|| +8 resistance bonus on saving throws against mind effects||
+|| 7 ||Violet|| Protected by [[[dimensional anchor]]], as the spell||
+|| 8 ||Two colors Roll again twice, ignoring further 8’s||
