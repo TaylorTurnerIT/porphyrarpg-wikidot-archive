@@ -9,8 +9,8 @@ table.wiki-content-table {
 **Warp Magic**
 Abjuration [protean lord]
 **Level** 7 (complex)
-** Components** V, S, M (a protean scale)
-** Saving Throw** none and Fortitude negates
+**Components** V, S, M (a protean scale)
+**Saving Throw** none and Fortitude negates
 **Spell Resistance** no
 
 You warp and shatter magic. This spell functions as [[[greater dispel magic]]] except as noted here. For each spell you dispel or item you suppress with warp magic, each creature subject to the dispelled spell, within the area of that spell, or carrying that item suffers the effect of one warpwave, a chaotic ripple in reality. Each warpwave’s effect can be negated with a successful Fortitude saving throw; a creature caught in multiple warpwaves must save separately against each one. Roll on Table 7 for each warpwave to determine its effect.
