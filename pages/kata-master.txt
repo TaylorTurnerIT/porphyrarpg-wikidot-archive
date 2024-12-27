@@ -1,0 +1,43 @@
+title:Kata Master
+##purple|**Kata Master**##
+ The kata master takes the visual aspect of her martial art to its logical extreme, harnessing her flowing movements and skilled maneuvers as a psychological weapon against her enemies. A kata master forsakes the mental discipline of her more contemplative brethren in favor of these flamboyant exhibitions. She often performs in staged fights and tournaments, utilizing stylized forms to amaze the audience and shock and dismay her opponents. 
+
+**Panache:** At 1st level, a kata master gains the swashbuckler’s panache class ability. At the start of each day, a kata master gains a number of panache points equal to her Charisma bonus (minimum 1). Her panache goes up or down throughout the day, but usually cannot go higher than her Charisma bonus (minimum 1). A kata master can use an unarmed strike or monk weapon in place of a light or one-handed piercing melee weapon for granted swashbuckler class features and deeds. Panache and the deeds from level 4 to 20 replace stunning fist. 
+
+**Kata Mastery (Ex):** A kata master automatically gains the following swashbuckler deeds at the indicated levels. 
+* At 1st level, a kata master gains the swashbuckler’s derring-do deed. 
+* At 1st level, a kata master gains the swashbuckler’s opportune parry and riposte deed. 
+* At 3rd level, a kata master gains the swashbuckler’s menacing swordplay deed. 
+* At 4th level, the kata master gains the swashbuckler’s kip-up deed. 
+* At 8th level, the kata master gains the swashbuckler’s grace deed. 
+* At 12th level, the kata master gains the swashbuckler’s subtle blade deed. 
+* At 16th level, the kata master gains the swashbuckler’s edge deed. 
+* At 20th level, the kata master gains the swashbuckler’s stunning stab deed. 
+
+The 3rd level deed replaces still mind. Panache and the deeds from level 1 and 4 to 20 replace stunning fist. 
+
+**Way of Life Armor Class Bonus (Ex):** When unarmored and unencumbered, the kata master adds her Charisma bonus (if any) as a dodge bonus to her Armor Class and Combat Maneuver Defense. At 4th level, when the kata master gains a +1 dodge bonus to AC and CMD. This bonus increases by 1 for every four kata master levels thereafter, up to a maximum of +5 at 20th level. 
+
+   She loses this bonus when she loses her Dexterity bonus to Armor Class, when she is immobilized or helpless, when she wears any armor, when she carries a shield, or when she carries a medium or heavy load. 
+
+   The kata master can substitute Charisma for Wisdom for the prerequisites of style feats and for the effect of style feats. This replaces AC bonus. 
+
+**Uncanny Dodge (Ex):** Starting at 2nd level, the kata master can react to danger before her senses would normally allow her to do so. She cannot be caught flat-footed, nor does she lose her Dex bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A kata master with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action (see [[[Combat]]]) against her. 
+
+   If the kata master already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead. This replaces evasion. 
+
+**Ki Panache (Su):** At 4th level, a kata master does not gain a ki pool. Instead, she can treat panache points as ki points for any ki powers. 
+
+   As long as she has at least 1 point in her panache pool, she can make a ki strike. At 3rd level, ki strike allows her to treat any melee weapon she is proficient in as a monk weapon. At 7th level, her unarmed attacks gain a critical hit threat range of 18-20. At 10th level, her unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction. At 16th level, her unarmed attacks are treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness. This ability replaces ki pool. 
+
+**Ki Powers (Su):** The following additional ki powers are available to the kata master: 
+* **Deadly Stab (Ex):** The kata master gains the deadly stab swashbuckler deed. A kata master must be at least 20th level before selecting this ki power. 
+* **Dizzying Defense (Ex):** The kata master gains the dizzying defense swashbuckler deed. A kata master must be at least 16th level before selecting this ki power. 
+* **Kata Master’s Grace (Ex):** The kata master gains the swashbuckler’s grace deed. A kata master be at least 8th level before selecting this ki power. 
+* **Perfect Thrust (Ex):** The kata master gains the perfect thrust swashbuckler deed. A kata master be at least 16th level before selecting this ki power. 
+* **Superior Feint (Ex):** The kata master gains the swashbuckler’s superior feint deed. A kata master be at least 8th level before selecting this ki power. 
+* **Targeted Strike (Ex):** The kata master gains the swashbuckler’s targeted strike deed. 
+
+**Weapon Kata Training (Ex):** At 5th level, a kata master gains the benefit of the [[[Improved Critical]]] feat with unarmed attacks and with any melee weapon with which she is proficient. This replaces purity of body. 
+
+**Improved Uncanny Dodge (Ex):** A kata master of 9th level or higher can no longer be flanked.    This defense negates the ability to sneak attack the character by flanking her, unless the attacker has at least four more levels in classes that grant sneak attack than the target has levels in classes that grant uncanny dodge. This replaces improved evasion.
