@@ -1,0 +1,21 @@
+title:Maneuver Master
+##purple|**Maneuver Master**##
+The maneuver master specializes in more complicated moves than simple damage-dealing strikes.
+
+**Bonus Feat:** In addition to normal monk bonus feats, a maneuver master may select any Improved combat maneuver feat (such as Improved Overrun) as a bonus feat.
+   At 10th level and above, she may select any maneuver Strike feat (such as [[[Tripping Strike]]]) as a bonus feat.
+
+**Flurry of Maneuvers (Ex):** At 1st level, as part of a full-attack action, a maneuver master can make one additional combat maneuver, regardless of whether the maneuver normally replaces a melee attack or requires a standard action. 
+
+   At 11th level, a maneuver master may attempt a second additional combat maneuver.
+
+   This ability replaces flurry of blows and counts as flurry of blows for abilities that activate off flurry of blows, such as the additional attack from the ki pool ability.
+
+**Maneuver Defense (Ex):** At 3rd level, if a maneuver master has an improved combat maneuver feat, any creature attempting that maneuver against the maneuver master provokes an attack of opportunity, even if it would not normally do so.  This ability replaces still mind.
+
+**Meditative Maneuver (Ex):** At 5th level, as a swift action, a maneuver master can add her Wisdom modifier on any combat maneuver check she makes before the beginning of her next turn. She must choose which combat maneuver check to grant the bonus to before making the combat maneuver check. This ability replaces purity of body.
+
+**Ki Powers (Su):** The following additional ki powers are available to the maneuver master:
+* **Reliable Maneuver (Ex):** As a swift action, the maneuver master may spend 1 point from her ki pool  before attempting a combat maneuver. She can roll her combat maneuver check for that maneuver twice and use the better result. 
+* **Sweeping Maneuver (Ex):** The maneuver master can make two combat maneuvers as a standard action, as long as neither maneuver requires the maneuver master to move. She may perform two identical maneuvers against two adjacent enemies, or she may perform two different combat maneuvers against the same target. A monk must be at least 8th level before selecting this ki power.
+* **Whirlwind Maneuver (Ex):** Once per day as a fullround action, the maneuver master can attempt a single combat maneuver against every opponent she threatens, as long as the combat maneuver does not require movement. She makes a single combat maneuver check, and it applies to all targets. A monk must be at least 14th level and know sweeping maneuver before selecting this ki power.
