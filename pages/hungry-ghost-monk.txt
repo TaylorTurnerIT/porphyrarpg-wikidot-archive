@@ -1,0 +1,18 @@
+title:Hungry Ghost Monk
+#purple|**Hungry Ghost Monk**##
+The hungry ghost monk looks to spirits that prey upon the living as models of perfection. She sees the life energy of the universe as a resource to be manipulated, even stealing it from other creatures. It is through this constant influx of energy that the hungry ghost monk reaches her ultimate goal: power—personal, pure, and simple. A hungry ghost monk has the following class features.
+
+**Punishing Kick (Ex):** At 1st level, a hungry ghost monk gains [[[Punishing Kick]]] as a bonus feat, even if she does not meet the prerequisites. At 10th level, and every five levels thereafter, the monk can push the target of her Punishing Kick an additional 5 feet (10 feet at 10th level, 15 feet at 15th level, and 20 feet at 20th level). 
+
+At 15th level, she can instead choose to push the target 5 feet and knock the target prone with the same attack. The target still gets a saving throw to avoid being knocked prone. This ability replaces stunning fist.
+
+**Steal Ki (Ex):** At 5th level, a hungry ghost monk can steal ki from other creatures, though this ability is controversial in some circles of monks, who see it as nothing less than a form of vampirism. The monk can only use this ability when she has at least 1 ki point in her ki pool. If the monk scores a confirmed critical hit against a living enemy or reduces a living enemy to 0 or fewer hit points, she can steal some of that creature’s ki. This ability replenishes 1 spent ki point to the monk’s ki pool. 
+
+She cannot exceed her ki pool’s maximum. Each time the monk successfully steals ki, she can make an immediate saving throw against one disease she is suffering from. There is no penalty for failing this saving throw. 
+
+T he monk gains a bonus equal to her Wisdom modifier on the saving throw.  This ability replaces purity of body.
+
+**Ki Powers (Su):** The following additional ki powers are available to the hungry ghost monk:
+* **Life Funnel (Su):** The hungry ghost monk can steal a creature’s life force to replenish her own. If the monk scores a confirmed critical hit against a living enemy or reduces a living enemy to 0 or fewer hit points, she heals a number of hit points equal to her monk level. As with steal ki, some monks believe that life funnel is an unsavory act, no better than what the undead do to the living. The monk can only use this ability when she has at least 1 ki point in her ki pool. A monk with this ability cannot steal both ki and hit points at the same time.
+* **Life From A Stone (Su):** The hungry ghost monk can steal ki or life force from any creature, not just living creatures. She gains the benefit of life funnel and steal ki when she confirms a critical hit against any creature or reduces any creature to 0 or fewer hit points. The monk can only use this ability when she has at least 1 ki point in her ki pool. A monk must be at least 8th level and know life funnel before selecting this ki power.
+* **Sipping Demon (Su):** The hungry ghost monk gains 1 temporary hit point each time she hits an enemy with a melee attack. The monk gains a number of temporary hit points equal to her Wisdom modifier when she scores a critical hit. The maximum number of temporary hit points the monk can have is equal to her monk level. The temporary hit points disappear 1 hour later. The monk can only use this ability when she has at least 1 ki point in her ki pool. This ability is a proscribed manipulation of ki considered by many good monks to be a corruption. A monk must be at least 12th level and know life from a stone before selecting this ki power.
