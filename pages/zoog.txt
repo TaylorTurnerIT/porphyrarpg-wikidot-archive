@@ -3,7 +3,7 @@ title:Zoog
 
 ##purple|**Zoog (CR 1)**##
 Tiny [[[magical beast]]]
-**Init** 12; **Senses** [[[darkvision]]], [[[detect magic]]], [[[scent]]], [[[spell sight]]]; **Notice** 16
+**Init** 12; **Senses** [[[darkvision]]], [[[detect magic]]], [[[scent]]], spell sight; **Notice** 16
 ##purple|**Defense**##
 **AC** 14, flat-footed 12 
 (+2 Dex, +2 size)
