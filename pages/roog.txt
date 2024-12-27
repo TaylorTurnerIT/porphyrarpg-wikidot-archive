@@ -21,7 +21,7 @@ __Statistics__
 **Base Atk** +3; **CMB** +4; **CMD** 17
 **Combat Maneuvers** +2 steal
 **Feats** [[[Combat Expertise]]], [[[Improved Steal]]], [[[Skill Focus]]] ([[[Sleight of Hand]]])
-**Skills** [[[Athletics]]] +10, [[[Deception]]] +11, [[[Escape Artict]]] +11, [[[Knowledge]]] (local) +11, [[[Perception]]] +11, [[[Sleight of Hand]]] +14, [[[Stealth]]] +11; **ACP** -1
+**Skills** [[[Athletics]]] +10, [[[Deception]]] +11, [[[Escape Artist]]] +11, [[[Knowledge]]] (local) +11, [[[Perception]]] +11, [[[Sleight of Hand]]] +14, [[[Stealth]]] +11; **ACP** -1
 **Languages** Common, Elven, Sylvan
 **SQ** harvest poison, passive stealth, [[[poison use]]]
 __Ecology__
