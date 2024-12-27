@@ -1,0 +1,19 @@
+title:Martial Artist
+##purple|**Martial Artist**##
+The martial artist pursues a mastery of pure martial arts without the monastic traditions. She is a master of form, but lacks the ability to harness her ki.
+
+**Pain Points (Ex):** At 3rd level, a martial artist’s advanced knowledge of humanoid anatomy grants a +1 bonus on critical hit confirmation rolls and increases the DC of her [[[Stunning Fist]]] and quivering palm by 1. This ability replaces still mind.
+
+**Martial Arts Master (Ex):** At 4th level, a martial artist may use her monk level to qualify for feats with a fighter level prerequisite when those feats are applied to unarmed strikes or weapons with the monk special quality. This ability replaces fast movement.
+
+**Exploit Weakness (Ex):** At 4th level, as a swift action, a martial artist can observe a creature or object to find its weak point by making a Wisdom check and adding her monk level against a DC of 10 + the object’s hardness or the target’s CR. If the check succeeds, the martial artist gains a +2 bonus on attack rolls until the end of her turn, and any attacks she makes until the end of her turn ignore the creature or object’s DR or hardness. A martial artist may instead use this ability as a swift action to analyze the movements and expressions of one creature within 30 feet, granting a +2 bonus on Sense Motive checks, Reflex saves, and a dodge bonus to AC against that opponent until the start of her next turn. This ability replaces ki pool.
+
+**Physical Resistance (Ex):** At 4th level, if a martial artist suffers any effect that causes ability damage, ability drain, or temporary ability score penalties, the effect is reduced by 1 point. This reduction increases by 1 for every four levels beyond 4th (to a maximum reduction of 5 at 20th level). This ability replaces the ki powers gained at level 4, 8, and 12.
+
+**Extreme Endurance (Ex):** At 6th level, a martial artist gains immunity to fatigue. At 10th level, she also gains immunity to exhaustion. At 16th level, she gains immunity to stunning. At 20th level, she gains immunity to death effects and energy drain. This ability replaces the ki powers gained at level 6, 10, and 20.
+
+**Defensive Roll (Ex):** At 14th level, a martial artist may use the [[[defensive roll]]] advanced rogue talent once per day, plus once per three levels beyond 14th (to a maximum of 3 times a day at 20th level). This ability replaces the ki power gained at level 14.
+
+**Quivering Palm (Ex):** At 16th level, the martial artist can use this quivering palm ki power once per day. The martial artist may use this ability one additional time per day per level above 16th, but may not have more than one in effect at a time. This ability replaces the ki power gained at level 16.
+
+**Greater Defensive Roll (Ex):** At 18th level, a martial artist suffers no damage on a successful defensive roll, and only half damage if the Reflex saving throw fails. This ability replaces the ki power gained at level 18.
