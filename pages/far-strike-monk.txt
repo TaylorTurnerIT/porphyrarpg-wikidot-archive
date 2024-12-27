@@ -1,0 +1,25 @@
+title:Far Strike Monk
+##purple|**Far Strike Monk**##
+Far strike monks are masters of thrown weapons, from shuriken to throwing axes to spears. The far strike school views thrown attacks as an extension of unarmed strikes, and masters of this school can infuse thrown weapons with their ki.
+
+**Weapon and Armor Proficiency:** In addition to the standard monk weapon proficiencies, a far strike monk is proficient with all weapons in the thrown weapon group. See the [[[fighter|fighter's weapon training]]] class feature for the definition of weapon groups.
+
+**Flurry of Blows (Ex):** A far strike monk can make a flurry of blows as a full-attack action as long as she's attacking with thrown weapons. She can't make a flurry of blows with her unarmed attacks or any other weapons. A far strike monk's flurry of blows otherwise functions as the standard monk class feature. A far strike monk can't use [[[Rapid Shot]]] when making a flurry of blows with a thrown weapon. This ability alters flurry of blows.
+
+**Bonus Feats:** A far strike monk adds the following feats to her list of bonus feats at 1st level: [[[Far Shot]]], [[[Point Blank Shot]]], [[[Precise Shot]]], and any targeting feat.
+
+At 6th level, she adds the following feats: [[[Parting Shot]]], and [[[Trick Shooter]]].
+   At 10th level, she adds the following feats: [[[Improvised Weapon Mastery]]] and [[[Pinpoint Targeting]]].
+
+**Fast Thrower:** At 1st level, a far strike monk can draw a weapon as a free action instead of as a move action. You can draw a hidden weapon (see the Sleight of Hand skill) as a move action. You may throw weapons at his full normal rate of attacks (much like a character with a bow). Alchemical items, potions, scrolls, and wands cannot be drawn quickly using this feat.
+At 4th level, she gains [[[Shot on the Run]]] as a bonus feat, even if she doesn't meet the prerequisites. 
+At 8th level, when using the [[[Shot on the Run]]] feat, she can make a second ranged attack with a –5 penalty at any point during her movement. At 15th level, she can make a third ranged attack with a –10 penalty at any point during her movement. This ability replaces stunning fist.
+
+**Invisible Blade (Ex):** At 3rd level, when a far strike monk uses the [[[Stealth]]] skill to maintain her obscured location after sniping, she takes a –10 penalty on her [[[Stealth]]] check instead of –20. This ability replaces still mind.
+
+**Ki Pool (Su):** At 4th level, in addition to the normal abilities of her ki pool, a far strike monk can spend 1 point from her ki pool to increase the range increment of a thrown weapon by 20 feet for 1 round.
+
+**Ki Missile (Su):** At 5th level, a far strike monk can change the base damage dice of thrown weapons to that of her unarmed strikes. These weapons are also treated as ki focus weapons, allowing the monk to apply her special ki attacks to her thrown weapons as if they were unarmed strikes. This ability replaces the style strike gained at level 5.
+
+**Trick Throw (Su):** At 9th level, a far strike monk can infuse her thrown weapons with ki to hit targets that she might otherwise miss. By spending 1 point from her ki pool as a swift action, the far strike monk can ignore concealment. By spending 2 points, she can ignore total concealment or cover. By spending 3 points, she can ignore total cover, even throwing weapons around corners. The weapon must still be able to reach the target; for instance, a target inside a closed building with no open doors or windows cannot be attacked using 
+Trick Throw. These effects last for 1 round. For every 4 levels after level 9, the ki cost of each trick throw is reduced by one, to a minimum of zero. At level 15, using this ability becomes a free action. This ability replaces the level 9, 13, 15 and 17 style strike abilities.
