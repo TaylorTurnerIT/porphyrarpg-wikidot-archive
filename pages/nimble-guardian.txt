@@ -1,0 +1,17 @@
+title:Nimble Guardian
+##purple|**Nimble Guardian (Catfolk)**##
+Some catfolk monks dedicate their graceful prowess to the defense of their close friends, especially those dedicated to a similar ethos or who prove themselves as stalwart allies of the monk.
+
+**Way of Life Armor Bonus (Ex):** When unarmored and unencumbered, the nimble guardian adds her Charisma bonus (if any) as a dodge bonus to her Armor Class and Combat Maneuver Defense. At 4th level, when the nimble guardian gains a +1 dodge bonus to AC and CMD. This bonus increases by 1 for every four nimble guardian levels thereafter, up to a maximum of +5 at 20th level.
+
+   She loses this bonus when she loses her Dexterity bonus to Armor Class, when she is immobilized or helpless, when she wears any armor, when she carries a shield, or when she carries a medium or heavy load.
+
+   The nimble guardian can substitute Charisma for Wisdom for the prerequisites of style feats. This replaces AC bonus.
+
+**Defensive Aid (Ex):** At 3rd level, a number of times per day equal to her Charisma bonus, a nimble guardian can interpose herself between one adjacent ally and an attack or damage dealt in an area of effect. If an adjacent ally is the target of the attack or is required to make a Reflex saving throw against a damaging effect, as an immediate action the nimble guardian can grant that ally a +4 circumstance bonus to AC or on the saving throw against the effect. The nimble guardian must use this ability before the attack roll or saving throw is made. The nimble guardian can only use this ability if she is not wearing armor. This ability replaces still mind.
+
+**Defensive Mastery (Ex):** At 5th level, a nimble guardian gains 3 additional uses of her defensive aid ability per day. Furthermore, if an ally that gained the benefit of a use of defensive aid succeeds her Reflex saving throw, and the effect still deals damage on a successful saving throw, the nimble guardian can spend 1 ki point to negate that damage. Doing so is not an action. This ability replaces purity of body.
+
+**Ki Pool (Ex):** At 10th level, as long as she has at least 1 ki point in her pool, the nimble guardian can react to danger before her senses would normally allow her to do so. She cannot be caught flat-footed, nor does she lose her Dex bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A nimble guardian with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action (see Combat) against her. This replaces the level 10 ki strike ability.
+
+**Guardian Feline (Su):** At 13th level, a nimble guardian can transform herself into a feline creature by spending 2 ki points. The effect lasts for 1 hour or until the nimble guardian changes back. Changing form (to animal or back) is a standard action and does not provoke an attack of opportunity. The chosen form must be some form of feline (cheetah, lion, etc.). This ability is otherwise identical to beast shape III. This ability replaces tongue of the sun and moon.
