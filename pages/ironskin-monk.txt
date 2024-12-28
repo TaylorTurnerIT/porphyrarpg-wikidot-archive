@@ -1,0 +1,31 @@
+title:Ironskin Monk
+##purple|**Ironskin Monk (Hobgoblin)**##
+Through discipline and training, an ironskin monk hardens her body to withstand punishing blows. Though slow on her feet, her calloused hands and feet can shatter stone and stagger foes.
+
+**Armor Proficeiency (Ex):** The ironskin monk is proficient with light armor but not with shields. Note that the flurry of blows and iron skin ability of the ironskin monk work with light armor.
+
+**Flurry of Blows (Ex):** The iron monk can use her flurry of blows ability in light armor.
+
+**Iron Skin (Ex):** At 1st level, an ironskin monk gains a +1 bonus to her natural armor. This bonus stacks with any existing natural armor the ironskin monk already has. At 4th level, and every 4 levels thereafter, this bonus increases by +1.
+
+   This ability replaces the monk's AC bonus ability and the ability to add her Wisdom bonus to her AC.
+
+**Bonus Feat:** At 1st level, an ironskin monk adds [[[Power Attack]]] to her list of bonus feats.
+
+   At 6th level, she adds [[[Improved Sunder]]] to the list.
+
+   These bonus feat choices replace [[[Dodge]]], [[[Mobility]]], and [[[Spring Attack]]] on her bonus feat list.
+
+**Resilience (Ex):** At 2nd level, an ironskin monk can shake off the physical effects of certain attacks. If she makes a Fortitude saving throw against an attack that has a reduced effect on a successful save, she instead avoids the effect entirely. This ability can be used only if the monk is wearing light armor or no armor. A helpless monk does not gain the benefits of resilience. This ability replaces evasion.
+
+**Ki Pool (Su):** At 4th level, an ironskin monk can spend 1 point from her ki pool to gain a damage bonus equal to 1/2 her level against objects and constructs for 1 round.
+
+**Staggering Blow (Ex; Wis):** At 5th level, an ironskin monk attacking with an unarmed strike can spend 1 point from her ki pool as a free action after a successful critical hit to stagger the creature struck for 1 round (Fort DC 10 + 1/2 the ironskin monk's level + the ironskin monk's Wisdom modifier negates). Staggering blow and tough as nails ability replace fast movement.
+
+**Tough as Nails (Ex):** At 6th level, an ironskin monk gains DR 1/—. Subtract 1 point from the damage the ironskin monk takes each time she is dealt damage from a weapon or a natural attack. This damage reduction increases by 1 point at 9th level and every 3 levels thereafter. Damage Reduction can reduce damage to 0 but not below 0. This stacks with the DR from the diamond resilience ki power. 
+
+**Evasion (Ex):** At 9th level, an ironskin monk gains evasion. This ability replaces improved evasion.
+
+**Surefooted (Ex):** At 13th level, an ironskin monk's speed is not reduced by difficult terrain. This ability replaces tongue of the sun and moon.
+
+**Unbreakable (Ex):** At 20th level, an ironskin monk sets aside many of the frailties of mortal flesh. She becomes immune to death effects and stunning. She is not subject to ability damage or ability drain, and has a 75% chance of ignoring the extra damage dealt by critical hits and sneak attacks. This ability replaces perfect self.
