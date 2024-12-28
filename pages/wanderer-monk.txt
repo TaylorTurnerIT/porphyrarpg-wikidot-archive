@@ -1,0 +1,18 @@
+title:Wanderer Monk
+##purple|**Wanderer (Human)**##
+Some monks wander the world in humility to learn and to share wisdom and philosophy from their teachers with those they meet, often aiding those who are in need.
+
+**Class Skills:** The wanderer adds [[[Diplomacy]]], [[[Knowledge]]] (geography), [[[Knowledge]]] (local), [[[Linguistics]]], and [[[Survival]]] to her list of class skills.
+
+**Far Traveler (Ex):** At 1st level, the wanderer gains either one additional language known or proficiency in one exotic or martial weapon. This weapon becomes a monk weapon in the far traveler's hands. At 4th level and every four levels thereafter, the wanderer may gain an additional language known or may retrain her weapon proficiency from this ability to a different exotic or martial weapon. This ability replaces the bonus feat gained at 1st level.
+
+**Long Walk (Ex):** At 3rd level, the wanderer gains [[[Endurance]]] as a bonus feat, and the feat bonus doubles when she makes Constitution checks because of a forced march. In addition, a wanderer gains a +2 bonus on saving throws against spells and effects that cause exhaustion and fatigue. This ability replaces still mind.
+
+**Inscrutable (Ex/Sp):** At 5th level, the wanderer gains an air of mystery. The DC to gain information or insight into the wanderer with [[[Diplomacy]]], [[[Knowledge]]] skills, or [[[Sense Motive]]] increases by 5. The wanderer leaves no trail and cannot be tracked, though she can leave a trail if desired. By spending 1 point from her ki pool, she can use 
+[[[ant haul]]], [[[feather step]]], [[[longstrider]]], [[[pass without trace]]], or [[[tireless pursuit]]] as a spell-like ability (with a caster level equal to her monk level). In addition, by spending 1 point from her ki pool, the wanderer gains [[[nondetection]]] for 24 hours with a caster level equal to her monk level. This ability replaces purity of body.
+
+**Wanderer's Wisdom (Ex):** At 9th level, the wanderer can dispense excellent advice in the form of philosophical proverbs and parables. As a swift action, the wanderer can inspire courage or inspire competence as a bard of her monk level by spending 2 points from her ki pool. This affects one creature within 30 feet and lasts a number of rounds equal to the wanderer's Wisdom modifier (minimum 1 round). This ability is language-dependent. This ability replaces improved evasion.
+
+**Disappear Unnoticed (Ex):** At 17th level, the wanderer may use [[[Stealth]]] to hide even while being directly observed or when no cover or concealment is available, as long as she is adjacent to at least one creature of her size or larger, by spending 1 point from her ki pool. This effect lasts for one minute or until the wanderer is spotted. This ability replaces timeless body.
+
+**Free Step (Su):** At 19th level, the wanderer gains continuous [[[freedom of movement]]]. This ability replaces flawless mind.
