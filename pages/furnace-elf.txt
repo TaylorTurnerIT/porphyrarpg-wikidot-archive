@@ -26,3 +26,9 @@ Furnace elf player characters are defined by class levels—they do not possess 
 * **Master Tinker (Ex):** You gain a +1 racial bonus on [[[Disable Device]]] and [[[Knowledge]]] (engineering) checks and are also treated as proficient with any weapon you have personally crafted.
 * **Weapon Familiarity:** You are proficient with longbows (including composite longbows), shortbows (including composite shortbows), and warhammers, and treat any weapon with the world “elven” in its name as a martial weapon.
 * **Languages:** Furnace elves begin play speaking Common and Elven. Furnace elves with high Intelligence scores can choose from the following: Draconic, Gnoll, Gnome, Goblin, Ignan, Orcish, and Tengu.
+
+-----
+**See Also**
+[[module ListPages category="*" order="title" perPage="150" +tag="furnace-elf" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
