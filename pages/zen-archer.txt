@@ -1,0 +1,52 @@
+title:Zen Archer
+##purple|**Zen Archer**##
+Some monks seek to become one with another weapon entirely—the bow. The zen archer takes a weapon most other monks eschew and seeks perfection in the pull of a taut bowstring, the flex of a bow’s limbs, and the flight of an arrow fired true.
+
+**Weapon and armor Proficiency:** Zen archers are proficient with longbows, shortbows, composite longbows, and composite shortbows in addition to their normal weapon proficiencies. 
+
+**Flurry of Blows (Ex):** Starting at 1st level, a zen archer can make a flurry of blows as a full-attack action, but only when using a bow (even though it is a ranged weapon). She may not make a flurry of blows with her unarmed attacks or any other weapons. A zen archer does not apply her Strength bonus on damage rolls made with flurry of blows unless she is using a composite bow with a Strength rating. 
+
+   A zen archer’s flurry of blows otherwise functions as normal for a monk of her level. 
+   A zen archer cannot use [[[Rapid Shot]]] or [[[Manyshot]]] when making a flurry of blows with her bow.
+
+**Bonus Feats:** A zen archer’s bonus feats must be taken from the following list:  [[[Combat Reflexes]]], [[[Deflect Arrows]]], [[[Dodge]]], [[[Far Shot]]], [[[Point-Blank Shot]]], and [[[Precise Shot]]]. 
+
+   At 6th level, the following feats are added to the list: [[[Focused Shot]]] and [[[Parting Shot]]].
+
+   At 10th level, the following feats are added to the list: [[[Improved Critical]]], [[[Pinpoint Targeting]]], and [[[Shot on the Run]]].
+
+   A monk need not have any of the prerequisites normally required for these feats to select them. These feats replace the monk’s normal bonus feats.
+
+**Perfect Strike (Ex):** At 1st level, a zen archer gains [[[Perfect Strike]]] as a bonus feat, even if she does not meet the prerequisites. A zen archer can use [[[Perfect Strike]]] with any bow. 
+
+   At 4th level, a zen archer gains [[[Point Blank Master]]] as a bonus feat, even if she does not meet the prerequisites. 
+
+   At 8th level, a zen archer may spend 1 point from her ki pool as a swift action to change the damage dice of arrows she shoots to that of her unarmed strikes. This lasts until the start of her next turn. For example, a Medium zen archer’s short bow normally deals 1d6 damage; using this ability, her arrows deal 1d8 damage until the start of her next turn. 
+
+   At 12th level when using [[[Perfect Strike]]], the monk can roll her attack roll three times and take the highest result. If one of these rolls is a critical threat, the monk must choose one of her other two rolls to use as her confirmation roll. 
+
+   At 16th level, as long as she has at least 1 point of ki in her ki pool, a zen archer may treat arrows fired from her bow as if they were ki focus weapons, allowing her to use her special ki attacks as if her arrows were unarmed attacks. This ability replaces stunning fist.
+
+**Way of the Bow (Ex):** At 2nd level, a zen archer gains [[[Weapon Focus]]] as a bonus feat with one type of bow. At 5th level, the monk gains [[[Weapon Specialization]]] with the same weapon as a the [[[Weapon Focus]]] bonus feat, even if she does not meet the prerequisites. This replaces evasion and purity of body.
+
+**Zen Archery (Ex):** At 3rd level, a zen archer may use her Wisdom modifier instead of her Dexterity modifier on ranged attack rolls when using a bow. This ability replaces still mind.
+
+**Ki Pool (Su):** At 4th level, in addition to the normal abilities of her ki pool, a zen archer may spend 1 point from her ki pool to increase the range increment for her bow by 50 feet for 1 round.
+
+**Ki Powers (Su):** The zen archer can take the following monk class features lost with this archetype as ki powers with the prerequisites indicated: evasion (2nd level), still mind (4th), purity of body (6th), improved evasion (10th, evasion), tongue of the sun and moon (14th). 
+
+**Style Shot (Ex):** At 5th level, a zen archer can learn one type of style shot. Whenever she makes a flurry of blows, she can designate one of her bow attacks as a style shot. This attack does normal damage and has an additional effect depending on the type of shot chosen. At 9th level, and every 4 levels thereafter, a zen archer learns an additional style shot. She must choose which style shot to apply before the attack roll is made. At 15th level, she can designate up to two of her shots each round as a style shot, and each one can be a different type. The monk can choose from any of the following shot. This replaces style strike.
+* **Covering Shot:** The monk confounds her foe with a shot. If the attack hits, the monk gains a +4 dodge bonus to AC against any attacks made by the target of the style shot until the start of her next turn. This bonus does not stack with itself. 
+* **Head Shot:** The monk slams her arrow into her enemy's head, leaving the foe reeling. If the attack hits and the foe is of the same size or one size smaller than the monk, the monk can make a free combat maneuver check against the target of this shot (using the base attack bonus of the attack used to hit the foe). If the foe is not of the same creature type as the monk, the monk takes a –8 penalty on this check. If the check is successful, the target is staggered for 1 round. Creatures without a discernible head are not affected by this style shot (subject to GM discretion). 
+* **Knockback Shot:** The monk attempts to knock her foe back with a powerful shot. If the attack hits, the monk can attempt a free combat maneuver check against the foe (using the base attack bonus of the attack used to hit the foe). If the check is successful, the foe is knocked 5 feet directly away from the monk. This distance increases by 5 feet for every 5 by which the check exceeds the foe's CMD, to a maximum distance equal to the monk's fast movement bonus. This movement does not provoke an attack of opportunity. The foe stops moving if it strikes another creature, barrier, or otherwise solid object. The creature is not knocked prone by this movement. 
+* **Leaping Shot:** The monk leaps through the air to get a perfect shot. Before the attack, the monk can make a jump with a maximum a length equal to her fast movement bonus and a height of 1/4 that. This movement is made as part of the monk's flurry of blows attack and does not require an additional action. At the top point of this jump, the monk may make all her remaining bow attacks for the round, before landing. This movement may be between attacks and provokes attacks of opportunity as normal. 
+* **Leg Shot:** The monk attempts to shoot her foe's leg, knocking the opponent down. If the attack hits, the monk can make a free trip attempt against the target of this shot (using the base attack bonus of the attack used to hit the foe). This trip attempt does not provoke an attack of opportunity. 
+* **Nail Shot:** The monk nails the target to the ground or a wall, preventing the opponent from escaping. If the attack hits, the foe's movement is restricted. Until the start of the monk's next turn, the target of this attack can move only in such a way that the space it occupies is adjacent to where she started. Alternatively, it can attempt a combat maneuver check (against the monk's CMD) as a standard action to break free. This shot does not work against foes that cannot be tripped or are not adjacent to a suitable object to nail them to. 
+* **Shattering Shot:** The monk delivers a brutal shot that can penetrate defenses. If the attack hits, it bypasses any damage reduction or hardness possessed by the target of that attack. 
+* **Surprise Shot:** The monk spins about, delivering a shot her foe did not expect. The monk makes her attack against the foe's flat-footed AC. Creatures with the uncanny dodge class feature or a similar effect cannot be caught flat-footed by this style shot. 
+* **Split Shot:** The arrow splits in the air and can hit the target twice. If the arrow hits, the other half can hit the target as a separate attack. Make an additional attack using the same attack bonus, at a –5 penalty. If this second attack hits, it deals damage as normal. 
+* **Twin Shot:** The monk fires two arrows together, dealing tremendous damage. If the attack hits, the monk rolls her damage twice, adding both rolls together before applying modifiers to the damage. This bonus damage is not multiplied on a critical hit. 
+
+**Reflexive Shot (Ex):** At 9th level, a zen archer can make attacks of opportunity with arrows from her bow. The monk still threatens squares she could reach with unarmed strikes, and can still only make one attack of opportunity per round (unless she has [[[Combat Reflexes]]]). This ability replaces improved evasion.
+
+**Trick Shot (Su):** At 13th level, a zen archer may hit targets that she might otherwise miss. By spending 1 point from her ki pool as a swift action, the zen archer can ignore concealment. By spending 2 points, she can ignore total concealment or cover. By spending 3 points, she can ignore total cover, even firing arrows around corners. The arrow must still be able to reach the target; a target inside a closed building with no open doors or windows cannot be attacked. These effects last for 1 round.  This ability replaces tongue of the sun and moon.
