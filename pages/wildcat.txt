@@ -1,0 +1,23 @@
+title:Wildcat
+##purple|**Wildcat**##
+A wildcat is a student of the school of hard knocks, who dedicates herself to learning how to take down foes by any means necessary. A wildcat isn't afraid to smash a tankard over a foe's head, stomp an opponent's foot, gouge an eye, or generally create mayhem to gain any possible advantage.
+
+**Improvised Weapon Mastery (Ex):** Starting at 1st level, a wildcat's damage with improvised weapons increases. When wielding an improvised weapon, she suffer no penalty on attack rolls and uses the unarmed strike damage of a monk of her level instead of the base damage for that weapon. This increase in damage does not affect any other aspect of the weapon. The wildcat can decide to use the weapon's base damage instead of her adjusted unarmed strike damage. This must be declared before the attack roll is attempted. Because of her special relationship to improvised weapons, a wildcat cannot use the [[[Catch Off-Guard]]] feat, but counts as knowing the feat for prerequisites. This ability replaces the bonus feat at level 4.
+
+**Ready for Anything (Ex):** At 3rd level, a wildcat gains a +2 bonus on initiative checks and [[[Perception]]] checks to act in a surprise round. This ability replaces still mind.
+
+**Brawler Maneuver Training (Ex):** At 4th level, a wildcat gains additional training with the [[[dirty trick]]] combat maneuver. She gains a +1 bonus on combat maneuver checks when attempting this combat maneuver and a +1 bonus to her CMD when defending against this maneuver.
+
+   At 7th, 10th, and 16th levels, a wildcat becomes further trained in another combat maneuver, gaining the above +1 bonus on combat maneuver checks and to CMD. In addition, the bonuses granted by previous maneuver training increase by 1 each. For example, when a wildcat reaches 7th level, she gains a +1 bonus on one type of combat maneuver, +1 to her CMD against that combat maneuver, and the bonuses for the dirty trick combat maneuver increase to +2. This ability replaces ki pool and the ki power at level 6.
+
+**Bonus Feat:** A wildcat adds the following feats to her list of bonus feats at 6th level: [[[Improved Dirty Trick]]], [[[Improved Reposition]]], [[[Improved Steal]]]. 
+
+   She adds the following feats to her list of bonus feats at 10th level: [[[Quick Dirty Trick]]], [[[Quick Reposition]]], [[[Quick Steal]]].
+
+**Knockout (Ex; Str/Dex):** Starting at 8th level, once per day a wildcat can unleash a devastating attack that can instantly knock a target unconscious. She must announce this intent before making her attack roll. If the wildcat's strike is successful and the target takes damage from the blow, the target must succeed at a Fortitude saving throw (DC = 10 + 1/2 the wildcat's level + the higher of the wildcat's Strength or Dexterity modifier) or fall unconscious for 1d6 rounds. Each round on the wildcat's turn, the unconscious target can attempt a new saving throw to end the effect. Creatures immune to critical hits or nonlethal damage are immune to this ability. At 12th level and every 4 levels thereafter, a wildcat can use this ability an additional per day. This ability replaces the ki power at level 8, 12, 16, and 20.
+
+**Poison Immunity (Ex):** At 10th level, the wildcat becomes immune to poison and recreational drugs. This ability replaces the ki power at level 10.
+
+**Turn the Tables (Ex):** At 14th level, opponents provoke an attack of opportunity from the wildcat whenever they fail at a combat maneuver against the wildcat. This ability replaces the ki power at level 14.
+
+**Dirty Blow (Ex):** At 18th level, when a wildcat succeeds at a dirty trick combat maneuver, she can deal her unarmed strike damage to that opponent. This ability replaces the ki power at level 18.
