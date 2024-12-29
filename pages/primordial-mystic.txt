@@ -10,3 +10,18 @@ table.wiki-content-table {
 Primordial mystics do not simply tap into the primal forces of the world; they are living embodiments of the natural world, lightning, fire, water, and stone made flesh. Rather than dedicate themselves to a god or to an ideal, primordial mystics pledge themselves to the raw elements that have existed since time immemorial, gaining powerful boons as they shape themselves in the image of their chosen element.
 
  While many primordial mystics channel these gifts in the service of the elemental lords, there are an almost equal number that distance themselves from those malevolent forces, finding solace in the untouched world.
+
+**Role:** Primordial mystics are capable combatants and spellcasters, able to hold their own on the front lines of combat, unleash devastating elemental spells, and transform into the very elements from which they draw their powers.
+
+**Hit Dice:** d8.
+**Starting Wealth:**140 gp
+-----
+##purple|**Class Skills**##
+The primordial mystic’s class skills are [[[Acrobatics]]] (Dex), [[[Heal]]] (Wis), [[[Knowledge]]] (nature) (Int), [[[Profession]]] (Wis), [[[Spellcraft]]] (Int), and [[[Survival]]] (Wis).
+   In addition, primordial mystics receive an additional class skill depending on their elemental attunement.
+**Skill Ranks per Level:** 4 + Int modifier
+-----
+**Table: Primordial Mystic**
+||~  Level||~  BAB ||~ FS||~ RS||~ WS||~ Special||||||||||||~ Spells Per Day|| 
+||||||||||||~ ||~ 1st||~  2nd ||~ 3rd||~  4th||~  5th||~  6th||
+-----
