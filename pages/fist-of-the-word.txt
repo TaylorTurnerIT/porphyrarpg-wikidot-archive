@@ -1,0 +1,19 @@
+title:Fist Of The Word
+**Fist of the Word (Ranger Archetype)**
+ The legion of Azag-Ithiel, the Fists of the Word are predominantly made up of half-orcs, though forgeborn, taddols, and others with either elven or orcish blood find their way into their ranks. Learning to master both traditional elven and orcish weapons, the fists carry on an ancient legacy of determination and pride.
+
+**Skills:** At 1st level, a fist of the word adds [[[Diplomacy]]]  and [[[Sense Motive]]] to your list of class skills and removes [[[Knowledge]]] (dungeoneering) from your list of class skills.
+
+**Military Discipline (Ex):** A fist of the word counts your ranger level as your fighter level for the purpose of qualifying for feats. If you have levels in fighter, these levels stack. This ability replaces track.
+
+**Martial Adaptability (Ex):** At 7th level, the fist of the word can change each combat feat you possess that applies to a specific weapon (e.g., Weapon Focus) to instead apply to a different weapon for 1 minute per class level. You can use this ability a number of times per day equal to 1/2 your ranger level + your Wisdom modifier. This ability replaces terrain stride.
+
+**Racial Weapon Training (Ex):** At 11th level, a fist of the word receives extended martial training in weapons from either the elven or orcish racial weapon groups, as noted below. Whenever you attack with a weapon from the selected group, you gain a +1 bonus on attack and damage rolls.
+
+When the fist of the word reaches 19th level, you receive training in the racial weapon group you did not choose at 10th level. You gain a +1 bonus on attack and damage rolls with weapons in this group, and the bonuses granted by his previous selected increase by +1 each.
+
+> **Elven:** composite longbow, composite shortbow, longbow, longsword, rapier, shortbow, composite shortbow, and any weapon with the word “elven” in its name.
+> 
+> **Orcish:** falchion, greataxe, and any weapon with the word “orc” in its name.
+
+   This replaces quarry and improved quarry.
