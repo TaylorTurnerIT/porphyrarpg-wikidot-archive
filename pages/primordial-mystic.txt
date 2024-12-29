@@ -109,3 +109,21 @@ At 3rd, 9th, and 15th level, you are granted a boon from his chosen element. You
 * [[[Metal Attunement]]]
 * [[[Water Attunement]]]
 * [[[Wood Attunement]]]
+
+
+
+**Primal Pool (Su):** At 1st level, you gain a pool of primal charges, raw elemental energy you can release to grants your spells and other abilities greater effect. The number of charges in your primal  pool is equal to 1/2 your class level (minimum 1) + your Charisma modifier. The pool refreshes one per day after 8 hours of rest.
+
+   You can expend one charge from your primal pool as a free action whenever you cast a primordial mystic spell. If you do, you can choose to increase increase the caster level by 1. You can spend no more than 1 charge from your primal pool on a given spell in this way. In addition, you can expend a primal charge when casting many of the spells available to him in order to alter or enhance the spell’s effects (see the section on spells for additional information).
+
+**Elemental Shape (Su):** At 4th level, you can turn yourself into an elemental as per [[[elemental body I]]]. The effect lasts for 1 hour per class level, or until you change back. Changing form (to elemental or back) is a standard action and doesn’t provoke an attack of opportunity. The form chosen must be a Small elemental of the same type of your elemental attunement.
+
+At 6th level, you can turn into an elemental of a type you did not select as your elemental attunement, using your level -2 to determine the effects of your elemental shape.
+
+You can use this ability an additional time per day at 6th level and every two levels thereafter, for a total of 8 times at 18th level. As you gain levels, this ability grants you the ability to take on the form larger elementals. Each form expends one daily usage of this ability, regardless of the form taken.
+
+At 8th level, you can use elemental shape to change into a Medium elemental. Elemental shape now functions as [[[elemental body II]]]. At 10th level, you can use elemental shape to change into a Large elemental. Elemental shape now functions as [[[[elemental body III]]].
+
+ At 12th level, you can use elemental shape to change into a Huge elemental. Elemental shape now functions as [[[elemental body IV]]].
+
+**Primal Resilience (Su):** At 5th level, you gain resistance 10 against his attuned energy type, as given on **Table: Primordial Mystic Attunement**. This resistance increases to 10 at 10th level and 20 at 15th level.
