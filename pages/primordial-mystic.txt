@@ -44,7 +44,7 @@ The primordial mystic’s class skills are [[[Heal]]] (Wis), [[[Knowledge]]] (na
 || 16th ||+12|| +5 ||+10|| +10 ||Elemental shape (7/day) ||5 ||5 ||5 ||4 ||3 ||1||
 || 17th ||+12|| +5|| +10|| +10|| Attunement spell|| 5|| 5 ||5 ||4|| 4|| 2||
 || 18th ||+13|| +6 ||+11|| +11 ||Elemental shape (8/day) ||5|| 5|| 5|| 5|| 4|| 3||
-|| 19th ||+14|| +6 ||+11|| +11||[[[Element Focus]]] (choose two)|| 5|| 5|| 5|| 5|| 5|| 4||
+|| 19th ||+14|| +6 ||+11|| +11||Element Focus|| 5|| 5|| 5|| 5|| 5|| 4||
 || 20th ||+15|| +6 ||+12 ||+12 ||Elemental mastery ||5 ||5 ||5 ||5|| 5|| 5||
 -----
 
@@ -127,3 +127,20 @@ At 8th level, you can use elemental shape to change into a Medium elemental. Ele
  At 12th level, you can use elemental shape to change into a Huge elemental. Elemental shape now functions as [[[elemental body IV]]].
 
 **Primal Resilience (Su):** At 5th level, you gain resistance 10 against his attuned energy type, as given on **Table: Primordial Mystic Attunement**. This resistance increases to 10 at 10th level and 20 at 15th level.
+
+**Elemental Manipulator (Su):** A primordial mystic gains [[[Elemental Spell]]] as a bonus metamagic feat at 7th level. He must choose the appropriate energy type based on his elemental attunement. By expending a primal charge as a free action when casting a spell, you can apply this feat to any spell without increasing the casting time.
+
+At 13th level, you do not increase the level or casting time.
+
+**Feat:** At 13th level, you gain one additional feat of the General, Item Creation, or Metamagic type. 
+
+**Element Focus (Su):** When casting a spell that matches your elemental attunement descriptors, you make one of the following adjustments to the spell:
+
+* Double the range 
+* Double the duration
+* Add +2 to the DC of the spell
+* Add +2d6 typed damage (which may exceed the spell maximum)
+
+**Elemental Mastery (Su):** At 20th level, your bond with his chosen element reaches its pinnacle. You gain immunity to sneak attacks and damage from his energy type. Additionally, you gain a 75% chance of ignoring critical hits and the bonus damage from sneak attacks, as though he were wearing armor of [[[heavy fortification]]].
+
+ As long as you have at least 1 charge in your primal pool, you can cast any spell granted by your elemental attunement with a primal charge without actually expending a charge from his pool.
