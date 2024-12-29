@@ -58,6 +58,7 @@ The primordial mystic’s class skills are [[[Acrobatics]]] (Dex), [[[Heal]]] (W
 You can cast only a certain number of spells of each spell level per day. Your base daily spell limit is given on **Table: Primordial Mystic**. In addition, you receive bonus spells per day if you have a high Charisma score.
 
 You selection of spells is extremely limited. You begin play knowing four 0-level spells and two 1st-level spells of his choice from your spell list. At each new primordial mystic level, you gain one or more spells, as indicated on **Table: Primordial Mystic Spells Known**. Unlike spells per day, the number of spells you know is not affected by his Charisma score.
+
 Upon reaching 4th level, and at every even-numbered primordial mystic level after that (6th, 8th, and so on), you can choose to learn a new spell in place of one you already know. In effect, you lose the old spell in exchange for the new one. The new spell’s level must be the same as that of the one being exchanged. You may swap only a single spell at any given level, and must choose whether or not to swap the spell at the same time that you gain new spells known for the level. You cannot swap any spells gained from his elemental attunement.
 
 Unlike a wizard, you need not prepare his spells in advance. You can cast any spell you know at any time, assuming you have not yet used up his spells per day for that spell level.
