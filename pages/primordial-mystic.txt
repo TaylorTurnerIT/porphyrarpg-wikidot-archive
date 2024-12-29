@@ -95,10 +95,10 @@ At 2nd level, and every three levels thereafter, you learn an additional spell, 
 At 3rd, 9th, and 15th level, you are granted a boon from his chosen element. You use your primordial mystic as your oracle level when determining the effects of these revelations. This allows you to gain additional revelations (through the [[[Extra Revelation]]] feat or by wearing a ring of revelation), but you cannot gain a revelation that grants energy resistance.
 
 **Table: Primordial Mystic Attunement**
-||~ Element ||~ Energy Type ||Descriptors ||~ Oracle Mystery||
+||~ Element ||~ Energy Type ||~ Descriptors ||~ Oracle Mystery||
 || Air||electricity||air, electricity||wind||
 || Earth ||acid||acid, earth||stone||
 ||Fire||fire||fire, light||flames||
 ||Metal||sonic||metal, sonic||metal||
 || Water||cold||cold, water||waves||
-||Wood||radiant||radiant, wood|wood||
+||Wood||radiant||radiant, wood||wood||
