@@ -1,0 +1,7 @@
+title:Forceful Rage
+**Forceful Rage**
+ The sheer force of your resolve presses you to greater heights of fury.
+**Prerequisites:** Cha 13, rage class feature, half-ogre.
+**Benefit:** You may attempt to enter a rage even if fatigued. Doing so requires a DC 15 Charisma check. Success allows you to enter a rage as normal, though you still suffer the penalties for being fatigued. You may use this ability more once per day; each additional attempt increases the DC by +5.
+-----
+**(Cha 17, barbarian 8th)** The DC of each additional attempt only increases by +2.
