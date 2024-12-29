@@ -18,10 +18,34 @@ Primordial mystics do not simply tap into the primal forces of the world; they a
 -----
 ##purple|**Class Skills**##
 The primordial mystic’s class skills are [[[Acrobatics]]] (Dex), [[[Heal]]] (Wis), [[[Knowledge]]] (nature) (Int), [[[Profession]]] (Wis), [[[Spellcraft]]] (Int), and [[[Survival]]] (Wis).
+
    In addition, primordial mystics receive an additional class skill depending on their elemental attunement.
+
 **Skill Ranks per Level:** 4 + Int modifier
 -----
 **Table: Primordial Mystic**
 ||~  Level||~  BAB ||~ FS||~ RS||~ WS||~ Special||||||||||||~ Spells Per Day|| 
 ||||||||||||~ ||~ 1st||~  2nd ||~ 3rd||~  4th||~  5th||~  6th||
+||1st ||+0 ||+0 ||+2 ||+2 ||Elemental attunement, orisons, primal pool|| 1|| — ||— ||— ||— ||—||
+|| 2nd ||+1 ||+0 ||+3 ||+3 ||Attunement spell ||2 ||— ||— ||— ||— ||—||
+|| 3rd ||+2 ||+1 ||+3 ||+3 ||Attunement revelation ||3|| —|| —|| —|| —|| —||
+|| 4th ||+3 ||+1 ||+4 ||+4 ||Elemental shape (1/day) ||3|| 1 ||— ||—|| —|| —||
+|| 5th ||+3 ||+1 ||+4 ||+4 ||Attunement spell, primal  resilience ||4|| 2|| —|| —|| —|| —||
+|| 6th|| +4|| +2 ||+5|| +5|| Elemental shape (2/day) ||4|| 3|| —|| —|| —|| —||
+|| 7th +5 +2 +5 +5 Elemental manipulator 4 3 1 — — —||
+|| 8th +6/+1 +2 +6 +6 Attunement spell, elemental shape (3/day)|| 4 4 2 — — —||
+|| 9th +6/+1 +3 +6 +6 Attunement revelation 5 4 3 — — —||
+|| 10th +7/+2 +3 +7 +7 Elemental shape (4/day) 5 4 3 1 — —||
+|| 11th +8/+3 +3 +7 +7 Attunement spell 5 4 4 2 — —||
+|| 12th +9/+4 +4 +8 +8 Elemental shape (5/day) 5 5 4 3 — —||
+|| 13th +9/+4 +4 +8 +8 5 5 4 3 1 —||
+|| 14th +10/+5 +4 +9 +9 Attunement spell, elemental shape (6/day) 5 5 4 4 2 —||
+|| 15th +11/+6/+1 +5 +9 +9 Attunement revelation 5 5 5 4 3 —||
+|| 16th +12/+7/+2 +5 +10 +10 Elemental shape (7/day) 5 5 5 4 3 1||
+|| 17th +12/+7/+2 +5 +10 +10 Attunement spell 5 5 5 4 4 2||
+|| 18th +13/+8/+3 +6 +11 +11 Elemental shape (8/day) 5 5 5 5 4 3||
+|| 19th +14/+9/+4 +6 +11 +11 5 5 5 5 5 4||
+|| 20th +15/+10/+5 +6 +12 +12 Elemental mastery 5 5 5 5 5 5||
+
+
 -----
