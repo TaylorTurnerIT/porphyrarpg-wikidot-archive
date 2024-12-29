@@ -96,9 +96,16 @@ At 3rd, 9th, and 15th level, you are granted a boon from his chosen element. You
 
 **Table: Primordial Mystic Attunement**
 ||~ Element ||~ Energy Type ||~ Descriptors ||~ Oracle Mystery||
-|| Air||electricity||air, electricity||wind||
-|| Earth ||acid||acid, earth||stone||
-||Fire||fire||fire, light||flames||
-||Metal||sonic||metal, sonic||metal||
-|| Water||cold||cold, water||waves||
-||Wood||radiant||radiant, wood||wood||
+|| Air||electricity||air, electricity||[[[wind-mystery|wind]]]||
+|| Earth ||acid||acid, earth||[[[stone-mystery|stone]]]||
+||Fire||fire||fire, light||[[[flames-mystery|flames]]]||
+||Metal||sonic||metal, sonic||[[[metal-mystery|metal]]]||
+|| Water||cold||cold, water||[[[waves-mystery|waves]]]||
+||Wood||radiant||radiant, wood||[[[wood-mystery|wood]]]||
+
+* [[[Air Attunement]]]
+* [[[Earth Attunement]]]
+* [[[Fire Attunement]]]
+* [[[Metal Attunement]]]
+* [[[Water Attunement]]]
+* [[[Wood Attunement]]]
