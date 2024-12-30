@@ -1,0 +1,13 @@
+title:Elemental Shield
+**Elemental Shield**
+Abjuration [acid, cold, electricity, fire, radiant, sonic, primal]
+**Level** 4 (complex)
+**Casting Time** 1 immediate action
+**Components** V, S
+**Range** close (10 ft./levels)
+**Target** one creature
+**Duration** instantaneous
+
+ Choose one energy type: acid, cold, electricity, fire, radiant, or sonic. You grant a creature within range resist energy 10 against the chosen energy type against a single source of energy damage within 1 round. The value of this energy resistance increases to 20 points at 10th level and 30 points at 14th level. When you cast this spell to protect against acid, cold, electricity, fire, radiant, or sonic damage, it is a spell of that type.
+
+   If you expend a primal charge as part of casting this spell, the target retains an amount of the resisted energy. The first time the target hits a creature, it deals an additional amount of the chosen energy damage equal to one-half the amount of damage prevented by this spell (minimum 1).
