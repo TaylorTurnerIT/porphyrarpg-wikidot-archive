@@ -1,0 +1,7 @@
+title:Polearm Precision
+**Polearm Precision (Combat)**
+The weight of your polearm’s haft transforms into powerful strikes as your attacks lash out with ferocious speed.
+**Prerequisites:** Dex 13, [[[Weapon Finesse]]], [[[Weapon Focus]]] with selected weapon.
+**Benefit:** Select a weapon from the polearm fighter weapon group. When you wield the selected weapon two-handed while simultaneously wielding a buckler, you can use your Dexterity modifier instead of your Strength modifier on melee attack and damage rolls.
+-----
+**(Dex 15th; Base Atk +8)**: You can choose to take a -1 penalty on melee attack rolls and combat maneuver checks in order to retain a +1 shield bonus to your Armor Class when attacking. When your base attack bonus reaches +5, and every +5 thereafter, the penalty increases by -1 and the maximum shield bonus increases by +1, but cannot exceed the buckler’s combined innate shield bonus and enhancement bonus. You can only choose to use this feat when you declare that you are making an attack or full-attack action with the selected polearm. The effects of this feat last until your next turn.
