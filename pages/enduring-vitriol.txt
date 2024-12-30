@@ -1,0 +1,18 @@
+title:Enduring Vitriol
+**Enduring Vitriol**
+Conjuration [acid, primal]
+**Level** 5 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Effect** ray
+**Duration** instantaneous and 4 rounds
+**Saving Throw** Reflex partial
+**Spell Resistance** yes
+
+
+You fire a stream of acid from your hand. You must make a successful ranged caster check to hit. A creature struck by the ray takes 1d6 points of acid damage per two caster levels (maximum 7d6). A creature that makes a successful Reflex takes only 4d6 points of acid damage.
+
+   Every round on your turn, the acid, unless neutralized, deals an additional 4d6 points of damage.
+
+   If you expend a primal charge as part of casting this spell, the additional acid damage splashes to hit nearby creatures. Every round on your turn, when the target of the ray takes additional damage, a wave of acid erupts from your target, dealing 2d6 points of acid damage to all adjacent creatures (a successful Reflex save halves this damage).
