@@ -1,0 +1,15 @@
+title:Fiery Furrow
+**Fiery Furrow**
+Conjuration [fire, primal]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 30 ft.
+**Area** a 10-ft. wide path, up to 30 ft. long
+**Duration** instantaneous
+** Saving Throw** Fortitude partial, see text
+**Spell Resistance** yes
+
+A wave of fire surges from your hands, churning the ground and leaving behind rough troughs of smoldering ash. For the remaining duration of the spell, the entire area is difficult terrain. Any creature occupying the area or who later moves into the fiery furrow takes 2d6 fire damage and must make a Reflex saving throw to avoid falling prone.
+
+   If you expend a primal charge as part of casting this spell, creatures that fall prone in a fiery furrow take 1d6 points of fire damage.
