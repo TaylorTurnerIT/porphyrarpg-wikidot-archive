@@ -1,0 +1,17 @@
+title:Acidic Tentacle
+**Acidic Tentacle**
+Conjuration [acid, primal]
+**Level** 3 (complex) 
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Effect**: 10-ft.-by-10-ft. tentacle, 15 ft. tall
+**Duration** 1 round/level (D)
+**Saving Throw** Reflex half and see below
+**Spell Resistance** no
+
+ Upon casting this spell, a stony tentacle bursts up out of the ground. This tentacle occupies a 10-foot square and reaches up to a height of 15 feet. A creature that occupies a square from which the tentacle emerges must make a Reflex saving throw to jump to safety in the nearest open space or suffer 4d6 points of acid damage. Rocky debris fills all squares adjacent to the tentacle, which are considered difficult terrain.
+
+   The acidic tentacle has a slam attack with a reach of 10 feet, inflicting 1d6 + 6 points of damage plus an additional 1 point of acid damage per caster level (maximum +10). Its attack bonus uses your caster level in place of its base attack bonus, with a +4 bonus for its Strength score (19), and a +1 for being large.
+
+  If you expend a primal charge as part of casting this spell, a creature who takes damage from the acidic tentacle’s slam attack must make a Fortitude save or be knocked prone. The acidic tentacle cannot make attacks of opportunity.
