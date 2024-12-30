@@ -1,0 +1,15 @@
+title:Frozen Scythe
+**Frozen Scythe**
+Conjuration [cold, primal]
+**Level** 2 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 0 ft.
+**Effect** one ice weapon
+**Duration** 1 minute/level (D)
+**Saving Throw** none
+**Spell Resistance** yes
+
+ You create a //+1 scythe/// or //+1 sickle// out of ice (you are considered proficient with this scythe). The weapon deals 1 point of cold damage per 2 caster levels (maximum +5) in addition to its normal damage. Like an icicle dagger, if the conjured weapon leaves your hand for more than 1 round, it melts and the spell ends.
+
+   If you expend a primal charge as part of casting this spell, it gains the power to sap the strength of your foes. Each creature you strike with this weapon takes a -2 penalty on attack rolls for 1d4 rounds. A Fortitude save reduces this to just 1 round. Whether or not the save is successful, a creature cannot be the target of this ability again for 1 day.
