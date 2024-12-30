@@ -1,0 +1,13 @@
+title:Earthen Might
+**Earthen Might**
+Transmutation [earth, primal]
+**Level** 1 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** living creature touched
+**Duration** 1 minute/level
+
+A creature affected by earthen might gains a +1 enhancement bonus on combat maneuver checks. This enhancement bonus increases by 1 for every three caster levels above 3rd, to a maximum of +6 at 18th level.
+
+   If you expend a primal charge as part of casting this spell, the target’s size increases for 1 round per level, as though subject to an [[[enlarge person]]] spell.
