@@ -1,0 +1,17 @@
+title:Caustic Rain
+**Caustic Rain**
+Conjuration [acid, primal]
+**Level** 6 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, DF
+**Range** long (100 ft./level)
+**Area** cylinder (30-ft.-radius, 20 ft. high)
+**Duration** instantaneous and 1 round/level (D)
+**Saving Throw** Fortitude partial, see text
+**Spell Resistance** yes
+
+This spell creates a downpour of acidic rain that deals 4d6 acid damage + 1 point per caster level to all creatures in the area. Creatures in the area must make a Fortitude save or be sickened. The sickened condition lasts as long as the creature remains in the area and for 2d4 rounds after it leaves. A creature that succeeds on its save but remains in the area must continue to save each round on your turn.
+
+   Any creature that moves into or starts its turn in the area takes 2d6 points of acid damage as the acid continues to fall.
+
+   If you expend a primal charge as part of casting this spell, creatures caught the caustic rain when it is conjured must make an additional Fortitude save or take 1d4 points of Constitution damage. Creatures who fail their Fortitude save against the sickened condition take a -4 penalty to this save.
