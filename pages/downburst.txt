@@ -1,0 +1,17 @@
+title:Downburst
+**Downburst**
+Evocation [air, primal]
+**Level** 6 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, M/DF (a pinion feather)
+**Range** 15 ft
+**Area** a 15-ft.-radius spread, centered on you
+**Duration** instantaneous
+**Saving Throw** Fortitude partial
+**Spell Resistance** yes
+
+You surround yourself with a miniature windstorm that shrieks and howls before erupting outwards to buffet you.
+
+   A creature caught within the area takes 3d6 points of piercing damage is subject to a bull rush attempt. To determine if the target is pushed back, make a combat maneuver check against each creature in the area. Your CMB for this bull rush is equal to your caster level plus your spellcasting modifier in place of your Strength or Dexterity modifier. A successful saving throw negates the movement.
+
+   If you expend a primal charge as part of casting this spell, you may shield one creature per caster level within the area from both the damage and bull rush effect, though any creature you bull rush into or through a protected creature’s space affects them normally.
