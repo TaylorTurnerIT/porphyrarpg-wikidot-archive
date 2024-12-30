@@ -1,0 +1,15 @@
+title:Conflagration
+**Conflagration**
+Evocation [fire, primal]
+**Level** 5 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** 30 ft.
+**Area** cone-shaped burst
+**Duration** instantaneous
+**Saving Throw** Reflex half
+**Spell Resistance** yes
+
+A cone of searing fire originates from your hand. Creatures caught in conflagration’s area take 1d6 points of fire damage per caster level and catch fire (maximum 15d6). A successful Reflex save halves this damage. Creatures that fail this save catch fire. spell, conflagration ignores up to hardness 20 when damaging unattended objects.
+
+   If you expend a primal charge as part of casting this spell, [[[conflagration]]] ignores up to hardness 20 when dam aging unattended objects.
