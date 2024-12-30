@@ -1,0 +1,15 @@
+title:Acid Burst
+**Acid Burst**
+Evocation [acid, primal]
+**Level** 2 (complex)
+** Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+ **Area** 5-ft.-radius burst
+**Duration** instantaneous
+**Saving Throw** Reflex half
+**Spell Resistance** yes
+
+You hurl a spherical mass of acid which explodes upon reaching its destination, dealing 1d4 points of acid dam age per caster level (maximum 5d4) to every creature in the area.
+
+   If you expend a primal charge as part of casting this spell, creatures who failed their Reflex save take a -2 penalty to their AC for 1d4 rounds as the acid clings to their bodies. A creature so affected can end this penalty by spending a move action to scrape of the acid or by washing it off with at least 1 gallon of liquid.
