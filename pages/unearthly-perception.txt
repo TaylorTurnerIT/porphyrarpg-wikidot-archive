@@ -1,0 +1,7 @@
+title:Unearthly Perception
+**Unearthly Perception**
+Your highly-tuned senses easily discern details that would elude others.
+**Prerequisites** [[[Skill Focus]]] ([[[Perception]]]), [[[Perception]]] 6 ranks.
+**Benefit** When you intentionally examine an area, you can roll your Perception check twice and take the higher result. You may not use this ability whenever you are granted an immediate Perception check (such as with the Trap Spotter rogue talent).
+-----
+**([[[Perception]]] 12 ranks)** You Notice value is 20 + your [[[Perception]]] bonus.
