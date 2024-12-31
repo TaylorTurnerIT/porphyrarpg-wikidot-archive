@@ -2,4 +2,6 @@ title:Toppling Chain
 **Toppling Chain (Combat)**
 Sturdy links of chain pull your foe into a disadvantageous position even as you send them tumbling to the ground.
 **Prerequisites:** Int 13, [[[Improved Reposition]]], [[[Improved Trip]]], base attack bonus +6.
-**Benefit:** If you successfully use a weapon from the flail fighter weapon group to trip a foe your size or smaller, you may have the target land prone in any square adjacent to its original square. At base attack bonus +11 and +16 you treat yourself as one size category larger for the purpose of determining what size foes foes you can affect with this ability (up to two size categories larger at base attack bonus +16). Just as with the reposition combat maneuver, you cannot force an opponent into a space that is intrinsically dangerous.
+**Benefit:** If you successfully use a weapon from the flail fighter weapon group to trip a foe your size or smaller, you may have the target land prone in any square adjacent to its original square.  Just as with the reposition combat maneuver, you cannot force an opponent into a space that is intrinsically dangerous.
+-----
+(Base Attack +11/+16)** You can use this feat with creatures one size larger.
