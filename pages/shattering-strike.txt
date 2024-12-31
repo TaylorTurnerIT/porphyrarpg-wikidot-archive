@@ -1,0 +1,17 @@
+title:Shattering Strike
+**Shattering Strike**
+Evocation [cold, primal]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** creature or object touched
+**Duration** concentration + 1 round/level
+**Saving Throw** Fort partial, see text 
+**Spell Resistance** yes
+
+ When you cast this spell, ice encases your hand. You must succeed on a melee touch attack to touch the target. The target takes 1d6 points of damage per two caster levels of cold damage. If the target’s Fortitude saving throw succeeds, it instead takes 2d6 points of cold damage plus 1 point per caster level.
+
+ Your strike continues to travel through your target in a line reaching 30 feet. Each creature in the line takes 2d6 points of cold damage plus 1 point of damage per caster level (a successful Reflex save halves the damage).
+
+   If you expend a primal charge as part of casting this spell, instead of your strike continuing in a 30-foot line through your initial target, it shatters, dealing damage in a 15-foot cone.
