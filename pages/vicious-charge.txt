@@ -1,0 +1,7 @@
+title:Vicious Charge
+**Vicious Charge (Combat)**
+You throw the full force of your momentum into a brutal attack from both your weapons.
+**Prerequisites:** [[[Two-Weapon Fighting]]], base attack bonus +2.
+**Benefit:** When making a charge attack, you may attack with both your primary and secondary weapons. Each attack is made at your highest attack bonus with a +1 bonus on the attack roll. Both of your attacks must target the same creature. You still take a -2 penalty to your AC until the start of your next turn, and the penalties for attacking with two weapons apply normally.
+-----
+**([[[Combat Reflexes]]], Base Atk +8)** When making an attack of opportunity, you may attack with both your primary and secondary weapons. The penalties for attacking with two weapons apply normally. This counts as two separate attacks of opportunity. Apply precision-based damage and critical hit damage only once for this attack. Damage bonuses from a high Strength bonus apply to each weapon, as do other damage bonuses, such as a ranger’s favored enemy bonus. Damage Reduction and resistances apply separately to each weapon.
