@@ -1,0 +1,13 @@
+title:Peal Of Thunder
+**Peal of Thunder**
+Transmutation [air, sonic, primal]
+**Level** 5 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** personal
+**Target** you
+**Duration** see text
+
+ You gain the temporary ability to deliver a blast of thunder to your foe. Your next single attack roll (if it is made before the end of the next round) deals an additional 1 point of sonic damage per caster level (maximum +15). If the attacker has spell resistance, it applies against this damage.
+
+   If you expend a primal charge as part of casting this spell, the resonation is enough to stun your opponent. If you successfully hit a creature with this attack, it must make a Fortitude save or be stunned for 1 round.
