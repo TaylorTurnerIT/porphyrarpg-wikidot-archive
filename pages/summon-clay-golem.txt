@@ -1,0 +1,12 @@
+title:Summon Clay Golem
+**Summon Clay Golem**
+Conjuration [summon]
+**Level** 8 (simple)
+**Casting Time** 1 round
+**Components** V, S, F (a lump of clay) 
+**Range** close (10 ft./level)
+**Effect** one summoned creature
+
+This spell functions as [[[summon monster VIII]]], except you summon a clay golem. The golem willingly aids you in battle. Whenever the clay golem suffers a critical hit, you must make a DC 20 [[[Spellcraft]]] check to maintain control. If this check fails, your control fails and the elemental spirit within the clay golem immediately goes berserk. You may attempt to reestablish control over the golem by making a [[[Spellcraft]]] check as a standard action. 
+
+The DC for this check is 25 + 1 per round that the clay golem has been berserk. You can only have one summon clay golem spell in effect. If you cast this spell while another casting is still in effect, the previous casting is dispelled.
