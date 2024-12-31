@@ -1,0 +1,8 @@
+title:Primal Metamagic Rod, Greater
+##purple|**Primal Metamagic Rod, Greater**##
+Strong (no school); **CL** 17th; **Weight** 5 lbs.
+**Slot** rod; **Price** 24,500 gp
+##purple|**Description**##
+The wielder can cast up to three spells per day with the benefit of a primal charge, as though using the [[[Primal Spell]]] feat.
+##purple|**Construction**##
+[[[Craft Rod]]], [[[Primal Spell]]]; **Cost** 12,250 gp; **Craft** 2,450
