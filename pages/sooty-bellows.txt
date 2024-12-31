@@ -1,0 +1,10 @@
+title:Sooty Bellows
+**Sooty Bellows (DC 18)**
+Faint abjuration; **CL** 3rd 
+**Slot** none; **Price** 18,000 gp; **Weight** 5 lbs.
+##purple|**Description**##
+ A sooty bellows is a heavy leather bellows as used in forges, tooled with images of furnace elves at their work.  Its possessor gains +2 to [[[Profession]]] checks accomplished by means of fire, and gains fire resistance 5.
+
+   As a standard action, the owner of a sooty bellows can create a 5-foot-radius cloud of smoke. This power has a range of 30 feet. Creatures inside the cloud take a –2 penalty on attack rolls and [[[Perception]]] skill checks for as long as they remain inside and for 1 round after exiting the cloud. Creatures inside the cloud gain concealment from attacks made by opponents that are not adjacent to them.  This power can be used three times per day.
+##purple|**Construction**##
+[[[Craft Wondrous Item]]], 2nd level air spell, 2nd level fire spell, creator must have 5 ranks of [[[Profession]]] (armorer); **Cost** 9,000 gp; **Craft** 1,800
