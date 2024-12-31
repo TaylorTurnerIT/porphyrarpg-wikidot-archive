@@ -1,0 +1,19 @@
+title:Wildfire
+**Wildfire**
+Evocation [fire, primal]
+**Level** 6 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (a glass vial containing oil)
+**Range** medium (50 ft./level)
+**Area** 20-ft.-burst
+**Duration** instantaneous and one round per level
+**Saving Throw** Reflex partial
+**Spell Resistance** yes
+
+ You generate a patch of wildfire, which erupts dealing 1d6 points of fire damage per two caster levels (maximum 10d6) to every creature in the area. The wildfire clings to the ground, persisting for a number of rounds equal to your level.
+
+   Creatures that move into or remain in the wildfire take  a number of points of fire damage equal to 1d6 + 1 per caster level (maximum +15) damage. A creature can take this damage only one per round. Flammable objects in or adjacent to the wildfire catch fire.
+
+   Once per round as a move action, you can direct the wildfire to move up to 20 feet.
+
+   If you expend a primal charge as part of casting this spell, you can direct the wildfire to move up to 20 feet as a move action, or up to 40 feet as a standard action.
