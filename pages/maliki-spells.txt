@@ -1,0 +1,51 @@
+title:Maliki Spells
+**0th level**
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**1st Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level1 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**2nd Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level2 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**3rd Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level3 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
+**4th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level4 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**5th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level5 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**6th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level6 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**7th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level7 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**8th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level8 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**9th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level9 +maliki" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
