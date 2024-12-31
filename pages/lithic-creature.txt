@@ -1,0 +1,20 @@
+title:Lithic Creature
+**Lithic Creature (CR +1)**
+ Lithic creatures are literally creatures of the earth, born of powerful magic and the roughness of stone. Lithic creatures are most often found in the high peaks of mountain, rock-strewn highlands, and deep, craggy caves. Once a lithic creature has found an area in which to live, it becomes fiercely territorial against those that would threaten both itself and the land itself.
+
+**Creating a Lithic Creature**
+ “Lithic creature” is a template that can be added to any Huge or smaller corporeal animal or vermin creature (referred to hereafter as the base creature). This template cannot be applied to a creature with the air, cold, or fire subtype. A lithic creature uses all the base creature’s statistics and special abilities except as noted here.
+
+**CR:** Same as the base creature +1.
+
+**Size and Type:** A lithic creature multiplies its weight by 8, as if the creature’s size category has increased by 1 step (see Monster Advancement table). The creature gains the earth subtype. If applied to  creature with the animal or vermin type, the creature’s type changes to magical beast. Do not recalculate its Hit Dice, base attack bonus, saves, or skill points.
+
+**Armor Class:** The lithic creature’s natural armor increases by +4.
+
+**Speed:** Lithic creatures reduce their base speed and fly speed by 10 feet (minimum of 10 feet) and maneuver ability decreases by two grades (minimum of clumsy).
+
+**Special Abilities:** A lithic creature gains the following special abilities.
+* **Earth Mastery (Ex):** A lithic creature gains a +1 bonus on attack and damage rolls if both it and its foes are touching the ground. If the opponent is airborne or waterborne, the lithic creature takes a -4 penalty on attack and damage rolls.
+* **Light Fortification (Ex):** Whenever a sneak attack or critical hit is scored against a lithic creature, there is a 25% chance the extra damage is negated and damage is rolled normally.
+
+**Ability Scores:** Dex -4 (minimum 1), Con +4.
