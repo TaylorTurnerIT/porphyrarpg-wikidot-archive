@@ -1,0 +1,12 @@
+title:Ring Of Primal Mastery
+**Ring of Primal Mastery (DC 25)**
+Moderate evocation; **CL** 10th
+**Slot** ring; **Price** 14,000 gp; **Weight** —
+##purple|**Description**##
+ This ring is made of one of six types of gemstones (topaz, onyx, garnet, campbellite, aquamarine, petrified wood), linking its wearer to one of the primal elements: air, earth, fire, metal, water, and wood, respectively. This ring allows a wearer with a primal pool to store up to 4 primal charges in the ring as a swift action. These charges remain in the ring until used. The wearer can use these primal charges normally, or can spend them in each of the following ways, with different a slightly different effect based on the material of the ring.
+
+ As long as there is at least one primal charge stored in the ring, the wearer can expend 1 primal charge stored in the ring to gain a +5 competence bonus to the skill with that elemental attunement. The wearer can take 10 with this skill.
+
+ As a free action while casting a spell on the primordial mystic spell list with a metamagic feat, the wearer can expend 2 primal charges stored in the ring to cast the spell without increasing the casting time.
+##purple|**Construction**##
+[[[Forge Ring]]], the creator must have the primal pool class feature; **Cost** 7,000 gp; **Craft** 1,400
