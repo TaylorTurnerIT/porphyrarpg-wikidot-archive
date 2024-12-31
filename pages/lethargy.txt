@@ -1,0 +1,17 @@
+title:Lethargy
+**Lethargy**
+Evocation [cold, primal]
+**Level**5 (complex)
+**Casting Time** 1 standard action
+**Components** V, S, M (a length of cold iron chain worth 100 gp)
+**Range** close (10 ft./level)
+**Effect** one or more rays
+**Duration** instantaneous and 1 round/level (see below)
+**Saving Throw** Will partial
+**Spell Resistance** yes
+
+You hurl chilling bolts at your enemies. You may fire two rays, plus one additional ray for every five levels beyond 9th (to a maximum of four rays at 19th level). Each ray requires a caster check to hit and deals 4d6 points of cold damage, and each target who takes damage must make a successful Will save or be slowed, as the spell [[[slow]]].
+
+   The rays may be fired at the same or different targets, but all must be aimed at targets within 30 feet of each other and fired simultaneously. A creature hit by multiple rays takes a -2 penalty to the Will save against slow for each hit after the first.
+
+   If you expend a primal charge as part of casting this spell, targets who save against the slow effect moves at half its normal speed (round down to the next 5-foot increment) for 1d4 rounds.
