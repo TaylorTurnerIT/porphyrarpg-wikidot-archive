@@ -1,0 +1,14 @@
+title:Stoneclub
+**Stoneclub**
+Conjuration [earth, primal]
+**Level** 4 (complex)
+**Casting Time** 1 standard action
+**Duration** 1 round/level (D)
+**Components** V, S
+**Range** 0 ft.
+**Effect** one stone weapon
+**Duration** 1 minute/level
+
+You create + 1 [[[corrosive]]] club or greatclub out of stone (you are considered proficient with this weapon). The weapon deals damage as if it were two size categories larger. If the conjured weapon leaves your hand for more than 1 round, it crumbles to dust and the spell ends.
+
+   If you expend a primal charge as part of casting this spell, the conjured weapon ignores up to 5 points of hardness when damaging objects.
