@@ -24,6 +24,10 @@ Quartermasters use magical devices more confidently than other mundane character
 **Hit Die:** d8
 **Starting Wealth:** 140 gp
 -----
+**Class Skills**
+ A quartermasters’ class skills are: [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Deception]]]  (Cha), [[[Diplomacy]]] (Cha), [[[Disable Device]]] (Int), [[[Handle Animal]]] (Cha), [[[Heal]]] (Wis), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (all) (Int), [[[Linguistics]]] (Int), [[[Profession]]] (Int), [[[Sense Motive]]] (Wis), [[[Sleight of Hand]]] (Dex), [[[Stealth]]] (Dex), and [[[Use Magic Device]]] (Int). Disable Device, Profession, and Use Magic Device have Intelligence as their key ability when used by a quartermaster (see asset mastery below).
+**Skill Ranks per Level:** 6 + Int per level
+-----
 **Table 1.1 - The Quartermaster**
 ||~  Level ||~ BAB||~ FS||~  RS||~ WS||~ Special|| 
 ||1st ||+0 ||+0 ||+2 ||+2 ||Asset mastery, deeds (field instruction, makeshift crafting, peak performance), deep pockets, resources||
@@ -45,5 +49,10 @@ Quartermasters use magical devices more confidently than other mundane character
 || 17th ||+12|| +5 ||+10|| +10|| Connections (+4 sizes), trap evasion||
 || 18th ||+13|| +6 ||+11 ||+11|| Dangerous devices 9d6, equipment trick||
 || 19th ||+14|| +6 ||+11|| +11|| Deeds (animate objects, overcome reality, wonders of magic) ||
-|| 20th +15/+10/+5 +6 +12 +12 Dangerous devices 10d6, equipment trick ||
+|| 20th ||+15|| +6|| +12|| +12|| Dangerous devices 10d6, equipment trick ||
 -----
+**Class Features**
+ The following are class features of the quartermaster.
+**Weapon and Armor Proficiency:** You are proficient with weapons (simple, martial) and armor (light, medium). The quartermaster gains additional proficiencies as he advances in level, see weapon practice.
+
+**Asset Mastery (Ex):** The quartermaster is a master of creating, repairing, manipulating, and evaluating objects. He can use the [[[Disable Device]]] skill to disarm magic traps (as the rogue’s trapfinding ability) and does not destroy a trap he disarms; he can re-arm a trap he has disarmed as a move action. He can use [[[Perception]]] to find hidden valuables and to identify magic items as if using [[[Spellcraft]]] combined with detect magic. He adds half his class level to [[[Disable Device]]], [[[Profession]]] and [[[Use Magic Device]]] checks (minimun +1), and all these skills have Intelligence as their key ability when used by a Quartermaster.
