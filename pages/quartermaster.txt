@@ -230,3 +230,19 @@ This is meant more as a role-playing opportunity than a book-keeping frustration
 **Connections (Ex):** At 5th level, you develop connections for acquiring gear when it would normally be unavailable. Any settlement is considered one size larger for the purpose of what you can trade there. For every four levels after level 5, the effective size of a settlement increase by another category. There is no benefit for modifying the size of a settlement beyond metropolis. (see also Buy in Bulk for restrictions).
 
 **Evasion (Ex):** At 5th level, you can avoid damage from many area-effect attacks. If you succeeds at a Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage. Evasion can be used only if a quartermaster is wearing light armor, medium armor, or no armor. You doe not gain the benefit of evasion if your are helpless or unconscious.
+
+**Inspection (Ex):** By spending a full-round action inspecting and adjusting the gear of a creature standing at attention, at 5th level you confer the pack rat ability to that creature for the rest of the day. This can also be applied to vehicles (one full-round action square), increasing load capacity by 50%. The rapid deployment deed can access gear carried by any inspected creature or vehicle. 
+
+**Weapon Practice (Ex):** You needs to be able to instruct others with all kinds of gear, and gains wide proficiencies. At 5th level, and every odd level thereafter: 7, 9, etc, you can select one of the following things to become proficient in, until you run out of options to select.
+* All exotic melee weapons
+* All exotic ranged weapons
+* All firearms
+* All shields (including tower shields)
+* All siege weapons
+* Heavy armor 
+
+**Buy in Bulk (Ex):** When a 9th level you buy 10 or more identical items at once, you get all the items at half price. This is done with the understanding that the items are not to be resold on the open market; if they are sold within the month, you is blacklisted and loses the buy in bulk and connections abilities for a month. Items given away or sold to comrades do not trigger this restriction.
+
+**Improved Evasion (Ex):** At 13th level, your evasion ability improves. You still take no damage on successful Reflex saving throws against attacks, but henceforth you take only half damage on failed saves. You do not gain the benefit of improved evasion if you are helpless or unconscious.
+
+**Trap Evasion (Ex):** At 17th level, your evasion ability improves again. When attacked by a trap, you can use your Reflex save bonus, regardless of what kind of save would normally apply. This allows you to always use evasion and improved evasion against traps. Trap evasion only applies to the initial attack made by a trap, not to any continuous effects (such as the later rounds of a poison). Additionally, you automatically succeed on any saving throw against a trap known to him, including traps he placed. You do not gain the benefit of improved evasion if you are helpless or unconscious.
