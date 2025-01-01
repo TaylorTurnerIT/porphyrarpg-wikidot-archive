@@ -15,8 +15,15 @@ A quartermaster is a master of equipment and gear. From packing his own bags to 
 
 Quartermasters use magical devices more confidently than other mundane characters, but never cast spells or create magic items, they just have a knack for having the needed item at hand and using it for best effect. At the very highest levels the quartermaster gains limited magical abilities, manipulating raw magic for crude but powerful effects.
 
-   The list of equipment and equipment tricks is the quartermaster’s equivalent of a spellbook—just like a wizard needs to know his selection of spells, a quartermaster must study his equipment to utilize it. The quartermaster may come up with new ways to use items during play, which the GM may or may not allow as circumstances dictate. If your group agrees on a new 
+   The list of equipment and equipment tricks is the quartermaster’s equivalent of a spellbook—just like a wizard needs to know his selection of spells, a quartermaster must study his equipment to utilize it. The quartermaster may come up with new ways to use items during play, which the GM may or may not allow as circumstances dictate. If your group agrees on a new device or equipment trick, make a note of it to make it useable again.
 
+   Many of the quartermaster’s abilities fudge logistics; the quartermaster is always one step ahead and can pull out just the needed item. This can stretch suspension of disbelief, but in a game where wizards master demons, clerics routinely call on miracles, and fighters cleave dinosaurs, the ability to specify your inventory after the fact is not all that incredible. 
+
+**Role:** The quartermaster is a specialist at using, purchasing, jury-rigging and creatively destroying devices. He turns the battlefield into a trap for the opposition and makes sure his own team is well-supplied and combat ready. A quartermaster is even better at traps than a rogue, but lacks the rogue’s scouting abilities.
+
+**Hit Die:** d8
+** Starting Wealth:** 140 gp
+-----
 **Table 1.1 - The Quartermaster**
 ||~  Level ||~ BAB||~ FS||~  RS||~ WS||~ Special|| 
 ||1st ||+0 ||+0 ||+2 ||+2 ||Asset mastery, deeds (field instruction, makeshift crafting, peak performance), deep pockets, resources||
@@ -24,3 +31,19 @@ Quartermasters use magical devices more confidently than other mundane character
 || 3rd ||+2 ||+1 ||+3 ||+3 ||Deeds (rapid deployment, resourceful strike, trap master), demolition, jury rig||
 || 4th ||+3 ||+1 ||+4 ||+4 ||Dangerous devices 2d6, equipment trick, generic weapon training||
 || 5th ||+3 ||+1 ||+4 ||+4 ||Connections, evasion, inspection, weapon practice||
+||6th ||+4 ||+2 ||+5 ||+5 ||Dangerous devices 3d6, equipment trick||
+|| 7th ||+5 ||+2 ||+5 ||+5 ||Deeds (repurpose mechanism, thrift, weapon leverage) ||
+|| 8th|| +6|| +2|| +6|| +6|| Dangerous devices 4d6, equipment trick||
+|| 9th ||+6|| +3 ||+6|| +6|| Buy in bulk, connections (+2 sizes) ||
+|| 10th|| +7|| +3 ||+7 ||+7 ||Dangerous devices 5d6, equipment trick||
+|| 11th ||+8|| +3|| +7|| +7|| Deeds (assign equipment, equipment trick mastery, right stuff) ||
+|| 12th ||+9|| +4|| +8|| +8|| Dangerous devices 6d6, equipment trick||
+|| 13th ||+9|| +4|| +8|| +8|| Connections (+3 sizes), improved evasion||
+|| 14th ||+10|| +4|| +9 ||+9|| Dangerous devices 7d6, equipment trick||
+|| 15th ||+11|| +5|| +9|| +9|| Deeds (cool under stress, release magic, repurpose construct) ||
+|| 16th ||+12|| +5 ||+10|| +10|| Dangerous devices 8d6, equipment trick||
+|| 17th ||+12|| +5 ||+10|| +10|| Connections (+4 sizes), trap evasion||
+|| 18th ||+13|| +6 ||+11 ||+11|| Dangerous devices 9d6, equipment trick||
+|| 19th ||+14|| +6 ||+11|| +11|| Deeds (animate objects, overcome reality, wonders of magic) ||
+|| 20th +15/+10/+5 +6 +12 +12 Dangerous devices 10d6, equipment trick ||
+-----
