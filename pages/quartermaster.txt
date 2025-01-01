@@ -1,0 +1,26 @@
+title:Quartermaster
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+##purple|**Quartermaster**##
+A quartermaster is a master of equipment and gear. From packing his own bags to turning magic items into devastating explosions, the quartermaster uses skill and gear to achieve his ends and support his team. A skilled quartermaster loves a cluttered battlefield, seeing traps and terrain as resources rather than hindrances. 
+
+   Quartermasters often look overloaded, with odd items sticking out of their kit in weird places. Items a quartermaster uses and hands out are likely to carry all sorts of modifications, markings, and custom features. Makeshift items he makes may not look pretty, they are often nailed together, with exposed mechanisms that look dangerous to be near, wound with string and wire. But a knowledgeable observer will notice that all gear is in top-notch condition, and that even ad-hoc items are of sound design.
+
+   The quartermaster is a mundane class based on skills, but plays more like a wizard than a rogue. Constantly trying to stay one step ahead, they alter each situation to their own benefit. Quartermasters are very skilled and practiced at what they do. Other characters may be able to perform these stunts, but need to spend minutes rather than move actions and get lesser results.   
+
+Quartermasters use magical devices more confidently than other mundane characters, but never cast spells or create magic items, they just have a knack for having the needed item at hand and using it for best effect. At the very highest levels the quartermaster gains limited magical abilities, manipulating raw magic for crude but powerful effects.
+
+   The list of equipment and equipment tricks is the quartermaster’s equivalent of a spellbook—just like a wizard needs to know his selection of spells, a quartermaster must study his equipment to utilize it. The quartermaster may come up with new ways to use items during play, which the GM may or may not allow as circumstances dictate. If your group agrees on a new 
+
+**Table 1.1 - The Quartermaster**
+||~  Level ||~ BAB||~ FS||~  RS||~ WS||~ Special|| 
+||1st ||+0 ||+0 ||+2 ||+2 ||Asset mastery, deeds (field instruction, makeshift crafting, peak performance), deep pockets, resources||
+|| 2nd ||+1 ||+0 ||+3 ||+3 ||Dangerous devices 1d6, equipment trick, pack rat||
+|| 3rd ||+2 ||+1 ||+3 ||+3 ||Deeds (rapid deployment, resourceful strike, trap master), demolition, jury rig||
+|| 4th ||+3 ||+1 ||+4 ||+4 ||Dangerous devices 2d6, equipment trick, generic weapon training||
+|| 5th ||+3 ||+1 ||+4 ||+4 ||Connections, evasion, inspection, weapon practice||
