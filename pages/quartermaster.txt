@@ -220,3 +220,13 @@ This is meant more as a role-playing opportunity than a book-keeping frustration
 **Equipment Trick:** You gain [[[Equipment Trick]]] as a bonus feat at level 2 and again every 2 levels thereafter. You and anyone you instruct using the field instruction or assign equipment deeds can use all tricks available to an item, ignoring prerequisites besides the feat itself. If an equipment trick has a magical prerequisite, or requires a specific subset of item, you must fulfill that prerequisite but can use an item to do so. Equipment tricks are described in the appendix. 
 
 **Pack Rat (Ex):** At 2nd level, you carrying medium encumbrance or wearing medium armor counts as carrying light encumbrance and wearing light armor for purposes of movement. This does not affect your maximum carrying capacity. The efficient distribution of weight simply encumbers him less than the same amount of weight normally would.
+
+**Demolition (Ex):** At 3rd level, you can very effectively demolish items and constructions. Always add the dangerous devices bonus when attacking an object, including sunder attacks and when striking a door, wall or other object. Use the [[[Disable Device]]] skill modifier instead of the [[[Sap]]]] checks to beak or burst an item, force a door, and similar tasks.
+
+**Jury-Rig (Ex):** At 3rd level, you become very skilled at quick fixes. You can substitute your [[[Disable Device]]] skill bonus and skill ranks for those of whatever [[[Profession]]] skill would normally apply to using or repairing an item. This does not apply to crafting a permanent item the normal way.
+
+**Generic Weapon Training (Ex):** At 4th level, you see the potential in all weapons. When you learn a feat that applies to a single weapon of your choice, such as [[[Weapon Focus]]] or [[[Improved Critical]]], you can use that feat with any weapon you are proficient with. This does not apply to feats gained from the weapon leverage deed.
+
+**Connections (Ex):** At 5th level, you develop connections for acquiring gear when it would normally be unavailable. Any settlement is considered one size larger for the purpose of what you can trade there. For every four levels after level 5, the effective size of a settlement increase by another category. There is no benefit for modifying the size of a settlement beyond metropolis. (see also Buy in Bulk for restrictions).
+
+**Evasion (Ex):** At 5th level, you can avoid damage from many area-effect attacks. If you succeeds at a Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage. Evasion can be used only if a quartermaster is wearing light armor, medium armor, or no armor. You doe not gain the benefit of evasion if your are helpless or unconscious.
