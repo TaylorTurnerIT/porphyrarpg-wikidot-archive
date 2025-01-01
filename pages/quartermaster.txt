@@ -130,3 +130,37 @@ You can also repurpose any weapon as a trap, including alchemical weapons. This 
    Using repurpose mechanism triggers attacks of opportunity. It takes one move action per square of machinery or trap to use repurpose mechanism; this time can be reduced to a single move action at the cost of two resource points. After 8 hours, the repurposed device breaks down.
 
 **Thrift (Ex):** At 7th level, when using an item that has limited uses or items you carry at least 3 of, such as 3 sets of caltrops, a healing kit with 10 charges, or a necklace of fireballs, you can expend resource points to avoid spending uses, charges, or expend the item. For mundane equipment this is free as long as you have any resources left. For a magic item with charges or daily uses, this costs one point of resources per charge or use saved. For a one-use magic item this costs two points of resources. If the item casts a spell that requires a material component with a gold piece cost, the quartermaster must supply that component. You do not actually create items, you merely use them more efficiently; this cannot be used as a money machine but it can certainly save on expenses. The resource cost of this deed cannot be reduced.
+
+**Weapon Leverage (Ex):** At 7th level you learn to use the advantages of odd weapons. When using a weapon of a listed type or with one of the listed weapon qualities, you gain the corresponding constant bonus (often a bonus feat usable only with that weapon) ignoring all prerequisites. By spending one point of resources and a swift action, you can perform the listed bonus action using this weapon. Some bonus actions are immediate actions rather than swift actions, as noted. A weapon that fits several categories gains all the bonuses of each category. **See Table: Weapon Leverage**
+
+**Table: Weapon Leverage**
+||~ Weapon Type or Quality ||~ Constant Bonus ||~ Bonus Action||
+|| Any chain, flail, net, nunchaku, scarf, or whip|| [[[Improved Reposition]]]|| Make a reposition combat maneuver||
+|| Any firearm ||[[[Dazzling Display]]]|| Use Dazzling Display by firing into the air||
+|| Any light melee weapon|| [[[Improved Steal]]]|| Make a steal combat maneuver||
+|| Any repeating weapon ||[[[Rapid Shot]]]|| Make a ranged attack||
+|| Any shield without spikes|| [[[Improved Overrun]]]||Make an overrun combat maneuver while moving||
+|| Any spiked shield ||[[[Improved Bull Rush]]]|| Make a bull rush combat maneuver ||
+||Blocking ||Add +1/5 levels to shield bonus|| Total defense against a single attack (immediate)||
+|| Brace|| [[[Improved Brace]]]|| Attack a charging enemy for double damage (immediate)||
+|| Deadly|| [[[Improved Critical]]]|| Coup-de-grace a helpless creature||
+|| Disarm ||[[[Improved Disarm]]]|| Make a disarm combat maneuver||
+|| Distracting|| [[[Improved Feint]]]|| Make a [[[Deception]]] check to feint||
+|| Double ||[[[Two-Weapon Fighting]]]|| Make a melee attack ||
+||Fragile ||[[[Disposable Weapon]]] ||Make a [[[Deception]]] check to feint||
+|| Grapple ||[[[Improved Drag]]]|| Make a drag combat maneuver||
+|| Non-lethal|| [[[Enforcer]]]|| Coup-de-grace a helpless creature||
+|| Performance |||[[Improved Dirty Trick]]]|| Make a dirty trick maneuver||
+|| Reach ||[[[Combat Reflexes]]]|| Force one target hit by attack of opportunity to stop moving (immediate)||
+|| Sunder||[[[Improved Sunder]]]|| Make a sunder combat maneuver||
+|| Trip ||[[[Improved Trip]]]|| Make a trip combat maneuver||
+
+
+
+**Assign Equipment (Ex):** At 11th level, you can assign equipment to allies ahead of time. This is the same as the field instruction deed, except that assign equipment costs 2 resource points, takes 5 minutes, and the effect lasts for one week. You only regain resources if you see your assigned equipment being used. You can only have a number of items assigned equal to your maximum resources at any one time; it does not matter if the item is used or not, the wait is always one week.
+
+**Equipment Trick Mastery (Ex):** At 11th level, you can use equipment tricks with any type of item, as if you had learnt it using the equipment trick class feature. If the item requires proficiency to use, you also become proficient in its use. This lasts 5 minutes a cost of one resource point. You need not use this deed when using an equipment trick you actually knows.
+
+**Right Stuff (Ex):** An 11th level, you can imbue a weapon, trap, set of caltrops, and other  similar items with qualities that help penetrate resistances and trigger vulnerabilities. The amount of damage done does not change, but it penetrates DR and energy resistances better and can trigger vulnerabilities. Add the imbued qualities to those the weapon already has. Count the attack as the best of all its qualities to determine how resistances and vulnerabilities work against it. Using right stuff is a free action that triggers attacks of opportunity and costs one point of resources per two qualities imbued (A single quality is free as long as you has any resources remaining). You can share these imbuements with allies within 30 ft. at a cost of a point or resources per ally. The effect lasts 5 minutes or until the item is again affected by this ability.
+
+   An 11th level quartermaster can imbue with any type such as bludgeoning, piercing, slashing, magic, or any material except adamantine. At 15th level, you adds acid, admantine, cold, electricity, fire, force, and sonic to the qualities he can imbue. At 19th level, he can imbue qualities into energy attacks, including energy attacks made by spells. Picking admantine gives the advantage that material has against Hardness, adding force gives that energy type’s advantages against incorporeal foes. The features of other materials are not emulated; right stuff only ignores resistances and triggers vulnerabilities as if it was of the material duplicated.
