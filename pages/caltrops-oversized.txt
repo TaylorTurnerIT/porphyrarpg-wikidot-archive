@@ -1,0 +1,9 @@
+title:Caltrops Oversized
+**Caltrops, Oversized:** Caltrops are normally made to catch Medium opponents, but work just as well against opponent’s one size category smaller or larger. Creatures outside this size interval ignore normal caltrops. Caltrops made for smaller creatures are not practical. Caltrops of larger size can be made to catch larger creatures, which in turn makes smaller creatures immune; caltrops for Huge creatures are commonly used against cavalry as they are safe for Medium or smaller creatures to pass. Oversized caltrops also do more damage, scaling twice as fast as weapons do. 
+
+**Weight** and **Cost** are the doubled for each size category increase: 
+* **Medium** 1 damage; **Weight** 2 lbs.; **Cost** 1 gp
+* **Large** 1d3 damage; **Weight** 4 lbs.; **Cost** 2 gp. 
+* **Huge** 1d6 damage; **Weight** 8 lbs.; **Cost** 4 gp.   
+* **Gargantuan** 2d6 damage; **Weight** 16 lbs.; **Cost** 8 gp. 
+* **Colossal** 4d6 damage; **Weight** 8 lbs.; **Cost** 4 gp.
