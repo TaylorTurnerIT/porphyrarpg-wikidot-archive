@@ -1,14 +1,14 @@
 title:Blanket Tricks
 **Blanket Tricks**
  Blanket tricks can be made with any large piece of fabric or leather such as a bedroll, cloak, folding bathtub, sleeping bag, tarpaulin, hammock, sack, or tent. Even large and hard flat objects such as table, tower shield, or unhinged door can be used.
-* **Blanket Trap ([[[Profession]]] [trapmaker] 5 ranks):** You fill a blanket with rocks (move action) and rig it as a deadfall trap (move action). Or you cover an existing pit to make a pit trap (one move action for every square covered). 
+* **Blanket Trap:** You fill a blanket with rocks (move action) and rig it as a deadfall trap (move action). Or you cover an existing pit to make a pit trap (one move action for every square covered). 
 
 > **Blanket Trap**
 > **Type** mechanical; [[[Perception]]] DC 5; [[[Disable Device]]] DC 15
 > **Trigger** location; **Duration** Instant; **Reset** repair
 > **Effect** 1d6 bludgeoning damage per 10 ft. of height of the fall. Reflex DC 20 avoids. [[[Acrobatics]]] can be used to break a fall into a pit trap.
 
-* **Cover Terrain ([[[Disable Device]]] 5 ranks):** A blanket (preferably wet) can cover a single 5 ft. square, putting out any fires in the area and negating a pool of acid, caltrops, oil slick, difficult ground, and similar hazards. It prevents location and proximity traps in the area from triggering and can be thrown over a wall to negate spikes or glass set on top. This even works against magical floor hazards, such as [[[grease]]] and [[[entangle]]].
-* **Disposable Cover ([[[Lightning Reflexes]]]):** You can use a blanket (preferably wet) as a temporary shield against energy attacks (it offers no protection against physical attacks). This is an immediate action that destroys the blanket but provides improved cover against a single energy attack; the normal cover bonuses to AC and Reflex saves is doubled (to +8 and +4, respectively) and a creature with improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies.
-* **Safety Net ([[[Acrobatics]]] or [[[Knowledge]]] [Engineering] 1 ranks):** A blanket can be used as an emergency safety net (see the equipment section). A hard object cannot be used this way.
-* **Tool Display (Any [[[Profession]]] or [[[Disable Device]]] 1 ranks):** A blanket can be used as an improvised canvas tool display (see the equipment section).
+* **Cover Terrain:** A blanket (preferably wet) can cover a single 5 ft. square, putting out any fires in the area and negating a pool of acid, caltrops, oil slick, difficult ground, and similar hazards. It prevents location and proximity traps in the area from triggering and can be thrown over a wall to negate spikes or glass set on top. This even works against magical floor hazards, such as [[[grease]]] and [[[entangle]]].
+* **Disposable Cover:** You can use a blanket (preferably wet) as a temporary shield against energy attacks (it offers no protection against physical attacks). This is an immediate action that destroys the blanket but provides improved cover against a single energy attack; the normal cover bonuses to AC and Reflex saves is doubled (to +8 and +4, respectively) and a creature with improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies.
+* **Safety Net:** A blanket can be used as an emergency safety net (see the equipment section). A hard object cannot be used this way.
+* **Tool Display:** A blanket can be used as an improvised canvas tool display (see the equipment section).
