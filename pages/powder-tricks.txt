@@ -1,0 +1,13 @@
+title:Powder Tricks
+**Powder Tricks**
+ Fine powders can be spread as clouds, tossed in an opponent’s face, and sprinkled to reveal the invisible. Flour, charcoal, mica, chalk, dust, and fine sand can all be used for this. Since objects an invisible creature picks up do not become invisible, powers are commonly used to find invisible opponents. If the target comes under a new invisibility effect, that makes the powder invisible, restoring full invisibility.
+* **Disappearing Powder:** Create a puff of powder as a move action that works as an automatic distraction to hide.
+* **Powder Splash:** You can throw a packet of powder as a splash weapon. An invisible creature splashed has invisibility reduced to mere concealment. A creature that suffers a direct hit stops being invisible and must make a DC 10 Reflex save or be blinded 1d6 rounds.
+* **Choking Attack:** Spray powder into an adjacent square, an opponent in that space loses any invisibility it may have and must make a Fortitude save (DC 15) or become [[[sickened]]] for 1d6 rounds. A sickened target is nauseated instead. Creatures that do not breathe do not become sickened or nauseated. 
+* **Dust Cloud:** Powder can be used to create a cloud of dust in a 15 ft. square area within 30 ft. as a move action. This dust cloud offers concealment to those within or behind it. An invisible creature who has been in the cloud has invisibility reduced to concealment .
+* **Powdered Floor:** Powder can be spread on a 5 ft. square of ground (a move action) to create a sort of trap.
+
+>  **Powdered Floor Trap**
+> **Type** mechanical; [[[Perception]]] DC 5; [[[Disable Device]]] DC 15
+> **Trigger** location; **Reset** automatic, immediate
+> **Effect** A character that steps in powder will make clear tracks, revealing its location while in the powder and 1d6 rounds after. An invisible creature is reduced to concealment. Tracking the character has a DC 10 lower for 1 hour. A scrubbing is needed to remove this penalty.
