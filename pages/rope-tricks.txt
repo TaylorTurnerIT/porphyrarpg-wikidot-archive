@@ -2,11 +2,15 @@ title:Rope Tricks
 **Rope Tricks**[[footnote]] [[[Pathfinder Society Field Guide]]] [[/footnote]]
 You must have the [[[Equipment Trick]]] (rope) feat to use rope tricks. Rope tricks can be performed with hemp rope or silk rope, or with similar rope-like items at the GM’s discretion.
 
-* Coil: You can coil rope rapidly, requiring only 1 round to coil 20 feet of rope. (Coiling 20 feet of rope normally takes 1d6 rounds.)
-* Hogtie: When you attempt to tie up an opponent you are grappling, your penalty is only –5 instead of the normal –10.
-* Knotted Weapon: You can use a knotted length of rope as a spiked chain that inflicts bludgeoning damage instead of piercing damage.
-* Lash: You can use a length of rope as a whip at no penalty. The piece of rope that is used as a whip must be 10 feet long—length in excess of this must remain coiled or otherwise unused at your feet or side.
-* Lifeline: When you or a nearby creature is falling (from a failed [[[Athletics]]] check or otherwise), you can throw a held rope as an immediate action, maintaining a grip on one end. If you are falling, this is treated as an attempt to catch yourself while falling made with a +10 bonus, but there must be some sort of solid anchor available for your rope to loop around. When attempting this check on another creature, treat it as if you yourself were falling. If the weight of the creature exceeds twice your heavy load limit (your own equipment does not count against this maximum), you are pulled after it.
-* Quick Release: You can secure a rope such that you can loose it from either end by making a quick series of tugs (a move action) at any point along the rope’s length.
-* Slip Away: You gain a +10 bonus on [[[Escape Artist]]] checks to escape from ropes and rope-like restraints (such as vines).
-* Tangle: You can throw a coiled length of rope as a ranged weapon. If you hit with a ranged attack, the target becomes entangled. It can cut or burst the rope, or escape with a DC 15 [[[Escape Artist]]] check. The rope must be unsecured to use this trick.
+* **Coil:** You can coil rope rapidly, requiring only 1 round to coil 20 feet of rope. (Coiling 20 feet of rope normally takes 1d6 rounds.)
+* **Hogtie:** When you attempt to tie up an opponent you are grappling, your penalty is only –5 instead of the normal –10.
+* **Knotted Weapon:** You can use a knotted length of rope as a spiked chain that inflicts bludgeoning damage instead of piercing damage.
+* **Lash:** You can use a length of rope as a whip at no penalty. The piece of rope that is used as a whip must be 10 feet long—length in excess of this must remain coiled or otherwise unused at your feet or side.
+* **Lifeline:** When you or a nearby creature is falling (from a failed [[[Athletics]]] check or otherwise), you can throw a held rope as an immediate action, maintaining a grip on one end. If you are falling, this is treated as an attempt to catch yourself while falling made with a +10 bonus, but there must be some sort of solid anchor available for your rope to loop around. When attempting this check on another creature, treat it as if you yourself were falling. If the weight of the creature exceeds twice your heavy load limit (your own equipment does not count against this maximum), you are pulled after it.
+* **Quick Release:** You can secure a rope such that you can loose it from either end by making a quick series of tugs (a move action) at any point along the rope’s length.
+* **Rope Manipulation:** You can use a rope to grasp an unattended Small or Tiny object within 15 ft. and pull that object into your square. To do so, you must hit AC 10 with a melee touch attack. Further, you can use a rope to grasp onto an object within 15 ft., using 5 feet of your rope as if it were a grappling hook, allowing you to use the rest of your rope to swing on. As a free action, you can release the object your rope is grasping.
+* **Secure Climbing:** A grappling hook you have placed will never fail, and an attached rope will never tear or fray. A creature trying to dislodge or cut a rope you fastened or are climbing must roll for this as a Sunder combat maneuver against your CMD. You can rappel down a rope at double your land speed as a move action.
+* **Slip Away:** You gain a +10 bonus on [[[Escape Artist]]] checks to escape from ropes and rope-like restraints (such as vines).
+
+
+* **Tangle:** You can throw a coiled length of rope as a ranged weapon. If you hit with a ranged attack, the target becomes entangled. It can cut or burst the rope, or escape with a DC 15 [[[Escape Artist]]] check. The rope must be unsecured to use this trick.
