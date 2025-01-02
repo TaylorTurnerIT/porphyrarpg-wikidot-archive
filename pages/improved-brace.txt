@@ -1,0 +1,7 @@
+title:Improved Brace
+**Improved Brace (Combat)**
+You can rapidly brace a weapon against a charge.
+**Prerequisite:** [[[Combat Reflexes]]]
+**Benefits:** You must wield a weapon with the brace quality to use this feat. A charging enemy moving into a space you threaten triggers an attack of opportunity that deals double damage. When an enemy triggers an attack of opportunity by moving from a space in your threaten into a space adjacent to you, you do double damage on that attack of opportunity. Finally, you can wield a spear as a one-handed weapon.
+-----
+**(Base Atk +8)** You can brace with any weapon that has reach.
