@@ -24,7 +24,7 @@ If the check fails, you cannot understand or copy the spell. You cannot attempt 
 **Writing a New Spell into a Spellbook**
 Once a spellcaster understands a new spell, they can record it into their spellbook.
 
-**Time:** The process takes 1 hour per spell level. 0th levels exotic spells take 30 minutes to record.
+**Time:** The process takes 1 hour per spell level. 0th levels spells take 30 minutes to record.
 **Space in the Spellbook:** A spell takes up one page of the spellbook.
 **Materials and Costs:** The cost for writing a new spell into a spellbook depends on the level and complexity of the spell, as noted on the following table.
 
