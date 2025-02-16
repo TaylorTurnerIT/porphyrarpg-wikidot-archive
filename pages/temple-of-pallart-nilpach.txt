@@ -9,17 +9,17 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Details||
 ||[[[Altar]]]||+0||+0||+3||+0||+0||2-8 squares||dedicated to [[[Pallart Nilpach]]]||
+||[[[Common Room]]]||+7||+0||+7||+0||+0||10-30||~ ||
 ||[[[Confessional]]]||+0||+0||+0||+0||+0||2-4 squares|| +1 on [[[Stealth]]] checks||
 ||[[[Office]]]||+0||+0||+0||+0||+0||+0||2-5 squares|| ||
 ||[[[Sanctum]]]||+0||+0||+0||+0||+0||1-4 squares|| +1 vs. Will saves||
 ||[[[Statue]]]||+1||+0||+1||+0||+0||1-9 squares||area prepared||
 ||[[[Storage]]]||+2||+0||+0||+0||+0||4-8 squares|| ||
-||~ Total||+3||+0||+4||+0||+0||10-33 squares ||~ ||
-
+||~ Total||+10||+0||+11||+0||+0||20-63 squares ||~ ||
 
 + In Process
 ||~ Room||~ Progress||
-||[[[Bedroom]]]||15/20||
-||[[[Common Room]]]||15/16||
+||[[[Bedroom]]]||17/20||
+
 
 A large place of worship dedicated to a deity.
