@@ -10,20 +10,16 @@ table.wiki-content-table {
 
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
+||[[[Artisan Workshop]]]]||+10||+10||+10||+0||+0||8-16|| Three artisans can work in this space||
+||[[[Bedroom]]]||+3||+0||+3||+0||+0||4-8||~ ||
 ||[[[Greenhouse]]]||+12||+12||+12||+0||+0||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+4||+0||2-6 squares||~ ||
 ||[[[Lavatory]]]||+0||+0||+0||+0||+0||1-4 squares||+2 save vs. disease||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
 ||[[[Storefront]]]||+5||+5||+5||+5||+0||2-4 squared||+5 capital to anything you already produce ||
-||~ Total||+23|| +17||+17|| +9||+0||19-42 squares||~ ||
-
-
+||~ Total||+36|| +27||+30|| +9||+0||31-66 squares||~ ||
 
 + Still to Build
-||[[[Artisan Workshop]]]||9 Goods, 9 Labour||360|| 19/20||
-||[[[Bedroom]]]||8 Goods, 7 Labour||300 gp||19/20||
-||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||19/24||
-
-
+||[[[Sitting Room]]]||12 Goods, 12 Labour||480 gp||21/24||
 
 The workshop and home of a gardener, healer, poisoner, or potion crafter.
