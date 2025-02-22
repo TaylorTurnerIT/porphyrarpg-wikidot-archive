@@ -1,28 +1,22 @@
 title:Death Butterfly Swarm
 //The green and orange on the tree trunk isn’t moss but, rather, an enormous collection of butterflies. The swarm of butterflies lifts from the rotten stump in unison and flies forward in a slow, fluttering mass. The air is heavy with the sweet smell of rot.//
 
-Death Butterfly SwarmCR 4
+##purple|**Death Butterfly Swarm (CR 4)**##
+Diminutive [[[vermin]]] ([[[swarm]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 19
+##purple|**Defense**##
+**AC** 15, flat-footed 14 
+(+1 Dex, +4 size)
+**HP** 40 (9d8)
+Fort +6, **Ref** +4, **Will** +4
+**Defensive Abilities** swarm traits; **Immune** weapon damage (1/2 slashing, piercing)
+**Weakness** swarm traits
+##purple|**Offense**##
+**Speed** 5 ft., fly 40 ft.
+**Melee** swarm (2d6 plus poison)
+**Special Attacks** distraction (F-DC 14), poison, weight of wings (W-DC 16)
+##purple|**Statistics**##
 
-XP 800
-CE Diminutive vermin (swarm)
-Init +1; Senses darkvision 60 ft.; Perception +9
-
-DEFENSE
-
-
-AC 15, touch 15, flat-footed 14 (+1 Dex, +4 size)
-hp 40 (9d8)
-Fort +6, Ref +4, Will +4
-Defensive Abilities swarm traits; Immune weapon damage
-Weakness swarm traits
-
-OFFENSE
-
-Speed 5 ft., fly 40 ft. (good)
-Melee swarm (2d6 plus poison)
-Special Attacks distraction (DC 14), poison, weight of wings (DC 16)
-
-STATISTICS
 
 Str 1, Dex 13, Con 10, Int —, Wis 12, Cha 15
 Base Atk +6; CMB —; CMD —
