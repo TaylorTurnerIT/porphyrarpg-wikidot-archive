@@ -2,14 +2,9 @@ title:Banshee
 //This beautiful, ghostly elven woman glides through the air, her long hair flowing around a face knotted into a mask of rage.//
 
 ##purple|**Banshee (CR 13)**##
-
-XP 25,600
-
-CE Medium undead (incorporeal)
-
-Init +15; Senses darkvision 60 ft., hear heartbeat; Perception +31
-
-Defense
+Medium [[[undead]]] ([[[incorporeal]]])
+**Init** 25; **Senses** hear heartbeat, [[[lifesense]]]; **Notice** 41
+##purple|**Defense**##
 
 AC 26, touch 26, flat-footed 14 (+4 deflection, +11 Dex, +1 dodge)
 
