@@ -15,7 +15,7 @@ At some point in the developments of magic and mortal combat, the somatic gestur
 The gestrati’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Escape Artist]]] (Dex), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (arcana) (Int), [[[Knowledge]]] (planes) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), and [[[Stealth (Dex)]]]. 
 **Skill Ranks per Level:** 4 + Int modifier. 
 -----
-##purple|**Table:** Gestrati##
+##purple|**Table:**## Gestrati
 ||~ Level ||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||~ Spells Per Day||
 ||||||||||||~ ||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st|| +1|| +0 ||+2 ||+2 ||AC Bonus, energy strike +1d6, lineage, lineage power, mudra ([[[sanctuary]]]), unarmed strike|| — ||— ||— ||—||
@@ -38,3 +38,5 @@ The gestrati’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str),
 || 18th ||+18|| +6 ||+11 ||+11 ||Lineage feat ||4 ||3 ||2 ||2||
 || 19th ||+19||+6 ||+11 ||+11|| Mudra ([[[prismatic sphere]]]) ||4 ||3 ||3 ||2||
 || 20th|| +20||+6 ||+12|| +12 ||Energy strike (+2d10), lineage power|| 4|| 4|| 3|| 2||
+-----
+##purple|**Class Features**##
