@@ -57,3 +57,7 @@ The following are the class features of the gestrati.
 
 **Mudras (Su; Wis)** You are able to use mystical hand signs and complex body postures called mudras to ward themselves from harm. When using the total defense action, you are also affected by a certain spell effect, depending on your level; you choose an effect allowed at your level or lower. This ability requires the use of at least one free hand. You can use this ability a number of times per day equal to your class level + Wisdom modifier.  Any appropriate saving throws are based on the effect’s spell level and the your Wisdom modifier.
 * //Mudra of Peaceful Occupation:/// At 1st level, you can gain the effects of [[[sanctuary]]].
+* //Mudra of Moral Illumination:// At 5th level, you can gain the effects of [[[magic circle against outsiders]]] while making a mudra (choose one outsider subtype upon use). 
+* //Mudra of Dignified Refusal:// At 10th level, you can gain the effects of [[[repulsion]]]. 
+* //Mudra of Pure Thought:// At 15th level, you can gain the effects of [[[mind blank]]]. 
+* //Mudra of Enlightenment:// At 19th level, you can gain the effects of [[[prismatic sphere]]].
