@@ -1,0 +1,22 @@
+title:Gestrati
+##purple|**Gestrati**##
+//“There are three qualities that every individual must have to achieve success: a Monk’s patience, a Warrior’s courage, a Child’s imagination.”// - Sharad Vivek Sagar
+
+//“The various lineages of the monkish orders known as gestrati come from the South, from the desert lands where fighting with the hands was useful for skirting the confiscation of weapons by peevish Wazirs… the gestrati took upon the Four Elements in their fighting abilities, but could never become as one with one another, being wrapped up in the conflicts of Gods and Elemental Lords as much as any other afflicted ‘brotherhood’ on our poor, besieged, brave Porphyra…”// - Traditions of the Southlands V ii, by Ali the Apostate 
+
+At some point in the developments of magic and mortal combat, the somatic gestures of spellcasters became one with the mystical strikes of unarmed warriors. Movement fed into movement, somatic blended with martial, and the once fragile reality-warping gestures of spellcasting became sophisticated acts violence, defense, and meditative protection. Gestrati are so named for the threefold gesturing discipline of unarmed combat, casting spells, and forming protective signs called mudras. Emulating the powers and abilities of otherworldly entities, gestrati achieve through discipline an unrivaled form of arcane might. Becoming a gestrati is a matter of aptitude. Not only is the martial training rigorous, a mystical self-awareness is needed to unlock one’s arcane potential. Few gestrati are self-taught. Most receive their training from a teacher, and are in turn expected to continue the lineage from which they strive to draw power and achieve enlightenment. 
+
+**Role:** Gestrati bring the fight to the enemy through a variety of lineage powers, versatile spellcasting, and magic-infused unarmed strikes.  
+
+**Hit Die:** d10. 
+
+**Table:** Gestrati
+||~ Level ||~ BAB||~ FS||~ RS||~ WS||~ Special||~ Spells Per Day||
+||||||||||||~ ||~ 1st||~ 2nd||~ 3rd||~ 4th||
+||1st|| +1|| +0 ||+2 ||+2 AC Bonus, energy strike +1d6, lineage, lineage power, mudra ([[[sanctuary]]]), unarmed strike|| — ||— ||— ||—||
+||2nd ||+2 ||+0 ||+3 ||+3 ||Lineage Feat ||— ||— ||— ||—||
+|| 3rd ||+3 ||+1 ||+3 ||+3 ||Ki pool, ki strike (magic) || —|| —|| —|| —||
+|| 4th|| +4 ||+1 ||+4 ||+4 ||lineage power, somatic defense, eschew materials|| —|| — ||— ||—||
+|| 5th ||+5 ||+1 ||+4 ||+4 ||Mudra ([[[protection from outsiders]]] || 1|| — ||— ||—||
+|| 6th|| +6|| +2|| +5|| +5 ||Lineage feat ||1 ||— ||— ||—||
+|| 7th|| +7|| +2 ||+5 ||+5|| Lineage spell|| 1|| 1|| — ||—||
