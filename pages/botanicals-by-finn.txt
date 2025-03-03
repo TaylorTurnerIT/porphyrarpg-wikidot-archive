@@ -11,11 +11,11 @@ table.wiki-content-table {
 + Completed
 ||~ Room||~ GP||~ Goods||~ Influence||~ Labour||~ Magic||~ Size||~ Notes||
 ||[[[Artisan Workshop]]]||+10||+10||+10||+0||+0||8-16|| Three artisans can work in this space||
-||[[[Bedroom]]]||+3||+0||+3||+0||+0||4-8||~ ||+1 bonus on [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]], [[[Knowledge]]] (local), and [[[Profession]]] (musician) checks to influence or learn about those guests for the next 24 hours.||
+||[[[Bedroom]]]||+3||+0||+3||+0||+0||4-8||+1 bonus on [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]], [[[Knowledge]]] (local), and [[[Profession]]] (musician) checks to influence or learn about those guests for the next 24 hours.||
 ||[[[Greenhouse]]]||+12||+12||+12||+0||+0||10-20 squares||~ ||
 ||[[[Kitchen]]]||+4||+0||+0||+4||+0||2-6 squares||~ ||
 ||[[[Lavatory]]]||+0||+0||+0||+0||+0||1-4 squares||+2 save vs. disease||
-||[[[Sitting Room]]]||+0||+0||+4||+0||+0||6-10 squares||
+||[[[Sitting Room]]]||+0||+0||+4||+0||+0||6-10 squares||~ ||
 ||[[[Storage]]]||+2||+0 || +0 ||+0 ||+0 || 4-8 squares||~ ||
 ||[[[Storefront]]]||+5||+5||+5||+5||+0||2-4 squared||+5 capital to anything you already produce ||
 ||~ Total||+36|| +27||+34|| +9||+0||37-76 squares||~ ||
