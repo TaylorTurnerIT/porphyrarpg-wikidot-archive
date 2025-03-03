@@ -7,10 +7,15 @@ title:Gestrati
 At some point in the developments of magic and mortal combat, the somatic gestures of spellcasters became one with the mystical strikes of unarmed warriors. Movement fed into movement, somatic blended with martial, and the once fragile reality-warping gestures of spellcasting became sophisticated acts violence, defense, and meditative protection. Gestrati are so named for the threefold gesturing discipline of unarmed combat, casting spells, and forming protective signs called mudras. Emulating the powers and abilities of otherworldly entities, gestrati achieve through discipline an unrivaled form of arcane might. Becoming a gestrati is a matter of aptitude. Not only is the martial training rigorous, a mystical self-awareness is needed to unlock one’s arcane potential. Few gestrati are self-taught. Most receive their training from a teacher, and are in turn expected to continue the lineage from which they strive to draw power and achieve enlightenment. 
 
 **Role:** Gestrati bring the fight to the enemy through a variety of lineage powers, versatile spellcasting, and magic-infused unarmed strikes.  
-
+-----
 **Hit Die:** d10. 
-
-**Table:** Gestrati
+**Starting Wealth:** 90 gp.
+-----
+##purple|**Class Skills**##
+The gestrati’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Escape Artist]]] (Dex), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (arcana) (Int), [[[Knowledge]]] (planes) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), and [[[Stealth (Dex)]]]. 
+**Skill Ranks per Level:** 4 + Int modifier. 
+-----
+##purple|**Table:** Gestrati##
 ||~ Level ||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||~ Spells Per Day||
 ||||||||||||~ ||~ 1st||~ 2nd||~ 3rd||~ 4th||
 ||1st|| +1|| +0 ||+2 ||+2 ||AC Bonus, energy strike +1d6, lineage, lineage power, mudra ([[[sanctuary]]]), unarmed strike|| — ||— ||— ||—||
