@@ -41,13 +41,16 @@ The gestrati’s class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str),
 -----
 ##purple|**Class Features**##
 The following are the class features of the gestrati. 
+
 **Weapon Proficiencies:** You are proficient in weapons (simple, unarmed) When wearing armor, using a shield, or carrying a medium or heavy load, you lose your AC bonus, as well as your mudras, energy strike, somatic defense, and somatic mastery abilities.
+
 **AC Bonus (Ex)** When unarmored and unencumbered, you add your Wisdom bonus (if any) to his AC and CMD. In addition, you gain a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four class levels thereafter, up to a maximum of +5 at 20th level. 
    These bonuses to AC apply even when you are flat-footed. You lose these bonuses when you are immobilized or helpless, when you wear any armor, when you carry a shield, or when you carry a medium or heavy load.
+
 **Energy Strike (Su)** At 1st level, you may channel energy through its unarmed strikes as a full-round action. These strikes count as magic for the purpose of overcoming damage reduction and deals an additional 1d6 points of energy damage. When using this ability, you can add this damage to any combination of attacks with your unarmed strikes and weapons that have the monk special weapon quality (provided you are proficient with the weapon). 
    Lastly, instead of using energy strike in melee, you can project the additional energy from your hands as a ranged attack with a maximum range of 10 ft. + 5 ft. per 2 additional class levels. Creatures successful struck by this ranged attack take the additional energy damage, but not the unarmed strike damage. 
    The type of this energy damage is chosen at 1st level from the following choices: acid, cold, electricity, fire, radiant, or sonic. Once this choice is made, it cannot be changed unless under special circumstances approved by the GM. 
    This additional damage increases to 2d6 at 11th level, 2d8 at 17th level, and 2d10 at 20th level.   
+
 **Mudras (Su; Wis)** You are able to use mystical hand signs and complex body postures called mudras to ward themselves from harm. When using the total defense action, you are also affected by a certain spell effect, depending on your level; you choose an effect allowed at your level or lower. This ability requires the use of at least one free hand. You can use this ability a number of times per day equal to your class level + Wisdom modifier.  Any appropriate saving throws are based on the effect’s spell level and the your Wisdom modifier.
-* //Mudra of Peaceful Occupation:/// At 1st level, you can gain the effects of 
-[[[sanctuary]]].
+* //Mudra of Peaceful Occupation:/// At 1st level, you can gain the effects of [[[sanctuary]]].
