@@ -96,3 +96,40 @@ At 10th level, when delivering a touch spell as part of an unarmed strike, you c
    By spending 1 point from his ki pool as a swift action, you can increase the additional energy damage from your energy strike by +1d6 for one round.  
 
    The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.
+
+**Somatic Defense (Ex):** At 4th level, you can cause your somatic gestures to become deceptively defensive. As a swift action, you can spend a ki point to allow you to cast your spells without provoking attacks of opportunity until the start of your next turn. This includes spells that do not normally have somatic components. Making a ranged attack with a spell will still provoke an attack of opportunity. 
+
+**Eschew Materials (Feat):** At 4th level, you gain [[[Eschew Materials]]] as a bonus 
+feat. 
+
+**Spell Casting (Spell; Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells drawn from the gestrati spell list which contains all simple spells and spells granted by your lineage. These spells make up your spell list. You can cast any spell you know without preparing it ahead of time. To learn or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spells is 10 + the spell level + your Wis modifier.
+
+You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on //Table: Gestrati//. In addition, you receive bonus spells per day if you have a high Wisdom score (see Table: Ability Modifiers and Bonus Spells/).
+
+Unlike many other spellcasters, you do not need to prepare your spells in advance nor do you need to carry a spellbook to store your magical knowledge. You can cast any spell you know at any time if you have not yet used up your spells per day for that spell level.
+
+Your selection of spells is limited. At 4th level, you know two 1st-level spells of your choice. You gain more spells as you increase in level, as indicated on //Table: Gestrati Spells Known//. Unlike spells per day, the number of spells you know is not affected by your Wisdom score, but it is affected by any bonus spells you gain from your lineage. At 8th level and every 3 levels thereafter, you can choose to learn a new spell in place of one you already know. This swap follows all the same rules as a [[[sorcerer]]].
+
+##purple|**Table: Gestrati Spells Known**##
+||||||||||||~ Spells Known||
+||~ Level||~ 1st||~ 2nd||~ 3rd||~ 4th||
+||1 ||— ||—|| — ||—||
+||2|| —|| — ||— ||—||
+||3|| — ||— ||— ||—||
+||4|| 2||— ||— ||—||
+||5||3||— ||— ||—||
+||6||4||— ||— ||—||
+||7||4||2||— ||—||
+||8||4||3||— ||—||
+||9||5||4||— ||—||
+||10||5||4||2||—||
+||11||5||4||3||—||
+||12||6||5||4||—||
+||13||6||5||4||2||
+||14||6||5||4||3||
+||15||6||6||5||4||
+||16||6||6||5||4||
+||17||6||6||5||4||
+||18||6||6||6||5||
+||19||6||6||6||5||
+||20||6||6||6||5||
