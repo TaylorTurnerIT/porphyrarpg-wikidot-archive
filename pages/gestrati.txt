@@ -61,3 +61,38 @@ The following are the class features of the gestrati.
 * //Mudra of Dignified Refusal:// At 10th level, you can gain the effects of [[[repulsion]]]. 
 * //Mudra of Pure Thought:// At 15th level, you can gain the effects of [[[mind blank]]]. 
 * //Mudra of Enlightenment:// At 19th level, you can gain the effects of [[[prismatic sphere]]].
+
+**Lineages (Su)** Your lineage is a handed down tradition of mystical martial arts and supernatural powers that emulate the abilities of certain supernatural creatures and animals. In most instances, a lineage is based more on magical emulation rather than actual ancestry. Each lineage is composed of a list of bonus feats, a list of bonus spells learned at certain levels, and other abilities. You must pick one lineage upon taking your first level of gestrati. Once made, this choice cannot be changed.
+
+You gain lineage powers at 1st level, 4th level, and every 4 levels thereafter. The lineage powers you gain are described in your chosen lineage. For all spell-like lineage powers, treat your gestrati level as the caster level.
+
+    At 2nd, 6th level and every 3 levels thereafter, you receive one bonus feat chosen from a list specific to each lineage. You must meet the prerequisites for these bonus feats. You treat your class levels as monk levels for the purpose of qualifying for these feats. At 7th, 10th, 13th, and 16th levels, you learn an additional spell derived from your lineage. These spells are in addition to the number of spells given on //Table: Gestrati//. These spells cannot be exchanged for different spells at higher levels.
+
+[[module ListPages category="*" order="title" perPage="250" tag="gestrati-lineage" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Unarmed Strike (Ex)** At 1st level, you gain [[[Improved Unarmed Strike]]] as a bonus feat. Your attacks can be with fists, elbows, knees, and feet. This means that you can make unarmed strikes with your hands full. There is no such thing as an off-hand attack when striking unarmed. You can apply your full Strength bonus on damage rolls for all your unarmed strikes. Your unarmed strikes deal lethal damage, although you can choose to deal nonlethal damage with no penalty on your attack roll. You can make this choice while grappling as well. 
+
+Your unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons. 
+
+The damage for Small or Large gestrati is listed below.
+||~  Level||~ Small Gestrati||~ Large Gestrati||
+|| 1st–3rd||1d3||1d6||
+|| 4th–6th||1d4||1d8||
+||7th–9th ||1d6|| 1d10||
+||10th – 12th||1d8||2d6||
+||13th-15th||1d10||2d8||
+||16th-20th||2d6||3d6||
+
+**Ki Pool (Su; Wis)** At 3rd level, you gain a pool of ki points, supernatural energy you can use to accomplish amazing feats and use your lineage powers. The number of points in your ki pool is equal to 1/2 his gestrati level + your Wisdom modifier. As long as you have at least 1 point in your ki pool, all your unarmed strikes always counts as magic for the purpose of damage reduction. 
+
+   At 7th level, as a swift action, you can use your ki points to refill a spent spell slot. You must spend a number of ki points equal to the slot’s spell level.  
+
+At 10th level, when delivering a touch spell as part of an unarmed strike, you can as a free action use a ki point to grant yourself an enhancement bonus equal to the spell’s level to the attack roll. 
+
+   At 16th level, you use a ki point as a free action to increase the DC of a spell you are casting by 2. 
+
+   By spending 1 point from his ki pool as a swift action, you can increase the additional energy damage from your energy strike by +1d6 for one round.  
+
+   The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.
