@@ -1,4 +1,11 @@
 title:Gestrati
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 ##purple|**Gestrati**##
 //“There are three qualities that every individual must have to achieve success: a Monk’s patience, a Warrior’s courage, a Child’s imagination.”// - Sharad Vivek Sagar
 
