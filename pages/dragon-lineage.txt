@@ -1,0 +1,31 @@
+title:Dragon Lineage
+**Dragon Lineage**
+Dragons have long been associated with the martial arts and elemental magic. You are a dragon by nurture, if not by nature. 
+-----
+**Bonus Feats:** [[[Blind-Fight]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Acrobatics]]]), [[[Toughness]]], any “Style” feat. 
+**Bonus Spells:** [[[Shield]]] (7th), [[[resist energy]]] (10th), [[[fly]]] (13th), [[[fear]]] (16th). 
+
+At 1st level, you must select one of the chromatic or metallic dragon types. Once chosen, this cannot be changed. A number of your lineage powers deal damage and grant resistances based on your dragon type, as noted below.
+|||~ Dragon Type ||~ Energy Type ||~ Breath Shape||
+|| Black||Acid||60 ft. line||
+|| Blue||Electricity||60 ft. line||
+|| Green||Acid|| 30 ft. cone||
+|| Red||Fire||30 ft. cone||
+|| White||Cold||30 ft. cone||
+|| Brass||Fire||60 ft. line||
+|| Bronze||Electricity||30 ft. cone||
+|| Copper||Sonic||60 ft. line||
+|| Gold||Radiant||30 ft. cone||
+||Silver||Cold||60 ft. line||
+-----
+**Draconic Blows (Su)** At 1st level, your unarmed strikes deal 1 additional point of damage of your energy type, plus 1 additional point at 4th, 8th, 12th, 16th, and 20 level.  
+
+**Draconic Resistance (Ex)** At 4th level, you gain resistance 5 against your energy type and a +1 natural armor bonus to AC. At 8th level, your energy resistance increases to 10 and your natural armor bonus increases to +2. At 16th level, your natural armor bonus increases to +4. This effect lasts as long as you have at least 1 point in your ki pool.  
+
+**Breath Weapon (Su; Con)** At 8th level, you can use 2 ki points as a full round action to make a breath weapon special attack. This breath weapon deals 1d6 points of damage of your energy type per gestrati level. Those caught in the area of the breath can attempt a Reflex saving throw for half damage. The shape of the breath weapon depends on your dragon type (as indicated on the above table). 
+
+**Dragon Wings (Su)** At 12th level, you can use 1 ki point to sprout leathery wings and fly with a speed of 60 feet. At 20th level, your fly speed increases to 90 feet. This effect lasts for 1 round per gestrati level.
+
+**Dragon Form (Su)** At 16th level, you can use 2 ki points as a swift action to take the form of your chosen dragon type (as [[[form of the dragon II]]]). This effect lasts for 1 round per gestrati level. 
+
+**Power of Wyrms (Su)** At 20th level, you gain immunity to paralysis, sleep, and damage from your energy type. You also gain blindsense with a range of 60 feet. You have these benefits constantly.
