@@ -6,30 +6,22 @@ Small [[[outsider]]] ([[[devil]]])
 **AC** 15, flat-footed 13 
 (+2 Dex, +2 natural, +1 size)
 **HP** 13 (2d10+2)
-**Fort** +1, Ref +5, Will +5
- Immune fire, poison; Resist acid 10, cold 10
- OFFENSE
- Speed 30 ft.
- Melee 2 slams +2 (1d3)
- Special Attacks draw essence
- Spell-like Abilities (CL 2nd; concentration +5)
-   At-will - giggle (DC 13)
-   1/day - friendly face (DC 14), hot foot
- STATISTICS
- Str 10, Dex 15, Con 12, Int 13, Wis 14, Cha 17
- Base Atk +2; CMB +1; CMD 13
- Feats Stealthy
- Skills Acrobatics +7, Appraise +6, Bluff +8, Disguise 
-+8, Escape Artist +9, Perform (dance) +5, Stealth +13
- Languages Celestial, Common, Draconic, Infernal; 
-telepathy 100 ft.
- SQ inert
- SPECIAL ABILITIES
- Draw Essence (Su) Once per day, an arusities can 
-draw the essence from one evil living creature. This 
-deals 1d3 Charisma damage.
- Inert (Ex) An arusities can become inert and appear 
-as a simple doll. When inert, she does not radiate an 
-aura of evil and an observer must succeed on a DC 20 
-Perception check to notice that the doll-like demon is 
-actually alive.
+**Fort** +4, **Ref** +2, **Will** +5
+**Immune** fire, poison; **Resist** acid 10, cold 10
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** 2 slams +3 (1d3)
+**Special Attacks** draw essence
+**Spell-like Abilities** (CL 2nd; caster check +5)
+   At-will - [[[giggle]]] (W-DC 13)
+   1/day - [[[friendly face]]] (W-DC 14), [[[hot foot]]]
+##purple|**Statistics**##
+**Str** 10, **Dex** 15, **Con** 12, **Int** 13, **Wis** 14, **Cha** 17
+**Base Atk** +2; **CMB** +1; **CMD** 13
+**Feats** [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Acrobatics]]] +7, [[[Deception]]] +8, [[[Escape Artist]]] +7, [[[Profession]]] (dancer) +7, [[[Stealth]]] +11, [[[Use Magic Device]]] +8
+**Languages** Celestial, Common, Draconic, Infernal; [[[telepathy]]]
+**SQ** inert
+##purple|**Special Abilities**##
+**Draw Essence (Su)** Once per day, an arusities can draw the essence from one living creature. This deals 1d3 Charisma damage.
+**Inert (Ex)** An arusities can become inert and appear as a simple doll. When inert, she does not detect as an outsider or devil and an observer must succeed on a DC 20 [[[Perception]]] check to notice that the doll-like creature is actually alive.
