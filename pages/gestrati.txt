@@ -109,7 +109,7 @@ At 10th level, when delivering a touch spell as part of an unarmed strike, you c
 **Eschew Materials (Feat):** At 4th level, you gain [[[Eschew Materials]]] as a bonus 
 feat. 
 
-**Spell Casting (Spell; Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells drawn from the gestrati spell list which contains all conjuration, evocation, illusion, and transmutation spells and spells granted by your lineage. These spells make up your spell list. You can cast any spell you know without preparing it ahead of time. To learn or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spells is 10 + the spell level + your Wis modifier.
+**Spell Casting (Spell; Wis):** Beginning at 4th level, you gain the ability to cast a small number of spells drawn from the gestrati spell list which contains all simple and complex spells and spells granted by your lineage. Exotic spells and healing spells are never on your spell list unless granted by your lineage. These spells make up your spell list. You can cast any spell you know without preparing it ahead of time. To learn or cast a spell, you must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against your spells is 10 + the spell level + your Wis modifier.
 
 You can cast only a certain number of spells of each spell level per day. Your base daily spell allotment is given on //Table: Gestrati//. In addition, you receive bonus spells per day if you have a high Wisdom score (see Table: Ability Modifiers and Bonus Spells/).
 
