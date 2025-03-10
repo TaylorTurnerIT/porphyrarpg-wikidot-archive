@@ -1,0 +1,41 @@
+title:CUISSE DE GRENOUILLE, C’EST BON!
+##purple|**CUISSE DE GRENOUILLE, C’EST BON!**## 
+**(FROG LEGS, YUMMY!)**
+
+**Environment:** Medium or larger city
+**Encounter Level:** 1 (1,600 staggered XP)
+
+**Area:** The King’s Favorite is the trendy new eating spot in town, since the King himself praised the braised Flail Snail a few months ago.  It is a modest building, recently gilded and besigned, with a 25 ft. by 20 ft. eating area, and a 15 ft. by 20 ft. kitchen, with a main 
+door on the dining area, and a back door to the kitchen.  The kitchen has two ovens, myriad preparation counters, hanging pot racks, iceboxes, pantry shelves, and knife blocks.  [[[Acrobatics]]] checks suffer a -2 penalty in this area due to the clutter.
+
+**Situation:**  A dozen screaming patrons and a badly mauled chef come running out of the eating hall, wailing of slimy monsters, ravening claws and the smell of garlic.  The chef mumbles “The legs, the legs...” and passes out.  In an attempt to raise the stakes in food fads, the chef ordered 2 crates of ‘large frogs’ from Avandrool, and received two crates of live killer frogs, preserved in garlic-scented sleep gas.  Since the crates were labeled in Old Porphyran, the prep cook opened one incautiously, was overcome by the gas, passed out, and was killed by the four reawakened beasties.  Two prowl the dining area, and two more are gnawing on the cook in the kitchen.  Four remain in stasis in the second crate; if it is opened, the gas acts like a [[[sleep]]] spell (F-DC 12) for 1 minute.  The frogs will awaken in another minute.
+
+**Complications: (Optional)**
+* The second crate is cracked and leaking- the frogs will awake in 1d8 rounds, bursting out of the crate. PCs fighting here must make a save vs. the sleep gas at +3 each round.
+* In the fracas, the frogs have tipped over a jug of olive oil onto the floor.  The floor now counts as difficult terrain.
+* The kitchen is so crowded that two-handed weapons cannot be used in here, and a critical failure makes an attack on any other PCs in the room.
+-----
+[[include killer-frog]]
+
+ KILLER FROG (4) (CR 1; 400 XP)
+ N Small animal
+ Init +5; Senses low-light vision, scent; Perception +3
+ DEFENSE
+ AC 14, touch 12, flat-footed 13 
+(+1 Dex, +2 natural, +1 size)
+ hp 13 (2d8+4)
+ Fort +5, Ref +4, Will -1
+ OFFENSE
+ Speed 10 ft., swim 30 ft.
+ Melee bite +3 (1d6+1 plus grab), 2 claws +3 (1d3+1)
+ Special Attacks rake (2 claws +3, 1d3+1)
+ STATISTICS
+ Str 12, Dex 13, Con 14, Int 2, Wis 9, Cha 6
+ Base Atk +1; CMB +1 (+5 grapple); CMD 12 (16 vs. 
+trip)
+ Feats Improved Initiative
+ Skills Acrobatics +5 (+9 jumping), Perception +3, 
+Stealth +13, Swim +9; Racial Modifiers +4 to Acrobat
+ics (+8 jumping) and +4 to Stealth
+ Rewards:  Free specials at The King’s Favorite for life! 
+(Or until there’s a new king...)
