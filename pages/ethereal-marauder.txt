@@ -1,0 +1,20 @@
+title:Ethereal Marauder
+##purple|**Ethereal Marauder (CR 3)**##
+Medium [[[magical beast]]]
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 18 
+##purple|**Defense**##
+**AC** 16, flat-footed 14 
+(+1 Dex, +1 dodge, +3 natural)
+**HP** 22 (4d10)
+**Fort** +4, **Ref** +5, **Will** +2
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** bite +6 (1d6+3)
+##purple|**Statistics**##
+**Str** 14, **Dex** 13, **Con** 11, **Int** 7, **Wis** 12, **Cha** 10
+**Base Atk** +4; **CMB** +6; **CMD** 18
+**Feats** [[[Dodge]]], [[[Improved Initiative]]]
+**Skills** [[[Perception]]] +8, [[[Stealth]]] +8
+ **SQ** ethereal jaunt
+##purple|**Special Abilities**##
+**Ethereal Jaunt (Su)** As a free action, an ethereal marauder can move from the Ethereal Plane to the Material Plane and shift back as a move action. This ability otherwise mimics the effects of the [[[ethereal jaunt]]] spell.
