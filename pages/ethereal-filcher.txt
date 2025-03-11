@@ -1,0 +1,21 @@
+title:Ethereal Filcher
+##purple|**Ethereal Filcher (CR 2)**##
+Medium [[[aberration]]]
+**Init** 18; **Senses** [[[darkvision]]], magicsense 60 ft.; **Notice** 19
+##purple|**Defense**##
+**AC** 15, flat-footed 11 
+(+4 Dex, +1 natural)
+**HP** 22 (5d8)
+**Fort** +1, **Ref** +5, **Will** +5
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** bite +7 (1d6)
+##purple|**Statistics**##
+**Str** 10, **Dex** 18, **Con** 11, **Int** 11, **Wis** 12, **Cha** 10
+**Base Atk** +3; **CMB** +3; **CMD** 17 (19 vs. trip)
+**Feats** [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Sleight of Hand]]]), [[[Weapon Finesse]]]
+**Skills** [[[Escape Artist]]] +12, [[[Perception]]] +9, [[[Sleight of Hand]]] +12, [[[Stealth]]] +12
+**SQ** ethereal escape
+##purple|**Special Abilities**##
+**Ethereal Escape (Su)** The ethereal filcher is able to slip into the Ethereal Plane as a move action. It can remain in the Ethereal Plane for two rounds before it must use a move action to shift back to the Material Plane.
+**Magicsense (Su)** Ethereal filchers can sense the presence of active magic spells and magic items (as the [[[detect magic]]]) spell within 60 ft. This sense is always active but can be fooled by spells that disguise magic auras or by areas of dead magic.
