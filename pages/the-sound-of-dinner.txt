@@ -1,0 +1,19 @@
+title:The Sound Of Dinner
+##purple|**The Sound of Dinner**##
+**Environment:** Cave
+**Encounter Level:** 3
+
+**Area:** A road that passes between a sluggish river and a crumbling clay cliff, which bears many shallow, waterformed caves.  The cave itself has a fairly small opening, about as big as a doorway.  The clay cave is about 20 ft. wide and 30 ft. long, with tree roots growing down through the ceiling.  The floor is muddy and festooned with moss and bones.
+
+**Situation:** The clay caves of this area are very conducive to fungi, and mushroom pickers often visit them and sell their finds in nearby towns.  They have not, as of late, been coming back.  The aforementioned cave has been their grave, as it is infested with singing shriekers, a variant of ordinary shriekers. There are four of them, and they act in a symbiotic relationship with a burst variant thorny, the only survivor of a vegepygmy tribe eaten by a green dragon.  The very successful thorny is now doubly dependent on the singing shriekers, as it has now gotten too massive to leave the cave, or, indeed move very effectively.  Luckily it uses its shooting thorns to dispatch attracted intruders, and all plants prosper.  As it is a male, it cannot lay seeds, or there would be a great many thornies around, indeed.
+
+**Complications: (Optional)**
+* A pack of 2d4+4 vegepygmies are scouring the area looking for survivors of the dragon attack; if they find the cave, they will have found themselves a new lair.  They are 50% likely to have a mate for the cave-thorny.
+* A mindstab fungus variant shrieker also lurks in the cave, helping to bring down even tougher game for the symbiotic garden.
+* Due to a trick of the wind, the song of the shriekers carries twice as far as it normally would.
+-----
+[[include burst-thorny]]]
+-----
+[[include shrieker]]
+-----
+**Reward:** Thorough searching can find gp equal to the highest Perception score -15.  A PC who initiates a DC 15 [[[Knowledge]]] (nature) or [[[Profession]]] (alchemist) check can collect rare spores worth 1d3 x 100 to a specialist in the medium.  One of the mushroom pickers had a pretty bracelet worth 100 gp, that would be best returned.
