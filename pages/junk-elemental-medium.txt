@@ -1,0 +1,34 @@
+title:Junk Elemental Medium
+##purple|**Junk Elemental, Medium (CR 3)**##
+Medium [[[outsider]]] ([[[elemental]]])
+**Init** 11; **Senses** [[[darkvision]]]; **Notice** 17
+##purple|**Defense**##
+**AC** 17, flat-footed 16
+(+1 Dex, +6 natural)
+**HP** 30 (4d10+8); junkyard regeneration
+**Fort** +3, **Ref** +5, **Will** +4
+**Defensive Abilities** lost in the heap; **Immune** elemental traits
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** slam +7 (1d8+4)
+**Special Attacks** I want that
+##purple|**Statistics**##
+**Str** 16, **Dex** 12, **Con** 15, **Int** 4, **Wis** 11, **Cha** 11
+**Base Atk** +4; **CMB** +7 (+11 with steal); **CMD** 18 (22 vs. steal)
+**Feats** [[[Cleave]]], [[[Power Attack]]]
+**Skills** [[[Escape Artist]]] +8, [[[Perception]]] +7, [[[Stealth]]] +8
+**SQ** Cast-off incorporation
+##purple|**Special Abilities**##
+**Cast-off Incorporation (Su)** As a move action that does not provoke an attack of opportunity, a junk elemental can incorporate an inanimate object such as a weapon, shield, or piece of furniture into its body. The elemental must either hold the item or the item must be within the junk elemental’s reach. If the item is magical, the junk elemental gains certain benefits depending on the type of item. A junk elemental can only have one item incorporated in such a way for every four Hit Dice it possesses (or one item for a Small junk elemental). A junk elemental can release an incorporated item as a free action. When encountered, roll on the chart below to determine the type of item incorporated into a junk elemental. Roll once for a Small junk elemental, otherwise roll once for every 4 Hit Dice. Once the type of item is determined, roll on the appropriate table in the magic item section of the main rulebook.
+||~  d% ||~ Item||
+|| 1-20 ||Weapon (the elemental gains the weapon’s bonuses and enhancements to its slam attack as long as such enhancements can be added to a bludgeoning weapon.) ||
+|| 21-40 ||Armor (the elemental adds the armor’s bonus and enhancements to its AC and defensive abilities) ||
+|| 41-49 ||Rod (the elemental can use the rod’s abilities 3/day as a spell-like ability) ||
+|| 50-65 ||Ring (the elemental gains the ring’s bonuses or enhancements) ||
+|| 66-75|| Wand (as long as the wand possesses charges the elemental can cast the wand’s spell as a spell-like ability 3/day, with each use consuming one charge) ||
+|| 76-85|| Wonderous item (the elemental can use the wonderous item) ||
+|| 86-99 ||None||
+||100||Roll twice, ignoring this result on any rerolls||
+**I Want That (Ex)** Instead of a melee attack a junk elemental can attempt to steal an item from an opponent as a standard action that does provoke an attack of opportunity. The junk elemental receives a +4 racial bonus on the [[[steal]]] attempt.
+**Junkyard Regeneration (Su)** A junk elemental gains fast healing 5 in a junkyard.
+**Lost in the Heap (Ex)** A junk elemental’s layers of packed debris make it difficult for an opponent to snatch an item from the elemental. The junk elemental gains a +4 racial bonus to resist [[[steal]]] attempts made to grab an item incorporated into its body.
