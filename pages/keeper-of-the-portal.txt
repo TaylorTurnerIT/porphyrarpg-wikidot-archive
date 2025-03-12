@@ -1,0 +1,17 @@
+title:Keeper Of The Portal
+##purple|**Keeper of the Portal**##
+**Environment:** Dungeon or ruins
+**Encounter Level:** 5
+
+**Area:** This encounter is within a ruin or a dungeon passage, preferably with some magical background or extra-planar origin.  The area is a 60 foot sphere, with entrance and exit opposite at the equator.  The lower 20 feet of the sphere are occupied by a multicolored shimmering field, a local planar portal. Seven pillars of stone are placed at equator level, at the center of the chamber, and at the 2, 4, 6, 8, 10 and 12 o’clock positions.  Each pillar is about 10 feet from the next nearest one (an [[[Acrobatics]]] DC of 12 to jump between adjacent pillars). A being that falls into the field will be teleported 1d10 x 100 feet away. 
+
+**Situation:** The chamber and portal are jealously guarded by a greymalkin, who is attracted to the planar portal.  It feeds on passers-by, on creatures spat out by the portal (10% chance per hour) or hunts in nearby passages (10% chance of being absent)  If present, it will be on the central pillar, lashing its tail and purring ominously.  Its dimensional lunge abilities are perfectly suited to this ‘arena’ and it is well-used to fighting here.  It will pursue those that flee or bypass it for no more than 3 turns, returning to the planar cyst.  It will also return as quickly as possible if it falls through the field.
+
+**Complications: (Optional)**
+* At one particular moment in the fracas, the planar portal will spit out a random creature (use any appropriate random encounter table, like the [[[Planar Stronghold]]] table found in the Random Encounters Remastered) This creature will scramble to the nearest stable ground and act appropriately.
+* The greymalkin’s mate approaches from the tunnel behind the party.
+* The planar portal possesses a gravity field that makes missile combat difficult (-6 to hit) and jumping harder ([[[Acrobatic]]] DC 15)
+-----
+[[include greymalkin]]
+-----
+**Rewards:** A hairball on the central pillar contains a [[[ring of blinking]]] that did not agree with the greymalkin’s digestion.
