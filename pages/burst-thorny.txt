@@ -1,1 +1,25 @@
 title:Burst Thorny
+##purple|**Burst Thorny (CR 3)**##
+Medium [[[plant]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 18
+**Aura** thorns (0 ft., 1d4+2)
+##purple|**Defense**##
+**AC** 15, flat-footed 15 
+(+5 natural)
+**HP** 34 (4d8+16)
+**Fort** +8, **Ref** +1, **Will** +2
+**Defensive Abilities** plant immunities; **Immune** disease, plant traits
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** bite +5 (1d6+3 plus [[[trip]]])
+**Special Attacks** thorn burst (30 ft. radius, 2d4 piercing, R-DC 14 halves) 
+##purple|**Statistics**##
+**Str** 14, **Dex** 15, **Con** 14, **Int** 2, **Wis** 12, **Cha** 12
+**Base Atk** +3, **CMB** +5; **CMD** 15
+**Combat Maneuvers** +4 trip
+**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Perception]]] +8, [[[Stealth]]] +9
+**Languages** Vegepygmy (can’t speak)
+**SQ** [[[camouflage]]]
+##purple|**Special Abilities**##
+**Corpulence (Ex)** This thorny has grown exceedingly fat from its diet and inactivity. It gains twice the bonus to its hit points and Fortitude save from its Constitution modifier but it does not get any benefit from its Dexterity modifier to its armor class, Reflex save or CMD.
