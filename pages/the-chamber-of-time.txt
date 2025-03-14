@@ -1,0 +1,17 @@
+title:The Chamber Of Time
+##purple|**The Chamber of Time**##
+**Environment:** Caverns, dungeons, or ruins
+**Encounter Level:**  6
+
+**Area:**  An ancient, deserted chamber, round or geometrical, at least 30 ft. in diameter.  Several entrances/exits, perhaps windows/ passages to the outside.  Walls  covered with bas-relief, identifiable with BOTH DC 20 [[[Knowledge]]] (history) and [[[Knowledge]]] (religion) or [[[Knowledge]]] (planes) as meaningful to the Elder Gods.  A 10’ tray of glistening white sand sits in the center of the chamber, an egg-sized capsule of amber liquid sits in the center of the tray, and a slender wand sits nearby.  Scratched  exquisitely in the sand are the Common words, “Regarding Time”  The wand self-identifies under [[[detect magic]]] as a wand of [[[message]]].  Carved in faintly glowing runes, around the top of the chamber, is a phrase in a non-Common language selected by the GM (Aklo, Aboleth, Protean, etc.) “What is it that all Men living do at the same time...”
+
+**Situation:**  Resting eternally in the shadows, nestled to the bas-relief in the walls are two nightgaunts, hardly seeming to move or respire.  If attacked outright, the nightgaunts will attempt to destroy the attackers, throwing the remains out of the chamber.  If the wand is picked up, the nightgaunts will animate, crawling sinuously over the walls.  If the wand is used to create the words “Grow Older” or something similar, the nightgaunts will make a sign towards the solver, and retreat.  The capsule will now have a rune of conjuration on it.  If the wrong answer is inscribed, the capsule or the wand taken, the nightgaunts will forcibly remove the offenders from the chamber to any location the GM desires.  Subsequent entries will be as though nothing had ever happened.
+
+**Complications: (Optional)**
+* When the wand is picked up and the nightgaunts start to move, the sand from the tray starts to drain, giving two minutes to enter the right answer before the nightgaunts act.
+* Add a second question (in a different language) [“When can you add two to eleven and get one as the answer?” Answer: On a clock face/ draw clock face]
+* A trouble-making imp lurks nearby, invisible, making inane comments or using suggestion; if captured, it could probably use commune to solve the puzzle.
+-----
+[[include nightgaunt]]
+-----
+**Reward:**  The capsule of amber liquid is a potion of nightgaunt summoning that acts as a [[[summon monster IV]]] spell for nightgaunts only, at CL 10.  The wand would be worth 100 gp or more to a Jengu-Na sand artist.
