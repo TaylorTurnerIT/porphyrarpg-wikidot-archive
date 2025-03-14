@@ -1,0 +1,17 @@
+title:Master Of The Maze
+##purple|**Master of the Maze**##
+**Environment:** Dungeon or ruins
+**Encounter Level:** 5+ 
+
+**Area:** This encounter takes place in a labyrinth, maze, or series of corridors without rooms, enclosed or underground., preferably in a dry, dusty or subterranean place; the walls are decorated with images of withered brains, and [[[telepathy]]], [[[detect thoughts]]], and [[[sense link]]]/[[[share sense]]] are not possible here.  The size of the maze is up to the GM.
+
+**Situation:** The labyrinth or maze is infested with traps, the first of which is a [[[Falling Block Trap]]] (CR 5) that cuts off escape or return to the previous section.  After the first turn from the stone block, a deep voice rings out from behind them (or from a side passage) “I’m coming for you!”  The traps will keep appearing in front of them, in suggested order:  [[[Pit Trap]]] (CR 1), [[[Spiked Pit Trap]]] (CR 2), [[[Camouflaged Pit Trap]]] (CR 3), [[[Wall Scythe Trap]]] (CR 4), [[[Falling Block Trap]]] (CR 5), [[[Fireball Trap]]] (CR 5).  After the second trap, the party hears the voice, and also hears heavy hooves ringing on the stone.  Continue the traps for as long as needed, about every thirty feet.  Add details to the pursuer; great wings flapping, “You will die if you continue!” etc.  The ‘pursuer’ is a shedu, which, as part of its duties, comes here ethereally to rescue those caught in the maze of traps.   If not recognized, or ambushed, the shedu will use charm monster first, relying on diplomacy before leaving the party to its own devices.  Any charmed PCs will be left with an order or ‘peace’ and cannot engage in violent action until the spell expires.  If they confront the shedu and cooperate with it, it will carry them over the traps to the end of the maze.
+
+**Complications (Optional)**
+* [[[slime-mold|Slime molds]]] have infested the bottom of all of the pits in this area.  They have even been known to crawl out after fleeing prey...
+* Increase or change the traps to higher CR, or higher DC of detection or disabling.
+* The shedu protector is cursed with a scarred body and visage (CHA 8) which makes it look fearsome, and roughens it voice to be scary-sounding.
+-----
+[[include shedu]]
+-----
+**Rewards:** If treated kindly, the shedu will impart potions of [[[restoration]]] and [[[cure moderate wounds]]] to the party.  Possible incidental treasure could exist at the bottom of one of the pits.
