@@ -1,0 +1,25 @@
+title:Shedu
+##purple|**Shedu**##
+Large magical beast
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 25
+##purple|**Defense**##
+**AC** 18, flat-footed 17; **SR** 21
+(+1 Dex, +8 natural, -1 size)
+**HP** 76 (9d10+27)
+**Fort** +9, **Ref** +7, **Will** +8
+##purple|**Offense**##
+**Speed** 30 ft., fly 60 ft. 
+**Melee** 2 hooves +13 (1d8+5)
+**Space** 10 ft.; **Reach** 5 ft.
+**Spell-Like Abilities (CL 9th; caster check +12)**
+ At-will – [[[astral projection]]] (self only), [[[detect creatures]]], [[[discern lies]]] (W-DC 17)
+   3/day – [[[charm monster]]] (W-DC 17)
+##purple|**Statistics**##
+**Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 16, **Cha** 17
+**Base Atk** +9; **CMB** +15; **CMD** 26
+**Feats** [[[Blind-Fight]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +13, [[[Diplomacy]]] +12, [[[Knowledge]]] (arcana) +12, [[[Scrutiny]]] +12, [[[Sense Motive]]] +12
+**Languages** Celestial, Common, Draconic, [[[telepathy]]] 
+**SQ** Ethereal jaunt
+##purple|**Special Abilities**##
+**Ethereal Jaunt (Su)** As a move action, a shedu can move from the Ethereal Plane to Porphyra as a free action and shift back as a move action. Otherwise, this ability is identical to the [[[ethereal jaunt]]] spell.
