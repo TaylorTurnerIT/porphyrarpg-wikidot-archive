@@ -1,0 +1,23 @@
+title:Arrowhawk
+##purple|**Arrowhawk (CR 5)**##
+Medium [[[outsider]]] ([[[air]]])
+**Init** 15; **Senses** [[[darkvision]]]; [[[Notice]]] 21
+##purple|**Defense**##
+**AC** 2, flat-footed 16 
+(+5 Dex, +1 dodge, +6 natural)
+**HP** 45 (7d10+7)
+**Fort** +3, **Ref** +10, **Will** +6
+**Immune** acid, electricity, poison; **Resist** cold 10, fire 10
+##purple|**Offense**##
+**Speed** fly 60 ft.
+**Melee** bite +12 (1d8+3 plus 2d8 electricity)
+**Ranged** electricity ray +12 (2d8 electricty); +16 vs. metal armored opponents
+##purple|**Statistics**##
+**Str** 14, **Dex** 21, **Con** 12, **Int** 10, **Wis** 13, **Cha** 13
+**Base Atk** +7; **CMB** +9; **CMD** 25
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Weapon Finesse]]], [[[Wind Stance]]]
+**Skills** [[[Acrobatics]]] +15, [[[Knowledge]]] (planes) +10, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Stealth]]] +15, [[[Survival]]] +11
+**Language** Auran
+##purple|**Special Abilities**##
+**Electricity Ray (Su; electricity)** The arrowhawk can fire a ray of electricity once per round to a range of 50 feet.
+**Razor Beak (Ex)** The arrowhawk’s beak is a serrated cutting weapon. Its bite deals damage as if it were a creature one size larger.
