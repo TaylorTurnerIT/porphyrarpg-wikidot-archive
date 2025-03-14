@@ -1,0 +1,20 @@
+title:Spider Eater Larva
+##purple|**Spider Eater, Larva**##
+Small [[[magical beast]]]
+**Init** 20; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 21
+##purple|**Defense**##
+**AC** 18, flat-footed 11
+ (+6 Dex, +1 dodge,  +1 size)
+**HP** 27 (5d10)
+**Fort** +4, **Ref** +10, **Will** +2
+**Defensive Abilities** [[[freedom of movement]]]
+##purple|**Offense**##
+**Speed** 30 ft., fly 60 ft.
+**Melee sting** +6 (1d4+1), bite +6 (1d4+1)
+**Spell-Like Abilities** (CL 12th; caster check +12)
+   Constant – [[[freedom of movement]]]
+##purple|**Statistics**##
+**Str** 13, **Dex** 22, **Con** 11, **Int** 2, **Wis** 12, **Cha** 10
+**Base Atk** +5; **CMB** +5; **CMD** 21
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Acrobatics]]] +14, [[[Perception]]] +9, [[[Stealth]]] +13
