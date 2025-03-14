@@ -19,7 +19,7 @@ Large [[[magical beast]]]
 **Str** 21, **Dex** 14, **Con** 19, **Int** 2, **Wis** 12, **Cha** 10
  **Base Atk** +5; **CMB** +11; **CMD** 24
 **Feats** [[[Improved Initiative]]], [[[Skill Focus]]] (Stealth)
-**Skills** [[[Acrobatic]]] +10, [[[Perception]]] +11, [[[Stealth]]] +1
+**Skills** [[[Acrobatics]]] +10, [[[Perception]]] +11, [[[Stealth]]] +1
 **SQ** Implant
 ##purple|**Special Abilities**##
 **Implant (Ex)** Female spider eaters lay their eggs inside paralyzed creatures of Medium size or larger. The hatched larva emerge six weeks later, devouring the host from the inside, and killing the implanted creature. A [[[cure disease]]] cast on the implanted creature within the six-week gestation will kill the larva.
