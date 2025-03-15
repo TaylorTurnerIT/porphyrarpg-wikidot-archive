@@ -4,7 +4,7 @@ title:Demon, Vrock
 Large [[[outsider]]] ([[[demon]]])
 **Init** 16; **Senses** darkvision; **Notice** 25
 __Defense__
-**AC** 22, flat-footed 20; **SR** 17 
+**AC** 22, flat-footed 20; **SR** 25
 (+2 Dex, +11 natural, –1 size)
 **HP** 112 (9d10+63)
 **Fort** +10, **Ref** +10, **Will** +9
