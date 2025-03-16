@@ -1,0 +1,39 @@
+title:Devil, Domination (Gladiatrix)
+##purple|**Gladiatrix (CR 7)**##
+Large [[[outsider]]] ([[[devil]]])
+**Init** 20; **Senses**[[[see in blackness]]]; **Notice** 22
+##purple|**Defense**##
+**AC** 21, flat-footed 18; **SR** 23 
+(+7 armor, +3 Dex, +2 natural, -1 size)
+**HP** 84 (8d10+40)
+**Fort** +11, **Ref** +12, **Will** +3
+**DR** 10/silver; **Defensive Abilities** uncanny dodge; **Immune** fire, poison; Resist acid 10, cold 10
+##purple|**Offense**##
+**Speed** 40 ft. (30 ft. in armor)
+**Melee** +1 dire flail +13/+13/+8 (2d6+9)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attack** flail master, maniac charge, team fighting
+
+ STATISTICS
+ 23
+Str 18, Dex 22, Con 20, Int 9, Wis 12, Cha 14
+ Base Atk +8; CMB +13; CMD 29
+ Feats Combat Reflexes, Improved Initiative, Two
+Weapon Fighting, Weapon Focus (dire flail)
+ Skills Acrobatics +14, Climb +12, Intimidate +13, 
+Knowledge (planes) +10, Perception +12
+ Languages Celestial, Common, Draconic, Infernal
+ SPECIAL ABILITIES
+ Flail Master (Ex) Gladiatrixes undergo a grueling 
+training regimen with dire flails. A gladiatrix’s skill is 
+such that the penalties for two-weapon fighting are 
+further reduced by 2 and she receives a +4 competence 
+bonus on damage rolls. Both of these benefits apply 
+only when using flails.
+ Manic Charge (Ex) A gladiatrix can charge up to triple 
+her normal speed (up to 120 feet) instead of double as 
+normally allowed. Furthermore, she can make up to 
+two turns of no more than 90 degrees while charging.
+ Team Fighting (Ex) When two gladiatrixes flank an 
+opponent, they each receive a +4 flanking bonus to at
+tack rolls instead of the normal +2.
