@@ -1,6 +1,6 @@
 title:Demon, Paigoel
 ##purple|**Demon, Paigoel (CR 12)**##
-Large [[[outsider]]] ([[[chaotic]]])
+Large [[[outsider]]] ([[[demon]]])
 **Init** 11; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[true seeing]]]; **Notice** 32
 ##purple|**Defense**##
 **AC** 26, flat-footed 25; **SR** 30
@@ -22,7 +22,6 @@ Large [[[outsider]]] ([[[chaotic]]])
 **Combat Maneuvers** +4 bull rush, grapple
 **Feats** [[[Bloody Assault]]], [[[Cleave]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Iron Will]]], [[[Power Attack]]]
 **Skills** [[[Athletics]]] +23, [[[Deception]]] +21, [[[Intimidate]]] +21, [[[Knowledge]]] (arcana) 17, [[[Knowledge]]] (planes) +17, [[[Perception]]] +18
-
 **Languages** Abyssal, Celestial, Common, Draconic; [[[telepathy]]]
 ##purple|**Special Abilities**##
 **Hail of Darts (Su; Con)** The paigoel can project a fusillade of darts from its palm in a line 30-feet long and 5-feet wide. Those caught in the hail take 10d6 damage, or half damage on a DC 23 Reflex save. 
