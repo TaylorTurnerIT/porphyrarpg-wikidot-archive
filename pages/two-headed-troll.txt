@@ -1,5 +1,7 @@
 title:Troll, Two-Headed
-##purple|**Troll, Two-Headed (CR 6)**##
+//The most discernible feature of this massive brute is its two heads. Its hide is mottled green-gray and covered in coarse, dark hair. Each head is identical: red eyes, drooping nose, and yellow fangs. Its arms and legs end in razor-sharpened claws.//
+
+##purple|**Troll, Two-Headed (CR 6)**##[[footnote]] **[[[Rock-Troll|Troll, Rock]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene. [[/footnote]]
 Large [[[monstrous humanoid]]] ([[[giant]]])
 **Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
 ##purple|**Defense**##
@@ -15,10 +17,28 @@ Large [[[monstrous humanoid]]] ([[[giant]]])
 ##purple|**Statistics**##
 **Str** 22, **Dex** 11, **Con** 19, **Int** 9, **Wis** 10, **Cha** 6
 **Base Atk** +10; **CMB** +17; **CMD** 28
+**Feats** [[[
+
+Feats Alertness, Cleave, Iron Will, Martial Weapon 
+Proficiency (longsword)B, Power Attack, Weapon Focus 
+(longsword)
+ Skills Linguistics +1, Perception +16, Sense Motive 
++17
+ Languages Common, Cyclops, Giant
+ SPECIAL ABILITIES
+ Of Two Minds (Ex) Because a two-headed troll has 
+two independent minds, any spells or powers that are 
+considered mind-affecting only work if the troll fails 
+two saves instead of one.
+ Superior Two-Weapon Fighting (Ex) A two-headed 
+troll fights with a longsword in each hand. Because 
+each of its heads controls an arm, the two-headed troll 
+does not take a penalty on attack or damage rolls for 
+attacking with two weapons.
 
 
 
-//The most discernible feature of this massive brute is its two heads. Its hide is mottled green-gray and covered in coarse, dark hair. Each head is identical: red eyes, drooping nose, and yellow fangs. Its arms and legs end in razor-sharpened claws.//
+
 
  The two-headed troll is thought to be the hideous offspring of an ettin and female troll. Sages contend that no other explanation is possible concerning this monster. Two-headed trolls prefer to make their lairs underground and away from civilization. Although believed to be the offspring of an ettin and troll, they do not associate with the former, but are often found leading the latter during raids or wars.
 
