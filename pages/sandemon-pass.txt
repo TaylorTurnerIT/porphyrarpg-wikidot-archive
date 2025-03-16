@@ -1,0 +1,17 @@
+title:Sandemon Pass
+##purple|**Sandemon Pass**##
+**Environment:** Desert
+**Encounter Level:** 7
+
+**Area:** A desert waypoint known as the Windstones, apparently naturally-eroded sandstone formations including a small, steep-sided butte, and surrounding ‘hoodoos’ or weirdly shaped cylinders of red and beige sandstone.  The 20’ butte can be scrambled up with a DC 15 [[[Athletics]]] score, a fall inflicting 1d6 damage.  Shade can be found here, and a cooling breeze, but no water.  A DC 25 [[[Perception]]] check can see a rope tied to a slim stone-stack, the end frayed and stained with a poisonous-smelling substance.  A further DC 20 [[[Perception]]] check, if pursued, will notice that a strange outcrop of stone seems to have writing on it.  A [[[read magic]]] and a [[[Perception]]] 20 roll shows it is a a spell [[[scroll of dismissal]]], petrified with its owner.
+
+**Situation:** The Windstones are partially the work of a greater basilisk, a very old, sandy-colored one.  An unstable portal to the Plane of Earth here allows it to come and graze on flesh and sample a mixed environment.  The portal is in the side of the butte, between the rope (leftover mule-meal) and the petrified scroll reader.  Compare the basilisk’s [[[Stealth]]] score to whoever is examining the scroll or the rope, for surprise.; it will breathe on whatever is closest.  Fleeing up the butte is a good bet, just beyond breath and hind-leg clawing range, if they are careful.  The basilisk will not flee or leave the area, and can wait indefinitely until the portal opens again.
+
+**Complications: (Optional)**
+* The portal opening triggers an earthquake in the area, for 1d3 rounds; PCs must make a DC 15 [[[Acrobatics]]] to keep their feet.
+* The basilisk’s clawing on the butte creates a landslide which will make the surface into difficult terrain.
+* The recently opened portal might disgorge a minor being, such as a mephit (salt, dust or stone), small magma elemental, or cacodaemon.
+-----
+[[include greater-basilisk]]
+-----
+**Rewards:** Splashing the greater basilisk’s blood on the scroll-bearing formation restores the NPC within; [[[Pelelar the Conjurist]]]. Though a bit time-shocked from his long sleep, he can grant a boon, and will make a gift of his scroll and an amulet of natural armor +3.  He will stay with the party long past his welcome, frightened of the new era.  Sealing the basilisk’s blood in up to 4 vials nets 300 gp each from an alchemist, and certain parts of the basilisk’s body can net 1d4 x100 gp to a collector or savant. The knowledge of the portal to the Plane of Earth might also be valuable to certain wizards.
