@@ -1,0 +1,33 @@
+title:Inphidian Common
+//This hairless humanoid is covered with blue–green scales and its head is almost snake–like in appearance. The most unusual feature is its hands; for where they should be, they are not. Each hand has been replaced with the head of a viper with scales of the same blue–green color.//
+
+##purple|**Common Inphidian (CR 3)**##
+Medium [[[monstrous humanoid]]] ([[[reptilian]]])
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 21
+##purple|**Defense**##
+**AC** 16, flat-footed 13 
+(+3 Dex, +3 natural)
+**HP** 30 (4d10+8)
+**Fort** +3, **Ref** +7, **Will** +5
+**Immune** poison
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** 2 snake-hand bites +6 (1d4+2 plus poison)
+**Special Attacks** blinding spray
+##purple|**Statistics**##
+**Str** 14, **Dex** 16, **Con** 15, **Int** 12, **Wis** 12, **Cha** 12
+**Base Atk** +4; **CMB** +6; **CMD** 19
+**Feats** [[[Skill Focus]]] ([[[Perception]]], [[[Profession]]] (alchemist))
+**Skills** [[[Profession]]] (alchemist) +8, [[[Profession]]] (weaponsmith) +5, [[[Perception]]] +11, [[[Sense Motive]]] +5, [[[Stealth]]] +10
+**Languages** Common, Inphidian
+##purple|**Ecology**##
+**Environment** forest, jungle, plains
+**Organization** solitary, pair, hunting party (2-5), band (10-20 plus 50% noncombatants plus 1 4th-level sergeant per 10 adults and 1 leader of 5th-7th level), or tribe (50-100 plus 1 3rd-level sergeant per 10 adults, 1 or 2 lieutenants of 5th or 6th level, and 1 leader of 7th-10th level)
+**Treasure  Value** 800 gp
+##purple|**Special Abilities**##
+**Poison (Ex; poison; Con)** Snakehand—injury; save F-DC 14; frequency 1/round for 4 rounds; effect 1d2 Con; cure 1 save.
+**Blinding Spray (Ex; vision; Con)** Once every 1d4 rounds, a common inphidian can spew forth a line of milky–white liquid that blinds any creature struck for 1d6 rounds. A DC 14 Reflex save negates the effects. The spray has a range of 20 feet. 
+
+Common inphidians make up the bulk of the population in inphidian communities. They are the laborers, craftsmen, workers, citizens, guards, and militia.
+
+Common inphidians open combat using their blinding spray to gain the advantage. Afterwards, the creature moves in and attacks with either snake–hands or weapons (if they happen to be wielding any).
