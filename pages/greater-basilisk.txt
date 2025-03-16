@@ -1,2 +1,26 @@
 title:Greater Basilisk
 ##purple|**Basilisk, Greater (CR 7)**##
+Large [[[magical beast]]]
+**Init** 8; **Senses** [[[darkvision]]]; **Notice** 24
+**Aura** foul breath (5 ft., F-DC 19)
+##purple|**Defense**##
+**AC** 17, flat-footed 17 
+(-2 Dex, +10 natural, -1 size)
+**HP** 115 (10d10+60)
+**Fort** +13, **Ref** +5, **Will** +4
+**Immune** poison
+##purple|**Offense**##
+**Speed** 20 ft.
+**Melee** bite +16 (4d6+7), 2 claws +16 (1d8+7 plus poison)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** petrifying gaze
+##purple|**Statistics**##
+**Str** 24, **Dex** 6, **Con** 19, **Int** 2, **Wis** 13, **Cha** 11
+**Base Atk** +10; **CMB** +18; **CMD** 26 
+**Combat Maneuvers** +4 sunder
+**Feats** [[[Great Fortitude]]], [[[Improved Natural Attack]]] (bite), [[[Improved Sunder]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Perception]]] +14, [[[Stealth]]] +7
+##purple|**Special Abilities**##
+**Foul Breath (Ex; poison; Con)** A greater basilisk’s breath is extremely foul. Any creature within its reach is exposed to a poisonous gas (see below).
+**Petrifying Gaze (Ex; petrification; Con)** Turn to stone permanently, range 30 feet, F-DC 19 negates. A creature petrified in this manner that is then coated (not just splashed) with fresh greater basilisk blood (taken from a basilisk no more than 1 hour deceased) is instantly restored to flesh. A single greater basilisk contains enough blood to coat 1d3+3 Medium creatures in this manner. 
+**Poison (Ex; poison; Con)** Greater Basilisk Breath and Claws—inhaled or injury; save F-DC 19; frequency 1/round for 4 rounds; effect 1d3 Constitution damage; cure 2 saves.
