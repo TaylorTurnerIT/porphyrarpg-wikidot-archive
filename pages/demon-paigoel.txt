@@ -1,0 +1,31 @@
+title:Demon Paigoel
+##purple|**Demon, Paigoel (CR 12)**##
+Large [[[outsider]]] ([[[chaotic]]])
+**Init** 11; **Senses** [[[all-around vision]]], [[[darkvision]]], [[[true seeing]]]; **Notice** 32
+##purple|**Defense**##
+**AC** 26, flat-footed 25; **SR** 30
+(+1 Dex, +16 natural, -1 size)
+**HP** 161 (14d10+84)
+**Fort** +15, **Ref** +10, **Will** +7
+**DR** 10/cold iron; **Defensive Abilities** whirling blades; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+##purple|**Offense**##
+**Speed** 50 ft.
+**Melee** 10 cold iron longswords +19 (2d6+6/19-20) or 10 slams +19 (1d8+9)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** hail of darts, multiweapon mastery, potent charge
+**Spell-Like Abilities (CL 14th; caster check +18)**
+   Constant – [[[true seeing]]]
+   1/day – [[[summon]]] (level 4, 1 paigoel 40%)
+##purple|**Statistics**##
+**Str** 22, **Dex** 13, **Con** 23, **Int** 10, **Wis** 12, **Cha** 19
+**Base Atk** +14; **CMB** +21; **CMD** 32 
+**Combat Maneuvers** +4 bull rush, grapple
+**Feats** [[[Bloody Assault]]], [[[Cleave]]], [[[Improved Bull Rush]]], [[[Improved Grapple]]], [[[Improved Unarmed Strike]]], [[[Iron Will]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +23, [[[Deception]]] +21, [[[Intimidate]]] +21, [[[Knowledge]]] (arcana) 17, [[[Knowledge]]] (planes) +17, [[[Perception]]] +18
+
+**Languages** Abyssal, Celestial, Common, Draconic; [[[telepathy]]]
+##purple|**Special Abilities**##
+**Hail of Darts (Su; Con)** The paigoel can project a fusillade of darts from its palm in a line 30-feet long and 5-feet wide. Those caught in the hail take 10d6 damage, or half damage on a DC 23 Reflex save. 
+**Multiweapon Mastery (Ex)** A paigoel never takes penalties to its attack roll when fighting with multiple 
+**Potent Charge (Ex)** The paigoel can use its multiple arms to make extra attacks when charging. At the end of a successful charge, it can make up to three attacks that round instead of the normal one.
+**Whirling Blades (Ex)** The paigoel can use its multiple arms to defend and attack. As a full-round action it can choose to grant itself a +5 deflection bonus to AC but then can only make 5 melee attacks in that round. This bonus to AC lasts until the paigoel’s next turn.
