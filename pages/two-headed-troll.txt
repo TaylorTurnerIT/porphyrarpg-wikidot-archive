@@ -3,7 +3,7 @@ title:Troll, Two-Headed
 
 ##purple|**Troll, Two-Headed (CR 6)**##[[footnote]] **Troll, Two-Headed from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Oliver Charles MacDonald. [[/footnote]]
 Large [[[monstrous humanoid]]] ([[[giant]]])
-**Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
+**Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 26
 ##purple|**Defense**##
 **AC** 16, flat-footed 16
 (+7 natural, -1 size)
@@ -18,25 +18,11 @@ Large [[[monstrous humanoid]]] ([[[giant]]])
 **Str** 22, **Dex** 11, **Con** 19, **Int** 9, **Wis** 10, **Cha** 6
 **Base Atk** +10; **CMB** +17; **CMD** 28
 **Feats** [[[Cleave]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (longsword)
-
-
-
- Skills Linguistics +1, Perception +16, Sense Motive 
-+17
- Languages Common, Cyclops, Giant
- SPECIAL ABILITIES
- Of Two Minds (Ex) Because a two-headed troll has 
-two independent minds, any spells or powers that are 
-considered mind-affecting only work if the troll fails 
-two saves instead of one.
- Superior Two-Weapon Fighting (Ex) A two-headed 
-troll fights with a longsword in each hand. Because 
-each of its heads controls an arm, the two-headed troll 
-does not take a penalty on attack or damage rolls for 
-attacking with two weapons.
-
-
-
+**Skills** [[[Athletics]]] +19, [[[Knowledge]]] (nature) +12, [[[Perception]]] +16
+**Languages** Common, Cyclops, Giant
+##purple|**Special Abilities**##
+**Of Two Minds (Ex)** Because a two-headed troll has two independent minds, any mind or fear spells or powers only work if the troll fails two saves instead of one.
+**Superior Two-Weapon Fighting (Ex)** A two-headed troll fights with a longsword in each hand. Because each of its heads controls an arm, the two-headed troll does not take a penalty on attack or damage rolls for attacking with two weapons.
 
 
  The two-headed troll is thought to be the hideous offspring of an ettin and female troll. Sages contend that no other explanation is possible concerning this monster. Two-headed trolls prefer to make their lairs underground and away from civilization. Although believed to be the offspring of an ettin and troll, they do not associate with the former, but are often found leading the latter during raids or wars.
@@ -44,7 +30,3 @@ attacking with two weapons.
  A two-headed troll stands about 10 feet tall and weighs about 2,000 pounds. Its hide is mottled green or gray, and its facial features resemble that of a standard troll. Two-headed trolls typically dress in rags or tattered clothes or even battered and rusted armor on occasion. Their legs end in three-toed feet, and their powerful arms end in sharpened claws. The two-headed troll has the slow moving gait of the normal troll, but does not walk hunched over.
 
 Two-headed trolls speak Giant.
-
-
- Copyright Notice
- Author Scott Greene
