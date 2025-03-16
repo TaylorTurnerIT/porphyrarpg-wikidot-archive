@@ -1,7 +1,7 @@
 title:Troll, Two-Headed
 //The most discernible feature of this massive brute is its two heads. Its hide is mottled green-gray and covered in coarse, dark hair. Each head is identical: red eyes, drooping nose, and yellow fangs. Its arms and legs end in razor-sharpened claws.//
 
-##purple|**Troll, Two-Headed (CR 6)**##[[footnote]] **[[[Rock-Troll|Troll, Rock]]] from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene. [[/footnote]]
+##purple|**Troll, Two-Headed (CR 6)**##[[footnote]] **Troll, Two-Headed from the Tome of Horrors, Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Oliver Charles MacDonald. [[/footnote]]
 Large [[[monstrous humanoid]]] ([[[giant]]])
 **Init** 10; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 10
 ##purple|**Defense**##
@@ -48,5 +48,4 @@ Two-headed trolls speak Giant.
 
 
  Copyright Notice
- Author Scott Greene, based on original
- material by Oliver Charles MacDonald.
+ Author Scott Greene
