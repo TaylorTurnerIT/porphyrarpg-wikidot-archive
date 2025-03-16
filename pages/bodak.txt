@@ -1,4 +1,29 @@
 title:Bodak
+##purple|**Bodak (CR 8)**##
+Small [[[undead]]] ([[[extraplanar]]])
+**Init** 17; **Senses** [[[lifesense]]]; **Notice** 31
+##purple|**Defense**##
+**AC** 22, flat-footed 18; +4 AoO
+(+3 Dex, +1 dodge, +8 natural)
+**HP** 71 (11d8+22)
+**Fort** +5, **Ref** +8, **Will** +8
+**DR** 10/cold iron; **Immune** electricity, undead traits; **Resist** acid 10, 
+fire 10
+**Weaknesses** sunlight
+##purple|**Offense**##
+**Speed** 20 ft.
+**Melee** 2 slams +12 (1d6+1)
+**Special Attacks** death gaze
+##purple|**Statistics**##
+**Str** 12, **Dex** 17, **Con** —, **Int** 6, **Wis** 12, **Cha** 14
+**Base Atk** +8; **CMB** +8; **CMD** 21
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Improved Natural Attack]]] (slam), [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Finesse]]]
+**Skills** [[[Perception]]] +21, [[[Stealth]]] +21
+**Languages** Common
+##purple|**Special Abilities**##
+**Death Gaze (Su; death; Cha)** The stare of a bodak is so intense that creatures within 30 feet meeting its eyes with their own die unless they succeed a DC 17 Fortitude save. A creature slain in this way rises as a bodak 24 hours later. 
+**Vulnerability to Sunlight (Ex)** The bodak takes 1 point of damage each round it is exposed to the direct rays of the sun.
+
 -----
 **Knowledge (Religion)**
 **DC 23:** The horrible undead known as bodak are blasted mockeries of life, which only rarely make it to the Porphyra.
