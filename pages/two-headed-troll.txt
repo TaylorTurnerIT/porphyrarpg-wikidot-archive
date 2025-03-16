@@ -8,20 +8,19 @@ Large [[[monstrous humanoid]]] ([[[giant]]])
 **AC** 16, flat-footed 16
 (+7 natural, -1 size)
 **HP** 95 (10d10+40); [[[regeneration]]] 10 (acid/fire)
-**Fort** +7, **Ref** +7, **Will** +7
+**Fort** +7, **Ref** +7, **Will** +9
 **Defensive Abilities** of two minds
 ##purple|**Offense**##
 **Speed** 30 ft. 
-**Melee** 2 longswords +15/+10 (2d6+6/19-20) or 2 claws +15 (1d6+6), 2 bites +15 (1d8+6)
+**Melee** 2 longswords +16/+11 (2d6+6/19-20) or 2 claws +15 (1d6+6), 2 bites +15 (1d8+6)
 **Special Attacks** [[[rend]]] (2 claws, 1d6+9), [[[superior two-weapon fighting]]]
 ##purple|**Statistics**##
 **Str** 22, **Dex** 11, **Con** 19, **Int** 9, **Wis** 10, **Cha** 6
 **Base Atk** +10; **CMB** +17; **CMD** 28
-**Feats** [[[
+**Feats** [[[Cleave]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (longsword)
 
-Feats Alertness, Cleave, Iron Will, Martial Weapon 
-Proficiency (longsword)B, Power Attack, Weapon Focus 
-(longsword)
+
+
  Skills Linguistics +1, Perception +16, Sense Motive 
 +17
  Languages Common, Cyclops, Giant
