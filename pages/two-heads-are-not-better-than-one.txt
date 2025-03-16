@@ -1,0 +1,22 @@
+title:Two Heads Are Not Better Than One
+##purple|**Two Heads Are Not Better Than One**##
+**Environment:** Dungeon
+**Encounter Level:** 6
+**Area:** An underground passage in an ancient ruin complex.  An archway leads into an unexplored area; it is filled with a prismatic wall, seemingly permanent.  On the left side of the arch is a receptacle suggestive of an offering bowl, with a one foot deep hole leading into the wall.  On the right side is a rusty metal lever, in the ‘Up’ position.  Above the arch are three phrases in Cyclops, one above the other: “What Must I Carry?”, “What Must I Offer?”, and “When Must I Enter?”  A nearby 5 foot corridor leads to a rough 15 foot x 15 foot chamber, within earshot of the arch.  A PC that can speak and read Giant can do an Intelligence ability check at -5 to get a crude understanding of the script, and [[[Linguistics]]] can help.
+
+**Situation:** The nearby room is the cluttered lair of a two-headed troll, Grut-Trug who has become obsessed with learning the secret of the archway. He can actually read Cyclops, and knows of the three ancient riddles that give clues to solving the entry problem.  The riddles are: 
+* [What Must I Carry?] ‘It is greater than the Lord of Law, and more evil than the Duke of Hell.  The poor have it, the rich need it, if you it eat, you die’ – ANSWER: Nothing.  
+* [What Must I Offer?] ‘What has a head, a tail, is brown, and has no legs?’ - ANSWER: a penny (copper piece).  
+* [When Must I Go?] ‘I never was, as always to be.  No one ever saw me, nor ever will. Yet I am the hope of all that live on this terrestrial ball’ – ANSWER: Tomorrow.  
+
+When the lever is lowered, it will tick for 24 hours, and then the wall will dim.  If anyone passes through the opaque wall, after tossing in a copper and emptying their hands, they will be unharmed.  The wall will destroy anyone who enters early.  If they do not offer a copper, they will be struck with a curse, no saving throw, that will blind them in one eye (DC 21 to remove)  Anything held in the hands will explode for 1d12 points of damage, +1d6 for each magical plus, +1 hp for each charge.  A magic item that makes a DC 25 save will acquire the [[[broken]]] condition instead.  The muttering troll will not attack passers-by or PCs who peek in, only yell “What is the answer?” in Giant.  If he is attacked, he will defend himself savagely with a masterwork longsword and a great-club. If the PCs speak Giant or Cyclops, he will desperately press them into helping him, making any promise they wish.  He is very hungry, only hunting when he is starving, and giving him food will go a long way into obtaining his cooperation.  Once the puzzle has been solved and the wall is passed, he will turn immediately on the party, trying to smash them to little bits, one at a time.
+
+**Complications: (Optional)**
+* Grut-Trug’s former lackeys, a pair of trolls, comes by to try to convince him to rejoin them. They will doubtless attack the PCs, even if Grut-trug calls them off.
+* The power of the cyclopes is strong in this place.  Every hour, a random PC has a [[[doom]]] spell cast on them, at CL 20th (DC 17 Will save)
+* Grut-Trug is so hungry that the party must give him ALL of their food, or he will attack!
+-----
+##purple|**Grut-Trug**##
+[[Include two-headed-troll]]
+-----
+**Rewards:** Getting past the prismatic barrier is likely to lead to a special area of the dungeon.  Also, GrutTrug’s chamber is stuffed full of items he has collected for possible offerings; mounds of crockery, small statues (one of which is a [[[feather token]]]: tree), every type of light weapon (one of which is a //+1 dagger//) , piles of old bones and skulls, bits and pieces of armor, odd scatterings of coins; 22 cp, 34 sp, 18 gp, and 11 pp; and a few grubby pieces of giant-sized jewelry, 200, 200 and 500 gp worth, when restored.
