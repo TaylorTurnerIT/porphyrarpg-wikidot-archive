@@ -1,0 +1,11 @@
+title:Friendly Face
+**Friendly Face**
+Enchantment [mind]
+**Level** 1 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** personal
+**Target** you
+**Duration** 1 hour/level
+
+Everyone you meet sees you as friendly and non-threatening. Those who fail a Will save improve their reaction toward you one step in the positive direction, thus improving your chances at making a successful [[[Diplomacy]]] check. Those who succeed on their save do not react toward you any more negatively than they normally would. Starting at 5th caster level, you improve their reaction two steps in the positive direction.
