@@ -1,0 +1,13 @@
+title:The Bends
+**The Bends**
+Necromancy [pain]
+**Level** 3 (complex)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** creature touched
+**Duration** instantaneous
+**Saving Throw** Fortitude negates
+**Spell Resistance** Yes
+
+By casting this spell and making a caster check, you either causes a humanoid target to double over in pain from high-pressure gas bubbles forced into their bloodstream, or cures said affliction as it occurs naturally in divers. The target is unable to move for 1d4 hours and takes 1d10 points of damage unless they succeed a Fortitude save.
