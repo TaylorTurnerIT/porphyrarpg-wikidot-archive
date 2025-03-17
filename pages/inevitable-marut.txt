@@ -1,4 +1,35 @@
 title:Inevitable Marut
+##purple|**Inevitable, Marut (CR 15)**##
+Large [[[outsider]]] ([[[inevitable]]])
+**Init** 14; **Senses** [[[low-light vision]]]; **Notice** 40
+##purple|**Defense**##
+**AC** 29, flat-footed 25; **SR**33 
+(+4 Dex, +26 natural, -1 size)
+**HP** 207 (18d10+108); [[[regeneration]]] 10 (mercurial)
+**Fort** +17, **Ref** +10, **Will** +15
+**DR** 15/mercurial; **Immune** construct traits
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** 4 slams +27 (2d6+10 plus 3d6 sonic or 3d6 electricity)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** fists of thunder and lightning
+**Spell-Like Abilities** (CL 18th; caster check +30)
+   At-will – [[[air walk]]], [[[dimension door]]], [[[fear]]] (W-DC 18), [[[greater command]]] (W-DC 19), [[[greater dispel magic]]], [[[mass-spell|mass]]] [[[inflict light wounds]]] (W-DC 19), [[[locate creature]]], [[[true seeing]]]
+   1/day – [[[chain lightning]]] (R-DC 20), [[[circle of death]]] (F-DC 20), [[[mark of justice]]], [[[wall of force]]]
+   1/week – [[[earthquake]]], [[[geas]]], [[[plane shift]]] (W-DC 21) 
+##purple|**Statistics**##
+**Str** 31, **Dex** 18, **Con** 23, **Int** 12, **Wis** 17, **Cha** 18
+**Base Atk** +18; **CMB** +29; **CMD** 43
+**Combat Maneuvers** +4 awesome blow, bull rush, overrun, sunder
+**Feats** [[[Bleeding Critical]]], [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Overrun]]], [[[Improved Sunder]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Knowledge]]] (history) +22, [[[Knowledge]]] (planes) +22, [[[Knowledge]]] (religion) +22, [[[Perception]]] +30, [[[Sense Motive]]] +24, [[[Scurtiny]]] +24, [[[Survival]]] +24 
+**Languages** [[[truespeech]]]
+**SQ** constructed, single-minded
+##purple|**Special Abilities**##
+**Fists of Thunder and Lightning (Su; hearing, vision; Cha)** A marut’s left fist resounds with a thunderclap on a successful hit, dealing an extra 3d6 points of sonic damage and deafening the target for 2d6 rounds unless it succeeds on a DC 23 Fortitude save. A marut’s right fist delivers an electric shock for an extra 3d6 points of electricity damage and a flash of lightning that blinds the target for 2d6 rounds unless it succeeds on a DC 23 Fortitude save. The save 
+**Single-minded (Ex)** A marut gains a +4 racial bonus to caster checks.
+
+
 -----
 **Knowledge (Planes)**
 **DC 25:** These massive inevitables appear as great warriors made of stone and metal, and attack with mighty fists that generate electricity and sonic power.
