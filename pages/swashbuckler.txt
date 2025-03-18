@@ -15,7 +15,7 @@ Whereas many warriors enter battle encased in suits of armor and wielding large 
 **Starting Wealth:** 175 gp
 
 **Swashbuckler**
-||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||
+||~ Level||~ BAB||~ Fort Save||~ Reflex Save||~ Will Save||~ Special||
 ||1st||	+1	||+0	||+2	||+0	||Deeds, panache, swashbuckler finesse||
 ||2nd	||+2	||+0	||+3	||+0	||Charmed life 3/day||
 ||3rd	||+3	||+1	||+3	||+1	||Deeds, nimble +1||
