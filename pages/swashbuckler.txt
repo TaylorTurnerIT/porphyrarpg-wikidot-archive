@@ -13,6 +13,11 @@ Whereas many warriors enter battle encased in suits of armor and wielding large 
 
 **Hit Die:** d10
 **Starting Wealth:** 175 gp
+-----
+##purple||**Class Skills**
+The swashbuckler's class skills are [[[Acrobatics]]] (Dex), [[[Athletics]]] (Str), [[[Deception]]] (Cha), [[[Diplomacy]]] (Cha), [[[Escape Artist]]] (Dex), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (geography) (Int), [[[Knowledge]]] (local) (Int), [[[Knowledge]]] (nobility) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sense Motive]]] (Wis), and [[[Sleight of Hand]]] (Dex).
+**Skill Ranks per Level:** 4 + Int modifier.
+-----
 
 **Swashbuckler**
 ||~ Level||~ BAB||~ Fort Save||~ Reflex Save||~ Will Save||~ Special||
