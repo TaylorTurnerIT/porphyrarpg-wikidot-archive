@@ -92,3 +92,8 @@ In addition, upon reaching 4th level and every 4 levels thereafter, you can choo
 **Swashbuckler Weapon Training (Ex):** At 5th level, you gain a +1 bonus on attack and damage rolls with one-handed or light piercing melee weapons. While wielding such a weapon, you gain the benefit of the [[[Improved Critical]]] feat. These attack and damage bonuses increase by 1 for every 4 levels beyond 5th (to a maximum of +4 at 17th level).
 
 **Swashbuckler Weapon Mastery (Ex):** At 20th level, when you threaten a critical hit with a light or one-handed piercing melee weapon, that critical hit is automatically confirmed. Furthermore, the critical multipliers of such weapons increase by 1 (×2 becomes ×3, and so on).
+-----
+**Archetypes**
+[[module ListPages category="*" order="title" perPage="250" tags="swashbuckler-archetype" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
