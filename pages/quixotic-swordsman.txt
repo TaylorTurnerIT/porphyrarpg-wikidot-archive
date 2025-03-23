@@ -1,0 +1,9 @@
+title:Quixotic Swordsman
+**Quixotic Swordsman**
+Some swashbucklers are truly as great as they say they are. Others are fully aware that they aren’t that skilled, but fake it until they make it. The quixotic swordsman is… neither of these. Convinced of his own amazing skill and the need for a hero both, a quixotic swordsman often goes chasing after threats that don’t exist and that he really has no chance against, often surviving only by sheer luck and the skin of his teeth.  Many appear to be totally mad…
+
+**Nonsense (Ex):** You believe yourself to be a great, flamboyant swordsman, but in reality is fueled by your imbalance. Instead of a panache pool, he begins play with a pool of nonsense equal to 1 + your Charisma bonus - your Wisdom modifier (minimum 1). Any penalties you have to Wisdom based checks (including from damage) increase your nonsense by an equal amount. Treat nonsense as panache for all prerequisites and deeds otherwise.
+
+**Deeds:** You gain the following deed, in addition to the ones already available to him.
+* **Foolhardy Bravado:** At 1st level, as long as you have at least one point of nonsense in your pool, you add your Charisma modifier instead of Wisdom to his Will saves against mind effects. As an immediate action, you can spend one point of nonsense to double his Will save modifier against mind effects until the end of your next turn. 
+* **Tilting at Windmills (Ex; mind):** At 2nd level, you begin seeing enemies where there are none, and feels compelled to fight them. At the end of every combat, you must make a Will saving throw with a DC equal to 20 + your swashbuckler level. If you fail, you become [[[confused]]] for one minute, and rerolls any result that would allow him to act normally, but he regains 1 nonsense. This ability replaces Charmed Life.
