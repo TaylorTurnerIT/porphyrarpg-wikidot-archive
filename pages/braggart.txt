@@ -1,0 +1,27 @@
+title:Braggart
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Braggart**
+Iffud is a land made for those with skill, talent and ambition. There are many who have the last, but not the first two, which can be problematic. Fortunately for them, lying is a surprisingly easy skill to develop. Most get caught eventually, and suffer for the crime of falsifying great deeds, but some perfect their lying to a point where even the universe itself believes them, making their excessive boasts possible even for them. 
+
+**Panache:** You do not gain panache at the beginning of every day like normal. Instead, when you would attempt to perform a deed or other action requiring panache, as an immediate action you can make a [[[Deception]]] check with a DC of 15 plus the minimum level required to use that deed. If you succeed, then you gain enough panache to perform all of the actions required by that deed. When you are finished using that deed, he loses any leftover panache.
+
+**Deeds:** You gain the following deeds, each of which replaces an existing deed:
+* **Boast of Skill:** At 1st level, you can spend a point of panache to make a commanding boast about an action you are about to take as a swift action. You declare a number and either a skill, an attack roll, a combat maneuver check, his CMD or his AC, and rolls a [[[Deception]]] check with a DC based on the table A. If you are successful, then you add that number as a luck bonus to your chosen bonus or defense for one round. If you then fails at your boast (by failing the skill, missing his target or being struck), you are then staggered for one round after. This ability replaces opportune parry and riposte.
+
+**Boasts of Skill**
+||~ Boast||~  DC||
+||~ Attack Roll||5 * bonus||
+||~  Skill Checks||5 * bonus||
+||~  CMB||5 * bonus||
+||~  CMD||5 * bonus||
+||~ Saving Throws|| 10 * bonus||
+||~  AC|| 10 * bonus ||
+
+* **Called Shot:** At 7th level, when you take the attack action, as a free action you can make a [[[Deception]]] check with a DC of 25 + your swashbuckler level. If you succeed, you add your Charisma modifier as a luck bonus to your attack and damage rolls. This ability replaces targeted strike.
+* **False Consciousness:** At 11th level, when you are under a continuous spell or effect that allows a Fortitude or Will saving throw to negate, as a swift action you can convince both himself and the universe that you are completely fine. As a swift action while under such an effect, he can make a [[[Deception]]] check with a DC of 30 + your swashbuckler level; this is a purely mental action, and only requires you to be conscious and aware of your circumstances. If you succeed, then you ignore the effect for one round. This ability replaces evasive.
