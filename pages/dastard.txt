@@ -1,0 +1,16 @@
+title:Dastard
+**Dastard**
+With stylish heroes come stylish villains, and a dastard does not like to disappoint. Specializing in trickery, deceit and screwing up his enemy as much as in killing them, dastards tend to travel to lands of peace and prosperity, set up shop, and ruin the lives of those around them. 
+
+**Panache:** You do not regain panache when you confirm a critical hit against an opponent, but regains one panache when an opponent affected by one of your dirty tricks is reduced to 0 or fewer hit points; this stacks with the panache you regain from a killing blow.
+
+**Deeds:** You gain the following deeds, each of which replaces an existing deed:
+* **Dastardly Tricks (Ex):** At 1st level, as long as you have at least one point of panache in your pool, you are treated as having [[[Improved Dirty Trick]]]. You can also choose to use your Strength or Dexterity to determine your CMB when making a dirty trick. This ability replaces derring-do.
+* **Dirty Fighter (Ex):** At 3rd level, you can spend one point of panache to perform a dirty trick or feint combat maneuver as part of a full attack, in addition to your normal attacks. When you do so, your attack bonuses are reduced by 2; this applies to your feint or dirty trick as well. If you choose to feint, it must come at the end of your full attack. This ability replaces precise strike.
+* **Persistent Dastardly Tricks (Ex):** At 7th level, as long as you have at least one point of panache in your pool, your dirty tricks last for one additional round. This ability replaces swashbuckler’s grace.
+* **More Dastardly Tricks (Ex):** At 11th level, as long as you have at least one point of panache in his pool, you are treated as having [[[Dirty Trick Master]]]. When an enemy tries to remove one of your dirty tricks, they provoke an attack of opportunity. This ability replaces bleeding wound.
+* **Faster Dastardly Trick (Ex):** At 15th level, you can spend one point of panache to make a dirty trick as a swift action. This ability replaces dizzying defense.
+
+**Dastardly Life (Ex):** At 2nd level, you gain a knack for getting others into trouble. Three times per day as an immediate action, when a foe within 30 ft. attempts a saving throw, you can reduce their final total by an amount equal to your Charisma modifier. You must choose to use this ability before the roll is made. At 6th level and every 4 levels after, the number of times he can do this per day increases by one (to a maximum of 7 times per day at 18th level). This ability replaces charmed life.
+
+**Snake Oil (Ex):** At 3rd level, you add ½ his level to [[[Deception]]] checks made to tell a lie. This ability replaces nimble.
