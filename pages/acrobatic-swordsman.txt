@@ -1,0 +1,18 @@
+title:Acrobatic Swordsman
+**Acrobatic Swordsman**
+Dating back to the NewGods War and developed in lands that hadn’t known much war before the Calling, the style of the acrobatic swordsman was designed to counter the advantages of enemies with greater size and experience. An acrobatic swordsman never stays in one place for long, ensuring that his enemies must come to him if they want to get him.
+
+**Deeds:** The acrobatic swordsman gains the following deeds, each of which replaces an existing deed:
+* **Quick Step:** At 3rd level, as long as you have at least one point of panache in your pool, when the acrobatic swordsman rolls [[[Acrobatics]]] to move through an enemy’s square, he gains a +5 bonus. This bonus increases by 1 for every three swashbuckler levels he gains past 3 (to a maximum of +10 at level 18). This ability replaces menacing swordplay.
+* **Acrobat Twist:** At 3rd level, while you have at least one point of panache in your pool, each round you treat yourself as being in the square you began your turn in in until the end your turn for the purpose of flanking; this allows you to flank with himself. This ability replaces swashbuckler initiative.
+* **Tumbling Strike:** At 7th level, when you move at least 10 feet in a round and makes a successful [[[Acrobatics]]] check to avoid an attack of opportunity, as a swift action you can make a single attack at your full base attack bonus. You can make this attack in the middle of his movement. This ability replaces superior feint.
+* **Achilles Strike:** At 7th level, when you move at least 10 feet in a round, you can, once per round as a free action, make an attack at a target’s feet or wings. If you hit, you deal no damage, but does reduce the target’s speed by half for one round. This ability replaces targeted strike.
+* **Perfect Routine:** At 15th level, by spending a point of panache you can move up to your full speed, making [[[Acrobatics]]] checks to avoid attacks of opportunity or move through enemy squares. While moving, you can make one attack against each enemy you pass at his full base attack bonus. This ability replaces perfect thrust.
+
+**Fast Movement (Ex):** At 2nd level, as long as you have at least 1 point of panache in your pool you add 10 feet to his movement speed. This ability replaces charmed life.
+
+**Nimble (Ex):** When you move at least 10 feet in a round, your dodge bonus from nimble increases by +1. This ability alters nimble.
+
+**Acrobat Weapon Training (Ex):** At 5th level, you gain a +1 bonus on attack and damage rolls with one-handed light or piercing weapons. While wielding such a weapon, you can, as a full round action, move up to your speed and make an attack during the movement, as [[[Spring Attack]]]. These attack and damage bonuses increase by 1 for every 4 levels beyond 5th, to a maximum of +4 at 17th level. This ability replaces swashbuckler weapon training.
+
+**Acrobat Weapon Mastery (Ex):** At 20th level, when you makes a single attack in a round after moving, that attack is automatically treated as a critical hit if it hits. Furthermore, the critical modifier of the weapon is increased by 1. This ability replaces swashbuckler weapon mastery.
