@@ -32,7 +32,7 @@ A number of factors and conditions can influence an attack roll. Many of these s
 ||~ Defender is…||~ Melee||~ Ranged||
 ||Behind cover||+4||+4||
 ||[[[Blinded]]]||–2||–2||
-||Concealed or invisible||See Concealment||
+||Concealed or invisible||||See Concealment||
 ||[[[Cowering]]]||–2||–2||
 ||[[[Entangled]]]||+0||+0||
 ||Flat-footed||+0||+0||
