@@ -1,0 +1,9 @@
+title:Flynn Style
+**Flynn Style (Style)**
+Your fighting style emulates a famous ancient swashbuckler, who could fight off many opponents at once.
+**Prerequisites:** Cha 13, Dex 13, base attack bonus +3, [[[Weapon Finesse]]], opportune parry and riposte deed
+**Benefit:** When using this style, you can make one additional attack of opportunity each round, but only to parry an opponent’s attack. You also regain a point of panache when you successfully hit an opponent with your riposte.
+-----
+**(Cha 15, BAB +7)** When using Flynn Style, if you have already used your immediate action, you can use an attack of opportunity to make a riposte after successfully parrying an attack. If you do so, you do not regain panache for the riposte.
+-----
+**(Cha 17; BAB +9; Dodge)** When using Flynn Style, you can make a riposte as a free action after successfully parrying an attack. If you do so, you do not regain panache for the riposte. You can also move 5 feet as part of your riposte as a free action that does not provoke an attack of opportunity, as long as you end your turn adjacent to the target of your riposte.
