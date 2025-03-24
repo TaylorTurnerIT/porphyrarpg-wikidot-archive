@@ -1,0 +1,9 @@
+title:Acrobat Style
+**Acrobat Style (Style)**
+You move with skill and grace throughout the battlefield.
+**Prerequisites:** Dex 15, [[[Dodge]]], base Reflex save +2
+**Benefit:** When you make [[[Acrobatics]]] checks to move through an enemy’s threatened square without provoking an attack of opportunity, you can move at normal speed at no penalty. If a class feature would allow you to do this normally, you instead gain a +10 circumstance bonus to your movement speed while moving through their threatened squares.
+-----
+**(base Reflex save +4)** All bonuses that apply to [[[Acrobatics]]] checks to jump apply to checks to avoid attacks of opportunity, and vice versa. When you successfully make an [[[Acrobatics]]] check to avoid an attack of opportunity, you can make an attack of opportunity against the target.
+-----
+**(base Reflex save +7)** If you are forced to attempt a Fortitude saving throw, you can instead attempt a Reflex saving throw at the same DC.
