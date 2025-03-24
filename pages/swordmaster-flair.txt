@@ -1,0 +1,12 @@
+title:Swordmaster Flair
+**Swordmaster Flair**
+Faint enchantment; **CL** 5th
+**Slot** none; **Price** 2,500 gp; **Weight** —
+__Description__
+The various forms of the swordmaster’s flair are common accessory-shaped magical items used by swashbucklers of all universes, but Porphyra boasts the following unique versions.
+* **Black Laced Glove:** The user can spend 1 panache point as a swift action to gain the benefits of concealment for 1 round. This concealment does not allow him to make Stealth checks.
+* **Orange Buckler:** The user can spend 1 panache point as a free action, even if it is not his turn, to gain a +4 shield bonus for one round, and apply that shield bonus to his touch AC. This does not count as a normal buckler and does not give the wielder an AC bonus otherwise.
+* **Purple Brace:** The user can spend 1 panache point as a swift action to make an unarmed strike with the hand the brace is on. The unarmed strike counts as a light piercing weapon for the purpose of class features, and the user treats the hand as being unoccupied and unused.
+* **Yellow Cape:** The user can spend 1 panache point as a swift action to gain the benefits of air walk until the end of his turn. If the user does not end his turn on solid ground, then he falls as normal.
+__Construction__
+[[[Craft Wondrous Item]]], [[[Unarmed Strike]]] (brace), 4th level air spell (cape), 1st level force spell (buckler), 2nd level illusion spell (glove); **Cost** 1,250 gp; **Craft** 250
