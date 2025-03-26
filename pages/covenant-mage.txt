@@ -1,0 +1,27 @@
+title:Covenant Mage
+##purple|**Covenant Mage**##
+ A covenant mage glimpses beyond the physical world into the realm of spirits, seeing the world as spirits do. Sometimes called mediums, covenant mages are natural emissaries for beings from beyond the veil. A covenant mage is marked from a young age by her proficiency at seeing and communicating with spirits of one or more varieties. Thanks to this talent, she attracts a spirit guide to help her mediate between her fellow mortals and creatures beyond their ken. A covenant mage’s abilities often manifest only after a harrowing or life-changing experience that pushes her mind or body to its breaking point.
+
+   A covenant mage generally provokes a strong reaction from others—she is either revered for seeing beyond the boundaries of common mortals or feared for her association with dangerous otherworldly beings. Spirits, for this purpose, generally include fey, outsiders, and undead. In combat, a covenant mage often relies upon her trance to keep her alive, her covenants and spirit boons to attack, and spell-like abilities to empower her allies or hamper her foes.
+
+**Starting Wealth:** 70 gp
+**Hit Die:** d8.
+
+##purple|**Class Skills**##
+ The covenant mage’s class skills are [[[Acrobatics]]] (Dex), [[[Autohypnosis]]] (Wis), [[[Diplomacy]]] (Cha), [[[Intimidate]]] (Cha), [[[Knowledge]]] (history) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (planes) (Int), [[[Knowledge]]] (religion) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), [[[Use Magic Device]]] (Cha)
+**Skill Ranks Per Level:** 4 + Int modifier.
+
+##purple|**Class Features**##
+ The following are class features of the covenant mage.
+
+**Weapon and Armor Proficiencies:** You are proficient in weapons (simple) and armor (light). 
+
+**Influence (Su):** As soon as you begin to explore your powers, you draw the attention of distant spirits who see your destiny entwined with theirs, are intrigued by your talents, or find you otherwise interesting. 
+
+They mark you with their power, whether you wish it or not. Each influence is associated with a particular sort of extreme event, and though not all covenant mages with the same influence realize their powers in the same way, many share a common link to the same sort of event.  As you grow in power, this relationship often changes to you exerting your own influence to impress, coerce, or charm spirits into granting you greater amounts of power.  The influence imparts you with automatic knowledge of a single language used by associated spirits. In addition, during your trance, you can also borrow the power of such spirits in the form of bonus spell-like abilities and covenants that you need not pay for nor make any formal agreement to gain. If a covenant gained this way calls for choices to be made when the covenant is formed, you make the choice when you reach the level that first grants it, and may change your choice any time you gain a covenant mage level. The bonus language, covenants, and spell-like abilities are determined by the influence chosen. Once your choice of influence has been made, it cannot be changed.
+
+At 20th level, your becomes fundamental, allowing you to become a permanent part of the spirit world. The effect of her fundamental influence depends on your influence.
+
+[[module ListPages category="*" order="title" perPage="250" tags="influence" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
