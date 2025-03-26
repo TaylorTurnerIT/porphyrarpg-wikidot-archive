@@ -1,0 +1,18 @@
+title:Pugwampi Bloodline
+**Pugwampi Bloodline** 
+The odious race of pugwampi, offshoot of the highly mutable gremlin breed, would not be part of a desired pedigree of any humanoid race.  Unfortunately (pun intended) the wretched feys’ taint has crept into the bloodlines of humanoids from an incident several decades ago.  A particularly large and somewhat competent mob of pugwampi overwhelmed a caravan of traders, and made off with not just the loot, but their children, a considerable number of babies and toddlers.  Kept on a whim by the chief, they were exposed to the gremlins’ unluck aura for years, until the infestation was wiped out by adventurers.  Descendants of these troubled youth manifest the powers and, often, the nature of the pugwampi, and have spread far and wide.
+
+**Class Skill:** [[[Stealth]]]
+
+**Bonus Spells:** [[[speak with animals]]] (3rd), [[[shatter]]] (5th), [[[bestow curse]]] (7th), [[[malfunction]]] (9th), [[[smug narcissism]]] (11th), [[[envious urge]]] (13th), [[[phantasmal revenge]]] (15th), [[[prediction of failure]]] (17th), [[[symbol of strife]]] (19th)
+
+**Bonus Feats:** [[[Improved Initiative]]], [[[Maximize Spell]]], [[[Skill Focus]]] ([[[Profession]]] [Trapper]), [[[Skilled]]], [[[Spell Focus]]] (enchantment), [[[Run]]], [[[Toughness]]], [[[Weapon Finesse]]]
+
+**Bloodline Arcana:** Spell-users targeting you with their spells suffer -2 penalty to their caster checks; this also includes yourself!
+
+**Bloodline Powers:** Even the pugwampi could not have predicted the infusion of their essence into the make-up of the humanoid population; their powers in the ‘big folk’ are far more dangerous than the gremlins could ever be.
+* **Unluck Attack (Su; curse; Cha):** Starting at 1st level you can, as a standard action, inflict unluck on a target you can see within 30 feet, who fails a Will save.  If failed, this forces him to roll twice on his next d20 roll, taking the worse result.  You can use this ability three times per day plus your Charisma modifier.  A creature with any luck bonus is immune to this effect.
+* **Gremlin Hide (Ex):** At 3rd level, you gain DR 2/cold iron; this increases to DR 3/cold iron at 9th level, and DR 4/cold iron at 15th level.
+ * **Random Viciousness (Ex):** At 9th level, you are overcome with the urge to create traps for your own amusement.  You gain +8 bonus to [[[Profession]]] (trapper), pay half the cost for construction, and roll twice for the [[[Profession]]] check, taking the best result.
+* **Complex Collapse (Su):** At 15th level, you delight in seeing complicated things fall apart.  You attacks bypass the DR of constructs, and you gain +10 to [[[Disable Device]]] checks.  Any Item Creation feats you possess are no longer valid.
+* **Pariah Paragon (Su):** At 20th level, it is really not a good idea to be around you!  Your Unluck Attack becomes a permanent aura, from which you can exclude three allies plus your Charisma bonus.  You can also use [[[prestidigitation]]], [[[speak with animals]]], and [[[shatter]]] as free actions.
