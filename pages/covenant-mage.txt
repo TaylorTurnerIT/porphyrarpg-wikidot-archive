@@ -11,6 +11,12 @@ title:Covenant Mage
  The covenant mage’s class skills are [[[Acrobatics]]] (Dex), [[[Autohypnosis]]] (Wis), [[[Diplomacy]]] (Cha), [[[Intimidate]]] (Cha), [[[Knowledge]]] (history) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (planes) (Int), [[[Knowledge]]] (religion) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sense Motive]]] (Wis), [[[Spellcraft]]] (Int), [[[Use Magic Device]]] (Cha)
 **Skill Ranks Per Level:** 4 + Int modifier.
 
+##purple|**Table: Covanent Mage**##
+||~  Lvl||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||||||||~ Spell-Abilities Knowns||
+||||||||||||~ ||~ 0th ||~ 1st||~ 2nd||~ 3rd||~ 4th||~ 5th||~ 6th||
+|| 1st||+0||+0||+0||+2|| Influence, spirit boon, spirit guide, trance, trance covenant (least), trance spell-like ability (0)|| 4 ||— ||— ||— ||— ||— ||—||
+
+
 ##purple|**Class Features**##
  The following are class features of the covenant mage.
 
