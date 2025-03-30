@@ -7,3 +7,13 @@ Enchantment [mind, sonic]
 **Saving Throw:** Will negates
 
 After you produce a single, pleasant note, all affected targets react to you as if you had an additional +2 Charisma bonus. This note does not affect the number of music slots you gain per day, but it does increase music Difficulty Classes against affected targets.
+-----
+**Covenant Magic Influences**
+A [[[covenant mage]]]’s influence represents a faction, category, or group of spirits that at first influences and is later influenced by the covenant mage. Each influence imparts a covenant mage with the knowledge of a certain language, listed in the entry for that covenant. In addition, an influence grants the covenant mage access to one or more covenants while in a trance: a least covenant at 1st level, a minor covenant at 5th level, a major covenant at 9th level, a greater covenant at 13th level, and a superior covenant at 17th level. In addition to the covenants she gains during a trance, the covenant mage gains a spell-like ability of spell level 0 at 1st class level usable only during a trance, and another spell-like ability at every even class level thereafter, each of the next higher spell level (1st spell level at 2nd class level, 2nd spell level at 4th class level, and so on). Finally, at 20th class level, the covenant mage gains a fundamental influence, which is a powerful class ability representing the full realization of her power as a covenant mage.
+
+[[module ListPages category="*" order="title" perPage="250" tags="influence" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+-----
+**Covenant Magic in Your Game**
+ Whether to spice up an adventure, series of adventures, campaign, or game world, covenant mages, dervishes and members of classes with the new archetypes presented herein should be as common or rare as the GM wishes. GMs can also decide the relative frequency of the influences. Although the trigger events that create a covenant mage or dervish might imply rarity, this does not have to be the case. Covenant mages can be members of families, cults, tribes, towns, organizations, regions or other societies separate from the focus of the campaign setting or quietly spread throughout. It is easy to imagine an evil cult of covenant mages kidnapping and forcing trigger events to recruit new members, and just as easy to imagine that good outsiders or fey would engineer trigger events as well. Furthermore, even after a trigger event has happened, a [[[covenant mage]]] or [[[dervish]]] needs training to develop his or her abilities. Full training or vision quests might also involve trigger events, and this would allow the creation of new covenant mages or dervishes.
