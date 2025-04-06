@@ -1,0 +1,51 @@
+title:Mar'Dis Spells
+**0th level**
+[[module ListPages category="*" order="title" perPage="250" tags="level0 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**1st Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level1 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**2nd Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level2 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**3rd Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level3 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+
+**4th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level4 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**5th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level5 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**6th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level6 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**7th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level7 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**8th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level8 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**9th Level**
+[[module ListPages category="*" order="title" perPage="250" tags="level9 +mardis" separate="no"]]
+# [[[%%name%%|%%title%%]]]
+[[/module]]
