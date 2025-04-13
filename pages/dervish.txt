@@ -22,8 +22,15 @@ Dervishes enter meditative trances in the heat of battle, whirling with ecstatic
 || 9th ||+9|| +3|| +6 ||+3 ||Glimpse infinity (spell-like ability) ||2|| 1 ||—|| —||
 || 10th ||+10|| +3|| +7|| +3|| Greater trance power, trance power, whirling finesse +2||  2|| 1|| 1|| —||
 ||11th ||+11|| +3 ||+7 ||+3 ||Greater whirling trance, trance covenant (major) || 2|| 1|| 1|| —||
-
-
+||12th ||+12||+4 ||+8 ||+4 ||Elusive ||2|| 2|| 1|| —||
+|| 13th ||+13|| +4|| +8|| +4|| Trance power ||3 ||2 ||1|| 1||
+|| 14th ||+14|| +4 ||+9|| +4|| Swift whirling trance ||3 ||2|| 1 ||1||
+||15th ||+15|| +5|| +9|| +5|| Glimpse infinity (least or minor covenant), whirling finesse +3|| 3|| 2|| 2|| 1||
+||16th|| +16|| +5 ||+10|| +5 ||Trance covenant (greater), trance power|| 3|| 3|| 2|| 1||
+|| 17th|| +17|| +5|| +10|| +5|| Glimpse infinity (major covenant) ||4 ||3 ||2 ||1||
+|| 18th ||+18|| +6|| +11|| +6|| Transcendence ||4|| 3|| 2|| 2||
+|| 19th|| +19|| +6|| +11 ||+6 ||Trance power|| 4|| 3|| 3|| 2||
+|| 20th ||+20|| +6 ||+12|| +6 ||Supernal whirling trance, trance covenant (superior), whirling finesse +4|| 4|| 4|| 3 ||2||
 -----
 ##purple|**Class Features**##
 The following are class features of the dervish.
@@ -37,6 +44,10 @@ The following are class features of the dervish.
    The path imparts you with automatic knowledge of a single language used by associated spirits. In addition, during your trance, you can also borrow the power of such spirits in the form of covenants that you need not pay for nor make any formal agreement to gain. The bonus language and covenants are determined by the path chosen. Once your path has been made, it can’t be changed.
 
    If you take levels in another class that grants a path or influence, they must be the same type, even if that means that the path or influence of one of the classes must change. Subject to GM discretion, you can change your previous path or influence to make them conform.
+
+[[module ListPages category="*" order="title" perPage="250" tags="path" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
 
 **Spirit Guide (Sp):** You possesse a spirit guide, an insubstantial phantom that speaks to your mind, watches over your, lends your its strength and wisdom, and offers your its help in contacting spirits and using spell-like abilities. The guide automatically grants your a single [[[guidance]]] spell effect whenever you enter a whirling trance (as described below); the bonus can be used at any time during the trance. At 4th level and every three levels thereafter, the competence bonus granted by the spirit’s [[[guidance]]] increases by 1 when applied to an attack roll, saving throw, or skill check to against one or more fey, outsiders, or undead, to a maximum of a +7 total bonus at 19th level.
 
