@@ -12,7 +12,7 @@ Evocation [camp, Gerana, positive energy, Toma Thule, Vestrivissia]
 
 Hallow makes a particular site, building, or structure a holy site. This has four major effects.
 
-* First, the site is warded by a [[[magic circle against outsiders]]] effect.
+* First, the site is warded by a [[[magic-circle]]] effect.
 * Second, the DC to resist positive channeled energy within this area gains a +4 sacred bonus and the DC to resist negative energy is reduced by 4. Spell resistance does not apply to this effect. This provision does not apply to the druid version of the spell.
 * Third, any dead body interred in a hallowed site cannot be turned into an undead creature.
 * Finally, you can fix a single spell effect to the hallowed site. The spell effect lasts for 1 year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting hallow again.
