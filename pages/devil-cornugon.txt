@@ -14,7 +14,7 @@ __Offense__
 **Melee** +1 [[[bane|angelbane]]] spiked chain +26/+26/+21 (2d6+11 plus stun), bite +19 (2d8+10), tail +19 (2d6+10 plus infernal wound) or 2 claws +24 (2d6+10), bite +24 (2d8+10), tail +24 (2d6+10 plus infernal wound)
 **Space** 10 ft.; **Reach** 10 ft.
 **Spell-Like Abilities** (CL 15th; caster check +21)
-At will—[[[dispel outsider]]], [[[magic circle against outsiders]]], [[[greater teleport]]], [[[persistent image]]] (Wd-DC 21)
+At will—[[[dispel outsider]]], [[[magic-circle]]], [[[greater teleport]]], [[[persistent image]]] (Wd-DC 21)
 3/day—[[[fireball]]] (R-DC 19), [[[lightning bolt]]] (R-DC 19)
 1/day—summon (level 6, 3 [[[devil-barbed|barbed devils]]], 35%)
 __Statistics__
