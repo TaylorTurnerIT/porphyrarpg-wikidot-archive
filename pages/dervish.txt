@@ -8,6 +8,10 @@ Dervishes enter meditative trances in the heat of battle, whirling with ecstatic
  The dervish’s class skills are [[[Acrobatics]]] (Dex), [[[Autohypnosis]]] (Wis), [[[Diplomacy]]] (Cha), [[[Intimidate]]] (Str/Cha), [[[Knowledge]]] (history) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (planes) (Int), [[[Knowledge]]] (religion) (Int), [[[Linguistics]]] (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Ride]]] (Dex), [[[Sense Motive]]] (Wis), and [[[Spellcraft]]] (Int).
 **Skill Ranks Per Level:** 4 + Int modifier.
 -----
+##purple|**Table: Dervish**##
+||~ Level||~ BAB||~ FS||~ RS||~ WS||~ Special||||||||~ Spell-Like Abilities Known||
+||||||||||||||~ ||~  1st ||~ 2nd||~  3rd||~ 4th||
+||1st ||+1 ||+0 ||+2 ||+0 ||Fast movement, path, spirit guide, trance covenant (least), whirling finesse, whirling trance|| —|| —|| —|| —||
 
 
 -----
