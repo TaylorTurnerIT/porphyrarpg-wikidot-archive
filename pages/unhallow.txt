@@ -11,7 +11,7 @@ Evocation [camp, negative energy]
 
 Unhallow makes a particular site, building, or structure an unholy site. This has three major effects.
 
-* First, the site or structure is guarded by a [[[magic circle against outsiders]]] (The Host) effect.
+* First, the site or structure is guarded by a [[[magic-circle]]] (The Host) effect.
 * Second, the DC to resist negative channeled energy within the spell’s area of effect gains a +4 sacred bonus and the DC to resist positive energy is reduced by 4. Spell Resistance does not apply to this effect. This provision does not apply to the druid version of the spell.
 * Finally, you may choose to fix a single spell effect to the unhallowed site. The spell effect lasts for 1 year and functions throughout the entire site, regardless of its normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures that share your faith or alignment, or creatures that adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting unhallow again.
 
