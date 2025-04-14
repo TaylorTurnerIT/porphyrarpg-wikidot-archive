@@ -134,3 +134,13 @@ If you study a haunt with this ability long enough to learn the strength and loc
 * **Touch the Infinite (Su):** You verge on oneness with something infinitely greater than yourself during your trance. You roll twice and takes the higher result on saving throws against individually targeted spells and abilities. You must be at least 16th level to select this trance power.
 * **Vast Detection (Su):** Your detect spirits spell-like ability extends to a 120-foot radius. You must be at least 13th level to choose this spirit boon.
 * **Whirling Awareness (Ex):** You can perceive in all directions equally well and cannot be flanked.
+
+**Greater Whirling Trance (Su):** At 11th level, your bonuses from your trance increase to +4 each.
+
+**Elusive (Ex):** At 12th level, you can move unimpeded through other creatures’ spaces and difficult terrain but must still end your movement in a legal square. Your movement still provokes attacks of opportunity. Th is ability counts as the [[[Nimble Moves]]] feats for the purpose of meeting prerequisites; if you already has those feats, you can replace them with other feats for which you meets the prerequisites.
+
+**Swift Whirling Trance (Ex):** At 14th level, you can begin a whirling trance as a swift action rather than a move action.
+
+**Transcendence (Ex):** At 18th level, you transcends your mortal form. You are thereafter an outsider with the native subtype or fey, whichever is more appropriate for your path. You gain damage reduction chosen from the following list, whichever is most appropriate for your path: 10/adamantine (for psychopomp paths), 10/mawine (for lawful paths), 10/cold iron (for fey paths), 10/hellstone (for good paths), 10/silver(for evil paths), 10/mercurial (for chaotic paths), 10/silver (for undead paths), or 5/porphyrite (for elemental or other paths).
+
+**Supernal Whirling Trance (Su):** At 20th level, you can tap into the cosmic ideal behind the patrons of your powers, allowing your to gain even more insight from your trances. The bonuses from your trance increase to +6 each. You can enter a trance as a free action.
