@@ -12,9 +12,9 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Angelic Choirs Influence]]]|| Any Archangel Faith||
 ||[[[Daemonic Oblivion Influence]]]|| [[[Destruction Domain]]], [[[Disease Domain]]], Any Daemonic Overlord||
 ||[[[Dark Hedonism Influence]]]|| [[[Charm Domain]]], [[[Pleasure Domain]]], Any Yakka Experiencer Faith||
-||[[[Dark Tapestry Influence]]]||Any Great Old One Cult||
-||[[[Deathly Fear Influence]]]|| [[[Cold Domain]]], [[[Death Domain]]], [[[Disease Domain]]], [[[Fear Domain]]]||
-||[[[Diabolical Influence]]]||Any Archdevil Faith||
+||[[[Dark Tapestry Influence]]]||[[[Void Domain]]], Any Great Old One Cult||
+||[[[Deathly Fear Influence]]]|| [[[Cold Domain]]], [[[Death Domain]]], [[[Disease Domain]]], [[[Fear Domain]]], [[[Undead Domain]]]||
+||[[[Diabolical Influence]]]||[[[Vermin Domain]]], Any Archdevil Faith||
 ||[[[Draconic Influence]]]||[[[Fate Domain]]], Any Draconic Faith||
 ||[[[Elysian Blessings Influence]]]|| [[[Dream Domain]]], [[[Pleasure Domain]]], [[[Wood Domain]]] ||
 ||[[[Enlightened Warrior Influence]]]|| [[[Chivalry Domain]]], [[[Courage Domain]]], [[[War Domain]]] ||
@@ -26,14 +26,14 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Legends Influence]]]|| [[[Art Domain]]], [[[Chivalry Domain]]], [[[Fate Domain]]] ||
 ||[[[Lifegiver Influence]]]||[[[Healing Domain]]]||
 ||[[[Lore Influence]]]|| [[[Artifice Domain]]], [[[Creation Domain]]], [[[Fate Domain]]], [[[Magic Domain]]] ||
-||[[[Natural Influence]]]||[[[Animal Domain]]], [[[Creation Domain]]], [[[Wood Domain]]]||
+||[[[Natural Influence]]]||[[[Animal Domain]]], [[[Creation Domain]]], [[[Vermin Domain]]], [[[Wood Domain]]]||
 ||[[[Nirvana Influence]]]|| [[[Pleasure Domain]]]||
 ||[[[Occult Influence]]]|| [[[Dream Domain]]], [[[Magic Domain]]]||
 ||[[[Primal Influence]]]|| [[[Art Domain]]] ||
-||[[[Qlippothic Redeemer Influence]]]|| ||
+||[[[Qlippothic Redeemer Influence]]]||[[[Void Domain]]] ||
 ||[[[Restless Souls Influence]]]|| [[[Death Domain]]]||
 ||[[[Sacred Duty Influence]]]|| [[[Artifice Domain]]], [[[Courage Domain]]], [[[Deism Domain]]]||
-||[[[Seelie Court Influence]]]|| [[[Art Domain]]]
+||[[[Seelie Court Influence]]]|| [[[Art Domain]]]||
 ||[[[Smokeborn Influence]]]||[[[Air Domain]]], [[[Elementalism Domain]]]||
 ||[[[Stony Silence Influence]]]|| [[[Earth Domain]]], [[[Elementalism Domain]]]||
 ||[[[Stormbound Influence]]]||[[[Air Domain]]], [[[Cold Domain]]], [[[Elementalism Domain]]], [[[Weather Domain]]]||
@@ -41,5 +41,5 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Transformative Influence]]]|| [[[Deism Domain]]]||
 ||[[[Trickery Influence]]]|| [[[Charm Domain]]]||
 ||[[[Unity Influence]]]|| [[[Community Domain]]]||
-||[[[Unseelie Court Influence]]]||
-||[[[Walking Dead Influence]]]|| [[[Death Domain]]]||
+||[[[Unseelie Court Influence]]]||[[[Vermin Domain]]]||
+||[[[Walking Dead Influence]]]|| [[[Death Domain]]], [[[Undead Domain]]]||
