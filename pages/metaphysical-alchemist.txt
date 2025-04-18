@@ -1,0 +1,15 @@
+title:Metaphysical Alchemist
+**Metaphysical Alchemist (Alchemist)**
+ Metaphysical alchemists use insights gleaned from spirits to advance toward enlightenment or augment themselves spiritually.  Their alchemical products help them biologically unlock the forgotten doorways in the mind that once could engage in congress with things beyond the mortal senses.
+
+**Skills:** At 1st level, you add [[[Knowledge]]] (religion, planes) to your list of class skills and removes [[[Disable Device]]] and [[[Sleight of Hand]]] from your list of class skills. 
+
+**Spirit Boons (Int):** At 1st level, you gain a spirit boon as the [[[covenant mage]]] class feature. You gain another at 3rd, 7th, 11th, 15th, and 19th level. Treat your metaphysical alchemist level as your covenant mage level (including to determine whether you qualifies for adept, intermediate, advanced, and transcendental boons), and use your Intelligence modifier to calculate any save DCs (instead of Charisma). You must meet the prerequisites to gain a spirit boon. A metaphysical alchemist cannot gain spirit boons that affect spell-like abilities, Psychic Shackles, or Soul Poppet. This ability replaces the bomb class feature.
+
+**Spirit Guide (Sp):** At 1st level, you gain a [[[covenant-mage|spirit guide]]]. However, the spirit guide does not grant the [[[guidance]]] spell effect.
+
+**Detect Spirits (Sp):** At 2nd level, you gain the detect spirits class feature of the [[[covenant mage]]]. Treat your metaphysical alchemist level as your covenant mage level. This ability replaces poison resistance +2 and the competence bonus to create alchemical items using [[[Profession]]] (alchemist).
+
+**Magic Circle against Spirits (Sp):** At 4th level, you gain the magic circle against spirits class feature of the [[[covenant mage]]]. Treat your metaphysical alchemist level as your covenant mage level. This ability replaces poison resistance +4 and +6.
+
+**Quell Spirits (Sp; Int):** At 6th level, you gain the quell spirits class feature of the [[[covenant mage]]]. Treat your metaphysical alchemist level as your covenant mage level. However, a metaphysical alchemist uses your Intelligence modifier to calculate the Will save DC (instead of Charisma). This ability replaces swift poisoning and poison immunity.
