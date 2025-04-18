@@ -8,7 +8,7 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 
 ||~  Covenant||~ Domain||
 ||[[[Abyssal Hordes Influence]]]|| [[[Destruction Domain]]], [[[War Domain]]], Any Demon Lord faith ||
-||[[[Ancestors Influence]]]||[[[Artifice Domain]]], [[[Community Domain]]]||
+||[[[Ancestors Influence]]]||[[[Artifice Domain]]], [[[Community Domain]]], [[[Nobility Domain]]]||
 ||[[[Angelic Choirs Influence]]]|| [[[Sun Domain]]], Any Archangel Faith||
 ||[[[Daemonic Oblivion Influence]]]|| [[[Destruction Domain]]], [[[Disease Domain]]], Any Daemonic Overlord||
 ||[[[Dark Hedonism Influence]]]|| [[[Charm Domain]]], [[[Feline Domain]]], [[[Pleasure Domain]]], Any Yakka Experiencer Faith||
@@ -18,17 +18,17 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Draconic Influence]]]||[[[Fate Domain]]], [[[Scalykind Domain]]], Any Draconic Faith||
 ||[[[Elysian Blessings Influence]]]|| [[[Dream Domain]]], [[[Feline Domain]]], [[[Pleasure Domain]]], [[[Wood Domain]]] ||
 ||[[[Enlightened Warrior Influence]]]|| [[[Chivalry Domain]]], [[[Courage Domain]]], [[[Strength Domain]]], [[[Sun Domain]]], [[[War Domain]]] ||
-||[[[Eternal Order Influence]]]|| [[[Chivalry Domain]]], [[[Earth Domain]]], [[[Glory Domain]]], [[[Retribution Domain]]] ||
-||[[[Faith Slayer Influence]]]|| [[[Destruction Domain]]], [[[War Domain]]]||
-||[[[Fathomless Influence]]] ||[[[Cold Domain]]], [[[Elementalism Domain]]], [[[Water Domain]]] ||
+||[[[Eternal Order Influence]]]|| [[[Chivalry Domain]]], [[[Earth Domain]]], [[[Glory Domain]]], [[[Metal Domain]]], [[[Retribution Domain]]] ||
+||[[[Faith Slayer Influence]]]|| [[[Destruction Domain]]], [[[Night Domain]]], [[[Porphyran Domain]]], [[[War Domain]]]||
+||[[[Fathomless Influence]]] ||[[[Cold Domain]]], [[[Elementalism Domain]]], [[[Night Domain]]], [[[Water Domain]]] ||
 ||[[[Heavenly Hosts Influence]]]|| [[[Courage Domain]]], [[[Glory Domain]]], [[[Healing Domain]]], [[[Sun Domain]]]||
-||[[[Kyton Enlightenment Influence]]]||[[[Fear Domain]]], [[[Retribution Domain]]] ||
-||[[[Legends Influence]]]|| [[[Art Domain]]], [[[Chivalry Domain]]], [[[Fate Domain]]], [[[Strength Domain]]] ||
+||[[[Kyton Enlightenment Influence]]]||[[[Fear Domain]]], [[[Night Domain]]], [[[Retribution Domain]]] ||
+||[[[Legends Influence]]]|| [[[Art Domain]]], [[[Chivalry Domain]]], [[[Fate Domain]]], [[[Nobility Domain]]], [[[Strength Domain]]] ||
 ||[[[Lifegiver Influence]]]||[[[Healing Domain]]], [[[Luck Domain]]]||
 ||[[[Lore Influence]]]|| [[[Artifice Domain]]], [[[Creation Domain]]], [[[Fate Domain]]], [[[Magic Domain]]], [[[Rune Domain]]] ||
-||[[[Natural Influence]]]||[[[Animal Domain]]], [[[Creation Domain]]], [[[Feline Domain]]], [[[Scalykind Domain]]], [[[Sun Domain]]], [[[Vermin Domain]]], [[[Wood Domain]]]||
-||[[[Nirvana Influence]]]|| [[[Pleasure Domain]]]||
-||[[[Occult Influence]]]|| [[[Dream Domain]]], [[[Magic Domain]]], [[[Rune Domain]]]||
+||[[[Natural Influence]]]||[[[Animal Domain]]], [[[Creation Domain]]], [[[Feline Domain]]], [[[Metal Domain]]], [[[Plant Domain]]], [[[Scalykind Domain]]], [[[Sun Domain]]], [[[Vermin Domain]]], [[[Wood Domain]]]||
+||[[[Nirvana Influence]]]||[[[Mind Domain]]], [[[NewGod Domain]]], [[[Pleasure Domain]]], [[[Plant Domain]]]||
+||[[[Occult Influence]]]|| [[[Dream Domain]]], [[[Magic Domain]]], [[[Mind Domain]]], [[[Rune Domain]]]||
 ||[[[Primal Influence]]]|| [[[Art Domain]]], [[[Liberation Domain]]], [[[Madness Domain]]], [[[Strength Domain]]] ||
 ||[[[Qlippothic Redeemer Influence]]]||[[[Healing Domain]]], [[[Trickery Domain]]], [[[Void Domain]]] ||
 ||[[[Restless Souls Influence]]]|| [[[Death Domain]]], [[[Repose Domain]]]||
