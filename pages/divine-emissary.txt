@@ -10,34 +10,34 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Abyssal Hordes Influence]]]|| [[[Destruction Domain]]], [[[War Domain]]], Any Demon Lord faith ||
 ||[[[Ancestors Influence]]]||[[[Artifice Domain]]], [[[Community Domain]]]||
 ||[[[Angelic Choirs Influence]]]|| Any Archangel Faith||
-||[[[Daemonic Oblivion Influence]]]|| [[[Destruction Domain]]], Any Daemonic Overlord||
+||[[[Daemonic Oblivion Influence]]]|| [[[Destruction Domain]]], [[[Disease Domain]]], Any Daemonic Overlord||
 ||[[[Dark Hedonism Influence]]]|| [[[Charm Domain]]], [[[Pleasure Domain]]], Any Yakka Experiencer Faith||
-||[[[Dark Tapestry Influence]]]||Any Great Old One Cult]]]||
-||[[[Deathly Fear Influence]]]|| [[[Cold Domain]]], [[[Death Domain]]]||
+||[[[Dark Tapestry Influence]]]||Any Great Old One Cult||
+||[[[Deathly Fear Influence]]]|| [[[Cold Domain]]], [[[Death Domain]]], [[[Disease Domain]]], [[[Fear Domain]]]||
 ||[[[Diabolical Influence]]]||Any Archdevil Faith||
-||[[[Draconic Influence]]]||Any Draconic Faith||
-||[[[Elysian Blessings Influence]]]|| [[[Pleasure Domain]]], [[[Wood Domain]]] ||
+||[[[Draconic Influence]]]||[[[Fate Domain]]], Any Draconic Faith||
+||[[[Elysian Blessings Influence]]]|| [[[Dream Domain]]], [[[Pleasure Domain]]], [[[Wood Domain]]] ||
 ||[[[Enlightened Warrior Influence]]]|| [[[Chivalry Domain]]], [[[Courage Domain]]], [[[War Domain]]] ||
 ||[[[Eternal Order Influence]]]|| [[[Chivalry Domain]]], [[[Earth Domain]]] ||
 ||[[[Faith Slayer Influence]]]|| [[[Destruction Domain]]], [[[War Domain]]]||
-||[[[Fathomless Influence]]] ||[[[Cold Domain]]], [[[Water Domain]]] ||
+||[[[Fathomless Influence]]] ||[[[Cold Domain]]], [[[Elementalism Domain]]], [[[Water Domain]]] ||
 ||[[[Heavenly Hosts Influence]]]|| [[[Courage Domain]]]||
-||[[[Kyton Enlightenment Influence]]]|| ||
-||[[[Legends Influence]]]|| [[[Art Domain]]], [[[Chivalry Domain]]] ||
+||[[[Kyton Enlightenment Influence]]]||[[[Fear Domain]]] ||
+||[[[Legends Influence]]]|| [[[Art Domain]]], [[[Chivalry Domain]]], [[[Fate Domain]]] ||
 ||[[[Lifegiver Influence]]]||[[[Healing Domain]]]||
-||[[[Lore Influence]]]|| [[[Artifice Domain]]], [[[Creation Domain]]], [[[Magic Domain]]] ||
+||[[[Lore Influence]]]|| [[[Artifice Domain]]], [[[Creation Domain]]], [[[Fate Domain]]], [[[Magic Domain]]] ||
 ||[[[Natural Influence]]]||[[[Animal Domain]]], [[[Creation Domain]]], [[[Wood Domain]]]||
 ||[[[Nirvana Influence]]]|| [[[Pleasure Domain]]]||
-||[[[Occult Influence]]]|| [[[Magic Domain]]]||
+||[[[Occult Influence]]]|| [[[Dream Domain]]], [[[Magic Domain]]]||
 ||[[[Primal Influence]]]|| [[[Art Domain]]] ||
 ||[[[Qlippothic Redeemer Influence]]]|| ||
 ||[[[Restless Souls Influence]]]|| [[[Death Domain]]]||
 ||[[[Sacred Duty Influence]]]|| [[[Artifice Domain]]], [[[Courage Domain]]], [[[Deism Domain]]]||
 ||[[[Seelie Court Influence]]]|| [[[Art Domain]]]
-||[[[Smokeborn Influence]]]||[[[Air Domain]]] ||
-||[[[Stony Silence Influence]]]|| [[[Earth Domain]]]||
-||[[[Stormbound Influence]]]||[[[Air Domain]]], [[[Cold Domain]]], [[[Weather Domain]]]||
-||[[[Time Influence]]]|| ||
+||[[[Smokeborn Influence]]]||[[[Air Domain]]], [[[Elementalism Domain]]]||
+||[[[Stony Silence Influence]]]|| [[[Earth Domain]]], [[[Elementalism Domain]]]||
+||[[[Stormbound Influence]]]||[[[Air Domain]]], [[[Cold Domain]]], [[[Elementalism Domain]]], [[[Weather Domain]]]||
+||[[[Time Influence]]]||[[[Fate Domain]]] ||
 ||[[[Transformative Influence]]]|| [[[Deism Domain]]]||
 ||[[[Trickery Influence]]]|| [[[Charm Domain]]]||
 ||[[[Unity Influence]]]|| [[[Community Domain]]]||
