@@ -37,9 +37,11 @@ Divine emissaries are rare clerics blessed with a connection to your god’s div
 ||[[[Smokeborn Influence]]]||[[[Air Domain]]], [[[Elementalism Domain]]], [[[Fire Domain]]]||
 ||[[[Stony Silence Influence]]]|| [[[Earth Domain]]], [[[Elementalism Domain]]]||
 ||[[[Stormbound Influence]]]||[[[Air Domain]]], [[[Cold Domain]]], [[[Elementalism Domain]]], [[[Weather Domain]]]||
-||[[[Time Influence]]]||[[[Fate Domain]]], [[[Time Domain]]], [[[Travel Domain]]] ||
-||[[[Transformative Influence]]]|| [[[Deism Domain]]], [[[Trickery Domain]]]||
+||[[[Time Influence]]]||[[[Fate Domain]]], [[[Time Domain]]], [[[Travel Domain]]], [[[Wealth Domain]]] ||
+||[[[Transformative Influence]]]|| [[[Deism Domain]]], [[[Trickery Domain]]], [[[Renewal Domain]]]||
 ||[[[Trickery Influence]]]|| [[[Charm Domain]]], [[[Luck Domain]]], [[[Trickery Domain]]]||
-||[[[Unity Influence]]]|| [[[Community Domain]]], [[[Sun Domain]]]||
+||[[[Unity Influence]]]|| [[[Community Domain]]], [[[Sun Domain]]], [[[Wealth Domain]]]||
 ||[[[Unseelie Court Influence]]]||[[[Trickery Domain]]], [[[Vermin Domain]]]||
 ||[[[Walking Dead Influence]]]|| [[[Death Domain]]], [[[Undead Domain]]]||
+
+This ability replaces the channel energy dice gained at 1st, 5th, 9th, 13th, and 17th levels. At 1st level, you can use channel energy only for this purpose; you gain the ability to channel positive or negative energy at 3rd level (1d6 at 3rd level, 2d6 at 7th, 3d6 at 11th, 4d6 at 15th, and 5d6 at 19th).
