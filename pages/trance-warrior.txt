@@ -1,0 +1,17 @@
+title:Trance Warrior
+**Trance Warrior (Barbarian)**
+Barbarians with a mystical conviction often find the path of the trance warrior to best suit their understanding of the world. These warriors eschew the more violent tendencies of their kin, instead entering periods of combat meditation empowered by the spirits they venerate. Note that trance warriors are rarely found in isolation; they come from societies with classes that have archetypes from this book.
+
+**Skills:** At 1st level, you add [[[Knowledge]]] (planes or religion) skill to your list of class skills, if the chosen influence relates to outsiders (planes) or undead (religion).
+
+**Battle Trance (Su):** Rather than succumbing to the inherent rage that normally enhances barbarians, trance warriors tap into a deep, communal and primal force that provides them with mystical combat prowess. At 1st level, you gain the ability to enter a battle trance. This includes the ability to use trance spell-like abilities once per trance. Treat your trance warrior level as your covenant mage level. Unlike trance, battle trance gives a +2 insight bonus to Strength and Charisma, and +4 insight bonus to Constitution instead of the usual bonuses. However, you do not gain trance covenants while in a trance. While you do not gain any trance covenants while in battle trance, you may make permanent covenants for those from your influence as though you were a [[[covenant mage]]] (that is, you does not need to gain Covenant Supplicant feats to gain them, but must still pay for offerings); add your trance warrior levels to your covenant mage level, if any, to determine your covenant mage level for access to these covenants. This ability replaces damage reduction, rage, indomitable will, tireless rage, and the rage powers gained at 4th, 10th, and 16th levels. 
+
+**Influence (Su):** At 1st level, you gain a [[[covenant mage]]] influence. Treat your trance warrior level as your covenant mage level. You gain a bonus language, and at 20th level gain that influence’s fundamental influence ability. If you have levels in another class that also has the influence or path ability, the influence must be the same for all such classes.
+
+**Spirit Guide (Sp):** At 1st level, you gain a spirit guide as a covenant mage of your trance warrior level. You can use the guidance spell-like ability—with improved effectiveness against spirits—every time you enters a battle trance.
+
+**Rage Powers (Ex):** Trance warriors can use rage powers while in battle trance, as though raging. At 2nd level, you must choose one of the totem rage power chains, such as beast totem or chaos totem. You must complete that rage power chain at the earliest opportunity. A trance warrior cannot gain the Improved Damage Reduction or Superstition rage powers.
+
+**Greater Battle Trance (Su):** At 11th level, the trance warrior’s ability score bonuses from your battle trance increase to +4 for both Strength and Charisma, and +6 to Constitution. As long as you maintains battle trance, you gain fast healing 1. This ability replaces greater rage.
+
+**Supernal Battle Trance (Su):** At 20th level, the trance warrior can tap into the cosmic ideal behind the patrons of your powers, allowing your to gain even more insight from your battle trances. The ability score bonuses from your battle trance increase to +6 for both Strength and Charisma, and +8 to Constitution. Your fast healing in battle trance increases to 3. This ability replaces mighty rage.
