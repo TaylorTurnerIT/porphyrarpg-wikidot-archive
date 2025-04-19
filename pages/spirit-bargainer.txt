@@ -1,0 +1,30 @@
+title:Spirit Bargainer
+**Spirit Bargainer (Shaman)**
+ These shamans are touched by interested spirits much like covenant mages, and can bring themselves even closer to the spirit world than most shamans.
+
+**Spirit Influence (Su):** Your spirit is linked to a [[[covenant mage]]] influence that suits your chosen spirit, as indicated on the following list. Your spirit animal permanently gains the least and minor covenants for that influence instead of your spirit’s usual spirit animal benefit. At 12th level, the spirit animal gains the major covenant for that influence. At 18th level, the spirit animal gains the greater covenant for that influence. This ability alters spirit animal and replaces the hexes gained at 12th and 18th levels.
+
+**Ancestors:** Ancestors, enlightened warrior, restless souls, unity.
+**Battle:** Abyssal hordes, angelic choirs, daemonic oblivion, diabolical, enlightened warrior, eternal order, faith slayer, heavenly hosts, primal chaos.
+**Bones:** Abyssal hordes, daemonic oblivion, deathly fear, diabolical, faith slayer, kyton enlightenment, restless souls, walking dead.
+**Dark Tapestry:** Dark tapestry, deathly fear.
+**Flame:** Smokeborn.
+**Heavens:** Angelic choirs, Elysian blessings, heavenly hosts, qlippothic redeemer, trickery, unseelie court.
+**Life:** Angelic choirs, dark hedonism, Elysian blessings, heavenly hosts, kyton enlightenment, lifegiver, nirvana, sacred duty, seelie court.
+**Lore:** Dark hedonism, diabolical, draconic, enlightened warrior, lore, occult, trickery, unity.
+**Mammoth:** Natural.
+**Nature:** Draconic, natural, nirvana, seelie court, transformative, unseelie court.
+**Slums:** Trickery.
+**Stone:** Stony silence.
+**Waves:** Fathomless.
+**Wind:** Stormbound.
+**Wood:** Natural, seelie court, unseelie court.
+
+**Spirit Influence Covenants (Su):** At 8th level, you can concentrate as a standard action to transfer any number of its covenants to the shaman for as long as it concentrates and remains within 30 feet of the shaman. This ability replaces the hex gained at 8th level. 
+-----
+**Shaman Hexes**
+The following hexes can be chosen by any shaman who meets the prerequisites.
+
+**Spirit Animal Boon (Su/Sp):** You can gain a covenant mage spirit boon from your spirit animal. You gain the benefits of that spirit boon as if you were a covenant mage of half your shaman level; this does not allow your to select adept, intermediate, advanced, or transcendental spirit boons. If the boon would cause your spirit guide to be unavailable, instead your spirit animal must concentrate for the duration while remaining within 30 feet of the shaman.
+
+**Spirit Covenant (Su):** You gain a least or minor covenant appropriate to your spirit (generally using the ephemeral patronage rules) as if you had either Least Covenant Supplicant or Minor Covenant Supplicant. You must meet the prerequisites for the chosen feat (including paying for the purification ritual). You must have a spirit to choose this hex.
