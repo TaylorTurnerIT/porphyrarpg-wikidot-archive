@@ -1,0 +1,23 @@
+title:Animist Druid
+**Animist Druid (Druid)**
+Animist druids mediate between the spirits of nature as much as they work with its physical components. Some druids respect nature in an even more primal fashion than what’s presented before them. These intrepid and devout wardens delve into the immaterial ether to understand the forces behind the world, allowing them to show their piety for the natural order of the world. Animist druids and animist rangers will be from the same culture, and are usually allies (unless alignments differ too greatly).
+
+**Influence:** As a standard action, you can gain trance covenants as if you were a [[[covenant mage]]] in a trance. You gain no ability bonus or other benefit of trance. You can dismiss these trance covenants as a free action.”You gain a bonus language, and at 20th level gain that influence’s fundamental ability. If an animist druid has levels in another class that also has the influence ability, the influence must be the same for all such classes (although it need not be the [[[Natural influence]]]).
+
+**Influence Covenants:** For a limited time per day, you can use influence covenants as though in a trance. You can use these covenants for 4 + your Charisma modifier rounds per day at 1st-level, plus an additional 2 rounds per level you gain after 1st. This ability replaces nature sense.
+
+**Animist Druid Spellcasting:** You lose the ability to spontaneously cast spells and also lose one spell per day of each spell level. If this would leave 0 spells per day at a particular spell level, you may still be able to cast a spell of that level if your Wisdom score is high enough to grant bonus spells. However, you gain one use per day of your influence spell-like abilities; this is in addition to any spells you may cast. The influence spell-like abilities use your Wisdom modifier to set any save DCs of these spell-like abilities, instead of Charisma. 
+
+   In addition to the spells gained by druids as they gain levels, you may add all divination spells to your spell list. 
+
+**Spirit Guide (Sp):** At 1st level, you gain a spirit guide as a [[[covenant mage]]]. Treat your animist druid level as your covenant mage level. You can use the [[[guidance]]] spell-like ability—with improved effectiveness against spirits—thrice per day as a swift action. This ability replaces nature bond.
+
+**Detect Spirits (Sp):** At 2nd level, an animist druid gain the detect spirits ability as a [[[covenant mage]]] of your animist druid level. This ability replaces wild empathy.
+
+**Seance:** At 3rd level, you gain the ability to perform a [[[covanent-mage|séance]]]. Treat your animist druid level as your covenant mage level. However, you use your Wisdom modifier to calculate the Will save DC (instead of Charisma). A spirit that does not depart on good terms with your inflicts Wisdom damage equal to 1d4 + the spirit’s Wisdom modifier. If you also has levels of covenant mage, add your animist druid levels – 2 to your covenant mage levels to determine the effectiveness of your séance ability. This ability replaces trackless step. 
+
+**Magic Circle Against Spirits (Sp):** At 4th level, you gain the magic circle against spirits ability as a [[[covenant mage]]] of your druid level. This ability replaces wild shape.
+
+**Quell Spirits (Sp):** At 6th level, you gain the quell spirits ability of a [[[covenant mage]]] of your druid level. You use your Wisdom modifier to calculate the Will save DC (instead of Charisma). This ability replaces spontaneous spellcasting.
+
+**Expel Spirits (Sp):** At 9th level, you gain the expel spirits class feature of a [[[covenant mage]]] of your druid level. You use your Wisdom modifier to calculate the Will save DC (instead of Charisma). This ability replaces venom immunity.
