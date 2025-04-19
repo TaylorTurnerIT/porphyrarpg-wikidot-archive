@@ -1,0 +1,19 @@
+title:Death Negotiator
+**Death Negotiator (Spiritualist)**
+When spiritualists bond with phantoms that have spent a long time apart from the afterlife, sometimes the phantoms carry potent and strange death-tinged energies that they can trade to the spiritualist in exchange for a closer link to the mortal world. These spiritualists can form long-lasting magical covenants with their phantoms.
+
+**Covenant Bonded Manifestation (Su):** At 3rd level, you gain a least covenant with your phantom as your patron spirit without taking a feat or performing a purification ritual. The phantom can grant covenants as if it were an undead creature as well its actual type. You gain the benefit of the covenant only while using the ectoplasmic bonded manifestation ability, instead of the usual benefits for ectoplasmic bonded manifestation. At any time, you can sacrifice 10 hit points from your maximum in a 1-hour ritual to make the covenant permanent; if you do so, the phantom’s maximum hit points increase by 5.
+
+   At 8th level, you gain another least or minor covenant in this way; making it permanent costs 20 hit points and increases the phantom’s maximum hit points by 10. Sacrifices for multiple permanent covenants stack.
+
+   At 13th level, you gain another least, minor, or major covenant in this way; making it permanent costs 40 hit points and increases the phantom’s maximum hit points by 20.
+
+   At 18th level, you gain another least, minor, major, or greater covenant in this way; making a greater covenant permanent this way costs 60 hit points and increases the phantom’s maximum hit points by 30.
+
+   At 20th level, you gain another least, minor, major, greater, or superior covenant in this way and the phantom’s Hit Dice are treated as 2 higher for the purpose of covenant patronage; making a superior covenant permanent this way costs 80 hit points and increases the phantom’s maximum hit points by 40.
+
+This alters ectoplasmic bonded manifestation and replaces empowered consciousness.
+
+**Phantom Boon (Su/Sp):** At 4th level, your phantom gain a spirit boon as if it were a covenant mage of a level equal to its Hit Dice. Use its statistics, not yours, to determine the effects of the boon. If the phantom is confined to your consciousness, you can activate the spirit boon. Any spirit boon that would occupy a spirit guide instead makes the phantom’s benefits unavailable to you for the same duration. If the phantom is manifested, it can activate the spirit boon itself but you cannot. If the boon would occupy a spirit guide, instead the manifested phantom must spend a standard action concentrating to maintain the effect each round for the same duration. This replaces bonded senses and spiritual interference.
+
+**Deal with Death (Su):** At 12th level, you can bargain with death itself. When you would die for any reason, you can trade a bit of life-force in exchange for time to grow your soul even stronger, and thus a more tantalizing prize for death. You suffer a permanent negative level and returns to a number of hit points equal to your character level. You can negotiate to make the negative level temporary (Fortitude save DC 10 + death negotiator level) with a successful [[[Deception]]] or [[[Diplomacy]]] check against DC 15 + death negotiator’s character level. This negotiation does not require an action or the ability to speak—your immortal soul makes your case directly and instantaneously. If raise dead would not be sufficient to revive you from this death, you suffers a –4 penalty on this skill check. Once you avoid death this way, you cannot do so again until you gain a character level. This ability replaces greater spiritual interference. You can gamble with death to negate the negative level with a successful [[[Profession]]] (gambler) check against the same DC; if the check fails, you instead gain an additional negative levels.
