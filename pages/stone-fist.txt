@@ -9,3 +9,10 @@ Transmutation [earth]
 **Duration** 1 minute/level (D)
 
 This spell transforms your hands into living stone. While this spell is in effect, your unarmed strikes do not provoke attacks of opportunity and deal 1d6 points of lethal bludgeoning damage (1d4 if you are Small). In addition, your unarmed strikes ignore the hardness of any object with a hardness less than 8.
+-----
+**Stone Fist [Least]**
+ Your patron infuses your hands with the essence of stone.
+
+**Benefit:** Similar to the spell [[[stone fist]]], this covenant transforms your hands into living stone. Your unarmed strikes do not provoke attacks of opportunity and deal 1d6 points of lethal bludgeoning damage (1d4 if you are Small). In addition, your unarmed strikes ignore the hardness of any object with a hardness less than 8. This covenant also grants you a +2 bonus on combat maneuver checks to bull rush or trip with your unarmed strikes. If your natural weapons normally deal more damage, this covenant instead grants a +2 enhancement bonus to weapon damage with your natural weapons. You can end or resume this effect as a standard action. [[[Stone to flesh deactivates this covenant. Should you be the target of [[[transmute rock to mud]]], the covenant is immediately deactivated and you take 4d6 points of damage.
+
+**Patron Requirements:** Earth subtype, 2 HD, Int 6.
