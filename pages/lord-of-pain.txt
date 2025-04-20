@@ -1,0 +1,7 @@
+title:Lord Of Pain
+**Lord of Pain [Superior]**
+Your patron invests you with a superior version of its abilities to inflict pain.
+
+**Benefit:** As a free action once per round, you can momentarily transform yourself into a termagant kyton of your size. All creatures who can see you from within 30 feet are exposed to your gaze attack and must succeed at a Will saving throw to negate its effects. A creature that succumbs to your gaze while you are transformed becomes [[[nauseated]]] for 1d4 rounds as its mind attempts to comprehend the horrors it has witnessed. If you have this ability and unnerving gaze, the latter is subsumed into this ability (that is, the creature does not become [[[shaken]]] as well) but the gaze has a radius of 40 feet. You are immune to nonlethal damage and pain effects. While in a trance, any creature struck by your melee attacks (whether natural or manufactured) must make a Fortitude save (DC 10 + 1/2 patron’s HD + patron Constitution modifier) or become staggered until the end of your next turn; the duration does not stack.
+
+**Patron Requirements:** Kyton, 17 HD.
