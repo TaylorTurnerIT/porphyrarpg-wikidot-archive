@@ -6,6 +6,27 @@ Nearly all cultures tell of mortals who make costly bargains to obtain the aid o
 > Also unless noted otherwise, the save DC of each ability is equal to 10 + 1/2 patron’s Hit Dice + patron’s Charisma modifier. 
 The caster level of covenant abilities that emulate spells is equal to the patron’s caster level for spell-like abilities (or its Hit Dice, if it has no spell-like abilities). However, because a covenant relies on a distant spirit’s power to maintain, the mortal can have only one instance of any noninstantaneous, nonpermanent ability active at one time. A new use of the ability ends any previous ability you has active. Abilities that are permanent until triggered as limited in this fashion: one ability at a time, even if it has not yet triggered. 
 
+**Covenant Mages and Dervishes:** Covenant mages, dervishes, and characters using some of the archetypes in this book gain covenants temporarily, without contacting a patron. A covenant mage’s trance and your whirling trance each allows a character to use your statistics in place of the patron’s, if they are higher. They need not use the rest of the rules described here unless they wish to gain those covenants permanently or using a patron’s statistics and can simply use the covenants as described on the list of covenants.
+
+**Cost:** Entering into a covenant is a two-step process. Any mortal (referred to as “the supplicant” below) can enter into a covenant if you can take the appropriate feat and provide the required components. No spellcasting ability is required. First, the supplicant must purify himself in a special ceremony and take the appropriate [[[Covenant Supplicant]]] feat. Alternatively, a covenant mage or dervish can also enter into a covenant without taking a feat, but can only select a trance covenant without a feat and purification ritual.
+
+Second, whether or not the supplicant is using a feat, the supplicant must make a ritual offering (most commonly of wealth) to the patron of the covenant The offering normally takes the form of gold and treasure of a useful or symbolic sort with a minimum total market price.  
+
+The offering ritual takes 1 hour to perform. The offering required is based upon the grade of the covenant, as indicated below. If the patron is offering the covenant as part of a spell or bargain with a gp cost, such as [[[lesser planar ally]]], subtract the cost of the spell or bargain from the offering required by the covenant (but not from the cost of the purification ceremony required to take the feat).
+* **Least:** 250 gp per Hit Die of the patron (ex: art, coins, rare spices, potions, minor scrolls).
+* **Minor:** 500 gp per patron HD (ex: art, uncommon jewels, minor wands, major scrolls).
+* **Major:** 1,000 gp per patron HD (ex: rare jewels, minor permanent magic items).
+* **Greater:** 2,000 gp per patron HD (ex: exquisite non-magical treasures, medium magic items).
+* **Superior:** 4,000 gp per patron HD (ex: major magic items).
+
+Note that negotiating a covenant can happen long before the costs are paid, even if the supplicant doesn’t yet have a [[[Covenant Supplicant]]] feat. The supplicant gain the benefits as soon as the costs are paid, even if that is significantly after the spirit has departed. The magic of the offering ritual transports any payment to the patron spirit.
+
+   Below is a table adding up the total expenditure a character must make to perform a purification ritual (as noted in the individual [[[Covenant Supplicant]]] feats) and make an offering to a patron of the listed Hit Dice (as noted above). Covenant mages and dervishes need not perform a purification ritual or offering to access their trance covenants during a trance, and need pay only the offering to a patron spirit (and not the purification ritual) to get the full version of a trance covenant.
+
+**Table:** Total Covenant Costs
+||~ Patron HD||||||||||||~ Covenant Grade||
+||~ ||~ Least (gp)||~ Minor (gp)||~ Major (gp)||~ Greater (gp)||~ Superior (gp)||
+
 
 [[module ListPages category="*" order="title" perPage="250" tags="covanent" separate="no"]]
 * [[[%%name%%|%%title%%]]]
