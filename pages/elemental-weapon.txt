@@ -1,0 +1,16 @@
+title:Elemental Weapon
+**Elemental Weapon [Least]**
+ Your patron teaches you to attack with its element.
+
+**Benefit:** Choose an energy type from the list below for a subtype of your patron.
+
+* **Air subtype:** electricity.
+* **Earth subtype:** acid.
+* **Fire subtype:** fire.
+* **Metal subtype:** sonic
+* **Water subtype:** cold.
+* **Wood subtype:** radiant
+
+Your melee and ranged weapon attacks deal 1d4 points of damage of that energy type. At 5 patron HD, the damage increases to 1d6. At 9 patron HD, the damage increases to 1d8. This damage does not stack with that dealt by the [[[flaming]]], [[[frost]]], [[[shocking]]], or similar weapon abilities.
+
+**Patron Requirements:** Air, earth, fire, metal, water, or wood subtype; 2 HD; Int 6.
