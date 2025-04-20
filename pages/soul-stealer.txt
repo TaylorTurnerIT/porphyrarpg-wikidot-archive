@@ -1,0 +1,7 @@
+title:Soul Stealer
+**Soul Stealer [Major]**
+Your patron teaches you to steal bits of your enemies’ souls.
+
+**Benefit:** The first time each round that you hit with a natural or manufactured melee weapon, you can inflict a temporary negative level on your target. If the attack was a critical hit, you instead bestow two negative levels. When you inflict a negative level this way, you gain 5 temporary hit points that last for 1 hour (or 10, if you inflicted two with a critical hit). Every 24 hours thereafter, the victim can attempt a Fortitude saving throw (DC 10 + 1/2 patron HD + patron’s Charisma modifier). Success on this saving throw removes the negative level.
+
+**Patron Requirements:** Undead or outsider, 8 HD, Int 6, energy drain ability.
