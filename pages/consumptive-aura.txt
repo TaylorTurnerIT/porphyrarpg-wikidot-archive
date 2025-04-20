@@ -1,0 +1,7 @@
+title:Consumptive Aura
+**Consumptive Aura [Greater]**
+ Your patron grants you the power of causing hunger.
+
+**Benefit:** You radiate an aura of hunger to a radius of 20 feet. Every round a creature begins its turn within this aura, it must succeed on a Fortitude saving throw (DC 10 + 1/2 patron HD + patron Charisma modifier) or take 1d6 points of nonlethal damage and become fatigued from extreme hunger. If your patron has at least 17 Hit Dice, your melee weapon attacks deal an additional 1d6 points of nonlethal damage as you cause sudden pangs of horrific hunger to your foes. Creatures that do not need to eat are immune to both these effects. The effects of multiple consumptive auras do not stack; only the aura with the highest DC has any effect.
+
+**Patron Requirements:** 13 HD and one of the following: daemon serving the Horseman of Famine, evil fey, or outsider with the time subtype.
