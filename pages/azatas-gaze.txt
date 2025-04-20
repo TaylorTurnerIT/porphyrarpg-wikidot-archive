@@ -1,0 +1,7 @@
+title:Azata's Gaze
+**Azata’s Gaze [Greater]**
+Your patron gazes into your soul, instilling you with the power to slay evil foes.
+
+**Benefit:** The Horde creatures of 5 HD or fewer within 30 feet of you that meet your gaze must succeed at a Will saving throw (DC 10 + 1/2 patron’s HD + patron’s Charisma modifier) or die; a target that successfully saves is instead shaken for 2d10 rounds. Nonevil creatures, and The Horde creatures with more than 5 HD, must succeed on a Will save or be shaken for 2d10 rounds; a successful save negates. If your patron has at least 17 Hit Dice, range increases to 60 feet. Multiple failed saving throws prolongs the duration but does not worsen the fear condition.
+
+**Patron Requirements:** Azata, 13 HD.
