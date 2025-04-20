@@ -1,0 +1,20 @@
+title:Elemental Dominion
+**Elemental Dominion [Superior]**
+ A greater elemental spirit recognizes your worthiness to control its element, allowing you to shape it to your will.
+
+**Benefit:** When you gain this covenant, choose a subtype of your patron from the following list and choose an energy type from among energy types associated with that subtype below.
+
+* Air subtype: electricity.
+* Earth subtype: acid.
+* Fire subtype: fire.
+* Metal subtype: sonic.
+* Water subtype: cold.
+* Wood subtype: radiant.
+
+ As an immediate action, you can do one of the following.
+
+* Change the target or area of a spell, spell-like ability, or supernatural attack using a chosen energy type or element. Treat it as if it were just created or used there, but without extending the duration. You gain no other control over the effect. The controller of the effect (if any) can resist with a Will save if within the effect’s range. The target or area reverts after 1 round unless you continue using an immediate action each round to prolong the change.
+* Choose the next action of a creature with the chosen subtype from among the choices available for the spell command. The creature can resist with a Will save. This is a mind effect.
+* Gain the effects of freedom of movement for the purpose of interacting with examples of the chosen energy and chosen element and creatures with the chosen subtype for 1 round (you can continue the duration by continuing to use immediate actions this way).
+* Move an object made of or infused with a chosen element or energy as if with the spell [[[telekinesis]]] for 1 round (you can continue the duration by continuing to use immediate actions this way).
+**Patron Requirements:** Air, earth, fire, metal, water, or wood subtype; 17 HD; Int 6.
