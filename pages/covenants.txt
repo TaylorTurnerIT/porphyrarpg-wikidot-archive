@@ -1,4 +1,11 @@
 title:Covenants
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 Nearly all cultures tell of mortals who make costly bargains to obtain the aid of otherworldly spirits, learning the secrets of their power and partaking of their very essence. These rituals, usually performed in secret, were rarely recorded until now.
 
 ##purple|**Covenants**##
