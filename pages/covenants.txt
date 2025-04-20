@@ -26,9 +26,9 @@ Note that negotiating a covenant can happen long before the costs are paid, even
 **Table:** Total Covenant Costs
 ||~ Patron HD||||||||||||~ Covenant Grade||
 ||~ ||~ Least (gp)||~ Minor (gp)||~ Major (gp)||~ Greater (gp)||~ Superior (gp)||
-|| 1||550|| -- || --||--||--||
-|| 2||800|| -- || --||--||--||
-|| 3||1,050|| -- || --||--||--||
+|| 1||550|| -- || -- || -- || -- ||
+|| 2||800|| -- || -- || -- || -- ||
+|| 3||1,050|| -- || -- || -- || -- ||
 
 
 [[module ListPages category="*" order="title" perPage="250" tags="covanent" separate="no"]]
