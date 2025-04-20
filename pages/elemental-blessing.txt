@@ -1,0 +1,16 @@
+title:Elemental Blessing
+**Elemental Blessing [Minor]**
+Your patron leaves a mark of blessing upon you that imparts a bit of the toughness of an elemental creature and grants you an edge in dealing with elemental forces.
+
+**Benefit:** When you make this covenant, choose one of your patron’s subtypes from among those listed below and choose one energy type from among those associated with that subtype on the list below.
+
+* Air subtype: electricity.
+* Earth subtype: acid.
+* Fire subtype: fire.
+* Metal subtype: sonic.
+* Water subtype: cold.
+* Wood subtype: radiant.
+
+You and all allies within 30 feet gain resist 10 against the chosen energy. In addition, you gain a +2 insight bonus on skill checks against creatures with the chosen subtype and DR 1/porphyrite. If your patron has at least 9 Hit Dice, the resistance improves to 15. At 13 patron HD, the resistance improves to 20. At 17 patron HD, the resistance improves to 30.
+
+**Patron Requirements:** Air, earth, fire, metal, water, or wood subtype; 5 HD; Int 6.
