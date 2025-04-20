@@ -1,0 +1,10 @@
+title:Phantasmal Hunt
+**Phantasmal Hunt [Greater]**
+Your patron teaches you to call on illusions that terrorize your foes.
+
+**Benefit:** Once per day as a swift action, you can create an illusory procession of hunters that may appear as lost spirits, unearthly hounds, bloodthirsty fey riders, undead pirates sailing spectral vessels, or other unsettling shapes. It fills one 20-foot cube per three patron Hit Dice, which must be contiguous. Each enemy with fewer Hit Dice than your patron that can see or hear the phantasmal hunt from within 60 feet must succeed on a Will save or be shaken for 5d6 rounds. Foes with 4 or fewer Hit Dice are panicked instead of shaken.
+
+   As a standard action, you can cause the phantasmal hunt to move up to 60 feet. A foe that begins its turn within the area occupied by the hunt must succeed on a Will save to disbelieve it. If it disbelieves the illusion, it is immune to the effects of the hunt for 1 day (if it was suffering from its fear effect, the effect ends for it). If the foe does not disbelieve, the hunters make an attack that resembles the victim’s deepest fears and the victim cannot make another Will save to disbelieve it on subsequent rounds until it has new evidence that the illusion is not real. It automatically suffers 6d6 damage that counts as bludgeoning, piercing, and slashing and must succeed on a Fortitude save or be nauseated for 1 round. 
+The phantasmal hunt is an illusion, fear effect.
+
+**Patron Requirements:** 13 HD, Int 6, ability to create an illusion or fear effect.
