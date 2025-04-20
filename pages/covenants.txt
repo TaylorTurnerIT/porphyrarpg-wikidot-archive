@@ -1,0 +1,12 @@
+title:Covenants
+Nearly all cultures tell of mortals who make costly bargains to obtain the aid of otherworldly spirits, learning the secrets of their power and partaking of their very essence. These rituals, usually performed in secret, were rarely recorded until now.
+
+##purple|**Covenants**##
+ Covenants are bargains struck between mortals and spirits, allowing the mortal to gain some aspect of the spirit’s power in exchange for something that the spirit desires. Each covenant grants a supernatural ability unless noted otherwise. 
+> Also unless noted otherwise, the save DC of each ability is equal to 10 + 1/2 patron’s Hit Dice + patron’s Charisma modifier. 
+The caster level of covenant abilities that emulate spells is equal to the patron’s caster level for spell-like abilities (or its Hit Dice, if it has no spell-like abilities). However, because a covenant relies on a distant spirit’s power to maintain, the mortal can have only one instance of any noninstantaneous, nonpermanent ability active at one time. A new use of the ability ends any previous ability you has active. Abilities that are permanent until triggered as limited in this fashion: one ability at a time, even if it has not yet triggered. 
+
+
+[[module ListPages category="*" order="title" perPage="250" tags="covanent" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
