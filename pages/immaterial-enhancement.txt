@@ -1,0 +1,59 @@
+title:Immaterial Enhancement
+**Immaterial Enhancement [Least]**
+Your patron unlocks the potential for supernatural power within you as long as you abstain from most worldly wealth.
+
+**Benefit:** You gain magical benefits as indicated by your level and the amount of offering, at each level, you have given your patron. You must have met both requirements before gaining a benefit.
+
+||~  Supplicant Level||~ Offering Required (gp)||~ Benefit||
+||1st||200 gp||[[[Guidance]]] at-will, self only||
+|| 2nd||450 gp||Resistance +1||
+|| 3rd||1,350 gp|| Armor attunement +1, weapon attunement +1||
+|| 4th||3,500 gp|| Deflection +1||
+|| 5th||3,750 gp||Mental prowess +2||
+||6th||5,000 gp|| Physical prowess +2||
+||7th||6,000 gp|| Armor attunement +1/+1, resistance +2, toughening +1, weapon attunement +1/+1||
+||8th||9,000 gp|| Armor attunement +2, weapon attunement +2||
+||9th||11,250 gp||Deflection +2, resistance +3||
+||10th|| 14,500 gp ||Mental prowess +4||
+||11th|| 18,000 gp||Physical prowess +4||
+||12th|| 23,000 gp|| Mental prowess +4/+2, physical prowess +4/+2, resistance +4, toughening +2||
+||13th||29,000 gp|| Armor attunement +2/+2 or +3, resistance +5, weapon attunement +2/+2 or +3 ||
+||14th||38,500 gp||Armor attunement +3/+3 or +4, mental prowess +6/+2 or +4/+4, weapon attunement +3/+3 or +4||
+||15th||50,000 gp|| Deflection +3, physical prowess +6/+2 or +4/+4, toughening +3||
+||16th||65,000 gp|| Armor attunement +4/+3 or +5, deflection +4, mental prowess +6/+2/+2 or +4/+4/+2, physical prowess +6/+2/+2 or +4/+4/+2, toughening +4, weapon attunement +4/+3 or +5||
+||17th||85,000 gp|| Deflection +5, mental prowess +6/+4/+2 or +4/+4/+4, physical prowess +6/+4/+2 or +4/+4/+4, toughening +5||
+||18th||107,500 gp|| 3 legendary gifts||
+||19th||137,500 gp|| 5 legendary gifts (8 total)||
+||20th||175,000 gp|| 7 legendary gifts (15 total)||
+
+**Armor Attunement:** The character can attune herself to one suit of armor or one shield in your possession; you can change that attunement once per day. If you selects a normal set of clothing as your armor, it counts as having a starting enhancement bonus of +0. The attuned suit of armor gain a +1 enhancement bonus at 3rd level. At 7th level, you can split your attunement between a suit of armor and a shield, granting each a +1 enhancement bonus. At 8th level, you can grant a suit of armor or a shield a +2 enhancement bonus (instead of granting each a +1 enhancement bonus). At 13th level, you can either grant a suit of armor or a shield a +3 enhancement bonus or grant each a +2 enhancement bonus. At 14th level, you can either grant a suit of armor or a shield a +4 enhancement bonus or grant both a +3 enhancement bonus. At 16th level, you can either grant a suit of armor or a shield a +5 enhancement bonus or grant one a +4 enhancement bonus and the other a +3 enhancement bonus.
+
+**Deflection:** The character gain a +1 deflection bonus to AC at 4th level; this bonus increases to +2 at 9th level, to +3 at 15th level, to +4 at 16th level, and to +5 at 17th level.
+
+**Legendary Gifts:** The character gain three legendary  gifts at 18th level, five more at 19th level, and seven more at 21st level. Select these legendary gifts from the following list.
+* **Legendary Ability:** Gain a +1 inherent bonus to any ability score. You can select this legendary gift multiple times, and it stacks up to +5 in any one ability score.
+* **Legendary Armor:** Your enhancement bonus from armor attunement increases by 2. If you are attuned to a suit of armor and a shield, you can either increase both bonuses by 1 or increase one bonus by 2. The enhancement bonus on a single attuned item can’t exceed +5, but you can use the excess to add special abilities to the armor or shield (see Magic Weapons and Armor). You can select this legendary gift multiple times; it stacks up to +10 on any one suit of armor or shield.
+* **Legendary Body:** Increase your bonuses from physical prowess to +6/+6/+4. This counts as two legendary gifts.
+* **Legendary Body 2:** Increase your bonuses from physical prowess to +6/+6/+6. You must already have legendary body to select this legendary gift.
+* **Legendary Mind:** Increase your bonuses from mental prowess to +6/+6/+4. This counts as two legendary gifts.
+* **Legendary Mind 2:** Increase your bonuses from mental prowess to +6/+6/+6. You must already have legendary mind to select this legendary gift.
+* **Legendary Shieldmaster:** Gain a +5 enhancement bonus from armor attunement for both your armor and your shield. You can select this legendary gift multiple times, choosing a different attuned suit of armor or shield each time.
+* **Legendary Twin Weapons:** Gain a +5 enhancement bonus from weapon attunement for two weapons at the same time. This counts as two legendary gifts. You can select this legendary gift multiple times, adding an additional attuned weapon with a +5 enhancement bonus each time.
+* **Legendary Weapon:** Your enhancement bonus from weapon attunement increases by 1. If you are attuned to more than one weapon, you can increase only one weapon’s enhancement bonus in this way. The enhancement bonus on a single weapon can’t exceed +5, but you can use the excess to add magic abilities of an equal bonus (such as flaming) to weapons. You can select this legendary gift multiple times, and it stacks up to +10 for any one weapon.
+
+**Mental Prowess:** At 5th level, the character chooses one mental ability score (Intelligence, Wisdom, or Charisma) to gain a permanent +2 enhancement bonus. At 10th level, this bonus increases to +4. At 12th level, the character chooses a second mental ability score to gain a permanent +2 enhancement bonus. At 14th level, the character increases one of these enhancement bonuses by 2. At 16th level, you chooses a third mental ability score to gain a permanent +2 enhancement bonus.
+
+**Physical Prowess:** At 6th level, the character chooses one physical ability score Strength, Dexterity, or Constitution) to gain a permanent +2 enhancement bonus. At 11th level, this bonus increases to +4. At 12th level, the character chooses a second physical ability score to gain a permanent +2 enhancement bonus. At 15th level, the character increases one of these enhancement bonuses by 2. At 16th level, you chooses a third physical ability score to gain a permanent +2 enhancement bonus.
+
+**Resistance:** At 2nd level, the character gain a +1 resistance bonus on all saving throws. This bonus increases to +2 at 7th level, to +3 at 9th level, to +4 at 12th level, and to +5 at 13th level.
+
+**Toughening:** At 7th level, the character gain a +1 enhancement bonus to natural armor. This bonus increases to +2 at 12th level, to +3 at 15th level, to +4 at 16th level, and to +5 at 17th level.
+
+
+**Weapon Attunement:** The character can attune herself to any one weapon in your possession, and can change that attunement once per day. The attuned weapon gain a +1 enhancement bonus at 3rd level. At 7th level, the character can split your attunement between two weapons, granting each a +1 enhancement bonus. At 8th level, you can grant a single weapon a +2 enhancement bonus instead of granting two weapons a +1 enhancement bonus each. At 13th level, you can either grant a single weapon a +3 enhancement bonus or grant two weapons a +2 enhancement bonus each. At 14th level, you can either grant a single weapon a +4 enhancement bonus or grant two weapons a +3 enhancement bonus each. At 16th level, you can either grant a single weapon a +5 enhancement bonus or grant one weapon a +4 enhancement bonus and another weapon a +3 enhancement bonus.
+
+**Patron Requirements:** Fey or outsider, 2 HD, Int 6.
+
+**Special:** To take this covenant, you must donate most of your wealth to your patron or a cause the patron stipulates (sometimes an allied church or cult). You must continue to collect wealth normally, and may not pass on your share of earned wealth to anyone other than the cause indicated in your covenant.
+
+**Adaptation:** This covenant is not appropriate for campaigns that use the automatic bonus progression variant from alternate rulebook, as the benefits are redundant.
