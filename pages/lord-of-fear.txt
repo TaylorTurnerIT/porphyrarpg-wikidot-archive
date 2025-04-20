@@ -1,0 +1,7 @@
+title:Lord Of Fear
+**Lord of Fear [Superior]**
+Your patron invests you with a superior version of its baleful presence, warding off living creatures.
+
+**Benefit:** As [[[unnerving aura]]], except as noted here. Your aura has a radius of 30 feet. Those that successfully save against the aura in one particular instance are not immune to the ability for 24 hours, and must potentially save against the effect later on.  If you confirm a critical hit or a sneak attack with a melee weapon on a target currently suffering a fear effect, that effect becomes one step more severe ([[[shaken]]] creatures become [[[frightened]]], [[[frightened]] creatures become [[[panicked]]], and [[[panicked]]] creatures cower in fear). A successful Will save (DC 10 + 1/2 patron’s HD + patron Charisma modifier) negates this increase.  If you have unnerving aura, it is subsumed into this ability but the aura has a radius of 40 feet.
+
+**Patron Requirements:** 17 HD, ability to create a fear effect.
