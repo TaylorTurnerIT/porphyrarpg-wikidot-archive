@@ -2,3 +2,10 @@ title:Protective Aura
 **Protective Aura (Su)** Against attacks made or effects created by two outsider subtypes, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 20 feet of the creature. Otherwise, it functions as a lesser globe of invulnerability, both with a radius of 20 feet. Additionally, the creature’s attack bypass the damage reduction of the selected subtypes.
 
 //Format:// protective aura (type/subtype 1; type/subtype 2) and protective aura; //Location:// Aura, AC
+-----
+**Protective Aura [Greater]**
+Your celestial patron shares its protective aura with you.
+
+**Benefit:** Against attacks made or effects created by The Horde or their agents, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 10 feet of you. Otherwise, it functions as a [[[magic circle]]] and a [[[lesser globe of invulnerability]]], both with a radius of 10 feet. If your patron has 17 or more Hit Dice, the radius increases to 20 feet.
+
+**Patron Requirements:** Outsider, 12 HD, protective aura special ability. For example, cetaceal agathion (17 HD, CR 15), draconal agathion (24 HD, CR 20), leonal agathion (14 HD, CR 12), astral deva angel (15 HD, CR 14), monadic deva angel (14 HD, CR 12), planetar angel (17 HD, CR 16), or solar angel (22 HD, CR 23).
