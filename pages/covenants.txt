@@ -36,8 +36,91 @@ Note that negotiating a covenant can happen long before the costs are paid, even
 || 1||550|| -- || -- || -- || -- ||
 || 2||800|| -- || -- || -- || -- ||
 || 3||1,050|| -- || -- || -- || -- ||
+||4|| 1,300 ||4,000 || — ||— ||— ||
+|| 5||1,550 ||4,500|| —||—||—||
+|| 6||1,800 ||5,000 ||—|| —||—||
+|| 7||2,050 ||5,500 ||—|| —|| —||
+||8|| 2,300 ||6,000 ||17,000 ||—||—||
+||9|| 2,550 ||6,500 ||18,000 —||—||
+||10|| 2,800|| 7,000|| 19,000 ||—||—||
+||11|| 3,050 ||7,500 ||20,000 ||—||—||
+||12||3,300|| 8,000|| 21,000 ||54,000 ||—||
+||13|| 3,550|| 8,500 ||22,000 ||56,000|| —||
+||14|| 3,800 ||9,000|| 23,000|| 58,000|| —||
+||15|| 4,050 ||9,500 ||24,000|| 60,000|| —||
+||16|| 4,300 ||10,000 ||25,000|| 62,000|| 154,000||
+||17 ||4,550 ||10,500|| 26,000|| 64,000 ||158,000||
+||18 ||4,800 ||11,000 ||27,000 ||66,000 ||162,000||
+||19|| 5,050 ||11,500 ||28,000 ||68,000|| 166,000||
+||20|| 5,300 ||12,000 ||29,000 ||70,000 ||170,000||
+||21|| 5,550|| 12,500 ||30,000|| 72,000 ||174,000||
+||22|| 5,800 ||13,000 ||31,000 ||74,000|| 178,000||
+||23|| 6,050|| 13,500|| 32,000 ||76,000|| 182,000||
+||24|| 6,300 ||14,000 ||33,000|| 78,000|| 186,000||
+||25 ||6,550 ||14,500 ||34,000 ||80,000 ||190,000||
+||26|| 6,800|| 15,000|| 35,000|| 82,000|| 194,000||
+|| 27|| 7,050|| 15,500 ||36,000 ||84,000 ||198,000||
 
+**Transferred Covenants:** When a supplicant wants to increase the power of a covenant, you can transfer the covenant to another, more powerful, spirit who is also able to offer the same covenant. An offering must be made to the new patron as usual, but subtract the cost of the old offering from the cost of the new offering. The covenant’s effects are then recalculated using the new patron’s statistics, and any choices made during the forming of the covenant can be changed.
 
-[[module ListPages category="*" order="title" perPage="250" tags="covanent" separate="no"]]
+ Whichever form the transfer takes, the original patron must agree to it. This is often easy to arrange if the old and new patron exist in the same hierarchy, such as within the court of the same devil prince or within the grand celestial army of the same star archon. Many other patrons agree to this arrangement when the new patron buys out the debt in the form of whatever serves as currency among that type of spirit (such as souls, favors, magical secrets, or shards of raw elemental essence). Alternatively, many patrons can be bullied into agreeing if the supplicant or the new patron is intimidating enough or has effective leverage over them. To avert the latter possibility, many more canny patrons include a clause mutually forbidding violence or the threat thereof in the terms of any covenants they form.
+
+**Broken Covenants:** When a covenant is broken, the supplicant loses any benefits remaining from the covenant. If you did not willingly break the covenant, your soul remains in good condition to enter a new covenant; you can reduce the cost of the offering to enter a new covenant (or re-enter the old covenant) by half the offering of the broken one. If you did break the covenant willingly, you loses the benefit of the [[[Covenant Supplicant]]] feat until you atones (see the atonement spell) and cannot take a new one in its place.
+
+**Variant—Featless Covenants:** Under this variant, a supplicant can gain a covenant without a feat by paying four times the usual offering and purification ritual cost. Even if covenants normally require feats, the GM might also allow a supplicant to pay a smaller extra amount or a non-wealth offering in order to gain the covenant’s benefit temporarily until you gain the appropriate Covenant Supplicant feat.
+
+##purple||**Covenant Contracts**##
+ A covenant contract includes the details about how a covenant functions, what it costs, and what can end it.
+
+**Form:** Different spirits prefer different forms for their covenant contracts. Devils are famous for their labyrinthine paper contracts of countless pages, but other spirits such as rakshasas, asuras, kytons, inevitables, axiomites, and even archons favor similar methods. Fey tend to use verbal contracts that use elaborate rhyme, meter, and accompanying music to consistently record exact wording. Undead and spirits like demons, azatas, demodands, and proteans tend to favor simple verbal contracts.
+
+   Some spirits, most often fey, choose to imbue the magic of the covenant into an item called a covenant favor. This item can be anything the spirit touches while forming the covenant save for an artifact. The covenant favor carries the magic of the covenant, and the benefits and drawbacks of the covenant can be transferred along with ownership of the favor. A creature loses the benefits and drawbacks of your covenant immediately upon losing the favor, but the recipient (or thief) of the covenant favor does not gain the benefits or drawbacks until you has possessed it for one day. The supplicant need not carry the favor to maintain the benefits of the covenant as long as it remains on the same plane of existence, but loses possession of it as soon as another creature claims it. If the covenant was paid for by a sacrifice of your own attributes lasting the duration of the covenant (a number of examples are listed in the variant offerings section), the sacrifice is reversed along with the lost benefits but applied to the new owner as soon as the benefits apply to him. If the covenant favor is destroyed, the covenant is broken.
+
+**Offering:** A covenant contract always stipulates what offering is required. It might indicate a means to undo the covenant and refund the cost, but this is usually a difficult or unlikely circumstance (such as if the covenant does not do what the patron claims, if the patron is destroyed as the result of events unrelated to the supplicant, or if the patron reneges on the covenant).
+
+**Duration:** Most covenants last for a finite term. For example, it is popular for fey contracts to last for a year and a day, or until the next year in which the same moon is in the same phase on the anniversary of the signing (generally about 33 years). Devils often term their contracts for nine months or nine years. Duration does not normally affect the cost of a covenant, but if the duration is exceptionally short (generally, a month or less), the spirit might accept a smaller offering.
+
+**Exceptions:** Some covenants include exceptions: conditions under which the spirit need not provide the covenant’s benefit. Often these are for the protection of the patron spirit, such as stipulating that the covenant benefit cannot be used to harm the patron or to directly contravene its interests. Spirits with alignment subtypes often include exceptions that suspend the covenant indefinitely upon the performance of a major act opposing their alignments; if this happens, the covenant can be resumed with an appropriate absolution or [[[atonement]]] spell.
+
+**Penalties:** Some covenants provide for situations in which one party will owe the other a penalty, such as a magic item of the wronged party’s choice from among the transgressor’s property or a payment of energy (paid in the form of one or more permanent negative levels). A payment of vitality grants the wronged party 5 temporary hit points per negative level inflicted that last until the negative levels are removed. Usually, 1 negative level is inflicted per 5 Hit Dice of the patron. Often, a termination clause (see below) includes such a penalty, meant to disincentive either party willingly breaking the covenant.
+
+**Termination:** All but the most powerful and self-assured spirits insist upon one or more termination clauses for their covenants. If the supplicant pays by means other than an offering of wealth or insists upon steep penalties for the spirit, the spirit may ask for the ability to rescind the covenant. Rescinding the covenant is a standard action that requires line of sight; rescinding it ends the covenant’s benefits but also refunds the offering. A covenant ends immediately if the patron dies or is destroyed.
+
+##purple|**The Patron’s Link**##
+ Forming a covenant costs a small amount of magical energy for most patrons and creates a small liability. This is one reason some patrons are hesitant to form covenants with just anyone. Anyone who has a covenant with a patron functions as if one step more familiar with the patron (and vice versa) for purposes of scrying and teleportation effects. The supplicant’s mere presence also grants a +1 bonus to the caster level of any abjuration or calling spell targeting the patron. The patron gain a +1 bonus on attack rolls, caster level, and save DCs to affect the supplicant with spells and attacks.
+
+   Most patrons can form at most one covenant of the patron’s maximum grade per Hit Die without depleting their magical power in the form of a temporary negative level that lasts until the number of covenants goes below that limit. Lower-grade covenants are less taxing. Patrons of 21 or more Hit Dice rarely feel such restrictions at all.
+
+**Ephemeral Patronage:** Patrons without well-defined stats, ephemeral spirits incapable of affecting the physical world directly (such as legendary spirits and many ancestor spirits), small place-gods, or some nature spirits revered by shamans provide covenants of minimal potency. These covenants are nonetheless popular because they are generally simpler and safer to arrange than bargains with more tangible spirits.
+
+   An ephemeral patron’s effective HD can be any permitted amount chosen by the supplicant and agreed to by the spirit. The patron’s effective caster level is equal to this HD. The patron’s effective ability scores are each equal to 10 + 1/2 HD (yielding an ability bonus of 1/4 HD). The ephemeral patron has no other abilities or spells except as noted for the patron. For example, a witch’s mysterious patron has access to the witch spell list and knows a list of specific spells. A shaman’s spirit has access to the shaman spell list as well as its spirit magic spells.
+
+   Most patrons simply use their own statistics when forming covenants, but this is not always the case. A patron can choose to offer ephemeral patronage when forming a covenant to make the covenant less taxing for itself or to reduce the cost for a sympathetic supplicant. A patron cannot increase its effective caster level, HD, or abilities by opting for ephemeral patronage. A covenant granted with ephemeral patronage counts as only half a covenant toward the patron spirit’s limitations (if any).
+
+**List of Covenants**
+Below are listed all covenants in this book. The list is sorted by the grade of covenant (least, minor, major, greater, superior).
+
+**Least Covenants**
+[[module ListPages category="*" order="title" perPage="250" tags="least-covenant" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Minor Covenants**
+[[module ListPages category="*" order="title" perPage="250" tags="minor-covenant" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Major Covenants**
+[[module ListPages category="*" order="title" perPage="250" tags="major-covenant" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Greater Covenants**
+[[module ListPages category="*" order="title" perPage="250" tags="greater-covenant" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+**Superior Covenants**
+[[module ListPages category="*" order="title" perPage="250" tags="Superior-covenant" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
