@@ -1,0 +1,7 @@
+title:Aura Of Madness
+**Aura of Madness [Major]**
+ Your patron grants you the power to confuse your foes.
+
+**Benefit:** Any sane being within 5 feet of you must make a Will saving throw (DC 10 + 1/2 patron’s HD + patron’s Charisma modifier) each round or become [[[confused]]] for 1 round. A creature that fails 5 saves in a row becomes permanently insane, as per the [[[insanity]]] spell. A creature that succeeds on its save becomes immune to this effect for 1 day. You can suppress or activate this aura as a free action. This is a mind effect.
+
+**Patron Requirements:** Chaotic evil, outsider or fey, 9 HD.
