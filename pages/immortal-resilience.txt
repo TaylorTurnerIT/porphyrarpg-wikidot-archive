@@ -1,0 +1,9 @@
+title:Immortal Resilience
+**Immortal Resilience [Minor]**
+Your patron charges your body with the substance of spiritual realms, making it more resilient in the face of physical injury and accelerated aging.
+
+**Benefit:** You become immune to magical aging effects (though you are still affected by normal aging) and gain DR 2/cold iron if your patron has 8 or fewer Hit Dice. If your patron has 9 to 12 HD, instead you gain DR 3/cold iron. At 13 patron HD, instead you gain DR 4/cold iron.
+
+   If your patron has damage reduction penetrated by silver, your damage reduction is penetrated by that material instead of cold iron. Certain other creatures closely associated with creatures harmed by silver, such as devils, also grant damage reduction penetrated by silver rather than cold iron.
+
+**Patron Requirements:** Fey or outsider, 5 HD, Int 6.
