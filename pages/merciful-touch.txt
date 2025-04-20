@@ -1,0 +1,7 @@
+title:Merciful Touch
+**Merciful Touch [Minor]**
+Your patron channels divine mercy to let you heal others with a touch.
+
+**Benefit:** You can touch a creature to heal it. Your touch restores 1d6 hit points per three patron Hit Dice. Targeting another creature is a standard action, but targeting yourself is a swift action. You can use this ability at will but cannot target the same creature again in the same day with your merciful touch. At 9 patron Hit Dice, your touch also removes either the [[[fatigued]]] condition or the [[[sickened]]] condition. At 13 patron Hit Dice, you can opt to choose from the following list: [[[dazed]]], [[[diseased]]] (as [[[remove disease]]]). At 17 patron Hit Dice, you can opt to choose from the following list: cursed (as [[[remove curse]]]), [[[exhausted]]], [[[nauseated]]], poisoned (as [[[neutralize poison]]]).
+
+**Patron Requirements:** Fey or outsider, 5 Hit Dice, Int 6, ability to lay on hands or cast a healing spell or spell like ability.
