@@ -1,0 +1,7 @@
+title:Healing Spirit I
+**Healing Spirit I [Minor]**
+Your patron sends a minor watchful spirit to save you and your allies from death.
+
+**Benefit:** An intangible spirit watches over your apparent allies within 40 feet (including you). It uses the same sensory limitations as [[[magic mouth]]]. As an immediate, move, or standard action, you can mentally command it to heal up to three specific creatures you pinpoint, to heal up to three creatures meeting conditions you describe, or to disregard a previous command. If fewer than the chosen number of creatures meet the condition within 40 feet, the spirit waits to heal any creatures that next meet that condition at the start of your turn each round. The spirit heals each target by a number of hit points equal to the patron’s Hit Dice. Acceptable conditions include being weak (at 3 or fewer hit points), disabled (at 0 hit points), and dying (being at negative hit points). The spirit automatically targets you first if you are at negative hit points. The spirit’s healing can be used three times per day total; if it would target more creatures than its maximum at once, it prioritizes the one with the fewest total hit points and the closest among those with equal hit points. If this is a trance covenant, it can heal each target only once per day, even across multiple trances.
+
+**Patron Requirements:** Fey or outsider, 5 HD, Int 6, ability to lay on hands or cast a healing spell or spell-like ability.
