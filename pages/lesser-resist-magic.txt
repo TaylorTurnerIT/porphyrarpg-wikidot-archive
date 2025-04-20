@@ -1,0 +1,7 @@
+title:Lesser Resist Magic
+**Resist Magic, Lesser [Major]**
+ Your patron shares with you its spell resistance.
+
+**Benefit:** You gain spell resistance equal to your AC + 1/4 your patron’s Hit Dice. It interferes even with spells your allies cast on you (although not your own spells), but you can suppress it until the start of your next turn as a standard action.
+
+**Patron Requirements:** Fey or outsider, 9 HD, Int 6, spell resistance 20.
