@@ -97,6 +97,13 @@ Note that negotiating a covenant can happen long before the costs are paid, even
 
    Most patrons simply use their own statistics when forming covenants, but this is not always the case. A patron can choose to offer ephemeral patronage when forming a covenant to make the covenant less taxing for itself or to reduce the cost for a sympathetic supplicant. A patron cannot increase its effective caster level, HD, or abilities by opting for ephemeral patronage. A covenant granted with ephemeral patronage counts as only half a covenant toward the patron spirit’s limitations (if any).
 
+##purple|**Covenants**##
+The following format is used for all covenants.
+
+**Covenant Name:** The covenant’s name also includes its grade as well as a description of what the covenant does. 
+**Benefit:** What the covenant enables the character (“you” in the covenant description) to do.
+**Patron Requirements:** The requirements a patron must meet to offer the covenant. Sometimes lists examples.
+
 **List of Covenants**
 Below are listed all covenants in this book. The list is sorted by the grade of covenant (least, minor, major, greater, superior).
 
@@ -124,3 +131,6 @@ Below are listed all covenants in this book. The list is sorted by the grade of 
 [[module ListPages category="*" order="title" perPage="250" tags="Superior-covenant" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+-----
+**Variant—Upgraded Covenants:** At the GM’s discretion, a supplicant that is taking a new Covenant Supplicant feat can use it to form a new covenant from the same series of covenants as a covenant you already have. This process is largely identical to transferring a covenant, but when the supplicant is taking your new [[[Covenant Supplicant]]] feat, you can offer up your old [[[Covenant Supplicant]]] feat as part of the purification ritual to take the feat. If you do, you subtracts the cost of the old feat’s purification ritual from the cost of the new feat’s ritual the same way as you subtracts the cost of the old covenant’s offering from the new covenant’s offering. When the supplicant makes the upgraded covenant with your upgraded [[[Covenant Supplicant]]] feat, the old covenant is gone and you can then replace the old [[[Covenant Supplicant]]] feat with any other feat you could have qualified for at the level you originally took it.
