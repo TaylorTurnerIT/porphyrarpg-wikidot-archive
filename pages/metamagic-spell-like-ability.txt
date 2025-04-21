@@ -1,0 +1,7 @@
+title:Metamagic Spell Like Ability
+**Metamagic Spell-Like Ability**
+ You can use metamagic to alter your spell-like abilities.
+**Prerequisites:** Ability to cast spell-like abilities with caster level 4th.
+**Benefit:** Choose a metamagic feat you meet the prerequisites for and choose a spell-like ability. You need not possess that feat. You can’t choose a spell-like ability if the sum of its spell level and the metamagic feat’s spell level increase is greater than half your caster level. Three times per day, you can cast the chosen spell-like ability as if modified by the chosen metamagic feat. This doesn’t allow you to cast the spell-like ability more times per day than normal.
+-----
+**(HD 12)** You may select a second metamagic feat that you qualify for to alter your spell-like abilities as detailed above.
