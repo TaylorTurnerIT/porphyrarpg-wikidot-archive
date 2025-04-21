@@ -177,6 +177,7 @@ An ability that follows this pattern and was dependent on the Constitution abili
 [[module ListPages category="*" order="title" perPage="250" tags="story" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
+[[/tab]]
 [[tab Style]]
 [[module ListPages category="*" order="title" perPage="250" tags="style" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
