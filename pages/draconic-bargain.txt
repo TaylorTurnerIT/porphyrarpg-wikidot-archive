@@ -1,0 +1,12 @@
+title:Draconic Bargain
+**Draconic Bargain**
+Conjuration [call, [[[camp]]], Dragon Thane]
+**Level** 6 (complex)
+**Components** V, S, M (offerings worth 2,000 gp plus payment)
+**Range** close (10 ft./level)
+**Target** one called dragon with 12 Hit Dice or fewer
+**Duration** instantaneous
+
+This spell functions like [[[lesser planar ally]]] except you entice a dragon of 12 or fewer HD and of sympathetic nature to assist you with delicious offerings and payments of treasure. Unless you succeed at a [[[Knowledge]]] (arcana) check to appeal to another sort of dragon. The DC of this [[[Knowledge]]] check is 20 + dragon’s HD. Even if you succeed, the dragon that appears is determined by which dragons sense your calling and are intrigued by your offerings or stated goals; you cannot control what dragon appears. 
+
+The dragon can simply refuse to help if it does not like your offer, in which case neither the offering nor the payment are expended but the dragon might attack you if it is offended or opposed enough to your goals.   Each time you cast this spell, there is a 60% chance that you draw the attention of a dragon opposed to the one you called and of a similar or higher CR, who might oppose you in any number of ways. This chance is reduced by 3% per caster level.
