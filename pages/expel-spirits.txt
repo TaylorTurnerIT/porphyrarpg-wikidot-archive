@@ -1,0 +1,16 @@
+title:Expel Spirits
+**Expel Spirits**
+Abjuration
+**Level** 4 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** touch
+**Target** you and a touched spirit from another plane, or you and an enchantment spell on a touched creature or object
+**Duration** 1 round/level or until discharged
+**Saving Throw** see text
+**Spell Resistance** see text
+
+Pale silver light surrounds you. This energy has three effects.
+* First, you gain a +4 deflection bonus to AC against attacks by fey, outsiders, and undead.
+* Second, on making a successful caster check against an extraplanar fey, outsider, or undead, you can choose to drive that creature back to its home plane. The creature can negate the  effects with a successful Will save (spell resistance applies). This use discharges and ends the spell.
+* Third, with a touch you can automatically dispel any one enchantment spell cast by a fey, outsider, or undead. Spells that can’t be dispelled by dispel magic also can’t be dispelled by expel spirits. Saving throws and spell resistance do not apply to this effect. This use discharges and ends the spell.
