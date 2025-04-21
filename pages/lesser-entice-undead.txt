@@ -1,0 +1,12 @@
+title:Lesser Entice Undead
+**Entice Undead, Lesser**
+Conjuration  [call, [[[camp]]], [[[Balakor]]], [[[Duke Melektus]]], [[[Rajuk Amon-Gore]]], [[[Vortain]]], [[[Zaelendris]]]]
+**Level** 5 (complex)
+**Components** V, S, M (offerings worth 500 gp plus payment)
+**Range** close (10 ft./level)
+**Target** one called undead with 6 Hit Dice or fewer
+**Duration** instantaneous
+
+This spell functions similarly to [[[lesser planar ally]]], except that you entice an undead creature of 6 HD or fewer from the Shadow Plane to assist you with an offering of blood or something else it finds appealing. Like [[[lesser planar ally]]], this spell is unpredictable. It is up to the dark forces of the night and nearby undead to determine what undead answers your call. You must succeed on a [[[Knowledge]]] (religion) check against DC 20 + target’s HD to entice the undead into manifesting, after which you can make your offering and negotiate payment and service to be rendered. The maximum HD of undead you can call with this spell is equal to your skill check result – 20. 
+
+This cannot allow you to exceed the spell’s maximum; a result of 20 or less means you can’t call any undead at all. The undead can simply refuse to serve if it does not like your offer, in which case neither the offering nor the payment are expended but the undead creature might attack you if it is offended or hungry enough.
