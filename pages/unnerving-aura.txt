@@ -1,0 +1,7 @@
+title:Unnerving Aura
+**Unnerving Aura [Major]**
+ Your patron invests you with a potent version of its baleful presence, warding off living creatures.
+
+**Benefit:** Living creatures that approach within 10 feet of your space must succeed on a Will save or become shaken for as long as they remain in the area. Those that succeed on this saving throw are immune to the aura’s effects for 24 hours. Those that fail, leave the area, and then return must attempt a new saving throw. If your patron has at least 13 Hit Dice, animals, fey, and plants must instead succeed on a Will save to enter this aura. Those that succeed are immune to the aura for 1 day; those that fail end their movement adjacent to the aura and can try again to enter the area once each round. At 17 patron HD, the range of the aura increases to 20 feet. You can suppress this aura for 1 round as a swift action.
+
+**Patron Requirements:** Undead, 9 HD, Int 6.
