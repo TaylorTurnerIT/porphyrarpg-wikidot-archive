@@ -1,0 +1,15 @@
+title:Confine Spirits
+**Confine Spirits**
+Abjuration
+**Level** 7 (simple)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** close (10 ft./level)
+**Target** a point in space and up to one spirit (fey, outsider, or undead)/3 caster levels, no two of which is more than 30 feet apart
+**Duration** 1 day/level
+**Saving Throw** Will negates or none; see text
+**Spell Resistance** yes
+
+You hedge one or more spirits into a single location around the target point in space with a radius of 30 feet. Each target spirit can avoid being bound with a successful Will save. The affected spirits cannot leave by any means, willingly or not; even teleportation effects and planar travel simply fail to transport them. No creature or force can pass the perimeter while carrying them and automatically drop any bound spirit unless the creature consciously chooses to be stopped altogether by the ward. Bound spirits can still attack through the ward, even with melee attacks, so long as the attack does not depend upon them leaving the area. The binding blocks planar travel except that of summoned creatures returning from where they came. You can target creatures on the Ethereal Plane, provided you can see them or the spell is cast as a trap (see below).
+
+   This spell can be cast as a magical trap. If the spell is cast without any spirit targets, the next spirit or spirits to come within 30 feet of the targeted point in space must succeed at a Will saving throw or be confined. As a magic trap, the passive confine spirits can be noticed with a successful [[[Perception]]] check against DC 25 + spell level and a rogue or other character with trapfinding can disarm it with a successful [[[Disable Device]]] check against the same DC. If you have lived in the location where the spell is cast for at least 1 month and the spirit enters willingly, it receives no saving throw to avoid being bound (although it can still benefit from spell resistance).
