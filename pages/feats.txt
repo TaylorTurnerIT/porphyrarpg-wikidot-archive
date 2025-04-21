@@ -105,6 +105,13 @@ An ability that follows this pattern and was dependent on the Constitution abili
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
+[[tab Covenant]]
+ The five Covenant Supplicant feats listed below can be selected by any character or creature willing to make the additional sacrifices (monetary, personal, or otherwise) necessary to make a covenant with an otherworldly source. Characters with the covenant mage class or dervish class do not need feats to gain their trance covenants; they automatically gain these covenants during their trances. In addition, covenant mages and dervishes can make full versions of their trance covenants without feats or purification rituals; an offering to a patron is enough.
+
+[[module ListPages category="*" order="title" perPage="250" tags="covenant" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+[[/tab]]
 [[tab Critical]]
 [[module ListPages category="*" order="title" perPage="250" tags="critical" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
