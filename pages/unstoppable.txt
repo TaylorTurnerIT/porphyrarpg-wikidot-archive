@@ -1,2 +1,9 @@
 title:Unstoppable
 **Unstoppable (Ex):** While in a defensive stance, the stalwart defender is immune to the [[[staggered]]] and [[[stunned]]] conditions. A stalwart defender must be at least 12th level before selecting this power.
+-----
+**Unstoppable [Major]**
+Your patron teaches you to charge right through barriers and magic.
+
+**Benefit:** You gain a dodge bonus to combat maneuver defense against grapple, trip, and [[[Stand Still]]] combat maneuvers equal to half your patron’s Hit Dice. While you are nauseated or paralyzed, you can act as if you were staggered. The duration is unchanged and only remedies for the true original condition are effective. You can run and charge through difficult terrain, although it still slows you. If a physical barrier would block your movement or attacks, you can attempt one Strength check to destroy the barrier without using an action. You gain a bonus on this Strength check equal to your patron’s Hit Dice. If a magical effect would block your movement or attacks, you can make one attempt against each to dispel it, as [[[dispel magic]]], without using an action. You can only attempt to dispel each effect once with this covenant.
+
+**Patron Requirements:** Incorporeal or Huge or larger fey or undead, 9 HD, Int 6.
