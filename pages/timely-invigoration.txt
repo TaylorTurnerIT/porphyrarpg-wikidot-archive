@@ -1,0 +1,7 @@
+title:Timely Invigoration
+**Timely Invigoration [Least]**
+ Your patron teaches you the secret of healing by accelerating the body’s ability to heal.
+
+**Benefit:** You can heal any living creature you touch (including yourself) by accelerating their body’s healing process. This acts like a [[[cure light wounds]]] spell. This healing is demanding, and a creature healed with it is fatigued. It the creature was already fatigued, it becomes exhausted instead. Only willing creatures can be healed with this ability. Once a creature has benefited from this covenant, it cannot benefit from it again for 24 hours. At 5 patron HD, the covenant heals as [[[cure moderate wounds]]]. At 11 patron HD, the covenant heals as [[[cure serious wounds]]]. At 19 patron HD, the covenant heals as [[[cure critical wounds]]].
+
+**Patron Requirements:** Outsider, 2 HD, and either the time subtype or the ability to cast a cure spell.
