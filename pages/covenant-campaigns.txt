@@ -1,0 +1,84 @@
+title:Covenant Campaigns
+**Covenant Campaigns**
+ Described here are several ways covenants can be used in campaigns.
+
+**Covenant Economy:** In this campaign, covenants are relatively common and easy to come by, at least for adventuring heroes. Anyone who has friendly contact with a spirit is liable to make a covenant, and those with wealth and power can easily track down more mercenary spirits happy to trade their services for offerings of useful, rare, or significant magic items (if not more obscure offerings).
+
+**Rare Items:** Covenant magic can make an effective substitute for magic items. In a rare items campaign, wealth and magic items are drastically rarer. In their place, player characters gain covenants that augment their capabilities. These covenants might be granted by spirits who recognize their potential for heroism, in which case the spirit might act as a patron and quest-giver, or might be gained by the touch of an artifact or slain foe of great magical power. By default, each character gain the immaterial enhancement covenant at 1st level and need not provide any offerings for it, needing only to meet the level requirements to gain benefits.
+
+   Alternatively, the GM might allow players to choose covenants at regular intervals. In this case, the character gain a lesser covenant at 1st level without requiring a feat or covenant. The character uses your own HD and abilities in place of the patron’s. The character gain another covenant at 5th, 9th, 13th, and 17th levels. In a rare items campaign, rewards for each level and magic items are reduced to one-quarter or even less. The GM can accomplish this either by having most encounters yield little to no treasure or by making each treasure horde, using treasure tables and wealth by level guidelines for characters of three less than the party’s true average level.
+
+**Spirit Mentors:** A simple way to provide ready access to new covenant patrons is for the party to adventure under the guidance or direction of one or more spirit mentors. Potential mentors include benevolent ghosts, angels, patient inevitables, tempting devils, satyrs, seilenoi, dryads, hamadryads, various fey courtiers, and countless other spirits. These spirits might help the party learn about problems worth solving, find opportunities, discover enemies, and offer advice. In game terms, they can also act as covenant patrons for any character who takes any Covenant Supplicant feats as well as providing context for a covenant mage or dervish to interact with the spirit world.
+
+**Finding Covenant Patrons**
+ A mortal can acquire covenants in a variety of ways, according to how the player, GM, and group want their campaign to be affected (or not affected) by them. The most common method is by using calling spells and effects, such as [[[planar ally]]], [[[planar binding]]], [[[entice fey]]], [[[entice undead]]], the covenant mage’s séance ability, or your spiritual supplication ability. Characters in regular contact with the spirit world can typically find patrons for common covenants relatively simply, by gathering information among local spirits to find the more mercenary among them. This requires merely a successful [[[Diplomacy]]] check to gather information against DC 10 + patron’s CR to find the spirit. The DC increases by 5 or 10 for rare or powerful patrons. Such characters include most covenant mages, dervishes, mediums, shamans, spiritualists, and summoners, but potentially anyone in settings where spirits are readily approachable such as planar trade hubs (for example, the Plane of Fire’s City of Brass or Hell’s Dis) or demiplanes connected to spirit realms. Further checks might be required to secure the patron’s service once the patron is located.
+
+   If the group is interested in questing after interesting potential patrons to coax into service, the GM can allow a character to research clues to such targets every so often (perhaps every one to four levels), including enough information to begin a whole adventure devoted to finding and dealing with this being.
+
+   Other groups may prefer not to let one character decide the direction of the game for as long as an entire adventure, either because they want to progress their own stories or because they do not like the structure of such an adventure. In these cases, the GM has the option to either move some of the action outside the main game session (such as allowing the character’s player to assume your character has been doing research during down time which allows your to conjure and form a covenant with an appropriate creature when you take the Covenants Supplicant feat) or to get a wish list from the character’s player for desired creatures so that you can insert one or more of those creatures into the party’s adventures as if by coincidence.
+
+   Below are some examples of ways by which a supplicant might go about securing a patron for a covenant.
+
+* **Example 1:** A bard whose brilliant performances attracted unexpected attention from a nereid who is a minor member of the Seelie Court might be interested in capitalizing on the connection by finding Seelie fey with which to form covenants. You finds a book in an arcane library about how to purify your soul and form a covenant, which you uses to perform the purification ritual to take the Minor Covenant Supplicant feat. Then, you use the skill bonus granted by the feat as you consults this nereid and your companions with [[[Diplomacy]]] to gather information about fey willing to form covenants, especially the [[[gift of glory II]]] covenant. Eventually, your investigation leads him on an adventure through a small patch of the fey world to track down a nymph courtier interested in raising your prestige by way of famous mortals who are associated with your, and you agree to form a covenant lasting for 24 years in exchange for an offering of 3,500 gp worth of beautiful gems of magic items and promises that the hero will publicly dedicate at least one successful adventure to your per year and will not violate a taboo of the nymph’s choosing during that time (common taboos include violating something the patron cherishes, such as a nymph’s love of nature and beauty).
+* **Example 2:** A player wishes to form a covenant but does not want to distract from the group’s intense ongoing plotline that takes up most of every game session. So, you arranges with the GM for your character, a barbarian interested in learning how to call a [[[phantasmal hunt]]] as backup when you cannot engage your foes easily in melee, to contact priests of your religion to help him find a patron. The priests think that the barbarian, as a successful champion of the religion’s ideals of strength and freedom, deserves their divine aid. They offer to cast [[[greater planar ally]]] on your behalf (for the normal spellcasting price of caster level x spell level x 10 gp) to secure a protean patron for him. You then negotiates with the protean, who offers him the covenant you seeks indefinitely in exchange for an offering of 26,000 gp in destroyed magic items aligned with The Host and an agreement to perform a minor favor for the protean in the future which the protean knows will be hardly an inconvenience at all—simply destroy the next purple magic item that the barbarian finds accidentally (which the protean secretly knows might have been instrumental in stopping a protean incursion in the distant future).
+
+**Coaxing Patrons**
+Because a covenant can be a complex and lasting relationship, many spirits must be won over before they are willing to invest in a potential supplicant. Depending on how wary the spirit is, this might be accomplished with a simple [[[Diplomacy]]] check to improve the spirit’s attitude, gaining enough trust with a spirit contact using the contact campaign system, arguing against its misgivings in a verbal duel, or achieving enough sway with the individual influence system.
+
+   Spirits who make many covenants as a matter of course, such as contract devils or leprechauns, need only be indifferent toward the supplicant provided that the covenant is simple and the offering comes in the form of interesting wealth, although they might demand to use the [[[covenants|ephemeral patronage rules]]] unless they are at least friendly. Other spirits who are not picky about whom they grant covenants generally sell a simple covenant if they are at least friendly toward the supplicant; spirits who are warier must generally be made helpful first. If the supplicant has not yet met an appropriate spirit but has contact with related spirits, you might build your reputation with their organization of spirits (such as an infernal court of devils, a loose coterie of fey, or a cult of liches and their undead lackeys) to be placed in contact with an appropriate spirit using the organization influence system. Below are guidelines for using these different means of coaxing patrons into service.
+
+**Contacts:** Spirit contacts consider forming covenants under the ephemeral patronage rules with simple offerings of interesting wealth to have a Risk score of at least 2. Forming covenants under standard patronage rules has a Risk score of at least 3. Accepting unusual offerings has a Risk score of at least 4, if the spirit will even consider it. For the purpose of negotiation checks, patroning a covenant has a CR equal to the spirit’s CR.
+
+**Individual Influence:** Using individual influence, a supplicant needs at least minor sway with a spirit to negotiate a straightforward covenant for a standard offering of wealth the spirit finds appealing (such as items that particularly suit its methods or interests, or items that pose a particular threat to your kept from your enemies, perhaps for your to re-purpose or destroy). A supplicant usually needs at least moderate sway to negotiate a complex covenant, a covenant that poses any risk to the spirit, or a covenant purchased for an offering other than wealth.
+
+**Organizational Influence:** Using organizational influence, a supplicant generally needs to achieve membership rank 3 in an appropriate organization of moderate or strong prominence, or rank 2 in an appropriate organization of preeminent prominence, to secure a patron for the specific appropriate covenant you wants in exchange for an offering of wealth. The next rank higher is generally required in order to secure a covenant with complex terms, serious risks, or in exchange for an unusual offering. An appropriate organization might be a church that keeps in touch with their deity’s divine servants, a druid circle with close ties to the fey, an esoteric order of occultists who deal with undead lords of the Shadow Plane, or an organization composed of spirits. Spirit organizations range from heavenly choirs of celestials (which might be contacted on a good-aligned plane or by assisting their members in conflicts elsewhere), to secretive fey courts (which might be found in a remote wilderness or in the primal otherworld of the fey), to vampire cabals (which might be discovered in the vast catacombs of a metropolis they manipulate from behind the scenes), to countless other groups.
+
+**Sealing the Deal: Negotiating Covenants**
+Only some spirits feel the need for a personal relationship with a mortal before they trade power to that mortal through a covenant. Other, more business-like spirits such as devils simply care about setting advantageous terms to such arrangements. The player and GM might not want to simply roleplay this exchange for a number of reasons. In all likelihood, one or both are not as eloquent or sharp as the characters they are portraying. Negotiating a simple arrangement with a spirit who trusts the PC or who sees the covenant as a casual business relationship can be accomplished as a [[[Diplomacy]]] check to request a favor; the more favorable the terms for the PC, the more difficult the check. If the spirit does not trust the PC enough at first or if the terms are complex, a verbal duel (described in the intrigue rules) might be more appropriate.
+
+   Once the terms are set, the ritual to create the covenant is usually quick and flashy.
+
+**Mercenary Spirits**
+ Some spirits are only too happy to help supplicants make covenants. These spirits thrive on covenant negotiations and derive much of their power, prestige, or sustenance from such bargains. Without more complex negotiations noted elsewhere, they generally offer fairly fixed terms for only a few particularly popular covenants, and they tend to grant covenants using the [[[covenant|ephemeral patronage rules]]]. Below are two examples of such mercenary spirits and all the covenants such each might offer, listed by grade. A few offer covenants in exchange for variant offerings, described below.
+
+##purple|**Devil, Contract (Phistophilus)**##
+(Outsider [devil], 13 HD, CR 10, Cha 22)
+Phistophiluses sometimes accept offerings of powerful good magic items for them to corrupt or destroy. A phistophilus can grant the covenants listed here instead of the usual benefits when it uses its infernal contract ability.
+* Least (3,250 gp offering or soul)—dark arcana I, diabolic assistant, gift of glory I, gift of skill I, imbued armor I, lesser gift of treasure, spell secrets I.
+* Minor (6,500 gp offering or soul)—dark arcana II, fiendish sight, gift of glory II, gift of hardiness, gift of skill II, gift of treasure, imbued armor II, immortal resilience, spell secrets II.
+* Major (13,000 gp offering or soul)—dark arcana III, death undone, dimensional stride, gift of glory III, imbued armor III, lesser resist magic, mind-snaring gaze, possessed weapon I, spell secrets III, superhuman perfection I, superior mind I, unnatural talent, vast potential I.
+* Greater (26,000 gp offering or soul)—astral secrets, boundless step, countless wishes, imbued armor IV, innocuous demeanor, phantasmal hunt, possessed weapon II, spell secrets IV, superhuman perfection II, superior mind II, vast potential II, wishes granted.
+
+##purple|**Shadow Collector**##
+ (Fey, 12 HD, CR 8, Cha 18)
+ Shadow collectors accept offerings of magic clothing, but often offer covenants in trade for shadows that they harvest with their steal shadow ability.
+* Least (3,000 gp offering or shadow)—frightful violence, gift of glory I, gift of skill I, lesser gift of treasure.
+* Minor (6,000 gp offering or shadow)—gift of glory II, gift of skill II, gift of treasure, immortal 
+resilience.
+* Major (12,000 gp offering or shadow)—gift of glory III, spell secrets III, unnatural talent.
+
+Below are other spirits that are relatively easy to entice into covenants, either ephemeral or traditional.
+
+##purple|**Demon, Glabrezu**##
+(Outsider [demon], 12 HD, CR 13, Cha 20)
+ Glabrezus sometimes accept variant offerings of soul.
+
+##purple|**Demon, Succubus **
+(Outsider [demon], 8 HD, CR 7, Cha 27)
+Succubi favor offerings such as clothing, jewelry, and illusion-based items that assist in seduction. They sometimes accept the energy drain or soul variant offerings. Their covenants grant them the same influence over supplicants as their profane gift ability.
+
+##purple|**Div, Doru**##
+(Outsider [div], 3 HD, CR 2, Cha 14)
+Obsessed with secrets and bargains, dorus often accept variant offerings of memory.
+
+##purple|**Genie, Djinni**##
+(Outsider [air], 7 HD, CR 5, Cha 15)
+Djinn favor offerings of unusual wondrous items.
+
+##purple|**Genie, Efreeti**##
+(Outsider [fire], 10 HD, CR 8, Cha 15)
+ Efreet favor offerings of magic weapons.
+
+##purple|**Genie, Marid**##
+(Outsider [water], 12 HD, CR 9, Cha 16)
+Marids favor musical or artistic offerings.
