@@ -82,3 +82,69 @@ Djinn favor offerings of unusual wondrous items.
 ##purple|**Genie, Marid**##
 (Outsider [water], 12 HD, CR 9, Cha 16)
 Marids favor musical or artistic offerings.
+
+##purple|**Ghost**##
+(Undead, 7 HD, CR 7, Cha 20)
+ Ghosts favor offerings that remind it of things it cherished in life as well as those that will help it find rest. Ghosts sometimes accept the possession or corruption (possession) variant offerings.
+
+##purple|**Leanan Sidhe**##
+ (Fey, 11 HD, CR 9, Cha 21)
+ Leanan sidhe can use their life drain ability on any supplicant of their covenants. They sometimes accept variant offerings of ability, vitality, or years.
+
+##purple|**Lich **##
+(Undead, 11 HD, CR 12, Cha 16)
+ Liches favor any arrangement that gives them more power or eliminate threats, but particularly favor the destruction of powerful undead-destroying items and variant offerings of vitality.
+
+##purple|**Mercane**##
+ (Outsider, 6 HD, CR 5, Cha 15)
+ Mercanes favor offerings of magic items that are unusual and exotic.
+
+##purple|**Muse**##
+ (Fey, 17 HD, CR 16, Cha 29)
+ Muses favor offerings of musical instruments.
+
+##purple|**Nymph**##
+(Fey, 8 HD, CR 7, Cha 25)
+ Nymphs favor offerings of items useful to druids.
+
+##purple|**Shae**##
+ (Outsider [extraplanar], 4 HD, CR 4, Cha 17)
+Shae favor offerings of illusion-based magic items. A shae can grant their lesser shadow evocation spell with spell secrets II as if it had 5 HD for an offering of 2,500 gp. Treat lesser shadow evocation as on the same spell lists as shadow evocation.
+
+##purple|**Shaitan**##
+(Outsider [earth], 9 HD, CR 7, Cha 15)
+Shaitans favor offerings of magic items that provide them an edge in duels of magic or might.
+
+##purple|**Vampire**##
+(Undead, 8 HD, CR 9, Cha 26)
+Vampires sometimes accept the corruption (vampirism) variant offering. Vampires that fancy themselves refined are known to accept the years variant offering, which suppresses their bloodthirst for a time.
+
+##purple|**Vilderavn**##
+(Fey, 22 HD, CR 16, Cha 23)
+Vilderavns favor offerings of relics from ruined noble families as well as rare magic weapons.
+-----
+**Variant Offerings**
+ Although magic items or other appropriate treasure are the most common form of offering, occasionally a patron is more interested in something else. Below are some common sorts of prices exacted by various spirits in exchange for the ability to draw on their essence in the form of a covenant. An alternate price removes the need to make an offering of treasure, but does not remove the requirement of performing a purification ritual to take the Covenant Supplicant feat in the first place. The GM is encouraged to think carefully before allowing a PC to gain a covenant without paying in wealth, and to make the offering one that contributes to the campaign’s story or presents the appropriate amount of hardship for the character.
+
+**Ability:** Patrons such as greedy fey and outsiders might be willing to take a supplicant’s abilities as payment for a covenant. This inflicts a penalty on the supplicant for the covenant’s duration. The patron simultaneously gain an inherent bonus half as large to the same ability score. As long as the penalty is suppressed or the penalized ability score’s modifier is below +0, the covenant’s benefit is likewise suppressed. If the penalty is undone the covenant is broken.
+* **Least:** –2 penalty.
+* **Minor:** –4 penalty.
+* **Major:** –6 penalty.
+* **Greater:** –8 penalty.
+* **Superior:** –12 penalty.
+
+**Challenge:** Defeat a foe, set back a rival, rescue an ally, or retrieve an important item for the patron, turning over to the patron the supplicant’s fair share of any treasure found or earned. The target is generally one that requires at least a few days’ adventuring to reach for the party, overcoming at least three encounters with an average CR at or above the average party level or the patron’s CR, whichever is higher.
+
+**Corruption:** Some patrons have a vested interest in spreading corruption (see the horror rules) to mortals. They might allow a supplicant to suffer a corruption rather than pay a traditional offering for a covenant. Devils spread hellbound corruption, fey spread the accursed corruption, ghouls spread ghoul corruption, kytons spread shadowbound corruption, incorporeal undead and outsiders with the ability to possess mortals spread possessed corruption, and vampires spread vampirism. The corruption immediately inflicts a number of manifestation levels according to the grade of the covenant, but the supplicant must use the vile corruptions variant and must forgo all the gifts (except gifts that specify they cannot be forgone as part of a vile corruption) while gaining all the stains. The supplicant cannot form a covenant that would require your to accept more manifestation levels in this fashion (including any gained from previous covenants or from traditional corruption) than 1 + half your character level or 9, whichever is lower. Once the supplicant is corrupted, you can gain manifestation levels normally and the corruption can progress. Removing the corruption or any of the stains breaks the covenant.
+* **Least:** 1 manifestation level.
+* **Minor:** 3 manifestation levels.
+* **Major:** 5 manifestation levels.
+* **Greater:** 7 manifestation levels.
+* **Superior:** 9 manifestation levels.
+
+**Energy Drain:** Evil and undead patrons often demand a portion of raw soulstuff at regular intervals. This takes the form of one or more permanent negative levels. The negative levels may be inflicted on the mortal’s soul, or the mortal may offer a helpless living creature with at least as many Hit Dice as negative levels required. (Inflicting these negative levels on a helpless creature is an evil act.) Fortunately, these negative levels can be restored by the usual means without violating the covenant. Unfortunately, any creature that dies while suffering from these levels has its soul confined to the domain of the spirit patron, who may do with the soul as it wishes. In addition, anyone who suffers these negative levels slowly acquires a twisted and wasted cast to your appearance, hinting at the dark dealings you has taken part in. Common rates are indicated below for each level of covenant. This variant offering is not recommended for player characters.
+* **Least:** 1 negative level every three months.
+* **Minor:** 2 negative levels every two months.
+* **Major:** 3 negative levels every new moon.
+* **Greater:** 5 negative levels every fortnight on the half-moon.
+* **Superior:** 7 negative levels every week.
