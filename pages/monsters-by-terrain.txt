@@ -21,7 +21,7 @@ title:Monsters By Terrain
 [[/module]]
 [[/tab]]]
 [[tab Hills]]
-[[module ListPages category="*" order="title" perPage="250" tags="hills" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tags=" hill hills" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
