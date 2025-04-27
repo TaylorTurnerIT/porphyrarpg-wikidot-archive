@@ -8,6 +8,7 @@ __Defense__
 **HP** 51 (6d10+18)
 **Fort** +5, **Ref** +6, **Will** +6
 **Immune** fire
+**Vulnerable** cold
 __Offense__
 **Speed** 5 ft., fly 60 ft.
 **Melee** bite +8 (1d6+2 plus [[[grab]]]), 4 claws +9 (1d4+2)
