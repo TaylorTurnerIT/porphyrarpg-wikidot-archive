@@ -10,7 +10,7 @@ Small [[[outsider]]] ([[[elemental]]], [[[native]]], [[[water]]])
 **HP** 19 (3d10+3)
 **Fort** +2; **Ref** +3; **Will** +5
 **DR** 5/porphyrite; **Immune** bleed, cold, critical hits, flanking, paralysis, precision damage, poison, sleep
-**Vulnerable** sonic
+**Vulnerable** fire
 ##purple|**__Offense__**##
 **Speed** 20 ft., swim 90 ft. 
 **Melee** slam +4 (1d4+1)
