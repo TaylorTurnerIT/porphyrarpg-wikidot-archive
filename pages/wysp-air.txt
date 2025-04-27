@@ -9,6 +9,7 @@ __Defense__
 **HP** 19 (3d10+3)
 **Fort** +2, **Ref** +7, **Will** +4
 **Immune** electricity, elemental traits
+**Vulnerable** acid
 __Offense__
 **Speed** fly 100 ft.
 **Melee** 2 tendrils +10 (1d3+2)
