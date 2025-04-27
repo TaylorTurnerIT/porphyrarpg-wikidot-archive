@@ -8,7 +8,8 @@ __Defense__
 **HP** 138 (12d10+72)
 **Fort** +10; **Ref** +14; **Will** +10
 **Defensive Abilities** [[[natural invisibility]]]
-**DR** 10/--; **Immune** elemental traits
+**DR** 10/--; **Immune** elemental traits, electricity
+**Vulnerable** acid
 __Offense__
 **Speed** 60 ft., fly 60 ft.
 **Melee** 2 slams +19 (2d8+6 plus [[[grab]]])
