@@ -8,7 +8,7 @@ __Defense__
 **HP** 341 (22d10+220); **regeneration** 15 (earthbane)
 **Fort** +19, **Ref** +23, Will +23
 **DR** 15/--; **Defensive Abilities** windblessed; **Immune** daze, electricity, elemental traits; **Resist** cold 30, fire 30
-**Weaknesses** earthbane
+**Vulnerable** acid; **Weaknesses** earthbane
 __Offense__
 **Speed** 30 ft., fly 480 ft.
 **Melee** +5 [[[shock]]] [[[sonic]]] spear +31/+31/+26/+26 (1d8+11/17-20/×3 plus 1d6 electricity)
