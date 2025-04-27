@@ -8,6 +8,7 @@ AC 18, flat-footed 17; **SR** 10
 **HP** 15 (2d10+4)
 **Fort** +3, **Ref** +1, **Will** +4; **ACP** -3
 **Immune** fire
+**Vulnerable** cold
 __Offense__
 **Speed** 30 ft. (20 ft. in armor)
 **Melee** mwk warhammer +4 (1d8+1/×3 plus 1d6 fire)
