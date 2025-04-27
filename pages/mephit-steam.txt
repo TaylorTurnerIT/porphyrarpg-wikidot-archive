@@ -8,6 +8,7 @@ __Defense__
 **HP** 19 (3d10+3); **fast healing** 2 (boiling water, steam)
 **Fort** +2, **Ref** +5, **Will** +3
 **DR** 5/magic; **Immune** fire
+**Vulnerable** cold
 __Offense__
 **Speed** 30 ft., fly 40 ft.
 **Melee** 2 claws +5 (1d3+1)
