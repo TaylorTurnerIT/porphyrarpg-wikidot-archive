@@ -11,14 +11,14 @@ A river drake is a crafty, careful hunter that uses its watery home to provide c
 River drakes are much more likely to hunt in groups than most other drakes, threatening river traffic or assaulting lakefront or riverside towns if their numbers are large enough. However, these disorganized raids are quick to retreat from any hint of significant resistance.
 
 ##purple|**River Drake**##
-dragon ([[[amphibious]]], [[[water]]])
+dragon ([[[amphibious]]])
 **Senses** [[[darkvision]]], [[[scent]]]
 **Natural Armor** +3
 **HD** 4d12
 **Immue** drake immunities
 **Special Attacks** caustic mucus, [[[pounce]]]
 **Str** 9, **Dex** 20, **Con** 13, **Int** 8, **Wis** 10, **Cha** 9
-##purple|**__Ecology__**
+##purple|**__Ecology__**##
 **Environment** marine
 **Organization** solitary, pair, or rampage (3–12)
 **Treasure Value** standard
