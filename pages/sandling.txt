@@ -8,7 +8,8 @@ __Defense__
 **HP** 26 (4d10+4)
 **Fort** +5, **Ref** +2, **Will** +4
 **DR** 5/--; **Immune** acid, elemental traits
-**Vulnerable** electricity__Offense__
+**Vulnerable** electricity
+__Offense__
 **Speed** 30 ft., burrow 20 ft.
 **Melee** bite +6 (1d8+4)
 **Space** 10 ft.; **Reach** 5 ft
