@@ -1,6 +1,6 @@
-title:Radiant Beam
-**Radiant Beam**
-Evocation [light, radiant]
+title:Verdant Beam
+**Verdant Beam**
+Evocation [verdant]
 **Level** 1 (complex)
 **Casting Time** 1 standard action
 **Components** V, S, M (strip of magnesium)
@@ -10,4 +10,4 @@ Evocation [light, radiant]
 **Saving Throw** none
 **Spell Resistance** yes
 
-This spell creates a painfully bright beam of radiance that strikes one target within 30 ft. with a caster check. The beam does 1d3 radiant damage. Additionally, the target is dazzled for 1 minute.
+This spell creates a painfully vibrant beam of verdant energy that strikes one target within 30 ft. with a caster check. The beam does 1d3 verdant damage. Additionally, the target is [[[dazzled]]] for 1 minute.
