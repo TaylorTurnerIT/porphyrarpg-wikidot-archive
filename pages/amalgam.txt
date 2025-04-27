@@ -9,8 +9,8 @@ Huge [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 (-2 Dex, +25 natural, -2 size)
 **HP** 262 (25d10+125)
 **Fort** +19; **Ref** +6, **Will** +14
-**DR** 15/porphyrite; **Immune** elemental traits
-**Vulnerable** spells
+**DR** 15/porphyrite; **Immune** acid, elemental traits
+**Vulnerable** electricity, spells
 ##purple|**Offense**##
 **Speed** 50 ft.
 **Melee** 2 slams +36 (4d8+19/17-20)
