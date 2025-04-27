@@ -7,7 +7,7 @@ __Defense__
 (+11 natural)
 **HP** 73 (7d10+35)
 **Fort** +5, **Ref** +5, **Will** +5
-**DR** 5/bludgeoning; **Immune** acid, cold, fire, flanking; **Resist** electricity 10
+**DR** 5/bludgeoning; **Immune** acid, cold, fire, flanking
 **Vulnerable** electricity
 __Offense__
 **Speed** 20 ft., burrow 20 ft.; [[[earth glide]]]
