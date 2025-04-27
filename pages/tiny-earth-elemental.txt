@@ -10,7 +10,8 @@ __Defense__
 (+8 natural, +2 size)
 **HP** 6 (1d10+1)
 **Fort** +3, **Ref** +0, **Will** +2
-**Immune** elemental traits
+**Immune** acid, elemental traits
+**Vulnerable** electricity
 __Offense__
 **Speed** 20 ft., burrow 20 ft., [[[earth glide]]]
 **Melee** slam +5 (1d4+1)
