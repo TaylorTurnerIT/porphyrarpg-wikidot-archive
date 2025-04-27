@@ -7,4 +7,5 @@ Chthonic creatures are native denizens of the Elemental Plane of Earth. They pro
 ||~ Hit Dice||~ DR||~ Resist Acid	||~ Acid  Damage||
 ||1–4	||—	||10||	1||
 ||5–10||	3/—||	15||	1d6||
-||11+	||5/—	||20||	2d6||
+||11-15||5/—	||20||	2d6||
+||16-20||8/—	||Immune acid; vulnerable electricity||3d6||
