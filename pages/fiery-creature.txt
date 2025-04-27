@@ -6,5 +6,6 @@ Fiery creatures are native denizens of the Elemental Plane of Fire, and act as c
 
 ||~ Hit Dice||~ 	DR||~ Resist Fire||~ Fire Damage||
 ||1–4	||—	||10||	1||
-||5–10||	3/—||	15||	2d6||
-||11+	||5/—||	20	||3d6||
+||5–10||	3/—||	15||	1d6||
+||11-15	||5/—||	20	||2d6||
+||16-20	||8/—||Immune fire; vulnerable cold||3d6||
