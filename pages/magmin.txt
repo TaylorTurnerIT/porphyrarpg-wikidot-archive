@@ -9,6 +9,7 @@ __Defense__
 **HP** 30 (4d10+8)
 **Fort** +3, **Ref** +4, **Will** +6
 **DR** 5/magic; **Immune** elemental traits, fire
+**Vulnerable** cold
 __Offense__
 **Speed** 30 ft.
 **Melee** slam +7 (1d6+2 plus 1 fire and burn)
