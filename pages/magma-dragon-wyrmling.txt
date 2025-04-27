@@ -9,6 +9,7 @@ Small [[[dragon]]] ([[[extraplanar]]], [[[fire]]])
 **HP** 37 (5d12+5)
 **Fort** +7, **Ref** +7, **Will** +5
 **Immune** fire
+**Vulnerable** cold
 ##purple|**__Offense__**##
 **Speed** 40 ft., fly 150 ft. 
 **Melee** bite +7 (1d6+1), 2 claws +7 (1d4+1)
