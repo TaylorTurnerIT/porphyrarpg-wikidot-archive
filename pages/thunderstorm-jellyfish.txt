@@ -8,6 +8,7 @@ __Defense__
 **HP** 297 (22d8+198)
 **Fort** +18, **Ref** +9, **Will** +17
 **DR** 15/slashing; **Defensive Abilities** [[[amorphous]]], lightning storm; **Immune** electricity, mind
+**Vulnerable** acid
 __Offense__
 **Speed** fly 60 ft.
 **Melee** 6 tentacles +24 (2d8+16/18-20 plus 2d8 electricity plus [[[poison]]])
