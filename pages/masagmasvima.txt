@@ -9,7 +9,7 @@ __Defense__
 **HP** 207 (18d10+108)
 **Fort** +12, **Ref** +12, **Will** +15
 **DR** 10/—; **Immune** acid, elemental traits, fire
-**Vulnerable** cold
+**Vulnerable** cold, electricity
 __Offense__
 **Speed** 20 ft., burrow 20 ft., swim 40 ft.
 **Melee** bite +26 (2d6+10 plus 1d6 fire), 4 tentacles +26 (1d8+5 plus 1d6 fire plus [[[burn]]])
