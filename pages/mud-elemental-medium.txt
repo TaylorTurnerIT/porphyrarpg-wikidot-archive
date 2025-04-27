@@ -10,6 +10,7 @@ Medium [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[water]]])
 **HP** 30 (4d10+8)
 **Fort** +6, **Ref** +1, **Will** +4
 **Immune** acid, cold, elemental traits
+**Vulnerable** electricity, fire
 ##purple|**__Defense__**##
 **Speed** 20 ft., burrow 10 ft., swim 30 ft.; [[[earth glide]]]
 **Melee** slam +7 (1d6+4 plus entrap)
