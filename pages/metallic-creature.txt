@@ -7,4 +7,5 @@ Metallic creatures are native denizens of the Plane of Metal, and generally have
 ||~ Hit Dice||~ 	DR||~ 	Resist Sonic||~ Sonic Damage||
 ||1–4	||—	||10||	1||
 ||5–10||	3/—	||15||	1d6||
-||11+||	5/—	||20||	2d6||
+||11-15||	5/—	||20||	2d6||
+||16-20||	8/—	||Immune sonic; vulnerable verdant||	2d6||
