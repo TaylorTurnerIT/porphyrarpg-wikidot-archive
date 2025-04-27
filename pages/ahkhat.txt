@@ -9,7 +9,8 @@ Small [[[outsider]]] ([[[earth]]], [[[elemental]]], [[[native]]])
 (+1 Dex, +5 natural, +1 size)
 **HP** 38 (4d10+16)
 **Fort** +8, **Ref** +2, **Will** +5
-**Immune** elemental traits
+**Immune** acid, elemental traits
+**Vulnerable** electricity
 ##purple|**__Offense__**##
 **Speed** 30 ft.; structural Mobility
 **Melee** 2 slams +8 (1d6+3)
