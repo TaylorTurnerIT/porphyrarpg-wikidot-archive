@@ -7,4 +7,5 @@ Aerial creatures are native denizens of the Elemental Plane of Air, and they pos
 ||~ Hit Dice||~ 	DR	||~ Resist Electricity||~ 	Electricity Damage||
 ||1–4	||—	||10||	1||
 ||5–10||	3/—||	15||	1d6||
-||11+	||5/—	||20||	2d6||
+||11-15	||5/—	||20||	2d6||
+||16+||5/—	||immune to electricity; vulnerable to acid||	3d6||
