@@ -8,6 +8,7 @@ __Defense__
 **HP** 84 (8d10+40)
 **Fort** +5, **Ref** +10, **Will** +7
 **Immune** sonic; **Resist** fire 5
+**Vulnerable** verdant
 ____Offense____
 **Speed** 30 ft., climb 30 ft.
 **Melee** 2 slams +12 (1d10+5/19-20)
