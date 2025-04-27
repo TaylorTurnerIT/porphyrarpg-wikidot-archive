@@ -8,6 +8,7 @@ __Defense__
 **HP** 5 (1d8+1)
 **Fort** +3; **Ref** +2; **Will** +0
 **Immune** fire, vermin traits
+**Vulnerable** cold
 __Offense__
 **Speed** 30 ft., swim 20 ft.
 **Melee** 2 claws +0 (1d2–2 plus [[[grab]]] and heat)
