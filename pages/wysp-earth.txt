@@ -9,6 +9,7 @@ __Defense__
 **HP** 28 (3d10+12)
 **Fort** +3, **Ref** +4, **Will** +4
 **DR** 1/[[[porphyrite]]]; **Immune** acid, elemental traits
+**Vulnerable** electricity
 __Offense__
 **Speed** 20 ft., burrow 20 ft.; [[[earth glide]]]
 **Melee** 2 tendrils +7 (1d3+4)
