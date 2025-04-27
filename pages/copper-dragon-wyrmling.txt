@@ -3,7 +3,7 @@ parent:metallic-dragon-copper
 //Bright, shining copper scales run from the horn-crowned head to the ridged tail of this long-winged dragon.//
 
 ##purple|**Copper Dragon, Wyrmling (CR 4)**##
-Small [[[dragon]]] ([[[earth]]])
+Small [[[dragon]]] 
 **Init** 17; **Senses** dragon senses; **Notice** 11
 ##purple|**__Defense__**##
 **AC** 18, ff 15
