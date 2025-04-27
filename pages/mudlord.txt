@@ -8,7 +8,7 @@ __Defense__
 **HP** 67 (9d10+18)
 **Fort** +5, **Ref** +9, **Will** +7
 **DR** 10/[[[porphyrite]]]; **Defensive Abilities** [[[amorphous]]]; **Immune** acid, cold, elemental traits
-**Vulnerable** magic
+**Vulnerable** electricity, fire, magic
 __Offense__
 **Speed** 30 ft., swim 40 ft.; earth glide
 **Melee** 2 slams +13 (2d6+3 plus [[[grab]]])
