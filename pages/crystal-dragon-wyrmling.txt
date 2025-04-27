@@ -9,7 +9,8 @@ Small [[[dragon]]] ([[[earth]]])
 (+3 Dex, +2 natural, +1 size)
 **HP** 22 (3d12+3)
 **Fort** +4, **Ref** +6, **Will** +3
-**Immune** acid, sonic
+**Immune** acid
+**Vulnerable** electricity
 ##purple|**__Offense__**##
 **Speed** 60 ft., burrow 30 ft., climb 30 ft., fly 150 ft. 
 **Melee** bite +4 (1d6-1), 2 claws +3 (1d4-1)
