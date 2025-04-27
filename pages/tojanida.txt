@@ -8,6 +8,7 @@ __Defense__
 **HP** 51 (6d10+18)
 **Fort** +5, **Ref** +6, **Will** +6
 **Immune** cold, flanking; **Resist** electricity 10, fire 10
+**Vulnerable** fire
 __Offense__
 **Speed** 10 ft., swim 90 ft.
 **Melee** bite +9 (1d6+3), 2 claws +9 (1d6+3)
