@@ -7,6 +7,8 @@ __Defense__
 (+4 Dex, +1 dodge, +9 natural, –1 size)
 **HP** 114 (12d10+48)
 **Fort** +8, **Ref** +12, **Will** +10
+**Immune** cold
+**Vulnerable** fire
 __Offense__
 **Speed** 20 ft., swim 60 ft.
 **Melee** 2 slams +17 (2d6+6) or mwk trident +18/+13/+8 (2d6+9)
