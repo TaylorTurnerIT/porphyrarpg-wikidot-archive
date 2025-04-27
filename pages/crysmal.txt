@@ -7,7 +7,8 @@ __Defense__
 (+2 Dex, +4 natural, +1 size)
 **HP** 26 (4d10+4)
 **Fort** +4, **Ref** +6, **Will** +5
-**DR** 5/bludgeoning; **Immune** acid, cold, fire; **Resist** electricity 10
+**DR** 5/bludgeoning; **Immune** acid; **Resist** electricity 10
+**Vulnerable** electricity
 __Offense__
 **Speed** 30 ft., burrow 20 ft.
 **Melee sting** +7 (2d6+3)
