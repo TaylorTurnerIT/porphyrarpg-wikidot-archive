@@ -8,6 +8,7 @@ __Defense__
 **HP** 39 (6d10+6)
 **Fort** +3, **Ref** +10, **Will** +7
 **DR** 5/—; **Defensive Abilities** [[[air mastery]]], elemental traits; **Immune** electricity
+**Vulnerable** acid
 __Offense__
 **Speed** fly 80 ft.
 **Melee** 2 slam +11 (1d4+1 plus 2d4 electricity)
