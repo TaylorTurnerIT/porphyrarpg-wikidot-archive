@@ -7,7 +7,8 @@ __Defense__
 (+11 Dex, +1 dodge, +8 natural, –2 size)
 **HP** 152 (16d10+64)
 **Fort** +9, **Ref** +21, **Will** +10
-**DR** 10/—; **Immune** elemental traits
+**DR** 10/—; **Immune** elemental traits, electricity
+**Vulnerable** acid
 __Offense__
 **Speed** fly 100 ft.
 **Melee** 2 slams +25 (2d8+9)
