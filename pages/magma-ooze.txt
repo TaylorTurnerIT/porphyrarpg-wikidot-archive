@@ -8,7 +8,7 @@ __Defense__
 **HP** 85 (9d8+45)
 **Fort** +8, **Ref** –2, **Will** –2
 **Defensive Abilities** [[[split]]] (cold and slashing, 8 hp); **Immune** fire, ooze traits
-**Vulnerable** water
+**Vulnerable** cold
 __Offense__
 **Speed** 10 ft., climb 10 ft.
 **Melee** slam +14 (2d6+13 plus 2d6 [[[grab]]] and [[[burn]]])
