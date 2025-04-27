@@ -10,6 +10,7 @@ __Defense__
 **HP** 13 (2d10+2)
 **Fort** +4, **Ref** +4, **Will** +1
 **Defensive Abilities** construct concord, sleep induction; **Immune** electricity
+**Vulnerable** acid
 __Offense__
 **Speed** 30 ft., fly 10 ft.
 **Melee** bite +2 (1d6+1 electricity)
