@@ -8,6 +8,7 @@ __Defense__
 **HP** 95 (10d10+40)
 **Fort** +7, **Ref** +10, **Will** +9
 **Immune** fire
+**Vulnerable** cold
 __Offense__
 **Speed** 20 ft., fly 40 ft.
 **Melee** 2 slams +15 (1d8+6 plus 1d6 fire) or mwk falchion +16/+11 (2d6+9/18–20)
