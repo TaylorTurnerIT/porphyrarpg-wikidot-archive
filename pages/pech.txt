@@ -7,8 +7,8 @@ __Defense__
 (+1 Dex, +4 natural, +1 size)
 **HP** 33 (6d6+12)
 **Fort** +5, **Ref** +6, **Will** +6
-**DR** 5/cold iron; **Immune** petrification
-**Weaknesses** light blindness
+**DR** 5/cold iron; **Immune** acid, petrification
+**Vulnerable** electricity; **Weaknesses** light blindness
 __Offense__
 **Speed** 20 ft.
 **Melee** mwk heavy pick +10 (1d4+6/×4)
