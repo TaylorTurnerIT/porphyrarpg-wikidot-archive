@@ -8,6 +8,7 @@ __Defense__
 **HP** 58 (9d8+18)
 **Fort** +3, **Ref** +12, **Will** +9
 **Defensive Abilities** [[[natural invisibility]]]; **Immune** electricity, magic
+**Vulnerable** acid
 __Offense__
 **Speed** fly 50 ft.
 **Melee** shock +16 (3d8 electricity)
