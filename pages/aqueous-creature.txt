@@ -8,4 +8,5 @@ underwater. An aqueous creature’s CR increases by 1 only if the base creature 
 ||~ Hit Dice||~ 	DR||~ Resist Cold	||~ Cold  Damage||
 ||1–4||	—||	10||	1||
 ||5–10||	3/—||	15||	1d6||
-||11+||	5/—||	20||	2d6||
+||11-15||	5/—||	20||	2d6||
+||16-20||	8/—||Immune cold; vulnerable fire||	3d6||
