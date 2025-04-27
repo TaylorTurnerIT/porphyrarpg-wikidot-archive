@@ -8,6 +8,7 @@ __Defense__
 **HP** 85 (9d10+36)
 **Fort** +7, **Ref** +9, **Will** +6
 **DR** 10/magic; **Immune** elemental traits, fire
+**Vulnerable** cold
 __Offense__
 **Speed** 60 ft.
 **Melee** mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 fire), mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 fire) or 2 slams +14 (1d4+5 plus 1d6 fire)
