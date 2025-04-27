@@ -8,6 +8,7 @@ __Defense__
 **HP** 11 (2d10)
 **Fort** +3, **Ref** +5, **Will** +0
 **Immune** electricity, elemental traits
+**Vulnerable** acid
 __Offense__
 **Speed** fly 100 ft.
 **Melee** slam +5 (1d4 plus shock)
