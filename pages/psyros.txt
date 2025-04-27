@@ -7,8 +7,8 @@ __Defense__
 (+2 **Dex**, +16 natural)
 **HP** 183 (18d10+84)
 **Fort** +10, **Ref** +13, **Will** +11
-**Immune** elemental traits
-**Vulnerable** water
+**Immune** elemental traits, fire
+**Vulnerable** cold
 __Offense__
 **Speed** 30 ft.
 **Melee** fire lash +22/+22/+17/+17 (9d6 fire)
