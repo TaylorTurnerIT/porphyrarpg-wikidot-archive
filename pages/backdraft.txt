@@ -8,6 +8,7 @@ __Defense__
 **HP** 275 (22d10+154)
 **Fort** +16, **Ref** +19, **Will** +15
 **DR** 10/[[[porphyrite]]]; **Defensive Abilities** elemental traits; **Immune** electricity, fire
+**Vulnerable** acid
 __Offense__
 **Speed** fly 40 ft.
 **Melee** slam +27/+27/+22/+22 (8d6 fire or electricity damage)
