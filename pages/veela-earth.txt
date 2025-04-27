@@ -8,6 +8,7 @@ __Defense__
 **HP** 85 (9d10+36)
 **Fort** +7, **Ref** +9, **Will** +6
 **DR** 10/adamantine and magic; **Immune** acid, elemental traits
+**Vulnerable** electricity
 __Offense__
 **Speed** 30 ft.
 **Melee** mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 acid), mwk dagger +13/+8 (1d4+5/19-20 plus 1d6 acid) or 2 slams +14 (1d4+5 plus 1d6 acid)
