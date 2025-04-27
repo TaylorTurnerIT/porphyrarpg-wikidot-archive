@@ -7,7 +7,8 @@ __Defense__
 (+6 Dex, +1 dodge, +2 natural, –1 size)
 **HP** 60 (8d10+16)
 **Fort** +6, **Ref** +12, **Will** +6
-**DR** 5/—; **Immune** electricity, [[[elemental]]] traits
+**DR** 5/porphyrite; **Immune** electricity, [[[elemental]]] traits
+**Vulnerable** acid
 __Offense__
 **Speed** fly 100 ft.
 **Melee** 2 slams +13 (1d8+3 plus [[[zap]]])
