@@ -7,7 +7,8 @@ __Defense__
 (+5 Dex, +6 natural, –1 size)
 **HP** 68 (8d10+24)
 **Fort** +5, **Ref** +11, **Will** +6
-**DR** 5/—
+**DR** 5/porphyrite; **Immune** electricity
+**Vulnerable** acid
 __Offense__
 **Speed** 30 ft., fly 50 ft.
 **Melee** bite +12 (1d6+2), 2 claws +12 (1d6+2), 2 wings +12 (1d6+2)
