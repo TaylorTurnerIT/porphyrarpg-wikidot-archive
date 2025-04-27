@@ -8,6 +8,7 @@ __Defense__
 **HP** 60 (8d10+16)
 **Fort** +8, **Ref** +11, **Will** +4
 **DR** 5/[[[porphyrite]]]; **Immune** elemental traits, fire
+**Vulnerable** cold
 __Offense__
 **Speed** 50 ft.
 **Melee** 2 slams +12 (1d8+2 plus burn)
