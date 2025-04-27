@@ -2,14 +2,14 @@ title:Chuspiki
 //This tiny creature, covered in a thick coat of fluffy fur, glides through the air, riding invisible currents on its fanlike tail.//
 
 ##purple|**Chuspiki (CR 2)**##
-Tiny [[[magical beast]]] ([[[air]]])
+Tiny [[[magical beast]]]
 **Init** 13; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 15
 ##purple|**__Defense__**##
 **AC** 15, flat-footed 12 
 (+3 Dex, +2 size)
 **HP** 19 (3d10+3)
 **Fort** +4, **Ref** +6, **Will** +0
-**Defensive Abilities** wind blessed, wind form; **Immune** electricity
+**Defensive Abilities** wind blessed, wind form
 ##purple|**__Offense__**##
 **Speed** 30 ft., fly 60 ft.
 **Melee** tail fan +8 (1d4-2/×3)
