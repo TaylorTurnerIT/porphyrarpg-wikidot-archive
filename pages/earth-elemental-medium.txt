@@ -10,6 +10,7 @@ Medium [[[outsider]]] ([[[earth]]], [[[elemental]]])
 **HP** 34 (4d10+12)
 **Fort** +7, **Ref** +0, **Will** +4
 **Immune** acid, elemental traits
+**Vulnerable** electricity
 ##purple|**__Offense__**##
 **Speed** 20 ft., burrow 20 ft., [[[earth glide]]]
 **Melee** slam +9 (1d8+7)
