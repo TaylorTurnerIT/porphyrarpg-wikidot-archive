@@ -9,7 +9,8 @@ Small [[[dragon]]] ([[[amphibious]]], [[[extraplanar]]], [[[water]]])
 (+2 Dex, +3 natural, +1 size)
 **HP** 26 (4d12)
 **Fort** +4, **Ref** +6, **Will** +4
-**Immune** acid
+**Immune** cold
+**Vulnerable** fire
 ##purple|**__Offense__**##
 **Speed** 60 ft., swim 60 ft., fly 150 ft. 
 **Melee** bite +7 (1d6+3), 2 claws +7 (1d4+3)
