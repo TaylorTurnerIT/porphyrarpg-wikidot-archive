@@ -11,6 +11,28 @@ Most characters begin their adventuring as adults but some choose to adventure a
 The modifiers above stack.
 
 Please consult with your GM for what an appropriate starting age would be for your character.
+
+**Table 1.1: Random Starting Age (in years)**
+||~  Race ||~ Adult ||~ Intuitive^^1^^||~ Self-taught^^2^^||~  Trained^^3^^||
+|| Adopted human|| 15 ||+1d4 ||+1d6 ||+2d6||
+|| Blood gnome ||30 ||+3d6 ||+5d6|| +7d6||
+|| Half-dwarf|| 30|| +2d4|| +2d6|| +4d6||
+|| Hidefoot|| 22|| +2d4|| +3d6|| +4d6||
+|| Necrom ||120 ||+4d6 ||+8d6|| +12d6||
+|| Orc-kith|| 14 ||+1d4 ||+1d6|| +2d6||
+|| Shadow gnome ||35 ||+4d6 ||+6d6|| +9d6||
+|| Sharukh|| 20 ||+1d6 ||+4d6 ||+7d6||
+|| Stone dwarf ||40 ||+3d6 ||+5d6|| +7d6||
+|| Strandling ||18 ||+1d6 ||+2d6|| +3d6||
+|| Twistborn ||110 ||+3d6|| +5d6|| +8d6||
+|| Wellen ||25|| +2d6|| +3d6|| +4d6||
+|| Wildchild|| 14 ||+1d4 ||+1d6|| +4d6||
+|| Willowbranch ||20 ||+1d6|| +2d8|| +3d6||
+^^1^^ This category includes barbarians, oracles, rogues, and sorcerers.
+^^2^^ This category includes bards, cavaliers, fighters, gunslingers, paladins, rangers, summoners, and witches.
+^^3^^ This category includes alchemists, clerics, druids, inquisitors, magi, monks, and wizards.
+
+
 -----
 **Height and Weight**
 To determine a character’s height, roll the modifier dice indicated on Table: Random Height and Weight and add the result, in inches, to the base height for your character’s race. To determine a character’s weight, multiply the result of the modifier dice by the weight multiplier and add the result to the base weight for your character’s race.
