@@ -68,13 +68,21 @@ To determine a character’s height, roll the modifier dice indicated on Table: 
 
 ||||||||||||~ Table: Random Height and Weight||
 ||~ Race||~ Height||~ Weight (lbs.)||~ Mod. Dice||~ Weight Mult.||
+|| Adopted human, female|| 4' 5"|| 85 lbs. ||2d10 ||x5 lbs.||
+|| Adopted human, male|| 4' 10" || 120 lbs. || 2d10 x5 lbs. ||
 ||Anpur||6’||225||2d8||x5||
+||Blood gnome, female|| 3’|| 35 lbs. ||2d4 ||x1 lb.||
+|| Blood gnome, male|| 3’ 3”|| 40 lbs. ||2d4 ||x1 lb. ||
 ||Dragonblood||4’ 10”||115||2d10||x5||
 ||Dwarf||3’ 8”||140||2d4||×7||
 ||Elf||5’ 4”||100||2d8||x3||
 ||Erkunae||5’ 10”||110||2d10||x5||
 ||Eventual||5’ 4”||120||2d8||x5||
+||Half-dwarf, female|| 3’ 7” ||120 lbs. || 4d4|| x6 lbs. ||
+|| Half-dwarf, male|| 3’ 9” || 150 lbs.|| 4d4 ||x6 lbs. ||
 ||Half-human||4’ 8”||130||2d12||×7||
+|| Hidefoot, female|| 2’ 6” || 25 lbs. || 2d4 ||x1 lbs. ||
+|| Hidefoot, male|| 2’ 8” || 35 lbs. ||2d6|| x1 lbs. ||
 ||Orc||6 ft.||200||2d4||x6||
 ||Orcam||4’ 10”||130||2d12||x4||
 ||Zendiqi||4’ 8”||110||2d10||x5||
