@@ -1,4 +1,12 @@
 title:Additional Details
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+
 **Vital Statistics**
 The following section determines a character’s starting age, height, and weight. The character’s race and class influence these statistics. Consult your GM before making a character that does not conform to these statistics.
 
