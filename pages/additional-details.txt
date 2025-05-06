@@ -69,7 +69,7 @@ To determine a character’s height, roll the modifier dice indicated on Table: 
 ||||||||||||~ Table: Random Height and Weight||
 ||~ Race||~ Height||~ Weight (lbs.)||~ Mod. Dice||~ Weight Mult.||
 || Adopted human, female|| 4' 5"|| 85 lbs. ||2d10 ||x5 lbs.||
-|| Adopted human, male|| 4' 10" || 120 lbs. || 2d10 x5 lbs. ||
+|| Adopted human, male|| 4' 10" || 120 lbs. || 2d10 ||x5 lbs. ||
 ||Anpur||6’||225||2d8||x5||
 ||Blood gnome, female|| 3’|| 35 lbs. ||2d4 ||x1 lb.||
 || Blood gnome, male|| 3’ 3”|| 40 lbs. ||2d4 ||x1 lb. ||
@@ -83,8 +83,27 @@ To determine a character’s height, roll the modifier dice indicated on Table: 
 ||Half-human||4’ 8”||130||2d12||×7||
 || Hidefoot, female|| 2’ 6” || 25 lbs. || 2d4 ||x1 lbs. ||
 || Hidefoot, male|| 2’ 8” || 35 lbs. ||2d6|| x1 lbs. ||
+|| Necrom, female|| 5’ 2” || 100 lbs. || 2d6 ||x3 lbs. ||
+|| Necrom, male|| 5’ 2” ||  110 lbs. || 2d6 ||x3 lbs. ||
 ||Orc||6 ft.||200||2d4||x6||
+|| Orc-kith, female||4’ 5|| 95 lbs. || 2d10|| x6 lbs. ||
+|| Orc-kith, male|| 4’ 10” ||  130 lbs. || 2d10|| x6 lbs. ||
 ||Orcam||4’ 10”||130||2d12||x4||
+|| Shadow gnome, female|| 2’ 11” ||  30 lbs. || 2d4|| ×1 lb. ||
+|| Shadow gnome, male|| 3’ 1” || 35 lbs. ||2d4 ||×1 lb. ||
+|| Sharukh, male|| 3’ 11” || 160 lbs. || 2d6 ||x7 lbs. ||
+|| Stone dwarf, female||3’ 7” || 150 lbs. || 3d4 ||x8 lbs. ||
+|| Stone dwarf, male|| 3’ 9” || 180 lbs. || 3d4 ||x8 lbs. ||
+|| Strandling, female|| 5’ 4” || 85 lbs. ||2d8 ||x4 lbs. ||
+|| Strandling, male|| 5’ 4” ||95 lbs. || 2d8 ||x4 lbs. ||
+|| Twistborn, female|| 5’ 2” || 110 lbs. || 2d6 ||x4 lbs. ||
+|| Twistborn, male|| 5’ 4” || 120 lbs. || 2d8 ||x4 lbs. ||
+|| Wellen, female|| 5’ || 90 lbs. ||2d8 ||x5 lbs. ||
+|| Wellen, male||5’ 2” || 110 lbs. || 2d8 ||x5 lbs. ||
+|| Wild child, female||4’ 5” || 85 lbs. || 2d10 ||x4 lbs. ||
+|| Wild child, male|| 4’ 10” || 120 lbs. || 2d10 ||x4 lbs. ||
+|| Willowbranch, female|| 2’  7”|| 20 lbs.|| 2d4 ||x1 lbs.||
+|| Willowbranch, male||2’ 9” || 25 lbs. ||2d4 ||x1 lbs.||
 ||Zendiqi||4’ 8”||110||2d10||x5||
 -----
 **Carrying Capacity**
