@@ -32,4 +32,33 @@ Aasimar spring from beings that naturally inhabit the glorious Realms Beyond. Th
 # dog-like eyes
 # fur on the head
 # glowing eyes
+# snout-like nose structure
 ------
+
+**Lillend (Aasimar)**
+* **+2 Constitution, +2 Charisma, -2 Strength:** You have endurance and beauty but less in the way of physical prowess.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Deception]]]
+ # [[[Diplomacy]]]
+ # [[[Perception]]]
+ # [[[Profession]]]
+ # [[[Sense Motive]]]
+ # [[[Survival]]]
+* **Ability:** Choose either the natural hero ability or a spell-like ability, as detailed below.
+ * **Natural Performer (Su):** You gain 2 hero points that you can use as a [[[bard]]] with the everyday hero class ability. If they take levels in bard these points are additional points that can as part of your class. 
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwise noted):
+  # [[[charm person]]]
+  # [[[light]]] (2/day)
+  # [[[share language]]]
+  # [[[sleep]]]
+  # [[[hypnotism]]]
+  # [[[vanish]]]
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. feathery hair
+ 2. golden scales
+ 3. large, vibrantly colored pupils
+ 4. long, pointed ears
+ 5. small, feathered wings
+ 6. wide, almond-shaped eyes
+-----
