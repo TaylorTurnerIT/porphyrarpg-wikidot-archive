@@ -62,3 +62,31 @@ Aasimar spring from beings that naturally inhabit the glorious Realms Beyond. Th
  5. small, feathered wings
  6. wide, almond-shaped eyes
 -----
+**Movanic Deva (Aasimar)**
+* **+2 Strength, +2 Intelligence, -2 Wisdom:** You gleam with power and competence but are more adept with swords than sound judgment.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Diplomacy]]]
+ # [[[Intimidate]]]
+# [[[Perception]]]
+# [[[Sense Motive]]]
+# [[[Stealth]]]
+# [[[Survival]]]
+* **Ability:** Choose either the smite enemy ability or a spell-like ability, as detailed below.
+ * **Smite Enemy (Su):** Once per day, as a swift action you choose one target within sight to smite. You add your Cha bonus to your attack rolls and add character level to all damage rolls made against the target of your smite. In addition, while smite enemy is in effect, you gain a deflection bonus equal to your Charisma modifier to your AC against attacks made by the target of the smite. The smite enemy effect remains until the target of the smite is dead or the next time the you rest and regain your uses of this ability. 
+
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+  # [[[cure light wounds]]]
+  # [[[detect creature]]]
+   # [[[flare burst]]]
+   # [[[hide from animals]]]
+   # [[[remove fear]]]
+   # [[[vanish]]]
+* **Resistance(s):** Acid resistance 5, cold resistance 5, and electricity resistance 5 (instead of the standard celestial resistances).
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. feathery hair
+ 2. muscular body
+ 3. pale skin
+ 4. sharp, angular features
+ 5. small, feathered wings
+ 6. white hair
