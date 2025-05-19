@@ -1,0 +1,36 @@
+title:Elemental Breeds
+**Elemental Breeds**
+ Elemental breeds derive from beings that inhabit the Elemental Planes of Air, Earth, Fire, Metal, Water, and Wood. They share the following characteristics (unless stated otherwise):
+* **Senses:** Darkvision
+* **Elemental Affinity:** Sorcerers with the elemental bloodline appropriate to their type treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Sorcerers descended from genies can choose to benefit from either the djinni bloodline or the elemental bloodline that matches their type. Clerics with a domain appropriate to their type cast their domain powers and spells at +1 caster level. Elemental sorcerers always gain a +2 to checks to summon the same kind of outsider from which they originate.
+-----
++ Aether-Kin (elemental)
+Aether-kin arise from outsiders with connections to the Elemental Plane of Air.
+* **Resistance:** Aether-kin gain electricty resistance 5.
+* **Languages:** Aether-kin begin play speaking Common and Auran. Those with high Intelligence scores can choose any of the following bonus languages: Aquan, Dwarven, Elven, Gnome, Halfling, Ignan, and Terran.
+
+**Air-kin (aether-kin)**
+* **+2 Dexterity, +2 Intelligence, -2 Wisdom:** Air-kin are swift in body and mind, but apt to act rashly.
+* **Movement:** +10 to base speed.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Escape Artist]]]
+ # [[[Knowledge]]] (nature)
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[alter winds]]]
+ # [[[expeditious retreat]]]
+ # [[[feather fall]]]
+ # [[[feather step]]]
+ # [[[floating disk]]]
+ # [[[levitate]]] (if this spell is acquired, the air-kin does not gain +10 to their base speed)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. constant light breeze surrounding the body
+ 2. delicate bone structure
+ 3. pale skin
+ 4. semi-translucent eye color
+ 5. swirling birthmark patterns
+ 6. white, silver or gray hair
