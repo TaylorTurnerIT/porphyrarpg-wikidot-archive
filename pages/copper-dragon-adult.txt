@@ -1,0 +1,38 @@
+title:Copper Dragon, Adult
+##purple|**Copper Dragon, Adult (CR 11)**
+Large dragon
+**Init** 16; **Senses** dragon senses; **Notice** 28 (31 traps)
+**Aura** frightful presence (90 ft.; W-DC 18)
+##purple|**Defense**##
+**AC** 27, ff 25; **SR** 29
+(+2 Dex, +16 natural, -1 size)
+**Hit Dice** 123 (13d12+39)
+**Fort** +11, **Ref** +10, **Will** +12
+**DR** 5/magic; **Defensive Abilities** uncanny dodge; **Immune** acid, sleep, paralysis
+##purple|**Offense**##
+**Speed** 40 ft., fly 200 ft.; climb stone
+**Melee** bite +16 (2d6+6), 2 claws +16 (1d8+4), 2 wings +11 (1d6+2), tail slap +11 (1d8+6)
+**Special Attacks** breath weapon (6/day; 80 ft. line; 6d6 acid; R-DC 19 or 40 ft. cone; slow breath; F-DC 19)
+**Spells Prepared (CL 5th; caster check +15)**
+3rd (6/day)—Any four spells
+2nd (6/day)—Any four spells
+1st (6/day)—Any four spells
+**Spell-Like Abilities (caster check +15)**
+At-will—[[[grease]]], [[[Toshiros-hideous-laughter|hideous laughter]]] (W-DC 14)
+##purple|**Statistics**##
+**Str** 19, **Dex** 14, **Con** 17, **Int** 14, **Wis** 14, **Cha** 14
+**Base Atk** +13; **CMB** +18; **CMD** 30
+**Feats** [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Diplomacy]]]), [[[Spell Focus]]] (enchantment, illusion), [[[Vital Strike]]], [[[Wingover]]]
+**Skills** [[[Acrobatics]]] +18, [[[Diplomacy]]] +24, [[[Knowledge]]] (arcana) +18, [[[Knowledge]]] (local) +18, [[[Perception]]] +18 (+21 traps), [[[Profession]]] (trapsmith) +21, [[[Spellcraft]]] +18, [[[Survival]]] +18
+**SQ** trapmaster +3
+**Languages** Common, Draconic, Gnomish
+##purple|**__Ecology__**##
+**Environment** hills
+**Organization** solitary
+**Treasure Value** 21,000 gp
+##purple|**Special Abilities**##
+**Climb Stone (Ex)** A copper dragon can climb on stone surfaces as though using the [[[spider climb]]] spell.
+**Slow Breath (Su; Con)** Instead of a line of acid, a copper dragon can breathe a cone of slowing gas. Those in the cone must make a Fortitude save or be slowed (as per the spell slow) for 1d6 rounds plus 1 round per age category of the dragon.
+**Spells (Cha)** Copper dragons use their racial Hit Dice to calculate their caster check. Copper dragons favour acid, enchantment, and illusion spells. 
+**Trap Master (Ex)** An adult copper dragon receives a +3 bonus on [[[Profession]]] (trapsmith) and [[[Perception]]] checks made to locate a trap. They can also use [[[Disable Device]]] to disarm magic traps.
+**Uncanny Dodge (Ex)** A copper dragon is always looking out for an ambush. He can never be caught flat-footed. This ability functions like the [[[rogue]]] ability of the same name.
