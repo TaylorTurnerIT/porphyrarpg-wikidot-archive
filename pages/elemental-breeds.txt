@@ -34,3 +34,30 @@ Aether-kin arise from outsiders with connections to the Elemental Plane of Air.
  4. semi-translucent eye color
  5. swirling birthmark patterns
  6. white, silver or gray hair
+
+++ Djinni-Kin (aether-kin)
+* **+2 Dexterity, +2 Wisdom, -2 Constitution:** Djinni-kin are as sinuous and ontemplative as smoke, but more frail than usual.
+* **Swift Defense (Ex):** The djinni-kin can choose one of the following feats as a bonus feat: [[[Combat Casting]]], [[[Combat Reflexes]]], [[[Dodge]]], or [[[Improved Initiative]]].
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Knowledge]]] (history)
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Spellcraft]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spelllike ability to cast 1/day (unless otherwise noted):
+ # [[[beguiling gift]]]
+ # create wine (like [[[create water]]]; 2/day)
+ # [[[dream feast]]]
+ # [[[feather fall]]]
+ # [[[silent image]]]
+ # [[gust of wind]]] (if this spell is acquired, the djinnikin does not gain swift defense)
+> Descendants of noble djinn can cast any 1st-level spell 1/day, so long as another character expresses a wish for it out loud. The spell must be cast according to the wisher’s specifications. If this ability is chosen, the djinni-kin does not gain swift defense.
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. constant light breeze surrounding the body
+ 2. tall, with large bones
+ 3. bronzed skin
+ 4. semi-translucent eye color
+ 5. swirling birthmark patterns
+ 6. dark, silver or gray hair
