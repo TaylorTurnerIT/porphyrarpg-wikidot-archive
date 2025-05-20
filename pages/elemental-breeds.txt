@@ -51,7 +51,7 @@ Aether-kin arise from outsiders with connections to the Elemental Plane of Air.
  # [[[dream feast]]]
  # [[[feather fall]]]
  # [[[silent image]]]
- # [[gust of wind]]] (if this spell is acquired, the djinnikin does not gain swift defense)
+ # [[[gust of wind]]] (if this spell is acquired, the djinnikin does not gain swift defense)
 > Descendants of noble djinn can cast any 1st-level spell 1/day, so long as another character expresses a wish for it out loud. The spell must be cast according to the wisher’s specifications. If this ability is chosen, the djinni-kin does not gain swift defense.
 
 **Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
@@ -61,3 +61,30 @@ Aether-kin arise from outsiders with connections to the Elemental Plane of Air.
  4. semi-translucent eye color
  5. swirling birthmark patterns
  6. dark, silver or gray hair
+
+++ Lightning-Kin (aether-kin)
+* **+2 Dexterity, +2 Charisma, -2 Strength:** Although lightning-kin are tenacious, their force is brief.
+* **Lesser Spark Leap (Ex):** The lightning-kin gains a +2 racial bonus on bull rush, disarm, overrun, and trip attacks when they charge a creature that is wearing, holding, or made of metal.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Escape Artist]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Survival]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[anticipate peril]]]
+ # [[[dazzling blade]]]
+ # [[[expeditious retreat]]]
+ # [[[jump]]]
+ # [[[shocking grasp]]]
+ # [[[defensive shock]] (if this spell is acquired, the lightning-kin does not gain lesser spark leap)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. constant light breeze surrounding the body
+ 2. gives off static electricity often
+ 3. random sparks in their hair
+ 4. smells of ozone
+ 5. semi-translucent eye color
+ 6. white, silver or gray hair
+-----
