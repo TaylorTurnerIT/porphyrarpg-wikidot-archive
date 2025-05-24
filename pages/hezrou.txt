@@ -4,7 +4,7 @@ Large [[[outsider]]] ([[[amphibious]]], [[[demon]]])
 **Init** 14; **Senses** [[[darkvision]]]; **Notice** 33
 **Aura** stench (F-DC 24, 10 rounds)
 __Defense__
-**AC** 25, flat-footed 25; **SR** 19
+**AC** 25, flat-footed 25; **SR** 29
 (+16 natural, –1 size)
 **HP** 145 (10d10+90)
 **Fort** +12, **Ref** +7, **Will** +9
