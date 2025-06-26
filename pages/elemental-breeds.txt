@@ -88,3 +88,86 @@ Aether-kin arise from outsiders with connections to the Elemental Plane of Air.
  5. semi-translucent eye color
  6. white, silver or gray hair
 -----
++ Flameblooded (elemental)
+Flameblooded benefit from the legacy of outsiders that occupy the Elemental Plane of Fire.
+* **Resistance:** Flameblooded gain fire resistance 5.
+* **Languages:** Flameblooded begin play speaking Common and Ignan. Those with high Intelligence scores can choose any of the following bonus languages: Aquan, Auran, Dwarven, Elven, Gnome, Halfling, and Terran.
+-----
+++ Azerblooded (flameblooded)
+ * **+2 Constitution, +2 Intelligence, -2 Charisma:** Azerblooded are hardy and crafty but emotionally removed.
+* **Metalfriend (Ex):** The azerblooded gains a +2 racial bonus on [[[Profession]]] and [[[Knowledge]]] checks that deal with metal. If the azerblooded acquires [[[Profession]]] bonuses from the list below, metalfriend stacks to provide a total of +4 when dealing with 
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Athletics]]]
+ # [[[Autohypnosis]]]
+ # [[[Perception]]]
+ # [[[Profession]]]
+ # [[[Sense Motive]]]
+* Spell-Like Abilities: Roll 1d6 or choose one spell=like ability to cast 1/day:
+ # [[[burning disarm]]]
+ # [[[burning hands]]]
+ # [[[crafter’s fortune]]]
+ # [[[endure environment]]]
+ # [[[produce flame]]]
+ # [[[elemental touch]]] (fire only; if this spell is acquired, the character does not gain metalfriend)
+* **Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. hair that flickers with thick red and orange
+ 2. heat ripples around the character
+ 3. hot to the touch
+ 4. metallic sheen to skin
+ 5. molten metallic eye color
+ 6. squat (4 ft. tall)
+
+** Efreetiblooded (flameblooded)
+* **+2 Strength, +2 Wisdom, -2 Constitution:** Efreetiblooded are powerful figures but are more fragile than they would like to be.
+* **Genie’s Gift (Sp; Cha):** The efreetiblooded can cast any 1st-level spell 1/day, so long as another character expresses a wish for it out loud. The spell must be cast according to the wisher’s specifications.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Deception]]]
+ # [[[Intimidate]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[enlarge person]]]
+ # [[[produce flame]]]
+ # [[[reduce person]]]
+ # [[[silent image]]]
+ # [[[vanish]]]
+ # [[[elemental touch]]] (fire only; if this spell is acquired, the efreetiblooded does not gain genie’s gift)
+ ** Instead of the spell choices above, descendants of noble efreet can cast [[[heat metal]]] 1/day but do not gain genie’s gift.
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. red skin
+ 2. glowing red eyes
+ 3. hot to the touch
+ 4. small black horns
+ 5. smells of smoke
+ 6. smoke rises from the character
+
+++ Fireblooded (flameblooded)
+* **+2 Dexterity, +2 Charisma, -2 Intelligence:** Fireblooded are lithe and lovely, but prefer movement to study.
+* **Ignite (Su; fire):** The fireblooded can create a spark effect 2/day on targets, as well as on attended objects. If the spell is aimed at a target or a target’s carried belongings, the target can make a Reflex save to resist.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Athletics]]]
+ # [[[Escape Artist]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spelllike ability to cast 1/day:
+ 1. [[[burning disarm]]]
+ 2. [[[burning hands]]]
+ 3. [[[flare burst]]]
+ 4. [[[produce flame]]]
+ 5. [[[snapdragon fireworks]]]
+ 6. [[[burning gaze]]] (if this spell is acquired, the fireblooded does not gain ignite)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. eyes that glow like embers when angered
+ 2. hair that flickers with thick red and orange highlights
+ 3. hot to the touch
+ 4. red or orange skin
+ 5. smells of smoke
+ 6. smoke rises from the character
+-----
