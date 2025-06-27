@@ -172,3 +172,86 @@ Flameblooded benefit from the legacy of outsiders that occupy the Elemental Plan
  5. smells of smoke
  6. smoke rises from the character
 -----
++ Terrafolk (elemental)
+Terrafolk result from pairings with creatures from [[[Lithanos]]], the Elemental Plane of Earth.
+* **Resistance:** Terrafolk gain acid resistance 5
+* **Languages:** Terrafolk begin play speaking Common and Terran. Terrafolk with high Intelligence scores can choose any of the following bonus languages: Aquan, Auran, Dwarven, Elven, Gnome, Halfling, Ignan, and Undercommon.
+-----
+++ Earthfolk (terrafolk)
+* **+2 Strength, +2 Wisdom, -2 Dexterity:** Earthfolk are strong in mind and body, but slow to move.
+* **Movement:** Earthfolk have a burrow speed of 10 ft.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Athletics]]]
+ # [[[Diplomacy]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Stealth]]]
+ # [[[Survival]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell- like ability to cast 1/day:
+ # [[[endure elements]]]
+ # [[[expeditious excavation]]]
+ # [[[hairline fractures]]]
+ # [[[magic stone]]]
+ # [[[stone fist]]]
+ # [[[stone call]]] (if this spell is acquired, the earthfolk does not gain a burrow speed)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. crystalline growths
+ 2. deep voice
+ 3. gem-like eyes
+ 4. large, imposing bone structure
+ 5. metallic sheen to skin
+ 6. stone-like or gravelly skin
+-----
+++ Sandfolk (terrafolk)
+* **+2 Constitution, +2 Intelligence, -2 Charisma:** Sandfolk are sturdy in body and mind but awkward with others.
+* **Sand Slip (Ex):** The sandfolk gains a +2 racial bonus to [[[Acrobatics]]] and [[[Stealth]]] checks made in sand, and +2 on all [[[Escape Artist]]] checks. If the sandfolk acquires [[[Acrobatics]]] or [[[Stealth]]] bonuses from the list below, sand slip stacks to provide a total bonus of +4.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Athletics]]]
+ # [[[Deception]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[anticipate peril]]]
+ # [[[endure environment]]]
+ # [[[reduce person]]]
+ # [[[sleep]]]
+ # [[[stone fist]]]
+ # [[[dust of twilight]]] (if this spell is acquired, the sandfolk does not gain sand slip)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. cloud of dust around the character
+ 2. grainy skin texture
+ 3. sand-colored skin
+ 4. shifting muscle twitches
+ 5. specks of sand in hair
+ 6. tall, large bone structure
+-----
+++ Shaitan-folk (terrafolk)
+* **+2 Constitution, +2 Charisma, -2 Dexterity:** Shaitan-folk are hale and attractive but lumbering.
+* **Stone Rush (Ex):** The shaitan-folk gains the [[[Improved Bull Rush]]] feat regardless of meeting the prerequisites.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Athletics]]]
+ # [[[Deception]]]
+ # [[[Escape Artist]]]
+ # [[[Handle Animal]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[anticipate peril]]]
+ # [[[break]]]
+ # [[[color spray]]]
+ # [[[expeditious excavation]]]
+ # [[[stone fist]]]
+ # [[[glitterdust]]] (if this spell is acquired, the shaitan folk does not gain stone rush)
+> Descendants of noble shaitan can cast [[[stone call]]] 1/day but do not gain stone rush.
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. crystalline growths
+ 2. deep voice
+ 3. gem-like eyes
+ 4. hairless
+ 5. polished stone-like skin
+6. towering height
