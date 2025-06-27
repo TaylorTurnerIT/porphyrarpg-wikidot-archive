@@ -255,3 +255,92 @@ Terrafolk result from pairings with creatures from [[[Lithanos]]], the Elemental
  4. hairless
  5. polished stone-like skin
 6. towering height
+
++ Tideborn (elemental)
+The tideborn trace their ancestry to outsiders from Oceanus, the Elemental Plane of Water.
+* **Resistance:** Tideborn characters gain cold resistance 5.
+* **Languages:** Tideborn begin play speaking Common and Aquan. Tideborn with high Intelligence scores can choose any of the following bonus languages: Auran, Dwarven, Elven, Gnome, Halfling, Ignan, and Terran.
+-----
+++ Iceborn (tideborn)
+* **+2 Constitution, +2 Intelligence, -2 Strength:** Iceborn have solid health and frosty intellects, but remain delicate.
+* **Snow Vision (Ex):** The iceborn can see perfectly well in snowy conditions and does not take any penalties on [[[Perception]]] checks while in snow.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Athletics]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+ # [[[Survival]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spelllike ability to cast 1/day:
+ # [[[expeditious excavation]]] (ice and snow only)
+ # [[[frostbite]]]
+ # [[[icicle dagger]]]
+ # [[[obscuring mist]]]
+ # [[[spider climb]]] (ice and snow only)
+ # [[[unshakeable chill]]] (snow vision is not gained)
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. cold to the touch
+ 2. frosty breath
+ 3. pale skin
+ 4. semi-translucent eye color
+ 5. snowflakes appear in hair
+ 6. white or gray eye color
+-----
+++ Marid-born (tideborn)
+* **+2 Strength, +2 Charisma, -2 Constitution:** Marid-born make quite an impression physically and socially, but are ultimately frail.
+* **Giant Form (Su):** The marid-born can benefit from an [[[enlarge person]]] effect on themselves only, 1/day.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Athletics]]]
+ # [[[Diplomacy]]]
+ # [[[Knowledge]]] (nature)
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwise noted):
+ * [[[create water]]] (2/day)
+ * [[[detect magic]]] (2/day)
+ * [[[hydraulic push]]]
+ * [[[obscuring mist]]]
+ * [[[vanish]]]
+ * [[[frigid touch]]] (if this spell is acquired, the marid-born does not gain giant form)
+> Descendants of noble marids can cast [[[summon monster II]]] (water elementals only) 1/day but do not gain giant form.
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+1. light blue-green skin
+2. mottled birthmarks
+3. naturally hairless
+4. pearlescent teeth
+5. sea blue eyes
+6. slightly damp to the touch 
+
+
+**Waterborn (tideborn)**
+* **+2 Strength, +2 Wisdom, -2 Intelligence:** Waterborn are strong above and below the surface, but are less focused on particulars.
+* **Movement:** Waterborn have a base swim speed of 30 ft. 
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Athletics]]]
+ # [[[Escape Artist]]]
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+ # [[[Stealth]]]
+* **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwise noted):
+ # [[[create water]]] (2/day)
+ # [[[endure environment]]]
+ # [[[hydraulic push]]]
+ # [[[icicle dagger]]]
+ # [[[summon nature’s ally I]]] (dolphin only)
+ # [[[frigid touch]]] (if this spell is acquired, the waterborn does not gain a swim speed)
+
+
+
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+1. blue or green hair
+ 2. blue or green skin
+ 3. mottled birthmarks
+ 4. semi-translucent eye color
+ 5. slightly damp to the touch
+ 6. smells of the ocean
+-----
