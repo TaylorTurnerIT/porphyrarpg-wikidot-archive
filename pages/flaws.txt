@@ -11,6 +11,30 @@ Everyone knew Lame Edgaer.  He had been limping around nearsightedly, with his
 
    “Oh, that silly scroll,” Edgaer was heard to chuckle.  “It took me from twenty to eighty in a heartbeat, but it is the key to that door, one of the three, I tells ya, heh heh,” and he scooped up the scroll, placing it back in the ‘quiver’.  His hair, Jellic said, fell back, flowing and full as it was, and Jellic saw, and told the young’uns,  that Edgaer’s ears were just slightly pointed, just like the strange-tongued Issel’s.
 
+Not every hero is a paragon of virtue, of whole physical and moral cloth. Some of the best heroes have flaws that they struggle with on a daily basis, and occasionally even overcome in the course of their adventures.
+
+++ Taking Flaws
+ Flaws can only be taken at 1st level during character creation, and a character can have no more than two flaws. Each flaw taken grants either 3 bonus skill points or one bonus feat. If a character takes two flaws, he can only receive one bonus feat, so the other flaw must grant the bonus skill points. A character cannot take two flaws that have the same buy-off requirements (see below).
+
+ Flaws cannot be taken after 1st level, but the GM certainly can assign a flaw to character if the character is being portrayed in a specific way. A GM should not do this lightly, however, and should let the player know why he is assigning the flaw. If a flaw is assigned, the character receives 3 bonus skill points immediately. Assigned flaws never grant bonus feats.
+++ Portraying Flaws
+ Flaws should not be taken just for a bonus feat or a few extra skill points. A character saddled with one or two flaws should suffer the consequences, and they should not be overlooked by the player or the GM. Each flaw brings specific penalties incurred for the flaw. Beyond the mechanical penalties, though, a flaw should be portrayed whenever it would naturally arise. For instance, a character who is Paranoid should be portrayed as such by the player, and not just take the mechanical penalty that comes with the flaw and never mention it. 
+
+The point of the flaws is to add color and fun. At the same time, a player should not take it as carte blanche to curse up a storm just because his character has the Foulmouthed flaw. This can easily be portrayed by the player saying something like, “Kain begins swearing loudly in Dwarven.”
+
+++ Buying Off Flaws
+ In heroic fantasy, if a character doesn’t simply learn to accept and live with his flaws, he usually overcomes them in some fashion. The description for each flaw includes the specific information necessary to buy off the flaw and remove the penalty – usually by taking a specific feat or putting a certain number of skill points into a skill. Some require the character to be targeted by a specific spell, such as remove curse or remove disease. In no case can a flaw be bought off prior to 3rd level, and some require the character to be higher level than that. This reflects the struggles of dealing with and overcoming flaws common to fantasy heroes.
+
+   A character does not have to buy off their flaws if the player enjoys the flavor the flaw brings to the roleplaying experience. If they meet the requirements for buying off the flaw (for example, putting their ability score point increase from leveling up into Constitution, which buys off a number of flaws) but elect not to buy off the flaw, they must keep the flaw for life. They cannot decide later that they are tired of the flaw and want to retroactively buy it off. A flaw can only be bought off when the requirements for doing so are first reached; a character cannot increase Constitution at 4th level, elect not to buy off the flaw, and then attempt to buy it off with another point increase to Constitution at 8th level.
+
+ No two flaws are alike, in penalties or in how they are bought off. While we have taken care to balance the flaws against feats and class or racial abilities, some flaws provide greater or harsher penalties than others. No attempt was made to keep all flaws balanced against one another. A player should carefully consider the penalties incurred by taking a flaw and the difficulty in buying off the flaw, and all flaws taken should be cleared by your GM.
+
+++ Flaw Descriptions
+ The following format is used for all flaw descriptions:
+**Flaw Name:** This is the name of the flaw and a short first-person description of the flaw. Some flaws also have a race descriptor to show a racial preference for this flaw. Penalty: This is a third-person description of the flaw with mechanical and story penalties. Many flaws require the character to make a Will or Fortitude save to temporarily overcome their effects or suffer only partial effects. Any penalties to skill checks, ability checks, attacks, damage or saving throws are circumstance penalties, unless otherwise noted.
+**Buying Off the Flaw:** This is what is required to buy off the penalty for the flaw. In some cases – such as with the Albino flaw – physical characteristics are not changed, but the penalties go away as the character learns to deal with the complications of the flaw. As noted earlier, no flaw can be bought off before 3rd level, and most require the character to be 4th to 5th level. If the buy off includes the phrase “The character must take the [feat name] feat no earlier than [ X ] level”, the character can still take the feat prior to that level, but the flaw penalty does not go away until the stated level is reached.
+
+
 [[module ListPages category="*" order="title" perPage="250" tags="flaw" separate="no"]]
 # [[[%%name%%|%%title%%]]]
 [[/module]]
