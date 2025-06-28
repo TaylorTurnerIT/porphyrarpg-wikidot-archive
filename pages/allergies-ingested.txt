@@ -1,0 +1,9 @@
+title:Allergies Ingested
+**Allergies, Ingested**
+ You are allergic to certain types of food or drink which, while normally harmless to most people, are deadly poison for you.
+**Penalty:** Pick a specific food or drink the character is allergic to. If the character ingests their allergen, they are poisoned.
+
+> **Food/Drink Allergy (Ex)** allergen—ingested; save F-DC 15, frequency 1/round for 1d6 rounds, effect 1d3 Con, cure 2 consecutive saves.
+
+   Spells such as [[[remove disease]]] or [[[neutralize poison]]] will relieve the effects immediately, but does not rid the character of the flaw.
+**Buying Off the Flaw:** The character must invest an ability score point gained from leveling up into Constitution.
