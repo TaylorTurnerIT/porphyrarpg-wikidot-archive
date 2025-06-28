@@ -1,0 +1,116 @@
+title:Tiefling Template
++ Tieflings Templates
+ Tieflings are the issue of creatures spawned in the Abyss, the Foothills of Wrath, Hills of Heresy, the Nine Hells, Peridition, and the Seven Circles. They might develop in a myriad of strange ways, but they share the following characteristics (unless stated otherwise):
+* **Senses:** Darkvision
+* **Fiendish Affinity:** Tiefling sorcerers with the Abyssal or Infernal bloodline treat their Charisma score as 2 points higher for all sorcerer class abilities. Clerics of Archdevils or Demon Lords domain cast their domain powers and spells at +1 caster level. Tieflings always gain a +2 to checks to summon the same kind of outsider they stem from.
+* **Fiendish Resistances:** Tieflings have acid resistance 5, cold resistance 5, and fire resistance 5.
+* **Languages:** Tieflings begin play speaking Common and either Abyssal or Infernal. Tieflings with high Intelligence scores can choose any of the following: Abyssal, Draconic, Dwarven, Elven, Gnome, Goblin, Halfling, Infernal, and Orc.
+
+++ Erinyes (tiefling)
+* **+2 Dexterity, +2 Wisdom, -2 Intelligence:** Erinyes tieflings are lithe and perceptive, but impatient.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Deception]]]
+ # [[[Diplomacy]]]
+ # [[[Escape Artist]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ * **Ability:** Choose either the swift vengeance ability or a spell-like ability, as detailed below.
+ * **Swift Vengeance (Ex):** The erinyes tiefling can choose one of the following feats as a bonus feat: [[[Combat Reflexes]]], [[[Dodge]]], [[[Point-Blank Shot]]].
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+  # [[[animate rope]]]
+  # [[[bane]]]
+ # [[[cause fear]]]
+  # [[[dread bolt]]]
+  # [[[infernal healing]]]
+  # [[[silent image]]]
+
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. black or vividly red hair
+ 2. blood droplet birthmarks
+ 3. clawed fingernails
+ 4. long, pointed ears
+ 5. pale skin 
+6. small, black wings
+-----
+++ Gelugon (tiefling)
+* **+2 Strength, +2 Intelligence, -2 Charisma:** Gelugon tieflings are strong and intelligent but alien and off-putting in appearance.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Deception]]]
+ # [[[Intimidate]]]
+ # [[[Knowledge]]] (planes)
+ # [[[Perception]]]
+ # [[[Sense Motive]]]
+* **Ability:** Choose either the spear affinity ability or a spell-like ability as detailed below.
+ * **Spear Affinity:** Gelugon tieflings are always considered proficient with the spear weapon group. They gain a +1 racial bonus to attack and damage with this group and may attack adjacent square if their spear is considered a reach weapon.
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwize noted):
+  # [[[burning hands]]] (deals cold damage)
+  # [[[chill touch]]]
+  # [[[endure environment]]] (cold regions only)
+  # [[[obscuring mist]]]
+  # [[[ray of frost]]] (2/day)
+  # [[[touch of fatigue]]] (2/day)
+
+**Physical Characteristics:** Roll 1d6 or chose one or more of the following traits:
+ 1. antenae
+ 2. compound eyes
+ 3. mandibles
+4. hard, blue skin
+5. short, chitinous tail
+ 6. clicks audibly when he walks
+-----
+++ Night Hag (tiefling)
+* **+2 Constitution, +2 Intelligence, -2 Charisma:** Night hag tieflings are bolstered by blood and acumen, but are inherently disturbing to others.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Bluff]]]
+ # [[[Diplomacy]]]
+ # [[[Intimidate]]]
+ # [[[Perception]]]
+ # [[[Spellcraft]]]
+ # [[[Use Magic Device]]]
+ * **Ability:** Choose either the nightmare immunity ability or a spell-like ability, as detailed below.
+ * **Nightmare Immunity (Su):** The night hag tiefling is immune to attacks through dreams, whether they are ethereal or magical in origin.
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwise noted):
+  # [[[detect creatures]]]
+  # [[[detect magic]]] (2/day)
+  # [[[vanish]]]
+  # [[[magic missile]]]
+  # [[[ray of enfeeblement]]]
+  # [[[sleep]]]
+ * **Resistances:** Immunity to magical sleep effects, +2 racial bonus versus mind and fear effects (instead of the standard fiendish resistances).
+-----
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. clawed fingernails
+ 2. fangs
+ 3. marked thinness
+ 4. purplish skin
+ 5. small horns
+ 6. sharp features
+-----
+++ Succubus (tiefling)
+* **+4 Charisma, -4 Wisdom:** Succubus tieflings are startlingly beautiful but can be incredibly unwise.
+* **Skilled:** Roll 1d6 twice or choose to gain a +2 racial bonus to two of the following skills:
+ # [[[Acrobatics]]]
+ # [[[Deception]]]
+ # [[[Diplomacy]]]
+ # [[[Escape Artist]]]
+ # [[[Knowledge]]] (local)
+ # [[[Perception]]]
+* **Ability:** Choose either the lesser profane gift ability or a spell-like ability, as detailed below.
+ * **Lesser Profane Gift (Su):** Once per day as a full-round action, the succubus tiefling can grant a profane gift to a willing humanoid creature by touching it for 1 full round. The target gains a +1 profane bonus to one ability score of his choice. The succubus tiefling can only grant one bonus to one creature at a time, and it lasts for one minute/caster level. The succubus tiefling cannot benefit personally from this gift, nor can they take the gift back before the duration has elapsed.
+ * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day:
+ # [[[charm person]]]
+ # [[[chill touch]]]
+ # [[[comprehend languages]]]
+ # [[[detect thoughts]]]
+ # [[[disguise self]]]
+ # [[[unnatural lust]]]
+-----
+**Physical Characteristics:** Roll 1d6 or choose one or more of the following traits:
+ 1. cloven feet
+ 2. clawed fingernails
+ 3. fleshy tail
+ 4. red-tinged skin
+ 5. small, bat-like wings
+ 6. tiny horns
