@@ -4,3 +4,9 @@ title:Lame
 * At 5th level, you are immune to the [[[fatigued]]] condition. 
 * At 10th level, your speed is never reduced by armor. 
 * At 15th level, you are immune to the [[[exhausted]]] condition.
+
+-----------
+**Lame (Flaw)**
+ You have a bad leg: a poorly repaired injury, a surgically mended club foot, or other deformity.
+**Penalty:** The character’s Strength is considered 2 points lower for purposes of carrying capacity only, and movement rate is decreased by 10 feet.
+**Buying Off the Flaw:** While a prosthetic might be a temporary solution (which may not be much better), investing an ability score point gained from leveling up into Strength buys off the flaw completely. The character’s leg is still damaged, but the character has learned to compensate for it. Alternatively, the character could pay for a [[[regeneration]]] spell, which restores the leg to full functionality.
