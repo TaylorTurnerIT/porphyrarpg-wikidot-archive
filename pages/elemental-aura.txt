@@ -1,6 +1,6 @@
 title:Elemental Aura
 **Elemental Aura**
-Evocation [acid, cold, electricity, fire, sonic, radiant]
+Evocation [acid, cold, electricity, fire, sonic, verdant]
 **Level** 3 (exotic)
 **Casting Time** 1 standard action
 **Components** V, S
@@ -18,6 +18,6 @@ Creatures adjacent to you when this spell is cast and at the start of your turn 
 * //Electricity:// Creatures affected by your aura are staggered for 1 round.
 * //Fire:// Creatures affected by your aura catch on fire. 
 * //Sonic:// Creatures affected by your aura suf-fer a -2 penalty on Reflex saves.
-* //Radiant:// Creatures affected by your aura suffer a -2 penalty to hit with melee attacks. 
+* //Verdant:// Creatures affected by your aura suffer a -2 penalty to hit with melee attacks. 
 
 Creatures adjacent to you are allowed a Reflex save to halve the damage and negate the additional effect. The aura’s additional effects do not stack if a creature takes damage from your aura multiple times. You may only have one elemental aura in effect at one time.
