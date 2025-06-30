@@ -1,6 +1,6 @@
 title:M'YowR Shout
 **M’YowR Shout**
-Evocation [acid, cold, electricity, fire, m’YowR, radiant, sonic]
+Evocation [acid, cold, electricity, fire, m’YowR, sonic, verdant]
 **Level** 4 (exotic)
 **Casting Time** 1 standard action
 **Components** V, S, F (a masterwork bastard sword)
@@ -10,4 +10,4 @@ Evocation [acid, cold, electricity, fire, m’YowR, radiant, sonic]
 **Saving Throw** Will half
 **Spell Resistance** yes
 
-By invoking the name of the leader of the m’YowR pioneers, the caster calls forth up to six beams of powerful energy, with no more than one beam hitting a single target, of which there can be up to six. All must be within 40 feet, and the type of energy that hits each is different, chosen from acid, cold, electricity, fire, radiant, and sonic. The damage done is 4d6 points if they fail their saving throw.
+By invoking the name of the leader of the m’YowR pioneers, the caster calls forth up to six beams of powerful energy, with no more than one beam hitting a single target, of which there can be up to six. All must be within 40 feet, and the type of energy that hits each is different, chosen from acid, cold, electricity, fire, sonic, or verdant. The damage done is 4d6 points if they fail their saving throw.
