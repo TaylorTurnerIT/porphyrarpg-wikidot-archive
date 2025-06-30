@@ -1,0 +1,5 @@
+title:Overweight
+**Overweight**
+You are considerably heavier than most other members of your race.
+**Penalty:** When determining the character’s weight, increase both the multiplier and the number of dice rolled by one. For example, for a halfling the weight roll would be 30 lbs + 3d4 x 2 instead of 2d4 x 1; for a half-orc the roll would be 3d12 x 8 instead of 2d12 x 7, etc. Any weight above the race’s normal maximum counts towards the character’s encumbrance, otherwise the character is simply considered heavyset. The character must pay an additional 10% when buying clothes or armor, to represent the slightly larger size and modifications needed.
+**Buying Off the Flaw:** The character must take the [[[Iron Will]]] feat to allow them to maintain a stricter diet and exercise. The next time they level up after taking the [[[Iron Will]]] feat, they are no longer considered overweight and the character may reroll their weight using the normal rules to determine their new, slimmer weight.
