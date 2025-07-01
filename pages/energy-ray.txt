@@ -15,7 +15,7 @@ You create a ray of energy of your active energy type (acid, cold, electricity, 
 * **Acid/Sonic:** A ray of this energy type deals –1 point of damage per die and ignores an object’s hardness.
 * **Cold/Fire:** A ray of this energy type deals +1 point of damage per die.
 * **Electricity:** Manifesting a ray of this energy type provides a +3 bonus on your caster check if the target is wearing metal armor and a +2 bonus on manifester level checks for the purpose of overcoming power resistance.
-* **Radiant:** A successful hit also leaves the target dazzled for one round.
+* **Verdant:** A successful hit also leaves the target dazzled for one round.
 
 This power’s subtype is the same as the type of energy you manifest.
 
