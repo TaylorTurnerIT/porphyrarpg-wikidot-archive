@@ -1,6 +1,6 @@
 title:Energy Siege Shot
 **Energy Siege Shot**[[footnote]] [[[Ultimate Combat]]] [[/footnote]]
-Transmutation [acid, cold, electricity, fire, force, radiant, sonic]
+Transmutation [acid, cold, electricity, fire, force, sonic, verdant]
 **Level:** 5 (complex)
 **Casting Time:** 1 round
 **Components:** V, S, M (a ball of pitch)
@@ -20,7 +20,7 @@ This spell transforms any ammunition fired by the target ranged siege engine int
 
 **Force:** No extra effect.
 
-**Radiant:** Creatures hit by the siege engine attack or within 15 feet of the attack are dazed for 1 round. 
+**Verdant:** Creatures hit by the siege engine attack or within 15 feet of the attack are dazed for 1 round. 
 
 **Sonic:** Creatures hit by the attack or within 20 feet of the attack must succeed at a Fortitude saving throw (DC 17) or be deafened
 for one hour.
