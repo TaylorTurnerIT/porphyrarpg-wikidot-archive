@@ -159,6 +159,11 @@ When the supplicant makes the upgraded covenant with your upgraded Covenant Supp
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 -----
+**Boggard**
+[[module ListPages category="*" order="title" perPage="250" tags="race-feat +boggard" separate="no"]]
+# [[[%%name%%|%%title%%]]] 
+[[/module]]
+-----
 **Halfling**
 [[module ListPages category="*" order="title" perPage="250" tags="race-feat +halfling" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
