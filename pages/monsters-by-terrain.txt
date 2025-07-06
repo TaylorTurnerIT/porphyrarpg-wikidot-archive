@@ -15,14 +15,15 @@ title:Monsters By Terrain
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]
-[[/tabview]]
-!--
-
 [[tab Forest]]
 [[module ListPages category="*" order="title" perPage="250" tags="forest forests" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
 [[/module]]
 [[/tab]]]
+[[/tabview]]
+!--
+
+
 [[tab Hills]]
 [[module ListPages category="*" order="title" perPage="250" tags=" hill hills" separate="no"]]
 # [[[%%name%%|%%title%%]]] 
