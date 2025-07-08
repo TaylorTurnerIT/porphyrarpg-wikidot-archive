@@ -1,5 +1,4 @@
 title:Troggle
-+ Troggle
 //This leathery creature has a lanky, ogre-like shape, but walks on all fours. Its claws, teeth, tail, and gait give it a degenerate, bestial appearance.//
 
 ##purple|**Troggle (CR 4)**##
@@ -12,14 +11,11 @@ Large [[[monstrous humanoid]]] ([[[jotun]]])
 **Fort** +3, **Ref** +5, **Will** +4
 ##purple|__Offense__##
 **Speed** 40 ft.
-**Melee** bite +7 (1d6+5 plus [[[trip]]]), 2 claws +7 (1d4+5)
-
-Space 10 ft.; Reach 10 ft.
-
-Statistics
-
-Str 20, Dex 13, Con 14, Int 5, Wis 10, Cha 5
-**Base Atk** +5; CMB +9; CMD 20 (24 vs. trip)
+**Melee** bite +9 (1d6+5 plus [[[trip]]]), 2 claws +9 (1d4+5)
+**Space** 10 ft.; **Reach** 10 ft.
+##purple|__Statistics__##
+**Str** 20, **Dex** 13, **Con** 14, **Int** 5, **Wis** 10, **Cha** 5
+**Base Atk** +5; CMB +11; CMD 22
 
 Feats Combat Reflexes, Iron Will, Night Stalker*, Skill Focus (Stealth)
 
