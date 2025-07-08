@@ -72,7 +72,7 @@ title:Tiefling Template
  * **Ability:** Choose either the nightmare immunity ability or a spell-like ability, as detailed below.
  * **Nightmare Immunity (Su):** The night hag tiefling is immune to attacks through dreams, whether they are ethereal or magical in origin.
  * **Spell-Like Abilities:** Roll 1d6 or choose one spell-like ability to cast 1/day (unless otherwise noted):
-  # [[[detect creatures]]]
+  # [[[detect creature]]]
   # [[[detect magic]]] (2/day)
   # [[[vanish]]]
   # [[[magic missile]]]
