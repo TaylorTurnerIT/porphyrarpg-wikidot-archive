@@ -8,7 +8,7 @@ Large [[[monstrous humanoid]]] ([[[jotun]]])
 **AC** 15, flat-footed 14 
 (+1 Dex, +5 natural, –1 size)
 **HP** 32 (5d8+10); [[[regeneration]]] 5 (acid or fire)
-**Fort** +3, **Ref** +5, **Will** +4
+**Fort** +3, **Ref** +5, **Will** +6
 ##purple|__Offense__##
 **Speed** 40 ft.
 **Melee** bite +9 (1d6+5 plus [[[trip]]]), 2 claws +9 (1d4+5)
@@ -16,10 +16,11 @@ Large [[[monstrous humanoid]]] ([[[jotun]]])
 ##purple|__Statistics__##
 **Str** 20, **Dex** 13, **Con** 14, **Int** 5, **Wis** 10, **Cha** 5
 **Base Atk** +5; CMB +11; CMD 22
+**Feats** [[[Combat Reflexes]]], [[[Iron Will]]], [[[Night Stalker]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills**
 
-Feats Combat Reflexes, Iron Will, Night Stalker*, Skill Focus (Stealth)
 
-Skills Climb +9, Perception +6, Stealth +1 (+5 in dim light or darkness); Racial Modifiers +4 Stealth in dim light or darkness
+ Climb +9, Perception +6, Stealth +1 (+5 in dim light or darkness); Racial Modifiers +4 Stealth in dim light or darkness
 
 Languages Giant
 
