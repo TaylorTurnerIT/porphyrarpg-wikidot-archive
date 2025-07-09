@@ -1,0 +1,7 @@
+title:Acrobatic Spellcaster
+**Acrobatic Spellcaster (Combat)**
+Your skillful movements prevent foes from disrupting your spells.
+**Prerequisite(s):** [[[Combat Casting]]], [[[Skill Focus]]] ([[[Acrobatics]]]).
+**Benefit(s):** When you succeed at an [[[Acrobatics]]] check to move through a threatened square without provoking attacks of opportunity or to move through an enemy’s space, creatures denied attacks of opportunity by your [[[Acrobatics]]] check also cannot make attacks of opportunity against you when you cast spells for the remainder of your turn.
+-----
+**([[[Acrobatics]]] 10 ranks)** When using this feat, you gain a +2 competence bonus to target adjacent enemies with your spells.
