@@ -1,11 +1,10 @@
 title:Faun
 //This capricious figure has the upper torso, arms, and head of a man, but goat-like legs, a tail, and curling horns on his head.//
 
-##purple|**Faun (CR 1)**
+##purple|**Faun (CR 1)**##
 Medium [[[fey]]]
 **Init** 13; **Senses** [[[low-light vision]]]; **Notice** 18
-
-DEFENSE
+##purple|**Defense**##
 
 AC 16, touch 13, flat-footed 13 (+3 Dex, +3 natural)
 hp 13 (3d6+3)
