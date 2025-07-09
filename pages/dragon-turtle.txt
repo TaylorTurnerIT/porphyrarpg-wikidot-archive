@@ -12,15 +12,17 @@ Huge [[[dragon]]] ([[[aquatic]]])
 **Immune** fire, sleep, paralysis
 ##purple|**Offense**##
 **Speed** 20 ft., swim 30 ft.
-**Melee** bite +16 (3d6+8), 2 claws +16 (2d6+8)
+**Melee** bite +18 (3d6+8), 2 claws +18 (2d6+8)
 **Space** 15 ft.; **Reach** 10 ft.
 **Special Attacks** breath weapon, capsize
 ##purple|**Statistics**##
+**Str** 27, **Dex** 10, **Con** 19, **Int** 12, **Wis** 13, **Cha** 12
+**Base Atk** +12; **CMB** +22; **CMD** 32
+**Combat Maneuvers** +4 awesome blow +4 bull rush
+**Feats** [[[Improved Awesome Blow]]]
 
 
-Str 27, Dex 10, Con 19, Int 12, Wis 13, Cha 12
-Base Atk +12; CMB +22; CMD 32 (36 vs. trip)
-Feats Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Initiative, Power Attack
+ Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Initiative, Power Attack
 Skills Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +7 (+15 in water), Survival +16, Swim +31; Racial Modifiers +8 Stealth in water
 Languages Aquan, Common, Draconic
 
