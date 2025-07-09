@@ -23,7 +23,7 @@ __Statistics__
 **Str** 16, **Dex** 14, **Con** 19, **Int** 12, **Wis** 10, **Cha** 17
 **Base Atk** +18; **CMB** +21; **CMD** 33
 **Feats** [[[Blind-Fight]]], [[[Combat Manifestation]]], [[[Combat Reflexes]]], [[[Dazzling Display]]], [[[Deadly Stroke]]], [[[Favored Energy]]] (fire), [[[Psionic Endowment]]], [[[Skill Focus]]] ([[[Autohypnosis]]]), [[[Weapon Focus]]] (fire lash)
-**Skills** [[[Autohypnosis]]] +27, [[[Diplomacy]]] +24, [[[Knowledge]]] (geography) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +21, [[[Psicraft]]] +22
+**Skills** [[[Autohypnosis]]] +27, [[[Diplomacy]]] +24, [[[Knowledge]]] (geography) +22, [[[Knowledge]]] (history) +22, [[[Knowledge]]] (planes) +22, [[[Perception]]] +21, [[[Spellcraft]]] +22
 **Languages** Old Porphyran, Ignan; [[[telepathy]]] 100 ft.
 **SQ** servants
 __Ecology__
