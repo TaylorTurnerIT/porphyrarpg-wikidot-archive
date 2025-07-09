@@ -1,25 +1,22 @@
 title:Dragon Turtle
 //This long-tailed aquatic beast resembles a massive snapping turtle with draconic features.//
 
-##purple|**Dragon Turtle (CR 9**##
+##purple|**Dragon Turtle (CR 9)**##
 Huge [[[dragon]]] ([[[aquatic]]])
-**Init** 14; **Senses** low-light vision, darkvision 60 ft., scent; Perception +16
+**Init** 14; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 26
+##purple|**Defense**##
+**AC** 23, flat-footed 23 
+(+15 natural, –2 size)
+**HP** 126 (12d12+48)
+**Fort** +12, **Ref** +8, **Will** +9
+**Immune** fire, sleep, paralysis
+##purple|**Offense**##
+**Speed** 20 ft., swim 30 ft.
+**Melee** bite +16 (3d6+8), 2 claws +16 (2d6+8)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** breath weapon, capsize
+##purple|**Statistics**##
 
-DEFENSE
-
-AC 23, touch 8, flat-footed 23 (+15 natural, –2 size)
-hp 126 (12d12+48)
-Fort +12, Ref +8, Will +9
-Immune fire, sleep, paralysis
-
-OFFENSE
-
-Speed 20 ft., swim 30 ft.
-Melee bite +18 (3d6+8), 2 claws +18 (2d6+8)
-Space 15 ft.; Reach 10 ft.
-Special Attacks breath weapon, capsize
-
-STATISTICS
 
 Str 27, Dex 10, Con 19, Int 12, Wis 13, Cha 12
 Base Atk +12; CMB +22; CMD 32 (36 vs. trip)
