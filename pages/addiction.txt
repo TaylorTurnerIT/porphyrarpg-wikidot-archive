@@ -5,7 +5,7 @@ Addiction manifests in three different degrees of severity: minor, moderate, and
 
 Each form of addiction encourages sufferers to continue making use of the drug they are addicted to. While a character is benefiting from the effects of the drug he is addicted to, he does not suffer the penalties of his addiction disease. While he still receives the benefits of the drug and takes ability damage as normal, the disease’s effects are mitigated. As soon as the drug’s benefits expire, the disease’s effects return.
 
-#purple|**Minor Addiction**##
+##purple|**Minor Addiction**##
 **Type** disease, variable; **Save** variable
 **Onset** 1 day; **Frequency** 1/day
 **Effect** –2 penalty to Con; **Cure** 2 consecutive saves
