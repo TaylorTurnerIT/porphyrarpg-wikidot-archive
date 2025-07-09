@@ -19,27 +19,17 @@ Huge [[[dragon]]] ([[[aquatic]]])
 **Str** 27, **Dex** 10, **Con** 19, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +12; **CMB** +22; **CMD** 32
 **Combat Maneuvers** +4 awesome blow +4 bull rush
-**Feats** [[[Improved Awesome Blow]]]
-
-
- Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Initiative, Power Attack
-Skills Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +7 (+15 in water), Survival +16, Swim +31; Racial Modifiers +8 Stealth in water
-Languages Aquan, Common, Draconic
-
-SPECIAL ABILITIES
-
-Breath Weapon (Su)
-Cloud of steam 20 feet high, 25 feet wide, and 50 feet long, once every 1d4 rounds, damage 12d6 fire, Reflex DC 20 half; effective both on the surface and underwater. The save DC is Constitution-based.
-
-Capsize (Ex)
-A dragon turtle can attempt to capsize a boat or ship by ramming it as a charge attack and making a CMB check. The DC of this check is 25, or the result of the boat captain’s Profession (sailor) check, whichever is higher. For each size category larger than the dragon turtle’s size, it takes a cumulative –10 penalty on this CMB check.
-
-
-ECOLOGY
-
-Environment temperate aquatic
-Organization solitary
-Treasure double
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Initiative]]], [[[Power Attack]]]
+**Skills** [[[Athletics]]] +23, [[[Diplomacy]]] +16, [[[Intimidate]]] +23, [[[Perception]]] +16, [[[Sense Motive]]] +16, [[[Stealth]]] +7, [[[Survival]]] +16
+**Languages** Aquan, Common, Draconic
+**SQ** [[[camouflage]]]
+##purple|**Special Abilities**##
+**Breath Weapon (Su; fire; Con)** Cloud of steam 20 feet high, 25 feet wide, and 50 feet long, once every 1d4 rounds, damage 12d6 fire, R-DC 20 half; effective both on the surface and underwater. 
+**Capsize (Ex)** A dragon turtle can attempt to capsize a boat or ship by ramming it as a charge attack and making a CMB check. The DC of this check is 25, or the result of the boat captain’s [[[Profession]]] (sailor) check, whichever is higher. For each size category larger than the dragon turtle’s size, it takes a cumulative –10 penalty on this CMB check.
+##purple|**Ecology**##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 8,500 gp
 
 Dragon turtles make their homes in both salt and fresh water, where they rank among the biggest threats to sailors and those who travel by ship through the waterways of the world. Skilled mariners know the territory dragon turtles claim and frequently make offerings of gold and magic for safe passage or avoid the area entirely. For its part, a dragon turtle quickly grows to appreciate and even expect such tithes and gifts, and a dragon turtle that expects gifts but is ignored is a dangerous foe indeed.
 
