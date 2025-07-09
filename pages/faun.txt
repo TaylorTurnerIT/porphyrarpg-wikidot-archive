@@ -5,22 +5,19 @@ title:Faun
 Medium [[[fey]]]
 **Init** 13; **Senses** [[[low-light vision]]]; **Notice** 18
 ##purple|**Defense**##
-
-AC 16, touch 13, flat-footed 13 (+3 Dex, +3 natural)
-hp 13 (3d6+3)
-Fort +2, Ref +6, Will +5
-DR 2/cold iron
-
-OFFENSE
-
-Speed 30 ft.
-Melee dagger +4 (1d4+2/19-20)
-Ranged shortbow +4 (1d6/x3)
-Special Attacks panpipes
-Spell-Like Abilities (CL 3rd; concentration +6)
-
-At will—ghost sound (DC 13)
-1/day—hideous laughter (DC 14), sleep (DC 14)
+**AC** 16, flat-footed 13 
+(+3 Dex, +3 natural)
+**HP** 22 (3d6+12); grace
+**Fort** +2, **Ref** +6, **Will** +5
+**DR** 2/[[[cold iron]]]
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** dagger +7 (1d4+2/19-20); grace
+**Ranged** shortbow +7 (1d6/x3)
+**Special Attacks** panpipes
+**Spell-Like Abilities (CL 3rd; caster check +6)**
+At will—[[[ghost sound]]] (Wd-DC 13)
+1/day—[[[Toshiro's hideous laughter]]] (W-DC 14), [[[sleep]]] (F-DC 14)
 
 STATISTICS
 
