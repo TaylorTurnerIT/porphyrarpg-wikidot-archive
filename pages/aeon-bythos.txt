@@ -32,7 +32,7 @@ __Ecology__
 **Organization** solitary, pair, or tribunal (3 bythos)
 **Treasure Value** none
 __Special Abilities__
-**Aging Strike (Su; age; Con)** If a bythos strikes a living target with two slam attacks in a single round, the bythos ages the creature, causing it to advance to the next age category if it fails a DC 24 Fortitude save. The victim gains all of the penalties from this aging and none of the bonuses. A venerable victim targeted by this ability dies if it fails a DC 24 Fortitude save. This process is reversible with [[[greater restoration]]], [[[limited wish]]], [[[miracle]]], or [[[wish]]]. 
+**Aging Strike (Su; age; Con)** If a bythos strikes a living target with two slam attacks in a single round, the bythos ages the creature, causing it to advance to the next age category if it fails a DC 24 Fortitude save. The victim gains all of the penalties from this aging and none of the bonuses. A venerable victim targeted by this ability dies if it fails a DC 24 Fortitude save. This process is reversible with [[[greater restoration]]], [[[limited wish]]], or [[[wish]]]. 
 **Confusion Gaze (Su; confusion; Cha)** Confusion for 1d4 rounds, 30 feet, Fortitude DC 24 negates. 
 **Temporal Strike (Su; Cha)** As a standard action, a bythos can touch a creature or object to displace it from time. If the target fails a DC 24 Fortitude save, it disappears from the present moment and reappears in the same location 1d4 rounds later as if no time had passed. If an object occupies that space, the creature appears in the closest available space to its original location—this displacement does not cause the creature any additional harm. 
 
