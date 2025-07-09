@@ -18,17 +18,11 @@ Gargantuan [[[animal]]] ([[[aquatic]]])
 **Str** 30, **Dex** 15, **Con** 17, **Int** 1, **Wis** 12, **Cha** 10
 **Base Atk** +11; **CMB** +25; **CMD** 37
 **Combat Maneuvers** +4 grapple
-**Feats**
-
-
- Bleeding Critical, Critical Focus, Great Fortitude, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Skill Focus (Perception)
-**Skills** 
-Perception +25, Swim +18
-
-ECOLOGY
-
-Environment any ocean
-Organization solitary
-Treasure none
+**Feats** [[[Bleeding Critical]]], [[[Critical Focus]]], [[[Great Fortitude]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]])
+**Skills** [[[Athletics]]] +28, [[[Perception]]] +25
+##purple|__Ecology__##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** none
 
 The true nightmare of the sea is the megalodon, a shark that represents the pinnacle of this species’ evolution. Horrifying in its immense size and ruinous appetite, the megalodon is certainly the beast behind many legends of enormous fish who swallow ships whole. A megalodon is 60 feet long and weighs 100,000 pounds.
