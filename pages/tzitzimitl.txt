@@ -12,7 +12,7 @@ Gargantuan [[[undead]]]
 DR 15/bludgeoning and platinum;**Defensive Abilities** [[[channel resistance]]] +4, light to dark;  **Immune** cold, electricity, undead traits; **Resist** fire 15, verdant 10
 ##purple|**Offense**##
 **Speed** 50 ft., fly 60 ft.
-**Melee** bite +26 (2d8+14 plus 3d6 electricity and [[[energy drain]]]), 2 claws +27 (2d6+14/18-20 plus 3d6 electricity)
+**Melee** bite +26 (2d8+14 plus 3d6 electricity and [[[energy drain]]]), 2 claws +27 (2d6+14/17-20 plus 3d6 electricity)
 **Ranged** eye beam +17 touch (10d6 electricity and 10d6 force)
 **Space** 20 ft.; **Reach** 20 ft.
 **Special Attacks** eclipse, energy drain (2 levels, F-DC 31)
@@ -25,9 +25,9 @@ At will—[[[bestow curse]]] (W-DC 24), [[[blackness]]]
 **Str** 39, **Dex** 21, **Con** —, **Int** 20, **Wis** 23, **Cha** 30
 **Base Atk** +16; **CMB** +34; **CMD** 49
 **Combat Maneuvers** +4 awesome blow, bull rush
-**Feats** [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (claw)
+**Feats** [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Lighting Reflexes]]], [[[Point Blank Shote]]], [[[Power Attack]]], [[[Precise Shot]]], [[[Vital Strike]]], [[[Weapon Focus]]] (claw)
 
-11
+3
 
  Improved Critical (claw), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike, Weapon Focus (claw)
 Skills Fly +35, Knowledge (arcana) +28, Knowledge (nature) +27, Knowledge (planes) +25, Knowledge (religion) +30, Perception +31, Sense Motive +31, Spellcraft +23, Survival +21, Use Magic Device +30
