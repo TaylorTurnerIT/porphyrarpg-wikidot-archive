@@ -10,20 +10,17 @@ Medium [[[outsider]]] ([[[azata]]])
 **HP** 45 (6d10+12)
 **Fort** +4, **Ref** +10, **Will** +7
 **DR** 5/[[[geranite]]]; **Immune** electricity, petrification; **Resist** cold 10, fire 10
+##purple|**Offense**##
+**Speed** 30 ft., fly 100 ft.
+**Melee** //+1 [[[returning]]] [[[starknife]]]// +12/+7 (1d4+4/×3)
+**Ranged** //+1 [[[returning starknife]]]// +12 (1d4+4/×3)
+**Special Attacks** steal magic
+**Spell-Like Abilities (CL 6th; caster check +11)**
+Constant—[[[detect creature]]] ([[[The Horde]]]), [[[detect magic]]]
+3/day—[[[cure moderate wounds]]], [[[invisibility]]]
+1/day—[[[charm person]]] (W-DC 16), [[[remove paralysis]]]
+##purple|**Statistics**##
 
-OFFENSE
-
-Speed 30 ft., fly 100 ft. (perfect)
-Melee +1 returning starknife +12/+7 (1d4+4/×3)
-Ranged +1 returning starknife +12 (1d4+4/×3)
-Special Attacks steal magic
-Spell-Like Abilities (CL 6th; concentration +11)
-
-Constant—detect evil, detect magic
-3/day—cure moderate wounds, invisibility
-1/day—charm person (DC 16), remove paralysis
-
-STATISTICS
 
 Str 17, Dex 20, Con 14, Int 13, Wis 15, Cha 20
 Base Atk +6; CMB +9; CMD 24
