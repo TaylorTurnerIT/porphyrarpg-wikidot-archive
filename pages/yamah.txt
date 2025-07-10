@@ -20,28 +20,19 @@ Constant—[[[detect creature]]] ([[[The Horde]]]), [[[detect magic]]]
 3/day—[[[cure moderate wounds]]], [[[invisibility]]]
 1/day—[[[charm person]]] (W-DC 16), [[[remove paralysis]]]
 ##purple|**Statistics**##
-
-
-Str 17, Dex 20, Con 14, Int 13, Wis 15, Cha 20
-Base Atk +6; CMB +9; CMD 24
-Feats Point-Blank Shot, Precise Shot, Weapon Finesse
-Skills Acrobatics +14, Bluff +11, Diplomacy +14, Escape Artist +11, Fly +22, Knowledge (planes) +10, Perception +11, Sense Motive +8, Stealth +11
-Languages Celestial, Draconic, Infernal; truespeech
-SQ returning weapons
-
-SPECIAL ABILITIES
-
-Returning Weapons (Su)
-Any throwing weapon wielded by a yamah gains the returning weapon special ability as long as the yamah wields it.
-
-Steal Magic (Su)
-As a standard action, a yamah can make a touch attack against a creature under the effect of a spell or spells and attempt to dispel the effect as per the dispel magic spell (CL 6th). If the attempt is successful, the yamah absorbs the magical energy and converts it into a bolt of force. A yamah can use a force bolt to make a ranged touch attack that deals 1d6 points of force damage for every spell level of the effect dispelled by the yamah (for example, if a yamah dispels a 2nd-level spell with its steal magic ability, the resulting force bolt deals 2d6 points of force damage; 0-level spells count as being 1st-level for the purpose of this ability). These force bolts have a range of 100 feet with no range increment. A yamah can only carry a number of force bolts equal to its Charisma bonus (5 for most yamahs), and any force bolts not used within 24 hours of obtaining them disappear and are wasted.
-
-ECOLOGY
-
+**Str** 17, **Dex** 20, **Con** 14, **Int** 13, **Wis** 15, **Cha** 20
+**Base Atk** +6; **CMB** +9; **CMD** 24
+**Feats** [[[Point-Blank Shot]]], [[[Precise Shot]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +14, [[[Diplomacy]]] +14, [[[Escape Artist]]] +14, [[[Knowledge]]] (planes) +10, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Stealth]]] +14
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+**SQ** returning weapons
+##purple|**Special Abilities**##
+**Returning Weapons (Su)** Any throwing weapon wielded by a yamah gains the returning weapon special ability as long as the yamah wields it.
+**Steal Magic (Su)**As a standard action, a yamah can make a caster check against an adjacent creature under the effect of a spell or spells and attempt to dispel the effect as per the [[[dispel magic]]] spell (CL 6th). If the attempt is successful, the yamah absorbs the magical energy and converts it into a bolt of force. A yamah can use a force bolt to make a caster check that deals 1d6 points of force damage for every spell level of the effect dispelled by the yamah (for example, if a yamah dispels a 2nd-level spell with its steal magic ability, the resulting force bolt deals 2d6 points of force damage; 0-level spells count as being 1st-level for the purpose of this ability). These force bolts have a range of 100 feet with no range increment. A yamah can only carry a number of force bolts equal to its Charisma bonus (5 for most yamahs), and any force bolts not used within 24 hours of obtaining them disappear and are wasted.
+##purple|**Ecology**##
 **Environment** Realms Beyond ([[[Isle of Fortune]]])
-Organization solitary, pair, or crusade (3–10)
-Treasure standard (+1 starknife)
+**Organization** solitary, pair, or crusade (3–10)
+**Treasure Value** //+1 starknife//
 
 Yamahs travel the planes promoting the ideals of freedom and fairness, using their unique talents to rob evildoers of their magic and turn it into a weapon for good. Yamahs harbor ill will toward anyone who would use magic for cruel or evil purposes, especially necromancers and creatures that use magic to trap souls and pervert life.
 
