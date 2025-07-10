@@ -18,7 +18,7 @@ Huge [[[ooze]]]
 ##purple|**Statistics**##
 **Str** 17, **Dex** 1, **Con** 21, **Int** –, **Wis** 1, **Cha** 1
 **Base Atk** +6; **CMB** +11; **CMD** 16 (can’t be tripped)
-**SQ** [[[cold camouflage]]], suction
+**SQ** cold camouflage, suction
 ##purple|**Special Abilities**##
 **Acid (Ex; acid; Con)** A white pudding secretes a digestive acid that dissolves organic material quickly, but does not affect metal or stone. Any melee hit or constriction attack deals acid damage, and the opponent’s clothing and armor (non-metal only) take the same amount of damage unless they succeed on DC 19 Reflex saves. A wooden weapon that strikes a white pudding takes 2d6 acid damage unless it succeeds on a DC 19 Reflex save. If a white pudding remains in contact with a wooden object for 1 full round, it inflicts 19 points of damage (no save) to the object. 
 **Cold Camouflage (Ex)** Since a white pudding looks like normal ice and snow when at rest, it takes a DC 20 Perception check to notice it before it attacks. Anyone with ranks in Survival or Knowledge (nature) can use one of those skills instead of Perception to notice the white pudding. Dwarves can use stonecunning to notice a subterranean-dwelling white pudding.
