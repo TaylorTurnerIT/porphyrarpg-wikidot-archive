@@ -22,7 +22,7 @@ __Statistics__
 **Str** 16, **Dex** 12, **Con** 19, **Int** 10, **Wis** 15, **Cha** 17
 **Base Atk** +8; **CMB** +11; **CMD** 24
 **Combat Maneuvers** +4 bull rush
-**Feats** [[[Improved Bull Rush]]], [[[Improved Critical]]] (greatsword)^^B^^, [[[Power Attack]]], [[[Vital Strike]]], [[[Weapon Focus]]] (greatsword), [[[Whirlwind Attack]]]^^B^^
+**Feats** [[[Improved Bull Rush]]], [[[Improved Critical]]] (greatsword)^^B^^, [[[Power Attack]]], [[[Vital Strike]]], [[[Weapon Focus]]] (greatsword), [[[Spring Attack]]]^^B^^
 **Skills** [[[Diplomacy]]] +14, [[[Intimidate]]] +14, [[[Knowledge]]] (religion) +11, [[[Perception]]] +13, [[[Sap]]] +14, [[[Sense Motive]]] +9, [[[Survival]]] +9
 **Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
 **SQ** second skin
