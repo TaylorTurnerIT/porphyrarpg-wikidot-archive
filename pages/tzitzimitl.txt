@@ -25,30 +25,17 @@ At will—[[[bestow curse]]] (W-DC 24), [[[blackness]]]
 **Str** 39, **Dex** 21, **Con** —, **Int** 20, **Wis** 23, **Cha** 30
 **Base Atk** +16; **CMB** +34; **CMD** 49
 **Combat Maneuvers** +4 awesome blow, bull rush
-**Feats** [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Lighting Reflexes]]], [[[Point Blank Shote]]], [[[Power Attack]]], [[[Precise Shot]]], [[[Vital Strike]]], [[[Weapon Focus]]] (claw)
-
-3
-
- Improved Critical (claw), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike, Weapon Focus (claw)
-Skills Fly +35, Knowledge (arcana) +28, Knowledge (nature) +27, Knowledge (planes) +25, Knowledge (religion) +30, Perception +31, Sense Motive +31, Spellcraft +23, Survival +21, Use Magic Device +30
-Languages Abyssal, Aklo, Celestial, Common
-
-SPECIAL ABILITIES
-
-Eclipse (Su)
-Anytime a tzitzimitl casts deeper darkness, any creatures in the area of darkness when it is created take 8d6 points of cold damage (DC 31 Fortitude for half). Any creature that takes damage from this effect becomes staggered as long as it remains in the area of darkness and for 1d4 rounds after it leaves that area. The save DC is Charisma-based.
-
-Eye Beam (Su)
-As a standard action, a tzitzimitl can fire a glowing beam of force from its eyes at a range of 100 feet as a ranged touch attack dealing 10d6 points of force damage and 10d6 points of electricity damage.
-
-Light to Dark (Su)
-As an immediate action up to three times per day, a tzitzimitl can convert a positive energy effect that affects it into negative energy. Doing so transforms the entire effect, such that it affects other creatures as well. A tzitzimitl can transform channeled positive energy in this way even if the positive energy would not otherwise harm it.
-
-ECOLOGY
-
-Environment any
-Organization solitary
-Treasure standard
+**Feats** [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Point Blank Shot]]], [[[Power Attack]]], [[[Precise Shot]]], [[[Vital Strike]]], [[[Weapon Focus]]] (claw)
+**Skills** [[[Acrobatics]]] +27, [[[Knowledge]]] (arcana) +30, [[[Knowledge]]] (nature) +27, [[[Knowledge]]] (planes) +27, [[[Knowledge]]] (religion) +30, [[[Perception]]] +31, [[[Sense Motive]]] +31, [[[Spellcraft]]] +30, [[[Use Magic Device]]] +27
+**Languages** Abyssal, Aklo, Celestial, Common
+##purple|**Special Abilities**##
+**Eclipse (Su; cold; Cha)** Anytime a tzitzimitl casts [[[Blackness]]], any creatures in the area of darkness when it is created take 8d6 points of cold damage (DC 31 Fortitude for half). Any creature that takes damage from this effect becomes staggered as long as it remains in the area of darkness and for 1d4 rounds after it leaves that area. 
+**Eye Beam (Su; electricity, force)** As a standard action, a tzitzimitl can fire a glowing beam of force from its eyes at a range of 100 feet as a ranged  attack dealing 10d6 points of force damage and 10d6 points of electricity damage.
+**Light to Dark (Su; negative energy)** As an immediate action up to three times per day, a tzitzimitl can convert a positive energy effect that affects it into negative energy. Doing so transforms the entire effect, such that it affects other creatures as well. A tzitzimitl can transform channeled positive energy in this way even if the positive energy would not otherwise harm it.
+##purple|**Ecology**##
+**Environment** any
+**Organization** solitary
+**Treasure Value** 53,000 gp
 
 Enigmatic creatures of darkness, some cultures claim tzitzimitls attack and consume entire suns to “shut down worlds” in preparation for the end of days. Sages say that these creatures come from the cold, dark places between the stars, and that in the darkness of any eclipse, one can see their immense, world-darkening shadows.
 
