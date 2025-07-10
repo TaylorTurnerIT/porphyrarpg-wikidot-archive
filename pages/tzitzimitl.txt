@@ -7,12 +7,12 @@ Gargantuan [[[undead]]]
 ##purple|**Defense**## 
 **AC** 35, flat-footed 30; **SR** 45
 (+5 Dex, +24 natural, -4 size)
-**HP** 319 (22d8+220); **[[[fast healing]]]** 15
+**HP** 319 (22d8+220); [[[fast healing]]] 15
 **Fort** +17, **Ref** +14, **Will** +19
 DR 15/bludgeoning and platinum;**Defensive Abilities** [[[channel resistance]]] +4, light to dark;  **Immune** cold, electricity, undead traits; **Resist** fire 15, verdant 10
 ##purple|**Offense**##
 **Speed** 50 ft., fly 60 ft.
-**Melee** bite +26 (2d8+14 plus 3d6 electricity and [[[energy drain]]]), 2 claws +27 (2d6+14/19-20 plus 3d6 electricity)
+**Melee** bite +26 (2d8+14 plus 3d6 electricity and [[[energy drain]]]), 2 claws +27 (2d6+14/18-20 plus 3d6 electricity)
 **Ranged** eye beam +17 touch (10d6 electricity and 10d6 force)
 **Space** 20 ft.; **Reach** 20 ft.
 **Special Attacks** eclipse, energy drain (2 levels, F-DC 31)
@@ -20,13 +20,16 @@ DR 15/bludgeoning and platinum;**Defensive Abilities** [[[channel resistance]]] 
 Constant—[[[arcane sight]]], [[[fly]]], [[[true seeing]]]
 At will—[[[bestow curse]]] (W-DC 24), [[[blackness]]]
 3/day—[[[animate dead]]], [[[contagion]]] (F-DC 23), [[[greater teleport]]], [[[haste]]]
-1/day—[[[create undead]]], [[[temporal stasis]]] (W-DC 28), [[[wail of the banshee]]] (F-DC 29)
+1/day—[[[create undead]]], [[[temporal stasis]]] (F-DC 28), [[[wail of the banshee]]] (F-DC 29)
+##purple|**Statistics**##
+**Str** 39, **Dex** 21, **Con** —, **Int** 20, **Wis** 23, **Cha** 30
+**Base Atk** +16; **CMB** +34; **CMD** 49
+**Combat Maneuvers** +4 awesome blow, bull rush
+**Feats** [[[Combat Reflexes]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (claw)
 
-STATISTICS
+11
 
-Str 39, Dex 21, Con —, Int 20, Wis 23, Cha 30
-Base Atk +16; CMB +29; CMD 44
-Feats Awesome Blow, Combat Reflexes, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike, Weapon Focus (claw)
+ Improved Critical (claw), Improved Initiative, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Vital Strike, Weapon Focus (claw)
 Skills Fly +35, Knowledge (arcana) +28, Knowledge (nature) +27, Knowledge (planes) +25, Knowledge (religion) +30, Perception +31, Sense Motive +31, Spellcraft +23, Survival +21, Use Magic Device +30
 Languages Abyssal, Aklo, Celestial, Common
 
