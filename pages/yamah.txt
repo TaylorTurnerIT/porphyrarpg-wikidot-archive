@@ -4,13 +4,12 @@ title:Azata, Yamah
 ##purple|**Yamah (CR 5)**##
 Medium [[[outsider]]] ([[[azata]]])
 **Init** 15; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Horde]]]), [[[detect magic]]]; **Notice** 21
-
-DEFENSE
-
-AC 19, touch 15, flat-footed 14 (+5 Dex, +4 natural)
-hp 45 (6d10+12)
-Fort +4, Ref +10, Will +7
-DR 5/cold iron or evil; Immune electricity, petrification; Resist cold 10, fire 10
+##purple|**Defense**##
+**AC** 19, flat-footed 14 
+(+5 Dex, +4 natural)
+**HP** 45 (6d10+12)
+**Fort** +4, **Ref** +10, **Will** +7
+**DR** 5/[[[geranite]]]; **Immune** electricity, petrification; **Resist** cold 10, fire 10
 
 OFFENSE
 
@@ -43,7 +42,7 @@ As a standard action, a yamah can make a touch attack against a creature under t
 
 ECOLOGY
 
-Environment any (Elysium)
+**Environment** Realms Beyond ([[[Isle of Fortune]]])
 Organization solitary, pair, or crusade (3–10)
 Treasure standard (+1 starknife)
 
