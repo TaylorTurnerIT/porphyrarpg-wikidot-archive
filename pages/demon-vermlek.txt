@@ -4,13 +4,12 @@ title:Demon Vermlek
 ##purple|**Vermlek (CR 3)**##
 Medium [[[outsider]]] ([[[demon]]])
 **Init** 9; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]], [[[scent]]]; **Notice** 18
-
-DEFENSE
-
-AC 15, touch 9, flat-footed 15 (+3 armor, –1 Dex, +3 natural)
-hp 30 (4d10+8)
-Fort +8, Ref +0, Will +5
-Defensive Abilities abandon flesh, flesh armor, negative energy affinity; DR 5/cold iron or good; Immune electricity, poison; Resist acid 10, cold 10, fire 10; SR 14
+##purple|**Defense**##
+**AC** 15, flat-footed 15; **SR** 16 
+(+3 armor, –1 Dex, +3 natural)
+**HP** 30 (4d10+8)
+**Fort** +8, **Ref** +3, **Will** +2
+**DR** 5/cold iron or The Order; **Defensive Abilities** abandon flesh, flesh armor, negative energy affinity;  Immune electricity, poison; Resist acid 10, cold 10, fire 10; SR 14
 
 OFFENSE
 
