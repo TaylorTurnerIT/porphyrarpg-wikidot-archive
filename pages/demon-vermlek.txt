@@ -1,7 +1,7 @@
 title:Demon Vermlek
 //A hideous, pale, wormlike head pushes violently up and out of a corpulent man’s body.//
 
-##purple|**Vermlek (CR 3)**##
+##purple|**Demon, Vermlek (CR 3)**##
 Medium [[[outsider]]] ([[[demon]]])
 **Init** 9; **Senses** [[[blindsense]]] 30 ft., [[[darkvision]]], [[[scent]]]; **Notice** 18
 ##purple|**Defense**##
@@ -9,46 +9,30 @@ Medium [[[outsider]]] ([[[demon]]])
 (+3 armor, –1 Dex, +3 natural)
 **HP** 30 (4d10+8)
 **Fort** +8, **Ref** +3, **Will** +2
-**DR** 5/cold iron or The Order; **Defensive Abilities** abandon flesh, flesh armor, negative energy affinity;  Immune electricity, poison; Resist acid 10, cold 10, fire 10; SR 14
-
-OFFENSE
-
-Speed 30 ft., burrow 20 ft.
-Melee longsword +6 (1d8+2/19–20), bite +1 (1d6+1)
-Special Attacks inhabit body
-Spell-Like Abilities (CL 3rd; concentration +4)
-
-3/day—mass inflict light wounds (DC 16), spider climb
-1/day—gentle repose, summon (level 2, 1d4 dretches 50%)
-
-STATISTICS
-
-Str 15, Dex 9, Con 14, Int 12, Wis 13, Cha 12
-Base Atk +4; CMB +6; CMD 15
-Feats Deceitful, Great Fortitude
-Skills Bluff +10, Disguise +10 (+18 when inhabiting a corpse), Escape Artist +6 (+14 when not inhabiting a corpse), Knowledge (religion) +8, Perception +8, Sense Motive +8, Use Magic Device +8; Racial Modifiers +8 Disguise when inhabiting a corpse, +8 Escape Artist when not inhabiting a corpse
-Languages Abyssal, Common; telepathy 100 ft.
-
-SPECIAL ABILITIES
-
-Abandon Flesh (Su)
-As a swift action, a vermlek can abandon an inhabited body, crawling hideously out of its host and leaving behind an empty sack of skin and bits of gristle. In so doing, it absorbs much of the body’s flesh to heal itself, regaining 2d6+3 hit points. A vermlek cannot later reclaim this body with its inhabit body ability.
-
-Flesh Armor (Su)
-When a vermlek inhabits a humanoid body (see Inhabit Body below), it treats the dead flesh and muscle as armor, gaining a +3 armor bonus to its AC.
-
-Inhabit Body (Su)
-A vermlek can crawl into the body of any dead Medium humanoid, consuming and replacing the bulk of the humanoid’s skeleton and internal organs as it does so.
-
-This process takes 1d4 rounds, during which the vermlek is flat-footed. Once the process is complete, the vermlek appears for all practical purposes to be a living but hideously obese version of the previous humanoid—it gains a +8 racial bonus on Disguise checks to appear as a normal humanoid while wearing a dead body in this manner, but does not gain any of the abilities that the dead creature had in life, including natural attacks, unusual movement types, or natural armor.
+**DR** 5/cold iron or [[[The Order]]]; **Defensive Abilities** abandon flesh, flesh armor, negative energy affinity; **Immune** electricity, poison; **Resist** acid 10, cold 10, fire 10
+##purple|**Offense**##
+**Speed** 30 ft., burrow 20 ft.
+**Melee** longsword +6 (1d8+2/19–20), bite +1 (1d6+1)
+**Special Attacks** inhabit body
+**Spell-Like Abilities (CL 3rd; caster check +4)**
+3/day—[[[mass-spell|mass]]] [[[inflict light wounds]]] (W-DC 16), [[[spider climb]]]
+1/day—[[[gentle repose]]], summon (level 2, 1d4 [[[demon-dretch|dretches]]] 50%)
+##purple|**Statistics**##
+**Str** 15, **Dex** 9, **Con** 14, **Int** 12, **Wis** 13, **Cha** 12
+**Base Atk** +4; **CMB** +6; **CMD** 15
+**Feats**  [[[Great Fortitude]]], [[[Skill Focus]]] ([[[Deception]]])
+**Skills** [[[Deception]]] +11, [[[Escape Artist]]] +6, [[[Knowledge]]] (religion) +8, [[[Perception]]] +8, [[[Scrutiny]]] +8, [[[Sense Motive]]] +8, [[[Use Magic Device]]] +8
+**Languages** Abyssal, Common; [[[telepathy]]]
+##purple|**Special Abilities**##
+**Abandon Flesh (Su)** As a swift action, a vermlek can abandon an inhabited body, crawling hideously out of its host and leaving behind an empty sack of skin and bits of gristle. In so doing, it absorbs much of the body’s flesh to heal itself, regaining 2d6+3 hit points. A vermlek cannot later reclaim this body with its inhabit body ability.
+**Flesh Armor (Su)** When a vermlek inhabits a humanoid body (see Inhabit Body below), it treats the dead flesh and muscle as armor, gaining a +3 armor bonus to its AC.
+**Inhabit Body (Su)** A vermlek can crawl into the body of any dead Medium humanoid, consuming and replacing the bulk of the humanoid’s skeleton and internal organs as it does so. This process takes 1d4 rounds, during which the vermlek is flat-footed. Once the process is complete, the vermlek appears for all practical purposes to be a living but hideously obese version of the previous humanoid—it gains a +8 racial bonus on [[[Deception]]] checks to appear as a normal humanoid while wearing a dead body in this manner, but does not gain any of the abilities that the dead creature had in life, including natural attacks, unusual movement types, or natural armor.
 
 It loses its own burrow speed while inhabiting a body but gains the ability to wield weapons or wear armor shaped for humanoids (although the armor bonus granted by wearing armor does not stack with the bonus granted by the vermlek’s flesh armor ability).
-
-ECOLOGY
-
-Environment any (Abyss; battlefields or graveyards)
-Organization solitary or nest (2–10)
-Treasure standard (longsword, other treasure)
+##purple|**Ecology**##
+**Environment** battlefields, [[[Realms Beyond]]] ([[[Abyss]]], ruins
+**Organization** solitary or nest (2–10)
+**Treasure Value** 785 gp (longsword, other treasure)
 
 Vermleks form from the souls of those who habitually violated the dead in life, such as grave robbers, necromancers, and necrophiles. Demonic armies often use them as disposable troops in war, with vermleks inhabiting the bodies of slain humanoid enemies to infiltrate and destroy any surviving humanoids from within their own society. When inhabiting bodies, vermleks tend to mutter and mumble rather than speaking clearly, as they know that a keen eye that peers into the body’s mouth can swiftly discern the horrible truth within.
 
