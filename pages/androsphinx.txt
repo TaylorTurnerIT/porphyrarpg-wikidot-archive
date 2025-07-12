@@ -1,7 +1,7 @@
 title:Androsphinx
 //This regal, bird-winged lion has a human’s head, clad in the golden raiment of a powerful pharaoh.//
 
-##purple|**Androsphinx (CR 9)**##
+##purple|**Androsphinx (CR 10)**##
 Large [[[magical beast]]]
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 33
 ##purple|**Defense**##
@@ -22,10 +22,10 @@ Large [[[magical beast]]]
 ##purple|**Statistics**##
 **Str** 27, **Dex** 10, Con 18, Int 16, Wis 17, Cha 17
 **Base Atk** +13; **CMB** +22; **CMD** 32
-**Feats**
+**Feats** [[[Cleave]]], [[[Flyby Attack]]], [[[Hover]]], [[[Improved Critical]]] (claw), [[[Improved Natural Attack]]] (claw), [[[Iron Will]]], [[[Power Attack]]]
 
 
- Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack
+
 Skills Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23, Sense Motive +13, Survival +16
 Languages Common, Draconic, Sphinx
 
