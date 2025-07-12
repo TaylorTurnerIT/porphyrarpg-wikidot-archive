@@ -6,8 +6,8 @@ Large dragon
 **Init** 16; **Senses** dragon senses; **Notice** 11
 **Aura** [[[frightful presence]]] (90 ft.; W-DC 17)
 ##purple|**Defense**##
-**AC** 27, flat-footed 25; **SR** 28
-(+2 Dex, +15 natural)
+**AC** 26, flat-footed 24; **SR** 27
+(+2 Dex, +15 natural, -1 size)
 **HP** 114 (12d12+36)
 **Fort** +11, **Ref** +10, **Will** +9
 **DR** 5/magic; **Immune** fire, paralysis, sleep
