@@ -7,8 +7,10 @@ Adult	Base + 7	Large	Base + 8	Base + 12	Base × 5
 ##purple|**Bronze Dragon, Adult (CR 12)**##
 Large [[[dragon]]] ([[[water]]])
 **Init** 11; **Senses** dragon senses; **Notice** 13
-
-(+13 natural)
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 20)
+##purple|**Defense**##
+**AC** 
+(+1 Dex, +13 natural, -1 size)
 
 HP (14d12)
 
