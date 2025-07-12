@@ -3,11 +3,11 @@ title:Adult Forest Dragon
 
 ##purple|**Forest Dragon  (CR 13)**##
 [[[dragon]]] ([[[earth]]])
-**Init** 15; **Senses** dragon senses; **Notice** 11
+**Init** 15; **Senses** dragon senses; **Notice** 29
 **Aura** frightful presence (90 ft.; W-DC 18)
 ##purple|**Defense**##
-**AC** 28, flat-footed 27; **SR** 29
-(+1 Dex, +18 natural, -1 size)
+**AC** 30, flat-footed 29; **SR** 31
+(+1 Dex, +20 natural, -1 size)
 **HP** 157 (15d12+60)
 **Fort** +13, **Ref** +10, **Will** +10
 **DR** 2/adamantine; **Immune** paralysis, poison, sleep
@@ -16,7 +16,7 @@ title:Adult Forest Dragon
 **Melee** bite +22 (2d6+9), 2 claws +21 (1d8+6), gore +22 (1d8+9), tail slap +21 (1d8+9)
 **Space** 10 ft.; **Reach** 5 ft. (10 with bite and gore)
 **Special Attacks** [[[breath weapon]]] (40 ft. cone; 10d6 piercing; R-DC 21; 7/day)
-**Spell-Like Abilities (CL 15th, caster check +16)
+**Spell-Like Abilities (CL 15th, caster check +16)**
 At-will - [[[blight]]] (F-DC 15), [[[entangle]]] (R-DC 12), [[[pass without trace]]]
 **Spells (CL 7th; caster check +8)**
 4th (6/day) - 4 spells
@@ -28,25 +28,17 @@ At-will - [[[blight]]] (F-DC 15), [[[entangle]]] (R-DC 12), [[[pass without trac
 **Str** 23, **Dex** 12, **Con** 18, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +15; **CMB** +22; **CMD** 33
 **Feats** [[[Improved Initiative]]], [[[Improved Natural Armor]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite, gore)
-
-Feats Improved Initiative, Improved Natural Armor, Iron Will, Multiattack, Power Attack, Skill Focus (Stealth), Stealthy, Toughness, Weapon Focus (bite)
-
-Skills Acrobatics +8 (+11 when jumping), Bluff +23, Climb +37, Escape Artist +2, Fly +12, Intimidate +23, Knowledge (arcana, nature) +14, Perception +23, Spellcraft +23, Stealth +22, Survival +16
-
-
-
+**Skills** [[[Athletics]]] +24, [[[Deception]]] +19, [[[Intimidate]]] +24, [[[Knowledge]]] (arcana) +19, [[[Knowledge]]] (nature) +19, [[[Perception]]] +19, [[[Stealth]]] +21
 **Languages** Common, Draconic, Sylvan
 **SQ** change shape (humanoid, [[[polymorph), sound imitation, woodland stride
 ##purple|**Special Abilities**##
 **Change Shape (Su)** An adult forest dragon can assume any humanoid form three times per day as if using [[[polymorph]]].
 **Sound Imitation (Ex)** A forest dragon can mimic any voice or sound it has heard by making a successful [[[Deception]]] check against the listener's [[[Sense Motive]]] check.
+**Spells (Cha)** Forest dragons prefer earth and wood spells. 
 **Woodland Stride (Ex)** As the [[[druid]]] ability of the same name.
 ##purple|**Ecology**##
 **Environment** forest
 **Organization** solitary
-**Treasure Value** triple
+**Treasure Value** 34,600 gp
 
-||~ Age Category||~ Special Abilities||~ Caster Level||
-||Wyrmling|| immune to poison, sound imitation, tremorsense, woodland stride||-||
-||Young||DR 2/adamantine,  [[[entangle]]], pass without trace||3rd||
-||Adult||[[[blight]]], change shape, frightful presence, spell resistance||7th||
+Forest dragons, or dilung, are fickle and malevolent dragons that dwell in deep, rugged woodlands. While a forest dragon can fly, it prefers to stalk the earth, flying only to pursue objects of its wrath.
