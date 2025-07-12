@@ -29,7 +29,7 @@ table.wiki-content-table {
 
 ||~ Age Category||~ Special Abilities||~ Caster Level||
 ||Wyrmling|| immune to poison, sound imitation, tremorsense, woodland stride||-||
-||Young||DR 2/adamantine,  [[[entangle]]], pass without trace||3rd||
+||Young||DR 2/adamantine,  [[[entangle]]], [[[pass without trace]]]||3rd||
 ||Adult||[[[blight]]], change shape, frightful presence, spell resistance||7th||
 ||Old||DR 5/adamantine, destructive crush, [[[tree stride]]]||11th||
 ||Ancient||DR 10/adamantine, [[[animate plants]]], elemental breath||15th||
