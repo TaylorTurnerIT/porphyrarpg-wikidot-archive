@@ -1,4 +1,6 @@
 title:Brass Dragon, Adult
+//A crest of horns sweeps back from the head of this dragon, leading to a long neck and serpentine brass body.//
+
 ##purple|**Brass Dragon, Adult (CR 10)**##
 Large dragon
 **Init** 12; **Senses** dragon senses; **Notice** 11
@@ -24,3 +26,18 @@ At-will - [[[endure environment]]], [[[speak with animals]]], [[[suggestion]]] (
 ##purple|**Statistics**##
 **Str** 19, **Dex** 14, **Con** 17, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +12; **CMB** +17; **CMD** 29
+**Feats** [[[Flyby Attack]]], [[[Hover]]], [[[Improved Initiative]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Diplomacy]]]), [[[Spell Focus]]] (enchantment)
+**Skills** [[[Acrobatics]]] +17, [[[Diplomacy]]] +19, [[[Heal]]] +16, [[[Knowledge]]] (local) +16, [[[Linguisitics]]] +16, [[[Sense Motive]]] +16, [[[Spellcraft]]] +16
+**Languages** Common, Draconic, plus any 12 others
+**SQ** move sand
+##purple|**Special Abilities**##
+**Desert Wind (Su)** A brass dragon can call up the desert wind to serve him. This functions as [[[gust of wind]]], but any creature in its path must make a Fortitude save or be blinded for 1d4 rounds by the sand. The save DC for this effect is equal to the dragon's breath weapon DC.
+**Move Sand (Sp)** A brass dragon can move sand to excavate ruins or hide treasures. This functions as [[[move earth]]], but it only affects sand. The dragon uses his HD in place of his caster level for this effect. This is equivalent to a 5th-level spell.
+**Sleep Breath (Su)** Instead of a line of fire, a brass dragon can breathe a cone of sleep gas. Creatures within the cone must succeed on a Will save or fall asleep for 1d6 rounds plus 3 rounds
+**Spells (Cha)** Brass dragons favor enchantment and fire spells.
+##purple|**Ecology**##
+**Environment** desert
+**Organization** solitary
+**Treasure Value** 16,350 gp
+
+Consummate conversationalists, brass dragons prefer to talk instead of fight. Brass dragons lair near humanoid settlements, where they can hear the most recent news and gossip.
