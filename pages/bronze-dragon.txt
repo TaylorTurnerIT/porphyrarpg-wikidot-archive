@@ -16,8 +16,7 @@ table.wiki-content-table {
 **Speed** 40 ft., swim 60 ft.
 **Natural Armor** +5; **Breath Weapon** line, 2d6 electricity
 **Str** 13, **Dex** 14, **Con** 13, **Int** 14, **Wis** 15, **Cha** 14
-
-##purple|**Ecology**
+##purple|**Ecology**##
 **Environment** marine
 **Organization** solitary
 **Treasure Value** triple
