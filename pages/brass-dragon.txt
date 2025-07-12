@@ -19,7 +19,6 @@ Tiny [[[dragon]]]
 **Organization** solitary
 **Treasure Value** triple
 ##purple|**Special Abilities**##
-##purple|**Special Abilities**##
 **Desert Wind (Su)** A young brass dragon can call up the desert wind to serve him. This functions as [[[gust of wind]]], but any creature in its path must make a Fortitude save or be blinded for 1d4 rounds by the sand. The save DC for this effect is equal to the dragon's breath weapon DC.
 **Fire Aura (Su; fire)** An old brass dragon is surrounded by an aura of intense heat. All creatures within 5 feet of the dragon take 1d6 points of fire damage at the beginning of the dragon's turn. An ancient brass dragon's aura extends to 10 feet. A great wyrm's damage increases to 2d6. A brass dragon can suppress or activate this aura at will as a free action.
 **Move Sand (Sp)** A young brass dragon can move sand to excavate ruins or hide treasures. This functions as [[[move earth]]], but it only affects sand. The dragon uses his HD in place of his caster level for this effect. This is equivalent to a 5th-level spell.
