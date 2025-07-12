@@ -3,7 +3,7 @@ title:Adult Forest Dragon
 
 ##purple|**Forest Dragon  (CR 13)**##
 [[[dragon]]] ([[[earth]]])
-**Init** 11; **Senses** dragon senses; **Notice** 11
+**Init** 15; **Senses** dragon senses; **Notice** 11
 **Aura** frightful presence (90 ft.; W-DC 18)
 ##purple|**Defense**##
 **AC** 28, flat-footed 27; **SR** 29
@@ -11,9 +11,9 @@ title:Adult Forest Dragon
 **HP** 157 (15d12+60)
 **Fort** +13, **Ref** +10, **Will** +10
 **DR** 2/adamantine; **Immune** paralysis, poison, sleep
-##purple|**Offense**
+##purple|**Offense**##
 **Speed** 40 ft., burrow 20 ft., climb 30 ft., fly 200 ft.
-**Melee** bite +21 (2d6+9), 2 claws +21 (1d8+6), gore +21 (1d8+9), tail slap +16 (1d8+9)
+**Melee** bite +22 (2d6+9), 2 claws +21 (1d8+6), gore +22 (1d8+9), tail slap +21 (1d8+9)
 **Space** 10 ft.; **Reach** 5 ft. (10 with bite and gore)
 **Special Attacks** [[[breath weapon]]] (40 ft. cone; 10d6 piercing; R-DC 21; 7/day)
 **Spell-Like Abilities (CL 15th, caster check +16)
@@ -27,7 +27,7 @@ At-will - [[[blight]]] (F-DC 15), [[[entangle]]] (R-DC 12), [[[pass without trac
 ##purple|**Statistics**##
 **Str** 23, **Dex** 12, **Con** 18, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +15; **CMB** +22; **CMD** 33
-**Feats**
+**Feats** [[[Improved Initiative]]], [[[Improved Natural Armor]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite, gore)
 
 Feats Improved Initiative, Improved Natural Armor, Iron Will, Multiattack, Power Attack, Skill Focus (Stealth), Stealthy, Toughness, Weapon Focus (bite)
 
