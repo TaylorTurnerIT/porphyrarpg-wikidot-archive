@@ -8,9 +8,9 @@ table.wiki-content-table {
 //A crest of horns sweeps back from the head of this dragon, leading to a long neck and serpentine brass body.//
 
 ##purple|**Brass Dragon**##
-[[[dragon]]]
+Tiny [[[dragon]]]
 ##purple|**Base Statistics**##
-**CR** 3; **Size** Tiny; **Hit Dice** 4d12
+**CR** 3; **Hit Dice** 4d12
 **Speed** 60 ft., burrow 30 ft.
 **Natural Armor** +3; **Breath Weapon** line, 2d4 fire
 **Str** 11, **Dex** 16, **Con** 13, **Int** 10, **Wis** 11, **Cha** 10
