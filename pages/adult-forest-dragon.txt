@@ -30,7 +30,7 @@ At-will - [[[blight]]] (F-DC 15), [[[entangle]]] (R-DC 12), [[[pass without trac
 **Feats** [[[Improved Initiative]]], [[[Improved Natural Armor]]], [[[Iron Will]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Toughness]]], [[[Weapon Focus]]] (bite, gore)
 **Skills** [[[Athletics]]] +24, [[[Deception]]] +19, [[[Intimidate]]] +24, [[[Knowledge]]] (arcana) +19, [[[Knowledge]]] (nature) +19, [[[Perception]]] +19, [[[Stealth]]] +21
 **Languages** Common, Draconic, Sylvan
-**SQ** change shape (humanoid, [[[polymorph), sound imitation, woodland stride
+**SQ** change shape (humanoid, [[[polymorph]]]), sound imitation, woodland stride
 ##purple|**Special Abilities**##
 **Change Shape (Su)** An adult forest dragon can assume any humanoid form three times per day as if using [[[polymorph]]].
 **Sound Imitation (Ex)** A forest dragon can mimic any voice or sound it has heard by making a successful [[[Deception]]] check against the listener's [[[Sense Motive]]] check.
