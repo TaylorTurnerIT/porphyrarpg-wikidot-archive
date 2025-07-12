@@ -16,11 +16,15 @@ Large [[[dragon]]] ([[[water]]])
 **DR** 5/magic; **Immune** electricity, paralysis, sleep
 ##purple|**Offense**##
 **Speed** 40 ft., fly 200 ft., swim 60 ft.
+**Melee** bite +18 (2d6+7), 2 claws +18 (1d8+5), 2 wings +13 (1d6+2), tail slap +13 (1d8+7)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
 
-Adult	200 ft.	2d6	1d8	1d6	1d8	—	—	80 ft.	40 ft.
+
+
+80 ft.	40 ft.
 
 **Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
-
+**Base Atk** +14; **CMB** +20; **CMD** 31
 
 
 **Natural Armor** +5; **Breath Weapon** line, 2d6 electricity
