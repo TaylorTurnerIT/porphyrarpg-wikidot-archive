@@ -34,25 +34,16 @@ Woodland Stride (Ex) As the druid ability of the same name.
 **Treasure Value** triple
 
 ||~ Age Category||~ Special Abilities||~ Caster Level||
-||Wyrmling||
-||Young||
-||Adult||
+||Wyrmling|| immune to poison, sound imitation, tremorsense, woodland stride||-||
+||Young||[[[entangle]]], pass without trace||3rd||
+||Adult||DR 2/adamantine, frightful presence, spell resistance||7th||
 ||Old||
 ||Ancient||
 ||Great Wyrm||
 ||Invictus||
 
------
-**Forest Dragons**
-[[module ListPages category="*" order="title" perPage="250" tag="forest-dragon" separate="no"]]
-* [[[%%name%%|%%title%%]]]
-[[/module]]
-
-
 
 Age Category	Special Abilities	Caster Level
-Wyrmling	Woodland stride, immunity to poison	—
-Very young	Sound imitation, tremorsense	—
 Young	Pass without trace	1st
 Juvenile	Frightful presence, entangle	3rd
 Young adult	DR 2/adamantine, spell resistance	5th
@@ -63,3 +54,10 @@ Very old	DR 10/adamantine	13th
 Ancient	Elemental breath, animate plants	15th
 Wyrm	DR 15/adamantine	17th
 Great wyrm	Stony death, earthquake	19th
+
+
+-----
+**Forest Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="forest-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
