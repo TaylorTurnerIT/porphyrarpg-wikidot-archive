@@ -9,10 +9,13 @@ Large [[[dragon]]] ([[[water]]])
 **Init** 11; **Senses** dragon senses; **Notice** 13
 **Aura** [[[frightful presence]]] (90 ft.; W-DC 20)
 ##purple|**Defense**##
-**AC** 
+**AC** 23, flat-footed 23; **SR** 26
 (+1 Dex, +13 natural, -1 size)
-
-HP (14d12)
+**HP** 133 (14d12+42)
+**Fort** +12, **Ref** +10, **Will** +12
+**DR** 5/magic; **Immune** electricity, paralysis, sleep
+##purple|**Offense**##
+**Speed** 40 ft., fly 200 ft., swim 60 ft.
 
 Adult	200 ft.	2d6	1d8	1d6	1d8	—	—	80 ft.	40 ft.
 
@@ -20,9 +23,6 @@ Adult	200 ft.	2d6	1d8	1d6	1d8	—	—	80 ft.	40 ft.
 
 
 
-
-**CR** 5; **Hit Dice** 6d12
-**Speed** 40 ft., swim 60 ft.
 **Natural Armor** +5; **Breath Weapon** line, 2d6 electricity
 ##purple|**Ecology**##
 **Environment** marine
@@ -42,10 +42,7 @@ Adult	200 ft.	2d6	1d8	1d6	1d8	—	—	80 ft.	40 ft.
 ||Wyrmling|| Immune to electricity, repulsion breath, [[[speak with animals]]], water breathing||—|
 ||Young||change shape, [[[create food and water]]], wave, mastery||3rd||
 ||Adult||DR 5/magic, frightful presence, [[[fog cloud]]], spelll resistance||7th||
-||Old||DR 10/magic, [[[detect thoughts]]], electricity aura||11th||
-||Ancient||DR 15/magic, [[[control water]]], vortex||15th||
-||Great Wyrm||DR 20/magic, [[[control weather]]], tidal wave||19th||
-||Invictus||invictus abilities||23rd||
+
 -----
 **Bronze Dragons**
 [[module ListPages category="*" order="title" perPage="250" tag="bronze-dragon" separate="no"]]
