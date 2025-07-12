@@ -30,8 +30,8 @@ table.wiki-content-table {
 **Water Breathing (Ex)** A bronze dragon breathes water and can use its breath weapon, spells, and abilities underwater.
 **Wave Mastery (Su)** For up to 10 minutes per age category per day, a younf bronze dragon, along with creatures or vessels within 50 feet, can move at twice its normal speed in water.
 
-||~ Age Category||~ Special Abilites||~ Caster Level||
-||Wyrmling|| Immune to electricity, repulsion breath, [[[speak with animals]]], water breathing||—|
+||~ Age Category||~ Special Abilities||~ Caster Level||
+||Wyrmling|| Immune to electricity, repulsion breath, [[[speak with animals]]], water breathing||—||
 ||Young||change shape, [[[create food and water]]], wave, mastery||3rd||
 ||Adult||DR 5/magic, frightful presence, [[[fog cloud]]], spelll resistance||7th||
 ||Old||DR 10/magic, [[[detect thoughts]]], electricity aura||11th||
