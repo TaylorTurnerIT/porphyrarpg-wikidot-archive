@@ -5,7 +5,7 @@ title:Adult Forest Dragon
 [[[dragon]]] ([[[earth]]])
 **Init** 11; **Senses** dragon senses; **Notice** 11
 **Aura** frightful presence (90 ft.; W-DC 18)
-##purple|**Defense**
+##purple|**Defense**##
 **AC** 28, flat-footed 27; **SR** 29
 (+1 Dex, +18 natural, -1 size)
 **HP** 157 (15d12+60)
