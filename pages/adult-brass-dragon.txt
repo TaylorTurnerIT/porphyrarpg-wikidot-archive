@@ -13,8 +13,14 @@ Large dragon
 **Speed** 60 ft., burrow 30 ft., fly 200 ft.
 **Melee** bite +15 (2d6+6), 2 claws +15 (1d8+4), 2 wings +10 (1d6+2), tail slap +10 (1d8+6)
 **Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
-**Special Abilities** [[[breath weapon]]] (80 ft. line, 
-
+**Special Abilities** [[[breath weapon]]] (80 ft. line, 10d4 fire; R-DC 19; 6/day), desert wind, sleep breath (F-DC 19)
+**Spell-Like Abilities (12th, caster check +13)**
+At-will - [[[endure environment]]], [[[speak with animals]]], [[[suggestion]]] (W-DC 13)
+**Spells Known (CL 5th; caster check +6)**
+3rd (6/day) - 4 spells
+2nd (6/day) - 4 spells
+1st (6/day) - 4 spells
+0th (at will) - 4 spells
 ##purple|**Statistics**##
 **Str** 19, **Dex** 14, **Con** 17, **Int** 12, **Wis** 13, **Cha** 12
 **Base Atk** +12; **CMB** +17; **CMD** 29
