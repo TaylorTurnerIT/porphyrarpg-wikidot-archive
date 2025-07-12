@@ -1,12 +1,9 @@
 title:Adult Bronze Dragon
 //This sleek dragon is covered in dull metallic scales that range in color from shining bronze to mottled blue.//
 
-Adult	Base + 7	Large	Base + 8	Base + 12	Base × 5
-
-
 ##purple|**Bronze Dragon, Adult (CR 12)**##
 Large [[[dragon]]] ([[[water]]])
-**Init** 11; **Senses** dragon senses; **Notice** 13
+**Init** 11; **Senses** dragon senses; **Notice** 36
 **Aura** [[[frightful presence]]] (90 ft.; W-DC 20)
 ##purple|**Defense**##
 **AC** 23, flat-footed 23; **SR** 26
@@ -16,36 +13,36 @@ Large [[[dragon]]] ([[[water]]])
 **DR** 5/magic; **Immune** electricity, paralysis, sleep
 ##purple|**Offense**##
 **Speed** 40 ft., fly 200 ft., swim 60 ft.
-**Melee** bite +18 (2d6+7), 2 claws +18 (1d8+5), 2 wings +13 (1d6+2), tail slap +13 (1d8+7)
+**Melee** bite +18 (2d6+7), 2 claws +18 (1d8+5), 2 wings +18 (1d6+5), tail slap +18 (1d8+7)
 **Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
-
-
-
-80 ft.	40 ft.
-
+**Special Attacks** [[[breath weapon]]] (80 ft. line; 10d6 electricity; R-DC 18), repulsion breath
+**Spell-Like Abilities (CL 14th; caster check +17)
+At-will - [[[create food and water]]], [[[fog cloud]]], [[[speak with animals]]]
+**Spells (CL 7th; caster check +10)**
+4th (6/day) - 4 spells
+3rd (6/day) - 4 spells
+2nd (6/day) - 4 spells
+1st (6/day) - 4 spells
+0th (at will) - 4 spells
+##purple|**Statistics**##
 **Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
 **Base Atk** +14; **CMB** +20; **CMD** 31
-
-
-**Natural Armor** +5; **Breath Weapon** line, 2d6 electricity
+**Feats** [[[Cleave]]], [[[Flyby Attack]]], [[[Hover]]], [[[Multiattack]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Swimby Attack]]]
+**Skills** [[[Acrobatics]]] +18, [[[Diplomacy]]] +20, [[[Handle Animal]]] +20, [[[Intimidate]]] +22, [[[Knowledge]]] (arcana) +20, [[[Knowledge]]] (geography) +20, [[[Perception]]] +26, [[[[Sense Motive]]] +20, [[[Stealth]]] +14
+**Languages** Aquan, Common, Draconic, Elven, Gnome, 2 more
+**SQ** change shape, water breathing, wave mastery
 ##purple|**Ecology**##
 **Environment** marine
 **Organization** solitary
 **Treasure Value** triple
 ##purple|**Special Abilities**##
 **Change Shape (Su)** A young or older bronze dragon can take any animal or humanoid form 3/day as if using [[[polymorph]]].
-**Electricity Aura (Su)** An old bronze dragon has an aura of electricity. All creatures within 5 feet take 1d6 points of electricity damage at the start of the dragon's turn. An ancient dragon's aura is 10 feet. A great wyrm's damage increases to 2d6. A bronze dragon can suppress this aura at will.
 **Repulsion Breath (Su; mind)** Instead of a line of electricity, a bronze dragon can breathe a cone of repulsion gas. Targets must make a Will save or be compelled to do nothing but move away from the dragon for 1d6 rounds plus 1 round per age category.
-**Spell-Like Abilities (Sp)** A bronze dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Wyrmling—[[[speak with animals]]]; Young—[[[create food and water]]]; Adult—[[[fog cloud]]]; Old—[[[detect thoughts]]]; Ancient—[[[control water]]]; Great wyrm—[[[control weather]]].
-**Tidal Wave (Su)** A great wyrm bronze dragon can cause the sea to rise up and crush his enemies once per day as a standard action. This affects an area of coastline 120 feet in length and targets all creatures within 40 feet of the shore—treat the targets as if struck by an avalanche. Treat all creatures as if they were in the bury zone. The save DC to halve this damage is equal to the dragon's breath weapon DC. Those who fail their saves take full damage and are drawn 60 feet off shore and deposited 20 feet under the surface on the round after the wave hits.
-**Vortex (Ex)** Once per day, an ancient bronze dragon can create a vortex as a standard action, just like an elder water elemental. A bronze dragon can maintain this vortex for 1 round per age category.
+**Spells** Bronze dragons prefer spells with the water and electricity descriptors.
 **Water Breathing (Ex)** A bronze dragon breathes water and can use its breath weapon, spells, and abilities underwater.
-**Wave Mastery (Su)** For up to 10 minutes per age category per day, a younf bronze dragon, along with creatures or vessels within 50 feet, can move at twice its normal speed in water.
+**Wave Mastery (Su)** For up to 30 minutes per day, a young bronze dragon, along with creatures or vessels within 50 feet, can move at twice its normal speed in water.
 
-||~ Age Category||~ Special Abilites||~ Caster Level||
-||Wyrmling|| Immune to electricity, repulsion breath, [[[speak with animals]]], water breathing||—|
-||Young||change shape, [[[create food and water]]], wave, mastery||3rd||
-||Adult||DR 5/magic, frightful presence, [[[fog cloud]]], spelll resistance||7th||
+Bronze dragons have been known to ally with travelers and adventurers if the cause and reward is right and just.
 
 -----
 **Bronze Dragons**
