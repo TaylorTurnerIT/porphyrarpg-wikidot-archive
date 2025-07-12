@@ -43,9 +43,3 @@ At-will - [[[create food and water]]], [[[fog cloud]]], [[[speak with animals]]]
 **Wave Mastery (Su)** For up to 30 minutes per day, a young bronze dragon, along with creatures or vessels within 50 feet, can move at twice its normal speed in water.
 
 Bronze dragons have been known to ally with travelers and adventurers if the cause and reward is right and just.
-
------
-**Bronze Dragons**
-[[module ListPages category="*" order="title" perPage="250" tag="bronze-dragon" separate="no"]]
-* [[[%%name%%|%%title%%]]]
-[[/module]]
