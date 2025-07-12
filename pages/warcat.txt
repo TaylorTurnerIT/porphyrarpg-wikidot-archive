@@ -3,7 +3,7 @@ title:Warcat
 
 ##purple|**Warcat (CR 13)**##
 Huge [[[animal]]]
-**Init** 14; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 17
+**Init** 14; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 29
 ##purple|**Defense**##
 **AC** 28, flat-footed 24 
 (+4 Dex, +16 natural, –2 size)
@@ -11,22 +11,18 @@ Huge [[[animal]]]
 **Fort** +17, **Ref** +14, **Will** +7
 ##purple|**Offense**##
 **Speed** 50 ft., climb 20 ft.
-**Melee** bite +22 (2d6+12 plus grab), 2 claw +22 (1d8+12/19–20 plus rend)
-Space 15 ft.; Reach 15 ft.
-Special Attacks pounce, rend (2 claws, 1d8+18), trample (2d8, DC 30)
-
-STATISTICS
-
-Str 35, Dex 18, Con 24, Int 2, Wis 11, Cha 5
-Base Atk +12; CMB +26; CMD 40
-Feats Acrobatic, Cleave, Diehard, Endurance, Improved Critical (claw), Iron Will, Power Attack, Run
-Skills Acrobatics +11, Climb +25, Perception +7, Stealth +3, Swim +19
-
-ECOLOGY
-
-Environment cold hills or mountains
-Organization solitary or pair
-Treasure none
+**Melee** bite +22 (2d6+12 plus [[[grab]]]), 2 claw +22 (1d8+12/19–20 plus [[[rend]]])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[pounce]]], [[[rend]]] (2 claws, 1d8+18), [[[trample]]] (2d8, R-DC 30)
+##purple|**Statistics**##
+**Str** 35, **Dex** 18, **Con** 24, **Int** 2, **Wis** 11, **Cha** 5
+**Base Atk** +12; **CMB** +26; **CMD** 40
+**Feats** [[[Cleave]]], [[[Diehard]]], [[[Endurance]]], [[[Improved Critical]]] (claw), [[[Iron Will]]], [[[Power Attack]]], [[[Run]]], [[[Skill Focus]]] ([[[Acrobatics]]])
+**Skills** [[[Acrobatics]]] +7, [[[Athletics]]] +31, [[[Perception]]] +19
+##purple|**Ecology**##
+**Environment** arctic, hills, mountains
+**Organization** solitary or pair
+**Treasure Value** none
 
 Warcats are massive creatures with the shapes and habits of great cats but the armored skin of armadillos.
 
