@@ -1,0 +1,15 @@
+title:Holy Smite
+**Holy Smite**
+Evocation [Archangel]
+**Level** 4 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S
+**Range** medium (50 ft./level)
+**Area** 20-ft.-radius burst
+**Duration** instantaneous (1 round); see text
+**Saving Throw** Will partial; see text
+**Spell Resistance** yes
+
+You draw down holy power to smite your enemies. Creatures aligned with [[[The Horde]]] and [[[The Disorder]]] are harmed by this spell.
+
+The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to creature aligned with The Horde or The Disorder in the area (or 1d6 points of damage per caster level, maximum 10d6, to an outsider that is part of The Horde or The Disorder) and causes it to become blinded for 1 round. A successful Will saving throw reduces damage to half and negates the blinded effect.
