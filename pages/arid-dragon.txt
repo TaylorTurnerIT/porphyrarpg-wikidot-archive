@@ -1,4 +1,11 @@
 title:Dragon, Arid
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Dragon, Arid**[[f>image arid_dragon.jpg size="medium" title="Art by Brett Neufeld"]]
 Arid dragons rule over the driest places on Porphyra.Arid Dragon (Base Statistics)
 
