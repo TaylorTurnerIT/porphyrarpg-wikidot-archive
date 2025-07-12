@@ -8,19 +8,13 @@ table.wiki-content-table {
 
 //This massive serpentine and wingless creature has jade scales and antlers, and sounds like grinding stones as it stalks forth.//
 
-Forest Dragon
-
-CE dragon (earth)
-
-Base Statistics
-
-CR 6; Size Small; Hit Dice 7d12
-
-Speed 40 ft, burrow 20 ft., climb 30 ft.
-
-Natural Armor +6; Breath Weapon cone, 2d6 piercing
-
-Str 15, Dex 14, Con 14, Int 10, Wis 11, Cha 10
+##purple|**Forest Dragon**##
+[[[dragon]]] ([[[earth]]])
+##purple|**Base Statistics**##
+**CR** 6; **Hit Dice** 7d12
+**Speed** 40 ft, burrow 20 ft., climb 30 ft.
+**Natural Armor** +6; **Breath Weapon** cone, 2d6 piercing
+**Str** 15, **Dex** 14, **Con** 14, **Int** 10, **Wis** 11, **Cha** 10
 
 Ecology
 
