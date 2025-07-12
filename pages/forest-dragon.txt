@@ -15,16 +15,7 @@ table.wiki-content-table {
 **Speed** 40 ft, burrow 20 ft., climb 30 ft.
 **Natural Armor** +6; **Breath Weapon** cone, 2d6 piercing
 **Str** 15, **Dex** 14, **Con** 14, **Int** 10, **Wis** 11, **Cha** 10
-
-Ecology
-
-Environment any forest
-
-Organization solitary
-
-Treasure triple
-
-Special Abilities
+##purple|**Special Abilities**##
 
 Change Shape (Su) An adult or older forest dragon can assume any humanoid form three times per day as if using polymorph.
 
@@ -37,6 +28,10 @@ Sound Imitation (Ex) A very young or older forest dragon can mimic any voice or 
 Stony Death (Su) Any creature reduced to 0 or fewer hit points by a great wyrm forest dragon's breath weapon must also make a Fortitude save (same DC as the forest dragon's breath weapon) or be petrified as the flesh to stone spell. This is a death effect.
 
 Woodland Stride (Ex) As the druid ability of the same name.
+##purple|**Ecology**##
+**Environment** forest
+**Organization** solitary
+**Treasure Value** triple
 
 ||~ Age Category||~ Special Abilities||~ Caster Level||
 ||Wyrmling||
