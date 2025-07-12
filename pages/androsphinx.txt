@@ -5,31 +5,27 @@ title:Androsphinx
 Large [[[magical beast]]]
 **Init** 10; **Senses** [[[darkvision]]]; **Notice** 33
 ##purple|**Defense**##
-DEFENSE
+**AC** 23, flat-footed 23 
+(+14 natural, -1 size)
+**HP** 123 (13d10+52)
+**Fort** +12, **Ref** +8, **Will** +7
+##purple|**Offense**##
+**Speed** 40 ft., fly 60 ft.
+**Melee** 2 claws +20 (2d6+8/19-20 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +20, 2d6+8), roar
+**Spells Prepared (CL 13th; caster check +6)**
+3rd—[[[bestow curse]]] (W-DC 16), [[[searing light]]], [[[speak with dead]]]
+2nd—[[[bull’s strength]]], [[[calm emotions]]] (W-DC 15), [[[cure moderate wounds]]], [[[resist energy]]]
+1st—[[[comprehend languages]]], [[[combat favor]]], [[[remove fear]]], [[[shield of faith]]]
+0th—[[[detect magic]]], [[[guidance]]], [[[purify food and drink]]], [[[stabilize]]]
+##purple|**Statistics**##
+**Str** 27, **Dex** 10, Con 18, Int 16, Wis 17, Cha 17
+**Base Atk** +13; **CMB** +22; **CMD** 32
+**Feats**
 
-AC 23, touch 9, flat-footed 23 (+14 natural, -1 size)
-hp 123 (13d10+52)
-Fort +12, Ref +8, Will +7
 
-OFFENSE
-
-Speed 40 ft., fly 60 ft. (poor)
-Melee 2 claws +20 (2d6+8/19-20 plus grab)
-Space 10 ft.; Reach 5 ft.
-Special Attacks pounce, rake (2 claws +20, 2d6+8), roar
-
-Spells Prepared (CL 6th; concentration +9)
-
-3rd—bestow curse (DC 16), searing light, speak with dead
-2nd—bull’s strength, calm emotions (DC 15), cure moderate wounds, resist energy
-1st—comprehend languages, divine favor, remove fear, shield of faith
-0—detect magic, guidance, purify food and drink, stabilize
-
-STATISTICS
-
-Str 27, Dex 10, Con 18, Int 16, Wis 17, Cha 17
-Base Atk +13; CMB +22; CMD 32 (36 vs. trip)
-Feats Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack
+ Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack
 Skills Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23, Sense Motive +13, Survival +16
 Languages Common, Draconic, Sphinx
 
