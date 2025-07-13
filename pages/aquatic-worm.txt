@@ -11,10 +11,11 @@ Gargantuan [[[magical beast]]]
 **Fort** +17, **Ref** +8, **Will** +4
 ##purple|**Offense**##
 **Speed** 20 ft., swim 40 ft.
-**Melee** bite +25 (4d8+12/19–20 plus grab), sting +25 (2d8+12 plus poison)
-Space 20 ft.; Reach 15 ft.
-Special Attacks swallow whole (4d8+18 bludgeoning damage, AC 21, 20 hp)
-STATISTICS
+**Melee** bite +25 (4d8+12/19–20 plus [[[grab]]]), sting +25 (2d8+12 plus poison)
+**Space** 20 ft.; **Reach** 15 ft.
+**Special Attacks** [[[swallow whole]]] (4d8+18 bludgeoning damage, AC 21, 20 hp)
+##purple|**Statistics**##
+
 
 Str 35, Dex 6, Con 25, Int 1, Wis 8, Cha 8
 Base Atk +16; CMB +32 (+36 grapple); CMD 40 (can’t be tripped)
