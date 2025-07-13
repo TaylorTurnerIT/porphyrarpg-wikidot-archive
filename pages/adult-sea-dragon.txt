@@ -1,24 +1,21 @@
 title:Sea Dragon, Adult
 //The long, undulating body of this serpentine dragon rolls and bends with scales the color of the ocean's waves.//
 
-
-Adult	Base + 7	Large	Base + 8	Base + 12	Base × 5
-
 ##purple|**Sea Dragon (CR 11)**##
 Large [[[dragon]]] ([[[water]]])
-**Init** 11; **Senses** dragon senses; **Notice** 13
+**Init** 15; **Senses** dragon senses; **Notice** 29
 **Aura** [[[frightful presence]]] (90 ft.; W-DC 17)
 ##purple|**Defense**##
 **AC** 27, flat-footed 26; **SR** 30
 (+1 Dex, +17 natural. -1 size)
 **HP** (13d12+39)
-**Fort** +11, **Ref** +9, **Will** +11
+**Fort** +13, **Ref** +11, **Will** +11
 **DR** 5/magic; **Immune** cold, paralysis, sleep
 ##purple|**Offense**##
-**Speed** 40 ft., fly 200 ft., swim 60 ft.
-**Melee** bite +17 (2d6+7), 2 claws +17 (1d8+5), gore +17 (1d8+5), tail slap +12 (1d8+7)
+**Speed** 40 ft., fly 200 ft., swim 80 ft.
+**Melee** bite +18 (2d6+7), 2 claws +18 (1d8+5), gore +17 (1d8+5), tail slap +12 (1d8+7)
 **Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite and gore)
-**Special Abilities** breath weapon (x/day; x ft. cone; 2d6 cold; R-DC XX)
+**Special Abilities** breath weapon (6/day; 40 ft. cone; 10d6 cold; R-DC 19)
 **Spell-Like Abilities (CL 13th; caster check +16)
 At-will - [[[call lightning]]] (R-DC 16), [[[create water]]], [[[hydraulic push]]]
 **Spells (CL 5th; caster check +8)
@@ -29,15 +26,10 @@ At-will - [[[call lightning]]] (R-DC 16), [[[create water]]], [[[hydraulic push]
 ##purple|**Statistics**##
 **Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
 **Base Atk** +13; **CMB** +19; **CMD** 30
-
-
-Feats Alertness, Great Fortitude, Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Weapon Focus (bite and claw)
-
-Skills Diplomacy +23, Fly +10, Intimidate +23, Knowledge (arcana, geography, nature) +23, Perception +27, Sense Motive +27, Stealth +10, Survival +23, Swim +34
-
-Languages Aquan, Auran, Celestial, Common, Draconic, Elven
-
-SQ change shape, unfettered swimmer, water breathing
+**Feats** [[[Great Fortitude]]], [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Lunge]]], [[[Swimby Attack]]], [[[Weapon Focus]]] (bite, claw)
+**Skills** [[[Acrobatics]]] +17, [[[Athletics]]] +20, [[[Diplomacy]]] +19, [[[Intimidate]]] +20, [[[Knowledge]]] (arcana) +19, [[[Knowledge]]] (geography) +19, [[[Knowledge]]] (nature) +19, [[[Perception]]] +19, [[[Sense Motive]]] +19
+**Languages** Aquan, Auran, Celestial, Common, Draconic, Elven
+**SQ** change shape (humanoid, [[[polymorph]]]), unfettered swimmer, water breathing
 
 
 
