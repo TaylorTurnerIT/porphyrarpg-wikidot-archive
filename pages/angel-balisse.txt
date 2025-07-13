@@ -9,7 +9,7 @@ Medium [[[outsider]]] ([[[angel]]], [[[The Host]]])
 **AC** 21, flat-footed 18; +4 AoO; **SR** 25
 (+2 Dex, +1 dodge, +8 natural; +4 deflection)
 **HP** 95 (10d10+40)
-**Fort** +11, Ref +7, Will +10; +4 vs. poison, +4 resistance vs. evil
+**Fort** +11, Ref +11, Will +8; +4 vs. poison, +4 resistance vs. evil
 **DR** 10/hellstone or [[[The Disorder]]]; **Immune** acid, cold, petrification, verdant; **Resist** electricity 10, fire 10
 ##purple|**Offense**##
 **Speed** 40 ft., fly 60 ft.
@@ -21,24 +21,18 @@ At will—[[[aid]]], [[[dispel outsider]]] (W-DC 19), [[[dispel magic]]], [[[hol
 3/day—[[[cure serious wounds]]], [[[hold person]]] (W-DC 16)
 1/day—[[[atonement]]], [[[mark of justice]]]
 ##purple|**Statistics**##
-
-
-Str 17, Dex 15, Con 18, Int 13, Wis 16, Cha 18
-Base Atk +10; CMB +13; CMD 26
-Feats Dodge, Improved Initiative, Lightning Reflexes, Mobility, Power Attack
-Skills Acrobatics +15, Diplomacy +17, Fly +19, Knowledge (planes) +14, Knowledge (religion) +14, Perception +16, Sense Motive +16
-Languages Celestial, Draconic, Infernal; truespeech
-
-SPECIAL ABILITIES
-
-Brand of the Impenitent (Su)
-Three times per day, a balisse angel can brand a judged individual within 30 feet. The target must succeed at a DC 19 Will save or be branded with a painless, glowing icon on its chest—usually the holy symbol of the deity or empyreal lord the balisse angel serves. This brand lasts for a number of days equal to the balisse angel’s Hit Dice (10 days for most balisse angels). Anyone who attacks the branded target gains a +2 sacred bonus on weapon attack and damage rolls and a +2 sacred bonus on caster level checks to overcome the target’s spell resistance. The save DC is Charisma-based.
-
-ECOLOGY
-
-Environment any good-aligned plane
-Organization solitary
-Treasure double (+1 flaming heavy mace, other treasure)
+**Str** 17, **Dex** 15, **Con** 18, **Int** 13, **Wis** 16, **Cha** 18
+**Base Atk** +10; **CMB** +13; **CMD** 26
+**Feats** [[[Dodge]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]]
+**Skills** [[[Acrobatics]]] +15, [[[Diplomacy]]] +17, [[[Knowledge]]] (planes) +14, [[[Knowledge]]] (religion) +14, [[[Perception]]] +16, [[[Sense Motive]]] +16, [[[Scrutiny]]] +16
+**Languages** Celestial, Draconic, Infernal; [[[truespeech]]]
+##purple|**Special Abilities**##
+**Brand of the Impenitent (Su; Cha)**
+Three times per day, a balisse angel can brand a judged individual within 30 feet. The target must succeed at a DC 19 Will save or be branded with a painless, glowing icon on its chest—usually the holy symbol of the deity or empyreal lord the balisse angel serves. This brand lasts for a number of days equal to the balisse angel’s Hit Dice (10 days for most balisse angels). Anyone who attacks the branded target gains a +2 sacred bonus on weapon attack and damage rolls and a +2 sacred bonus on caster level checks to overcome the target’s spell resistance.
+##purple|**Ecology**##
+**Environment** Realms Beyond ([[[Celestial Towers]]])
+**Organization** solitary
+**Treasure Value** //+1 [[[flaming]]] heavy mace//
 
 Balisse angels, sometimes called confessor angels, appear to good individuals on the horns of a moral dilemma or to those experiencing a crisis of faith. They prefer to guide individuals to their own moral decisions rather than order them to conform to a specific ideal of good.
 
