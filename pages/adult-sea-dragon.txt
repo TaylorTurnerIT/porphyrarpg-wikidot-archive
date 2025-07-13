@@ -15,14 +15,34 @@ Large [[[dragon]]] ([[[water]]])
 **Fort** +11, **Ref** +9, **Will** +11
 **DR** 5/magic; **Immune** cold, paralysis, sleep
 ##purple|**Offense**##
-
-
-**Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
-
-
-##purple|**__Base Statistics__**##
-**Speed** 40 ft., swim 60 ft.
+**Speed** 40 ft., fly 200 ft., swim 60 ft.
+**Melee** bite +17 (2d6+7), 2 claws +17 (1d8+5), gore +17 (1d8+5), tail slap +12 (1d8+7)
+**Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite and gore)
 **Special Abilities** breath weapon (x/day; x ft. cone; 2d6 cold; R-DC XX)
+**Spell-Like Abilities (CL 13th; caster check +16)
+At-will - [[[call lightning]]] (R-DC 16), [[[create water]]], [[[hydraulic push]]]
+**Spells (CL 5th; caster check +8)
+3rd (6/day) - 4 spells
+2nd (6/day) - 4 spells
+1st (6/day) - 4 spells
+0th (at will) - 4 spells
+##purple|**Statistics**##
+**Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
+**Base Atk** +13; **CMB** +19; **CMD** 30
+
+
+Feats Alertness, Great Fortitude, Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Weapon Focus (bite and claw)
+
+Skills Diplomacy +23, Fly +10, Intimidate +23, Knowledge (arcana, geography, nature) +23, Perception +27, Sense Motive +27, Stealth +10, Survival +23, Swim +34
+
+Languages Aquan, Auran, Celestial, Common, Draconic, Elven
+
+SQ change shape, unfettered swimmer, water breathing
+
+
+
+
+
 ##purple|**__Ecology__**##
 **Environment** marine
 **Organization** solitary
@@ -35,5 +55,7 @@ Large [[[dragon]]] ([[[water]]])
 ||||||~ Table: Sea Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
 ||Wyrmling||immune to cold, torrent breath, water breathing ||—||
-||Young || change shape, create watter, hydraulic push, unfettered swimmer||1st||
+||Young || change shape, [[[create water]]], [[[hydraulic push]]], unfettered swimmer||1st||
 ||Adult || DR 5/magic, [[[call lightning]]], frightful presence, spell resistance ||5th ||
+
+Infused with the power of waves and storms, sea dragons—or jiaolungs, as they are known in many lands—are draconic protectors of oceans and their creatures. Possessing tempestuous natures, sea dragons wander widely, sometimes claiming thousands of miles of ocean and coastlines as their protectorates.
