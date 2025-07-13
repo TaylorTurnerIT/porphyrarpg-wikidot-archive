@@ -1,0 +1,4 @@
+title:Templates
+[[module ListPages category="*" order="title" perPage="250" tag="template" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
