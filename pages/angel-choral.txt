@@ -6,32 +6,26 @@ Small [[[outsider]]] ([[[angel]]], [[[The Host]]])
 **Init** 17; **Senses** [[[darkvision]]], [[[detect creature]]] ([[[The Disorder]]], [[[The Horde]]]); **Notice** 26
 **Aura** protective aura
 ##purple|**Defense**##
-
-
-DEFENSE
-
-AC 19, touch 14, flat-footed 16 (+3 Dex, +5 natural, +1 size; +4 deflection vs. evil)
-hp 68 (8d10+24)
-Fort +6, Ref +9, Will +9; +4 vs. poison, +4 resistance vs. evil
-DR 5/evil; Immune acid, cold, petrification; Resist electricity 10, fire 10; SR 17
-
-OFFENSE
-
-Speed 40 ft., fly 60 ft. (good)
-Melee slam +10 (1d3+1)
-Ranged piercing hymn +12 touch (4d6 sonic plus deafened)
-Special Attacks countersong, harmonize
-Spell-Like Abilities (CL 8th; concentration +11)
-
-Constant—detect evil
-At will—aid, ghost sound (DC 13), dispel evil (DC 18), dispel magic, invisibility (self only), plane shift (self only), remove curse, remove disease, remove fear
+**AC** 23, flat-footed 20; **SR** 26
+(+3 Dex, +5 natural, +1 size; +4 deflection)
+**HP** 68 (8d10+24)
+**Fort** +8, **Ref** +9, **Will** +5; +4 vs. poison, +4 resistance to allies
+**DR** 5/hellstone or [[[The Disorder]]]; **Immune** acid, cold, petrification; **Resist** electricity 10, fire 10
+##purple|**Offense**##
+**Speed** 40 ft., fly 60 ft.
+**Melee** slam +10/+4 (1d3+1)
+**Ranged** piercing hymn +12 (4d6 sonic plus [[[deafened]]])
+**Special Attacks** countersong, harmonize
+**Spell-Like Abilities (CL 8th; caster check +11)**
+Constant—[[[detect creature]]] (The Disorder, The Horde)
+At will—[[[aid]]], [[[ghost sound]]] (Wd-DC 13), dispel evil (DC 18), dispel magic, invisibility (self only), plane shift (self only), remove curse, remove disease, remove fear
 3/day—cure moderate wounds, sculpt sound (DC 16), sound burst (DC 15)
 
 STATISTICS
 
 Str 13, Dex 16, Con 15, Int 16, Wis 16, Cha 17
 Base Atk +8; CMB +8; CMD 21
-Feats Alertness, Great Fortitude, Improved Initiative, Toughness
+Feats Alertness, Improved Initiative, [[[Iron Will]]], Toughness
 Skills Acrobatics +14, Diplomacy +14, Escape Artist +11, Fly +20, Knowledge (planes) +14, Knowledge (religion) +14, Perception +16, Perform (sing) +14, Sense Motive +16
 Languages Celestial, Draconic, Infernal; truespeech
 
