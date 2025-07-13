@@ -30,11 +30,6 @@ At-will - [[[call lightning]]] (R-DC 16), [[[create water]]], [[[hydraulic push]
 **Skills** [[[Acrobatics]]] +17, [[[Athletics]]] +20, [[[Diplomacy]]] +19, [[[Intimidate]]] +20, [[[Knowledge]]] (arcana) +19, [[[Knowledge]]] (geography) +19, [[[Knowledge]]] (nature) +19, [[[Perception]]] +19, [[[Sense Motive]]] +19
 **Languages** Aquan, Auran, Celestial, Common, Draconic, Elven
 **SQ** change shape (humanoid, [[[polymorph]]]), unfettered swimmer, water breathing
-
-
-
-
-
 ##purple|**__Ecology__**##
 **Environment** marine
 **Organization** solitary
@@ -43,11 +38,5 @@ At-will - [[[call lightning]]] (R-DC 16), [[[create water]]], [[[hydraulic push]
 **Change Shape (Su)** A young sea dragon can assume any humanoid form three times per day as if using polymorph.
 **Torrent Breath (Su)** Instead of a cone of freezing cold water, a sea dragon wyrmling can breathe a line of pressurized water twice the length of the sea dragon's cone breath weapon. This line deals bludgeoning damage.
 **Unfettered Swimmer (Su)** A young sea dragon gains a 10-foot bonus to its swim speed. The sea dragon's swim speed continues to increase by an additional 10 feet every two age categories. Furthermore, while swimming, the sea dragon is treated as if under the effects of the spell freedom of movement.
-
-||||||~ Table: Sea Dragon Special Abilities||
-||~ Age Category||~ Special Abilities ||~ Caster Level||
-||Wyrmling||immune to cold, torrent breath, water breathing ||—||
-||Young || change shape, [[[create water]]], [[[hydraulic push]]], unfettered swimmer||1st||
-||Adult || DR 5/magic, [[[call lightning]]], frightful presence, spell resistance ||5th ||
 
 Infused with the power of waves and storms, sea dragons—or jiaolungs, as they are known in many lands—are draconic protectors of oceans and their creatures. Possessing tempestuous natures, sea dragons wander widely, sometimes claiming thousands of miles of ocean and coastlines as their protectorates.
