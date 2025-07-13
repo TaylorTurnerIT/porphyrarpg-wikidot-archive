@@ -1,4 +1,11 @@
 title:Holy Word
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
 **Holy Word**
 Evocation [Archangel, sonic]
 **Level** 7 (exotic)
@@ -10,25 +17,21 @@ Evocation [Archangel, sonic]
 **Saving Throw** Will partial
 **Spell Resistance** yes
 
-DESCRIPTION
-
-HD	Effect
-Equal to caster level	Deafened
-Up to caster level -1	Blinded, Deafened
-Up to caster level -5	Paralyzed, Blinded, Deafened
-Up to caster level -10	Killed, Paralyzed, Blinded, Deafened
-Any non-good creature within the area of a holy word spell suffers the following ill effects.
+Any creatures aligned with [[[The Disorder]]] or [[[The Horde]]] within the area of a holy word spell suffers the following ill effects.
 
 The effects are cumulative and concurrent. A successful Will save reduces or eliminates these effects. Creatures affected by multiple effects make only one save and apply the result to all the effects.
 
-Deafened: The creature is deafened for 1d4 rounds. Save negates.
+* **Deafened:** The creature is [[[deafened]]] for 1d4 rounds. Save negates.
+* **Blinded:** The creature is [[[blinded]]] for 2d4 rounds. Save reduces the [[[blinded]]] effect to 1d4 rounds.
+* **Paralyzed:** The creature is [[[paralyzed]]] and [[[helpless]]] for 1d10 minutes. Save reduces the [[[paralyzed]]] effect to 1 round.
+* **Killed:** Living creatures die. Undead creatures are destroyed. Save negates. If the save is successful, the creature instead takes 3d6 points of damage +1 point per caster level (maximum +25).
 
-Blinded: The creature is blinded for 2d4 rounds. Save reduces the blinded effect to 1d4 rounds.
-
-Paralyzed: The creature is paralyzed and helpless for 1d10 minutes. Save reduces the paralyzed effect to 1 round.
-
-Killed: Living creatures die. Undead creatures are destroyed. Save negates. If the save is successful, the creature instead takes 3d6 points of damage +1 point per caster level (maximum +25).
-
-Furthermore, if you are on your home plane when you cast this spell, non-good extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether or not the creatures hear the holy word. The banishment effect allows a Will save (at a -4 penalty) to negate.
+Furthermore, if you are on your home plane when you cast this spell, extraplanar creatures aligned with The Disorder or The Horde within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether or not the creatures hear the holy word. The banishment effect allows a Will save (at a -4 penalty) to negate.
 
 Creatures whose HD exceed your caster level are unaffected by holy word.
+
+||~ HD	||~ Effect||
+||Equal to caster level||	Deafened||
+||Up to caster level -1||	Blinded, Deafened||
+||Up to caster level -5	||Paralyzed, Blinded, Deafened||
+||Up to caster level -10||	Killed, Paralyzed, Blinded, Deafened||
