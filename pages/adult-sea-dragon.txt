@@ -1,0 +1,39 @@
+title:Sea Dragon, Adult
+//The long, undulating body of this serpentine dragon rolls and bends with scales the color of the ocean's waves.//
+
+
+Adult	Base + 7	Large	Base + 8	Base + 12	Base × 5
+
+##purple|**Sea Dragon (CR 11)**##
+Large [[[dragon]]] ([[[water]]])
+**Init** 11; **Senses** dragon senses; **Notice** 13
+**Aura** [[[frightful presence]]] (90 ft.; W-DC 17)
+##purple|**Defense**##
+**AC** 27, flat-footed 26; **SR** 30
+(+1 Dex, +17 natural. -1 size)
+**HP** (13d12+39)
+**Fort** +11, **Ref** +9, **Will** +11
+**DR** 5/magic; **Immune** cold, paralysis, sleep
+##purple|**Offense**##
+
+
+**Str** 21, **Dex** 12, **Con** 17, **Int** 16, **Wis** 17, **Cha** 16
+
+
+##purple|**__Base Statistics__**##
+**Speed** 40 ft., swim 60 ft.
+**Special Abilities** breath weapon (x/day; x ft. cone; 2d6 cold; R-DC XX)
+##purple|**__Ecology__**##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 21,000 gp
+##purple|**__Special Abilities__**##
+**Change Shape (Su)** A young sea dragon can assume any humanoid form three times per day as if using polymorph.
+**Torrent Breath (Su)** Instead of a cone of freezing cold water, a sea dragon wyrmling can breathe a line of pressurized water twice the length of the sea dragon's cone breath weapon. This line deals bludgeoning damage.
+**Unfettered Swimmer (Su)** A young sea dragon gains a 10-foot bonus to its swim speed. The sea dragon's swim speed continues to increase by an additional 10 feet every two age categories. Furthermore, while swimming, the sea dragon is treated as if under the effects of the spell freedom of movement.
+
+||||||~ Table: Sea Dragon Special Abilities||
+||~ Age Category||~ Special Abilities ||~ Caster Level||
+||Wyrmling||immune to cold, torrent breath, water breathing ||—||
+||Young || change shape, create watter, hydraulic push, unfettered swimmer||1st||
+||Adult || DR 5/magic, [[[call lightning]]], frightful presence, spell resistance ||5th ||
