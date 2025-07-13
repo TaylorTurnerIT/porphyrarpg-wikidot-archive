@@ -1,0 +1,19 @@
+title:Angelic Creature
+[[module css]]
+/* left align simple tables */
+table.wiki-content-table {
+    margin:0;
+}
+[[/module]]
+
+**Angelic Creature (CR +0 or +1)**
+Angelic creatures dwell in the [[[Celestial Towers]]], but can be summoned using spells. An angelic creature's CR increases by +1 only if the base creature has 5 or more HD. An angelic creature's quick and rebuild rules are the same.
+
+**Rebuild Rules:** **Senses** gains [[[darkvision]]]; **Defensive Abilities** gains DR and energy resistance as noted on the
+ table; **SR** gains SR equal to there AC + Cha modifier; **Special Attacks**  smite 1/day as a swift action (adds Cha bonus to attack
+ rolls and damage bonus equal to HD against a chosen outsider subtype; smite persists until target is dead or the angelic creature rests).
+
+||~ Hit Dice||~ Resist acid, cold, verdant||~ Damage Reduction||
+|| 1-4||5||--||
+|| 5-10||10||DR 5/[[[hellstone]]]||
+|| 11+||15||DR 10/[[[hellstone]]]||
