@@ -1,7 +1,47 @@
 title:Primate Baboon
+A hairy, stout animal with opposable thumbs, this creature has a pronounced muzzle and bright red buttocks.
+
+BaboonCR 1/2
+
+XP 200
+N Small animal
+Init +2; Senses low-light vision; Perception +1
+
+DEFENSE
+
+AC 13, touch 13, flat-footed 11 (+2 Dex, +1 size)
+hp 5 (1d8+1)
+Fort +3, Ref +4, Will +1
+
+OFFENSE
+
+Speed 30 ft.
+Melee bite +3 (1d4+1)
+
+STATISTICS
+
+Str 12, Dex 15, Con 12, Int 2, Wis 12, Cha 5
+Base Atk +0; CMB +0; CMD 12
+Feats Weapon Finesse
+Skills Acrobatics +10, Climb +5; Racial Modifiers +4 Acrobatics, +4 Climb
+
+
+
+ECOLOGY
+
+Environment warm forests or plains
+Organization solitary, pair, or mission (3–6)
+Treasure none
+
+Baboons are known for their aggressive nature and distinctive build, including a canine-like maw filled with sharp teeth, strong jaw muscles, a short tail, and prominent calluses on their brightly colored and protruding buttocks. Though they are primarily vegetarians, baboons are known to eat fish, insects, shellfish, and other small creatures. Ferociously territorial, baboons are quick to rise and defend their homes from any sort of intruders.
+
+A baboon is 3 feet tall and weighs 70 pounds.
+
 -----
 **Knowledge (Nature)**
 **DC 10:** Baboons are aggressive primates that eat a wide variety of foods that they can catch or gather, and are relatively unafraid of humanoids.
 **DC 15:** The bite of a baboon is surprisingly savage, and the racket they make while attacking may cause larger beasts to investigate.
 **DC 20:** Baboons are very territorial, and will harass even well-armed groups that intrude on their home ground.
 **DC 25:** Baboons make a fierce and loyal animal companion for druids and rangers that they befriend.
+
+> Pathfinder Roleplaying Game Bestiary 2
