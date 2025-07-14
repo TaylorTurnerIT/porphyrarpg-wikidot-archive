@@ -20,11 +20,11 @@ Constant—[[[true seeing]]]
 3/day—[[[dimension door]]], [[[protection from outsiders]]] (The Order)
 1/day—[[[waves of exhaustion]]]
 ##purple|**Statistics**##
+**Str** 32, **Dex** 9, **Con** 28, **Int** 5, **Wis** 20, **Cha** 19
+**Base Atk** +14; **CMB** +28; **CMD** 37
+**Feats**
 
-
-Str 32, Dex 9, Con 28, Int 5, Wis 20, Cha 19
-Base Atk +14; CMB +27; CMD 36 (44 vs. trip)
-Feats Flyby Attack, Hover, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
+ Flyby Attack, Hover, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
 Skills Climb +19, Fly +12, Perception +22, Stealth +24; Racial Modifiers +8 Climb, +16 Stealth
 Languages Abyssal; telepathy 100 ft.
 
@@ -38,11 +38,10 @@ Bite—injury; save Fort DC 26; frequency 1/day; effect 1d6 Con drain plus const
 
 A creature that suffers the rotting curse imparted by an augnagar’s bite displays hideous, festering wounds that exude a horrific stench. This functions as stench, save that it affects all creatures except those that are immune to poison. The victim of this curse receives no saving throw to avoid becoming sickened by the stench, but other creatures can attempt a DC 26 Fortitude save to negate this condition—those who fail remain sickened as long as they remain within 30 feet of the cursed victim. The horrific stench also imparts a –8 penalty on all Stealth checks made by the cursed victim. The save DC is Constitution-based.
 
-ECOLOGY
-
-Environment any (Abyss)
-Organization solitary
-Treasure standard
+##purple|**Ecology**##
+**Environment** Realms Beyond ([[[Abyss]]])
+**Organization** solitary
+**Treasure Value** 15,000 gp
 
 The immense augnagar is relatively slow-witted. As an outsider, it does not need to eat to survive, yet it remains ravenous and feeds on anything it can overpower. The augnagar prefers the taste of well-rotted flesh—particularly rotted demon flesh—and the horrific curse its bite imparts flavors its meals perfectly. Yet the augnagar’s favorite feast is of a much more cannibalistic type. These creatures find the flesh of their own kind to be the greatest delicacy. When an augnagar feeds upon enough of its own kind, it grows enormously bloated such that it can no longer fly, at which point it uses its clawed tails to tear its body apart in a frenzy of self-destruction. From this storm of torn fat and shredded viscera emerges a fully grown thulgant qlippoth—a creature similar in shape to an augnagar, yet much more intelligent and even more dangerous.
 
