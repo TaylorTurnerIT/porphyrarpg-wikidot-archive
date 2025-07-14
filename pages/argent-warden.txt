@@ -3,22 +3,19 @@ title:Argent Warden
 
 ##purple|**Argent Warden (CR 8)**##
 Medium [[[construct]]] ([[[extraplanar]]])
-Init +4; Senses darkvision 60 ft., low-light vision; Perception +17
-Aura Hellspurning aura (30 ft.)
+**Init** 14; **Senses** [[[darkvision]]]; **Notice** 27
+**Aura** Hellspurning aura (30 ft.)
+##purple|**Defense**##
+**AC** 21, flat-footed 21; **SR** 23 
+(+8 natural, +3 shield)
+**HP** 117 (14d10+40)
+**Fort** +7, **Ref** +7, **Will** +10
+**DR** 5/adamantine and bludgeoning; **Defensive Abilities** divine grace; **Immune** construct traits
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** //+1 longsword// +18/+18/+13 (1d8+4/17–20)
+##purple|**Statistics**##
 
-DEFENSE
-
-AC 21, touch 10, flat-footed 21 (+8 natural, +3 shield)
-hp 97 (14d10+20)
-Fort +9, Ref +9, Will +10
-Defensive Abilities divine grace; DR 5/adamantine and bludgeoning; Immune construct traits; SR 19
-
-OFFENSE
-
-Speed 30 ft.
-Melee +1 longsword +18/+13/+8 (1d8+4/17–20)
-
-STATISTICS
 
 Str 17, Dex 10, Con —, Int 13, Wis 16, Cha 17
 Base Atk +14; CMB +17 (+21 disarm); CMD 27 (29 vs.
