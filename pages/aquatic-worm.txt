@@ -11,27 +11,21 @@ Gargantuan [[[magical beast]]]
 **Fort** +17, **Ref** +8, **Will** +4
 ##purple|**Offense**##
 **Speed** 20 ft., swim 40 ft.
-**Melee** bite +25 (4d8+12/19–20 plus [[[grab]]]), sting +25 (2d8+12 plus poison)
+**Melee** bite +25 (4d8+12/18–20 plus [[[grab]]]), sting +25 (2d8+12 plus poison)
 **Space** 20 ft.; **Reach** 15 ft.
 **Special Attacks** [[[swallow whole]]] (4d8+18 bludgeoning damage, AC 21, 20 hp)
 ##purple|**Statistics**##
-
-
-Str 35, Dex 6, Con 25, Int 1, Wis 8, Cha 8
-Base Atk +16; CMB +32 (+36 grapple); CMD 40 (can’t be tripped)
-Feats Awesome Blow , Critical Focus, Improved Bull Rush, Improved Critical (bite), Power Attack, Staggering Critical, Weapon Focus (bite, sting)
-Skills Perception +18, Swim +20
-SPECIAL ABILITIES
-
-Poison (Ex) Sting—injury; save Fort DC 25; frequency 1/round for 6 rounds; effect 1d4 Strength damage; cure 3 consecutive saves. The save DC is Constitution-based.
-
-
-
-ECOLOGY
-
-Environment any aquatic
-Organization solitary
-Treasure incidental
+**Str** 35, **Dex** 6, **Con** 25, **Int** 1, **Wis** 8, **Cha** 8
+**Base Atk** +16; **CMB** +32; **CMD** 40 (can’t be tripped)
+**Combat Maneuvers** +4 awesome blow, bull rush, grapple
+**Feats** [[[Critical Focus]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Power Attack]]], [[[Staggering Critical]]], [[[Weapon Focus]]] (bite, sting)
+**Skills** [[[Athletics]]] +31, [[[Perception]]] +18
+##purple|**Special Abilities**
+**Poison (Ex; poison; Con)** Sting—injury; save F-DC 25 (15 damage); frequency 1/round for 6 rounds; effect 1d4 Strength damage; cure 3 consecutive saves. 
+##purple|**Ecology**##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 16d6 gp
 
 Aquatic worms are giant scavengers that consume any organic material they encounter. They are notorious for swallowing their prey whole. It is not uncommon to hear of a group of adventurers vanishing down the ravenous maw of an aquatic worm.
 
