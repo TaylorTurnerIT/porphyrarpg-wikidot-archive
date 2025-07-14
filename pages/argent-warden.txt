@@ -21,7 +21,7 @@ Medium [[[construct]]] ([[[extraplanar]]])
 **Feats** [[[Combat Expertise]]], [[[Great Fortitude]]], [[[Improved Critical]]] (longsword), [[[Improved Disarm]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]]
 **Skills**  [[[Knowledge]]] (planes) +15, [[[Perception]]] +17, [[[Sense Motive]]] +17
 **Languages** Celestial; [[[truespeech]]]
-**SQ** argent armor
+**SQ** argent armor, hardy
 ##purple|**Special Abilities**##
 **Argent Armor (Ex)** A destroyed argent warden can be worn as armor, provided the final blow that destroyed it did not deal more than 10 points of damage and was not an effect that disintegrates or otherwise destroys physical remains. Such a suit of armor functions as Medium +1 full plate armor for a creature that is good-aligned. Non-good creatures treat the armor as non-magical but masterwork full plate.
 **Divine Grace (Su)** An argent warden gains a bonus equal to its Charisma modifier (typically +3) on all saving throws.
