@@ -9,38 +9,27 @@ Medium [[[construct]]] ([[[extraplanar]]])
 **AC** 21, flat-footed 21; **SR** 23 
 (+8 natural, +3 shield)
 **HP** 117 (14d10+40)
-**Fort** +7, **Ref** +7, **Will** +10
+**Fort** +9, **Ref** +9, **Will** +10
 **DR** 5/adamantine and bludgeoning; **Defensive Abilities** divine grace; **Immune** construct traits
 ##purple|**Offense**##
 **Speed** 30 ft.
 **Melee** //+1 longsword// +18/+18/+13 (1d8+4/17–20)
 ##purple|**Statistics**##
-
-
-Str 17, Dex 10, Con —, Int 13, Wis 16, Cha 17
-Base Atk +14; CMB +17 (+21 disarm); CMD 27 (29 vs.
-
-disarm)
-Feats Combat Expertise, Great Fortitude, Greater Disarm, Improved Critical (longsword), Improved Disarm, Improved Initiative, Lightning Reflexes
-Skills Intimidate +10, Knowledge (planes) +8, Perception +17, Sense Motive +17
-Languages Celestial; truespeech
-SQ argent armor
-
-SPECIAL ABILITIES
-
-Argent Armor (Ex)
-A destroyed argent warden can be worn as armor, provided the final blow that destroyed it did not deal more than 10 points of damage and was not an effect that disintegrates or otherwise destroys physical remains. Such a suit of armor functions as Medium +1 full plate armor for a creature that is good-aligned. Non-good creatures treat the armor as non-magical but masterwork full plate.
-
-Divine Grace (Su)
-An argent warden gains a bonus equal to its Charisma modifier (typically +3) on all saving throws.
-
-Hellspurning Aura (Su)
+**Str** 17, **Dex** 10, **Con** —, **Int** 13, **Wis** 16, **Cha** 17
+**Base Atk** +14; **CMB** +17; **CMD** 27
+**Combat Maneuvers** +4 disarm
+**Feats** [[[Combat Expertise]]], [[[Great Fortitude]]], [[[Improved Critical]]] (longsword), [[[Improved Disarm]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]]
+**Skills**  [[[Knowledge]]] (planes) +15, [[[Perception]]] +17, [[[Sense Motive]]] +17
+**Languages** Celestial; [[[truespeech]]]
+**SQ** argent armor
+##purple|**Special Abilities**##
+**Argent Armor (Ex)** A destroyed argent warden can be worn as armor, provided the final blow that destroyed it did not deal more than 10 points of damage and was not an effect that disintegrates or otherwise destroys physical remains. Such a suit of armor functions as Medium +1 full plate armor for a creature that is good-aligned. Non-good creatures treat the armor as non-magical but masterwork full plate.
+**Divine Grace (Su)** An argent warden gains a bonus equal to its Charisma modifier (typically +3) on all saving throws.
+**Hellspurning Aura (Su)**
 An argent warden imbues all weapons within 30 feet with its silvery essence. All weapons (including natural weapons) in this area are treated as if they were magic and silver for the purposes of overcoming damage reduction.
-
-ECOLOGY
-
-Environment any (Heaven)
-Organization solitary, pair, or troop (3–8)
-Treasure double (+1 heavy steel shield, +1 longsword, argent armor, other treasure)
+##purple|**Ecology**##
+**Environment** Realms Beyond ([[[Celestial Towers]]])
+**Organization** solitary, pair, or troop (3–8)
+**Treasure Value** 1,000 gp (+1 heavy steel shield, +1 longsword, argent armor, other treasure)
 
 In Heaven’s war against Hell, the argent wardens are always present. Each a suit of armor given life in celestial forges, the argent wardens are constructed to oppose diabolism.
