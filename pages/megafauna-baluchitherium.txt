@@ -1,24 +1,21 @@
 title:Megafauna, Baluchitherium
 //This towering armored herbivore resembles a hornless rhinoceros, but with longer legs and a longer neck.//
 
-##purple|**Megafauna, Baluchitherium (CR 8)**
+##purple|**Megafauna, Baluchitherium (CR 8)**##
 Huge [[[animal]]]
 **Init** 10; **Senses** low-light vision, scent; Perception +16
+##purple|**Defense**##
+**AC** 22, flat-footed 22 
+(+14 natural, -2 size)
+**HP** 114 (12d8+60)
+**Fort** +15, **Ref** +8, **Will** +7
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** 2 hooves +16 (2d8+9)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** trample (2d8+13, R-DC 25)
+##purple|**Statistics**##
 
-DEFENSE
-
-AC 22, touch 8, flat-footed 22 (+14 natural, -2 size)
-hp 114 (12d8+60)
-Fort +15, Ref +8, Will +7
-
-OFFENSE
-
-Speed 40 ft.
-Melee 2 hooves +16 (2d8+9)
-Space 15 ft.; Reach 10 ft.
-Special Attacks trample (2d8+13, DC 25)
-
-STATISTICS
 
 Str 29, Dex 10, Con 21, Int 2, Wis 13, Cha 6
 Base Atk +9; CMB +20 (+22 bull rush); CMD 30 (32 vs. bull rush, 34 vs. trip)
