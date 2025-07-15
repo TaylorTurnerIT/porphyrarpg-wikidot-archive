@@ -9,13 +9,12 @@ Colossal [[[undead]]] ([[[aquatic]]])
 **AC** 32, flat-footed 32 
 (+30 natural, –8 size)
 **HP** 262 (25d8+150)
-Fort +14, Ref +10, Will +14
-Defensive Abilities channel resistance +4; DR 15/bludgeoning; Immune undead traits
+**Fort** +14, **Ref** +10, **Will** +14
+**DR** 15/bludgeoning; **Defensive Abilities** channel resistance +4; **Immune** undead traits
+##purple|**Offense**##
+**Speed** 15 ft., swim 60 ft.
+**Melee** bite +27 (6d6+16/19–20), tail slap +21 (4d6+8)
 
-OFFENSE
-
-Speed 15 ft., swim 60 ft.
-Melee bite +27 (6d6+16/19–20), tail slap +21 (4d6+8)
 Space 30 ft.; Reach 30 ft.
 Special Attacks capsize, leviathan’s call, resonant song, smashing breach
 
