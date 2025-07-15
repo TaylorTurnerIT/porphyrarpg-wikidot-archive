@@ -4,25 +4,24 @@ title:Bakekujira
 ##purple|**Bakekujira (CR 17)**##
 Colossal [[[undead]]] ([[[aquatic]]])
 **Init** 14; **Senses** [[[lifesense]]]; **Notice** 30
-**Aura** undead parasites (30 ft., W-DC 28)
+**Aura** undead parasites (30 ft., W-DC 32)
 ##purple|**Defense**##
 **AC** 32, flat-footed 32 
 (+30 natural, –8 size)
 **HP** 262 (25d8+150)
-**Fort** +14, **Ref** +10, **Will** +14
+**Fort** +14, **Ref** +12, **Will** +16
 **DR** 15/bludgeoning; **Defensive Abilities** channel resistance +4; **Immune** undead traits
 ##purple|**Offense**##
 **Speed** 15 ft., swim 60 ft.
-**Melee** bite +27 (6d6+16/19–20), tail slap +21 (4d6+8)
+**Melee** bite +27 (6d6+16/17–20), tail slap +21 (4d6+8)
+**Space** 30 ft.; **Reach** 30 ft.
+**Special Attacks** [[[capsize]]], leviathan’s call, resonant song, smashing breach
+##purple|**Statistics**##
+**Str** 42, **Dex** 10, **Con** —, **Int** 2, **Wis** 11, **Cha** 23
+**Base Atk** +18; **CMB** +42; **CMD** 52
+**Combat Maneuvers** +4 awesome blow, bull rush
+**Feats** [[[Ability Focus]]] (undead parasites), [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Improved Awesome Blow]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Staggering Critical]]]], [[[Stunning Critical]]], [[[Weapon Focus]]] (bite)
 
-Space 30 ft.; Reach 30 ft.
-Special Attacks capsize, leviathan’s call, resonant song, smashing breach
-
-STATISTICS
-
-Str 42, Dex 10, Con —, Int 2, Wis 11, Cha 23
-Base Atk +18; CMB +42 (+46 bull rush); CMD 52 (54 vs. bull rush, can’t be tripped)
-Feats Awesome Blow, Combat Reflexes, Critical Focus, Greater Bull Rush, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Power Attack, Staggering Critical, Stunning Critical, Weapon Focus (bite)
 Skills Intimidate +16, Perception +20, Swim +28
 
 SPECIAL ABILITIES
