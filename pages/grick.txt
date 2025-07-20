@@ -7,7 +7,7 @@ Medium [[[aberration]]]
 ##purple|**__Defense__**##
 **AC** 15, ff 13 
 (+2 Dex, +3 natural)
-**HP** 27 (5d8+5)
+**HP** 37 (5d8+15)
 **Fort** +2, **Ref** +3, **Will** +6
 **DR** 10/magic
 ##purple|**__Offense__**##
@@ -16,7 +16,7 @@ Medium [[[aberration]]]
 ##purple|**__Statistics__**##
 **Str** 12, **Dex** 14, **Con** 13, **Int** 3, **Wis** 14, **Cha** 5
 **Base Atk** +3; **CMB** +4; **CMD** 16 (can't be tripped)
-**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Stand Still]]]
+**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
 **Skills** [[[Perception]]] +13, [[[Stealth]]] +10
 **Languages** Aklo (cannot speak)
 **SQ** [[[compression]]]
