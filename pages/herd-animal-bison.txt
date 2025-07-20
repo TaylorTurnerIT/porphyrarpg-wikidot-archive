@@ -13,7 +13,7 @@ Large [[[animal]]]
 **Speed** 40 ft.
 **Melee** gore +10 (2d6+12)
 **Space** 10 ft.; **Reach** 5 ft.
-**Special Attacks** [[[stampede]]] (see [[[herd-animal-aurochs|aurochs]]]), [[[trample]]] (2d6+12, DC 20)
+**Special Attacks** stampede (see [[[herd-animal-aurochs|aurochs]]]), [[[trample]]] (2d6+12, DC 20)
 ##purple|**__Statistics__**##
 **Str** 27, **Dex** 10, **Con** 19, **Int** 2, **Wis** 11, **Cha** 4
 **Base Atk** +3; **CMB** +12; **CMD** 22
