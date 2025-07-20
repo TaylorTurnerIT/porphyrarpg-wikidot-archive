@@ -18,7 +18,7 @@ __Offense__
 Ranged //+3 starknife// +25 (1d6+10/19–20/×3)
 **Space** 10 ft.; **Reach** 10 ft.
 **Special Attacks** psychic starknife
-**Psychic Magic** (CL 18th; caster check +23)
+**Psychic Magic** (CL 18th; caster check +25/27)
 24 PE—[[[cure serious wounds]]] (3 PE), [[[dancing lights]]] (0 PE), [[[detect mindscape]]] (2 PE), [[[dream council]]] (5 PE), [[[etheric shards]]] (5 PE, DC 20), [[[greater create mindscape]]] (6 PE), [[[lesser restoration]]] (2 PE), [[[message]]] (0 PE), [[[mindscape door]]] (3 PE), [[[mindwipe]]] (4 PE, W-DC 19), [[[symbol of sleep]]] (5 PE, F-DC 20), [[[thought shield IV]]] (5 PE)
 **Spell-Like Abilities** (CL 18th; caster check +23)
 Constant— [[[deflection aura]]], [[[see invisible]]]
@@ -26,7 +26,7 @@ At will—[[[deep slumber]]] (F-DC 18), [[[invisibility]]]
 __Statistics__
 **Str** 24, **Dex** 21, **Con** 22, **Int** 17, **Wis** 22, **Cha** 21
 **Base Atk** +18; **CMB** +26; **CMD** 41
-**Feats** [[[Critical Focus]]], [[[Deadly Aim]]], [[[Flyby Attack]]], [[[Improved Critical]]] (starknife), [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Spell Penetration]]], [[[Tiring Critical]]]
+**Feats** [[[Combat Casting]]], [[[Critical Focus]]], [[[Deadly Aim]]], [[[Flyby Attack]]], [[[Improved Critical]]] (starknife), [[[Improved Initiative]]], [[[Iron Will]]], [[[Power Attack]]], [[[Tiring Critical]]]
 **Skills** [[[Acrobatics]]] +26, [[[Deception]]] +26, [[[Diplomacy]]] +26, [[[Knowledge]]] (geography, planes, religion) +24, [[[Perception]]] +27, [[[Sense Motive]]] +27, [[[Stealth]]] +22
 **Languages** Celestial, Draconic, Infernal; truespeech
 **SQ** dreamwalker
