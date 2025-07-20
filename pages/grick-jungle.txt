@@ -16,7 +16,7 @@ Medium [[[aberration]]]
 ##purple|**__Statistics__**##
 **Str** 16, **Dex** 20, **Con** 17, **Int** 7, **Wis** 18, **Cha** 9
 **Base Atk** +3; **CMB** +6; **CMD** 21 (can't be tripped)
-**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Stand Still]]], [[[Toughness]]]^^b^^
+**Feats** [[[Combat Reflexes]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
 **Skills** [[[Perception]]] +15, [[[Stealth]]] +12, [[[Survival]]] +12
 **Languages** Aklo (cannot speak)
 **SQ** [[[compression]]]
