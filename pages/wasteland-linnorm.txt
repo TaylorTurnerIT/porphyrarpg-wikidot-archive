@@ -7,12 +7,12 @@ __Defense__
 (+4 **Dex**, +18 natural, –4 size)
 **HP** 189 (14d12+98); **regeneration** 10 (cold iron)
 **Fort** +16, **Ref** +15, **Will** +12
-**DR** 10/cold iron; **Defensive Abilities** [[[freedom of movement]]], [[[spell reflection]]]; **Immune** acid, curse, mind, paralysis, poison, sleep
+**DR** 10/cold iron; **Defensive Abilities** [[[freedom of movement]]], spell reflection; **Immune** acid, curse, mind, paralysis, poison, sleep
 __Offense__
 **Speed** 40 ft., fly 100 ft.
 **Melee** bite +21 (2d8+16 plus 2d6 acid plus [[[poison]]]), 2 claws +21 (1d8+11), tail +16 (2d6+16)
 **Space** 20 ft.; **Reach** 20 ft.
-**Special Attacks** [[[breath weapon]]] (120 ft line; 14d8 acid and nauseate 1d4 minutes; **Ref**lex DC 24 half; 7/day), [[[death curse]]]
+**Special Attacks** [[[breath weapon]]] (120 ft line; 14d8 acid and nauseate 1d4 minutes; **Ref**lex DC 24 half; 7/day), death curse
 __Statistics__
 **Str** 32, **Dex** 18, **Con** 25, **Int** 6, **Wis** 16, **Cha** 21
 **Base Atk** +14; **CMB** +31; **CMD** 45 (can’t be tripped)
