@@ -1,7 +1,46 @@
 title:Manta Ray
+//Gliding gracefully through the water on wing-like fins, this large ray scoops up tiny morsels in its wide mouth.//
+
+##purple|**Manta Ray (CR 1)**##
+Large [[[animal]]] ([[[aquatic]]])
+**Init** 11; **Senses** [[[blindsense]]] 30 ft., [[[low-light vision]]]; Perception +6
+##purple|**Defense**##
+**AC** 13, flat-footed 12 
+(+1 Dex, +3 natural, –1 size)
+**HP** 19 (3d8+6)
+**Fort** +5, **Ref** +4, **Will** +2
+##purple|**Offense**##
+OFFENSE
+
+Speed swim 60 ft.
+Melee tail slap +4 (1d6+4)
+Space 10 ft.; Reach 10 ft.
+
+STATISTICS
+
+Str 16, Dex 13, Con 15, Int 1, Wis 13, Cha 2
+Base Atk +2; CMB +6; CMD 17
+Feats Improved Bull Rush, Power Attack
+Skills Perception +6, Swim +15; Racial Modifiers +8 Swim
+
+Manta Ray
+
+Starting Statistics: Size Medium; Speed swim 60 ft.; AC +1 natural; Attack tail slap (1d4); Ability Scores Str 8, Dex 15, Con 11, Int 1, Wis 13, Cha 2; Special Qualities low-light vision.
+
+4th-Level Advancement: Size: Large; AC +2 natural armor; Attack tail slap (1d6); Ability Scores Str +8, Dex –2, Con +4; Special Qualities blindsense 30 ft.
+
+
+ECOLOGY
+
+Environment warm oceans
+Organization solitary, pair, or flight (3–12)
+Treasure none
+
 -----
 **Knowledge (Nature)**
 **DC 11:** Though the manta ray is sometimes nicknamed ‘devil fish’, it is only for the horn-like projections from its head. 
 **DC 16:** Manta rays eat only shellfish, defending itself with a slap of its powerful tail.
 **DC 21:** A lassoed or snared manta ray can pull a small boat if necessary, and the animal can be controlled or is willing.
 **DC 26:** Manta rays make good animal companions for undersea rangers and druids, especially those that enjoy travel.
+
+> Pathfinder Roleplaying Game Bestiary 2
