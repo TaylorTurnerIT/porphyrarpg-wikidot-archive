@@ -8,64 +8,27 @@ Large [[[monstrous humanoid]]] ([[[aquatic]]])
 **AC** 19, flat-footed 17; +4 AoO
 (+1 Dex, +1 dodge, +8 natural, -1 size)
 **HP** 34 (4d10+12)
- fort +4, ref +5, will +4
- offense
- speed 20 ft., swim 40 ft.
- Melee 2 pincers +7 (1d8+4 plus grab), trident +2 
-(2d6+2)
- space 10 ft.; reach 5 ft.
- special attacks constrict (1d8+4), lure (120 ft.; W-DC 
-13)
- sTaTIsTICs
- str 19, dex 13, Con 16, Int 7, wis 10, Cha 13
- base atk +4; CMb +9 (+13 grapple); CMd 20 (32 vs. 
-trip)
- feats Dodge, Mobility
- skills Climb +11, Intimidate +9, Swim +12
- languages Aquan, Common
- eColoGy
- environment aquatic
- organization solitary, hunting party (2-4 plus 1st level 
-barbarian), or nest (20-30 with 25% non-combatants, 
-3-4 1st level barbarians, and one 5th level barbarian 
-leader)
- Treasure standard (plus trident)
- speCIal abIlITIes
- lure (ex) As a standard action, a sahratan can chant a 
-low tone that can be heard within a 120 ft. spread above 
-or below water. All non-sahratan within this spread 
-must make a Will save (DC 13) or become captivated. A 
-creature that successfully saves is not subject to the same 
-sahratan’s lure for 24 hours. A victim under the eff ects of 
-the lure moves toward the sahratan using the most direct 
-means available. If the path leads them into a dangerous 
-area that creature receives a second saving throw to end 
-the eff ect before moving into peril. Captivated creatures 
-can take no actions other than to defend themselves. A 
-victim within 5 feet of the sahratan simply stands and 
-off ers no resistance to the sahratan’s attacks. This ef
-fect continues for as long as the sahratan chants and for 
-1 round thereafter. Additionally, any creature that has 
-been aff ected by the lure for 6 or more successive rounds 
-suff ers 1d3 points of Wisdom damage. Th is is a sonic 
-mind-aff ecting charm eff ect. Th e save DC is Charisma
-based.
- Sahratans inhabit shallow waters of all kinds, salt and 
-fresh, though certain specimens of the former can pos
-sess the giant simple template, and those of the latter the 
-young simple template, to refl ect their size and habits.  
-Sahratan dislike most other races, more with caution 
-than with xenophobia; it is said they adapted to their 
-present form from a more terrestrial one to escape racial 
-persecution.  Th ey lure surface victims to possess their 
-metal tools and weapons, and take their treasure to pay 
-off  other undersea races to leave them alone—they will 
-ferociously go to war with those that harass them. 
-on porphyra
- T
- h e sahratan are likely an off shoot race of the femanx, 
-similar to the dromopods, but with two genders and a 
-strong resentment of the parent race. Th ey have many 
-nests near Th e Rainbow Isles, and do occasional merce
-nary work in the Seven Principalities, though they are 
-known to be extremely touchy
+**Fort** +4, **Ref** +5, **Will** +4
+##purple|**Offense**##
+**Speed** 20 ft., swim 40 ft.
+**Melee** 2 pincers +7 (1d8+4 plus grab), trident +2 (2d6+2)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[constrict]]] (1d8+4), lure (120 ft.; W-DC 13)
+##purple|**Statistics**##
+**Str** 19, **Dex** 13, **Con** 16, **Int** 7, **Wis** 10, **Cha** 13
+**Base Atk** +4; **CMB** +9, **CMD** 20
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Dodge]]], [[[Swimby Attack]]]
+**Skills** [[[Athletics]]] +11, [[[Intimidate]]] +11
+**Languages**Aquan, Common
+##purple|**Ecology**##
+**Environment** marine
+**Organization** solitary, hunting party (2-4 plus 1st level barbarian), or nest (20-30 with 25% non-combatants, 3-4 1st level barbarians, and one 5th level barbarian leader)
+**Treasure Value** 1,135 gp (trident, other treasure)
+##purple|**Special Abilities**##
+**Lure (Ex; mind, sonic; Cha)** As a standard action, a sahratan can chant a low tone that can be heard within a 120 ft. spread above 
+or below water. All non-sahratan within this spread must make a Will save (DC 13) or become captivated. A creature that successfully saves is not subject to the same sahratan’s lure for 24 hours. A victim under the effects of the lure moves toward the sahratan using the most direct means available. If the path leads them into a dangerous area that creature receives a second saving throw to end the effect before moving into peril. Captivated creatures can take no actions other than to defend themselves. A victim within 5 feet of the sahratan simply stands and offers no resistance to the sahratan’s attacks. This effect continues for as long as the sahratan chants and for 1 round thereafter. Additionally, any creature that has been affected by the lure for 6 or more successive rounds suffers 1d3 points of Wisdom damage. 
+
+ Sahratans inhabit shallow waters of all kinds, salt and fresh, though certain specimens of the former can possess the giant simple template, and those of the latter the young simple template, to reflect their size and habits.  Sahratan dislike most other races, more with caution than with xenophobia; it is said they adapted to their present form from a more terrestrial one to escape racial persecution.  They lure surface victims to possess their metal tools and weapons, and take their treasure to pay off  other undersea races to leave them alone—they will ferociously go to war with those that harass them. 
+
+Th e sahratan are likely an off shoot race of the femanx, similar to the dromopods, but with two genders and a strong resentment of the parent race. They have many nests near The Rainbow Isles, and do occasional mercenary work in the Seven Principalities, though they are known to be extremely touchy
