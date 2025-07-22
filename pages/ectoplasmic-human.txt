@@ -17,24 +17,16 @@ Medium [[[undead]]] ([[[human]]] with [[[Ectoplasmic Creature Template]]])
 **Spell-Like Abilities (CL 1st; caster check +1)**
 Constant—[[[air walk]]]
 ##purple|**Statistics**##
-Str 16, Dex 11, Con —, Int —, Wis 10, Cha 12
-Base Atk +0; CMB +3; CMD 13
-Feats Toughness B
-SQ phase lurch
-
-SPECIAL ABILITIES
-
-Horrifying Ooze (Su)
-Any creature struck by an ectoplasmic creature’s slam attack must succeed at a DC 11 Will save or be shaken for 1d4 rounds. The save DC is Charisma-based.
-
-Phase Lurch (Su)
-An ectoplasmic creature has the ability to pass through walls or material obstacles. To use this ability, the ectoplasmic creature must begin and end its turn outside of whatever wall or obstacle it’s moving through. An ectoplasmic creature cannot move through corporeal creatures with this ability, and its movement speed is halved while moving through a wall or obstacle. Any surface it moves through is coated with a thin, silvery mucus that lingers for 1 minute.
-
-ECOLOGY
-
-Environment any
-Organization solitary, pair, or haunt (3–6)
-Treasure none
+**Str** 16, **Dex** 11, **Con** —, **Int** —, **Wis** 10, **Cha** 12
+**Base Atk** +0; **CMB** +3; **CMD** 13
+**SQ** phase lurch
+##purple|**Special Abilities**##
+**Horrifying Ooze (Su; fear; Cha)** Any creature struck by an ectoplasmic creature’s slam attack must succeed at a DC 11 Will save or be shaken for 1d4 rounds. 
+**Phase Lurch (Su)** An ectoplasmic creature has the ability to pass through walls or material obstacles. To use this ability, the ectoplasmic creature must begin and end its turn outside of whatever wall or obstacle it’s moving through. An ectoplasmic creature cannot move through corporeal creatures with this ability, and its movement speed is halved while moving through a wall or obstacle. Any surface it moves through is coated with a thin, silvery mucus that lingers for 1 minute.
+#purple|**Ecology**##
+**Environment** any
+**Organization** solitary, pair, or haunt (3–6)
+**Treasure Value** none
 
 Drawn from energies of the Ethereal Plane, ectoplasm is a vile substance resembling thick tangles of slimy linen or dripping goo. It shapes itself into the form of an undead creature, creating a host for a soul unfortunate enough to be confined within it. The existence of an ectoplasmic being is a cruel one, and few souls willingly choose this painful form of undeath.
 
