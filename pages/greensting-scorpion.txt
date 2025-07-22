@@ -1,0 +1,30 @@
+title:Greensting Scorpion
+//Though its pincers seem too small to harm anything larger than an insect, this scorpion’s stinger still appears dangerous.//
+
+##purple|**Greensting Scorpion (CR 1/4)**##
+Tiny [[[vermin]]]
+**Init** 13; **Senses** [[[darkvision]]]; **Notice** 14
+##purple|**Defense**##
+**AC** 18, flat-footed 15 
+(+3 Dex, +3 natural, +2 size)
+**HP** 4 (1d8)
+**Fort** +2, **Ref** +3, **Will** +0
+**Immune** mind
+##purple|**Offense**##
+**Speed** 30 ft.
+**Melee** sting +5 (1d2–4 plus poison)
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+**Special Attacks** poison
+##purple|**Statistics**##
+**Str** 3, **Dex** 16, **Con** 10, **Int** —, **Wis** 10, **Cha** 2
+**Base Atk** +0; **CMB** +1; **CMD** 7
+##purple|**Special Abilities**##
+**Poison (Ex; poison; Con)** Sting—injury; save Fort DC 10; frequency 1/round for 6 rounds; effect sickened for 1 round; cure 1 save.
+##purple|**Ecology**##
+**Environment** forest
+**Organization** solitary, pair, or colony (3–6)
+**Treasure Value** none
+
+Deadly greensting scorpions normally live in forests, though they can survive nearly anywhere.
+
+> Pathfinder Roleplaying Game Bestiary 4
