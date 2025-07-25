@@ -33,7 +33,7 @@ Medium [[[fey]]]
 ##purple|**Special Abilities**##
 **Addictive Presence (Su)** Any creature who dances with a glaistig suffers a -2 penalty to resist her charming gaze and withering dance.
 **Charming Gaze (Su; mind; Cha)** charm monster (1 week), 30 ft., W-DC 16. Only one target can be charmed at a time. 
-**Death Curse (Su; curse; Cha) When a creature slays a glaistig with weapons, they are targeted with a [[[bestow curse]]] spell (W-DC 14) that decreases the killer’s highest physical ability by -6.
+**Death Curse (Su; curse; Cha)** When a creature slays a glaistig with weapons, they are targeted with a [[[bestow curse]]] spell (W-DC 14) that decreases the killer’s highest physical ability by -6.
 **Faithless (Ex)** Glaistig have trouble with divine power, if they are present within the radius of channelled energy, they will be [[[shaken]]] for 1d4 rounds. 
 **Withering Dance (Su; Cha)** Those that dance with the glaistig for 10 minutes must make a Fortitude save DC 14 or suffer one negative level. Any creature killed by a glaistig will rise from the dead as a [[[poltergeist]]] in 1d4 days.
 
