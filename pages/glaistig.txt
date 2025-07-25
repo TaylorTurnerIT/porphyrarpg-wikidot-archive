@@ -3,27 +3,24 @@ title:Glaistig
 
 ##purple|**Glastig (CR 1)**##
 Medium [[[fey]]]
- Init +4; senses low-light vision; Perception +9
- defense
- aC 14, touch 14, flat-footed 14
+**Init** 14; **Senses** [[[low-light vision]]]; **Notice** 19
+##purple|**Defense**##
+**AC** 14, flat-footed 14
  (+4 Dex)
- hp 16 (3d6+6)
- fort +3, ref +7, will +6
- weakness faithless
- offense
- speed 30 ft. 
-Melee dagger +1 (1d4)
- ranged sling +5 (1d3)
- special attacks addictive presence, charm gaze, wither
-ing dance
- spell-like abilities (CL 3rd; concentration +8)
-   At-will—alter self, confusion (W-DC 19), detect 
-thoughts (W-DC 17), suggestion (W-DC 17)
-   3/day (animals, children, elderly only)—cure serious 
-wounds, mending, neutralize poison, purify food and drink, 
-remove disease
- sTaTIsTICs
- str 10, dex 18, Con 14, Int 13, wis 16, Cha 20
+**HP** 31 (3d6+21)
+**Fort** +3, **Ref** +7, **Will** +6
+**Weakness** faithless
+##purple|**Offense**##
+**Speed** 30 ft. 
+**Melee** dagger +6 (1d4)
+**Ranged** sling +10 (1d3)
+**Special Attacks** addictive presence, charm gaze, withering dance
+**Spell-like Abilities (CL 3rd; caster check +8)**
+   At-will—[[[alter self]]], [[[confusion]]] (W-DC 19), [[[detect thoughts]]] (W-DC 17), [[[suggestion]]] (W-DC 17)
+   3/day (animals, children, elderly only)—[[[cure serious wounds]]], [[[mending]]], [[[neutralize poison]]], [[[purify food and drink]]], 
+[[[remove disease]]]
+##purple|**Statistics**##
+**Str** 10, **Dex** 18, Con 14, Int 13, wis 16, Cha 20
  base atk +1; CMb +1; CMd 15
  feats Ability Focus (charming gaze), Skill Focus (Per
 form [dance])
@@ -32,7 +29,7 @@ dle Animal +12, Knowledge (nature) +7, Perception +9
  Perform (dance) +14; racial Modifiers +4 Handle 
 Animal
  languages Common, Sylvan
- sQ death curse
+**SQ** death curse, grace, immortal
  eColoGy
  environment forest, hills, marsh
  organization solitary or coven (2-4)
