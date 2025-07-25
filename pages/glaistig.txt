@@ -1,0 +1,70 @@
+title:Glaistig
+//A beautiful woman with long blonde hair, dressed all in green disappears amid the trees.//
+
+##purple|**Glastig (CR 1)**##
+Medium [[[fey]]]
+ Init +4; senses low-light vision; Perception +9
+ defense
+ aC 14, touch 14, flat-footed 14
+ (+4 Dex)
+ hp 16 (3d6+6)
+ fort +3, ref +7, will +6
+ weakness faithless
+ offense
+ speed 30 ft. 
+Melee dagger +1 (1d4)
+ ranged sling +5 (1d3)
+ special attacks addictive presence, charm gaze, wither
+ing dance
+ spell-like abilities (CL 3rd; concentration +8)
+   At-will—alter self, confusion (W-DC 19), detect 
+thoughts (W-DC 17), suggestion (W-DC 17)
+   3/day (animals, children, elderly only)—cure serious 
+wounds, mending, neutralize poison, purify food and drink, 
+remove disease
+ sTaTIsTICs
+ str 10, dex 18, Con 14, Int 13, wis 16, Cha 20
+ base atk +1; CMb +1; CMd 15
+ feats Ability Focus (charming gaze), Skill Focus (Per
+form [dance])
+ skills Acrobatics +10, Bluff +11, Diplomacy +11, Han
+dle Animal +12, Knowledge (nature) +7, Perception +9
+ Perform (dance) +14; racial Modifiers +4 Handle 
+Animal
+ languages Common, Sylvan
+ sQ death curse
+ eColoGy
+ environment forest, hills, marsh
+ organization solitary or coven (2-4)
+ Treasure standard
+ speCIal abIlITIes
+ addictive presence (su) Any creature who dances with 
+a glaistig suffers a -2 penalty to resist her charming gaze 
+and withering dance.
+ Charming Gaze (su) charm monster (1 week), 30 ft., 
+W-DC 18. Only one target can be charmed at a time. 
+T
+ he save DC is Charisma-based.
+ death Curse (su) When a creature slays a glaistig with 
+weapons, they are targeted with a bestow curse spell (W
+DC 16) that decreases the killer’s highest physical ability 
+by -6. The save DC is Charisma-based. 
+faithless (ex) Glaistig have trouble with divine power, 
+if they are present within the radius of channelled en
+ergy, they will be shaken for 1d4 rounds. 
+withering dance (su) Those that dance with the glaist
+ig for 10 minutes must make a Fortitude save DC 16 or 
+suffer one negative level. Any creature killed by a glaistig 
+will rise from the dead as a poltergeist in 1d4 days.
+ Whispered about with varying opinions of fear and re
+spect, the glaistig is a mysterious being prone to weal, as 
+much to woe.  Mortal women who demand to join the 
+Faery Court are tasked to dance for the reigning Regal 
+and if deemed worthy, are transformed into the deer
+hooved, eternally beautiful fey guardians of animals and 
+the weak of humanoid society. They are part of the old 
+magic, though, and are opposed by divine leaders that 
+sense the blending of death, magic and life that glaistig 
+embody. 
+
+Glaistig are feared, but present, in villages in the Holdfast of the Celestial Parishes, and in greater numbers in the wilds
