@@ -1,0 +1,19 @@
+title:Control Object
+**Control Object**
+Psychokinesis
+**Level** 1 (exotic)
+**Display** Material 
+**Manifesting Time** 1 standard action 
+**Range** medium (50 ft./level) 
+**Target** one unattended object weighing up to 100 lb. 
+**Duration** concentration, up to 1 round/level 
+
+You telekinetically “bring to life” an inanimate object. Though it is not actually alive, the object moves under your control. Live vegetation cannot be controlled in this fashion, nor can already animated objects or undead. The controlled object moves like a puppet, with jerky and clumsy movements, at a speed of up to 20 feet. If its form is rigid, it makes creaking, groaning, or grating sounds as you control it. 
+
+A controlled object can attack an opponent if you direct it to do so. It has one slam attack, at a base attack bonus equal to your base attack bonus plus your Intelligence modifier. If the attack hits, it deals points of damage equal to 1d6 plus your primary ability modifier. A controlled object has its usual hardness and hit points. 
+
+You can use this power on a nonmagical lock, making it move in such a way as to attempt to unlock itself. If another character makes a [[[Disable Device]]] check to open a lock in the device that you are concentrating on controlling, the character gains a +4 bonus on the check. 
+
+**Augment:** You can augment this power in one or both of the following ways. 
+1. For every 2 additional power points you spend, you can control another object at the same time. 
+2. For every 2 additional power points you spend, the weight of the object you can control increases by 100 lb.
