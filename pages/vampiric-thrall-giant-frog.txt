@@ -13,7 +13,7 @@ Medium [[[animal]]]
 **Melee** bite +4 (1d6+3 plus [[[grab]]]) or tongue +4 touch ([[[grab]]])
 **Space** 5 ft.; **Reach** 5 ft. (15 ft. with tongue)
 **Special Attacks** [[[blood drain]]] (1d3 Con), [[[pull]]] (tongue, 5 feet), [[[swallow whole]]] (1d4 bludgeoning damage, AC 10, 
-1 hp), [[[tongue]]]
+1 hp)
 ##purple|**__Statistics__**##
 **Str** 17, **Dex** 15, **Con** 14, **Int** 3, **Wis** 10, **Cha** 8
 **Base Atk** +1; **CMB** +3; **CMD** 14
