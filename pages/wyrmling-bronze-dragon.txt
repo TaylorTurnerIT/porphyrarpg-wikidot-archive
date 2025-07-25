@@ -1,0 +1,34 @@
+title:Wyrmling Bronze Dragon
+//This sleek dragon is covered in dull metallic scales that range in color from shining bronze to mottled blue.//
+
+##purple|**Bronze Dragon Wyrmling (CR 5)**##
+Small [[[dragon]]]
+**Init** 12; **Senses** dragon senses; **Notice** 21
+##purple|**Defenses**##
+**AC* 18, flat-footed 16
+(+2 Dex, +5 natural, +1 size)
+**HP** 45 (6d12+6)
+**Fort** +6, **Ref** +7, **Will** +7
+**Immune** electricity
+##purple|**Offense**##
+**Speed** 40 ft., fly 150 ft., swim 60 ft.
+**Melee** bite +8 (1d6+1), 2 claws +8 (1d4+1)
+**Space** 5 ft.; **Reach** 5 ft.
+**Special Attacks** breath weapon (40 ft. line, 2d6 electricity, R-DC 14, 3 times/day), repulsion breath
+**Spell-Like Abilities (CL 6th; caster check +8)
+at will-[[[speak with animals]]]
+##purple|**Statistics**##
+**Str** 13, **Dex** 14, **Con** 13, **Int** 14, **Wis** 15, **Cha** 14
+**Base Atk** +6, **CMB** +6, **CMD** 18
+**Feats** [[[Cleave]]], [[[Power Attack]]], [[[Swimby Attack]]]
+**Skills** [[[Acrobatics]]] +11, [[[Athletics]]] +10, [[[Diplomacy]]] +11, [[[Knowledge]]] (geography) +11, [[[Perception]]] +11, [[[Sense Motive]]] +11, [[[Spellcraft]]] +11, [[[Survival]]] +11
+**SQ** water breathing
+**Languages** Aquan, Draconic, Common
+##purple|**Special Abilities**##
+**Repulsion Breath (Su; mind)** Instead of a line of electricity, a bronze dragon can breathe a cone of repulsion gas. Targets must make a Will save or be compelled to do nothing but move away from the dragon for 1d6+1 rounds.
+##purple|**Ecology**##
+**Environment** marine
+**Organization** 4,650 gp
+**Treasure Value** triple
+
+Bronze dragons have been known to ally with travelers and adventurers if the cause and reward is right and just.
