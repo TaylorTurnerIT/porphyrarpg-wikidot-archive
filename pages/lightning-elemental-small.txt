@@ -12,7 +12,7 @@ __Defense__
 __Offense__
 **Speed** fly 100 ft.
 **Melee** slam +5 (1d4 plus shock)
-**Special Attacks** [[[metal mastery]]], [[[shock]]] (1d3 electricity), [[[spark leap]]]
+**Special Attacks** [[[metal mastery]]], [[[shock]]] (1d3 electricity), spark leap
 __Statistics__
 **Str** 10, **Dex** 15, **Con** 10, **Int** 4, **Wis** 11, **Cha** 11
 **Base Atk** +2; **CMB** +1; **CMD** 13
