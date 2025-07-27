@@ -43,8 +43,7 @@ Mature adult	DR 10/magic	9th
 Old	Project image	11th
 Very old	DR 15/magic	13th
 Ancient	Create shadows, finger of death	15th
-Wyrm	DR 20/magic	17th
-Great wyrm	Energy drain, shades	19th
+
 
 ||||||~ Table: Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
@@ -52,7 +51,7 @@ Great wyrm	Energy drain, shades	19th
 ||Young || ||—||
 ||Adult || ||— ||
 ||Old||  ||—||
-||Ancient||  ||—||
+||Ancient||create shadows, DR 15/magic, [[[finger of death]]]  ||—||
 ||Great wyrm||DR 20/magic, [[[energy drain]]], [[[shades]]] ||19th||
 ||Invictus|| ||23rd||
 
