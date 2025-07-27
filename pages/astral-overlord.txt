@@ -27,9 +27,8 @@ Medium [[[monstrous humanoid]]] ([[[astral-masters|barzakh]]], [[[planar]]], [[[
 ##purple|**Statistics**##
 **Str** 14, **Dex** 16, **Con** 18, **Int** 18, **Wis** 16, **Cha** 18 
 **Base Atk** +18; **CMB** +20; **CMD** 33
-**Feats** [[[Deep Focus]]], [[[Deep Impact]]], [[[Inquisitor]]], [[[Iron Will]]], [[[Psionic 
-Body]]], [[[Psionic Endowment]]], [[[Psionic Weapon]]], [[[Skill Focus]]] ([[[Autohypnosis]]]), [[[Versatile Attack]]]
-**Skills** [[[Autohypnosis]]] +34, [[[Intimidate]]] +25, [[[Knowledge]]] (planes) +25, [[[Knowledge]]] (psionics) +29, [[[Profession]]] (planar navigator) +21, [[[Profession]]] (shipwright) +25, [[[Sense Motive]]] +24, [[[Perception]]] +24; **ACP** -5
+**Feats** [[[Deep Focus]]], [[[Inquisitor]]], [[[Iron Will]]], [[[Psionic Body]]], [[[Psionic Endowment]]], [[[Psionic Weapon]]], [[[Skill Focus]]] ([[[Autohypnosis]]], [[[Intimidate]]]), [[[Versatile Attack]]]
+**Skills** [[[Autohypnosis]]] +34, [[[Intimidate]]] +31, [[[Knowledge]]] (planes) +25, [[[Knowledge]]] (psionics) +29, [[[Profession]]] (planar navigator) +21, [[[Profession]]] (shipwright) +25, [[[Sense Motive]]] +24, [[[Perception]]] +24; **ACP** -5
 **Languages**Abyssal, Common, Infernal; any 4 additional
 **SQ** planeskiff captain
 **Gear** //+2 full plate//, //+3 [[[shocking burst]]] heavy flail//, //ring of deflection +4//; other gear
