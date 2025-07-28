@@ -1,38 +1,23 @@
 title:Void Dragon
-Outer Dragon, Void
-This dragon's ebony scales and horns are flecked with a substance that glows an eerie green. The folds of its wings reflect a starry sky.
+##purple|**Outer Dragon, Void**##
+//This dragon's ebony scales and horns are flecked with a substance that glows an eerie green. The folds of its wings reflect a starry sky.//
 
-Void Dragon
-
-NE dragon
-
-Base Statistics
-
-CR 5; Size Small; Hit Dice 6d12
-
-Speed 40 ft.
-
-Natural Armor +5; Breath Weapon cone, 2d8 cold
-
-Str 13, Dex 16, Con 13, Int 14, Wis 11, Cha 14
-
-Ecology
-
-Environment vacuum
-
-Organization solitary
-
-Treasure triple
-
-Special Abilities
-Alien Presence (Su): A void dragon's alien presence causes an opponent that fails its save to be overcome with dizziness, becoming sickened (or nauseated if the target has 4 or fewer Hit Dice) for 5d6 rounds.
-
-Obliterate (Su) A young or older void dragon's bite deals an additional 2d6 points of negative energy damage. A creature reduced to 0 or fewer hit points by this attack must succeed at a Fortitude save or be immediately slain and reduced to ashes (as the disintegrate spell). The save DC is Constitution-based.
-
-Suffocating Breath (Su) Instead of dealing cold damage, a very young or older void dragon can breathe a cone-shaped suffocation effect. An air-dependent creature that fails its Fortitude save suffocates (Pathfinder RPG Core Rulebook 445) for a number of rounds equal to the dragon's age category. The save DC is Constitution-based.
-
-Void Gaze (Su) A creature within 30 feet of an adult or older void dragon must succeed at a Will save or become confused for 1d6 rounds. This gaze attack is a mind-affecting effect. The save DC is Charisma-based.
-
+**Void Dragon**
+##purple|**Base Statistics**##
+**CR** 5; **Hit Dice** 6d12
+**Speed** 40 ft.
+**Natural Armor** +5; **Breath Weapon** cone, 2d8 cold
+**Str** 13, **Dex** 16, **Con** 13, **Int** 14, **Wis** 11, **Cha** 14
+**Immune** cold, confusion, insanity
+##purple|**Ecology**##
+**Environment** void
+**Organization** solitary
+**Treasure Value** triple
+##purple|**Special Abilities**##
+**Alien Presence (Su; Cha)** A void dragon's alien presence causes an opponent that fails its save to be overcome with dizziness, becoming [[[sickened]]] (or [[[nauseated]]] if the target has 4 or fewer Hit Dice) for 5d6 rounds.
+**Obliterate (Su; death; Con)** A young void dragon's bite deals an additional 2d6 points of negative energy damage. A creature reduced to 0 or fewer hit points by this attack must succeed at a Fortitude save or be immediately slain and reduced to ashes (as the [[[disintegrate]]] spell). 
+**Suffocating Breath (Su; Con)** Instead of dealing cold damage, a very young or older void dragon can breathe a cone-shaped suffocation effect. An air-dependent creature that fails its Fortitude save suffocates (Pathfinder RPG Core Rulebook 445) for a number of rounds equal to the dragon's age category. 
+**Void Gaze (Su; gaze, mind; Cha)** A creature within 30 feet of an adult void dragon must succeed at a Will save or become confused for 1d6 rounds. 
 
 ||||||~ Table: Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
