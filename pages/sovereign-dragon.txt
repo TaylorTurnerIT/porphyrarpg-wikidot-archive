@@ -34,6 +34,6 @@ Guardians of balance, sovereign dragons, or lungwangs as they are also known, we
 
 -----
 **Green Dragons**
-[[module ListPages category="*" order="title" perPage="250" tag="green-dragon" separate="no"]]
+[[module ListPages category="*" order="title" perPage="250" tag="sovereign-dragon" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
