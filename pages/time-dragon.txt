@@ -1,0 +1,50 @@
+title:Time Dragon
+##purple|**Outer Dragon, Time**##
+//This dragon's cracked scales creak with frightening, patient power. Some of its horns are ancient and brittle, others new and pristine.//
+
+**Time Dragon**
+##purple|**Base Statistics**##
+**CR** 7; **Hit Dice** 9d12
+**Speed** 50 ft.
+**Natural Armor** +4; **Breath Weapon** cone, 2d10 electricity
+**Str** 16, **Dex** 17, **Con** 16, **Int** 13, Wis 12, Cha 13
+
+Ecology
+
+Environment vacuum
+
+Organization solitary
+
+Treasure triple
+
+Special Abilities
+
+Immortal (Ex) Time dragons age, but don't die from old age.
+
+Read the Threads (Su) A time dragon gains a racial bonus on initiative checks equal to its age category. In addition, a time dragon is immune to the staggered condition.
+
+Alien Presence (Su) A creature that fails its saving throw against a time dragon's alien presence is staggered for 5d6 rounds (or stunned if it has 4 Hit Dice or fewer).
+
+Shifting Breath (Su) Instead of a cone of electricity, an old or older time dragon can use its breath weapon to displace creatures in time. Each creature in the cone must succeed at a Will save or be shifted forward in time a number of rounds equal to 1/2 the dragon's age category (DC equal to breath weapon). For an affected creature, it's as if no time passed. Creatures that succeed at their saves are staggered for 1 round.
+
+Second Chance (Su) Three times per day as an immediate action, an ancient or older time dragon can force a creature (including itself) to reroll any d20 roll. The target must use the result of the second roll.
+
+Time Travel (Su) Up to three times in its life, a great wyrm time dragon can travel to any point in time, taking with it a number of willing creatures equal to its Charisma modifier.
+
+||||||~ Table: Dragon Special Abilities||
+||~ Age Category||~ Special Abilities ||~ Caster Level||
+||Wyrmling||[[[detect magic]]] (constant), immortal, immune to cold, read the threads ||—||
+||Young ||alien presence, [[[share memory]]] ||3rd||
+||Adult ||DR 5/magic, [[[remote sense]]], spell resistance ||7th||
+||Old||DR 10/magic, [[[locate creature]]], shifting breath  ||—||
+||Ancient||DR 15/magic, [[[legend lore]]], second chance  ||15th||
+||Great wyrm||DR 20/magic, [[[time stop]]] (3/day), time travel || 19th||
+||Invictus|| ||23rd||
+
+Guardians of history, time dragons are the most powerful of the outer dragons. Watchers and waiters, time dragons guard the universe against those that would interfere with the natural temporal order.
+
+-----
+**Time Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="time-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
