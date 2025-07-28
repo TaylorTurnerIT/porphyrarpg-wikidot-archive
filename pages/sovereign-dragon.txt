@@ -1,0 +1,39 @@
+title:Sovereign Dragon
+##purple|**Imperial Dragon, Sovereign**##
+//This magnificent dragon is covered in splendid gold scales, and horns jut from its head like a crown.//
+
+**Sovereign Dragon**
+##purple|**Base Statistics**##
+**CR** 7; **Hit Dice** 8d12
+**Speed** 50 ft.
+**Natural Armor** +7; **Breath Weapon** cone, 2d6 sonic
+**Str** 17, **Dex** 14, **Con** 15, **Int** 14, **Wis** 15, **Cha** 14
+**Immune** sonic
+##purple|**Ecology**##
+**Environment** mountains
+**Organization** solitary
+**Treasure Value** triple
+##purple|**Special Abilities**##
+**Change Shape (Su)** A young sovereign dragon can assume any humanoid form three times per day as [[[polymorph]]].
+**Dogmatic Discordance (Su)** The Host or The Horde creatures take a –2 penalty when making saving throws against a sovereign dragon's spells, spell-like abilities, breath weapon, and aura.
+**Golden Armor (Su)** Once per day as a standard action, an old sovereign dragon can cover its form in golden armor, granting it a +4 armor bonus to AC and energy resistance 15 to one energy type, chosen at the time the armor is summoned. This armor lasts for a number of rounds equal to the dragon's age category. The sovereign dragon can dismiss the armor as a free action.
+**Master Counterspelling (Su)** A great wyrm sovereign dragon can counterspell once per round as an immediate action. It need not know the spell it is countering, but can instead expend any spell that is one level higher to automatically counter the spell.
+**Violent Retort (Ex)** When a young sovereign dragon takes damage from a melee attack critical hit, it can, as an immediate action, make a claw or tail slap attack against the creature that made the critical hit.
+
+||||||~ Table: Dragon Special Abilities||
+||~ Age Category||~ Special Abilities ||~ Caster Level||
+||Wyrmling||[[[detect creature]]], dogmatic discordance ||—||
+||Young ||[[[calm emotions]]], change shape, violent retort||3rd||
+||Adult ||DR 5/magic,  frightful presence, spell resistance, [[[tongues]]] ||7th||
+||Old||DR 10/magic, golden armor, [[[sympathetic vibration]]]  ||11th||
+||Ancient||DR 15/magic, [[[prismatic spray]]]  ||15th||
+||Great wyrm||DR 20/magic, master counterspelling, [[[moment of prescience]]] || 19th||
+||Invictus|| ||23rd||
+
+Guardians of balance, sovereign dragons, or lungwangs as they are also known, were placed in the skies by the gods themselves to safeguard harmony in the world.
+
+-----
+**Green Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="green-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
