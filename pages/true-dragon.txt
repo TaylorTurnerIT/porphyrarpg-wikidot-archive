@@ -110,6 +110,11 @@ There is no saving throw to resist the curse, but its terrible nature may be mit
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
+**Esoteric Dragons**
+[[module ListPages category="*" order="title" perPage="250" tag="true-dragon +esoteric-dragon" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 **Imperial Dragons**
 [[module ListPages category="*" order="title" perPage="250" tag="true-dragon +imperial-dragon" separate="no"]]
 * [[[%%name%%|%%title%%]]]
