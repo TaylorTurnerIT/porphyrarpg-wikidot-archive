@@ -15,14 +15,13 @@ dragon ([[[extraplanar]]])
 **Organization** solitary
 **Treasure Value** triple
 ##purple|**Special Abilities**##
-
 **Breath Weapon (Su; Con)** Although it deals negative energy damage, an umbral dragon's breath weapon does not heal undead creatures.
 **Create Shadows (Su)** Any creature slain by an ancient or older umbral dragon rises as a shadow (if 8 HD or less) or greater shadow (if above 8 HD) under the umbral dragon's control 1d4 rounds later.
 **Energy Drain (Su; Cha)** A great wyrm umbral dragon deals 1 negative level with each successful bite or claw attack (1 level, F-DC ).
 **Ghost Bane (Su)** A young umbral dragon's physical attacks deal damage to incorporeal creatures normally.
 **Umbral Scion (Ex)** Umbral dragons have negative energy affinity and are immune to death effects.
 **Shadow Breath (Su; Con)** Three times per day, an adult umbral dragon can breathe a cone of shadows. Creatures who fail a Fortitude save are blinded for 1d4 rounds and take 1 point of Str drain per age category possessed by the dragon. A successful save negates the blindness and reduces Str drain to 1d4 points.
-Spell-Like Abilities (Sp) An umbral dragon gains the following spell-like abilities, usable at will (unless indicated otherwise) on reaching the listed age category. Wymling—[[[darkness]]]; Young—[[[vampiric touch]]]; Adult—[[[shadow walk]]]; Old—[[[project image]]]; Ancient—[[[finger of death]]] (3/day), Great wyrm—[[[shades]]].
+**Spell-Like Abilities (Sp)** An umbral dragon gains the following spell-like abilities, usable at will (unless indicated otherwise) on reaching the listed age category. Wymling—[[[darkness]]]; Young—[[[vampiric touch]]]; Adult—[[[shadow walk]]]; Old—[[[project image]]]; Ancient—[[[finger of death]]] (3/day), Great wyrm—[[[shades]]].
 
 ||||||~ Table: Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
