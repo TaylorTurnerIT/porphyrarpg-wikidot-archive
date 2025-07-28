@@ -23,8 +23,8 @@ title:Solar Dragon
 ||||||~ Table: Dragon Special Abilities||
 ||~ Age Category||~ Special Abilities ||~ Caster Level||
 ||Wyrmling||channel life, immune to fire, primal fire ||—||
-||Young ||[[[detect magic]]], [[[searing light]]]  ||3rd||
-||Adult ||alien presence, DR 5/magic, [[[cup of dust]]], spell resistance ||7th||
+||Young ||alien presence, [[[detect magic]]], [[[searing light]]]  ||3rd||
+||Adult ||DR 5/magic, [[[cup of dust]]], spell resistance ||7th||
 ||Old||DR 10/magic, [[[blight]]], channel radiation  ||11th||
 ||Ancient||DR 15/magic, [[[animate plants]]], [[[major creation]]]  ||15th||
 ||Great wyrm||DR 20/magic, beam of light, [[[control plants]]] || 19th||
