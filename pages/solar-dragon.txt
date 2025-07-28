@@ -1,24 +1,16 @@
 title:Solar Dragon
-Outer Dragon, Solar
-This regal dragon glows like the sun. Its burnished wings shimmer the color of flames, and a crown of horns decorates its head.
+##purple|**Outer Dragon, Solar**##
+//This regal dragon glows like the sun. Its burnished wings shimmer the color of flames, and a crown of horns decorates its head.//
 
-Solar Dragon
-
-LN dragon (fire)
-
-Base Statistics
-
-CR 5; Size Small; Hit Dice 7d12
-
-Speed 50 ft.
-
-Natural Armor +4; Breath Weapon line, 2d10 fire
-
-Str 14, Dex 17, Con 12, Int 13, Wis 10, Cha 15
-
-Ecology
-
-Environment vacuum
+**Solar Dragon**
+##purple|**Base Statistics**##
+**CR** 5; **Hit Dice** 7d12
+**Speed** 50 ft.
+**Natural Armor** +4; **Breath Weapon** line, 2d10 fire
+**Str** 14, **Dex** 17, **Con** 12, **Int** 13, **Wis** 10, **Cha** 15
+**Immune** fire
+##purple|**Ecology**##
+**Environment** void
 
 Organization solitary
 
