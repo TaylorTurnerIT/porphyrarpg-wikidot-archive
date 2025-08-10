@@ -24,27 +24,16 @@ At will—[[[prestidigitation]]]
 **Str** 3, **Dex** 13, **Con** 12, **Int** 10, **Wis** 11, **Cha** 6
 **Base Atk** +0; **CMB** –1; **CMD** 5
 **Feats** [[[Skill Focus]]] ([[[Stealth]]]), [[[Weapon Finesse]]]^^B^^
-**Skills** 
-
- Climb +13, Fly +1, Perception +4, Sleight of Hand +5, Stealth +16, Swim +5
-
-Languages Undercommon
-
-SQ gremlin lice
-
-Ecology
-
-Environment any urban
-
-Organization solitary, pair, mob (3–8), or infestation (9–16 plus 2–6 trained dire rats and 1–4 spider swarms)
-
-Treasure standard
-
-Special Abilities
-
-Gremlin Lice (Ex) All grimples are infested with gremlin lice. Whenever a warm-blooded creature comes in physical contact with a grimple, there is a 25% chance it contracts gremlin lice. 1d4 rounds later, the creature begins to itch. The itch proves so distracting that for the duration of the infestation, the individual takes a –1 penalty on all concentration and initiative checks. Fortunately, these annoying parasites cannot live long on non-gremlins, and only survive for 24 hours. Submersion in water or exposure to freezing temperatures also kills a gremlin lice infestation.
-
-Putrid Vomit (Ex) Every 1d4 rounds, a grimple can spew a 30-foot line of vomit as a standard action. Treat this as a ranged touch attack with no range increment. Anyone struck must succeed at a DC 11 Fortitude save or be nauseated for 1d4 rounds. The save DC is Constitution-based.
+**Skills** [[[Acrobatics]]] +5, [[[Athletics]]] +5, [[[Perception]]] +4, [[[Sleight of Hand]]] +5, [[[Stealth]]] +16, [[[Use Magic Device]]] +2
+**Languages** Undercommon
+**SQ** gremlin lice
+##purple|**Ecology**##
+**Environment** urban
+**Organization** solitary, pair, mob (3–8), or infestation (9–16 plus 2–6 trained dire rats and 1–4 spider swarms)
+**Treasure Value** 260 gp
+##purple|**SPECIAL ABILITIES**##
+**Gremlin Lice (Ex)** All grimples are infested with gremlin lice. Whenever a warm-blooded creature comes in physical contact with a grimple, there is a 25% chance it contracts gremlin lice. 1d4 rounds later, the creature begins to itch. The itch proves so distracting that for the duration of the infestation, the individual takes a –1 penalty on all caster checks and initiative checks. Fortunately, these annoying parasites cannot live long on non-gremlins, and only survive for 24 hours. Submersion in water or exposure to freezing temperatures also kills a gremlin lice infestation.
+**Putrid Vomit (Ex; disease; Con)** Every 1d4 rounds, a grimple can spew a 30-foot line of vomit as a standard action. Anyone struck must succeed at a F-DC 11 save or be [[[nauseated]]] for 1d4 rounds. 
 
 Grimples are filthy urban scavengers that lurk beneath the eaves of abandoned buildings, clock towers, belfries, and steeples. Sickly-looking and ragged, they shed constantly as a result of the small parasites they host. Quick climbers, grimples also have loose flaps of skin that stretch between their arms and allow them to glide short distances.
 
