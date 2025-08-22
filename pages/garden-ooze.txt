@@ -3,15 +3,9 @@ title:Garden Ooze
 //What seems to be a mass of diseased fibers growing on a plant suddenly moves and slithers independently from its sickly host.//
 
 ##green|**Garden Ooze (CR 2)**##
-
-Garden OozeCR 2
-
-XP 600
-
-N Small ooze
-
-Init +3; Senses blindsight 60 ft.; Perception –5
-
+Small [[[ooze]]]
+**Init** 13; **Senses** [[[blindsight]]] 60 ft.; **Notice** 5
+##darkgreen|**Defense**##
 Defense
 
 AC 14, touch 14, flat-footed 11 (+3 Dex, +1 size)
