@@ -17,5 +17,5 @@ Small [[[undead]]]
 **Base Atk** +1; **CMB** +1; **CMD** 12
 **Feats** [[[Toughness]]]^^B^^
 **SQ** burst (F-DC 11)
-##darkblue|**Special Abilities** 
+##darkblue|**Special Abilities**##
 **Burst (Ex; breath; Cha)** When an exoskeleton is destroyed, its desiccated husk bursts, releasing the dusty remains of the vermin’s insides into the surrounding air. Any creature adjacent to an exoskeleton when it bursts must succeed at a Fortitude save or become [[[staggered]]] for 1 round as it coughs and sneezes. If the exoskeleton has 10 or more Hit Dice, the victim is instead [[[nauseated]]] for 1 round.
