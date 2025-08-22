@@ -2,17 +2,17 @@ title:Giant Exoskeleton Cockroach
 ##darkblue|**GIANT COCKROACH EXOSKELETON (CR 1/2)**##
 Small [[[undead]]]
 **Init** 11; **Senses** [[[lifesense]]], [[[tremorsense]]] 60 ft.; **Notice** 10
-##darkblue|**DEFENSE**##
+##darkblue|**Defense**##
 **AC** 13, flat-footed 12 
 (+1 Dex, +1 natural, +1 size)
 **HP** 13 (2d8+4)
 **Fort** +0, **Ref** +1, **Will** +3
 **DR** 5/bludgeoning; **Immune** undead traits
 **Weaknesses** [[[light sensitivity]]]
-##darkblue|**OFFENSE**##
+##darkblue|**Offense**##
 **Speed** 30 ft., climb 30 ft., fly 40 ft.
 **Melee** bite +3 (1d4+1)
-##darkblue|**STATISTICS**##
+##darkblue|**Statistics**##
 **Str** 13, **Dex** 12, **Con** —, **Int** —, **Wis** 10, **Cha** 10
 **Base Atk** +1; **CMB** +1; **CMD** 12
 **Feats** [[[Toughness]]]^^B^^
