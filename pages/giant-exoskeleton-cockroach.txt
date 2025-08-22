@@ -1,19 +1,21 @@
 title:Giant Exoskeleton Cockroach
-##darkblue|**GIANT COCKROACH EXOSKELETON (CR 1/2)**
+##darkblue|**GIANT COCKROACH EXOSKELETON (CR 1/2)**##
 Small [[[undead]]]
 **Init** 11; **Senses** [[[lifesense]]], [[[tremorsense]]] 60 ft.; **Notice** 10
 ##darkblue|**DEFENSE**##
- AC 13, touch 12, flat-footed 12 (+1 Dex, +1 natural, +1 size)
- hp 12 (2d8+3)
- Fort +0, Ref +1, Will +3
- DR 5/bludgeoning; Immune undead traits
- Weaknesses light sensitivity
- OFFENSE
- Speed 30 ft., climb 30 ft., fly 40 ft. (clumsy)
- Melee bite +3 (1d4+1)
- STATISTICS
- Str 13, Dex 12, Con —, Int —, Wis 10, Cha 10
- Base Atk +1; CMB +1; CMD 12 (20 vs. trip)
- Feats ToughnessB
- Skills Climb +9, Fly –5
- SQ burst (DC 11)
+**AC** 13, flat-footed 12 
+(+1 Dex, +1 natural, +1 size)
+**HP** 13 (2d8+4)
+**Fort** +0, **Ref** +1, **Will** +3
+**DR** 5/bludgeoning; **Immune** undead traits
+**Weaknesses** [[[light sensitivity]]]
+##darkblue|**OFFENSE**##
+**Speed** 30 ft., climb 30 ft., fly 40 ft.
+**Melee** bite +3 (1d4+1)
+##darkblue|**STATISTICS**##
+**Str** 13, **Dex** 12, **Con** —, **Int** —, **Wis** 10, **Cha** 10
+**Base Atk** +1; **CMB** +1; **CMD** 12
+**Feats** [[[Toughness]]]^^B^^
+**SQ** burst (F-DC 11)
+##darkblue|**Special Abilities** 
+**Burst (Ex; breath; Cha)** When an exoskeleton is destroyed, its desiccated husk bursts, releasing the dusty remains of the vermin’s insides into the surrounding air. Any creature adjacent to an exoskeleton when it bursts must succeed at a Fortitude save or become [[[staggered]]] for 1 round as it coughs and sneezes. If the exoskeleton has 10 or more Hit Dice, the victim is instead [[[nauseated]]] for 1 round.
