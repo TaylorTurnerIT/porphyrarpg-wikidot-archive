@@ -17,7 +17,7 @@ Small [[[ooze]]]
 ##purple|**__Statistics__**##
 **Str** 18, **Dex** 1, **Con** 20, **Int** —, **Wis** 1, **Cha** 1
 **Base Atk** +3; **CMB** +6; **CMD** 11 (can't be tripped)
-**SQ** suction, [[[transparent]]]
+**SQ** suction, transparent
 ##purple|**__Ecology__**##
 **Environment** marsh, underground
 **Organization** solitary
