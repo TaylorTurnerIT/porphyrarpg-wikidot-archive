@@ -21,7 +21,7 @@ Constant—[[[comprehend languages]]]
 **Str** 1, **Dex** 16, **Con** 9, **Int** 14, **Wis** 11, **Cha** 14
 **Base Atk** +3; **CMB** -2; **CMD** 8
 **Feats** [[[Improved Initiative]]], [[[Weapon Finesse]]]
-**Skills** [[[Knowledge]]] (arcana) +5, [[[Knowledge]]] (religion) +5, [[[Perception]]] +6, [[[Sense Motvie]]] +6
+**Skills** [[[Knowledge]]] (arcana) +5, [[[Knowledge]]] (religion) +5, [[[Perception]]] +6, [[[Sense Motive]]] +6
 **Languages** Common, Draconic; [[[comprehend languages]]]
 **SQ** [[[compression]]]
 ##purple|**__Ecology__**##
