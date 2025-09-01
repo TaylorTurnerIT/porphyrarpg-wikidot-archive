@@ -18,7 +18,7 @@ Medium humanoid ([[[human]]], [[[shapechanger]]])
 **Spellcasting Tradition** black
 **Spell-Like Abilities (CR 1st; caster check +3)**
 3/day-laughing touch (+3 melee)
-**Sorcerer Spells Known (CL 1st; caster check +3)
+**Sorcerer Spells Known (CL 1st; caster check +3)**
 1st (4/day)–[[[charm person]]] (W-DC 14), [[[forbid action]]] (W-DC 14)
 0th (at will)–4  [[[daze]]] (W-DC 13), [[[detect magic]]], [[[ghost sound]]] (Wd-DC 13), [[[read magic]]]
 **Bloodline** [[[fey bloodline]]]
@@ -66,7 +66,7 @@ Medium humanoid ([[[human]]], [[[shapechanger]]])
 **Speed** 40 ft.
 **Melee** 2 claws +7 (1d8+3 plus curse of lycanthropy (F-DC 14)), bite +7 (2d6+3 plus curse of lycanthropy (F-DC))
 **Specials Attacks** favored terrain (forest), favored enemy +4/+2, hatred (+1 v. giant, orc, goblinoids), [[[pounce]]], [[[rake]]] (2 claws +7, 1d8+3), scuffle (+3d4, +2 AC), sorcerer pool (3)
-**Ranger Spells Prepared (CL 1st; caster check +3)
+**Ranger Spells Prepared (CL 1st; caster check +3)**
 1st-[[[acid wind]]] (R-DC 13)
 **Spellcasting Tradition** black
 **Spell-Like Abilities (CR 1st; caster check +3)**
@@ -81,4 +81,4 @@ Medium humanoid ([[[human]]], [[[shapechanger]]])
 **Skills** [[[Acrobatics]]] +9, [[[Deception]]] +6, [[[Handle Animal]]] +8, [[[Knowledge]]] (history) +2, [[[Knowledge]]] (religion) +2, [[[Knowledge]]] (local) +8, [[[Profession]]] (entertainer) +11, [[[Spellcraft]]] +9, [[[Survival]]] +8
 **SQ** change shape (hybrid, tiger), faith and duty, lycanthropic empathy (tiger), member of the legion, part of the wall, ranger tactic (adaptable study), track
 **Languages** Common, Gnomish
-**Combat Gear** [[[scroll of vanish]]], [[[wand of charm animal]]]; **Gear** 10 bolts, entertainer’s outfit, 43 gp
+**Combat Gear** scroll of vanish, wand of charm animal; **Gear** 10 bolts, entertainer’s outfit, 43 gp
