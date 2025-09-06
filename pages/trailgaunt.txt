@@ -3,23 +3,20 @@ title:Trailgaunt
 
 ##darkred|**Trailgaunt (CR 3)**##
 Medium [[[undead ]]]
-Init +2; Senses darkvision 60 ft.; Perception +7
-**DEFENSE**
- AC 15, touch 8, flat-footed 15 (–2 Dex, +7 natural)
- hp 25 (3d8+12)
- Fort +5, Ref –1, Will +5
- Defensive	Abilities channel resistance +2; DR 5/slashing; 
-Immune undead traits
- Weaknesses loathing
- OFFENSE
- Speed 10 ft., burrow 10 ft., climb 10 ft.
- Melee bite +4 (1d4+2 plus pain), 2 claws +4 (1d4+2 
-plus pain)
- Special	Attacks create spawn, mutter, vengeful strike
- STATISTICS
- 9450959
- 9450959
- 9450959
+**Init** 12; **Senses** [[[lifesense]]]; **Notice** 17
+##darkred|**DEFENSE**##
+**AC** 15, flat-footed 15 
+(–2 Dex, +7 natural)
+**HP&& 25 (3d8+12)
+**Fort** +5, **Ref** –1, **Will** +5
+**DR** 5/slashing; **Defensive	Abilities** channel resistance +2
+**Immune** undead traits
+**Weaknesses** loathing
+##darkred|**OFFENSE**##
+**Speed** 10 ft., burrow 10 ft., climb 10 ft.
+**Melee** bite +4 (1d4+2 plus pain), 2 claws +4 (1d4+2 plus pain)
+**Special Attacks** [[[create spawn]]], mutter, vengeful strike
+##darkred|**STATISTICS**##
  Str 15, Dex 6, Con —, Int 7, Wis 14, Cha 19
  Base	Atk +2; CMB +4; CMD 12
  Feats Improved Initiative, Step Up
