@@ -4,7 +4,7 @@ title:Trailgaunt
 ##darkred|**Trailgaunt (CR 3)**##
 Medium [[[undead ]]]
 Init +2; Senses darkvision 60 ft.; Perception +7
- DEFENSE
+**DEFENSE**
  AC 15, touch 8, flat-footed 15 (–2 Dex, +7 natural)
  hp 25 (3d8+12)
  Fort +5, Ref –1, Will +5
