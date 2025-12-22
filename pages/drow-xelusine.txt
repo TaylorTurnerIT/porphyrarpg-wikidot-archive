@@ -30,7 +30,6 @@ Xelusine drow are defined by their class levels—they do not possess racial Hit
 * **Medium:** You are a Medium creature and receive no bonuses or penalties due to your size.
 * **Normal Speed:** You have a base speed of 30 feet.
 * **Darkvision:** You can see in areas of low-light and darkness without penalty.
-.
 * **Drow Immunities:** You are immune to magic sleep effects and gain a +2 racial bonus on saving throws against enchantment spells and effects.
 * **Silver Tongued:** You gain a +2 racial bonus on [[[Deception]]] and [[[Diplomacy]]] checks.  In addition, when you use [[[Diplomacy]]] to shift a creature’s attitude, they can do so up to three steps up rather than just two.
 * **Spell Resistance:** You possess spell resistance equal to your AC + your Cha modifier. 
