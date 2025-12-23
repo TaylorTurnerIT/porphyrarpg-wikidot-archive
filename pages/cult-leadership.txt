@@ -1,0 +1,101 @@
+title:Cult Leadership
+**Cult Leadership**
+Your force of personality draws adherents to provide for your needs and whims.  These fervent disciples will accept abuse and even death as the price of serving someone so much greater than themselves.  As long as they are getting something they need out of the arrangement, cultists do not dare to ask for direct payment or equitable compensation.  They require direct supervision, however, and sometimes go too far in their desire to impress, bringing unintended consequences to your doorstep.
+**Prerequisite:** Character level 7.
+**Devotees:** The first benefit of this feat is that you can attract a devotee who is and remains two levels lower than yourself.  They come equipped with gear appropriate for their level and can be of any race or class.  They do not count as a party member when determining the party’s XP and do not receive or track XP on their own.  Instead, your devotee gains a level whenever you do and can take on permanent gear that represents their new wealth at that time.  A devotee can accept any equipment offered to them by you or another party member, as well.  You can gain a devotee immediately upon gaining this feat, or if you or the GM wish to forgo this feature, you will gain a bonus to your Cult Leader score to compensate (see below).
+
+There are very few circumstances that will convince a devotee to abandon their leader; chief among them are dramatic and voluntary personality shifts. They will be replaced by a new devotee after a month has passed.
+
+**Note:** While the player who has chosen this feat can and should provide desired traits, the GM is responsible for building and updating devotees and approving all choices regarding their race, class, and statistics.  The player can direct their devotee’s actions in combat and manage all rolls and bookkeeping the GM allows.  The GM will generally be responsible for portraying the devotee, although another player can take up that mantle, if all agree.  When all is said and done, the total points for a devotee’s ability scores (before racial or other modifiers) must remain at least 2 point lower than their leader’s.  
+
+**Cult Leadership Score:** The second benefit of this feat is that you can attract groups of lesser cultists based on your total cult leadership score. 
+
+||~ Cult Leader’s Reputation||~ Bonus||
+||Forgoes a devotee (optional)|| +3||
+||Has great prestige/widespread renown||+2||
+||Owns a base of operations||+2||
+||Owns an artifact, intelligent item, or single item worth 50,000 gp||+2||
+||@@*@@ Achieves a major victory against great odds||+1||
+||@@**@@ Provides for regular training and equipment for cultists||+1||
+||Rescues cultists, a devotee, or their families from danger||+1||
+||Spends significant time with cultists||+1||
+@@*@@ Cumulative, per victory over a threat at least 2 CRs higher than the leader’s party CR.
+@@**@@ Cumulative per 1,000 gp spent.
+
+||~ Cult Leader’s Reputation||~ Penalty||
+||Suffers a major failure (like death) or act of weakness||-2||
+||Has a familiar, special mount, or animal companion||-2||
+||@@**@@ Causes the death of a devotee ||-2||
+||Suffers a minor failure (forced to retreat) or sign of weakness||-1||
+||Acts arbitrarily and erratically with cultists or devotee||-1||
+||Moves around a lot/rarely interacts with cultists directly||-1||
+||@@**@@ Causes the death of cultists||-1||
+@@**@@ Cumulative per devotee or cell.  Avenging or raising dead cultists or a devotee removes the associated penalty, however.
+
+Your Cult Leadership score acts as a pool of points that you spend to define the abilities of individual cultist cells.  These small, specialized groups of lower-level NPCs revere you and will perform various tasks on your behalf.  Each time you gain a new modifier or level, you can assign points to an existing cell or create a new one with its own purpose and statistics.  If you suffer penalties, you get to choose which points are removed from which cells.  To establish a useable cell, you must place at least one point each in population, level, and type.  Population and level scores can normally be raised to six (but can go higher for epic level campaigns).  Any points left over are held in reserve until you choose to spend 
+them.
+
+**Population:** This trait reflects the number and availability of people associated with the cell.  Since cultists have their own lives, their help is never 100% assured.  You must reach out to them in person, by messenger, or through magic to inform them of your wishes.  You can declare which cell you need and roll percentile dice to find them once per day.  At population 1, you have a 65% chance of finding available members when you want them.  Each additional point in population adds roughly five people to the cell and increases the odds of their being ready and reachable by 5% (to a maximum of 90%).  
+
+   The percentage drops by 5% for every 20 miles between you and for each month they are out of contact with you, to a minimum of 5%.  Maintaining contact through magical means can prevent such penalties.  If you wish to re-establish close ties with an estranged cell, you must take the time and effort to find and woo them back; that will reset the value to the normal level for that cell.
+
+**Level:** This trait represents the experience a cell has amongst all of its members.  A cell will remain at its current class level indefinitely unless and until this trait is raised, with one point granting one new level.  There is no other way for a cell to gain or track experience, since it is through your guidance that it ascends to higher ranks.  A cell cannot be advanced higher than one third of your total character level, rounded down.
+
+||||||||||||~ Table 3.2 Cell Type||
+||~ Cost ||~ Type||~ Levels As||~ Cost||~ Type||~ Levels As||
+||1||Animal Handling||Druid or Ranger||2||Divine Magic^||Cleric, Druid, Oracle||
+||2||Arcane Magic^||Arcanist or Wizard||1||Entertainment||Bard||
+||1||Bureaucratic|| Skilled NPC||1||Knowledge||Bard, Cleric, Druid, Wizard||
+||1||Building or Engineering||Skilled NPC||1||Health||Cleric or Oracle||
+||1||Caravan||Ranger||1||Hospitality||Bard||
+||1||Commercial||Skilled NPC||1||Martial||Barbarian, Champion, Fighter, Monk||
+||1||Craftspeaople||Skilled NPC||1||Religious||Cleric||
+||1||Criminal||Rogue||1||Scounting||Ranger, Rogue||
+||1||Culinary||Skilled NPC||1||Seafaring||Bard, Ranger, Rogue||
+@@^@@ These are the only cells capable of creating magic items on your behalf.
+
+**Type:** This trait covers the cell’s area of expertise, main line of business, and/or reason for working together.  While characters of various races and classes can take part in the same enterprise, a cell’s array of abilities is drawn from one particular class.  Other cell types can and do exist, depending on the setting, and should be guided by the parameters here.
+
+**Note:** Most aspects that apply to creating devotees also apply to creating cells.  The GM should use the rules for creating NPCs to determine the statistics of a given cell, with the player’s input.  Each cell will have a character sheet to represent the face of the group.  This member will speak for the group because they are more sociable, have something in common with you, or owe you in a major way.  The NPC will deliver any news and keep the rest of the cell in line most of the time.  The GM should create the background and personality of each cell’s face for roleplay purposes.
+
+   A cell can receive bonuses from a particular race but every point that the race possesses above 10 RP costs an additional point from the Cult Leadership pool.  
+
+   You can seek a cell’s aid up to once a day, and can have as one cell work for you in one day per point of Charisma modifier.  A cell will use its abilities on your behalf and turn over the fruits of its labors without hesitation.  If you ask for assistance on a skill roll, a cell which possesses that skill can roll to aid you as per aid another.  If you do not possess the skill in question, you can have the cell roll on your behalf and use its own modifier.  Any extended mission (such as item creation) must be completed before the cell can start a new task. 
+
+   Cultists must receive instructions from you or they will go about their personal business.  Immediate requests from you will always come first in their priorities.  You can also issue standing orders to a cell and give them a primary activity to focus on until you choose otherwise.  Downtime exploits are rolled once at the end of a session, however, if a leader has not directed the cell during that time.  Cultists with standing orders will concentrate on them for as many game sessions as your Charisma modifier before they need to be given new instructions.  If they do not receive new directions from you, they will be distracted by downtime exploits before continuing with their task.  These are outcomes that represent how a cell’s zealotry and autonomy continuously affect you, for better and for worse.  
+
+||~ % ||~ Downtime Exploits||
+||0-5|| **Got You Covered:** The cell offers to cover you for a toll or debt up to 1d20 gp per cell level (this can include covering your lifestyle for the month, bribing a particular target, pitching in for item creation costs, or any single charge up to that amount).||
+||6-10|| **Bad Dog!:** The cell is badly injured trying (and failing) to procure a pet, small gift, piece of intelligence, or other minor advantage for you, and cannot be called upon for 1d8 days or until healed with one [[[cure light wounds]]] spell per cell level.||
+||11-15 ||**I Know A Guy:** The cell can find a seller from which to buy any non-magic item or a buyer for any magic item during the next week.  The seller or buyer will not ask questions or reveal your transaction to anyone, and if treated well, they might deal with you again in the future.||
+||16-20|| **Caught:** The cell is imprisoned after trying to illegally procure a gift for you, rabblerousing in town, breaking a local taboo, or getting in a brawl to defend your honor [roll 1d4 to determine which], and will be held until a fine is paid (1d20 gp per cell level) or the authorities are swayed.||
+||21-25|| **Dragon Jerky:** The cell gives you a special treat you can feed to an animal, fey, humanoid, or magical beast [roll 1d4 to determine which] to make it friendly toward you for a week, so long as the target is of a CR lower than your devotee.||
+||26-30|| **Infighting:** A conflict between members requires a social check of DC 22 to resolve (which can be attempted once every 1d4 days).  Until you meet the DC, the cell refuses to work, causes public scenes, does the opposite of what you asked, or ruins half of all materials when called.||
+||31-35|| **Party Invite:** The cell procures a legitimate invitation for you and your chosen guests (up to one guest per cell level) to an important social event, such as an estate party, royal gala, or an otherwise private celebration held within the next week.||
+||36-40|| **Held Up:** The cell is becalmed at sea, delayed by bad weather, slowed by terrain conditions, or caught by even stranger circumstances [roll 1d4 to determine which], and cannot be called on for 1d8 days or until rescued by you or your agents.||
+||41-45|| **Introduction:** The cell provides a favorable introduction to a person in a local institution it is related to, giving you a friendly contact within that specific group for the next week.  With significant social checks, you might be able to acquire their favor for the long term.||
+||46-50|| **Lost:** The cell has gotten thoroughly lost on their latest outing and will be unavailable until extracted by you or another cell.||
+||51-55|| **Will Travel:** The cell offers to loan you a transport for a one-way trip to a destination of your choice or offers to take a message to a distant contact within the next week.||
+||56-60|| **Mourning:** Someone the cell liked has died, an important failure has occurred, the cell has been on a losing streak, or a member has left the fold [roll 1d4 to determine which]; the cell will suffer a -2 morale penalty on the next roll it makes on your behalf.||
+||61-65|| **Linguist:** The cell can find a reliable translator, interpreter, or forger for any one language you do not possess.  Furthermore, the linguist will not share the contents of what they translate for you with others, up to and including authorities who interrogate them.||
+||66-70|| **Underprepared:** Materials that the cell needs have gone bad, gone missing, failed to arrive, or been forgotten [roll 1d4 to determine which], causing them to take twice as long in their work.||
+||71-75|| **Word of Mouth:** The cell has spread word of your talents, which will add an extra 1d20 gp per cell level to your next skill check for an audience, customer, or patron.||
+||76-80|| **Bad Rep:** The cell has shared an embarrassing story, an unflattering detail, too much praise about you, or an unpopular opinion you hold [roll 1d4 to determine which], resulting in a -2 to local social checks by you or on your behalf for the next 1d8 days.||
+||81-85|| **Tribute:** The cell presents you with a personalized (but nonmagical) gift [roll 1d6 to determine the type and 1d10 per cell level to determine the price in gp]: gems, art, jewelry, clothing, tools, or gear.  When displayed, the piece grants you a +2 to social rolls to appear impressive.||
+||86-90|| **Laid Low:** The cell members are suffering from a disease, curse, poison, or other status ailment [roll 1d4 to determine which], reducing their cell level by one until they succeed at two saving throws (which can be attempted once per day) or receive an appropriate curative spell.||
+||91-95|| **Landmarks and Movements:** The cell provides you with intelligence about one local area, lowering the DC of all [[[Deception]]], [[[Diplomacy]]], [[[Intimidate]]], and [[[Survival]]] checks to operate in that locale by 5 for the next 1d8 days.||
+||96-100|| **Family Woes:** Members of the cell are grappling with family debts, old feuds, a cell member who was kidnapped by their family, or bad news from home [roll 1d4 to determine which] and will ask you to help resolve the situation before agreeing to do any further work.||
+
+**Sample cell creation:** An 8th level cleric of lust with a Charisma of 16 (+3 modifier) has her own secret temple on the surface (+2), lavishes her cultists with provisions (+1) and attention (+1), and has saved some of them from danger (+1).  Her Cult Leadership pool is 16.  She has one divine magic cell (-2) of second level (-2) with a population of two (-2) to run her temple, and the face of the group is her head cleric.  She has also attracted a cell of level two (-2) craftspeople (-1) with about ten members (-2) that provide goods to sell; at its head is a savvy older merchant.  Finally, she has two shifts (-2) of first level (-1) fighters (-1) to guard the rest, with a retired sailor at the helm.  She can have all three work for her in one day and cannot advance two of her cells’ level further until she reaches 9th level.
+
+**Mass Combat Options:** Cells can operate offensively using the character sheets which outline their abilities and the special considerations outlined below.  Cult leaders will often pit cells against each other, either to break the influence of another leader or in the hopes of converting cultists to their side.  A few leaders are desperate or daring enough to send their cells against personal enemies, though they risk much in doing so.  Regardless of the foe, a cell that is sent into combat cannot perform any other tasks that day and will not be available for the next day, either, as it recovers.
+
+   When cells face other cells in combat, they are on essentially equal footing and no special exceptions apply.  They can use their abilities against each other as normal.  When a cell is sent against key NPCs or enemy creatures of a greater level than itself, however, it adds its level as a dodge bonus to AC and CMD and its population rating as a size bonus to attacks, saving throws, and skill checks.  Cells always act in the next round following their leader’s initiative roll (during which their leader or devotee must issue standing orders to begin the combat, after which the cell will direct itself until given other orders).
+
+   A cell that is brought to negative hit points loses one point of population for each hit point below zero it reaches, as members begin to die before aid can be rendered.  If its population is reduced to zero, the cell is effectively destroyed.  Population points lost in this fashion cannot be regained through spells short of resurrection (one casting for each level of  population lost), representing the fragility of cell members.  Any points in level and type are retained but a decimated cell must be repopulated before it can operate again.  Leaders can use any extra points they have not already spent or acquire new points by gaining a level or working for bonuses, but either way, it takes at least one month to restore a cell.
+
+   A cell that is level drained or affected by similar woes can have its level or statistics restored magically, however, the spell must be cast once for each point of population the cell possesses.  A cell can always opt to withdraw from battle using a total defense action; the dodge bonus gained thereby stacks with the bonus to AC listed above as members focus on getting each other out of harm’s way.  A cell can decide to employ a tactical retreat and lay traps in its wake, but in that case only half of the total defense bonus stacks and the cell can only move at half speed each round.  A cell can also feign a retreat with a Bluff check, leaving any pursuers flat-footed during the first round of being re-engaged.
+
+   For each point in population, a cell requires a 10 ft. x 10 ft. area to operate effectively and has a reach based on its race.  It suffers a -1 penalty for each foot below that amount, in the case that it is forced into such a situation, and can do nothing but flee or take damage if forced into half of its normal space.  As a general rule, a cell cannot have combat maneuvers used against it except by a force or creature at least twice as large as it is.  A cell also suffers a penalty to perform combat maneuvers and stealth checks equal to its population rating.  It cannot be flanked or suffer critical hits except by foes of at least its size, however, and a cell is always considered to have the [[[Combat Reflexes]]] feat.  
+
+   A cell can effectively surround a single Medium foe for each point of population it possesses (or two Small enemies, four Diminutive foes, and so on).  A cell with a population of two can surround a Large creature, three can surround a Huge creature, and on from there.  A cell unwittingly provides total cover for its target if the foe is the same size as the cell or smaller, or partial cover if the cell is up to two sizes smaller than its foe.  This only applies to attacks from outside of the surround.  A cell which has fully surrounded a foe gains +4 to melee attacks and imposes a -4 to Acrobatics or other skill checks to escape, as well as concentration checks to cast spells.
