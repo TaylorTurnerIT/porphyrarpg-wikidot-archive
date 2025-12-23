@@ -1,0 +1,24 @@
+title:Satisfaction And Temptation
+++ Satisfaction
+There are many paths to forbidden bliss and you can travel another road to satisfaction each time you let yourself go.  Seeking out a favorite iniquity requires 1d4 hours and can only be fully gratifying once per day.  You must choose one skill to represent the manner in which you will entertain a particular sin (apathy, avarice, gluttony, lust, vanity, or wrath), and your plan should logically reflect that vice.  The GM must announce whether a threat to alignment will occur due to the barbarity of the scheme and allow a chance to alter your designs or go forward.   GM approval is required before a roll is made, and consequences are similar to those found in the description for Temptation (see below).
+
+Whether you are gambling, carousing, or stealing, you can aim to gain coin for your troubles or choose to go strictly for the thrills.  You can earn money as per the [[[Profession]]] chart, with each DC representing what you are able to get away with during the episode.  If you forego cash, you can gain a +1 morale bonus to Will saves for 24 hours following the outing for every 10 points of your check, as pleasant memories bolster your confidence.  You can only benefit from one satisfaction result within 24 hours.  Rolling a natural 1 means a run-in with authorities, criminals, or other immediate negative consequences.
+
+++ Temptation
+There are different ways to urge someone to indulge a craving or take a selfish risk, and not all of them involve deception.  The ultimate goal is to convince a target to put aside duties and morals so they can engage in self serving activities instead.  The more you know about the character, the easier it is to sway them without uttering a single falsehood.  Each attempt requires you to choose a method below and a specific sin you wish the target to fulfill.  Regardless of the approach, if your result exceeds their opposed [[[Sense Motive]]] check by more than 5 points, the character will believe that the diversion was their idea to begin with.  This will help deflect some of the blame that might come after the deed is done.
+
+||~ Circumstance||~ Modifier||
+||Indifferent attitude|| -2||
+||Target’s life dedicated to a higher  power|| -2||
+||Action would violate a target’s major oath|| -2||
+||Gathered information on target beforehand||+1 for every 10 points rolled||
+||First-hand knowledge of old habits|| +3||
+@@*@@ Penalties in this chart are cumulative, but bonuses are not.
+
+A target must at least be indifferent to you before you can tempt them in earnest.  [[[Diplomacy]]] is used to convince targets to do what they already desire because they are always right, leading to an additional +2 morale bonus (but you must already know enough about them to have at least a +2 bonus on the chart above).  [[[Deception]]] based coaxing seduces characters with gross exaggeration and false promises and can rely on guesswork, which is as likely to succeed as it is to fail.  Finally, [[[Intimidate]]] can be used to egg targets into following forbidden passions.  This loud, persistent endeavor suffers from a -2 penalty since you are more likely to cause offense before you can push the target into doing what you want. 
+
+   Since this form of temptation is not based on magical compulsion, the target will not simply drop whatever they are currently doing, nor will they fail to defend themselves or notice nearby threats.  Rather, a character who has been successfully persuaded will leave other duties aside within an amount of time determined by the success of the roll: DC 15 = 1d4 hours, DC 25 = 1d4 minutes, DC 35 = 1d4 rounds.  They will not comply until they are out of danger nor will they make suicidal choices in order to fulfill their need.
+
+   A swayed target will not slavishly obey commands, either.  The character will seek an easy and appealing way to fulfill the vice you have specified, but they will ultimately choose what they do, how far they go, and how soon they stop. Drastic breaches of conduct or unintended consequences can lead to a -1 to -3 morale penalty to all checks for a week per character level, or until they atone for the transgression.  If the tempter hears about particularly heinous fallout from an offense they instigated, they might also suffer a morale penalty for half of the normal duration.
+
+**Note:** Temptation, like [[[Diplomacy]]], is meant for use on nonplayer characters.
