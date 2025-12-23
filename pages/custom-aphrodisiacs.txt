@@ -1,0 +1,84 @@
+title:Custom Aphrodisiacs
+The crafting process begins with a design phase.  Every aspect of the desired aphrodisiac - delivery, primary effect, side-effect, and addiction DC and type - adds to or subtracts from the [[[Profession]]] (druggist) DC required to make it (to a minimum of 5).  An aphrodisiac must have at least one selection from each category, although it can have multiple delivery methods, effects, and side-effects (see Table 3.3 - Custom Aphrodisiacs).  Each additional aspect adds or subtracts from the Profession DC to create the aphrodisiac.  Delivery methods match those for poisons and while primary effects mimic spells, they are not magical in nature.  Side-effects follow suit.  Addiction parameters describe the severity of the addiction that is possible by taking the aphrodisiac (which can increase with multiple uses).  
+
+Willing users of aphrodisiacs forego a saving throw in order to experience the effects, which include any and all side-effects.  Unwitting users are allowed a [[[Sense Motive]]] check versus a pusher’s [[[Deception]]] check before imbibing, and gain a Fortitude saving throw against all effects equal to the addiction DC if they fail to note the deception.  The market price for a custom aphrodisiac is equal to the final [[[Profession]]] (druggist) DC X 10 gp; raw materials cost 1/3 of that amount.  The basic ingredients can vary wildly from common byproducts to parts collected from rare creatures.  Once the parameters are decided and the brewing phase has begun, the mixture cannot be altered further.  Rolling a natural 1 on any aphrodisiac crafting check exposes you to the potential effects but does not ruin the materials.  
+
+On the following page are several sample aphrodisiac recipes at varying levels of expertise and cost. 
+
+**Table 3.3 - Custom Aphrodisiacs**
+||~ Type ||~ Adj.|| 
+||Contact|| +8|| 
+||Ingested ||+4||
+||Inhaled||+6||
+||Injury||+10||
+||~  Primary Effect*||~ Adj.||
+|| Satisfaction roll+||1||
+||2 effects at once||+5||
+||[[[Aspect of the nightingale]]]||+6||
+||Recharge innate magic||+7||
+||[[[Swallow your fear]]]||+7||
+||[[[Vocal alteration]]]||+7||
+||[[[Polypurpose panacea]]]||+8||
+||[[[Youthful appearance]]]||+8||
+||[[[Heightened awareness]]]||+9||
+||[[[Tap inner beauty]]]||+9||
+||[[[Charm person^]]]||+10||
+||[[[Endure environment]]]||+10||
+||Side-Effect**||~ Adj.||
+||[[[Fumbletongue]]]]||-1||
+||[[[Haze of dreams]]]||-1||
+||[[[Forced quiet]]]||-1||
+||[[[Confused]]]||-2||
+||[[[Jitterbugs]]]||=2||
+||[[[Sickened]]]||-2||
+||[[[Delusional pride]]]||-3||
+||Fascinated||-3||
+||Blinded||-4||
+||Unconscious||-4||
+||~ Addict DC||~ Adj.||
+||10||+10||
+||15||+8||
+||20||-2||
+||~ Addiction||~ Adj.||
+||Minor||-1||
+||Moderate||-2||
+||Severe||-3||
+@@*@@ The primary effect will last for 2d10 minutes, regardless of the spell’s normal listed parameters.  If there are multiple effects, roll the duration for each one separately; they will happen simultaneously and side-effects will not begin until all primary effects have run their course.
+@@+@@ Adding to the satisfaction roll adds +1 to the DC for each point of the bonus.  The particular sin and skill check must be chosen at the time of creation.
+@@^@@ This affects the ingester, who will be charmed by the first person seen after imbibing the aphrodisiac for the duration of the effect.
+@@**@@ The side-effect(s) will last for 1d10 minutes following the primary effect(s), regardless of the spell’s normal listed parameters.  If there are multiple side-effects, roll the duration for each one separately; they will afflict the imbiber simultaneously.
+-----
+++ Sample Aphrodisiacs
+**Passion Pit**
+**Delivery:** Injury (+10)
+**Additional Effects:** 2 effects at once (+5)
+**Effect:** [[[Charm person]]] (+10)
+**Effect:** [[[Youthful appearance]]] (+8)
+**Side-effect:** Blinded (-4)
+**Side-effect:** Confused (-2)
+**Addiction DC:** 10 (+10)
+[--------------]
+**Addiction type:** Minor (-1)
+**[[[Profession]]] (druggist) DC:** 37
+**Market value:** 370 gp
+**Raw materials:** 123 gp 3 sp 3 cp
+
+**Relaxing Fumes**
+**Delivery:** Inhaled (+6)
+**Effect:** +8 to Diplomacy-based apathy Satisfaction roll (+8)
+**Side-effect:** Forced quiet (-1)
+**Addiction DC:** 20 (+6)
+**Addiction type:** Moderate (-2)
+**[[[Profession]]] (druggist) DC:** 17
+**Market value:** 170 gp
+**Raw materials:** 56 gp 6 sp 6 cp 
+
+**Sweet Music**
+**Delivery:** Ingested (+4)
+**Effect:** [[[Aspect of the nightingale]]] (+6)
+**Side-effect:** Unconscious (-4)
+**Addiction DC:** 30 (+2)
+**Addiction type:** Severe (-3)
+**[[[Profession]]] (druggist) DC:** 5
+**Market value:** 50 gp
+**Raw materials:** 16 gp 6 sp 6 cp
