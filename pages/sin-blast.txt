@@ -1,0 +1,21 @@
+title:Sin Blast
+**Sin Blast**
+Enchantment [emotion, mind]
+**Level** 2 (simple)
+**Casting Time** 1 standard action
+**Components** V, S, F (a 7-sided die)
+**Range** close (10 ft./level)
+**Effect** target is forced to engage in a particular sin 
+**Duration** one or two rounds
+**Saving Throw** Will negates
+**Spell Resistance** yes
+
+This spell creates a dark, prismatic ray to shoot from the casters finger to strike a single target, a caster check.  If successful, the target is [[[dazed]]] for 1 round, and must make a Will saving throw.  If the saving throw is failed, the target is affected by a random sin effect, roll on the table below:
+||~ d7||~  Sin||~ Effect||
+||1||Envy|| Can only attempt a disarm maneuver next action||
+||2||Gluttony ||Can only attempt a bull rush maneuver next action||
+||3||Greed|| Can only attempt a steal maneuver next action||
+||4||Lust|| Can only attempt a grapple maneuver next action||
+||5||Pride|| Can only complete a free, swift, or immediate action||
+||6||Sloth|| Can only withdraw next action, cannot do a double move||
+||7||Wrath||Can only charge next action||
