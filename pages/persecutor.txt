@@ -1,0 +1,19 @@
+title:Persecutor
+//“The scariest monsters are the ones that lurk within our souls…”// - Edgar Allan Poe
+
+No matter what form they take, monsters hide. Whether behind the kindly expressions of a malicious tyrant, the seductive smile of glamoured hag, or in the darkness it calls home, the monsters of the world hide for many a reason. A common reason is the persecutor. Hunters of men and monsters, of mages and the mundane, persecutors root out and quell destructive forces for the sake of their own people. Trained to be relentless and merciless, few of these brave individuals survive their instruction. Those that do must undergo a final test: Alchemical Mutation. Persecutors are taught an archaic form of alchemy that allow them to create their own mutagens and extracts. To pass the trial, they must imbibe a mutagen of their own making without dying or going permanently insane. The singular pupils who pass become violent exemplars of unconventional justice. 
+
+**Role:** Persecutors excel in the thick of combat. When given a moment to prepare their sundry disciplines, they shine when battling overconfident spellcasters and supernatural creatures. 
+
+**Hit Die:** d8.
+**Starting Wealth:** 105 gp
+ 
+++ Class Skills
+The persecutor’s class skills are [[[Athletics]]] (Str), [[[Disable Device]]] (Dex), [[[Heal]]] (Wis), [[[Knowledge]]] (arcana) (Int), [[[Knowledge]]] (engineering) (Int), [[[Knowledge]]] (dungeoneering) (Int), [[[Knowledge]]] (nature) (Int), [[[Knowledge]]] (religion) (Int), [[[Perception]]] (Wis), [[[Profession]]] (Wis), [[[Sleight of Hand]]] (Dex), [[[Spellcraft]]] (Int), [[[Stealth]]] (Dex), [[[Survival]]] (Wis), and [[[Use Magic Device]]] (Cha). 
+**Skill Ranks per Level:** 6 + Int modifier.
+
+**Table: Persecutor**
+||~ Level ||~ Base Attack Bonus||~ Fort||~  Ref||~  Will||~ Special||~  Extracts per Day||
+|||||||||||| ||~ 1st||~  2nd||~  3rd||~  4th||~  5th||~  6th||
+||1 ||+0 ||+2 ||+2 ||+0 ||Alchemy, hex eyes, mutagen, signs (1d4), track||1|| —|| —|| — ||— ||—||
+||2 ||+1 ||+3 ||+3 ||+0 ||Combat potency, discipline||2 ||— ||— ||— ||— ||—||
