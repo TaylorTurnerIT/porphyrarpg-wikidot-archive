@@ -17,3 +17,25 @@ The persecutor’s class skills are [[[Athletics]]] (Str), [[[Disable Device]]] 
 |||||||||||| ||~ 1st||~  2nd||~  3rd||~  4th||~  5th||~  6th||
 ||1 ||+0 ||+2 ||+2 ||+0 ||Alchemy, hex eyes, mutagen, signs (1d4), track||1|| —|| —|| — ||— ||—||
 ||2 ||+1 ||+3 ||+3 ||+0 ||Combat potency, discipline||2 ||— ||— ||— ||— ||—||
+||3 ||+2|| +3|| +3 ||+1|| Endurance, signs (2d4), swift alchemy||3|| —|| —|| — ||— ||—||
+||4 ||+3 ||+4 ||+4 ||+1 ||Discipline, persecutor’s medallion||3 ||1|| —|| —|| —|| —||
+||5 ||+3|| +4|| +4 ||+1|| Signs (3d4) ||4 ||2 ||— ||— ||— ||—||
+||6 ||+4 ||+5 ||+5 ||+2 ||Discipline || 4|| 3|| — ||— ||— ||—||
+||7 ||+5 ||+5 ||+5|| +2 ||Signs (4d4) || 4|| 3|| 1|| — ||— ||—||
+||8 ||+6|| +6|| +6|| +2|| Discipline, swift tracker||4 ||4|| 2|| — ||— ||—||
+||9 ||+6|| +6|| +6|| +3|| Evasion, signs (5d4) ||5|| 4|| 3|| —|| —|| —||
+||10 ||+7 ||+7 ||+7|| +3|| Discipline || 5|| 4|| 3|| 1|| — ||—||
+||11 ||+8|| +7|| +7|| +3 ||Signs (6d4) ||5 ||4 ||4 ||2 ||— ||—||
+||12 ||+9|| +8 ||+8 ||+4 ||Discipline, magic insight||5|| 5|| 4|| 3|| —|| —||
+||13 ||+9|| +8 ||+8 ||+4 ||Signs (7d4) ||5 ||5 ||4 ||3|| 1|| —||
+||14 ||+10|| +9|| +9|| +4|| Discipline || 5|| 5|| 4|| 4|| 2|| —||
+||15 ||+11|| +9|| +9|| +5|| Signs (8d4), persistent mutagen||5|| 5|| 5|| 4|| 3|| —||
+||16 ||+12|| +10|| +10|| +5|| Discipline, improved evasion ||5 ||5 ||5 ||4 ||3 ||1||
+||17 ||+12|| +10 ||+10|| +5|| Signs (9d4) ||5 ||5 ||5 ||4 ||4 ||2||
+||18 ||+13||+11 ||+11 ||+6|| Discipline ||5 ||5 ||5 ||5 ||4 ||3||
+||19 ||+14||+11|| +11|| +6|| Signs (10d4) ||5 ||5 ||5 ||5 ||5 ||4||
+||20 ||+15|| +12|| +12 ||+6 ||Grand Persecution||5|| 5|| 5|| 5|| 5|| 5||
+
++++ Class Features
+The following are the class features of the persecutor. 
+**Weapon and Armor Proficiency** You are proficient with all weapons (simple, martial), armor (light, medium), and shields (all, except tower shields).
