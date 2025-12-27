@@ -30,3 +30,41 @@ With their fellowship broken, the old rivalry between Alora and Salfir rekindled
 It has been nearly two months since the Pit has seen life.  Whoever ventures within must discover the grisly fate that befell its former inhabitants, or suffer the same. 
 -----
 ++ ##purple|Adventure Overview##
+The fifth level of Purple Mountain once held a fetid pit of trolls, but these were driven out by a party of intrepid adventurers. This adventuring party decided to use the troll pit as a base of operations, since it was a defensible location with several advantageous natural features. 
+
+Unbeknownst to them, however the dungeon was not entirely cleared; the dungeon yet contained a strange, mind-altering fungus. As the heroes returned again and again to their new abode, the fungus’s effects began to take its toll. Small disagreements between them flared into bloody battle. Turned against each other, each hero retreated to his or her own section of the dungeon and surrounded themselves with deadly defenses. In the end, they each fell victim to their own paranoia.
+
+   Now, the dungeon is empty, save for the bodies of friends murdered at each other’s hands and the softly luminescent fungus responsible for their demise. The collected treasures of adventurers not unlike the player characters lie behind walls of traps, raised by a frantic and unnatural mania. Can the players avoid the same fate that sealed the doom of their predecessors? 
+-----
+++ ##purple|As a Stand Alone Level##
+The fifth level of Purple Mountain needs not be billed as a “failed safe zone” in a megadungeon. This would-be haven could be placed anywhere in the wilds, though ostensibly it should be within a short distance of a town or city to allow the former adventurers easy access to food and goods. If you wish, these heroes could have been famous in the nearest civilization to the dungeon. They could have even begun to attract followers, who could have set up a small settlement around the dungeon itself. 
+
+The player characters may be recruited to complete any of the following quests:
+* **Discover the Fate of the Adventurers (CR 4):** The henchmen, spouses, or even mentors to the former occupants of the dungeon wish to know what happened. The players must investigate and gain a complete picture of how the adventurers killed each other and why. Only this will satisfy those who were left behind.
+* **Lay the Bodies to Rest (CR 5):** The same people who wish to find the truth of the adventurer’s demise may want the remains of all five adventurers within to be found and given a proper burial. Accomplishing this task might be especially difficult, considering the living or unliving states of those within – those within might first need to be felled to be properly buried. 
+* **Cleanse the Dungeon of Fungus (CR 2):** If the players are clever enough to figure out the true nature of the fungus, they may burn it out fairly easily if they take the proper precautions. This will make the dungeon safe for future projects they may wish to undertake. 
+-----
+++ ##purple|Standard Features##
+Unless otherwise noted in the text, the following standard features are true throughout the fifth level of Purple Mountain. 
+* **Fungus of Mindrot:** This strange, glowing fungus grows in large clusters on the ceiling and is fairly pervasive throughout the dungeon. Each room notes whether or not it holds fungus, but each instance is treated as follows:
+
+##purple|**MINDROT FUNGUS**##
+**Type** poison, inhaled; **Save:** F-DC 17; **Onset:** 10 min.
+**Frequency:** 1/hour for 24 hours
+__EFFECT__
+If a character is infected with mindrot fungus, the DM should pull the character’s player aside and inform him that he notices the other characters behaving strangely. He notices the other characters begin to act very aggressively, as if the smallest thing will violently set them off. If the player characters try to ascertain what has happened to the other characters, the DM may fake some dice rolls and inform the player that perhaps something in the cavern is causing the others to be affected.
+ 
+   Additionally, the DM can set scenes where it seems that the party is plotting against the infected character. Give the character conflicting information about what the other characters are doing, how it seems that his personal effects have been searched through, how it sounds like the other characters are whispering conspiratorially. How much time you want to devote to this plot is up to you. 
+
+   The main point of the mindrot fungus is to cause the characters to doubt the other characters and work against them. The more you do this with subtle incharacter hints, the more complete the illusion will be. If a player is told point-blank that his character is behaving erratically and should be paranoid, the more obvious and unsatisfactory the effect will be. The mindrot fungus can be great fun if played insidiously, providing a real sense of mystery for the players. 
+
+   That said, the mindrot fungus need not truly turn the party against each other. The Companions of the Castledeep dwelt within the Pit for months before finally falling into extreme paranoia and mania. If only staying here for a few hours or a few days, the paranoia may provide an exciting backdrop, but nothing more. 
+**Cure:** If not exposed to the mindrot fungus for 48 hours, the effects will dissipate.
+
+The mindrot fungus is exclusive to this dungeon, and has not yet occurred elsewhere. Therefore, Knowledge (nature) checks about the fungus itself will reveal no information, save that they have never seen or heard of a fungus with this particular coloration, size, and shape before. They may be able to deduce some of its characteristics (including its mind-altering powers) with a [[[Scrutiny]]] check (DC 21) or through experimentation with a [[[Profession]]] (alchemist) (DC 24), though experimenting in this way will prompt a new roll for the alchemist against the fungus. 
+
+   Spells like [[[detect poison]]] do indeed show the mushrooms to be poisonous. However, because of the fungus’s absolute rarity, the DC for the check that is allowed to be raised to 35. Characters deprived of specific information about the fungus will need to rely on educated guesses and experimentation to uncover the fungus’s true nature. They may suspect the fungus to be poisonous to eat and not be aware that they are suffering from effects from inhalation. 
+
+   GMs may be tempted to put specific paranoia effects, such as the [[[paranoia]]] insanity. They may do so, but they should be warned that giving a player a specific effect will destroy the out of character mystery and illusion. 
+
+##purple|**Purple Duck Note:** For those requiring a more mechanical solution.##
