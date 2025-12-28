@@ -147,3 +147,77 @@ As the characters enter the room, the shrieker mushrooms that flank the entrance
    The wooden furniture here was intended for guests to use when they first entered. It consists of low benches, a cloak-stand, and a water barrel.  Much of the furniture was chipped or knocked over in the fight between the inquisitor and the rogue. A barrel of water remains undisturbed. The water within is potable, but stale. 
 
 **Development:** There are normally no monsters to be summoned by the shriekers, though GMs may stock the dungeon with additional monsters if they wish to increase the challenge of this level.
+
+#purple|**3. Feast Chamber [A]**##
+//This room is wide, but generally low ceilinged (seven feet on average), with the exception of a sort of chimney-like column cut into the stone near the back of the room. This back wall is blackened and covered in soot. Also near this back wall are a set of wooden cabinets.//
+
+//Two long tables with low benches stretch across the room, parallel from each other. The tables are still littered with a few dirty tin plates, drinking horns, an unfinished chess game, and a red leather book. It seems as if the last meal eaten here went unfinished. Between the two tables is an open pit dropping down into darkness. The opening is circular, like a well, with a diameter about five feet across.//
+ 
+//A closed wooden door sits on the north-east wall, near the back of the room.//
+
+This cavern chamber was used as a feast/mess hall, as evidenced by the tables and dishware. The last meal had not been yet cleaned up when things came to a head. Unwashed dishes and festering, moldy food give observant characters the information that the scene has been sitting here undisturbed for about two months. 
+
+   The food was prepared at the back of the room, where a makeshift fireplace was employed. A few bundles of dry firewood are stacked neatly beside the charred, empty pit.  A column was carved into the ceiling, extending about twelve feet upwards, to allow the smoke to collect. Exploring this column will make the characters sooty, but reveal nothing. 
+
+   The pit in the center of the room is well marked. It leads to room 5, where two gelatinous cubes dwell. It was used by both the trolls and the Companions to dispose of scraps of food or unwanted garbage. It is a 10 foot drop from the feast hall to the garbage pit. The pit is utterly dark below and the gelatinous cubes are not always directly under the pit’s opening (only a 10% chance of seeing a cube from the opening).  Investigating the opening reveals a fetid and unpleasant odor and unworked stone below, but little else. 
+
+    This room does not have any mindrot fungus within it and is therefore dark. 
+
+**Treasure:** The tables contain moldering food and tin dishes, with little of use except for the book bound in red leather. This is Faro’s diary (see below). 
+
+   Near the fireplace are two cabinets, made by Faro (they bear his maker’s mark). Within them are dishes, in addition to a [[[potion of sanctuary]]], a [[[potion of enlarge person]]], and a [[[potion of remove fear]]]. The potions are in glass beakers and labeled appropriately in Common. 
+
+##purple|**Faro’s Diary**##
+Faro Candlewax, the scout and craftsman of the Companions of Castledeep, kept a diary of his time exploring the Pit. If characters wish to take the time to read the diary (which takes at least an hour and, if they read it in a fungus-filled room, prompts another Saving Throw from the mindrot fungus), paraphrase the following information:
+
+//The diary claims to be written by a halfling named Faro, though he signs most of his entries with a dribble of wax. It details, in a light and flowing manner, his party’s descent into Purple Mountain. They called themselves the Companions of Castledeep. He names the others in his party as Bradigant (who seems to be their leader), Alora, Salfir, and Sir Jadus.//
+ 
+//The diary is divided into three main narratives. The first says that this level used to be a troll pit. The name “pit” seems to have stuck, as he refers to it as “the Pit” for the rest of the entries. The Companions waged many campaigns against the trolls of the Pit. Faro describes how they were eventually burnt away and their refuse removed.//
+
+//The second part of the narrative describes how the Companions took the Pit for themselves as a place to store their treasure while adventuring deeper into Purple Mountain. By the dates in the diary, it seems the Companions lived here for ten months. Each Companion claimed a different section of the Pit and began to shape it to suit their needs.//
+
+//The diary’s third section is in a markedly different tone. The script becomes furtive and bunched, as if it was almost written by a different hand.  It details the plots of the other Companions against Faro – how they all made fun of him for eating the glowing mushrooms, how Sir Jadus intimated that Faro should be hauled back to the city and made to stand trial for supposed crimes, how Bradigant is cheating him out of his due share of the loot. The list of conspiracies are numerous.//
+ 
+   The last entry reads thus:
+
+//Alora seems to have gone mad in her loneliness. Her command of the Common Tongue was never wonderful, and she now she refuses to speak anything but Elvish. She has all but sealed herself within her quarters.//
+ 
+//Perhaps she is concerned of the obvious conspiracy between Salfir and Bradigant. Walked into the trophy room today and heard Salfir and Bradigant talking excitedly about something. As soon as they spied me, they went silent – again! Those two are up to something, I have no doubt. Something against yours truly, I should think!//
+
+//What they should worry about is what Sir Jadus is up to in his shrine. Every night, I hear him hammering and tinkering within. What is he making? It has been so long since his silver hammer has been put to just use. What do you do when the watchmen need watching?//
+
+//I, alone, shall stand vigilant against  -//
+ 
+In a splatter of ink, the diary ends there. Faro was interrupted by Sir Jadus’s attack against Bradigant and abandoned the diary in the chaos of the following few days.
+
+##purple|**4. Cellar [A]**##
+//A small, unlit closet of stone branches off the dining hall. Three cut stone steps lead downward into a cramped, damp room. A few barrels and wooden boxes are stacked in the back corner of the room. It is otherwise empty.//
+
+The cellar is full of stale and spoiled rations and foodstuffs. There are three barrels of water and two of beer. The boxes contain moldy field mushrooms, a couple pieces of venison jerky and dried cooking herbs. There is an unopened bag of flour in the corner. 
+
+##purple|**5. Garbage Pit (CR 5) [A/B]**##
+//The pit is dark and claustrophobic. The natural cavern is uneven, but the ceiling here is generally low, with stalactites jutting down dangrously. The floor is strangely wet, and each step causes a squelching sound. The smell is rank and wholly unpleasant.//
+
+The pit winds its way circuitously forward, at times becoming narrow and at times widening out. 
+
+The “room” called the garbage pit is actually a huge cavern system beneath the main dungeon. This sprawling sub-level is unused and unexplored by the former tenants. It is, except as noted below, empty. 
+
+   The garbage pit has three openings up to the main dungeon: A) an obvious entrance up to room 3, B) an obvious entrance, covered with a grate (DC 20 [[[Sap]]] check to remove) up to room 23, and C) a hidden trapdoor in the ceiling up to room 34 that is designed to dump the unwary down into the garbage  pit, but can also be used in reverse. This trapdoor may be spotted with a [[[Perception]]] check (DC 25). 
+
+**Creatures:** Two gelatinous cubes make their home here and devour any garbage, food scraps or adventurers that are tossed down into it. The breakdown of this material has made the slime that covers the floor here. Because of the dark environment and sometimes close quarters, unwary adventurers might simply walk into a gelatinous cube as they explore this area. 
+##purple|**2 [[[GELATINOUS CUBE]]] (CR 3)**
+**HP** 50
+
+**Treasure:** If adventurers spend some time exploring this sub-level and raking through the muck on the floor, they may recover a few things that have fallen into the pit over the years and become lost beneath the mud. Given the size of room 5, characters would have to make several rounds of [[[Perception]]] checks to thoroughly explore the entire area. 
+
+   To simplify the process (and bring in a hint of the random chaos of older editions), roll 1d6 and consult the table below for every half-hour spent mud diving. Once a result has been rolled, it will not produce treasure again – rolling the same result twice will reveal nothing of value during that particular excursion.
+
+||~ Result||~ Treasure Found||
+||1||Old cookware – pots, pans, and metal dishes, practically worthless||
+||2||An old silver ring with the heraldry of an important family on it, worth 50 gp||
+||3||Stone of weight (cursed)||
+||4||2d6 x 10 silver coins||
+||5||Masterwork light steel shield emblazoned with a lion’s face||
+||6||[[[Ring of feather falling]]]||
+
+Game Masters who wish to preserve the more traditional [[[Perception]]] check may simply state that the searching the area thoroughly requires a large time commitment (about three hours) and have the player’s roll a single [[[Perception]]] check (DC 30). If they succeed, they find 100% of all items listed above. For each increment of 5 that the player’s fail to meet the DC, they fail to find one item (beginning with the ring of feather falling and descending down the list).
