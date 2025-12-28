@@ -92,3 +92,58 @@ The dungeon was reasonably cleared by the Companions of the Castledeep. However,
 **Random Encounters**
 The Companions did not choose unwisely – indeed, once secured, this dungeon is quite safe. No wandering monsters will bother the player characters while they stay on this level. 
 -----
+++ ##purple|Investigation##
+A large part of level 5 is exploring the dungeon in a much different way than normal: Investigating the events that transpired there in the recent past. By exploring different sections of the dungeon, the characters uncover different perspectives on each Companion and are able to piece together a picture of who they were, how they lived, and how they died. 
+
+   As stated in the description of the mindrot fungus, players should not be able to identify the fungus or ascertain its nature through a simple skill check. Experimentation and use may give them an idea of the fungus’s insidious nature. However, a lot of the “tooth” of this dungeon will be taken out if the players simply make a single well-placed dice roll. The fungus’s power is in its insidiousness and its ability to evoke paranoia. It is not an active danger to the character’s health and should not be able to be easily circumvented. Dedication and experimentation should be key to discovering and eventually overcoming this feature. 
+
+   Characters might have a more forensic bend and try to fill some of the gaps with investigative checks. [[[Perception]]] is a good all-around skill to use for noticing small details that would support or disprove player’s theories. [[[Survival]]] checks are good for tracking or following the footsteps of the Companions and recreating the scene. [[[Heal]]] checks could also be used liberally to determine the methodology of the various characters’ deaths. High enough [[[Heal]]] rolls could reveal big clues about who killed whom and how. 
+
+   There are a few forces within the dungeon that can answer the player’s questions and give them a piece of their own perspective. Characters may attempt to use the [[[speak with dead]]] spell (or similar powers) to talk to the deceased Companions themselves (see below). Characters may also question the wax golem posing as Alora in room 16, the dragon Evango, the janni Kolot, or the mutated Faro Candlewax.  Each of these characters has their own perspective, but each typically sees the infighting as a result of aggressive actions taken against themselves or their masters by the other members of the Companions. 
+
+   The janni Kolot (found in room 27) probably has the most balanced perspective of any living member of the Pit, though he is not sure exactly how his master Salfir died. He feels fairly confident that the fighting only began when the Companions moved into this dungeon, though he has always assumed the fighting was simply a result of the close quarters. It’s possible that he could help the PCs implicate the mindrot fungus, as one of the only features of the dungeon that were not cleared but or cleansed by the Companions when they won the Pit away from the trolls. However, GMs are advised to allow players to arrive at their own conclusions about the events. Kolot may guide their thoughts or shoot down wild theories, but he should not be able to provide all the answers. 
+
+   Indeed, there should be no way to get all the answers all at once. No skill check, no matter how high, should simply provide the player’s with “the answer.” Let solid theories be worked out through experimentation and exploration. 
+
+   That said, be open to the player’s ideas and justifications for unorthodox investigation methods. Some might be more successful than others, but the players will undoubtedly be full of strange and unanticipated ideas that could shed light on what transpired in this dungeon.
+
+ The players might never discover all of the true answers about all of the events. However, most of the large questions (Who killed the Companions? Why? What caused the in-fighting?) should be able to be answered by the time the players are ready to move on from this level. 
+
+**Speak with Dead:** Of all the Companions that once dwelt here, only Alora and Salfir fulfill the requirements necessary to cast the [[[speak with dead]]] spell (having a mouth, never being undead, etc.). Bitter rivals that they were, their spirits will tell very different stories. 
+
+   Assume that both Alora and Salfir’s spirits do not resist the call from the [[[speak with dead]]] spell. In death, they truly believe that the other Companions were out to get them. They do not believe that they were under any influence and are unaware of the effects of the mindrot fungus. Alora believed that Salfir was a pro-draconic racist. Salfir believed that Alora (and all magic-users without a draconic bloodline) was a thief of magic. Either may believe that their Companions were under some undue influence, leaving them as the last bastion of sanity in the dungeon. 
+
+   GMs are encouraged to remember the cryptic and creepy nature of the [[[speak with dead]]] spell. They may use this as an opportunity to further the PCs own paranoia and mistrust of his companions, especially if the deceased offer them warnings of a maleficent force within the Pit that can turn friends to foes. 
+-----
+++ ##purple|Dungeon Layout##
+The physical layout of Purple Mountain Level 5 is more complex than any level so far discovered in the mountain. The maps for this level are located on pages 41-44. To assist with the use of the maps, we’ve added a location marker [A], [B], [C], or [D] to each room entry so you can identify easily which map the room appears in.
+
+##purple|**1. Doors of the Pit [A]**##
+//A huge boulder, six feet in height and six feet wide and about three feet thick, is stuck into the mouth of the cave. Wind whistles through a small gap (about a foot wide in diameter) between the boulder and the entrance. It looks just small enough for a halfling or gnome to squeeze through, if they suck in their stomach.//
+
+//On the boulder, chiseled out of stone,  first in Dwarven, then in the Common script, is the welcome “Rest here a while, traveler, and know peace.”//
+
+This boulder was used first by the trolls and then coopted by the Companions to guard the pit. A Small or smaller character may squeeze through a gap between the boulder and the door. It requires a DC 16 [[[Sap]]] check to move the boulder enough for a Medium character to move through. With a lever, it’s a DC 11 [[[Sap]]] check.
+
+   The text on the boulder was written to welcome other adventurers within the mountain to the hospitality of the Companions. 
+
+##purple|**2. Opening Vault [A]**##
+//The room is spacious, though the generous twelve-foot ceiling is hindered somewhat by long, glowing mushrooms dripping down like luminescent green raindrops. Short, uglier purple mushrooms squat inside the opening of the door, releasing a horrible shriek as you pass them. The echoes of their shriek bounce off the walls.//
+ 
+//The light of the glowing green fungus shows broken wooden furniture lying slightly askew along the edges of the room. In the center of the room there is an unlit iron brazier and a dark smear of dried blood on the sandy floor.//
+
+//There are passageways in the east and west walls of this cavern. There is a set of closed stone doors in the north wall.//
+ 
+As the characters enter the room, the shrieker mushrooms that flank the entranceway will announce their coming. These mushrooms were actually planted by the Companions, to warn them of any intruding monsters.
+
+**Shrieker:** This human-sized purple mushroom emits a piercing sound that lasts for 1d3 rounds whenever there is movement or a light source within 10 feet. This shriek makes it impossible to hear any other sound within 50 feet. The sound attracts nearby creatures that are disposed to investigate it. Some creatures that live near shriekers learn that this noise means there is food or an intruder nearby.
+
+   Also, as the characters enter and first breathe the spores of the mindrot fungus, it prompts a Fortitude save. 
+
+   It was here that Sir Jadus first attacked Bradigant, in the initial scuffle that tore apart their company, and it is her blood that stains the floor. If characters investigate the area with a DC 20 [[[Perception]]] or [[[Survival]]] check, they may gain a clue about the combatants here (one was tall as a human, the other about the size of a dwarf – the human wounded the dwarf here, but the dwarf escaped). 
+
+   Characters may attempt to follow the trail of blood, though the trail is quite old, with a DC 23 [[[Survival]]] check. If successful, the trail leads them to room 35. 
+
+   The wooden furniture here was intended for guests to use when they first entered. It consists of low benches, a cloak-stand, and a water barrel.  Much of the furniture was chipped or knocked over in the fight between the inquisitor and the rogue. A barrel of water remains undisturbed. The water within is potable, but stale. 
+
+**Development:** There are normally no monsters to be summoned by the shriekers, though GMs may stock the dungeon with additional monsters if they wish to increase the challenge of this level.
