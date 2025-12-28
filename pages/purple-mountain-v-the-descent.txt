@@ -222,3 +222,121 @@ The “room” called the garbage pit is actually a huge cavern system beneath t
 ||6||[[[Ring of feather falling]]]||
 
 Game Masters who wish to preserve the more traditional [[[Perception]]] check may simply state that the searching the area thoroughly requires a large time commitment (about three hours) and have the player’s roll a single [[[Perception]]] check (DC 30). If they succeed, they find 100% of all items listed above. For each increment of 5 that the player’s fail to meet the DC, they fail to find one item (beginning with the ring of feather falling and descending down the list).
+
+
+##purple|**6. Trophy Room (CR 4) [A]**##
+//As you enter this room, a hideous horned skeleton – nearly twelve feet tall at the shoulder – leers at you. After half a moment, you realize that the skeleton is propped up like a trophy, inert, at the back of the room. At the feet of the skeleton is a huge crude iron mace, apparently once wielded by the creature.//
+
+//Also in this room, illuminated by the soft green of the glowing fungus, hangs a tapestry of five heroes (one dwarf, one halfling, two humans, and one elf) fighting an owlbear. Near it, a battering ram carved of a pine log with an ivory head in the likeness of an ogre is hung from the ceiling. A weapon rack is hung with a several swords and a spear.// 
+
+This room was a trophy room for the Companions, where they stored shared prizes won in their travels. 
+
+   The skeleton is that of the largest troll that used to live in the Pit. The battering ram is a trophy from a battle of a minor war two years ago. It is very large, being about 20 ft. long and weighing 200 lbs. It requires about four Medium-sized people to wield it effectively. 
+
+**Creatures:** The weapon rack (and all the weapons) is actually a mimic. 
+
+**[[[MIMIC]]] (CR 4)**
+**HP** 52
+
+The mimic moved into the Pit after the Companions felled each other. He does not know what happened to them and has not heard any living creature stir here in quite some time. 
+
+   The space in front of the rack also has a [[[snare]]] spell cast upon it by Faro. All those wishing to inspect the weapon rack are subject to that spell. 
+The [[[snare]]] is actually attached to the battering ram. When triggered, in addition to the spell’s normal effects, the battering ram is pulled towards the character, dealing 2d6 damage. 
+
+**Treasure:** The mace at the foot of the troll skeleton is a Large mace, which does 1d8 damage. The tapestry was given to the Companions by a baron for their service to his barony.  The ivory-headed battering ram is a piece of fine art, worth 200 gp.
+
+##purple|**7. Faro’s Antechamber [A]**##
+//This room is completely choked with the glowing fungus. Though normally constrained to the ceiling, the fungal stalactites here form columns, from which sprout more little blossoms of mushrooms. The light here is quite bright and the air is quite thick.//
+ 
+//Upon closer inspection, many of the fungal columns seem to be growing down over furniture.// 
+
+//There are two closed wooden doors against the back wall of this chamber.//
+
+Cultivated by Faro, the fungus was always thick in this chamber. Once Faro was absorbed into the fungus, it began to grow much faster. This room is a testament to how aggressive the fungus can be when properly fed and encouraged.
+
+   If the characters investigate the furniture under the fungus, they notice it is designed for Small characters. A miniature version of a couch, table, a chess set and two chairs are found here. Characters may spend several minutes cutting and cleaning the fungus from the furniture and discover it to be in serviceable condition. 
+
+##purple|**8. Faro’s Collapsed Bedchamber [A]**##
+//This rectangular room’s floor has collapsed in the center of the room. Looking down, you can tell that a much larger chamber has opened beneath this room. A thin lip of stone still remains around the room’s edges - perhaps 8 inches wide. Long columns of glowing fungus stretch from the ceiling down to floor below.//
+
+//Near the back of the room is a metal cage. At first glance it appears empty, but you notice the corpse of a small bird lying in the floor of the cage.//
+
+This was once Faro’s bedchamber. He eventually grew too large and burrowed down into a chamber beneath this one. 
+
+   Looking down, the players may see a large and well-lit chamber, but they cannot see all parts of it from this perspective. Large columns of fungus hang from the ceiling down into the deeper chamber. These can easily be climbed up and down. 
+
+  The cage in the back of the room has a small dead canary. This was once Faro’s pet, but once Faro was made into a fungal-slave, the bird starved to death.   
+
+It requires an [[[Acrobatics]]] check DC 15 for Medium characters to successfully negotiate the thin stone lip around the room to the door on the eastern wall or to investigate the cage. Small characters may do this without a check. Characters who fail fall the 15 feet down into room 11. 
+
+##purple|**9. Workshop [A]**##
+//This smallish room contains several very low wooden workbenches, covered in dust. A variety of woodworking tools lay unused on the table. You also notice a wooden plate and utensils with uneaten cave-mushrooms on it. The mushrooms have taken root on the plate and have partially decomposed it.//
+
+//The walls contain several wooden sculptures of animals. They are strikingly beautiful.//
+
+//A few yet unfinished pieces litter the workshop. A partially completed long wooden tobacco pipe sits amidst wood shavings, next to a small collection of wooden jars. A chair with a broken leg sits in the corner, next to a partially fitted replacement leg. A small carving of five humanoid figures - apparently two humans, one elf, one dwarf and one halfling - is broken into pieces in the center of the room.//
+ 
+//The drooping fungus illuminates this room brightly.//
+
+This was Faro’s workshop. It has tools appropriate for any [[[Profession]]] check dealing with wooden items. The wooden jars near the unfinished pipe contain dry tobacco. It is smokable, but unpleasantly dry. 
+
+   The broken carving on the ground was going to be a present to the rest of the Companions, but Faro—driven by the paranoia of the fungus—smashed it before it could be completed. 
+
+**Treasure:** The carvings of animals mounted on the walls are non-magical but lovely and could be sold for 25 gp each. There are six carvings total. 
+
+##purple|**10. Storeroom (CR 6)**##
+//This low, small nook is packed with stacks of wood, barrels, and a large wooden chest.//
+ 
+This is a very small room, obliging characters over than 4 feet tall to stoop or crawl on their hands. 
+
+   This storeroom is where Faro kept some of his possessions. The barrels are mostly empty except for some moldering potatoes and harvested mindrot fungus. Faro kept the cut fungus here to dry into a leathery, jerky-like food. Any characters eating the fungus in this way who have not succumbed to the fungus’s influence must make another Saving Throw against its effects immediately.
+
+**Traps:** The wooden chest is trapped with a dart trap that is triggered when it is opened. It has stats identical to the wyvern arrow trap. 
+
+   The chest appears empty when first opened. However, the chest has a false bottom. A [[[Perception]]] check (DC 15) will reveal the false bottom. Attempting to lift the false bottom will set off a sound burst trap.
+
+##purple|**WYVERN ARROW TRAP (CR 6)**##
+**Type** mechanical; [[[Perception]]] DC 20; [[[Disable Device]]] DC 20
+##purple|**EFFECTS**##
+**Trigger** location; **Reset** none
+**Effect** Atk +15 ranged (1d6 plus [[[wyvern poison]]]/×3)
+
+##purple|**SOUND BURST TRAP (CR 3)**##
+**Type** magic; [[[Perception]]] DC 27;  [[[Disable Device]]] DC 27
+##purple|**EFFECTS**##
+**Trigger** location; **Reset** none
+**Effect** spell effect ([[[sound burst]]], 1d8 sonic damage plus stunned for 1 round. F-DC 13 negates stun)
+
+**Treasure:** Inside the false bottom of the chest are a bag of 15 masterwork sling bullets and a [[[cloak of resistance +1]]]. 
+
+##purple|**11. Fungal Cavern (CR 7) [B]**##
+//This large cavern is shaped like a crescent moon. As you enter it, you hear the sound of flowing water. It is noticeably cooler in this cavern.//
+
+//At the bottom of the cavern floor, directly beneath the hole to the room above, is a shattered wooden bed built for a halfling and a shattered armoire full of small sized clothing.//
+
+//The fungus is thicker here than in any other part of the Pit. Huge trees of the glowing stalks, stretching from ceiling to floor, restrict your movement slightly.//
+
+//Part of an underground river carves out a section of this cavern.//
+ 
+This cavern is 15 feet below room 8. The stalks of fungus growing down from room 8 are easily climbable, almost like a ladder. 
+
+   The river in this room is connected to room 12. Room 12 is upstream, however, so it is a DC 15 [[[Athletics]]] check to move from the fungal cavern to room 12. The journey, however, is through a section of the river that is completely underground; characters will either need the ability to breathe underwater or hold their breath for 1,000 ft. of river. 
+
+**Creatures:** At the other end of the room is Faro, who has since become a mutated fungal-slave. He has lived these past months formed into the mindrot fungus, too bloated to move. He is extremely paranoid, living in constant fear of his former party. Faro, in this state, believes the player characters to be the other members of the Companions. 
+
+   As characters move through the cavern and around its natural bend, read or paraphrase the following:
+
+//As you round the cavern, a monstrous sight appears before your eyes. The columns of fungus thicken and suspend a bloated figure, like a spider in the middle of a dripping, glowing web.//
+   
+//The figure is corpulent, overlaid with several flaps of skin. Unnatural growths and pseudopods project from its body. Thickened tissues, slightly glowing, ripple away in undulating masses.//
+ 
+//As you approach, a multi-tonal, creaking voice issues from somewhere within the mutated flesh. It says,   ‘They have come…for us at last. You won’t get us. You won’t get us.’//
+
+It is possible to parlay with Faro - at least for a limited time. A DC 25 [[[Diplomacy]] check is needed to convince Faro that, indeed, the characters are not the Companions of Castledeep. If this is accomplished, Faro will tell the tale of the Companions from his perspective- how they cleared the trolls, how they set up a hold in the Pit, how the others eventually turned against him, how Sir Jadus attacked Bradigant, and how they each retreated to their own parts of the caverns. Faro has not heard anything from the other Companions for a long time (though he is not sure how long, as his sense of time is greatly distorted). 
+
+   Faro remembers that his name is ‘Faro Candlewax’ but refers to himself in the plural because of his fusion with the fungus. 
+
+**[[[MINDROT FUNGUS-SLAVE]]] (CR 7)**
+**HP** 168
+
+**Treasure:** If searched, the mindrot fungus-slave still has a [[[set of pipes of haunting]]] within his folds.
