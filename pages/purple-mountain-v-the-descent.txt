@@ -340,3 +340,144 @@ It is possible to parlay with Faro - at least for a limited time. A DC 25 [[[Dip
 **HP** 168
 
 **Treasure:** If searched, the mindrot fungus-slave still has a [[[set of pipes of haunting]]] within his folds.
+
+##purple|**12. Underground River [A]**##
+//The sound of swiftly rushing water fills this cavern, whose vaulted ceiling can only be glimpsed because of the glittering green fungus clinging to it. The west side of the cavern has an underground river flowing through it.//
+
+//This cavern has a semicircular shape, carved by the river. The bank of the river has several barrels, a bucket and rope, and a dressing screen standing on its sandy shore.//
+ 
+//At the north end of the room, a large stone door with flowing Elven script stands cut into the cavern wall. This underground river provided fresh water to the Companions when they dwelt here. The water of the river is potable. It occasionally has some blind crawdads, but provides little real fishing.//
+
+Empty barrels used to transport the water to other sections of the cavern stand here, waiting to be filled. The water is very cold, clear and pure. A bucket and rope used for this purpose are also nearby. The dressing screen here provided some modesty for those bathing here. 
+
+   The river here flows between this room and room 11. Since room 11 is downstream, it is a fairly easy swim to room 11, though GMs might call for [[[Athletics]]] check for very encumbered characters. However, it is through a section of the river that is completely underground; characters will either need the ability to breathe underwater or hold their breath for 1,000 ft. of river. 
+
+   The door at the north side of the cavern has the following text written in Elvish: “Speak the name of my best friend to enter here.”
+
+   Inform the characters who speak Elvish that the term “best friend” here has no perfect translation into Common. Perhaps another way to say it is “boon companion” or “beloved friend.” 
+
+   The north door is the door into Alora’s personal chambers (room 13). The door actually has no true password. Alora has no true friends amongst the Companions, even in the days before the mindrot fungus.   The correct answer to this question is to merely stay silent.  
+
+   If a character standing in front of the door says ANYTHING whatsoever, the door locks itself. The door may be opened with a [[[Disable Device]]] (DC 35) check. If nothing is said in front of the door for one minute, the door will unlock again. 
+
+   If GMs desire, they may increase the difficulty of this dungeon by bringing wandering monsters from other levels by way of the river. Aquatic creatures could lurk in the river, waiting for thirsty adventurers to come close before striking.  Table
+
+#purple|**13. Alora’s Sitting Room [A]**##
+//This rounded cavernous room is positively lined with spiraled, unlit candles, though the ever-present glowing fungus is here as well. A mandala is worked into the floor with silver in the center of the room. Around this piece of magical art are several chairs of cherry wood lined with red velvet. Along the walls are delicate bookshelves full of bound tomes and codices.//
+
+This is where Alora would entertain the other members of the Companions during those rare times they would come to visit her. 
+
+   There are delicately spiraled candles mounted on silver candleholders along the wall. They are beautiful but unremarkable.
+
+   The mandala in the center of the room has Elvish script flowing around it which says, “There is nothing that cannot be done.” If read aloud (in Elvish), all those standing within the circle will be teleported to room 14. 
+
+**Treasure:** The books on the bookshelves along the walls are all in Elvish. They are all philosophical Elvish works dealing with rational and ethical egoism as well as laissez-faire economic theories. To the right buyer, they may be worth 200 gp for the lot, but are fairly dry reading. 
+
+##purple|**14. Outer Sanctum (CR 5) [A]**##
+//With a flash of light, you appear inside an identical mandala in a U shaped room. At the other end of the room, another mandala with a different pattern is inscribed in gold in the floor.//
+
+//On the west wall there is an alcove in the stone wall that contain several scrolls.//
+
+//In the center of the room is a silver and gold circle, from which a tree is sprouting directly from the stone floor. The tree has many branches which crowd around the cavern ceiling, but the central trunk disappears back into an identical looking circle at the top of the cavern.//
+
+//Below the branches of the tree is a statue constructed of hundreds of metal masks welded together. The statue has its hands raised above its head in a joyful gesture, as if stepping free into the light of day for the first time.//
+
+This entire room is under an [[[antimagic field]]] that suppresses spells from divine spellcasters. Other spellcasters may use spells as normal here. Any divine spellcasters that enter this space immediately feel a loss of connection with their power source. With the exception of other spellcasters, the [[[antimagic field]]] functions normally, including robbing creatures of supernatural or spell-like abilities (even for other magic-users). The field may be shut off by shattering the carving in room 15.  
+
+   This room is where Alora did most of her magical experimenting. The mandala at the south end of the room teleports all those standing on it between this room and room 13, if they say the appropriate command word. The mandala at the north end of the room will teleport all those standing on it between this room and room 16, with the appropriate command word. The command words for both of these teleportation circles are inscribed in Elvish around the respective mandalas. The command word for the southern mandala is, “There is nothing that cannot be done.” The command word for the northern mandala is, “Stars ascend.” There are no other exits or entrances to this room; this room is sealed off from the rest of the Pit.
+
+   The tree in the center of the room is being teleported from a distant forest. The roots and roof of the tree are in that forest - the trunk and some of the branches are within this room. The teleportation circles that hold the tree cannot be utilized by the players; if the players climb the tree, the teleportation circle in the ceiling is large enough only to allow the trunk through. If the tree is cut down, the teleportation circles close. 
+
+   If the players examine the alcove or search for secret doors (Perception 20), there is a hidden room behind the alcove, room 15. 
+
+**Creatures:** The statue in the center of the room is a mask golem. This golem is in stasis until he hears any non-Elvish language being spoken within the room or until it is attacked. It stands unmoving, eyes closed, until such disturbance occurs. If the characters speak aloud in any language except Elvish, it awakens and immediately attacks them. 
+
+**[[[MASK GOLEM]]] (CR 4)**
+**HP** 42
+
+**Treasure:** The mask golem is constructed of mostly iron masks, though several are gilded with gold or silver, worth a total of 2,000 gp. Furthermore, a sapphire worth 500 gp is set in the golem’s forehead.  
+
+   The following scrolls are in the alcove of the west wall: [[[scroll of vanish]]], [[[scroll of magic mouth]]], [[[scroll of phantom trap]]], [[[scroll of erase]]], and one scroll labeled (in Common) “Alora’s Magical Secrets.” 
+
+**Trap:** The scroll of “secrets” is a trap, placed by Alora to thwart her rival Salfir. The only thing the scroll contains are explosive runes. Reading this scroll activates the [[[explosive runes]]]. If the exploding runes goes off before the golem is awoken, its destructive blast will both harm the golem and awaken it. 
+
+##purple|**15. Meditation Chamber [A]**##
+//This is a tiny room, about 8’ by 8’, which is comfortably decorated with unlit butter candles and tapestries of abstract art. The smell of incense is strong here, though none burns at the moment. A woven straw mat sits on the floor in front of a statue of a meditating elf monk carved from a stalagmite.//
+
+//Text runs at the base of the statue that reads: “There is nothing worthy of obedience other than your will, and nothing worthy of worship besides your own soul.”//
+ 
+This room is also affected by the [[[antimagic field]]] of room 14. 
+
+   This room is where Alora would retreat to meditate and center herself. Alora was a staunch anti-deist (acknowledging the existence of gods but advocating denying them worship) and this room is the closest thing to a religious altar she came to. 
+
+   The stalagmite statue here is Alora’s own work, laden with powerful spells that robs divine spellcasters of their powers. A successful [[[Spellcraft]]] check (DC 16) shows that the [[[antimagic field]]] is centered on this statue. Clerics and other divine spellcasters feel an unpleasant queasy sensation when they touch the statue. 
+
+   The [[[antimagic field]]] will be destroyed if the statue suffers 5 hp of harm. The statue is made of stone (hardness 8; hp 15/inch of thickness). If the characters try to move the statue, it requires breaking or removing it from the stalagmite base, which also deactivates the [[[antimagic field]]]. 
+
+   With a [[[Knowledge]]] (religion) check (DC 15), a character may identify the statue as the ancient elf monk and philosopher Arn Dyna who advocated a demi-humanist philosophy. He said that gods were merely more powerful entities than the demi-humans and, even as demihumans did not “deserve” worship from animals, neither did gods “deserve” worship from demi-humans. He advocated personal achievement and universal ethics over dogma. 
+ 
+##purple|**16. Inner Sanctum (CR 6) [A]**##
+//In a flash, you are transported to an identical mandala in a nook off of a medium sized cavern. An awful smell fills the room. The main chamber of the cavern is circular with a vaulted, dome-like roof. In the center of this floor is an elaborate circle of magic inscriptions. A few pieces of wooden furniture stand about the middle of this room. Several smaller nooks branch off from the main chamber. In the north-west nook, you see a vat of stinking, solid fat. In the north nook, a picture of a unicorn made of stained glass hangs from the ceiling. In the eastern nook, there is a canopy bed built into an alcove. In the southern nook, two featureless waxen statues stand guard. Hundreds of inconsistently burned little candles sit in crannies in the wall, some tall spirals and some down to little nubs.//
+
+These were Alora’s personal chambers, where she spent most of her time. 
+
+   The central chamber was carved out by Alora. Some of the mindrot fungus can be found here, having regrown from its initial culling. The illumination it provides here is only a twinkling of green luminescence. Only characters with low-light vision can see comfortably here. In the center of the room is a permanent [[[magic circle against outsiders]]] turned inward. It may be used by magic users who wish to cast [[[planar binding]]] and related spells. It is a DC 23 [[[Knowledge]]] (arcana) check to correctly identify the purpose and powers of this circle. 
+
+Various pieces of elegant wooden furniture occupy this area. Three high stiff-backed chairs, one side table, a footstool, and an empty lectern are found here. 
+
+This mandala is the only entrance or exit from this room. By speaking the password (“Stars ascend” in Elvish) inside the mandala, the character is teleported to the identical mandala in room 14. 
+
+   There is a vat of cooled tallow here. Unheated, the tallow is thick, solid, and stinking. The vat is raised slightly, allowing a fire to be built under it. If the characters do so, the tallow will become liquid and viscous (and even more pungent) and can be used in all crafts related to [[[Profession]]] (chandler) or to create additional wax golems, as the wax has already been treated with the appropriate dyes and unguents. 
+
+   In this alcove, a stained glass picture of a unicorn is hung by a silver chain. It is a beautiful piece of art, but its delicate nature makes it very hard to transport. Suffering even 1hp of damage will cause the picture to shatter. This nook contains Alora’s canopy bed. The bed is decorated with silver and green silken curtains and the mattress is stuffed with goose down. Concealed under the mattress is the body of Alora; anybody lying in the bed feels the long uncomfortable lump of her body. A [[[Perception]]] (DC 14) check of the area will reveal Alora’s body under the mattress. The characters are particularly drawn to that area because of the awful smell coming from her corpse. 
+
+   If Alora’s body is found, the corpse is much decomposed. Her moldering violet robes conceal her [[[spellbook]]]. She clutches a broken gem in her hand. 
+
+   This nook contains the two non-sentient wax golems who stand guard over the area. They will attack as soon as they hear a non-Elvish language spoken. 
+
+**Creatures:** These chambers are currently occupied by two non-sentient wax golems who will attack any who speak a language other than Elvish. In addition, the chambers are occupied by a sentient wax golem who believes itself to be the real Alora da Na. 
+
+**3 [[[WAX GOLEM]]] (CR 3)
+**HP** 42
+
+Alora initially created a golem in her image as a decoy to threats from her companions (especially Salfir). However, the golem gained sentience one day and turned against its master, killing Alora and hiding her under her mattress. The golem truly believes itself to be the “real” Alora. However, it has none of the powers or abilities that the elf wizard had. 
+
+   The golem-Alora does not know the password to leave the room, and so is trapped here. There is a 65% chance of finding the golem-Alora “sleeping” in the bed of section E (the golem cannot actually sleep, but will feign it out of boredom), a 25% chance of finding the golem-Alora awake and sitting in the central chamber of A, and a 10% of finding the golem-Alora attempting to conjure a demon into the circle at the center of the room (because the golem lacks the capacity to actually cast magic, these attempts are fruitless). 
+
+  It is very difficult for someone to notice the inhuman qualities of the golem-Alora; the wizard knew her work well. However, careful observation of the golem can prompt a [[[Perception]]] check (DC 22) to notice a strange sheen and peculiar quality about the golem-Alora. Actually touching the skin of the golem will prompt a [[[Perception]] check (DC 12) to feel that her flesh is definitely not the flesh of a living creature. 
+
+When the PCs encounter the golem-Alora, it will confront them in the Elvish tongue and demand to know why they have intruded. The golem-Alora wishes to leave these chambers, but does not want to admit that it doesn’t know the password to the teleportation system. If it observes the players using the mandala to leave, it will follow in suit. The golem-Alora will make threats and utter curses against the PCs in an effort to force them to retreat, but does not want to actively engage them in a fair fight. It may attempt to kill players if left alone with one of them, or if it can gain some sort of advantage. The golem-Alora does not know many features of the dungeon, but does know the basic story of the Companions of Castledeep. The golem-Alora is legitimately afraid of an attack from Salfir and believes the other Companions to be allied against it. 
+
+**Treasure:** Alora’s spellbook has an etched silver plate cover and yellowish vellum pages. It is written in a strong hand in Elvish. The first several pages of the spellbook describe how each spell is a triumph of the elven spirit over the oppressive forces of religion and superstition. The spellbook contains the following spells: (1st level spells) [[[abundant ammunition]]], [[[unseen servant]]], [[[identify]]], [[[sleep]]], [[[moment of greatness]]], [[[negative reaction]]], [[[cause fear]]], [[[longshot]]], [[[expeditious retreat]]]. (2nd level spells) [[[obscure object]]], [[[communal protection from outsiders]]], [[[glitterdust]]], [[[web]]], [[[blood transcription]]], [[[bestow weapon proficiency]]], [[[command undead]]]. (3rd level spells) [[[explosive runes]]], [[[summon monster III]]], [[[arcane sight]]], [[[remote sense]]], [[[beast shape I]]], [[[shrink item]]], (4th level spells) [[[control summoned creature]]], [[[illusory wall]]] (5th level spells) [[[lesser planar binding]]].
+
+   The gem in Alora’s hand is the gem that served as a focus for Salfir’s [[[magic jar]]] spell (which ended when she stole the gem, see details for room 31). A [[[Spellcraft]]] check (DC 15) may identify the gem as an empty focus for this spell. The gem is worth 100 gp. 
+
+   The stained glass unicorn is a piece of fine art worth 100 gp.
+
+##purple|**17. Whispering Cavern [A]**##
+//A huge cavern opens before you, pockmarked with hundreds of little alcoves, all textured like sea coral. The glowing fungus forms columns here, like great tree trunks. As you enter, you hear the grit of your footsteps reverberated a dozen times across the chamber.//
+ 
+//This cavern has a curious natural acoustic feature: every sound within the chamber is echoed back, softly, dozens of times. Words uttered in a normal speaking voice are repeated back softly, as if whispered.//
+
+This room is merely a curiosity and devoid of “purpose.” Clever or malicious GMs may use this room as a feature to further the paranoia of characters in the grips of the mindrot fungus. The whispers that they hear could be markedly different from the whispers that their companions hear. A PC infected with mindrot might hear plots against his person, as well as veiled or specific threats. This might be misinterpreted as the cavern having specific magical effects, allowing them to hear into the minds of his “murderous” companions. A deceptive DM might further this belief by rolling some dice behind his screen or asking for fake dice rolls, which deepens the illusion that something magical is happening in this room. 
+
+##purple|**18. Shrine to Gerana  (CR 5) [A]**##
+//This small chamber has obviously worked stone on the ceiling and floor, making them ore smooth and square than the natural caverns in the rest of the Pit. White tapestries marked with anvils and broken chains. An altar and lectern stand at the back of the room. A whip sits on the lectern.//
+
+//Behind the lectern is a panel of worked, smooth stone with the words “Suffer no dishonor.  Submit to the lash gladly. In all things be lawful.”//
+ 
+//A silver embossed door branches off the west side of the room. This room is lit by the ubiquitous glowing green mushrooms.//
+
+This room is a shrine to [[[Gerana]]], the True Arbitress. A [[[Knowledge]]] (religion) or [[[Knowledge]]] (local) check will reveal the following information: (DC 10) The symbolism of this shrine shows that it is a shrine of [[[Gerana]]], the goddess of Justice, Valor, and Chivalry. The anvil is the forge upon which all good deeds are cast, and the broken shackles are freedom from chaos and disorder. Clerics and paladins of [[[Gerana]]] often serve as judge, jury and executioner for their local prefectures. 
+* **(DC 15)**  Gerana is a goddess of strict law and goodness. Adherents to Gerana often carry the goddess’s warhammer, which is used to intimidate criminals into a confession. However, Gerana strictly forbids the use of torture to elicit confession. 
+* **(DC 20)** Three of Gerana’s tenets are displayed on the wall. They find deceit to be one of the highest crimes; lying about your misdeeds often carries higher penalties than the misdeeds themselves. To this end, followers of Gerana often whip themselves to confess their crimes and be absolved of them. 
+
+Gerana, as a lawful good deity, asks her followers to be as just in their investigations as possible and eschew material compensation, as it could cloud their judgment. 
+
+   The carved stone panel on the wall behind the lectern is a different color and slightly raised from the rest of the wall. It conceals a secret door that leads to room 20, which can be found with a DC 15 [[[Perception]]] check. This door was not intended to truly be secret, but discreet. 
+
+   The button that will open the carved panel is behind one of the tapestries hanging on the walls. Adventurers looking behind the tapestries will automatically find this button. 
+
+   The altar is aspected towards law and goodness. Any character or appropriate alignment praying to [[[Gerana]]] in front of the altar will receive a [[[rally]]] (as per the spell; CL 20th). Any character of opposed to Gerana praying in front of the altar will receive a [[[bane]]] (as per the spell; CL 20th). 
+
+   The altar has a moderate magical aura of conjuration about it. Items placed on the altar for one round will be teleported to room 21. Only items that can fit on the altar (three feet long, foot and a half wide) will be teleported. Living creatures will not be teleported unless they are completely enclosed in inanimate material. Therefore, a halfling sitting on the table will not be affected, but a halfling sitting in a barrel will be.
