@@ -117,7 +117,7 @@ A large part of level 5 is exploring the dungeon in a much different way than no
 -----
 ++ ##purple|Dungeon Layout##
 The physical layout of Purple Mountain Level 5 is more complex than any level so far discovered in the mountain. The maps for this level are located on pages 41-44. To assist with the use of the maps, we’ve added a location marker [A], [B], [C], or [D] to each room entry so you can identify easily which map the room appears in.
-
+-----
 ##purple|**1. Doors of the Pit [A]**##
 //A huge boulder, six feet in height and six feet wide and about three feet thick, is stuck into the mouth of the cave. Wind whistles through a small gap (about a foot wide in diameter) between the boulder and the entrance. It looks just small enough for a halfling or gnome to squeeze through, if they suck in their stomach.//
 
@@ -126,7 +126,7 @@ The physical layout of Purple Mountain Level 5 is more complex than any level so
 This boulder was used first by the trolls and then coopted by the Companions to guard the pit. A Small or smaller character may squeeze through a gap between the boulder and the door. It requires a DC 16 [[[Sap]]] check to move the boulder enough for a Medium character to move through. With a lever, it’s a DC 11 [[[Sap]]] check.
 
    The text on the boulder was written to welcome other adventurers within the mountain to the hospitality of the Companions. 
-
+-----
 ##purple|**2. Opening Vault [A]**##
 //The room is spacious, though the generous twelve-foot ceiling is hindered somewhat by long, glowing mushrooms dripping down like luminescent green raindrops. Short, uglier purple mushrooms squat inside the opening of the door, releasing a horrible shriek as you pass them. The echoes of their shriek bounce off the walls.//
  
@@ -147,7 +147,7 @@ As the characters enter the room, the shrieker mushrooms that flank the entrance
    The wooden furniture here was intended for guests to use when they first entered. It consists of low benches, a cloak-stand, and a water barrel.  Much of the furniture was chipped or knocked over in the fight between the inquisitor and the rogue. A barrel of water remains undisturbed. The water within is potable, but stale. 
 
 **Development:** There are normally no monsters to be summoned by the shriekers, though GMs may stock the dungeon with additional monsters if they wish to increase the challenge of this level.
-
+-----
 #purple|**3. Feast Chamber [A]**##
 //This room is wide, but generally low ceilinged (seven feet on average), with the exception of a sort of chimney-like column cut into the stone near the back of the room. This back wall is blackened and covered in soot. Also near this back wall are a set of wooden cabinets.//
 
@@ -189,12 +189,12 @@ Faro Candlewax, the scout and craftsman of the Companions of Castledeep, kept a 
 //I, alone, shall stand vigilant against  -//
  
 In a splatter of ink, the diary ends there. Faro was interrupted by Sir Jadus’s attack against Bradigant and abandoned the diary in the chaos of the following few days.
-
+-----
 ##purple|**4. Cellar [A]**##
 //A small, unlit closet of stone branches off the dining hall. Three cut stone steps lead downward into a cramped, damp room. A few barrels and wooden boxes are stacked in the back corner of the room. It is otherwise empty.//
 
 The cellar is full of stale and spoiled rations and foodstuffs. There are three barrels of water and two of beer. The boxes contain moldy field mushrooms, a couple pieces of venison jerky and dried cooking herbs. There is an unopened bag of flour in the corner. 
-
+-----
 ##purple|**5. Garbage Pit (CR 5) [A/B]**##
 //The pit is dark and claustrophobic. The natural cavern is uneven, but the ceiling here is generally low, with stalactites jutting down dangrously. The floor is strangely wet, and each step causes a squelching sound. The smell is rank and wholly unpleasant.//
 
@@ -205,7 +205,7 @@ The “room” called the garbage pit is actually a huge cavern system beneath t
    The garbage pit has three openings up to the main dungeon: A) an obvious entrance up to room 3, B) an obvious entrance, covered with a grate (DC 20 [[[Sap]]] check to remove) up to room 23, and C) a hidden trapdoor in the ceiling up to room 34 that is designed to dump the unwary down into the garbage  pit, but can also be used in reverse. This trapdoor may be spotted with a [[[Perception]]] check (DC 25). 
 
 **Creatures:** Two gelatinous cubes make their home here and devour any garbage, food scraps or adventurers that are tossed down into it. The breakdown of this material has made the slime that covers the floor here. Because of the dark environment and sometimes close quarters, unwary adventurers might simply walk into a gelatinous cube as they explore this area. 
-
+-----
 ##purple|2 [[[GELATINOUS CUBE]]] (CR 3)##
 **HP** 50
 
@@ -222,8 +222,7 @@ The “room” called the garbage pit is actually a huge cavern system beneath t
 ||6||[[[Ring of feather falling]]]||
 
 Game Masters who wish to preserve the more traditional [[[Perception]]] check may simply state that the searching the area thoroughly requires a large time commitment (about three hours) and have the player’s roll a single [[[Perception]]] check (DC 30). If they succeed, they find 100% of all items listed above. For each increment of 5 that the player’s fail to meet the DC, they fail to find one item (beginning with the ring of feather falling and descending down the list).
-
-
+-----
 ##purple|**6. Trophy Room (CR 4) [A]**##
 //As you enter this room, a hideous horned skeleton – nearly twelve feet tall at the shoulder – leers at you. After half a moment, you realize that the skeleton is propped up like a trophy, inert, at the back of the room. At the feet of the skeleton is a huge crude iron mace, apparently once wielded by the creature.//
 
@@ -240,11 +239,10 @@ This room was a trophy room for the Companions, where they stored shared prizes 
 
 The mimic moved into the Pit after the Companions felled each other. He does not know what happened to them and has not heard any living creature stir here in quite some time. 
 
-   The space in front of the rack also has a [[[snare]]] spell cast upon it by Faro. All those wishing to inspect the weapon rack are subject to that spell. 
-The [[[snare]]] is actually attached to the battering ram. When triggered, in addition to the spell’s normal effects, the battering ram is pulled towards the character, dealing 2d6 damage. 
+   The space in front of the rack also has a [[[snare]]] spell cast upon it by Faro. All those wishing to inspect the weapon rack are subject to that spell. The [[[snare]]] is actually attached to the battering ram. When triggered, in addition to the spell’s normal effects, the battering ram is pulled towards the character, dealing 2d6 damage. 
 
 **Treasure:** The mace at the foot of the troll skeleton is a Large mace, which does 1d8 damage. The tapestry was given to the Companions by a baron for their service to his barony.  The ivory-headed battering ram is a piece of fine art, worth 200 gp.
-
+-----
 ##purple|**7. Faro’s Antechamber [A]**##
 //This room is completely choked with the glowing fungus. Though normally constrained to the ceiling, the fungal stalactites here form columns, from which sprout more little blossoms of mushrooms. The light here is quite bright and the air is quite thick.//
  
@@ -255,7 +253,7 @@ The [[[snare]]] is actually attached to the battering ram. When triggered, in ad
 Cultivated by Faro, the fungus was always thick in this chamber. Once Faro was absorbed into the fungus, it began to grow much faster. This room is a testament to how aggressive the fungus can be when properly fed and encouraged.
 
    If the characters investigate the furniture under the fungus, they notice it is designed for Small characters. A miniature version of a couch, table, a chess set and two chairs are found here. Characters may spend several minutes cutting and cleaning the fungus from the furniture and discover it to be in serviceable condition. 
-
+-----
 ##purple|**8. Faro’s Collapsed Bedchamber [A]**##
 //This rectangular room’s floor has collapsed in the center of the room. Looking down, you can tell that a much larger chamber has opened beneath this room. A thin lip of stone still remains around the room’s edges - perhaps 8 inches wide. Long columns of glowing fungus stretch from the ceiling down to floor below.//
 
@@ -268,7 +266,7 @@ This was once Faro’s bedchamber. He eventually grew too large and burrowed dow
   The cage in the back of the room has a small dead canary. This was once Faro’s pet, but once Faro was made into a fungal-slave, the bird starved to death.   
 
 It requires an [[[Acrobatics]]] check DC 15 for Medium characters to successfully negotiate the thin stone lip around the room to the door on the eastern wall or to investigate the cage. Small characters may do this without a check. Characters who fail fall the 15 feet down into room 11. 
-
+-----
 ##purple|**9. Workshop [A]**##
 //This smallish room contains several very low wooden workbenches, covered in dust. A variety of woodworking tools lay unused on the table. You also notice a wooden plate and utensils with uneaten cave-mushrooms on it. The mushrooms have taken root on the plate and have partially decomposed it.//
 
@@ -283,7 +281,7 @@ This was Faro’s workshop. It has tools appropriate for any [[[Profession]]] ch
    The broken carving on the ground was going to be a present to the rest of the Companions, but Faro—driven by the paranoia of the fungus—smashed it before it could be completed. 
 
 **Treasure:** The carvings of animals mounted on the walls are non-magical but lovely and could be sold for 25 gp each. There are six carvings total. 
-
+-----
 ##purple|**10. Storeroom (CR 6)**##
 //This low, small nook is packed with stacks of wood, barrels, and a large wooden chest.//
  
@@ -308,7 +306,7 @@ This is a very small room, obliging characters over than 4 feet tall to stoop or
 **Effect** spell effect ([[[sound burst]]], 1d8 sonic damage plus stunned for 1 round. F-DC 13 negates stun)
 
 **Treasure:** Inside the false bottom of the chest are a bag of 15 masterwork sling bullets and a [[[cloak of resistance +1]]]. 
-
+-----
 ##purple|**11. Fungal Cavern (CR 7) [B]**##
 //This large cavern is shaped like a crescent moon. As you enter it, you hear the sound of flowing water. It is noticeably cooler in this cavern.//
 
@@ -340,7 +338,7 @@ It is possible to parlay with Faro - at least for a limited time. A DC 25 [[[Dip
 **HP** 168
 
 **Treasure:** If searched, the mindrot fungus-slave still has a [[[set of pipes of haunting]]] within his folds.
-
+-----
 ##purple|**12. Underground River [A]**##
 //The sound of swiftly rushing water fills this cavern, whose vaulted ceiling can only be glimpsed because of the glittering green fungus clinging to it. The west side of the cavern has an underground river flowing through it.//
 
@@ -361,8 +359,8 @@ Empty barrels used to transport the water to other sections of the cavern stand 
    If a character standing in front of the door says ANYTHING whatsoever, the door locks itself. The door may be opened with a [[[Disable Device]]] (DC 35) check. If nothing is said in front of the door for one minute, the door will unlock again. 
 
    If GMs desire, they may increase the difficulty of this dungeon by bringing wandering monsters from other levels by way of the river. Aquatic creatures could lurk in the river, waiting for thirsty adventurers to come close before striking.  Table
-
-#purple|**13. Alora’s Sitting Room [A]**##
+-----
+##purple|**13. Alora’s Sitting Room [A]**##
 //This rounded cavernous room is positively lined with spiraled, unlit candles, though the ever-present glowing fungus is here as well. A mandala is worked into the floor with silver in the center of the room. Around this piece of magical art are several chairs of cherry wood lined with red velvet. Along the walls are delicate bookshelves full of bound tomes and codices.//
 
 This is where Alora would entertain the other members of the Companions during those rare times they would come to visit her. 
@@ -372,7 +370,7 @@ This is where Alora would entertain the other members of the Companions during t
    The mandala in the center of the room has Elvish script flowing around it which says, “There is nothing that cannot be done.” If read aloud (in Elvish), all those standing within the circle will be teleported to room 14. 
 
 **Treasure:** The books on the bookshelves along the walls are all in Elvish. They are all philosophical Elvish works dealing with rational and ethical egoism as well as laissez-faire economic theories. To the right buyer, they may be worth 200 gp for the lot, but are fairly dry reading. 
-
+-----
 ##purple|**14. Outer Sanctum (CR 5) [A]**##
 //With a flash of light, you appear inside an identical mandala in a U shaped room. At the other end of the room, another mandala with a different pattern is inscribed in gold in the floor.//
 
@@ -400,7 +398,7 @@ This entire room is under an [[[antimagic field]]] that suppresses spells from d
    The following scrolls are in the alcove of the west wall: [[[scroll of vanish]]], [[[scroll of magic mouth]]], [[[scroll of phantom trap]]], [[[scroll of erase]]], and one scroll labeled (in Common) “Alora’s Magical Secrets.” 
 
 **Trap:** The scroll of “secrets” is a trap, placed by Alora to thwart her rival Salfir. The only thing the scroll contains are explosive runes. Reading this scroll activates the [[[explosive runes]]]. If the exploding runes goes off before the golem is awoken, its destructive blast will both harm the golem and awaken it. 
-
+-----
 ##purple|**15. Meditation Chamber [A]**##
 //This is a tiny room, about 8’ by 8’, which is comfortably decorated with unlit butter candles and tapestries of abstract art. The smell of incense is strong here, though none burns at the moment. A woven straw mat sits on the floor in front of a statue of a meditating elf monk carved from a stalagmite.//
 
@@ -415,7 +413,7 @@ This room is also affected by the [[[antimagic field]]] of room 14.
    The [[[antimagic field]]] will be destroyed if the statue suffers 5 hp of harm. The statue is made of stone (hardness 8; hp 15/inch of thickness). If the characters try to move the statue, it requires breaking or removing it from the stalagmite base, which also deactivates the [[[antimagic field]]]. 
 
    With a [[[Knowledge]]] (religion) check (DC 15), a character may identify the statue as the ancient elf monk and philosopher Arn Dyna who advocated a demi-humanist philosophy. He said that gods were merely more powerful entities than the demi-humans and, even as demihumans did not “deserve” worship from animals, neither did gods “deserve” worship from demi-humans. He advocated personal achievement and universal ethics over dogma. 
- 
+-----
 ##purple|**16. Inner Sanctum (CR 6) [A]**##
 //In a flash, you are transported to an identical mandala in a nook off of a medium sized cavern. An awful smell fills the room. The main chamber of the cavern is circular with a vaulted, dome-like roof. In the center of this floor is an elaborate circle of magic inscriptions. A few pieces of wooden furniture stand about the middle of this room. Several smaller nooks branch off from the main chamber. In the north-west nook, you see a vat of stinking, solid fat. In the north nook, a picture of a unicorn made of stained glass hangs from the ceiling. In the eastern nook, there is a canopy bed built into an alcove. In the southern nook, two featureless waxen statues stand guard. Hundreds of inconsistently burned little candles sit in crannies in the wall, some tall spirals and some down to little nubs.//
 
@@ -453,14 +451,14 @@ When the PCs encounter the golem-Alora, it will confront them in the Elvish tong
    The gem in Alora’s hand is the gem that served as a focus for Salfir’s [[[magic jar]]] spell (which ended when she stole the gem, see details for room 31). A [[[Spellcraft]]] check (DC 15) may identify the gem as an empty focus for this spell. The gem is worth 100 gp. 
 
    The stained glass unicorn is a piece of fine art worth 100 gp.
-
+-----
 ##purple|**17. Whispering Cavern [A]**##
 //A huge cavern opens before you, pockmarked with hundreds of little alcoves, all textured like sea coral. The glowing fungus forms columns here, like great tree trunks. As you enter, you hear the grit of your footsteps reverberated a dozen times across the chamber.//
  
 //This cavern has a curious natural acoustic feature: every sound within the chamber is echoed back, softly, dozens of times. Words uttered in a normal speaking voice are repeated back softly, as if whispered.//
 
 This room is merely a curiosity and devoid of “purpose.” Clever or malicious GMs may use this room as a feature to further the paranoia of characters in the grips of the mindrot fungus. The whispers that they hear could be markedly different from the whispers that their companions hear. A PC infected with mindrot might hear plots against his person, as well as veiled or specific threats. This might be misinterpreted as the cavern having specific magical effects, allowing them to hear into the minds of his “murderous” companions. A deceptive DM might further this belief by rolling some dice behind his screen or asking for fake dice rolls, which deepens the illusion that something magical is happening in this room. 
-
+-----
 ##purple|**18. Shrine to Gerana  (CR 5) [A]**##
 //This small chamber has obviously worked stone on the ceiling and floor, making them ore smooth and square than the natural caverns in the rest of the Pit. White tapestries marked with anvils and broken chains. An altar and lectern stand at the back of the room. A whip sits on the lectern.//
 
