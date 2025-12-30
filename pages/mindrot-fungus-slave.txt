@@ -1,0 +1,34 @@
+title:Mindrot Fungus Slave
+**Faro the Mindrot Fungus-Slave**
+//This humanoid/plant hybrid is all that remains of the adventurer that was once known as Faro Candlewax. He is one of the few remaining members of his adventuring party that retains some memory of his previous existence.//
+
+**MINDROT FUNGUS-SLAVE (CR 7)**
+Huge [[[plant]]]
+**Init** 9; **Senses** blindsight 60 ft.; **Notice** 32
+##purple|__DEFENSE __##
+**AC** 1, flat-footed 1 
+(-5 Dex, -4 size)
+**HP** 138 (12d8+84)
+**Fort** +14, **Ref** +1, **Will** +5
+**Defensive Abilities** plant traits
+##purple|__OFFENSE__##
+**Speed** 0 ft.
+**Melee** 3 tentacles +15 (2d6+7 plus grab and pull)  
+**Space** 15 ft.; **Reach** 150 ft. 
+**Special Attacks** [[[constrict]]] (1d6+10), [[[pull]]] (tentacle, 5 ft.), [[[strangle]]], tentacles 
+##purple|__STATISTICS__##
+Str 25, Dex 1, Con 23, Int 7, Wis 12, Cha 10 
+Base Atk +9; CMB +15 (+19 grapple); CMD 24 (can’t 
+be tripped)
+Feats Improved Initiative, Lightning Reflexes, Power At
+tack, Skill Focus (Perception), Toughness, Weapon Focus 
+(tentacle)
+Skills: Perception +22 
+Languages: Common, Halfling, Sylvan
+SPECIAL ABILTIES
+Tentacles (Ex) The fungus-slave can control any of the 
+fungus columns in the entire cavern, giving him an 
+enormous reach. The fungus-slave’s tentacles are pri
+mary attacks that deal bludgeoning damage. When the 
+fungus-slave grapples a foe with its tentacles, the fungus
+slave does not gain the grappled condition.
