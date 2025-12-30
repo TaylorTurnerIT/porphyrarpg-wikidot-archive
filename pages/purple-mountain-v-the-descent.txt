@@ -769,3 +769,168 @@ Evango has dwelt here for the past few months, surviving off the blind fish that
 
 **Treasure:** The dragon sits on a small hoard of treasure, lightly buried under sand. All precious goods that the dragon could harvest from Salfir’s quarters and Salfir’s body are piled beneath him on an island constructed with his desert thirst power. These goods consist of about 103 gp in coins from various lands, a silver shortsword, a [[[potion of endure environment]]], and the [[[gemseed of the oasis]]] in an oiled leather bag. 
 -----
+##purple|**34. Trapped Corridor (CR 3) [A]**##
+//The passageway here has a low ceiling covered in the glowing fungus and a sandy floor.//
+
+**Traps:** This U-shaped passage contains a camouflaged pit trap. If the PCs have not gotten into the habit of checking the corridors of the dungeon, they will blunder into it. 
+
+   This trap will drop adventurers into room 5. 
+
+##purple|**CAMOUFLAGED PIT TRAP (CR 3)**##
+**Type** mechanical; [[[Perception]]] DC 25; [[[Disable Device]]] DC 20
+##purple|**EFFECTS**##
+**Trigger** location; **Reset** manual
+**Effect** 30-ft.-deep pit (3d6 falling damage); DC 20 Reflex avoids; multiple targets (all targets in a 10-ft.-square area)
+-----
+##purple|**35. A False Door? [A]**##
+//Along this cavern passage, an iron door stands fitted into the stone wall//
+
+This door nominally leads to the quarters of Bradigant Battleroarer. However, Bradigant has placed her quarters deeper within the Pit than any other Companion. The passage to Bradigant’s quarters is only accessible by way of an elevator room (room 36) behind this door, which is attached to room 37 and not this door when first encountered. 
+
+To summon room 36, a button hidden in the rocky face of the corridor near the door must be pressed. The button is practically indistinguishable from the wall, and necessitates a [[[Perception]]] check (DC 25) to find if the players are actively searching for such a switch. When the PCs press this switch, they hear a distant grinding noise followed by a soft “thump” as the room moves into position. The iron door may now be opened safely. 
+
+   The mechanism of the door cannot be opened without room 36 connecting to it. A [[[Disable Device]]] (DC 14) check will reveal the door is not locked, but the mechanism to open it is missing. If the iron door is broken, the PCs find a vertical shaft that drops 100’ down. The shaft terminates on what is the other side of the ceiling of room 36. Characters trapped in the shaft when room 36 moves up into position to adjoin room 35 take 10d8 crushing damage unless door to room 35 is open, in which case they may leap into room 25 with a Reflex save (DC 14). 
+-----
+##purple|**36. The Elevator Room (CR 7) [A/C]**##
+//Though the ceiling remains rough and full of the illuminating fungus, the walls and floors of this rectangular room are smooth and polished. An iron door sits on the far eastern wall. The room is about 20’ wide and 25’ long.//
+
+//There are three levers in this room: one near the door on the east wall, one on the south wall and one on the north wall.//
+
+Bradigant, when she sealed herself within her quarters, layered several traps in this room to deter the other Companions. This is a sliding room which moves between room 35 and 37. The door on the east wall opens onto solid stone if this room is not adjoining room 37. The stone is solid for the next several miles, and destroying the stone wall could jam the elevator mechanism that causes this room to rise and fall.
+
+**Traps:** There is a covered camouflage pit trap in the center of the room. Around the edge of the pit is a 5’ lip.  The trap is 10’ wide, 15’ long and 30’ deep. The west wall of the pit has handholds etched into its west wall allowing easy entry and exit from the pit, once it is uncovered. 
+
+##purple|**CAMOUFLAGED PIT TRAP (CR 3)**##
+**Type** mechanical; [[[Perception]]] DC 25; [[[Disable Device]]] DC 20
+##purple|**EFFECTS**##
+**Trigger** location; **Reset** manual
+**Effect** 30-ft.-deep pit (3d6 falling damage); DC 20 Reflex avoids; multiple targets (all targets in a 10-ft.-square area)
+
+The three levers are red herrings. Pulling the lever on the north wall activates an electricity arc trap that originates on the south wall (near the other lever) and arcs from north to south, attacking both the person who pulled the lever as well as anybody near the lever on the south wall. Pulling the lever on the south wall activates a [[[fireball]]] trap, with a 20’ burst originating at the north wall, which reaches both sides of the room. Players with the trapfinding class feature who investigate the levers for traps and succeed on their [[[Perception]]] checks may notice the trapping mechanisms, but can also tell levers nearest them are not connected to them. Both the [[[fireball]]] and electricity arc trap reset themselves after five rounds. The lever on the east wall near the door does nothing.
+
+##purple|**ELECTRICITY ARC TRAP (CR 5)**##
+**Type** mechanical; [[[Perception]]] DC 25; [[[Disable Device]]] DC 20
+##purple|**EFFECTS**##
+**Trigger** touch; **Reset** 5 rounds
+**Effect** electricity arc (4d6 electricity damage, R-DC 20 save for half damage); multiple targets (all targets in a 30-ft. line)
+
+##purple|**FIREBALL TRAP (CR 6)**##
+**Type** magic; [[[Perception]]] DC 28; [[[Disable Device]]] DC 28
+##purple|**EFFECTS**##
+**Trigger** proximity (alarm); **Reset** 5 rounds
+**Effect** spell effect ([[[fireball]]], 6d6 fire damage, R-DC 14 save for half damage); multiple targets (all targets in a 20-ft.-radius burst)
+
+Suffering damage from either the electricity arc or the fireball trap could cause the characters to step backwards in pain, perhaps stumbling into either pit trap. Have each damaged character make a Fortitude save (DC 24). If they fail, the character is knocked into the pit. 
+
+   Inside the pit is a secret switch, which can be found with a [[[Perception]]] check (DC 15). By activating this switch, this room slides from room 35 to room 37. Both doors in this room slam shut during the transit, if they are not already closed. The characters hear a grinding noise and have a vague sense of vibration, followed by a soft “thump” as the room reaches the other side. 
+-----
+##purple|**37. Mine Entrance [C]**##
+//This room is unlit. A craggy, gravel-strewn floor spreads before you for about 15’ and then sharply declines, sloping down into darkness.//
+
+//There are a few stone tools littering the floor here: a stone axe, stone spade, and stone mattock lay scattered about. An empty wooden cart lies on its side.//
+
+//You notice that the walls of this cavern are deeply scarred. This place was obviously being mined. The area is fairly stripped.//
+ 
+//An iron door sits in the northern wall. It has the likeness of a dwarf in the center of it. Its open mouth appears to be a keyhole.//
+
+The stone tools here are not ancient. They were made by Bradigant in the past year to aid her mining of the magnetized ore found in this mine. They are still sharp and serviceable. 
+
+   The iron door actually is a mechanism to call room 39, an elevator room. It appears to be locked when checked, and its mechanisms will not allow it to open while room 39 is not in position. If the door is broken, they find a 100’ vertical shaft that terminates in a stone ceiling, which is the underside of room 39. If the key from room 42 is inserted into the keyhole, a rumbling sound is heard as the elevator room moves into place. The door may then be opened, leading to room 39. 
+
+   If the iron key is used on the door when room 39 is adjoining to this room, the elevator room will be dismissed and retract. This will reset the iron door to its inoperable state. 
+
+   There is a secret door in the stone of the south wall that leads to room 38. It is a [[[Perception]]] check (DC 15) to find this room - it is not particularly well hidden; Bradigant actually wanted the others to find this room and fall victim to the traps inside of it. 
+
+  The floor begins sloping towards room 39, but it is not a dangerous descent. 
+-----
+##purple|**38. Hallway of Doom (CR 7)**##
+//A hallway dimly lit by fungus stretches out about 50’ in front of you. The ceiling here is shallow, only about 6’ high. A lever protrudes from a wall nearby, to the left of the entrance. At the end of the hallway, an open doorway reveals an unlit room that seems to be only about 10’ by 10’. On the back wall of this small room, you can see by the dim illumination from the hallway, a carven dwarf head looms out of the wall.//
+
+**Traps:** There are several hazards in this room. About 10’ into the hallway, there is a camouflaged pit trap. This pit is 10’ long, 10’ wide (taking up the entire breadth of the hallway) and 30’ deep. There is about a foot of water at the bottom of his pit. 
+
+##purple|**CAMOUFLAGED PIT TRAP (CR 3)**##
+**Type** mechanical; [[[Perception]]] DC 25; [[[Disable Device]]] DC 20
+##purple|**EFFECTS**##
+**Trigger** location; **Reset** manual
+**Effect** 30-ft.-deep pit (3d6 falling damage); R-DC 20 avoids; multiple targets (all targets in a 10-ft.-square area)
+
+   Immediately past the pit trap, however, is a [[[wall of force]]] (CL 9th). Characters who attempt to leap the pit trap will smash into the invisible wall fall backwards, activating the camouflaged pit trap. PCs who throw things across the pit will notice them bouncing off the invisible [[[wall of force]]]. Treat the wall of force as an invisible object for the purposes of noticing it; a [[[Perception]]] (DC 40) check will allow the PCs to spot the wall, and [[[glitterdust]]] will outline it.  
+
+   If the lever is pulled, a voice booms out from the stone dwarf head in the room at the end of the hall. The statue asks the following riddle: 
+
+//“My house is not quiet, yet I am not loud
+I am swifter and stronger
+Yet my house shall live longer
+Though I might rest, my house ever runs
+Should I leave it, I would surely die
+Name me and my house.”//
+
+The correct answer is: a fish in a river. If the riddle is correctly answered aloud by the players, the head will say “correct,” and fall silent. The invisible wall will then disappear, allowing characters to leap over the pit trap. 
+
+   If the riddle is answered incorrectly, the statue at the back of the hall casts [[[summon monster v]]], which teleports 3 Medium air elementals near the PCs. The summon monster spell is cast each time an incorrect answer is given. 
+
+##purple|**Purple Duck Note:** GMs have different preferences when it comes riddles in dungeons. Some GMs prefer the players to work out the riddle on their own, without access to their character’s abilities. Other GMs wish to give some manner of bonus to particularly intelligent or wise characters. After all, the fighter gains a tangible in-game benefit for his enormous physical scores; how is a riddle a particularly different challenge?## 
+
+##purple|There are a variety of techniques to try and balance the disparity of in-character vs. out-of-character puzzle solving: perhaps characters gain a variety of clues based on their Intelligence modifiers, perhaps characters with higher Intelligence scores may get a “do-over” with wrong answer. Whatever your personal preference, we recommend you not allow players to convince you to reduce riddles to a pure “roll and guess the correct answers” scenario. You should not let the dice give your players knowledge that allows them to bypass the riddle puzzle.##
+
+**SUMMONED [[[air-elemental-medium|ELEMENTALS]]] (CR 6)**
+**HP** 30
+
+**Creatures:** As soon as a character enters the room at the end of the hall, a gray ooze drops on them from above. 
+
+**[[[gray-ooze|OOZE, GRAY]]] (CR 4)**
+**HP** 50
+
+The ooze hides in the ceiling, above the line of sight of the PCs. Even when they get to the small room, the ooze’s transparency makes it difficult to spot ([[[Perception]]] DC 15). 
+
+   Except for the ooze, the room at the end of the hall is entirely unremarkable. The dwarf statue is firmly attached to the back wall; it is the source of the wall of force and summon monster traps. This hallway is, in essence, purely a dangerous decoy. 
+-----
+##purple|**39. Bradigant’s Room [C]**##
+//Though made of the same stone as the rest of this dungeon, the stone of this room is meticulously carved and smoothed, to an almost perfect square. A few, very small droplets of glowing fungus have begun to grow on the ceiling here. They offer almost no illumination, but twinkle like stars on the ceiling.//
+ 
+//There is a lever on the south wall, near the entrance.//
+
+//In the center of the room, a small dais is raised. On top of the dais is a bronze brazier, filled with unlit coals.//
+
+//A cloudy mirror hangs on the north wall.//
+
+//A thin disc of wood hangs on the east wall. Several darts protrude from the disc, onto which is chalked several rings and demarcations of points.//
+
+//A stone platform, on top of which a mattress is laid, runs parallel with the east wall. Rough bedding materials cover the mattress. A trunk sits at the foot of the stone platform.//
+
+//A low wooden altar with a dozen almost shapeless humanoid statues of various sizes sits in the northwest corner of the room.//
+
+This room is an elevator room. When the door in room 37 is closed and locked, this room retreats up into a recess inside the mountain. When the door in room 37 is unlocked with the appropriate key (found in room 42), this room will descend and become adjacent to room 37. If this room retracted, the lever near the door will bring the room adjacent to room 37. If the room is already adjacent to room 37, the lever will not function. 
+
+  The brazier on the dais may be lit for light and warmth. It has no special purpose. 
+
+   The mirror on the north wall is a poor quality mirror, though mirrors of a significant quality or value are difficult to find in this region. Bradigant was happy to have a mirror in which to gaze at herself and observe her disguises, when they were necessary. 
+
+   The disc and darts on the east wall are merely a simple, homemade game of darts. 
+
+   The altar is to Bradigant’s ancestors. The size of the statue indicates their importance to her family line: the greatest and most famous ancestors are represented by larger, fatter statues. The lack of detail on the statues is done out of respect. It is good to have them serve as a remembrance, but would be disrespectful to render them in full detail as if they were alive today. 
+
+   This room is dark. 
+
+**Treasure:** The trunk at the foot of the bed is full of clothes and a pair of yellow leather boots, all dwarf-sized. In addition, there are seven bottles of oil of beardgrowth, which is a yellowish, spicy-smelling potion. 
+
+   The oil of beardgrowth is a strange alchemical concoction developed by Bradigant herself. Any mammalian humanoid creature who rubs the oil on their skin will vigorously grow long hair from that area of skin. Bradigant used this oil to masquerade as a male dwarf at times. Use of the oil of beardgrowth will add +2 to a character’s [[[Deception]]] checks if the subject of their disguise has longer hair or beard than the character using the oil. The hair growth lasts 1 hour and would cost 15 gp from an alchemist shop.
+
+   There is a secret alcove on the north wall of the room which requires a [[[Perception]]] (DC 29) check to find and open. It is a small alcove, only 4’ high. Inside the alcove rest all of Bradigant’s possessions: loaded game dice of superior quality, a puzzle box game (empty, DC 20 [[[Disable Device]]] to open), a portable alchemists lab, two oils of ironbeard, a crowbar, one use of woundweal herb, an hourglass (one hour), simple invisible ink, 150 feet of hemp rope, a grappling hook, twelve torches, one everburning torch, six scroll cases with blank scrolls, and masterwork thieves’ tools. 
+
+   The oil of ironbeard is another invention of Bradigant’s, which has gained some popularity with other dwarves. When rubbed into hair (such as a dwarf’s thick beard), the follicles stiffen and become nearly unbreakable. If the hair falls over at least 50% of the character’s body, the character gains a +4 armor bonus to AC. The effect lasts for 1 hour and each use would cost 50 gp.
+-----
+##purple|**40. Shallow Mine [C]**##
+//The steep incline descends for about 150 yards. The ceiling is very low here, making it difficult for taller adventurers to walk upright.//
+
+ 
+//As the incline evens out, several low, haphazardly twisting in-roads are chipped into the stone of the cavern. None of them progress very deeply. Wooden torch-holders are jammed into the ground here and there. Some of them hold mostly burnt torches.//
+
+//The face of the stone on the ceiling and walls here is scraped clean. Small piles of rubble and abandoned rubbish litter the floor.//
+
+This area has been heavily mined. The walls are deeply scored by tools. There are no remaining minerals in this area. The products of this mine - magnetic lodestones - were shipped off by Bradigant before the Companions met their untimely end. 
+
+   This area is devoid of the mindrot fungus and, as such, is unlit. The torches that sit in the wooden torch-holders may be lit, but will not last much longer. Each torch has perhaps thirty minutes of life left in it. 
+
+**Treasure:** If adventurers investigate this area, they find a few broken heads from stone axes, an abacus, and a small number of weak lodestones abandoned on the ground.  
+-----
