@@ -559,9 +559,80 @@ At first glance, this room seems to be the classic “Two Guards” puzzle. Expe
 **Trigger** proximity ([[[alarm]]]); **Reset** none
 **Effect** spell effect ([[[fireball]]], 6d6 fire damage, R-DC 14 save for half damage); multiple targets (all targets in a 20-ft.-radius burst)
 -----
-##purple|**21. Offering Room (CR 5) [A]**
+##purple|**21. Offering Room (CR 5) [A]**##
 //The steps lead you down into a medium sized square room. The room glints in the dull green light of the fungus - it is full of treasure. Small piles of coins - some quite old or greenish looking - minor gems, and tarnished silver dishes lie in small heaps on the floor.//
  
 //On the opposite wall from the stairs, an open door under a bas relief leads into the next room. The bas relief depicts a beautiful, warhammer-wielding woman and a set of scales. A heart is depicted on one of the scales and a feather on the other.//
 
 This room is where things placed on the altar in room 18 are teleported. The room was designed to keep the offerings forever, so the priests of Ad would not know greed and exploit their followers.
+**Traps:** The last five stairs down into the offering room are scales, which weigh the character. Each step they take clicks audibly—to no apparent effect. However, if a character attempts to leave the room (either through the door or back up the stairs) and their weight has changed whatsoever (even a single coin of weight difference will set off the trap), a fireball trap is sprung. The fireball easily engulfs the entire room, scorching the other characters within the room.
+
+   If the characters are still covered in the oil from earlier, a similar effect to room 20 will occur, with the characters and their equipment catching fire.  
+
+   Because each of the five last steps act as weights, it is very difficult to bypass them normally. It requires a DC 26 [[[Acrobatics]]] check is required to get past them without putting any pressure on any of the stairs. Teleport effects will also allow them to escape the room. However, the altar’s teleportation effects only allow for teleportation into the room, not out of it. 
+
+   Certain items such as a [[[bag of holding]]] or spells such as floating disc may bypass this trap. Given the PC’s options, the CR for this room is lowered. 
+
+##purple|**FIREBALL TRAP (CR 5)**##
+**Type** magic; [[[Perception]]] DC 28; [[[Disable Device]]] DC 28
+##purple|**EFFECTS**##
+**Trigger** proximity ([[[alarm]]]); **Reset** none
+**Effect** spell effect ([[[fireball]]], 6d6 fire damage, R-DC 14 save for half damage); multiple targets (all targets in a 20-ft.-radius burst)
+
+**Treasure:** This room holds the offerings that Sir Jadus made to [[[Gerana]]], including all coin retrieved from criminals that Sir Jadus brought down. Priests of Gerana will often offer ill-gotten goods to their goddess so that no one can say they pursue justice for any cause other than justice itself. Within the room is a total of 100 gold pieces of commonly traded coins, 50 antique coins that can be sold for 2 gp each (for a total of 100 gp), 50 gp worth of agate and emeralds, and 50 gp worth of silver cups and plates (which were used as offering trays). GMs should endeavor to make the antique coins fit into your own campaign setting, making their find something remarkable. 
+-----
+##purple|**22. Archway of Confession (CR 5) [A]**##
+//A short hallway about 12 feet long opens in front of you. The hallway is very narrow, allowing only single file. The hallway ends in a very small archway, on top of which a stone carving of a demonic creature reaching down past the arch is perched. The arch is so small that anyone shorter than three and a half feet tall are compelled to get down on their hands and knees and crawl through the arch and under its disturbing stone creature.//
+
+**Traps:** The arch at the end of this hallway has a trap. When characters approach within five feet of it, a voice within the demonic statue says the following: “Those who wish to approach the holy catacombs must first be cleansed of all crimes. Confess and repent with blood.”
+
+To pass the trap unmolested, a character must first a) say a true confession of an evil or unlawful action they have done within their lives and b) willfully self-harm. The statue will detect lies or half-truths. A confession must be wholly true to be acceptable as a confession. 
+
+   Per self-harm, the whip in room 18 is ideal for this, as it will only do 1d3 hp damage. However, cutting your hand with a knife, smashing your face with a rock, or anything else that causes hp damage will also be appropriate. 
+
+   Those that fail to perform one or both actions suffer the effects of a [[[symbol of death]]] as they pass under the statue. A character with the trapfinding class feature may detect the presence of this spell with a [[[Perception]]] check (DC 33). Once found, they may attempt to disable it with a [[[Disable Device]]] check (DC 33). Though the symbol of death is an 8th level spell and would normally provide a higher CR rating to this encounter, the PCs are given adequate opportunity to bypass this trap. The CR rating has been adjusted accordingly. 
+
+   This hallway has no mindrot fungus in it and therefore has no illumination. 
+
+##purple|**SYMBOL OF DEATH TRAP (CR 5)**##
+**Type** magic; [[[Perception]]] DC 34; [[[Disable Device]]] DC 34
+##purple|**EFFECTS**##
+**Trigger** proximity (alarm); **Reset** none
+**Effect** spell effect ([[[symbol of death]]]); multiple targets (one of more targets within 60 ft.)
+-----
+##purple|**23. Incomplete Ossuary [A/B]**##
+//This unlit, domed room is filled with cobwebs and an eerie silence. This room appears to be an ossuary - stuck in the wall are designs made of skulls and bones. Many of the designs are incomplete, however, giving a half-finished and empty feeling to the room.//
+
+//Water leaks from the walls down into a grate in the middle of the room.//
+
+//A stone coffin stands upright against the rounded wall. Crudely carven letters read: “Here lies Sir Jadus, Inquisitor of Gerana, Errant of Lady Arbitress, etc. etc.”//
+ 
+This catacomb is constructed of the bones of various villains that Sir Jadus put to death. Only ten bodies currently are interred here, making the designs he had planned yet incomplete. 
+
+   The stone coffin is a false front. The coffin requires a DC 20 [[[Sap]]] check to pry open. Sir Jadus is not inside. Rather, the coffin houses a spiral staircase that leads down to room 24, where Sir Jadus is actually interred. 
+
+   The grate in the middle of the room may be pried up with a DC 20 [[[Sap]]] check. It leads down to room 5. 
+
+   This room has no mindrot fungus in it and therefore has no illumination. 
+-----
+##purple|**24. Tomb of Sir Jadus (CR 5) [B]**##
+//The spiral staircase winds down into long, narrow chamber. The darkness here feels oppressive.//
+ 
+//This room is very damp. Water trickles down the north and west walls, making them very wet. This falling water has caused a partial cave-in in the northwest corner.//
+ 
+//The west wall holds a long table covered in skulls in various states of decay. They were, apparently, being prepared for the ossuary above.//
+ 
+//In the center of the room is a stone table, on which a partially desiccated corpse lies prone. The corpse is of a human male in red robes and a rusted chain shirt. His hands are crossed over a silver warhammer.//
+ 
+Sir Jadus retreated to his sanctuary after he attacked Bradigant and suffered a brief moment of clarity. For his transgression, he was compelled to kill himself. A search of the room will find the small sacrificial knife he used in the rubble in the northwest corner. The sacrificial dagger is not magical, but is ornately decorated and ideal for use in religious rituals. 
+
+   However, Sir Jadus returned as a mummy from death to protect the sanctuary from intruders - such as the player characters. Sir Jadus’s return as a mummy is more or less a “natural’ occurrence; he was not transformed into a mummy by the normal methods. Sir Jadus’s will in the afterlife allowed him to return to his body and seal his flesh against decay with holy magic. 
+
+**Creatures:** This is the final resting place of Sir Jadus. He lies on the table as a mummy. When adventurers enter the room, the mummy of Sir Jadus will rise, call them transgressors, and attack!
+
+**[[[MUMMY]]] (CR 5)**
+**HP** 60
+**Melee** //+1 warhammer of fugitive bane// +15 (1d8+10 plus mummy rot)
+
+**Treasure:** The mummy is wielding a //+1 warhammer of fugitive bane//. It has the same stats as a warhammer, but against fugitives and escaped criminals, it provides a +2 to-hit bonus and does +2d6 damage.
+-----
