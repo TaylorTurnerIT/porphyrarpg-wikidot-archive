@@ -1,0 +1,10 @@
+title:Hammer Of Truth
+**Hammer of Truth**
+Enchantment [Gerana]
+**Level** 3 (exotic)
+**Casting Time** 1 standard action
+**Components** V, S, F (symbol of Gerana)
+
+This spell functions as [[[zone of truth]]], with the following exceptions:
+
+   Unlike zone of truth, they are under no compulsion to tell the truth; however, all creatures within the zone of hammer of truth suffer 2d6 damage whenever they speak a deliberate or intentional lie, as their insides are twisted by their deliberate falsehood. Affected creatures are aware of the spell’s effects and the penalties they will suffer if they use deception.
