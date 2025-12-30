@@ -479,3 +479,89 @@ Gerana, as a lawful good deity, asks her followers to be as just in their invest
    The altar is aspected towards law and goodness. Any character or appropriate alignment praying to [[[Gerana]]] in front of the altar will receive a [[[rally]]] (as per the spell; CL 20th). Any character of opposed to Gerana praying in front of the altar will receive a [[[bane]]] (as per the spell; CL 20th). 
 
    The altar has a moderate magical aura of conjuration about it. Items placed on the altar for one round will be teleported to room 21. Only items that can fit on the altar (three feet long, foot and a half wide) will be teleported. Living creatures will not be teleported unless they are completely enclosed in inanimate material. Therefore, a halfling sitting on the table will not be affected, but a halfling sitting in a barrel will be.
+
+
+**Trap:** The silver embossed door leads to room 19. It actually has a prayer to Gerana inscribed minutely in its pattern. It requires a DC 12 [[[Perception]]] to notice the prayer at all, and a DC 29 [[[Perception]]] check to notice the prayer is actually a magical trap. 
+
+   If anybody that is non-lawful or non-neutral (they need not be both) opens the door, they trigger the following trap:
+
+##purple|**ORDER’S WRATH TRAP (CR 5)**##
+**Type** magical; [[[Perception]]] DC 29; [[[Disable Device]]] DC 29
+##purple|DESCRIPTION##
+A thundering sound like a bell being struck reverberates from the door, reverberating through the room. Only members of The Disorder or The Horde are harmed by this effect. 
+##purple|EFFECTS##
+**Trigger** touch; **Reset manual** (when the door is closed)
+**Effect** spell effect (the trap deals 10d6 damage to The Horde and The Disorder).  A successful W-DC 19 Will save will negate half the damage.) 
+
+**Treasure:** The lectern contains vellum, ink, quill, and a whip. It is used in Jadus’s religious ceremonies and self-lagellation. Investigation of the whip will reveal dried blood crusted on it. It looks well worn.
+-----
+##purple|**19. Rectory (CR 1) [A]**##
+//Three small steps carved into the stone lead up into a small room (about 10’ by 12’). It looks well lived in and comfortable, consisting of a bookshelf, a narrow bed and a writing desk. A round, woven rug sits in the middle of the room. Unlit candles cover the desk. Small glowing mushrooms dripping from the ceiling provide dim illumination.//
+
+This is the rectory where Sir Jadus lived. He spent his time here in meditation, study, and prayer. 
+
+   Given the tiny size of the mindrot fungus in this room, the lighting is dim. 
+
+   Under the rug is a dead venomous snake. This was let into Sir Jadus’s quarters by Faro but, lacking food and water, it died soon thereafter. 
+
+**Traps:** There is a chest under the bed. The chest is locked, requiring a [[[Disable Device]]] (DC 25) check to pick. Picking the lock will spring a Poison Arrow Trap.
+
+   Inside the chest is a note saying, “Thievery is a poison. Gerana the Arbitress need not pursue thieves, as their own venom shall be their undoing. – The Divine Record 14:6”
+
+##purple|**POISONED ARROW TRAP (CR 1; XP 400)**##
+**Type** mechanical; [[[Perception]]] DC 20; [[[Disable Device]]] DC 20
+##purple|EFFECTS##
+**Trigger** touch; **Reset** none
+**Effect** Atk +10 ranged (1d6 plus greenblood oil)
+
+**Treasure:** Investigating the bookshelf yields several very dry religious treatises and texts of local law. Anyone studying these books may add +3 to [[[Knowledge]]] (local) checks relating to laws in the Purple Mountain region. The collection may also be worth up to 100 gp, if you find the right buyer. 
+
+   Also on the bookshelf is a two-foot tall statue of Gerana. One of her eyes contains a [[[pearl of power]]] that can hold a 1st level spell.
+
+
+   The writing desk contains wax, a seal with a hammer sigil, incense, and several sheets of vellum. An unsent letter lies open on the table. It reads:
+
+//Friar Alorin,//
+
+//I finally have the proof that I have been seeking. It was, as I feared, the she-dwarf Bradigant. She has long been the leader of our party, and her turn towards evil saddens me greatly. But, as the Divine Records say, “The hammer knows no mercy.” I have prayed to become more like the hammer, and less like the flesh and blood that I am. I hope that I am being just in my view, but can only trust in Gerana to guide me.//
+
+//I hope to bring the thief back to the city for her trial, but she is tricky and full of guile. If her tongue weaves a falsehood, I shall put her under judgment here and now, by my authority as Inquisitor. As it is written, “Give the thief due punishment, but attack the liar without hesitation. This is the path to paradise.”//
+
+//Your servant,//
+//Jadus, Errant of the Holy Order of the Silver Hammer//
+-----
+##purple|**Purple Duck Note:** If you are unfamiliar with the two guards puzzle, the easiest question to determine the identity of the liar and the truthful gargoyle is, “Would the other gargoyle tell me that this door leads to Heaven?” The gargoyles, true to form, are enchanted to speak the answer to just one question. The gargoyle on the west wall will speak the “truth” whereas the one on the east wall will speak “lies.” If solved in the traditional means, the gargoyles will say that the “correct” path is the west door.##
+
+##purple|If the characters can divine the true path forward, the gargoyles can actually be a secret benefit to them. The truthful gargoyle will answer any question about the dungeon or the past of the Companions truthfully (his only flaw is his answer for the safe way forward - otherwise his answers are factual).##
+-----
+##purple|**20. Two Gargoyles Riddle (CR 5) [A]**##
+//This small room is dank and broad. The west and east walls both house doors, over which is perched a stone statue in a vaguely diabolic shape, grinning at you with an unmoving face. Water dripping from the ceiling pours into spouts on the back of the statues’ open heads and issues from their empty mouths, causing a babbling sound to come from both of them.//
+
+//The north wall is covered in tiny hyphae of glowing fungus.  Just under the fungus is carved the following script: “One path leads to Heaven, the other to Hell. One statue will always tell the truth. One statue will always lie. You may ask one question – and only one – to find which path leads to Heaven.”//
+
+At first glance, this room seems to be the classic “Two Guards” puzzle. Experienced adventurers may recognize it and choose the correct question to ascertain the way forward.
+
+   It is a trick.
+
+   One of the tenets of Sir Jadus’s faith is to attack liars without hesitation. If they choose either the western “truthful” statue or the eastern “deceitful” door, the players actually walk into a trap. Only by attacking the “liar” statue will the true way forward open. 
+
+   The “water” that pours through the mouths of either statue is actually a clear magical potion with a strange chemical smell. It radiates an aura of faint enchantment. If drunk, it functions as an [[[elixir of truth]]]. This magic is endemic to this location and these statues. Bottling the water or removing it from the cavern destroys this effect. The potion is also flammable. Characters walking through the doorway will be drenched in the potion, unless proper precautions are taken. 
+
+**Traps:** If characters enter either door, they see an unlit 35 foot long hallway that terminates in a stone door. Trying to open this stone door will cause the door under the statue to slam shut and lock (DC 30 [[[Sap]]] check or [[[Disable Devices]]] check to open it). On the back of the door under the statue is the phrase, “Give the thief due punishment, but attack the liar without hesitation. This is the path to paradise” painted on it. As the tone door is opened, a fireball trap is triggered centered at the open door. Characters soaked in the potion pouring from the statue’s mouth will continue to burn. 
+
+   A character doused in the flammable potion is allowed a DC 20 Reflex save every round to try and extinguish himself or suffer 1d6 damage. A character’s equipment and clothing take the same damage that a character takes. 
+
+   If the statue over the eastern “lying” door suffers damage, a secret door (DC 30 [[[Perception]]] check) will open, revealing downward stairs and safe passage forward into room 21.
+
+##purple|**FIREBALL TRAP (CR 5)**##
+**Type** magic; [[[Perception]]] DC 28; [[[Disable Device]]] DC 28
+##purple|EFFECTS##
+**Trigger** proximity ([[[alarm]]]); **Reset** none
+**Effect** spell effect ([[[fireball]]], 6d6 fire damage, R-DC 14 save for half damage); multiple targets (all targets in a 20-ft.-radius burst)
+-----
+##purple|**21. Offering Room (CR 5) [A]**
+//The steps lead you down into a medium sized square room. The room glints in the dull green light of the fungus - it is full of treasure. Small piles of coins - some quite old or greenish looking - minor gems, and tarnished silver dishes lie in small heaps on the floor.//
+ 
+//On the opposite wall from the stairs, an open door under a bas relief leads into the next room. The bas relief depicts a beautiful, warhammer-wielding woman and a set of scales. A heart is depicted on one of the scales and a feather on the other.//
+
+This room is where things placed on the altar in room 18 are teleported. The room was designed to keep the offerings forever, so the priests of Ad would not know greed and exploit their followers.
