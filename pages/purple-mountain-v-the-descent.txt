@@ -934,3 +934,58 @@ This area has been heavily mined. The walls are deeply scored by tools. There ar
 
 **Treasure:** If adventurers investigate this area, they find a few broken heads from stone axes, an abacus, and a small number of weak lodestones abandoned on the ground.  
 -----
+##purple|**41. The Lava Pool (CR 7) [C]**##
+//An immense cavern opens before you. Lava slowly churns after a staggering 100’ drop straight down. The red cast from the fiery magma illuminates the cavernous room. The smell of sulfur and the intense heat coming from the lava all but chokes you; it is very difficult to breathe.//
+
+//There is a thin ledge that winds around the west wall of the cavern towards an opening in the cliff face opposite you. There are spikes driven into the wall at ten foot intervals along the ledge. Along the thin ledge, about halfway to the other opening, is a metal plate affixed to the wall. You cannot read what, if anything, is etched on it.//
+ 
+//In the center of the ceiling of this cavern is an orb of metal suspended from the ceiling.//
+
+If the characters wish to travel across the room by the ledge, the path is about 120 feet in length. If the characters can fly, the distance between room 40 and room 42 is only about 90 feet. 
+
+   Characters wishing to cross the cavern by way of the ledge must move slowly and carefully. The stakes driven into the wall may be used for support and may have ropes tied to them. Simply walking along the ledge does not require a skill check. All speed is halved while walking on the ledge. 
+
+   If characters try to perform more vigorous actions than walking slowly while on the ledge, they must pass an [[[Acrobatics]]] check. The DC of the check is dependent on how vigorous and difficult the task is. 
+
+   In the middle of the treacherous path along the west wall, a copper plate is firmly bolted to the wall. The copper plate is etched with a simple labyrinth, the walls of which are slightly raised from the surface of the plating. At one end of the labyrinth, a tiny bead is stuck against the plating, as if it was a tiny magnet. Experimentation shows that the bead may be pushed around the plate in any direction, but not removed from it. At the other end of the labyrinth is a small indentation about the same size of the bead, as if the bead is supposed to rest inside the indentation. Both the bead and the copper plate are unaffected by the lodestone’s pull, being non-ferrous. 
+
+
+In order to disarm the lodestone trap, the bead must be navigated through the labyrinth and set into its indentation. The bead may not touch any of the labyrinth’s walls. This must be done with three successive [[[Sleight of Hand]]] checks (which take the space of 1 round). The DC for these [[[Sleight of Hand]]] checks is 15, 20, and 25. Failing any one of the checks immediately sets off the lodestone trap. 
+
+   Adventurers with 30 ft. movement, moving half-speed, will come across the copper plating after four rounds of charging. They will have two rounds to try and disarm the trap with the copper maze mechanism. 
+
+**Trap:** The orb of metal in the center of the ceiling is a lodestone mechanism made from the magnetized ore of these caverns. When the characters enter the cavern, if they are carrying any metal whatsoever, the lodestone senses their presence and begins to activate. It emits a hum and slight electrical charge, which grows stronger with each round. After six rounds, the lodestone trap activates, with the following effects:
+
+##purple|**LODESTONE TRAP (CR 7)**##
+**Type** mechanical; [[[Perception]]] DC 10; [[[Disable Device]]] DC 25
+##purple|**EFFECTS**##
+**Trigger** proximity; **Duration** 1 round; **Reset** automatic (takes another six rounds to charge)
+**Bypass** If the maze is successfully solved, the lodestone trap is disarmed until rearmed manually. 
+**Effect** Any steel or iron within the cavern is drawn to the lodestone, where it is held for 1 round. Afterwards, the lodestone de-activates, dropping the item into the lava below. The lodestone draws items and characters as if it were magnetized ore with a CMB of +10 and a CMD of 20. Characters who are tied to other characters may add the Strength bonus of their nearest companion to their CMD when trying to avoid this effect. The stakes are practically useless against the lodestone; they do not have the strength to withstand its pull. Characters tied to the stakes in the wall are pulled towards the lodestone as normal. 
+
+    Characters who fall suffer total immersion in the lava. You may assume that most items that fall into the lava are destroyed. 
+
+The lodestone itself is the mechanism for this trap. Disabling it requires that the players have some ability to reach the lodestone. 
+-----
+##purple|On Mazes...##
+If you prefer less abstract tests in your game (in the same vein as riddles that the player’s actually have to solve), you may elect for this more visceral test: To represent this puzzle, pass out a simplistic maze to your players (they are easy to find on the internet).and give them a thick marker. Tell them they must trace the correct path through the maze using the marker without touching any of the sides. For every round remaining on the lodestone trap’s timer, give the player 30 seconds of real time to accomplish this task. If they run out of time or if they touch the walls of the maze with the marker, the lodestone trap immediately is activated. 
+-----
+##purple|**42. Deep Mine [C]**##
+//This section of the mine is stuffy, with a level floor and a very low ceiling (about 5’ tall in most places). Along the walls of the cavern, cracks of magma run like living veins across the dark surface of the stone.  A dim red light fills the room.// 
+
+//Columns of black stone run floor to ceiling throughout the cavern’s expanse. Any metal items in your hands or on your pack quiver and pull themselves towards these columns.//
+
+Exploration of this cavern reveals a heap of severely charred bones. This is all that remains of Bradigant Battleroarer. The dwarf was excavating these deeper mines when she opened a vein of magma, which released the elementals. She was quickly destroyed by them. 
+
+   If you are running the Pit as a part of the mega-dungeon, there is a tunnel here that continues down to Level 6 of the Purple Mountain. 
+
+**Creatures:** There are four magma elementals in this cavern that will attack the players as soon as they are aware of them. 
+
+**4 [[[magma-elemental-medium|MAGMA ELEMENTALS, MEDIUM]]] (CR 3)**
+**HP** 30
+
+If a character is taller than 5’ in height, subtract 5 ft. from their movement speed due to the care that must be taken to avoid the lower sections of the ceiling. 
+
+**Traps:** The columns of the black stone are made of [[[magnetized ore]]]. Characters drawing steel to deal with the magma elementals may find that their weapons fly from their grip. 
+
+**Treasure:** Characters searching through this room will also find an iron key (that fits the mechanism in room 37), Bradigant’s ornate beltbuckle (shaped like a rooster - pretty, but useless and practically without monetary worth) and a key of lock jamming trapped against the irresistible magnetic pull of the magnetized ore in the columns. Prying them off the walls requires succeeding in a successful grapple check against the ore’s CMD. The stone blade of a hoe also lies abandoned on the ground; its wooden section was burned away by the magma elementals.
