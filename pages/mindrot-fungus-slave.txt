@@ -5,10 +5,10 @@ title:Mindrot Fungus Slave
 **MINDROT FUNGUS-SLAVE (CR 7)**
 Huge [[[plant]]]
 **Init** 9; **Senses** blindsight 60 ft.; **Notice** 32
-##purple|__DEFENSE __##
+##purple|__DEFENSE__##
 **AC** 1, flat-footed 1 
 (-5 Dex, -4 size)
-**HP** 138 (12d8+84)
+**HP** 150 (12d8+96)
 **Fort** +14, **Ref** +1, **Will** +5
 **Defensive Abilities** plant traits
 ##purple|__OFFENSE__##
@@ -17,18 +17,11 @@ Huge [[[plant]]]
 **Space** 15 ft.; **Reach** 150 ft. 
 **Special Attacks** [[[constrict]]] (1d6+10), [[[pull]]] (tentacle, 5 ft.), [[[strangle]]], tentacles 
 ##purple|__STATISTICS__##
-Str 25, Dex 1, Con 23, Int 7, Wis 12, Cha 10 
-Base Atk +9; CMB +15 (+19 grapple); CMD 24 (can’t 
-be tripped)
-Feats Improved Initiative, Lightning Reflexes, Power At
-tack, Skill Focus (Perception), Toughness, Weapon Focus 
-(tentacle)
-Skills: Perception +22 
-Languages: Common, Halfling, Sylvan
-SPECIAL ABILTIES
-Tentacles (Ex) The fungus-slave can control any of the 
-fungus columns in the entire cavern, giving him an 
-enormous reach. The fungus-slave’s tentacles are pri
-mary attacks that deal bludgeoning damage. When the 
-fungus-slave grapples a foe with its tentacles, the fungus
-slave does not gain the grappled condition.
+**Str** 25, **Dex** 1, **Con** 23, **Int** 7, **Wis** 12, **Cha** 10 
+**Base Atk** +9; **CMB** +15; **CMD** 24
+**Combat Manuevers** +4 grapple, can't be tripped
+**Feats** [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]], [[[Weapon Focus]]] (tentacle)
+**Skills** [[[Knowledge]]] (history) +13, [[[Perception]]] +22
+**Languages** Common, Halfling, Sylvan
+##purple|**SPECIAL ABILTIES**##
+**Tentacles (Ex)** The fungus-slave can control any of the fungus columns in the entire cavern, giving him an enormous reach. The fungus-slave’s tentacles are primary attacks that deal bludgeoning damage. When the fungus-slave grapples a foe with its tentacles, the fungusslave does not gain the grappled condition.
