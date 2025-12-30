@@ -2,29 +2,22 @@ title:Golem, Mask
 //This creature is made of hundreds of metal masks, welded together to form a roughly humanoid body. The masks are mostly iron, but some—such as the hands, knees, and feet— are made of silver lined with gold. The mask that makes up its head is made of porcelain with gold trim and has a large sapphire set into its brow. At the creature moves, the masks seem to shift and stare.//
 
 ##green|**Mask Golem (CR 4)**##
-
-XP 1,200
-N Medium construct
-Init +7; Senses darkvision 60 ft., low-light vision; Perception +5
-
-DEFENSE
-
-AC 17, touch 13, flat-footed 14 (+3 Dex, +4 natural)
-hp 42 (4d10+20)
-Fort +1, Ref +6, Will +2
-DR 5/bludgeoning; Immune construct traits, magic
-Weaknesses vulnerability to sonic
-
-OFFENSE
-
-Speed 40 ft.
-Melee 2 slams +8 (1d8+4)
-Special Attacks masks of control, swarm form
-Spell-Like Abilities (CL 4th)
-
-Constant—see invisibility
-
-TACTICS
+Medium [[[construct]]]
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 15
+##green|__Defense__##
+**AC** 17, flat-footed 14 
+(+3 Dex, +4 natural)
+**HP** 42 (4d10+40)
+**Fort** +1, **Ref** +6, **Will** +2
+**DR** 5/bludgeoning; **Immune** construct traits, magic
+**Vulnerable** sonic
+##green|__Offense__##
+**Speed** 40 ft.
+**Melee** 2 slams +8 (1d8+4)
+**Special Attacks** masks of control, swarm form
+**Spell-Like Abilities (CL 4th; caster check +5)**
+Constant—[[[see invisible]]]
+##green|__Tactics__##
 
 During Combat A mask golem attempts to control any powerful melee combatant that moves to threaten it using its mask of obedience ability. Against ranged opponents, it uses its mask of solitude. If these do not work, it relies on its slam attacks instead.
 
