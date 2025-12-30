@@ -636,3 +636,136 @@ Sir Jadus retreated to his sanctuary after he attacked Bradigant and suffered a 
 
 **Treasure:** The mummy is wielding a //+1 warhammer of fugitive bane//. It has the same stats as a warhammer, but against fugitives and escaped criminals, it provides a +2 to-hit bonus and does +2d6 damage.
 -----
+##purple|**25. Dusty Cavern (CR 4) [D]**##
+//An unremarkable cavern opens before you. The fungus’s soft glow illuminates a dusty floor and strangely smooth ceiling. Otherwise, the cavern is empty.//
+
+This cavern is 20’ by 15’ with an 8’ ceiling. It holds the secret entryway to Salfir’s section of the dungeon. If any spell is cast within the cavern, a door opens in the ceiling revealing a vertical shaft. Otherwise finding this door requires a [[[Perception]]] check (DC 20). The door is a stone door and obeys the same rules for breaking or forcing a door of that type.
+
+  Entrance into Salfir’s chambers requires that the characters climb the stone walls of the shaft ([[[Athletics]]] DC 15) or Fly/Levitate upwards. The vertical shaft to Salfir’s chambers has a diameter of about 10’ and is 35’ long, ending at room 26.
+
+**Trap:** The shaft contains the following trap: 
+
+##purple|**DAZING TRAP (CR 4)**##
+**Type** magical; [[[Perception]]] DC 29; [[[Disable Device]]] DC 
+##purple|**EFFECTS##
+**Trigger** proximity ([[[alarm]]]); **Reset** automatic 
+**Effect** spell effect (heightened [[[daze monster]]]; W-DC 19); multiple targets (all targets in a 40-ft.-radius burst)
+
+Anybody not of draconic lineage (such as a sorcerer with the draconic bloodline) going 20’ up the passage activates the trap, which affects the entire shaft. Climbing adventurers affected by daze immediately fall, taking damage as normal. 
+-----
+##purple|**26. The Chambers of Salfir Jabar (CR 5) [D]**##
+//This small, unlit, circular cavern has been well-worked. The sides of the cavern have been polished and blackened, as if by fire. The ceiling has even been cleared of the strange glowing mushrooms and smoothed out. Six columns of a white stone - different than the other stone of this dungeon - stand floor to ceiling in a circle in the center of this room. A throne made of various assorted bones sits in the center of the circle.//
+
+//Several green tropical plants are clustered around the room, as well as several heaps of cushions and beautifully woven rugs. This room still has the faint smell of perfumes. Two unlit winding tunnels of unpolished stone are located in the north wall. A large sealed stone door with writing in Draconic sits in the east wall.//
+
+he columns and throne are both pieces of art that Salfir enjoyed. Neither are functional. 
+
+   The throne of bone is a piece of art. Upon each bone is inscribed the name of a different member of the Jabar line, stretching back to an ancient blue dragon named Kalim. If characters closely inspect the throne, they will notice that it is about as sturdy as if it were made of matchsticks. Sitting on the throne will cause it to collapse. 
+
+   The plants in this room are not living plants at all; there is no sun for them to grow. They are cleverly made of silk. 
+
+   The pillows and rugs thrown about the room are comfortable. This is where Safir often slept. They are otherwise unremarkable. 
+
+   This area is devoid of the mindrot fungus and, as such, is unlit.
+
+**Traps:** The sealed door in this room is locked with the spell [[[arcane lock]]]. A script in Draconic translates to “Sutra of Shankhil 7:7.” A [[[Knowledge]]] (religion) (DC 15) check knows the often repeated verse from this sutra: “Knock and the door shall be opened.” Characters from the same far-off desert region of Salfir Jabar need only succeed at a DC of 10 for the same check. This is in reference to the fact that a [[[knock]]] spell will open a door sealed with an [[[arcane lock]]]. However, it is also a warning: the door is trapped. Touching the door activates the following trap:
+##purple|**WIZARD-BANE MIST (CR 5)**##
+**Type** mechanical; [[[Perception]]] DC 15; [[[Disable Device]]] DC 15
+##purple|**EFFECTS**##
+**Trigger** touch; **Duration** 1 round; **Reset** repair
+**Effect** poison gas (inhaled; gasified id moss); multiple targets (All targets within 20 ft.)
+
+**Treasure:** The six columns are not load-bearing. In fact, they are just standing in the middle of the room, unconnected to the ceiling. They can be moved if characters pass a [[[Sap]]] check (DC 25). The columns are salvaged from the ancient temple of the Wind of Jewels, an air elemental lord from before The Calling, and can be clearly shown to be much older than the rest of the dungeon with a [[[Knowledge]]] (engineering) check (DC 12). It requires a [[[Knowledge]]] (history) (DC 15) check to realize that the columns are probably salvaged from a historical site and represent significant value. The set of columns could be worth 1,000 gp, if the characters can extract them safely from the dungeon.
+-----
+##purple|**27. The Bound Janni [D]**##
+//There is a small chamber behind the door, roughly 5’ by 5’. It is unlit and roughly cut. A large rug, rolled tightly and bound with a cord, sits on the ground unceremoniously.//
+
+This room contains a rug, inside of which is a janni named Kolot, who was bound there willingly with spells by Salfir. 
+
+**KOLOT, [[[JANNI]]] (CR 4)**
+**HP** 39
+
+Kolot owed Salfir Jabar a great debt, and willingly served him as a wise and fair counselor. The spells that bound him to the rug were set there for his own protection against Salfir’s supposed rivals. However, with Salfir’s death, Kolot remains trapped in a protective cage with no way to escape. 
+
+**Traps:** The rug is set with a [[[glyph of warding]]]. Only those with draconic type can bypass the glyph without disabling or dispelling it. If tampered with without the proper precautions or the proper blood, the blast glyph will explode, dealing 4d8 damage to the character and all those within 5 ft of him or her. 
+
+   If the [[[glyph of warding]]] is bypassed and the rug unfurled, Kolot will be released from the rug and appear before the characters. He thanks them for releasing him and will attempt to plane shift to his home plane, having sensed Salfir’s death several weeks ago. As thanks for releasing him, however, he will grant the players one favor. 
+
+   As a janni, Kolot certainly has no wish granting capabilities. He will use his magical powers for the benefit of the characters, however, or join them in a single battle. He will not willingly adventure with them for an extended period. 
+
+   His greatest use might be advice, however. Kolot served Salfir as a counselor and was privy to most of the happenings of the Companions. He knows how they descended into the Pit and slowly turned against each other. He knows that Sir Jadus and Bradigant first came to blows, with Bradigant defeating Sir Jadus. He knows that his master Salfir greatly feared Alora and knows that their rivalry existed before coming to the Pit. He does not know precisely how Salfir died, but could realistically reconstruct the scenario if he is given all the information. Kolot has never succumbed to the mindrot fungus and has been mostly shielded from its effects by the spells in which he was kept. He has the presence of mind to think that the Pit itself had some effect on the Companions.
+
+   Adventurers who attempt to bar Kolot from plane shifting home will immediately cause him to become unfriendly, if not downright hostile. Extortion and bullying the janni will cause him to give poor advice that could send them directly into traps. He doubts his ability to defeat the PCs in open combat, and will try to avoid it if possible. 
+
+   Kolot appears to be a human with ruddy skin of indeterminate age; he has a youthful face, but an ageless quality in his eyes. He has a long, well-oiled beard that falls to his chest and a gap in his teeth. He wears a round hat of felt and a red robe, gilded about the edges, that falls to his feet. 
+
+##purple|**Purple Duck Note:** Depending on what campaign world you are using this encounter could be quite different. In the default setting for Purple Duck Games, elementals and elemental-kin including djinn-spawn are generally viewed with strong negativity if not outright hostility. This is because the Elemental Lords used to enslave much of the world before the calling. In our playtest, the Janni was dealt with harshly.##
+-----
+##purple|**28. A Foul Odor [D]**##
+//This path is dark, having no fungus to light it. As you travel down this winding pathway, an acrid stench like rotting eggs fills your nostrils. //
+
+The fumes from room 29 leech into this winding corridor. It serves as a warning against player’s moving further. Any torches or open flame that the characters carry down this corridor sputter and hiss.  A [[[Knowledge]]] (dungeoneering) check (DC 24) is needed to identify the scent as being the fumes of rotting dragon eggs. 
+
+   This area is devoid of the mindrot fungus and, as such, is unlit. 
+-----
+##purple|**29. Hatching Pit (CR 2) [D]**##
+//As you enter this low, unlit cavern chamber, a pungent smell akin to rotting eggs overwhelms your senses. Your eyes water at the revolting scent.//
+ 
+//Several large, broken, mottled eggshells lay on the ground, which is splattered with dried blood and a yellowish crust. Inside one of the eggshells is a small, blue-hued, dead dragon. It appears to have not survived hatching.//
+
+Salfir rescued three blue dragon eggs and kept them in this chamber, tending them and waiting for them to hatch. Two hatched healthy while the third died. The egg shells are broken, but characters may correctly guess that about three eggs once dwelt here. The dead hatchling will allow the characters to identify these eggs as being blue dragon eggs. 
+
+**Traps:** These rotting eggs produce a powerful stench. It is unpleasant, but not poisonous to breathe. It is, however, fairly flammable. During the first round the players arrive, any sources of open flame (such as torches) immediately begin to flare, sputter, and hiss. The next round, if the player’s remain in this room, any sources of open flame explode, as if they were fireballs cast by a sixth level wizard (dealing 6d6 fire damage in a 20-ft-radius spread, (R-DC 18) save for half damage). Bypassing this obstacle counts as a CR 4 award.
+
+##purple|**Purple Duck Note:** For an alternative to this trap you could use the two of the [[[dragon-cuckoo|dragon cuckoos]]].##
+-----
+##purple|**30. A Dead Dragon [D]**##
+//This chamber is round and unlit. A dragon, about the size of a young human, lies unmoving on its side in the middle of the chamber. At the far end of the chamber is a lump of unformed, multi-colored wax.//
+
+After the Companions became enemies, Alora made a bid against Salfir. Sensing Alora nearby, Salfir used the magic jar spell to switch his soul into one of the twin blue dragons he was raising. In the form of this blue dragon, he made war against one of Alora’s wax golems. 
+
+Meanwhile, Alora herself snuck into room 31, stole the gem that housed the dragon’s soul and performed a coup de grace on Salfir’s body. When the spell ended, the focus of the spell was too far away from the dragon’s body, so it could not return. Thus, the dragon died. The focus of the [[[magic jar]]] spell that Alora stole can be found on Alora’s body in room 16. 
+
+   The wax lump in this room is all that remains of the wax golem that Alora used in her attack against Salfir. 
+
+**Treasure:** The dragon’s corpse may be harvested by the PCs, but it has been decomposing for over two months. It is up to the DM how much of the dragon can be legitimately harvested. Assume the wyrmling could typically be worth 800 gp in alchemical and crafting reagents if sold to the proper buyer. The DM may call for a [[[Survival]]] or [[[Profession]]] (alchemist) check (DC 20) to harvest the useful and non-decomposed parts of the wyrmling, with the percentage of the total value for the dragon fluctuating based on how well the check succeeded. If the PCs wish to use the dragon’s body for their own crafts, keep in mind the dragon is only about as large as a dwarf. There is only enough dragonscales to make armor for a Small creature. 
+-----
+##purple|**31. The Body of Salfir [C]**##
+//This large chamber is unlit and very uneven. The terrible stench of rot fills this room. It is full of craggy pits and jutting stalagmites. There is the sound of falling water as water dripping from the ceiling fills some of the pits with very shallow pools.//
+ 
+/In one of these pits, you come upon the body of a human lying face down.//
+
+//In the northwest corner of this room, it looks as if a tunnel has been bored into the ceiling. It is about wide enough for a human to comfortably climb up into.//
+
+The body of Salfir is in this chamber, slain by Alora while his soul was in the blue dragon in room 30. He is clothed in the garb customary to the far-off desert land from which he hails, with a light blue tunic, a turban, and silvery silk pants. The turban is soaked in dried blood as Alora struck him in his head with a heavy rock, which also lies nearby. Salfir’s face had been clean shaven and handsome, but is now two months decomposed. His body has been looted by the remaining live dragon, and is free of any valuables. 
+
+   The tunnel that goes up into the ceiling was made by the burrowing blue dragon. It has enough space for a Medium creature to comfortably climb into it, though any larger creatures have difficulty fitting. Ascending the tunnel requires an [[[Athletics]]] check (DC 15). 
+
+-----
+##purple|**32. Sandfall [C]**##
+//This expansive cavern is unlit and full of strange, sandy hills and dunes. The stone here is reddish. Pools of shallow water lie scattered about the floor, reflecting the stalactites of the ceiling high above.//
+
+//The far wall is a high rock face, over which slowly trickles a cascade of sand - like an earthen waterfall. The cliff’s shelf retreats back out of sight.//
+
+A [[[Knowledge]]] (nature) (DC 15) check reveals that this cavern was carved out by an underground lake. Characters who succeed in such a check find the presence of sand here to be quite strange. The young dragon Evango (who sits on the shelf of the cliff, in room 33) transformed the water of this room to sand.  
+
+   The cliff face at the back of the cavern has plenty of rocky handholds, necessitating an [[[Athletics]]] (DC 15) check to navigate up the cliff. The cliff face is about 80’ high. 
+-----
+##purple|**33. The Dragon’s Lair (CR 5) [C]**##
+//As you crest the cliff, you find that the cliff shelf stretches back about 60 feet. This low, unlit sandy chamber smells like a summer storm. Your hair rises and stands on end, as if an electric current was nearby.//
+
+//A shallow, dark pool covers most this room. In the middle of the pool is an island of grey sand, on top of which a blue dragon, about the size of a halfling, is curled.//
+
+This area is devoid of the mindrot fungus and, as such, is unlit. 
+
+**Creatures:** One of the dragons hatched in room 29 has tunneled into this room and made a lair. The dragon was named “Evango” by Salfir, but he has never quite liked the name. 
+
+**[[[BLUE DRAGON, WYRMLING]]] (CR 5)**
+**HP** 45
+
+Evango has dwelt here for the past few months, surviving off the blind fish that swim around the underground pool. He is bored in this cave, but caution causes him to remain. Salfir had warned him that his companions would do him ill if they discovered his existence, a fact solidified in Evango’s mind by Alora’s murder of Salfir and Evango’s twin brother. Evango wishes to leave the cavern and will try and use the PCs to accomplish this. Evango is evil by nature and will resort to any manner of false promises, threats or extortion to try and gain safe passage from the Pit. Additionally, Evango would love to devour the PCs, detesting his continual diet of blind fish. However, he is unsure of his power compared to the player characters and does not want to risk a head-on confrontation. If Evango sees an opportunity to harm the PCs through deceit and trickery, he will seize upon it. 
+
+   If Evango does battle with the player characters in his own den, he will use his breath weapon against any characters standing in the water. The electricity will be conducted to all others in the pool, for 1d6 electricity damage. Conducted electricity damage hits automatically, with no saving throw. Evango will attempt to knock characters off of the cliff face into room 32, which would prompt them to take falling damage. If Evango feels as if he is losing, he will attempt to retreat by burrowing into the sand. 
+
+**Treasure:** The dragon sits on a small hoard of treasure, lightly buried under sand. All precious goods that the dragon could harvest from Salfir’s quarters and Salfir’s body are piled beneath him on an island constructed with his desert thirst power. These goods consist of about 103 gp in coins from various lands, a silver shortsword, a [[[potion of endure environment]]], and the [[[gemseed of the oasis]]] in an oiled leather bag. 
+-----
