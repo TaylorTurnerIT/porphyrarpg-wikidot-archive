@@ -73,3 +73,9 @@ Damage equals that of a normal creature of the familiar's kind.
 **Spell Resistance (Ex):** If the master is 11th level or higher, a familiar gains spell resistance equal to the master's level + 5. To affect the familiar with a spell, another spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the familiar's spell resistance.
 
 **Scry on Familiar (Sp):** If the master is 13th level or higher, he may scry on his familiar (as if casting the [[[scrying]]] spell) once per day.
+-----
+||~ Co/Un/Ra||~ Familiar [Arcana] ||
+||DC 5/10/15 ||Familiars are animals that have bonded with a spellcaster to aid them in their study of magic. They become magical beasts in the process. ||
+||DC 10/15/20 ||A familiar rarely fights for its master, but grants them a bonus to a specific skill, or a similar benefit. They share an empathic link and can have personal spells cast upon them. ||
+||DC 15/20/25|| Familiars are tiny animals and can dodge attacks. Their master has keener senses when they are near. They grow in power with their master. ||
+||DC 20/25/30|| Matoyasite crystals are Porphyran minerals that can gain sentience and curiosity, becoming familiars to a spellcaster and aiding them in divination magic. ||
