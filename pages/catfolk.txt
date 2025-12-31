@@ -6,3 +6,9 @@ This subtype is applied to the humanoid felines called catfolk and creatures rel
 [[module ListPages category="*" order="title" perPage="250" tag="catfolk +race" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+-----
+||Co/Un/Ra||~ Catfolk [Nature] ||
+||DC 6/11/21 ||Most catfolk are tribal hunter-gatherers who dwell in harmony with nature, though some tribes have acclimated well to urban environments. ||
+||DC 11/16/21|| Limber-bodied catfolk can move very fast when the situation calls for it, and have senses built for a born hunter. ||
+||DC 16/21/26 ||The racial luck of the catfolk allows them to often avoid a trap or spell by dodging it with prescient speed. ||
+||DC 21/26/31 ||Personal growth is part of catfolk culture, as is expression as a means of personal exploration. Catfolk have few taboos, and often exhibit harmless but strange eccentricities. ||
