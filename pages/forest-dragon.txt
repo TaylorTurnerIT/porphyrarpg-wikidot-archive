@@ -40,3 +40,9 @@ table.wiki-content-table {
 [[module ListPages category="*" order="title" perPage="250" tag="forest-dragon" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
+
+||~ Co/Un/Ra||~ Imperial Dragon, Forest [Arcana] ||
+||DC 19/24/29 ||Forest dragons, or dilung, are fickle and malevolent dragons that dwell in deep, rugged woodlands. While a forest dragon can fly, it prefers to stalk the earth. ||
+||DC 24/29/34 ||An adult or older forest dragon can assume any humanoid form, can mimic any voice or sound it has heard, and move through dense forest with ease. ||
+||DC 29/34/39 ||These evil imperial dragons can burrow in the earth, and are immune to paralysis, poison and sleep. Only adamantine weapons can  truly hurt these dragons. ||
+||DC 34/39/44 ||Forest Dragons are the irreverent spawn of Mangkon the Imperial Thane. They detest writing of all sorts and seek to destroy any form of writing they find. ||
