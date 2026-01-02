@@ -24,7 +24,7 @@ The following are race traits specifically for qit’ar player characters, who m
 * **Surrender to Savagery:** The tiger-mute fought in silence, rending the intruding orc limb from limb. You gain a +1 bonus to damage with your savage attack racial characteristic.
 
 Additionally,
-[[module ListPages category="*" order="title" perPage="150" +tags="race-trait" +tags="qit-ar" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="+race-trait +qit-ar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
 
