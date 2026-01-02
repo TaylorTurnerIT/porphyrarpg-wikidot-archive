@@ -19,7 +19,19 @@ Qit’ar player characters are defined by class levels—they do not possess rac
 **Alternate Racial Characteristics**
 Below is a selection of racial traits that could be selected by qit’ar characters in place of the racial characteristics listed above.
 
+**Alternate Psionics:** Not all qit’ar possess the ability to use [[[empathy]]] and [[[biofeedback]]] as a psi-like abilities. Instead one of these other models could also be taken.
+||~ Psi-Like Ability||~ Racial Characteristics Lost||
+||1/day—[[[conceal thoughts]]], [[[body equilibrium]]]|| Qit’ar psionics||
+||1/day—[[[chameleon]]], [[[vigor]]]||Qit’ar psionics||
+||1/day—[[[thicken skin]]], [[[wall walker]]]||Qit’ar psionics, tools of war||
 
+**Negotiator:** The pragmatic qit’ar realize there are times to converse, and time to fight.  Qit’ar with intelligence of 11 or greater may choose to gain the following spell-like abilities (the caster level is equal to the user’s character level): 1/day-[[[comprehend languages]]], [[[detect magic]]], [[[detect poison]]], [[[read magic]]].  This replaces Naturally Psionic, Qit’ar Psionics, and Psionic Aptitude racial characteristics.
+
+**Primordial:** It is hinted in qit’ar lore that their home environment was of an arctic nature, and their erstwhile masters captured them and altered their original forms.  Some pale silver qit’ar are throwbacks to their primordial form and are more able to resist cold climates.  These qit’ar have cold resistance 5.  This trait replaces the Loyal to the Self racial characteristic.
+
+**Rememberer:** The original group of the ‘qit’ar’ attack force were tasked with destroying a human kingdom. Though the mission changed, your caste still remembers.  You gain a +4 dodge bonus, and a +1 racial to hit bonus against humans. This trait replaces Loyal to the Self racial characteristic. 
+
+**Strong Speaker:** You have rejected the speaking voice, using only the snarling roar of attack.  While you can understand appropriate languages, you may only use signs and pantomime to communicate with non-telepaths.  As a result, [[[Perception]]] and [[[Stealth]]] are always class skills for you.  This modifies the Languages racial characteristic.
 
 -----
 **Racial Traits**
