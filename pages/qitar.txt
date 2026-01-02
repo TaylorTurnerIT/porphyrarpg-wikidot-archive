@@ -21,8 +21,13 @@ The following are race traits specifically for qit’ar player characters, who m
 
 * **Feared Forest Fiend:** Growl, growl, ‘puny humans’! Believe the stories that Wendy will come and eat you! Any fear spell or effect you use against humans adds +1 to its save DC, and you gain +1 to [[[Intimidate]]] humans.
 * **Powerful Mind:** As a kit I could overwhelm my litter-mates, with the growl of my mind… You gain a bonus psionic power point at 1st level.
-* **Surrender to Savagery:** The tiger-mute fought in silence, rending the intruding orc limb from limb. You gain a +1 bonus
-to damage with your savage attack racial characteristic.
+* **Surrender to Savagery:** The tiger-mute fought in silence, rending the intruding orc limb from limb. You gain a +1 bonus to damage with your savage attack racial characteristic.
+
+Additionally,
+[[module ListPages category="*" order="title" perPage="150" +tag="qit-ar" "race-trait" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
 -----
 * [[[The Story of Qit'ar]]]
 * [[[Qit'ar Ecology]]]
