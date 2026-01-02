@@ -33,6 +33,6 @@ Additionally,
 * [[[Qit'ar Ecology]]]
 -----
 **See Also**
-[[module ListPages category="*" order="title" perPage="150" +tag="qitar" separate="no"]]
+[[module ListPages category="*" order="title" perPage="150" tags="qitar qit-ar" separate="no"]]
 * [[[%%name%%|%%title%%]]]
 [[/module]]
