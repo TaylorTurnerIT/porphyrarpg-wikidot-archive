@@ -40,8 +40,22 @@ The following are the class features of the kineticist.
 
 **Weapon and Armor Proficiency:** You are proficient with weapons (simple) and armor (light).
 
-**Elemental Focus (Su):** At 1st level, you choose one primary element on which to focus. This element determines how you access the raw power of the Ethereal Plane, and grants you access to specific wild talents and additional class skills. You can select [[[air]]] (aerokinesis), [[[earth]]] (geokinesis), [[[fire]]] (pyrokinesis), or [[[water]]] (hydrokinesis). You gain your selected element's basic utility wild talent ([[[basic aerokinesis]]], [[[basic geokinesis]]], [[[basic pyrokinesis]]], or [[[basic hydrokinesis]]]) as a bonus wild talent.
-
+**Elemental Focus (Su):** At 1st level, you choose one primary element on which to focus. This element determines how you access the raw power of the Ethereal Plane, and grants you access to specific wild talents and additional class skills. You can select one of the elemental focuses below. You gain your selected element's basic utility wild talent as a bonus wild talent.
+-----
+**Elemental Focus**
+* [[[Aethokinesis]]]
+* [[[Aerokinesis]]]
+* [[[Chronokinesis]]]
+* [[[Corpokinesis]]]
+* [[[Geokinesis]]]
+* [[[Hydrokinesis]]]
+* [[[Photokinesis]]]
+* [[[Phytokinesis]]]
+* [[[Pyrokinesis]]]
+* [[[Toxikinesis]]]
+* [[[Unikinesis]]]
+* [[[Vibrokinesis]]]
+----
 **Wild Talents (element; Con):** You can use wild talents—magical abilities similar to spells but drawn from the your innate psychic talent and usable at will. Wild talents are typically spell-like abilities (though some are supernatural abilities), and take a standard action to use unless otherwise noted. A wild talent always has the elemental descriptor or descriptors (air, earth, fire, or water). A wild talent that can be used with any of several elements gains the appropriate elemental descriptor when used with an element. For example, the wall wild talent gains the earth descriptor when used by a geokineticist.
 
 Every wild talent has an effective spell level. You can always select 1st-level wild talents, but you can select a wild talent of a higher level only if your kineticist level is at least double the wild talent's effective spell level. Kinetic blast and defense wild talents are always considered to have an effective spell level equal to 1/2 your kineticist's class level (to a maximum effective spell level of 9th at kineticist level 18th). You have a manifester check based on Constitution in place of a caster check. 
@@ -93,21 +107,6 @@ At 15th level, you can either select a new element or expand your understanding 
 **Metakinetic Master (Su):** At 19th level, you choose one type of metakinesis. You reduce the burn cost of that metakinesis by 1 point.
 
 **Omnikinesis (Su):** At 20th level, you transcend the distinction between the different elements and can bend all creation to your will. By accepting 1 additional point of burn, you can use any blast wild talent you don't know. By accepting 1 point of burn as a standard action, you can change any of your wild talents into any other wild talent of the same category for 24 hours, ignoring any elemental requirements or restrictions.
-
------
-* [[[Aethokinesis]]]
-* [[[Aerokinesis]]]
-* [[[Chronokinesis]]]
-* [[[Corpokinesis]]]
-* [[[Geokinesis]]]
-* [[[Hydrokinesis]]]
-* [[[Photokinesis]]]
-* [[[Phytokinesis]]]
-* [[[Pyrokinesis]]]
-* [[[Toxikinesis]]]
-* [[[Unikinesis]]]
-* [[[Vibrokinesis]]]
-
 -----
 **Archetypes**
 The following archetypes are available to kineticist.
