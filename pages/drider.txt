@@ -3,7 +3,7 @@ title:Drider
 
 ##purple|**Drider (CR 7)**##
 Large [[[aberration]]]
-**Init** 12; **Senses** darkvision, detect pure elf, [[[detect magic]]]; **Notice** 25
+**Init** 12; **Senses** darkvision, [[[detect creature]]] (elf), [[[detect magic]]], [[[tremorsense]]] 60 ft.; **Notice** 25
 ##purple|**Defense**##
 **AC** 20, flat-footed 17; **SR** 23
 (+2 Dex, +1 dodge, +8 natural, –1 size)
@@ -11,24 +11,15 @@ Large [[[aberration]]]
 **Fort** +7, **Ref** +5, **Will** +9
 **Immune** poison, sleep
 ##purple|**Offense**##
-
-Speed 30 ft., climb 20 ft.
-
-Melee mwk heavy mace +9/+4 (1d8+3), bite +3 (1d4+1 plus poison)
-
-Ranged mwk composite longbow +8/+3 (1d8+2/×3)
-
-Space 10 ft.; Reach 5 ft.
-
-Special Attacks web (+7 ranged, DC 18, hp 9)
-
-Spell-Like Abilities (CL 9th)
-
-Constant—detect good, detect law, detect magic
-
-At will—dancing lights, darkness, faerie fire
-
-1/day—clairaudience/clairvoyance, deeper darkness, dispel magic, levitate, suggestion (DC 16)
+**Speed** 30 ft., climb 20 ft.
+**Melee** mwk heavy mace +9/+4 (1d8+3), bite +3 (1d4+1 plus poison)
+**Ranged** mwk composite longbow +8/+3 (1d8+2/×3)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** web (+7 ranged, DC 18, hp 9)
+**Spell-Like Abilities (CL 9th; caster check +12)**
+Constant—[[[detect creature]]] (elf), [[[detect magic]]]
+At will—[[[dancing lights]]], [[[darkness]]], [[[faerie fire]]]
+1/day—[[[blackness]]], [[[dispel magic]]], [[[levitate]]], [[[remote sense]]], [[[suggestion]]] (W-DC 16)
 
 Spells Known (CL 6th)
 
