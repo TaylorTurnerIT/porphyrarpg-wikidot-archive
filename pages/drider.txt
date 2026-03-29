@@ -3,21 +3,14 @@ title:Drider
 
 **Drider (CR 7)**
 Large [[[aberration]]]
-
-
-Init +2; Senses darkvision 120 ft., detect good, detect law, detect magic; Perception +15
-
-Defense
-
-AC 20, touch 12, flat-footed 17; (+2 Dex, +1 dodge, +8 natural, –1 size)
-
-hp 76 (9d8+36)
-
-Fort +7, Ref +5, Will +9
-
-Immune sleep; SR 18
-
-Offense
+**Init** 12; **Senses** darkvision, detect pure elf, [[[detect magic]]]; **Notice** 25
+**Defense**
+**AC** 20, flat-footed 17; **SR** 23
+(+2 Dex, +1 dodge, +8 natural, –1 size)
+**HP** 76 (9d8+36)
+**Fort** +7, **Ref** +5, **Will** +9
+**Immune** poison, sleep
+**Offense**
 
 Speed 30 ft., climb 20 ft.
 
