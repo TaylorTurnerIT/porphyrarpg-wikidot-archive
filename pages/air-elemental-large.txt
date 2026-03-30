@@ -5,13 +5,31 @@ title:Air Elemental, Large
 Large [[[outsider]]] ([[[air]]], [[[elemental]]])
 **Init** 21; **Senses** [[[darkvision]]]; **Notice** 21
 ##purple|**Defense**##
-**AC** 21, flat-footed 13 
+**AC** 21, flat-footed 13; +4 vs. AoO
 (+7 Dex, +1 dodge, +4 natural, –1 size)
 **HP** 68 (8d10+24)
 **Fort** +5, **Ref** +13, **Will** +6
 **DR** 5/##purple|[[[porphyrite]]]##; **Defensive Abilities** air mastery; **Immune** elemental traits
+##purple|**Offense**##
+**Speed** fly 100 ft.
+**Melee** 2 slams +14 (1d8+4)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[whirlwind]]] (R-DC 18)
+##purple|**Statistics**##
+**Str** 18, **Dex** 25, **Con** 16, **Int** 6, **Wis** 11, **Cha** 11
+**Base Atk** +8, **CMB** +13; **CMD** 31
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +18, [[[Escape Artist]]] +18, [[[Knowledge]]] (planes) +9, [[[Perception]]] +11
+**Languages** Auran
+##purple|**Ecology**##
+**Environment** Realms Within (Atmosphaira)
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Air Mastery (Ex)** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
 
-
+||~ Elemental	||~ Height||~ 	Weight||~	Whirlwind/Vortex Save R-DC||~ 	Whirlwind/Vortex Height||
+||Large||	16 ft.||	4 lbs.	||18||	10–40 ft.||
 
 Air elementals are fast, flying creatures made of living air. Primitive and territorial, they resent being summoned or doing the bidding of mortals, and much prefer to spend their time on the Plane of Air, swooping and racing through the endless skies.
 
