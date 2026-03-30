@@ -1,0 +1,29 @@
+title:Elephant, Mastodon
+//This creature is larger than a normal elephant, with enormous sweeping tusks and shaggy brown fur on its body.//
+
+##purple|**Mastodon (CR 9)**##
+Huge [[[animal]]]
+**Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 34
+##purple|**Defense**##
+**AC** 21, flat-footed 20 
+(+1 Dex, +12 natural, –2 size)
+**HP** 133 (14d8+70)
+**Fort** +14, **Ref** +10, **Will** +7
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** gore +21 (2d8+12), slam +20 (2d6+12)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** trample (2d8+18, R-DC 29)
+##purple|**Statistics**##
+**Str** 34, **Dex** 12, **Con** 21, **Int** 2, **Wis** 13, **Cha** 7
+**Base Atk** +10; **CMB** +24; **CMD** 35
+**Combat Maneuvers** +4 bull rush
+**Feats** [[[Endurance]]], [[[Improved Bull Rush]]], [[[Iron Will]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (gore, slam)
+**Skills** [[[Perception]]] +24, [[[Survival]]] +18
+**SQ** camouflage +2
+##purple|**Ecology**##
+**Environment** arctic
+**Organization** solitary or herd (6–30)
+**Treasure Value** none
+
+The great mastodons are primeval cousins of elephants. Their large tusks dwarf those of regular elephants, jutting outward and then curving back toward one another at the tips. Shaggy woolly mammoths are a mastodon variant adapted to cold environments, but have the same statistics.
