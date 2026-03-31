@@ -1,0 +1,37 @@
+title:Fire Elemental, Greater
+//This creature looks like a living, mobile bonfire, tongues of flame reaching out in search of things to burn.//
+
+##purple|**Greater Fire Elemental (CR 9)**##
+Huge [[[outsider]]] ([[[elemental]]], [[[fire]]])
+**Init** 22; **Senses** [[[darkvision]]]; **Notice** 26
+##purple|**Defense**##
+**AC** 23, flat-footed 14; +4 AoO 
+(+8 Dex, +1 dodge, +6 natural, –2 size)
+**HP** 123 (13d10+52)
+**Fort** +12, **Ref** +16, **Will** +6
+**DR** 10/[[[porphyrite]]], **Immune** elemental traits, fire
+**Vulnerable** cold
+##purple|**Offense**##
+**Speed** 60 ft.
+**Melee** 2 slams +19 (2d8+7 plus [[[burn]]])
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** [[[burn]]] (2d8, R-DC 20)
+##purple|**Statistics**##
+**Str** 24, **Dex** 27, **Con** 18, **Int** 8, **Wis** 11, **Cha** 11
+**Base Atk** +13; **CMB** +22; **CMD** 41
+**Feats** Combat Reflexes, Dodge, Improved Initiative, Iron Will, Spring Attack, Weapon Finesse
+**Skills** [[[Acrobatics]]] +24, [[[Escape Artist]]] +24, [[[Intimidate]]] +23, [[[Knowledge]]] (planes) +15, [[[Perception]]] +16
+**Languages** Ignan
+__Ecology__
+**Environment** Realms Within ([[[Ignatius]]])
+**Organization** solitary, pair, or gang (3–8)
+**Treasure Value:** none
+
+Fire elementals are quick, cruel creatures of living flame. They enjoy frightening beings weaker than themselves, and terrorizing any creature they can set on fire.
+
+A fire elemental cannot enter water or any other nonflammable liquid. A body of water is an impassible barrier unless the fire elemental can step or jump over it or the water is covered with a flammable material (such as a layer of oil).
+
+Fire elementals vary in appearance—they usually manifest as coiling serpentine forms made of smoke and flame, but some fire elementals take on shapes more akin to humans, demons, or other monsters in order to increase the terror of their sudden appearance. Features on a fire elemental's body are made by darker bits of flame or patches of semi-stable smoke, ash, and cinders.
+
+||~ Elemental	||~ Height||~ 	Weight||
+||Greater||	36 ft.	||10 lbs.||
