@@ -8,7 +8,7 @@ table.wiki-content-table {
 
 //This creature looks like a living, mobile bonfire, tongues of flame reaching out in search of things to burn.//
 
-##purple|**Fire Elemental, Medium**##
+##purple|**Fire Elemental, Medium (CR 3)**##
 Medium [[[outsider]]] ([[[elemental]]], [[[extraplanar]]])
 **Init** 13; **Senses** [[[darkvision]]]; **Notice** 17
 ##purple|**__Defense__**##
