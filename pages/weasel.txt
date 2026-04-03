@@ -19,7 +19,7 @@ Tiny [[[animal]]]
 **Str** 3, **Dex** 15, **Con** 10, **Int** 2, **Wis** 12, **Cha** 5
 **Base Atk** +0; **CMB** +0; **CMD** 6
 **Feats** [[[Weapon Finesse]]]
-**Skills** [[[Arcrobatics]]] +6, [[Escape Artist]]] +3
+**Skills** [[[Acrobatics]]] +6, [[Escape Artist]]] +3
 **SQ** camouflage +4
 ##purple|**Ecology**##
 **Environment** hills
