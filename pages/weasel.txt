@@ -1,3 +1,31 @@
 title:Weasel
 **Weasel**
 These Tiny animals eat smaller animals and can be found in nearly any environment. They are clever and curious, traits that are magnified when they are kept as familiars. Many varieties of weasel exude a strong musky odor. This description also applies to similar animals, such as ferrets, minks, polecats, and stoats.
+
+
+##purple|**Weasel (CR ½)**##
+Tiny [[[animal]]]
+**Init** 12; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 11
+##purple|**Defense**##
+**AC** 15, flat-footed 13 
+(+2 Dex, +1 natural, +2 size)
+**HP** 4 (1d8)
+**Fort** +2, **Ref** +4, **Will** +1
+##purple|**Offense**##
+**Speed** 20 ft., climb 20 ft.
+**Melee** bite +4 (1d3–4 plus [[[attach]]])
+**Space** 2-1/2 ft.; **Reach** 0 ft.
+##purple|**Statistics**##
+**Str** 3, **Dex** 15, **Con** 10, **Int** 2, **Wis** 12, **Cha** 5
+**Base Atk** +0; **CMB** +0; **CMD** 6
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Arcrobatics]]] +6, [[Escape Artist]]] +3
+**SQ** camouflage +4
+##purple|**Ecology**##
+**Environment** hills
+**Organization** solitary
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Attach (Ex)** When a weasel hits with a bite attack, it automatically grapples its foe, inflicting automatic bite damage each round.
+
+Weasels are predators content with raiding chicken coops or attacking pets when they encounter civilization.
