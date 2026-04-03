@@ -1,6 +1,6 @@
 title:Giant, Abaasy
 **Giant, Abaasy (CR 8)**
-Large [[[monstrous humanoid]]]
+Large [[[monstrous humanoid]]] ([[[jotun]]])
 **Init** 12; **Senses** [[[darkvision]]], **tremorsense** 60 ft.; **Notice** 21
 __Defense__
 **AC** 20, flat-footed 18
@@ -17,7 +17,7 @@ __Statistics__
 **Str** 24, **Dex** 15, **Con** 19, **Int** 14, **Wis** 7, **Cha** 11
 **Base Atk** +10; **CMB** +16; **CMD** 28
 ****Combat Maneuvers**** +4 [[[disarm]]], [[[trip]]]
-**Feats** [[[Combat Expertise]]], [[[Craft Masterwork Weapon]]], [[[Improved Disarm]]], [[[Improved Trip]]], [[[[[[Skill Focus]]]]]] ([[[Stealth]]])
+**Feats** [[[Combat Expertise]]], [[[Craft Masterwork Weapon]]], [[[Improved Disarm]]], [[[Improved Trip]]], [[[Skill Focus]]]]]] ([[[Stealth]]])
 **Skills** [[[Athletics]]] +20, [[[Intimidate]]] +20, [[[Perception]]] +11, [[[Sap]]] +20, [[[Stealth]]] +17, [[[Survival]]] +11
 **Languages** Dwarf, Giant, Undercommon
 __Ecology__
