@@ -1,7 +1,7 @@
 title:Flytrap Giant
 //This towering plant is a mass of vines and barbs. Several stalks are horribly mobile, each ending in a set of green, toothy jaws.//
 
-##dark green|**Giant Flytrap (CR 10)**##
+##darkgreen|**Giant Flytrap (CR 10)**##
 Huge [[[plant]]]
 **Init** 18; **Senses** [[[low-light vision]]], [[[tremorsense]]] 60 ft.; **Notice** 27
 ##purple|**Defense**##
