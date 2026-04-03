@@ -1,3 +1,28 @@
 title:Bat
 **Bat**
 These Diminutive rodents are nocturnal fliers that eat insects and fruit. They rely primarily on sound to navigate rather than sight. They are absent only in desert and arctic regions. Some cultures keep bat houses near towns and villages to control insect problems.
+
+##purple|**Bat (CR 1/8)**##
+Diminutive [[[animal]]]
+**Init** 12; **Senses** [[[blindsense]]] 20 ft., [[[low-light vision]]]; **Notice** 16
+##purple|**Defense**##
+**AC** 16, flat-footed 14 
+(+2 Dex, +4 size)
+**HP** 2 (1d8–2)
+**Fort** +0, **Ref** +4, **Will** +2
+##purple|**Offense**##
+**Speed** 5 ft., fly 40 ft.
+**Melee** bite +6 (1d3–5)
+**Space** 1 ft.; **Reach** 0 ft.
+##purple|**Statistics**##
+**Str** 1, **Dex** 15, **Con** 6, **Int** 2, **Wis** 14, **Cha** 5
+**Base Atk** +0; **CMB** –2; **CMD** 3
+**Feats** [[[Weapon Finesse]]]
+**Skills** [[[Acrobatics]]] +6, [[[Perception]]] +6
+**SQ** camouflage +6
+##purple|**Ecology**##
+**Environment** forests, deserts, underground
+**Organization** colony (10–400)
+**Treasure Value** none
+
+Most bats are insectivores or fruit-eaters, but at least one species drinks blood.
