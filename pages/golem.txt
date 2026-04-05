@@ -9,6 +9,12 @@ The cost to create a golem includes the cost of the physical body and all the ma
 ##purple|**Note:**## The market price of a golem with more Hit Dice than the typical golem described in each entry is increased by 5,000 gp for each additional Hit Die it possesses beyond the standard for its kind, and increases by an additional 50,000 gp if the golem's size increases. Building a golem with the advanced simple template increases its cost by 15,000 gp.
 
 -----
+**Sample Golems**
+[[module ListPages category="*" order="title" perPage="150" tags="golem" separate="no"]]
+* [[[%%name%%|%%title%%]]]
+[[/module]]
+
+-----
 ++ Shield Guardians
 A spellcaster with enough talent, resources, and inspiration can create a special variant of a golem known as a shield guardian. Any true golem can be created as a shield guardian, but the choice to do so must be made during the golem's construction—a completed golem cannot later be "upgraded" to function as a shield guardian.
 
