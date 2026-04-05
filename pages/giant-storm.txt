@@ -1,0 +1,42 @@
+title:Giant, Storm
+//This giant is a towering, muscular human of heroic proportions, with bronze skin, dark hair, and sparkling green eyes.//
+
+##purple|**Storm Giant (CR 14)**##
+Huge [[[monstrous humanoid]]] ([[[jotun]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 37
+##purple|**Defense**##
+**AC** 28, flat-footed 26 
+(+6 armor, +2 Dex, +12 natural, –2 size)
+**HP** 218 (19d10+114)
+**Fort** +17, **Ref** +4, **Will** +13; **ACP** -4
+**Defensive Abilities** [[[rock catching]]]; **Immune** electricity
+##purple|**Offense**##
+**Speed** 50 ft., swim 40 ft. (35 ft., swim 30 ft. in armor)
+**Melee** mwk greatsword +32/+32/+27 (4d6+21/17–20) or 2 slams +31 (2d6+14)
+**Ranged** mwk composite longbow +19/+19/+14 (3d6+14/×3)
+**Space** 15 ft.; **Reach** 15 ft.
+**Spell-Like Abilities (CL 15th; caster check +17)**
+Constant—[[[freedom of movement]]]
+2/day—[[[control weather]]], [[[levitate]]]
+1/day—[[[call lightning]]] (R-DC 15), [[[chain lightning]]] (R-DC 18)
+##purple|**Statistics**##
+**Str** 39, **Dex** 14, **Con** 23, **Int** 16, **Wis** 20, **Cha** 15
+**Base Atk** +19; **CMB** +35; **CMD** 47
+**Combat Maneuvers** +4 awesome blow, bull rush, sunder
+**Feats** [[[Awesome Blow]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (greatsword), [[[Improved Sunder]]], [[[Iron Will]]], [[[Point Blank Shot]]], [[[Power Attack]]], [[[Vital Strike]]]
+**Skills** [[[Acrobatics]]] +17, [[[Athletics]]] +32, [[[Intimidate]]] +36, [[[Perception]]] +27, [[[Profession]]] +21 (singer, one other), [[[Sense Motive]]] +24
+**Languages** Auran, Common, Draconic, Giant
+**SQ** militant, water breathing
+##purple|**Ecology**##
+**Environment** any
+**Organization** solitary or family (2–5 plus 1 sorcerer or cleric of 7th–10th level, 1–2 rocs, 2–6 griffons, and 2–8 sharks)
+**Treasure** 12,500 gp (mwk breastplate, mwk composite longbow [+14 Str bonus] with 20 arrows, mwk greatsword, other treasure)
+##purple|**Special Abilities**##
+**Militant (Ex)** Storm giants are proficient with all simple and all martial weapons. Storm giant Hit Dice count as fighter levels to meet feat prerequisites.
+**Water Breathing (Ex)** Storm giants can breathe water as well as air.
+
+Storm giants tend toward tanned complexions, though some rare specimens have violet skin, deep violet or blue-black hair, and silvery gray or purple eyes. Such violet coloration is considered to be good luck among storm giants, and those possessing it tend to become leaders among their kind. Adults are typically 21 feet tall and weigh 12,000 pounds. Storm giants can live to be 600 years old. When at rest, they prefer to wear short, loose tunics belted at the waist, sandals or bare feet, and headbands. They wear a few pieces of simple but finely crafted jewelry, with anklets (favored by barefoot giants), rings, or circlets being most common. Yet when they outfit themselves for battle, they don shimmering breastplates and wield enormous greatswords and bows.
+
+Storm giants tend to be reclusive, prefering to dwell along remote coastlines or on tropical islands. Yet like their namesakes, they are prone to violent mood swings. Storm giants are quick to anger in the face of evil and can be brutal, dangerous foes when insulted. In battle, they prefer to send a hail of arrows to rain down on their foes, only drawing their greatswords after opponents get inside their bow range.
+
+Storm giants live in well-constructed towers, castles, or walled settlements, and prefer to live off the land. They maintain enormous, well-tended gardens and manage hundreds of acres of farmland per group. They often hire other humanoids, such as elves or humans, to help them run their massive farms. A storm giant enclave often takes responsibility for the safety of an entire island or stretch of coastline.
