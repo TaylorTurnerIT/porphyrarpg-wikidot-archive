@@ -1,0 +1,39 @@
+title:Giant, Stone
+//This giant has chiseled, muscular features and a flat, forward-sloping head, looking almost as if it were carved of stone.//
+
+##purple|**Stone Giant (CR 8)**
+Large [[[monstrous humanoid]]] ([[[jotun]]])
+**Init** 12; **Senses** [[[darkvision]]]; **Notice** 26
+##purple|**Defense**##
+**AC** 22, flat-footed 20 
+(+2 Dex, +11 natural, –1 size)
+**HP** 124 (12d10+48)
+**Fort** +12, **Ref** +6, **Will** +7
+**Defensive Abilities** [[[improved rock catching]]]
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** greatclub +20/+15 (2d8+12) or 2 slams +19 (1d8+8)
+**Ranged** rock +12/+7 (1d8+12)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[rock throwing]]] (180 ft.)
+##purple|**Statistics**##
+**Str** 27, **Dex** 15, **Con** 19, **Int** 10, **Wis** 12, **Cha** 10
+**Base Atk** +12; **CMB** +21; **CMD** 33
+**Feats** [[[Iron Will]]], [[[Point-Blank Shot]]], [[[Power Attack]]], [[[Precise Shot]]], [[[Quick Draw]]], [[[Weapon Focus]]] (greatclub)
+**Skills** [[[Athletics]]] +23, [[[Intimidate]]] +23, [[[Perception]]] +16, [[[Stealth]]] +13 
+**Languages** Common, Giant
+##purple|**Ecology**##
+**Environment** mountains
+**Organization** solitary, gang (2–5), band (4–8), hunting party (9–12 plus 1 elder), or tribe (13–30 plus 35% noncombatants, 1–3 elders, and 4–6 dire bears)
+**Treasure Values** 3,340 gp (greatclub, other treasure)
+##purple|**Special Abilities**##
+**Improved Rock Catching (Ex)** A stone giant gains a +4 racial bonus on its Reflex save when attempting to catch a thrown rock with rock catching. This ability otherwise works like the rock catching ability.
+
+Stone giants prefer thick leather garments, dyed in shades of brown and gray to match the stone around them. Adults are about 12 feet tall, weigh about 1,500 pounds, and can live to be 800 years old.
+
+Stone giants fight from a distance whenever possible, but if they can't avoid melee, they favor gigantic clubs chiseled out of stone. A favorite tactic of stone giants is to stand nearly motionless, blending in with the background, then move forward to throw rocks and surprise their foes.
+
+Stone giants prefer living in enormous caves in high-altitude, rocky peaks. They rarely live more than a few days' travel from other bands of stone giants, and even raise shared herds of goats and other livestock between tribes. Older stone giants tend to wander away from the tribe for a significant period of time in their later years, either living in seclusion somewhere or attempting to merge into other humanoid civilizations. After decades of this self-imposed exile, those who return do so as stone giant elders.
+
+##purple|**Stone Giant Elders**##
+Some stone giants develop special abilities related to their environment. Called elders, these stone giants have Charisma scores of at least 15 and three spell-like abilities (CL 10th). Once per day they can use [[[stone shape]]], [[[stone tell]]], and either [[[transmute rock to mud]]] or [[[transmute]]] mud to rock (DC 17). The save DC is Charisma-based. One in 10 elders is a sorcerer, usually of 3rd to 6th level. Stone giant elders add +1 to their CR.
