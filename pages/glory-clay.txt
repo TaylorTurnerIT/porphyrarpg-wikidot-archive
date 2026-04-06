@@ -14,8 +14,7 @@ Large [[[construct]]]
 **Speed** 20 ft.
 **Melee** 2 slams +19 (2d10+7 plus cursed wound)
 **Space** 10 ft.; **Reach** 10 ft.
-**Special Attacks** berserk, haste
-
+**Special Attacks** berserk, [[[haste]]]
 ##purple|**Statistics**##
 **Str** 24, **Dex** 9, **Con** —, **Int** —, **Wis** 11, **Cha** 1
 **Base Atk** +13; **CMB** +21; **CMD** 30
