@@ -2,7 +2,7 @@ title:Intellect Devourer
 //This creature is the size of a dog, but with a body entirely made of exposed brain. It moves with astonishing grace despite having no discernable eyes. A glistening membrane or mucus covers its form.//
 
 ##purple|**Intellect Devourer (CR 7)**##
-Small [[[aberration]]] ([[[psionic, The Horde]]])
+Small [[[aberration]]] ([[[psionic]]], [[[The Horde]]])
 **Init** 15; **Senses** [[[blindsight]]] 60 ft., [[[darkvision]]]; **Notice** 20
 ##purple|**Defense**##
 **AC** 21, flat-footed 16; **PR** 23
