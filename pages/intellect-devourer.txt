@@ -1,0 +1,35 @@
+title:Intellect Devourer
+//This creature is the size of a dog, but with a body entirely made of exposed brain. It moves with astonishing grace despite having no discernable eyes. A glistening membrane or mucus covers its form.//
+
+##purple|**Intellect Devourer (CR 7)**##
+Small [[[aberration]]] ([[[psionic, The Horde]]])
+**Init** 15; **Senses** [[[blindsight]]] 60 ft., [[[darkvision]]]; **Notice** 20
+##purple|**Defense**##
+**AC** 21, flat-footed 16; **PR** 23
+(+1 size, +5 Dex, +5 natural)
+**HP** 51 (6d8+24)
+**Fort** +4, **Ref** +7, **Will** +6
+**DR** 10/adamantine; **Immune** fire; **Resist** electricity 15
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** 4 claws +6 (1d3+1)
+**Special Attacks** body thief
+**Psi-like Abilities (ML 7th; manifester check +13)**
+At will—[[[cloud mind]]], [[[compression]]], [[[detect psionics]]], [[[ego whip]]] (2d4, W-DC 16*), [[[empty mind]]] (+5 on Will saves*), [[[id insinuation]]] (three targets, W-DC 16*); 3/day—[[[body adjustment]]] (2d12*), [[[intellect fortress]]], [[[painful strike]]]. The save DCs are Charisma-based.
+^^*^^Includes augmentation for the intellect devourer’s manifester level.
+##purple|**Statistics**##
+**Str** 13, **Dex** 21, **Con** 15, **Int** 12, **Wis** 12, **Cha** 14
+**BAB** +4; **CMB** +4; **CMD** 19
+**Feats** [[[Combat Manifestation]]], [[[Toughness]]], [[[Up the Walls]]] 
+**Skills** [[[Autohypnosis]]] +10, [[[Deception]]] +8, [[[Perception]]] +10. [[[Profession]]] (impersonator) +7, [[[Stealth]]] +18
+##purple|**Ecology**##
+**Environment** underground
+**Organization** solitary or pod (2-4)
+**Treasure Value**  2,600 gp (1/2 coins; double goods; standard items)
+##purple|**Special Abilities**##
+**Body Thief (Su)** As a full-round action that provokes an attack of opportunity, an intellect devourer can reduce its size, crawl into the mouth of a helpless or dead creature, and burrow into the victim’s skull to devour its brain. This is a coup de grace attempt that inflicts 8d4+3d6+8 points of damage. If the victim is slain (or already dead), the intellect devourer usurps control of the body and may use it as its own, as if it controlled the target via mind control. The intellect devourer has full access to all of the host’s defensive and offensive abilities save for spellcasting, manifesting, spell-like abilities, and psi-like abilities (although the intellect devourer can still use its own psi-like abilities). A host body may not have been dead for longer than 1 day for this ability to function, and even successfully inhabited bodies decay to uselessness in 7 days (unless this time is extended via effects such as gentle repose). As long as the intellect devourer occupies the body, it knows (and can speak) the languages known by the victim and basic information about the victim’s identity and personality, yet has none of the victim’s specific memories or knowledge. Damage done to a host body does not harm the intellect devourer, and if the host body is slain, the intellect devourer emerges and is dazed for 1 round. Raise dead cannot restore a victim of body theft, but resurrection or more powerful magic can. 
+Intellect devourers prey on sentient creatures, using their body thief ability to disguise themselves as their victims. This allows an intellect devourer the ability to hide within populated areas to seek out new prey.
+
+Intellect devourers have the ability to understand Common, but cannot speak unless they are in possession of a body that has the ability to speak. An intellect devourer in possession of a body knows all the languages that the victim knows.
+
+Intellect devourers stalk their prey, relying on stealth and psionic powers to remain undetected and catch their victims unaware. It will use its psi-like abilities to overcome an enemy if it can catch them by surprise, then using its body thief ability to inhabit and control the corpse, pretending to be the victim while it seeks out new prey.
