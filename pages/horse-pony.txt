@@ -1,7 +1,7 @@
 title:Horse Pony
 //This squat equine plods forward with large, curious eyes. As it nears, it extends its muzzle, clearly expecting a treat.//
 
-##purple|**Pony (CR ½)**
+##purple|**Pony (CR ½)**##
 Medium [[[animal]]]
 **Init** 11; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 15
 ##purple|**Defense**##
