@@ -14,8 +14,9 @@ Small [[[aberration]]] ([[[psionic]]], [[[The Horde]]])
 **Speed** 40 ft.
 **Melee** 4 claws +6 (1d3+1)
 **Special Attacks** body thief
-**Psi-like Abilities (ML 7th; manifester check +13)**
-At will—[[[cloud mind]]], [[[compression]]], [[[detect psionics]]], [[[ego whip]]] (2d4, W-DC 16*), [[[empty mind]]] (+5 on Will saves*), [[[id insinuation]]] (three targets, W-DC 16*); 3/day—[[[body adjustment]]] (2d12*), [[[intellect fortress]]], [[[painful strike]]]. The save DCs are Charisma-based.
+**Psi-like Abilities (ML 7th; manifester check +13; Cha)**
+At will—[[[cloud mind]]], [[[compression]]], [[[detect psionics]]], [[[ego whip]]] (2d4, W-DC 16*), [[[empty mind]]] (+5 on Will saves*), [[[id insinuation]]] (three targets, W-DC 16*)
+3/day—[[[body adjustment]]] (2d12*), [[[intellect fortress]]], [[[painful strike]]]
 ^^*^^Includes augmentation for the intellect devourer’s manifester level.
 ##purple|**Statistics**##
 **Str** 13, **Dex** 21, **Con** 15, **Int** 12, **Wis** 12, **Cha** 14
