@@ -1,0 +1,36 @@
+title:Linnorm, Crag
+//This immense, wingless dragon rears up on a serpentine body. Its triple tail and powerful talons swipe at the air.//
+
+##purple|**Crag Linnorm (CR 14)**##
+Gargantuan [[[dragon]]] ([[[linnorm]]]
+**Init** 18; **Senses** [[[dragon senses]]], [[[true seeing]]]; **Notice** 32
+##purple|**Defense**##
+**AC** 29, flat-footed 25; **SR**34
+(+4 Dex, +19 natural, –4 size)
+**HP** 202 (15d12+105); [[[regeneration]]] 10 ([[[cold iron]]])
+**Fort** +16, **Ref** +15, **Will** +13
+**DR** 15/cold iron; **Defensive Abilities** freedom of movement; **Immune** curse, fire, mind paralysis, poison, sleep
+##purple|**Offense**##
+**Speed** 40 ft., fly 100 ft. (average), swim 60 ft.
+**Melee** bite +23 (2d8+12/18–20 plus poison), 2 claws +23 (1d8+12), tail +18 (2d6+6 plus grab)
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[breath weapon]]], [[[constrict]]] (tail, 2d6+18), death curse
+##purple|**Statistics**##
+**Str** 34, **Dex** 18, **Con** 25, **Int** 5, **Wis** 18, **Cha** 21
+**Base Atk** +15; **CMB** +31; **CMD** 45 
+**Combat Maneuvers** +4 bull rush, grapple
+**Feats** [[[Blind-Fight]]], [[[Cleave]]], [[[Combat Reflexes]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]]
+**Skills**  [[[Acrobatics]]] +22, [[[Athletics]]] +30, [[[Perception]]] +22
+**Languages** Aklo, Draconic, Sylvan
+##purple|**Ecology**
+**Environment** hills
+**Organization** solitary
+**Treasure Value** 45,000 gp
+##purple|**Special Abilities**##
+**Breath Weapon (Su; fire; Con)** Once every 1d4 rounds as a standard action, a crag linnorm can expel a 120-foot line of magma, dealing 15d8 points of fire damage to all creatures struck (Reflex DC 24 halves). This line of magma remains red-hot for 1 round after the linnorm creates it. Creatures that took damage on the first round take 6d6 fire damage the second round (R-DC 24 negates), as does any creature that walks across the line of magma. If the magma was expelled while the linnorm was airborne, it instead rains downward during the second round as a sheet of fire no more than 60 feet high that does 6d6 damage (R-DC 24 negates) to any creature that passes through it. On the third round, the line of magma cools to a thin layer of brittle stone that quickly degrades to powder and sand over the course of several hours; magma that's turned to a sheet of fire is consumed entirely during the second round, leaving behind only a stain of smoke in the air that swiftly disperses. 
+**Death Curse (Su; curse; Cha)** When a creature slays a crag linnorm, the slayer is affected by the curse of fire. Curse of Fire: save Will DC 22; effect creature gains vulnerability to fire. 
+**Freedom of Movement (Ex)** A crag linnorm is under the constant effect of [[[freedom of movement]]], as per the spell of the same name. This effect cannot be dispelled.
+**Poison (Su; poison; Con)** Bite—injury; save F-DC 24; frequency 1/round for 10 rounds; effect 2d6 fire damage and 1d4 Con drain; cure 2 consecutive saves.
+**True Seeing (Ex)** A crag linnorm has constant [[[true seeing]]], as per the spell of the same name.
+
+Like all linnorms, the deadly crag linnorm is a powerful, primeval dragon, a denizen of the wild regions far north of where most civilizations dare to tread. The crag linnorm is among the weakest of its kind, yet still a devastating predator in its own right. Favored, if not by the gods, then by some primal intelligence of the mysterious world of the fey, the linnorm bestows a powerful curse on any who manage to slay it. A crag linnorm is 60 feet long and weighs 12,000 pounds.
