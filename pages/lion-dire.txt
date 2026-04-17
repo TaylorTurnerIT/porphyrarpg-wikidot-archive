@@ -1,0 +1,29 @@
+title:Lion, Dire
+//This immense spotted lion stands as tall as a man at the shoulder, its fur matted with the blood of its victims.//
+
+##purple|**Dire Lion (Spotted Lion) (CR 5)**##
+Large [[[Animal]]]
+**Init** 16; **Senses** [[[low-light vision]]], [[[scent]]]; **Notice** 22
+##purple|**Defense**##
+**AC** 15, flat-footed 13 
+(+2 Dex, +4 natural, –1 size)
+**HP** 60 (8d8+24)
+**Fort** +9, **Ref** +8, **Will** +3
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** bite +12 (1d8+7 plus [[[grab]]]), 2 claws +13 (1d6+7)
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** [[[pounce]]], rake (2 claws +13, 1d6+7)
+##purple|**Statistics**##
+**Str** 25, **Dex** 15, **Con** 17, **Int** 2, **Wis** 12, **Cha** 10
+**Base Atk** +6; **CMB** +14; **CMD** 26
+**Combat Maneuver** +4 grapple
+**Feats** [[[Improved Initiative]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Weapon Focus]]] (claw)
+**Skills** [[[Acrobatics]]] +13, [[[Perception]]] +12
+**SQ** camouflage +6
+##purple|**Ecology**##
+**Environment** plains, hills
+**Organization** solitary, pair, or pride (3–8)
+**Treasure Value** 8d6 gp
+
+Dire lions, known locally as spotted lions or cave lions, are immense predators that can grow up to 15 feet long and weigh up to 3,500 pounds. Although they are merely animals, these large creatures seem to take an almost sadistic glee in playing with and tormenting their prey before eventually devouring it. As a result, many tribes view dire lions as the spawn of evil gods, and hunt them down as soon as their presence in a region becomes obvious.
