@@ -1,0 +1,42 @@
+title:Naga, Dark
+//A sharp-featured humanoid head crowns the powerful, sinuous body of this snake-like monstrosity.//
+
+##purple|**Dark Naga (CR 8)**##
+Large [[[aberration]]]
+**Init** 15; **Senses** [[[darkvision]]], [[[detect thoughts]]]; **Notice** 31
+##purple|**Defense**##
+**AC** 22, flat-footed 16; +4 vs. AoO
+(+5 Dex, +1 dodge, +7 natural, –1 size)
+**HP** 85 (10d8+40)
+**Fort** +7, **Ref** +10, **Will** +9; +2 vs. mind
+**Defensive Abilities** guarded thoughts; **Immune** poison
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** bite +8 (1d4+2), sting +8 (2d4+2 plus [[[poison]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Spells Known (CL 7th; caster check +12/+14)**
+3rd (5/day)—[[[displacement]]], [[[lightning bolt]]] (R-DC 16)
+2nd (7/day)—[[[cat's grace]]], [[[invisibility]]], [[[scorching ray]]]
+1st (7/day)—[[[expeditious retreat]]], [[[magic missile]]], [[[ray of enfeeblement]]] (F-DC 14), [[[shield]]], [[[silent image]]]
+0 (at will)—[[[daze]]], [[[detect magic]]], [[[light]]], [[[mage hand]]], [[[open]]], [[[ray of frost]]], [[[read magic]]]
+##purple|**Statistics**##
+**Str** 14, **Dex** 21, **Con** 18, **Int** 16, **Wis** 15, **Cha** 17
+**Base Atk** +7; **CMB** +10; **CMD** 26
+**Feats** [[[Combat Casting]]], [[[Dodge]]], [[[Eschew Materials]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Deception]]], [[[Perception]]]) 
+**Skills** [[[Deception]]] +19, [[[Diplomacy]]] +13, [[[Escape Artist]]] +18, [[[Intimidate]]] +16, [[[Knowledge]]] (arcana) +16, [[[Perception]]] +21, [[[Spellcraft]]] +16
+**Languages** Common, Infernal
+##purple|**Ecology**##
+**Environment** underground
+**Organization** solitary or nest (2–4)
+**Treasure Value** 3,350 gp
+##purple|**Special Abilities**##
+**Detect Thoughts (Su; mind; Cha)** A dark naga can continuously use [[[detect thoughts]]] as per the spell (caster level 9th; Will DC 18 negates).
+**Guarded Thoughts (Ex)** Dark nagas are immune to any form of mind reading, such as that granted by [[[detect thoughts]]]. This ability also grants a +2 racial bonus on all saves against mind effects.
+**Poison (Ex; poison; Con)** Sting—injury; save F-DC 19; frequency 1 round; effect sleep for 2d4 minutes; cure 1 save.
+**Spells** Dark nagas cast spells as 7th-level sorcerers. They possess [[[Eschew Materials]]] as a bonus feat.
+
+Dark nagas covet luxury, wealth, and power over others. With bodies covered by shimmering, eel-like black scales, dark nagas slither deftly through forsaken lands and abandoned ruins, scouring such places for treasures and weaker creatures they might force into service. Their forked tongues spread only lies, and others whom they can't manipulate they destroy with their insidious poison and destructive magical abilities. A typical dark naga measures approximately 12 feet long and weighs upward of 300 pounds.
+
+Arrogant and sybaritic, dark nagas seek to dominate lesser creatures, relishing the fear they inspire and power over other beings. While some manage to carve indulgent fiefdoms from tribes of goblins, orcs, lizardfolk, or other barbarous races, the luster of cosmopolitan fineries proves enticing as well, leading some to infiltrate city sewers and slums to gather an urban following. They particularly relish morbidly crafted jewelry and treasures, often adorning themselves with jeweled bands or taking their ease atop piles of treasure.
+
+Dark nagas hate others of their kind, especially other dark nagas, seeing their brethren as deadly opponents to be dispatched swiftly and mercilessly—often rightly so.
