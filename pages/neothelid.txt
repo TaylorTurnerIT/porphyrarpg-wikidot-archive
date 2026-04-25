@@ -11,7 +11,7 @@ Gargantuan [[[aberration]]] ([[[psionic]]])
 **Fort** +15, **Ref** +4, **Will** +16
 **DR** 10/cold iron
 ##purple|**Offense**##
-**Speed** 30 ft., fly 60 ft.
+**Speed** 30 ft., burrow 30 ft., fly 60 ft.
 **Melee** 4 tongues +21 (3d6+10/17–20 plus [[[grab]]])
 **Space** 20 ft.; **Reach** 20 ft.
 **Special Attacks** [[[breath weapon]]] (50-ft. cone, 14d10 acid, R-DC 27 half, 10/day), mind thrust, psychic crush, [[[swallow whole]]] (2d6+10 plus 2d6 acid, AC 23, hp 23)
