@@ -1,0 +1,43 @@
+title:Naga, Spirit
+//Yellowed, venom-dripping fangs fill the human-like mouth of this sinister serpentine monstrosity.//
+
+##purple|**Spirit Naga (CR 9)**
+Large [[[aberration]]]
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 32
+##purple|**Defense**##
+**AC** 23, flat-footed 18 
+(+5 Dex, +9 natural, –1 size)
+**HP** 95 (10d8+50)
+**Fort** +8, **Ref** +10, **Will** +10
+##purple|**Offense**##
+**Speed** 40 ft., swim 20 ft.
+**Melee** bite +10 (2d6+6 plus [[[poison]]])
+**Space** 10 ft.; **Reach** 5 ft.
+**Special Attacks** charming gaze
+**Spells Known (CL 7th; caster check +12/+14)**
+3rd (5/day)—[[[displacement]]], [[[fireball]]] (R-DC 16)
+2nd (7/day)—[[[cat's grace]]], [[[invisibility]]], [[[summon swarm]]]
+1st (7/day)—[[[charm person]]] (W-DC 14), [[[cure light wounds]]], [[[deflection]]], [[[combat favor]]], [[[magic missile]]] 
+0th (at will)—[[[bleed]]], [[[daze]]] (W-DC 13), [[[detect magic]]], [[[mage hand]]], [[[open]]], [[[ray of frost]]], [[[read magic]]]
+##purple|**Statistics**##
+**Str** 18, **Dex** 20, **Con** 21, **Int** 12, **Wis** 17, **Cha** 17
+**Base Atk** +7; **CMB** +12; **CMD** 27
+**Feats** [[[Ability Focus]]] (charming gaze), [[[Combat Casting]]], [[[Eschew Materials]]], [[[Lightning Reflexes]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
+**Skills** [[[Deception]]] +13, [[[Escape Artist]]] +18, [[[Knowledge]]] (arcana) +14, [[[Perception]]] +22, [[[Stealth]]] +20
+**Languages** Abyssal, Common
+##purple|**Ecology**##
+**Environment** marsh
+**Organization** solitary or nest (2–4)
+**Treasure Value** 4,250 gp
+##purple|**Special Abilities**##
+**Charming Gaze (Su; mind; Cha)** As charm person, 30 feet, Will DC 22 negates. 
+**Poison (Ex; poison; Con)** Bite—injury; save F-DC 20; frequency 1/round for 6 rounds; effect 1d4 Con damage; cure 1 save.
+**Spells** A spirit naga casts spells as a 7th-level sorcerer, and can cast spells from the cleric list as well as those normally available to a sorcerer. They possess [[[Eschew Materials]]] as a bonus feat. 
+
+Morbid-minded and wretched to look upon, spirit nagas are the witches of the naga race, hateful outcasts long shunned for their dark powers and loathsome ways. A typical spirit naga is slender, with the scales of a venomous serpent and a tangle of greasy hair framing their pale faces. Most measure 14 feet long but weigh less than 300 pounds.
+
+Spirit nagas delight in places of death and desolation. Battle-scarred ruins, untended graveyards, despoiled forests, and tangled swamps all attract these repulsive creatures. Where guardian nagas favor places of innate sanctity, spirit nagas seek out places of fundamental corruption, sites they believe to be imbued with dark magics. The crypts of long-dead tyrants, the death places of great heroes, and the ruins of nefarious keeps all attract these wretched serpents.
+
+Most spirit nagas believe themselves to be the inheritors of some mysterious dark favor, seeing their innate magical talents as evidence of such. Most commune with vague powers of death and devastation, working profane rites and seeking grotesque auguries from cultic forces. To aid them, spirit nagas often use their enchanting gaze, changing victims into fawning fanatics and would-be sacrifices.
+
+Spirit nagas occasionally band together in small groups—some seeming to mimic the covens of hags. While a particular plot or foe might bring these deadly serpents together for a short time, spirit nagas are loyal only to themselves, and such alliances always end in deadly betrayal.
