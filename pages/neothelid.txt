@@ -1,0 +1,43 @@
+title:Neothelid
+//Its slime-drenched length coiled upon itself in a shuddering mountain, this huge worm's tentacled head rises like a snake's.//
+
+##purple|**Neothelid (CR 15)**##
+Gargantuan [[[aberration]]] ([[[psionic]]])
+**Init** 12; **Senses** [[[blindsight]]] 100 ft., trace teleport 60 ft.; **Notice** 35
+##purple|**Defense**##
+**AC** 30, flat-footed 30; **PR** 35
+(–2 Dex, +26 natural, –4 size)
+**HP** 230 (20d8+140)
+**Fort** +15, **Ref** +4, **Will** +16
+**DR** 10/cold iron
+##purple|**Offense**##
+**Speed** 30 ft., fly 60 ft.
+**Melee** 4 tongues +21 (3d6+10/17–20 plus [[[grab]]])
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[breath weapon]]] (50-ft. cone, 14d10 acid, R-DC 27 half, 10/day), mind thrust, psychic crush, [[[swallow whole]]] (2d6+10 plus 2d6 acid, AC 23, hp 23)
+**Spell-Like Abilities (CL 20th; caster check +25)**
+Constant—[[[fly]]]
+At will—[[[detect thoughts]]] (W-DC 17), [[[charm monster]]] (W-DC 19), [[[remote sense]]], [[[suggestion]]] (W-DC 18), [[[telekinesis]]] (W-DC 20), [[[teleport]]], [[[poison]]] (F-DC 19)
+3/day—quickened [[[suggestion]]] (W-DC 18)
+##purple|**Statistics**##
+**Str** 30, **Dex** 7, **Con** 24, **Int** 16, **Wis** 15, **Cha** 21
+**Base Atk** +15; **CMB** +29; **CMD** 37
+**Combat Maneuver** +4 bull rush, grapple, overrun
+**Feats** [[[Bloody Assault]]], [[[Cleave]]], [[[Great Fortitude]]], [[[Improved Bull Rush]]], [[[Improved Critical]]] (tongue), [[[Improved Initiative]]], [[[Improved Overrun]]], [[[Iron Will]]], [[[Power Attack]]], [[[Quicken Spell-Like Ability]]] ([[[suggestion]]])
+**Skills** [[[Athletics]]] +33, [[[Deception]]] +25, [[[Diplomacy]]] +24, [[[Intimidate]]] +33, [[[Knowledge]]] (arcana) +25, [[[Perception]]] +25, [[[Spellcraft]]] +26
+**Languages** Aklo, Terran, Undercommon; [[[telepathy]]]
+##purple|**Ecology**##
+**Environment** underground
+**Organization** solitary, pair, or cult (3–5 plus 4–12 charmed slaves of various races)
+**Treasure Value** 67,000 gp
+##purple|**Special Abilities**##
+**Mind Thrust (Su; mind; Cha)** As a standard action up to three times a day, a neothelid can deliver a massive blast of mental energy at any one target within 60 feet, inflicting 15d10 points of damage. A successful DC 25 Will save negates the effect. This effect can only harm creatures with Intelligence scores. 
+**Psychic Crush (Su; mind; Cha)** As a standard action up to three times a day, a neothelid can attempt to crush the mind of a single creature within 60 feet. The target must make a DC 25 Will save or collapse, becoming unconscious and dying at –1 hit points. If the target succeeds on the save, it takes 6d6 points of damage and is sickened for 1 round.
+**Trace Teleport (Ex)** A neothelid telepathically and reflexively learns the mental coordinates of the destination, of all creatures that teleport within 60 feet of it, gaining an awareness of the location equivalent to "seen casually." This knowledge fades and is lost after 1 minute. This power does not grant any environmental information about the conditions of the destination.
+
+Dwelling only in the deepest reaches of the underworld, the immense neothelids once ruled empires in the depths, yet their numbers have been vastly reduced as other races have proven swifter to breed and adapt. Today, the neothelid is a legend, the subject of tales of horror among those few to have experienced the creature's wrath in person and lived to tell about it.
+
+Neothelids are served by all manner of strange worm-like creatures, minions they use to observe and wage war against their enemies. The neothelids themselves were spawned by even more horrific entities, ageless horrors from strange dimensions beyond the edge of known reality—the neothelids see themselves as the chosen agents of these malevolent forces, working to ready the world for their return.
+
+
+This eerie horse-like creature's skin is an inky blackness. Fire spurts from its hair and nostrils, and its hooves spray sparks.
