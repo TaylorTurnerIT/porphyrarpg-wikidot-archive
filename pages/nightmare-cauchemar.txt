@@ -1,0 +1,29 @@
+title:Nightmare, Cauchemar
+//This towering, burning equine stands upon smoking hooves. Hellfire shimmers in its hateful eyes.//
+
+##purple|**Nightmare, Cauchemar (CR 11)**##
+Huge [[[outsider]]] ([[[The Horde]]])
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 32
+##purple|**Defense**##
+**AC** 26, flat-footed 24 
+(+2 Dex, +16 natural, –2 size)
+**HP** 147 (14d10+70)
+**Fort** +14, Ref +11, Will +7
+##purple|**Offense**##
+**Speed** 40 ft., fly 90 ft.
+**Melee** bite +22 (2d6+10), 2 hooves +17 (2d6+5 plus 1d6 fire)
+**Space** 15 ft.; **Reach** 10 ft.
+**Special Attacks** [[[nightmare-perdition|smoke] (F-DC 22)
+**Spell-Like Abilities (CL 15th; caster check +16)**
+1/hour (self plus 1 rider only)—[[[ethereal jaunt]]], [[[plane shift]]]
+##purple|**Statistics**##
+**Str** 31, **Dex** 15, **Con** 21, **Int** 16, **Wis** 12, **Cha** 12
+**Base Atk** +14; **CMB** +26; **CMD** 38
+**Combat Maneuvers** +4 overrun
+**Feats** [[[Cleave]]], [[[Improved Initiative]]], [[[Improved Overrun]]], [[[Iron Will]]], [[[Power Attack]]], [[[Run]]], [[[Skilled]]] ([[[Perception]]], [[[Sense Motive]]])
+**Skills** [[[Acrobatics]]] +19, [[[Deception]]] +18, [[[Intimidate]]] +27, [[[Knowledge]]] (arcana) +20, [[[Knowledge]]] (planes), [[[Perception]]] +22, [[[Sense Motive]]] +22, [[[Stealth]]] +11, [[[Survival]]] +18
+**Languages** Abyssal, Infernal
+##purple|**Ecology**##
+**Environment** [[[Realms Beyond]]] ([[[Perdition]]])
+**Organization** solitary
+**Treasure Value** none
