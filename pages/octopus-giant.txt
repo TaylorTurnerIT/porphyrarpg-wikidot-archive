@@ -1,0 +1,32 @@
+title:Octopus, Giant
+//A storm of tentacles, each twenty feet in length, flails with deadly precision from the leathery body of this gigantic octopus.//
+
+##purple|**Giant Octopus (CR 8)**
+Large [[[animal]]] ([[[aquatic]]])
+**Init** 16; **Senses** [[[low-light vision]]]; **Notice** 28
+##purple|**Defense**##
+**AC** 18, flat-footed 16 
+(+2 Dex, +7 natural, –1 size)
+**HP** 90 (12d8+36)
+**Fort** +11, **Ref** +12, **Will** +7
+**Defensive Abilities** ink cloud (30-foot-radius sphere)
+##purple|**Offense**##
+**Speed** 20 ft., swim 30 ft., jet 200 ft.
+**Melee** bite +13 (1d8+5 plus poison), 8 tentacles +13 (1d4+2 plus [[[grab]]])
+**Space** 10 ft.; **Reach** 10 ft. (20 ft. with tentacle)
+**Special Attack** [[[constrict]]] (tentacle, 1d4+2)
+##purple|**Statistics**##
+**Str** 20, **Dex** 15, **Con** 17, **Int** 2, **Wis** 12, **Cha** 3
+**Base Atk** +9; **CMB** +15; **CMD** 27
+**Combat Maneuvers** +4 grapple
+**Feats** [[[Combat Reflexes]]], [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Multiattack]]], [[[Skill Focus]]] ([[[Stealth]]])
+**Skills** [[[Escape Artist]]] +17, [[[Perception]]] +16, [[[Stealth]]] +8
+**SQ** camouflage +8
+##purple|**Ecology**##
+**Environment** marine
+**Organization** solitary
+**Treasure Value** 12d6 gp
+##purple|**Special Abilities**##
+**Poison (Ex; poison; Con)** Bite—injury; save Fort DC 19; frequency 1/round for 6 rounds; effect 1d3 Str; cure 2 saves.
+
+The giant octopus is a true monster capable of catching and eating sharks, humans, or anything else it can grab with its tentacles.
