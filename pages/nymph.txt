@@ -1,0 +1,44 @@
+title:Nymph
+//A delicate figure rises from the water, her long ears tapering to points above her head, her beauty painful in its perfection.//
+
+##purple|**Nymph (CR 7)**##
+Medium [[[fey]]]
+**Init** 15; **Senses** [[[low-light vision]]]; **Notice** 24
+**Aura** blinding beauty (30 ft., F-DC 21)
+##purple|**Defense**##
+**AC** 23, flat-footed 17; +4 AoO; unearthly grace 
+(+7 deflection, +5 Dex, +1 dodge)
+**HP** 116 (8d6+88); grace
+**Fort** +13, **Ref** +18, **Will** +16; unearthly grace
+**DR** 10/cold iron
+##purple|**Offense**##
+**Speed** 30 ft., swim 20 ft.
+**Melee** mwk dagger +17 (1d4/19–20); grace
+**Special Attacks** stunning glance
+**Spell-Like Abilities** (CL 8th; cast check +17/+19)
+1/day—[[[dimension door]]]
+**Spells Prepared (CL 7th; caster check +16/+18)**
+4th—[[[summon nature's ally IV]]]
+3rd—[[[call lightning]]] (R-DC 16), [[[cure moderate wounds]]], [[[water breathing]]]
+2nd—[[[barkskin]]], [[[flame blade]]], [[[resist energy]]], [[[tree shape]]]
+1st—[[[charm animal]]] (W-DC 14), [[[endure environment]]], [[[entangle]]] (R-DC 14), [[[obscuring mist]]], [[[produce flame]]]
+0th—[[[detect magic]]], [[[guidance]]], [[[light]]], [[[stabilize]]]
+##purple|**Statistics**##
+**Str** 10, **Dex** 21, **Con** 18, **Int** 16, **Wis** 17, **Cha** 25
+**Base Atk** +4; **CMB** +9; **CMD** 27
+**Feats** [[[Agile Maneuvers]]], [[[Combat Casting]]], [[[Dodge]]], [[[Weapon Finesse]]]
+**Skills** [[[Diplomacy]]] +18, [[[Escape Artist]]] +16, [[[Handle Animal]]] +18, [[[Heal]]] +14, [[[Knowledge]]] (nature) +13, [[[Perception]]] +14, [[[Sense Motive]]] +14, [[[Stealth]]] +16
+**Languages** Common, Sylvan
+**SQ** inspiration, unearthly grace, [[[wild empathy]]] +15
+##purple|**Ecology**##
+**Environment** forest
+**Organization** solitary
+**Treasure Value** 2,600 gp
+##purple|**Special Abilities**##
+**Blinding Beauty (Su; vision; Cha)** This ability affects all humanoids within 30 feet of a nymph. Those who look directly at a nymph must succeed on a DC 21 Fortitude save or be blinded permanently. A nymph can suppress or resume this ability as a free action. 
+**Inspiration (Su)** A nymph can choose an intelligent creature to inspire and serve as a muse by giving that creature some token of her affection (typically a lock of her hair). As long as the nymph retains her favor for this creature and as long as the creature carries the nymph's token, the creature gains a +4 insight bonus on all Will saving throws, performer checks, and [[[Profession]]] checks. The nymph retains a link to her token and its carrier as if she had cast a [[[status]]] spell on the carrier. The nymph can end this effect at any time as a free action. A single nymph may only inspire one creature at a time in this manner.
+**Spells** A nymph casts spells as a 7th-level [[[druid]]].
+**Stunning Glance (Su; stun; Cha)** As a standard action, a nymph can stun a creature within 30 feet with a look. The target must succeed on a DC 21 Fortitude save or be stunned for 2d4 rounds. 
+**Unearthly Grace (Su)** A nymph adds her Charisma modifier as a racial bonus on all her saving throws, and as a deflection bonus to her Armor Class.
+
+Many have lost their lives in vain search of the beauty of the nymph, and many more to the madness and obsession their grace has upon minds and bodies unprepared for their companionship. Yet the nymph herself is not a cruel creature—a guardian of nature's purest places and most beautiful realms, she treats those who respect her and her abode with kindness, and may even favor someone who takes her fancy with magical gifts. Yet those who would seek to abuse or harm her or her home quickly find that behind her beauty is a fierce protector more than capable of defending her charge.
