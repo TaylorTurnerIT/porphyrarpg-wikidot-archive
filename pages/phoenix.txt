@@ -1,17 +1,11 @@
 title:Phoenix
-This immense bird seems to be made of living flame. It spreads its wings and gives vent to a musical cry as it takes to the air.
+_This immense bird seems to be made of living flame. It spreads its wings and gives vent to a musical cry as it takes to the air._
 
-PhoenixCR 15
-
-XP 51,200
-
-NG Gargantuan magical beast (fire)
-
-Init +11; Senses darkvision 60 ft., detect magic, detect poison, low-light vision, see invisibility; Perception +37
-
-Aura shroud of flame (20 ft., 4d6 fire, DC 25)
-
-Defense
+##red|**Phoenix (CR 15)**##
+Gargantuan [[[magical beast]]] ([[[fire]]])
+**Init** 21; **Senses** [[[darkvision]]], [[[detect magic]]], [[[detect poison]]], [[[see invisible]]]; **Notice** 47
+**Aura** shroud of flame (20 ft., 4d6 fire, R-DC 25)
+##red|__Defense__##
 
 AC 28, touch 14, flat-footed 20 (+7 Dex, +1 dodge, +14 natural, –4 size)
 
