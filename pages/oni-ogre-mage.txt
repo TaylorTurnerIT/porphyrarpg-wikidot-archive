@@ -4,7 +4,7 @@ title:Oni, Ogre Mage
 ##purple|**Oni, Ogre Mage (CR 8)**##
 Large [[[outsider]]] ([[[jotun]]], [[[native]]], [[[oni]]], [[[shapechanger]]])
 **Init** 17; **Senses** [[[darkvision]]]; **Notice** 23
-__Defense__
+##purple|__Defense__##
 **AC** 21, flat-footed 18; **SR** 24
 (+4 armor, +3 Dex, +5 natural, –1 size)
 **HP** 92 (8d10+48); [[[regeneration]]] 5 (fire or acid)
