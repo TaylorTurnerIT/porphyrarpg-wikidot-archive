@@ -1,0 +1,52 @@
+title:Oni, Ogre Mage
+//Clad in beautiful armor, this exotically garbed giant roars, its tusks glistening and its eyes afire with murderous intent.//
+
+##purple|**Oni, Ogre Mage (CR 8)**##
+Large [[[outsider]]] ([[[jotun]]], [[[native]]], [[[oni]]], [[[shapechanger]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 23
+__Defense__
+**AC** 21, flat-footed 18; **SR** 24
+(+4 armor, +3 Dex, +5 natural, –1 size)
+**HP** 92 (8d10+48); [[[regeneration]]] 5 (fire or acid)
+**Fort** +12, **Ref** +5, **Will** +10
+__Offense__
+
+Speed 40 ft., fly 60 ft. (good)
+
+Melee greatsword +14/+9 (3d6+10)
+
+Ranged composite longbow +10 (2d6+7)
+
+Space 10 ft.; Reach 10 ft.
+
+Spell-Like Abilities (CL 9th)
+
+Constant—fly
+
+At will—darkness, invisibility
+
+1/day—charm monster (DC 17), cone of cold (DC 18), gaseous form, deep slumber (DC 16)
+
+Statistics
+
+Str 24, Dex 17, Con 23, Int 14, Wis 14, Cha 17
+
+Base Atk +8; CMB +16; CMD 29
+
+Feats Combat Expertise, Combat Reflexes, Improved Initiative, Iron Will
+
+Skills Bluff +14, Disguise +14, Fly +5, Intimidate +14, Knowledge (arcana) +13, Perception +13, Sense Motive +13, Spellcraft +13, Use Magic Device +14
+
+Languages Common, Giant
+
+SQ change shape (Small, Medium, or Large humanoid; alter self or giant form I), flight
+
+Ecology
+
+Environment cold hills
+
+Organization solitary, pair, or patrol (1–2 plus 2–4 ogres)
+
+Treasure double (chain shirt, greatsword, composite longbow [+7 Str] with 20 arrows, other treasure)
+
+The ogre mage, like all oni, is an evil spirit come to the Material Plane and clad in living flesh—in this case, that of a brutish ogre. Ogre mages are often found serving as leaders of ogre tribes, yet not all of them seek to link their destinies to their less-intelligent kin. Some become lone marauders who hold villages hostage, demanding regular tribute in the form of gold, food, or maidens, lest they take more than they ask.
