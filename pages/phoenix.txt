@@ -6,7 +6,7 @@ Gargantuan [[[magical beast]]] ([[[fire]]])
 **Init** 21; **Senses** [[[darkvision]]], [[[detect magic]]], [[[detect poison]]], [[[see invisible]]]; **Notice** 47
 **Aura** shroud of flame (20 ft., 4d6 fire, R-DC 25)
 ##red|__Defense__##
-**AC** 28, flat-footed 20; **SR** 34
+**AC** 28, flat-footed 20; +4 vs. AoO; **SR** 34
 (+7 Dex, +1 dodge, +14 natural, –4 size)
 **HP** 210 (20d10+100); [[[regeneration]]] 10 (cold or The Horde)
 **Fort** +17, **Ref** +19, **Will** +14
@@ -14,25 +14,16 @@ Gargantuan [[[magical beast]]] ([[[fire]]])
 **Vulnerable** cold
 ##red|__Offense__##
 **Speed** 30 ft., fly 90 ft.
-**Melee** 2 talons +24 (2d6+8/19–20 plus 1d6 fire) and bite +24 (2d8+8 plus 1d6 fire)
-
-Space 20 ft.; Reach 20 ft.
-
-Spell-Like Abilities (CL 18th)
-
-Constant—detect magic, detect poison, see invisibility
-
-At will—continual flame, cure critical wounds, greater dispel magic, remove curse, wall of fire
-
-3/day—fire storm (DC 24), greater restoration, heal, mass cure critical wounds, quickened wall of fire
-
-Statistics
-
-Str 27, Dex 25, Con 20, Int 23, Wis 22, Cha 22
-
-Base Atk +20; CMB +32; CMD 50
-
-Feats Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Improved Critical (talon), Improved Initiative, Iron Will, Mobility, Quicken Spell-Like Ability (wall of fire)
+**Melee** 2 talons +24 (2d6+8/17–20 plus 1d6 fire) and bite +24 (2d8+8 plus 1d6 fire)
+**Space** 20 ft.; **Reach** 20 ft.
+**Spell-Like Abilities (CL 20th; caster check +26)**
+Constant—[[[detect magic]]], [[[detect poison]]], [[[see invisible]]]
+At will—[[[continual flame]]], [[[cure critical wounds]]], [[[greater dispel magic]]], [[[remove curse]]], [[[wall of fire]]]
+3/day—[[[fire storm]]] (R-DC 24), [[[greater restoration]]], [[[heal]]], [[[mass-spell|mass]]] [[[cure critical wounds]]], [[[quicken-spell|quickened]]] [[[wall of fire]]]
+##red|__Statistics__##
+**Str** 27, **Dex** 25, **Con** 20, **Int** 23, **Wis** 22, **Cha** 22
+**Base Atk** +20; **CMB** +32; **CMD** 50
+**Feats** [[[Blinding Critical]]], [[[Combat Reflexes]]], [[[Critical Focus]]], [[[Dodge]]], Flyby Attack, Improved Critical (talon), Improved Initiative, Iron Will, Mass Spell-Like Ability (cure critical wounds), Quicken Spell-Like Ability (wall of fire)
 
 Skills Acrobatics +30, Diplomacy +26, Fly +28, Intimidate +26, Knowledge (nature plus any one other) +26, Perception +37, Sense Motive +26; Racial Modifiers +8 Perception
 
