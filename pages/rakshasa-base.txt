@@ -16,33 +16,22 @@ Medium [[[outsider]]] ([[[native]]], [[[rakshasa]]], [[[shapechanger]]])
 **Special Attacks** [[[detect thoughts]]]
 **Spells Known (CL 7th; caster check +10)**
 3rd (5/day)—[[[lightning bolt]]] (R-DC 16), [[[suggestion]]] (W-DC 16)
-2nd (7/day)—[[[acid arrow]]], [[[invisibility]]], [[[minor image]]]
+2nd (7/day)—[[[duruks-acid-arrow|Duruk's acid arrow]]], [[[invisibility]]], [[[minor image]]]
 1st (7/day)—[[[charm person]]] (W-DC 14), [[[mage armor]]], [[[magic missile]]], [[[shield]]], [[[silent image]]]
 0th (at-will)—[[[dancing lights]]], [[[detect magic]]], [[[ghost sound]]] (Wd-DC 13), [[[mage hand]]], [[[mending]]], [[[message]]], [[[prestidigitation]]]
 ##purple|**Statistics**##
 **Str** 16, **Dex** 20, **Con** 22, **Int** 13, **Wis** 13, **Cha** 17
 **Base Atk** +10; **CMB** +13; **CMD** 29
 **Feats** [[[Combat Expertise]]], [[[Dodge]]], [[[Improved Critical]]] (kukri), [[[Improved Initiative]]], [[[Weapon Finesse]]]
-**Skills**
-
-
-Bluff +20, Diplomacy +16, Disguise +24, Perception +14, Perform +16, Sense Motive +14, Stealth +18; Racial Modifiers +4 Bluff, +8 Disguise
-
-Languages Common, Infernal, Undercommon
-
-SQ change shape (any humanoid, alter self)
-
-Ecology
-
-Environment any
-
-Organization solitary, pair, or cult (3–12)
-
-Treasure double (+1 kukri, other treasure)
-
-Special Abilities
-
-Detect Thoughts (Su) A rakshasa can detect thoughts as per the spell of the same name (CL 18th). It can suppress or resume this ability as a free action. When a rakshasa uses this ability, it always functions as if it had spent three rounds concentrating and thus gains the maximum amount of information possible. A creature can resist this effect with a DC 18 Will save. The save DC is Charisma-based.
+**Skills** [[[Deception]]] +16, [[[Diplomacy]]] +16, [[[Knowledge]]] (arcana) +14, [[[Perception]]] +14, [[[Sense Motive]]] +14, [[[Spellcraft]]] +14, [[[Stealth]]] +18
+**Languages** Common, Infernal, Undercommon
+**SQ** [[[change shape]]] (any humanoid, [[[alter self]]])
+##purple|**Ecology**##
+**Environment** any
+**Organization** solitary, pair, or cult (3–12)
+**Treasure Value** 8,900 gp (+1 kukri, other treasure)
+##purple|**Special Abilities**##
+**Detect Thoughts (Su; Cha)** A rakshasa can [[[detect thoughts]]] as per the spell of the same name (CL 18th). It can suppress or resume this ability as a free action. When a rakshasa uses this ability, it always functions as if it had spent three rounds concentrating and thus gains the maximum amount of information possible. A creature can resist this effect with a DC 18 Will save. 
 
 The rakshasa is an evil spirit that cloaks itself in the guise of a humanoid creature that it might walk unseen among its prey. They embody what is taboo among most societies, and in the shape of those it seeks to defile, a rakshasa gorges itself on these hideous acts. Were they human, these acts of cannibalism, blasphemy, and worse would mark them as criminals condemned to the cruelest of hells.
 
