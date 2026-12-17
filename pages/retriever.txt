@@ -18,39 +18,25 @@ Huge [[[construct]]] ([[[extraplanar]]])
 **Spell-Like Abilities (CL 20th; caster check +15)**
 At will—[[[discern location]]]
 ##purple|**Statistics**##
-Str 22, Dex 16, Con —, Int 3, Wis 11, Cha 1
+**Str** 22, **Dex** 16, **Con** —, **Int** 3, **Wis** 11, **Cha** 1
+**Base Atk** +15; **CMB** +23; **CMD** 36
+**Combat Maneuvers** +4 bull rush, grapple
+**Feats** [[[Cleave]]], [[[Improved Bull Rush]]], [[[Great Fortitude]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Toughness]]]
+**Skills** [[[Knowledge]]] (geography) +11, [[[Perception]]] +15
+**Languages** Abyssal (cannot speak)
+**SQ** relentless
+##purple|**Ecology**##
+**Environment** [[[Realms Beyond]]] ([[[Abyss]]])
+**Organization** solitary
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Eye Rays (Su; cold, electricity, fire, petrification; Con +2)** A retriever's eyes can produce four different magical rays, each with a range of 100 feet. Each round, it can fire one ray as a free action. A particular ray is usable only once every 4 rounds. A retriever can fire an eye ray in the same round that it makes physical attacks—firing an eye ray does not provoke attacks of opportunity. The save DC for eye rays is 19. The eye ray effects are the following.
+* **Fire:** Deals 12d6 fire damage (Reflex half).
+* **Cold:** Deals 12d6 cold damage (Reflex half).
+* **Electricity:** Deals 12d6 electricity damage (Reflex half).
+* **Petrification:** Target must succeed on a Fortitude save or turn to stone permanently.
 
-Base Atk +15; CMB +23 (+27 grapple); CMD 36 (40 vs. trip)
-
-Feats Cleave, Improved Bull Rush, Great Fortitude, Improved Critical (claw), Improved Initiative, Lightning Reflexes, Power Attack, Toughness
-
-Skills Perception +15
-
-Languages Abyssal (cannot speak)
-
-SQ relentless
-
-Ecology
-
-Environment any (Abyss)
-
-Organization solitary
-
-Treasure none
-
-Special Abilities
-
-Eye Rays (Su) A retriever's eyes can produce four different magical rays, each with a range of 100 feet. Each round, it can fire one ray as a free action. A particular ray is usable only once every 4 rounds. A retriever can fire an eye ray in the same round that it makes physical attacks—firing an eye ray does not provoke attacks of opportunity. The save DC for eye rays is 19—the save DC is Constitution-based, and includes a +2 racial bonus. The eye ray effects are the following.
-
-Fire: Deals 12d6 fire damage (Reflex half).
-
-Cold: Deals 12d6 cold damage (Reflex half).
-
-Electricity: Deals 12d6 electricity damage (Reflex half).
-
-Petrification: Target must succeed on a Fortitude save or turn to stone permanently.
-
-Relentless (Su) A retriever is constantly under the effects of spider climb and water walk; these abilities cannot be dispelled.
+**Relentless (Su)** A retriever is constantly under the effects of [[[spider climb]]] and [[[water walk]]]; these abilities cannot be dispelled.
 
 Not all constructs are formed from unliving matter like stone, wood, metal, or dead flesh. In the darkest corners of the Great Beyond, certain powerful demon lords have mastered the art of shaping the raw, protoplasmic flesh of the Abyss into hideous monstrosities devoid of life, emotion, and the will to resist control. The monstrous retriever is the best-known of such constructs, a huge spider-like creation capable of unleashing potent energy upon those it has been ordered to seek.
 
