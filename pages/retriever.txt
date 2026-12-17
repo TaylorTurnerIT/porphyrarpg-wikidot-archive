@@ -1,40 +1,23 @@
 title:Retriever
 //A spider the size of a bull elephant rears up on its back four legs in a violent challenge, eyes shimmering with magical energy.//
 
-##gold|**Retriever (CR 11)**##
-
-XP 12,800
-
-CE Huge construct (extraplanar)
-
-Init +7; Senses darkvision 60 ft., low-light vision, Perception +15
-
-Defense
-
-AC 25, touch 11, flat-footed 22 (+3 Dex, +14 natural, –2 size)
-
-hp 137 (15d10+55); fast healing 5
-
-Fort +7, Ref +10, Will +5
-
-Defensive Abilities construct traits
-
-Offense
-
-Speed 50 ft.
-
-Melee bite +19 (1d8+6 plus grab), 4 claws +19 (2d6+6/19–20)
-
-Space 15 ft.; Reach 15 ft.
-
-Special Attacks eye rays (+16 ranged touch)
-
-Spell-Like Abilities (CL 20th)
-
-At will—discern location
-
-Statistics
-
+##purple|**Retriever (CR 11)**##
+Huge [[[construct]]] ([[[extraplanar]]])
+**Init** 17; **Senses** [[[darkvision]]]; **Notice** 25
+##purple|**Defense**##
+**AC** 25, flat-footed 22 
+(+3 Dex, +14 natural, –2 size)
+**HP** 192 (15d10+110); [[[fast healing]]] 5; [[[hardy]]]
+**Fort** +7, **Ref** +10, **Will** +5
+**Defensive Abilities** construct traits
+##purple|**Offense**##
+**Speed** 50 ft.
+**Melee** bite +19 (1d8+6 plus [[[grab]]]), 4 claws +19 (2d6+6/18–20)
+**Space** 15 ft.; **Reach** 15 ft.
+**Special Attacks** eye rays (+16 ranged touch)
+**Spell-Like Abilities (CL 20th; caster check +15)**
+At will—[[[discern location]]]
+##purple|**Statistics**##
 Str 22, Dex 16, Con —, Int 3, Wis 11, Cha 1
 
 Base Atk +15; CMB +23 (+27 grapple); CMD 36 (40 vs. trip)
