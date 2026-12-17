@@ -5,41 +5,28 @@ title:Rakshasa
 Medium [[[outsider]]] ([[[native]]], [[[rakshasa]]], [[[shapechanger]]])
 **Init** 19; **Senses** [[[darkvision]]]; **Notice** 24
 ##purple|**Defense**##
-**AC** 25, flat-footed 19 
+**AC** 25, flat-footed 19; +4 vs. AoO **SR** 28
 (+5 Dex, +1 dodge, +9 natural)
 **HP** 115 (10d10+60)
+**Fort** +9, **Ref** +12, **Will** +8
+**DR** 15/[[[geranite]]] and piercing
+##purple|**Offense**##
+**Speed** 40 ft.
+**Melee** //+1 kukri// +16/+11 (1d4+4/16–20), claw +10 (1d4+1), bite +10 (1d6+1)
+**Special Attacks** [[[detect thoughts]]]
+**Spells Known (CL 7th; caster check +10)**
+3rd (5/day)—[[[lightning bolt]]] (R-DC 16), [[[suggestion]]] (W-DC 16)
+2nd (7/day)—[[[acid arrow]]], [[[invisibility]]], [[[minor image]]]
+1st (7/day)—[[[charm person]]] (W-DC 14), [[[mage armor]]], [[[magic missile]]], [[[shield]]], [[[silent image]]]
+0th (at-will)—[[[dancing lights]]], [[[detect magic]]], [[[ghost sound]]] (Wd-DC 13), [[[mage hand]]], [[[mending]]], [[[message]]], [[[prestidigitation]]]
+##purple|**Statistics**##
+**Str** 16, **Dex** 20, **Con** 22, **Int** 13, **Wis** 13, **Cha** 17
+**Base Atk** +10; **CMB** +13; **CMD** 29
+**Feats** [[[Combat Expertise]]], [[[Dodge]]], [[[Improved Critical]]] (kukri), [[[Improved Initiative]]], [[[Weapon Finesse]]]
+**Skills**
 
-Fort +9, Ref +12, Will +8
 
-DR 15/good and piercing; SR 25
-
-Offense
-
-Speed 40 ft.
-
-Melee +1 kukri +16/+11 (1d4+4/15–20), claw +10 (1d4+1), bite +10 (1d6+1)
-
-Special Attacks detect thoughts
-
-Spells Known (CL 7th)
-
-3rd (5/day)—lightning bolt (DC 16), suggestion (DC 16)
-
-2nd (7/day)—acid arrow, invisibility, minor image
-
-1st (7/day)—charm person (DC 14), mage armor, magic missile, shield, silent image
-
-0—dancing lights, detect magic, ghost sound (DC 13), mage hand, mending, message, prestidigitation
-
-Statistics
-
-Str 16, Dex 20, Con 22, Int 13, Wis 13, Cha 17
-
-Base Atk +10; CMB +13; CMD 29
-
-Feats Combat Expertise, Dodge, Improved Critical (kukri), Improved Initiative, Weapon Finesse
-
-Skills Bluff +20, Diplomacy +16, Disguise +24, Perception +14, Perform +16, Sense Motive +14, Stealth +18; Racial Modifiers +4 Bluff, +8 Disguise
+Bluff +20, Diplomacy +16, Disguise +24, Perception +14, Perform +16, Sense Motive +14, Stealth +18; Racial Modifiers +4 Bluff, +8 Disguise
 
 Languages Common, Infernal, Undercommon
 
