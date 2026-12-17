@@ -26,6 +26,10 @@ __Special Abilities__
 
 Dire rats grow up to 2 feet long and weigh up to 25 pounds. They are common menaces in dungeons and city sewers alike.
 -----
+**Dire Rat Companions**
+**Starting Statistics: Size** Small; **Speed** 40 ft., climb 20 ft., swim 20 ft.; **Attack** bite (1d4); **Ability Scores** Str 10, Dex 17, Con 12, Int 2, Wis 12, Cha 4; **Special Qualities** low-light vision, scent.
+* **4th-Level Advancement: Attack** bite (1d4 plus disease); **Ability Scores** Str +2, Con +2.
+-----
 **Dire Rat (Nature)**
 **DC 10** – Dire Rats are primitive, prehistoric types of rats
 **DC 15** – Dire Rats are scavengers and usually flee more powerful creatures, but will fight to the death to protect food or a nest
