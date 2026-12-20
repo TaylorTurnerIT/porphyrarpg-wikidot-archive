@@ -12,40 +12,24 @@ Large [[[aberration]]]
 **Immune** electricity; **Resist** cold 10
 **Vulnerable** fire
 ##purple|**Offense**##
-
-Speed 10 ft.
-
-Melee bite +20 (4d8+18/19–20)
-
-Ranged 6 strands +10 touch (1d6 Strength)
-
-Space 10 ft.; Reach 10 ft.
-
-Special Attacks pull (strand, 5 feet), strands
-
-Statistics
-
-Str 34, Dex 13, Con 29, Int 13, Wis 16, Cha 12
-
-Base Atk +9; CMB +22; CMD 33 (can't be tripped)
-
-Feats Improved Critical (bite), Improved Initiative, Iron Will, Skill Focus (Perception, Stealth), Weapon Focus (strand)
-
-Skills Climb +27, Knowledge (dungeoneering) +16, Knowledge (religion) +13, Perception +24, Stealth +18 (+26 in stony or icy areas); Racial Modifiers +8 Stealth in stony or icy areas
-
-Languages Aklo, Undercommon
-
-Ecology
-
-Environment any underground
-
-Organization solitary, pair, or cluster (3–6)
-
-Treasure standard
-
-Special Abilities
-
-Strands (Ex) A roper can extend up to six thin, sticky strands from its body at a time, launching them to a maximum range of 50 feet. A roper's attacks with its strands resolve as ranged touch attacks. These strands are quite strong, but can be severed by any amount of slashing damage (a strand is AC 20). A creature struck by a strand is numbed and weakened by the strange material, and must make a DC 25 Fortitude save or take 1d6 points of Strength damage. The save DC is Constitution-based.
+**Speed** 10 ft.
+**Melee** bite +20/+15 (4d8+18/19–20)
+**Ranged** 6 strands +10 (1d6 Strength)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[pull]]] (strand, 5 feet), strands
+##purple|**Statistics**##
+**Str** 34, **Dex** 13, **Con** 29, **Int** 13, **Wis** 16, **Cha** 12
+**Base Atk** +9; **CMB** +22; **CMD** 33 (can't be tripped)
+**Feats** [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Weapon Focus]]] (strand)
+**Skills** [[[Athletics]]] +27, [[[Knowledge]]] (dungeoneering) +16, [[[Knowledge]]] (religion) +13, [[[Perception]]] +24, [[[Stealth]]] +18
+**Languages** Aklo, Undercommon
+**SQ** camouflage +4 (arctic, underground)
+##purple|**Ecology**##
+**Environment** underground
+**Organization** solitary, pair, or cluster (3–6)
+**Treasure Value** 9,000 gp
+##purple|**Special Abilities**##
+**Strands (Ex; Con)** A roper can extend up to six thin, sticky strands from its body at a time, launching them to a maximum range of 50 feet. These strands are quite strong, but can be severed by any amount of slashing damage (a strand is AC 20). A creature struck by a strand is numbed and weakened by the strange material, and must make a DC 25 Fortitude save or take 1d6 points of Strength damage. 
 
 The roper is an ambush hunter. Capable of altering the coloration and shape of its body, a roper in hiding looks remarkably like a stalagmite of stone or ice (or in low-ceilinged chambers, a stony or icy pillar). In areas without such features to hide among, a roper can compress its body into a much more squat, boulder-like shape. The strands it extrudes are not flesh but a thick, semiliquid material similar to partially melted wax but with the strength of an iron chain and the ability to numb flesh and sap strength. The roper can manipulate these strands with great finesse, and can fling them as far as 50 feet to snatch objects that attract its attention.
 
