@@ -1,33 +1,21 @@
 title:Squid Giant
 //Immense in size, this great squid's tentacles writhe and flash with almost nauseating speed. The beast's eyes are as big as shields.//
 
-##purple|**Giant Squid (CR 9)*##
+##purple|**Giant Squid (CR 9)**##
 Huge [[[animal]]] ([[[aquatic]]])
-
-Init +7; Senses low-light vision; Perception +22
-
-Defense
-
-AC 20, touch 11, flat-footed 17 (+3 Dex, +9 natural, –2 size)
-
-hp 102 (12d8+48)
-
-Fort +14, Ref +13, Will +5
-
-Defensive Ability ink cloud (20-ft. radius)
-
-Offense
-
-Speed swim 60 ft., jet 260 ft.
-
-Melee bite +14 (2d6+7), 2 arms +14 (1d6+7), tentacles +12 (4d6+3/19–20 plus grab)
-
-Space 15 ft.; Reach 15 ft. (30 ft. with arms and tentacles)
-
-Special Attacks constrict (4d6+10)
-
-Statistics
-
+**Init** 17; **Senses** [[[low-light vision]]]; **Notice** 32
+##purple|**Defense**##
+**AC** 20, flat-footed 17 
+(+3 Dex, +9 natural, –2 size)
+**HP** 102 (12d8+48)
+**Fort** +14, **Ref** +13, **Will** +5
+**Defensive Ability** ink cloud (20-ft. radius)
+##purple|**Offense**##
+**Speed** swim 60 ft., [[[jet]]] 260 ft.
+**Melee** bite +14 (2d6+7), 2 arms +14 (1d6+7), tentacles +12 (4d6+3/19–20 plus [[[grab]]])
+**Space** 15 ft.; **Reach** 15 ft. (30 ft. with arms and tentacles)
+**Special Attacks** [[[constrict]]] (4d6+10)
+##purple|**Statistics**##
 Str 25, Dex 17, Con 19, Int 2, Wis 12, Cha 2
 
 Base Atk +9; CMB +18 (+22 grapple); CMD 31
