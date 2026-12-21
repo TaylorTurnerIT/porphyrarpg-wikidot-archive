@@ -3,7 +3,7 @@ title:Sphinx, Gynosphinx
 
 ##purple|**Sphinx (Gynosphinx) (CR 8)**##
 Large magical beast
-**Init** 15; **Senses** [[[darkvision]]]; **Notice** 31
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 29
 ##purple|**Defense**##
 **AC** 21, flat-footed 20 
 (+1 Dex, +11 natural, –1 size)
@@ -21,22 +21,14 @@ Constant—[[[comprehend languages]]], [[[detect magic]]], [[[read magic]]], [[[
 1/week—any one of the following: [[[symbol of fear]]] (W-DC 20), [[[symbol of pain]]] (F-DC 19), [[[symbol of persuasion]]] (W-DC 20), [[[symbol of sleep]]] (F-DC 19), [[[symbol of stunning]]] (F-DC 21); all symbols last for 1 week maximum
 ##purple|**Statistics**##
 **Str** 22, **Dex** 13, **Con** 16, **Int** 18, **Wis** 19, **Cha** 19
-
-Base Atk +12; CMB +19; CMD 30 (34 vs. trip)
-
-Feats Alertness, Combat Casting, Hover, Improved Critical (claw), Improved Initiative, Iron Will
-
-Skills Bluff +14, Diplomacy +14, Fly +7, Intimidate +14, Knowledge (any two) +6, Perception +21, Sense Motive +19, Spellcraft +12
-
-Languages Common, Draconic, Sphinx
-
-Ecology
-
-Environment warm deserts and hills
-
-Organization solitary, pair, or cult (3–6)
-
-Treasure double
+**Base Atk** +12; **CMB** +19; **CMD** 30 (34 vs. trip)
+**Feats** [[[Combat Casting]]], [[[Hover]]], [[[Improved Critical]]] (claw), [[[Improved Initiative]]], [[[Iron Will]]], [[[Skill Focus]]] ([[[Sense Motive]]])
+**Skills** [[[Deception]]] +16, [[[Knowledge]]] (history) +19, [[[Knowledge]]] (nature) +19, [[[Spellcraft]]] +16, [[[Perception]]] +19, [[[Sense Motive]]] +19
+**Languages** Common, Draconic, Sphinx
+##purple|**Ecology**##
+**Environment** deserts, hills
+**Organization** solitary, pair, or cult (3–6)
+**Treasure Value** 6,700 gp
 
 Although there are many different species of sphinx, the one certain scholars refer to as the "gynosphinx" (a name many sphinxes find insulting) is a wise and majestic creature that is nevertheless terrifying when angered. Less moralistic than their male counterparts (the "androsphinx"—a different creature entirely than the sphinx presented here), sphinxes are careful and methodical in their decision-making, and pride themselves on their cold logic and impartiality. They have little patience for the lesser sphinx variants, seeing them as little better than animals. Sphinxes love riddles and complicated dilemmas, and treasure strange facts and arcane trivia far more than gold or gems
 
