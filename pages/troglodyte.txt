@@ -21,5 +21,5 @@ Troglodyte player characters are defined by class levels—they do not possess r
 * **Deep Magic:** You gain a +2 bonus on caster checks to overcome spell resistance and on dispel checks. 
 * **Natural Armor:** Your skin is hardened against injury. You gain a +2 natural armor bonus.
 * **Scavenger:** You gain a +2 racial bonus on [[[Perception]]] checks to find hidden objects (including traps and secret doors), determine whether food is spoiled, or identify a potion by taste.
-* **Stench (Ex; poison; Con):** You are able to release a musk that acts like the [[[stench]]] special ability once per day. Those that fail their saving throw are [[[sickened]]] for 10 rounds. All troglodytes are immune to this ability. 
+* **Stench (Ex; poison; Con):** As a standard action, you are able to release a musk that acts like the [[[stench]]] special ability once per day. Those that fail their saving throw are [[[sickened]]] for 10 rounds. All troglodytes are immune to this ability. 
 * **Languages:** You begin play speaking Draconic. Troglodytes with high Intelligence scores can choose from the following: Aklo, Common, Terran, and Undercommon
