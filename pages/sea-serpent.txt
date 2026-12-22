@@ -3,40 +3,26 @@ title:Sea Serpent
 
 ##purple|**Sea Serpent (CR 12)**##
 Gargantuan [[[magical beast]]] ([[[aquatic]]])
-
-Init +6; Senses darkvision 120 ft., low-light vision; Perception +8
-
-Defense
-
-AC 25, touch 8, flat-footed 23 (+2 Dex, +17 natural, –4 size)
-
-hp 187 (15d10+105)
-
-Fort +16, Ref +13, Will +7
-
-Defensive Abilities elusive; Immune cold; Resist fire 30
-
-Offense
-
-Speed 20 ft., swim 60 ft.
-
-Melee bite +23 (4d8+22/19–20 plus grab), tail slap +18 (3d6+6 plus grab)
-
-Space 20 ft.; Reach 20 ft.
-
-Special Attacks capsize, constrict (3d6+18), swallow whole (4d8+18 bludgeoning damage, AC 18, hp 18)
-
-Statistics
-
-Str 34, Dex 14, Con 25, Int 2, Wis 11, Cha 11
-
-Base Atk +15; CMB +31 (+35 grapple); CMD 43 (can't be tripped)
-
-Feats Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Stealth), Stealthy
-
-Skills Perception +8, Stealth +13, Swim +20
-
-Ecology
+**Init** 16; **Senses** [[[darkvision]]]; **Notice** 28
+##purple|**Defense**##
+**AC** 25, flat-footed 23 
+(+2 Dex, +17 natural, –4 size)
+**HP** 187 (15d10+105)
+**Fort** +16, **Ref** +13, **Will** +7
+**Defensive Abilities** elusive; **Immune** cold; **Resist** fire 30
+##purple|**Offense**##
+**Speed** 20 ft., swim 60 ft.
+**Melee** bite +23 (4d8+22/18–20 plus [[[grab]]]), tail slap +18 (3d6+6 plus [[[grab]]])
+**Space** 20 ft.; **Reach** 20 ft.
+**Special Attacks** [[[capsize]]], [[[constrict]]] (3d6+18), [[[swallow whole]]] (4d8+18 bludgeoning damage, AC 18, HP 18)
+##purple|**Statistics**##
+**Str** 34, **Dex** 14, **Con** 25, **Int** 2, **Wis** 11, **Cha** 11
+**Base Atk** +15; **CMB** +31; **CMD** 43 (can't be tripped)
+**Combat Maneuvers** +4 bull rush, grapple
+**Feats** [[[Improved Bull Rush]]], [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Iron Will]]], [[[Lightning Reflexes]]], [[[Power Attack]]], [[[Skill Focus]]] ([[[Stealth]]]), [[[Swimby Attack]]]
+**Skills** [[[Perception]]] +18, [[[Stealth]]] +14
+**SQ** [[[camouflage]]] +4
+##purple|**Ecology**##
 
 Environment any ocean
 
