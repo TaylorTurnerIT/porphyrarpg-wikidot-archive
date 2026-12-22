@@ -11,21 +11,17 @@ Large [[[animal]]]
 **Fort** +12, **Ref** +11, **Will** +5
 ##purple|**Offense**##
 **Speed** 40 ft.
-**Melee** 2 claws +18 (2d4+8 plus [[[grab]]]), bite +18 (2d6+8/19–20 plus [[[grab]]])
+**Melee** 2 claws +18 (2d4+8 plus [[[grab]]]), bite +18 (2d6+8/18–20 plus [[[grab]]])
 **Space** 10 ft.; **Reach** 5 ft.
 **Special Attacks** [[[pounce]]], [[[rake]]] (2 claws +18, 2d4+8)
 ##purple|**Statistics**##
 **Str** 27, **Dex** 15, **Con** 17, **Int** 2, **Wis** 12, **Cha** 10
 **Base Atk** +10; **CMB** +19; **CMD** 31
 **Combat Maneuvers** +4 grapple
-Feats Improved Critical (bite), Improved Initiative, Run, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (bite, claw)
-
-Skills Acrobatics +6, Perception +12, Stealth +15 (+23 in tall grass), Swim +13; Racial Modifiers +4 Acrobatics, +4 Stealth (+8 in tall grass)
-
-Ecology
-
-Environment any forests, plains, and swamps
-
-Organization solitary or pair
-
-Treasure none
+**Feats** [[[Improved Critical]]] (bite), [[[Improved Initiative]]], [[[Run]]], [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]]), [[[Weapon Focus]]] (bite, claw)
+**Skills** [[[Perception]]] +24, [[[Stealth]]] +21
+**SQ** [[[camouflage]]] +6
+##purple|**Ecology**##
+**Environment** forests, plains, marsh 
+**Organization** solitary or pair
+**Treasure Value** none
