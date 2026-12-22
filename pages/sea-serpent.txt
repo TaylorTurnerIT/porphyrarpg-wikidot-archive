@@ -23,18 +23,12 @@ Gargantuan [[[magical beast]]] ([[[aquatic]]])
 **Skills** [[[Perception]]] +18, [[[Stealth]]] +14
 **SQ** [[[camouflage]]] +4
 ##purple|**Ecology**##
-
-Environment any ocean
-
-Organization solitary
-
-Treasure none
-
-Special Abilities
-
-Capsize (Ex) A sea serpent can attempt to capsize a boat or ship of its size or smaller by ramming it as a charge attack and making a combat maneuver check. The DC of this check is 25 or the result of the boat captain's Profession (sailor) check, whichever is higher.
-
-Elusive (Su) Sea serpents have long been the stuff of maritime legends, but despite countless attempts to hunt them, they are rarely encountered unless they wish it. As a full-round action while in water, a sea serpent can move up to its run speed (300 ft.) without leaving any trace of its passing (identical in effect to a pass without trace). An elusive sea serpent gains a +40 circumstance bonus to its Stealth check. In addition, except when in combat, a sea serpent is considered to be under the effects of a nondetection spell. Both of these spell effects are at caster level 20th and cannot be dispelled.
+**Environment** marine
+**Organization** solitary
+**Treasure Value** none
+##purple|**Special Abilities**##
+**Capsize (Ex)** A sea serpent can attempt to capsize a boat or ship of its size or smaller by ramming it as a charge attack and making a combat maneuver check. The DC of this check is 25 or the result of the boat captain's [[[Profession]]] (sailor) check, whichever is higher.
+**Elusive (Su)** Sea serpents have long been the stuff of maritime legends, but despite countless attempts to hunt them, they are rarely encountered unless they wish it. As a full-round action while in water, a sea serpent can move up to its run speed (300 ft.) without leaving any trace of its passing (identical in effect to a pass without trace). An elusive sea serpent gains a +40 circumstance bonus to its [[[Stealth]]] check. In addition, except when in combat, a sea serpent is considered to be under the effects of a [[[nondetection]]] spell. Both of these spell effects are at caster level 20th and cannot be dispelled.
 
 Tales of immense sea serpents have colored the accounts of seagoing folk since the first ship sailed beyond sight of land. Yet proof of these immense and elusive creatures is remarkably difficult to come by, for not only is the ocean vast and the true sea serpent rare, but these creatures are quite adept at both avoiding capture and destroying ships bent on such a daunting task. Due to the sea serpent's hermitic nature, many sailors take to ascribing the sighting of such a beast to an omen, although whether the sighting portends peril or providence depends as much upon the ship's morale as it does anything else—the sea serpent itself has little interest in prophecy, and only its hunger determines how dangerous its proximity to a curious ship can be.
 
