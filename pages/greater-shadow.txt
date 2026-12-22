@@ -1,0 +1,29 @@
+title:Greater Shadow
+//This shadowy figure sways and moves with an erratic grace, as if lit by an unseen fire.//
+
+##purple|**Greater Shadow (CR 8)**##
+Medium [[[undead]]] ([[[incorporeal]]])
+**Init** 15; **Senses** [[[darkvision]]]; **Notice** 23
+##purple|**Defense**##
+**AC** 18, flat-footed 12;+4 AoO
+(+2 deflection, +5 Dex, +1 dodge)
+**HP** 58 (9d8+18)
+**Fort** +3, **Ref** +10, **Will** +7
+**Defensive Abilities** [[[incorporeal]]], [[[channel resistance]]] +2; **Immune** undead traits
+##purple|**Offense**##
+**Speed** fly 40 ft.
+**Melee** incorporeal touch +13 (1d8 Strength)
+**Special Attacks** [[[create spawn]]] (as per [[[shadow]]]), strength damage
+##purple|**Statistics**##
+**Str** —, **Dex** 20, **Con** —, **Int** 6, **Wis** 12, **Cha** 15
+**Base Atk** +6; **CMB** +11; **CMD** 24
+**Feats** [[[Dodge]]], [[[Flyby Attack]]], [[[Lightning Reflexes]]],  [[[Skill Focus]]] ([[[Perception]]], [[[Stealth]]])
+**Skill** [[[Perception]]] +16, [[[Stealth]]] +20 (+24 dim light, +16 bright light)
+##purple|**Ecology**##
+**Environment** any
+**Organization** solitary
+**Treasure Value** 3,350 gp
+##purple|**Special Abilities**##
+**Strength Damage (Su; negative energy)** A greater shadow's touch deals 1d8 points of Strength damage to a living creature. A creature dies if this Strength damage equals or exceeds its actual Strength score.
+
+Greater shadows are those undead shadows that have come to be particularly infused with negative energy, such as those that have spent vast lengths of time in areas of the Plane of Shadow awash in negative energy, or those that have drained the lives of thousands of victims. These undead monsters are often found with a small band of normal shadows, which typically treat a greater shadow as a leader to rally behind.
