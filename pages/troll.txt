@@ -3,45 +3,27 @@ title:Troll
 
 ##darkgreen|**Troll (CR 5)**##
 Large [[[monstrous humanoid]]] ([[[jotun]]])
-**Init** 12; **Senses** [[[darkvision]]], low-light vision, scent; Perception +8
-
-Defense
-
-AC 16, touch 11, flat-footed 14; (+2 Dex, +5 natural, –1 size)
-
-hp 63 (6d8+36); regeneration 5 (acid or fire)
-
-Fort +11, Ref +4, Will +3
-
-Offense
-
-Speed 30 ft.
-
-Melee bite +8 (1d8+5), 2 claws +8 (1d6+5)
-
-Space 10 ft.; Reach 10 ft.
-
-Special Attacks rend (2 claws, 1d6+7)
-
-Statistics
-
-Str 21, Dex 14, Con 23, Int 6, Wis 9, Cha 6
-
-Base Atk +4; CMB +10; CMD 22
-
-Feats Intimidating Prowess, Iron Will, Skill Focus (Perception)
-
-Skills Intimidate +9, Perception +8
-
-Languages Giant
-
-Ecology
-
-Environment cold mountains
-
-Organization solitary or gang (2–4)
-
-Treasure standard
+**Init** 12; **Senses** [[[darkvision]]], [[[scent]]]; **Notice** 18
+##darkgreen|**Defense**##
+**AC** 16, flat-footed 14
+(+2 Dex, +5 natural, –1 size)
+**HP** 81 (6d10+48); [[[regeneration]]] 5 (acid or fire)
+**Fort** +8, **Ref** +7, **Will** +6
+##darkgreen|**Offense**##
+**Speed** 30 ft.
+**Melee** bite +10 (1d8+5), 2 claws +10 (1d6+5)
+**Space** 10 ft.; **Reach** 10 ft.
+**Special Attacks** [[[rend]]] (2 claws, 1d6+7)
+##darkgreen|**Statistics**##
+**Str** 21, **Dex** 14, **Con** 23, **Int** 6, **Wis** 9, **Cha** 6
+**Base Atk** +6; **CMB** +12; **CMD** 24
+**Feats** [[[Iron Will]]], [[[Skill Focus]]] ([[[Perception]]]), [[[Toughness]]]
+**Skills** [[[Intimidate]]] +14, [[[Perception]]] +8
+**Languages** Giant
+##darkgreen|**Ecology**##
+**Environment** mountains
+**Organization** solitary or gang (2–4)
+**Treasure Value** 1,550 gp
 
 Trolls possess incredibly sharp claws and amazing regenerative powers, allowing them to recover from nearly any wound. They are stooped, fantastically ugly, and astonishingly strong—combined with their claws, their strength allows them to literally tear apart flesh to feed their voracious appetites. Trolls stand about 14 feet tall, but their hunched postures often make them appear shorter. An adult troll weighs around 1,000 pounds.
 
